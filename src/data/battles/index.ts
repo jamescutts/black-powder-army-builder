@@ -21,6 +21,7 @@ import wartenburg from "./wartenburg.json";
 import hagelberg from "./hagelberg.json";
 import dresden from "./dresden.json";
 import kulm from "./kulm.json";
+import leipzig from "./leipzig.json";
 import laRothiere from "./la-rothiere.json";
 import champaubert from "./champaubert.json";
 import montmirail from "./montmirail.json";
@@ -81,7 +82,6 @@ import {
   almeida,
   badajoz,
   gohrde,
-  leipzig,
   burgos,
   ciudadRodrigo,
   gerona,
@@ -425,7 +425,7 @@ const allBattles: HistoricalBattle[] = [
   wartenburg as HistoricalBattle,
   liebertwolkwitz,
   mockernLeipzig as HistoricalBattle,
-  leipzig,
+  leipzig as HistoricalBattle,
   torgau,
   hanau as HistoricalBattle,
   hamburg,

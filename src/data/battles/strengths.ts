@@ -196,6 +196,11 @@ export const battleStrengths: Record<string, SideStrength[]> = {
     { label: "French", men: "32,000–37,000", guns: "84" },
     { label: "Russian, Austrian and Prussian", men: "54,000–103,000", extra: "15,000–16,000 on the first day" },
   ],
+  // Leipzig's infobox gives both days: the armies of the 16th–17th, and the larger ones of the 18th–19th
+  leipzig: [
+    { label: "French", men: "177,000–195,000", guns: "700–900" },
+    { label: "Austrian, Russian, Prussian and Swedish", men: "257,000–359,000", guns: "1,145–1,500" },
+  ],
   "mockern-leipzig": [
     { label: "French", men: "c. 19,000", extra: "with Dombrowski's 2,350 Poles besides" },
     { label: "Prussian", men: "c. 22,600" },

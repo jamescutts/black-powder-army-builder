@@ -148,8 +148,6 @@ export const kulm = planned("kulm", "Kulm", "29–30 August 1813", L,
   "Vandamme's corps, pressing down from the mountains to cut off the allies retreating from Dresden, was held at Kulm by Ostermann-Tolstoy and the Russian Guard, then taken in the rear by Kleist's Prussians coming over the hills behind; Vandamme and most of his corps were captured.");
 export const gohrde = planned("gohrde", "The Göhrde", "16 September 1813", L,
   "In the forests of the Göhrde, east of Lüneburg, Wallmoden's army of Russians, Hanoverians, the King's German Legion and Lützow's Free Corps surrounded and broke Pécheux's division of Davout's corps. Eleonore Prochaska, serving disguised as a man with Lützow's infantry, was mortally wounded there.");
-export const leipzig = planned("leipzig", "Leipzig", "16–19 October 1813", L,
-  "The Battle of the Nations: four allied armies closed on Napoleon round Leipzig, at Wachau, Möckern and Lindenau on the 16th, and on the 18th from every side, as the Saxons went over. In the retreat on the 19th the Elster bridge was blown too soon, Poniatowski drowned, and the rearguard was lost.");
 
 const F = "france-1814";
 
@@ -181,13 +179,6 @@ export const soissons = planned("soissons", "Soissons", "3 March 1814", F,
   "With Blücher's army trapped against the Aisne, Moreau's small garrison gave up Soissons and its bridge to Bülow and Winzingerode, letting the Army of Silesia across; Napoleon called it the worst blow of the campaign.");
 
 // Paintings for 1813 and 1814
-leipzig.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Sauerweid_A.I._Battle_of_Leipzig%2C_from_2_to_7_october_1813.jpg/960px-Sauerweid_A.I._Battle_of_Leipzig%2C_from_2_to_7_october_1813.jpg",
-  "title": "The Battle of Leipzig",
-  "artist": "Alexander Sauerweid",
-  "date": "1844",
-  "page": "https://commons.wikimedia.org/wiki/File:Sauerweid_A.I._Battle_of_Leipzig,_from_2_to_7_october_1813.jpg"
-};
 danzig.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Die_Russen_belagern_Danzig.jpg/960px-Die_Russen_belagern_Danzig.jpg",
   "title": "The Russian Lines before Danzig, Winter 1813",

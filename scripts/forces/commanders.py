@@ -195,7 +195,9 @@ COMMANDERS.update({
                     "Prussian": ("Under Blücher", "blucher")},
     "hanau": {"French": ("Napoleon", "napoleon"), "Bavarian": ("General Wrede", "wrede"), "Austrian": ("Under Wrede", "wrede"), "Russian": ("Under Wrede", "wrede")},    "dresden": {"French": ("Napoleon", "napoleon"), "Austrian": ("Field Marshal Schwarzenberg", "schwarzenberg"),
                 "Russian": ("General Barclay de Tolly, with Wittgenstein", "barclay"), "Prussian": ("Gen-Lt von Kleist", "kleist")},    "kulm": {"French": ("General Vandamme", None), "Russian": ("Gen-Lt Count Ostermann-Tolstoy, then Barclay de Tolly", "ostermann"),
-             "Austrian": ("FML Count Colloredo-Mansfeld", None), "Prussian": ("Gen-Lt von Kleist", "kleist")},
+             "Austrian": ("FML Count Colloredo-Mansfeld", None), "Prussian": ("Gen-Lt von Kleist", "kleist")},    "leipzig": {"French": ("Napoleon", "napoleon"), "Austrian": ("Field Marshal Schwarzenberg", "schwarzenberg"),
+                "Russian": ("General Barclay de Tolly, with Bennigsen", "barclay"), "Prussian": ("Field Marshal Blücher", "blucher"),
+                "Swedish": ("The Crown Prince of Sweden", "bernadotte")},
 })
 
 # A force's own commander, by force id, for a portrait on its card
@@ -753,6 +755,13 @@ FORCE_PORTRAITS.update({
     "kulm-corbineau": "corbineau", "kulm-udom": "udom", "kulm-raevsky": "raevsky", "kulm-eugen": "eugen_wurttemberg",
     "kulm-helfreich": "helfreich", "kulm-depreradovich": "depreradovich", "kulm-duka": "duka", "kulm-bianchi": "bianchi",
     "kulm-kleist": "kleist",
+    "leipzig-friant": "friant", "leipzig-roguet": "roguet", "leipzig-lefebvre-desnouettes": "lefebvre_desnouettes", "leipzig-dubreton": "dubreton",
+    "leipzig-poniatowski": "poniatowski", "leipzig-maison": "maison", "leipzig-rochambeau": "rochambeau", "leipzig-gerard": "gerard",
+    "leipzig-charpentier": "charpentier", "leipzig-marchand": "marchand", "leipzig-bordesoulle": "bordessoulle", "leipzig-doumerc": "doumerc",
+    "leipzig-corbineau": "corbineau", "leipzig-pire": "pire", "leipzig-lheritier": "lheritier", "leipzig-morand": "morand",
+    "leipzig-fontanelli": "fontanelli", "leipzig-franquemont": "franquemont", "leipzig-bianchi": "bianchi", "leipzig-eugen": "eugen_wurttemberg",
+    "leipzig-kleist": "kleist", "leipzig-pahlen": "pahlen", "leipzig-platov": "platov", "leipzig-pisarev": "raevsky", "leipzig-udom": "udom",
+    "leipzig-depreradovich": "depreradovich", "leipzig-duka": "duka",
 })
 
 if __name__ == "__main__":
