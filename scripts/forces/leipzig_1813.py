@@ -1335,5 +1335,74 @@ LEIPZIG = battle(
     TO_COME, alliances=(("Austrian", "Russian", "Prussian", "Swedish"),))
 
 
+# ================================================================ Liebertwolkwitz, 14 October 1813
+
+LW_WIKI = wiki("Battle of Liebertwolkwitz", "Battle_of_Liebertwolkwitz")
+LW_FR_NOTE = ("As at Leipzig two days later, after German Wikipedia's order of battle there: there is none for Liebertwolkwitz "
+              "itself. Wikipedia's account of the battle names the corps and divisions engaged.")
+LW_AL_NOTE = ("As at Leipzig two days later, after Stephen Millar's allied order of battle there: there is none for "
+              "Liebertwolkwitz itself. Wikipedia's account of the battle names the corps engaged.")
+
+
+def at_liebert(f, summary):
+    """A Leipzig force two days before, its source note saying so"""
+    notes = [LW_FR_NOTE if n == LP_NOTE else LW_AL_NOTE if n == LP_AL_NOTE else n for n in f["notes"]]
+    return again(f, f["id"].replace("leipzig-", "liebertwolkwitz-"), summary, notes)
+
+
+LW_VICTOR = ("Victor's corps held Wachau under the allied cannonade from the Wachtberg. About two in the afternoon the "
+             "Prussian and Russian cavalry broke through on either side of the French centre and rode as far as Wachau, "
+             "where its fire drove them off.")
+LW_LAURISTON = ("Lauriston's corps held Liebertwolkwitz. Klenau's Austrians took the village about midday; Murat's counter-attack "
+                "at two took it back, and the French held it when the fighting died away in the evening.")
+LW_MURAT = ("Part of the four thousand horse Murat held in reserve, thrown into the charges and counter-charges round Wachau "
+            "and Güldengossa, which some fourteen thousand cavalry fought out through the afternoon; Murat himself was nearly taken.")
+LW_KLENAU = ("Klenau's corps opened the attack on the allied right, taking Grosspösna, and about midday took Liebertwolkwitz. "
+             "Murat's counter-attack at two drove it out again, and in the evening it fell back on Grosspösna.")
+
+LW_PONIATOWSKI = at_liebert(LP_PONIATOWSKI,
+    "The Poles held Markkleeberg and the line of the Pleisse on the French right. Pahlen's and Röder's cavalry charged them "
+    "again and again and could not drive them out; Poniatowski's own attempts to break out of Markkleeberg failed as bloodily.")
+LW_KELLERMANN = at_liebert(LP_KELLERMANN, "The two thousand Polish horse in Murat's reserve, which rode in the day's great cavalry fight.")
+LW_DUBRETON = at_liebert(LP_DUBRETON, LW_VICTOR)
+LW_DUFOUR = at_liebert(LP_DUFOUR, LW_VICTOR)
+LW_VIAL = at_liebert(LP_VIAL, LW_VICTOR)
+LW_ALBERT = at_liebert(LP_ALBERT, LW_LAURISTON)
+LW_MAISON = at_liebert(LP_MAISON, "Lauriston's division east of Liebertwolkwitz, which the Austrians surrounded about eleven at Seifertshain, "
+                                  "Holzhausen and the Kolmberg. " + LW_LAURISTON)
+LW_ROCHAMBEAU = at_liebert(LP_ROCHAMBEAU, LW_LAURISTON)
+LW_BERCKHEIM = at_liebert(LP_BERCKHEIM, LW_MURAT)
+LW_MILHAUD = at_liebert(LP_MILHAUD, LW_MURAT)
+LW_LHERITIER = at_liebert(LP_LHERITIER, LW_MURAT)
+
+LW_EUGEN = at_liebert(LP_EUGEN, "Eugen's corps came up about noon and took post between Wachau and Güldengossa, under the cannonade from "
+                                "the French guns on the Galgenberg.")
+LW_GORCHAKOV = at_liebert(LP_GORCHAKOV, "One of the two Russian infantry corps under Wittgenstein's command that day, as the allies "
+                                        "fed more and more troops in from the south.")
+LW_PAHLEN = at_liebert(LP_PAHLEN, "Wittgenstein's reconnaissance in force was led by Pahlen's horse. With Röder's Prussians on the allied "
+                                  "left it charged the Poles at Markkleeberg again and again without driving them out.")
+LW_MOHR = at_liebert(LP_MOHR, LW_KLENAU)
+LW_HOHENLOHE = at_liebert(LP_HOHENLOHE, LW_KLENAU)
+LW_MAYER = at_liebert(LP_MAYER, LW_KLENAU)
+LW_KLEIST = at_liebert(LP_KLEIST,
+    "Kleist sent Prussian cavalry in south of Güldengossa at ten, and Röder's reserve cavalry advanced on Wachau and "
+    "Markkleeberg. About two the Prussian and Russian horse broke through on either side of the French centre and pursued "
+    "as far as Wachau; Murat's counter-attacks were broken by the Prussian guns on the Wachtberg.")
+
+LIEBERTWOLKWITZ = battle(
+    "liebertwolkwitz", "Liebertwolkwitz", "14 October 1813",
+    "Two days before Leipzig, Schwarzenberg sent Wittgenstein forward to feel out the French line south of the city, held by "
+    "Murat with Poniatowski's, Victor's and Lauriston's corps. Klenau's Austrians took Liebertwolkwitz and lost it again, "
+    "while Pahlen's Russian and Röder's Prussian cavalry met Murat's on the open ground round Wachau and Güldengossa, "
+    "charge and counter-charge through the afternoon, in what is often called the greatest cavalry battle of the wars. By "
+    "evening both sides held what they had held in the morning; the same villages were fought for again on the 16th.",
+    [LP_FR, LP_AL, LW_WIKI],
+    [LW_PONIATOWSKI, LW_KELLERMANN, LW_DUBRETON, LW_DUFOUR, LW_VIAL, LW_ALBERT, LW_MAISON, LW_ROCHAMBEAU,
+     LW_BERCKHEIM, LW_MILHAUD, LW_LHERITIER,
+     LW_EUGEN, LW_GORCHAKOV, LW_PAHLEN, LW_MOHR, LW_HOHENLOHE, LW_MAYER, LW_KLEIST],
+    [], alliances=(("Russian", "Prussian", "Austrian"),))
+
+
 if __name__ == "__main__":
     write(LEIPZIG)
+    write(LIEBERTWOLKWITZ)

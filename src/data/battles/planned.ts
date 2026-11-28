@@ -161,8 +161,6 @@ export const lowenberg = planned("lowenberg", "Löwenberg", "21 August 1813", L,
   "As the armistice ended Napoleon came at Blücher on the Bober with the Guard and three corps; Blücher, under orders to avoid a battle with the Emperor himself, fought and fell back.");
 export const goldberg = planned("goldberg", "Goldberg", "23 August 1813", L,
   "Macdonald's corps attacked Blücher's army around Goldberg, taking the Wolfsberg after a fight in which the Prussian infantry and Russian Jäger held on until ordered back.");
-export const liebertwolkwitz = planned("liebertwolkwitz", "Liebertwolkwitz", "14 October 1813", L,
-  "Two days before Leipzig, Murat's cavalry met Wittgenstein's and Pahlen's on the open plain south of the city in the greatest cavalry battle of the wars, charge and counter-charge through the day with nothing decided.");
 export const torgau = planned("torgau", "Siege of Torgau", "18 October 1813 – 10 January 1814", L,
   "The Elbe fortress, crowded with sick and wounded from Leipzig and swept by typhus, was besieged by Tauentzien's Prussians and surrendered in January.");
 export const hamburg = planned("hamburg", "Siege of Hamburg", "3 December 1813 – 27 May 1814", L,
@@ -193,13 +191,6 @@ goldberg.art = {
   "title": "The Fight at Goldberg, 23 August 1813",
   "artist": "unknown artist",
   "page": "https://commons.wikimedia.org/wiki/File:Das_Gefecht_bei_Goldberg,_den_23.n_August_1813_-_estampe_-_btv1b6953922v.jpg"
-};
-liebertwolkwitz.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Grenadiers_%C3%A0_cheval_fran%C3%A7ais_contre_cuirassiers_prussiens_au_combat_de_Liebertwolkwitz%2C_le_14_octobre_1813.jpg/960px-Grenadiers_%C3%A0_cheval_fran%C3%A7ais_contre_cuirassiers_prussiens_au_combat_de_Liebertwolkwitz%2C_le_14_octobre_1813.jpg",
-  "title": "French Horse Grenadiers against Prussian Cuirassiers at Liebertwolkwitz",
-  "artist": "Carl Röchling",
-  "date": "before 1920",
-  "page": "https://commons.wikimedia.org/wiki/File:Grenadiers_%C3%A0_cheval_fran%C3%A7ais_contre_cuirassiers_prussiens_au_combat_de_Liebertwolkwitz,_le_14_octobre_1813.jpg"
 };
 sehested.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/J%C3%B8rgen_V_Sonne%2C_Slaget_ved_Sehested%2C_KMS42%2C_Statens_Museum_for_Kunst.jpg/960px-J%C3%B8rgen_V_Sonne%2C_Slaget_ved_Sehested%2C_KMS42%2C_Statens_Museum_for_Kunst.jpg",

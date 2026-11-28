@@ -205,6 +205,10 @@ export const battleStrengths: Record<string, SideStrength[]> = {
     { label: "French", men: "3,000–3,080", guns: "6" },
     { label: "Russian, Prussian and British", men: "12,200–12,300", guns: "38" },
   ],
+  liebertwolkwitz: [
+    { label: "French", men: "49,000", guns: "156" },
+    { label: "Russian, Prussian and Austrian", men: "60,000" },
+  ],
   "mockern-leipzig": [
     { label: "French", men: "c. 19,000", extra: "with Dombrowski's 2,350 Poles besides" },
     { label: "Prussian", men: "c. 22,600" },

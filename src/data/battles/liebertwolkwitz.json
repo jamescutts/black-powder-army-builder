@@ -1,0 +1,2600 @@
+{
+  "id": "liebertwolkwitz",
+  "name": "Liebertwolkwitz",
+  "date": "14 October 1813",
+  "campaign": "liberation-1813",
+  "art": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Grenadiers_%C3%A0_cheval_fran%C3%A7ais_contre_cuirassiers_prussiens_au_combat_de_Liebertwolkwitz%2C_le_14_octobre_1813.jpg/960px-Grenadiers_%C3%A0_cheval_fran%C3%A7ais_contre_cuirassiers_prussiens_au_combat_de_Liebertwolkwitz%2C_le_14_octobre_1813.jpg",
+    "title": "French Horse Grenadiers against Prussian Cuirassiers at Liebertwolkwitz",
+    "artist": "Carl Röchling",
+    "date": "before 1920",
+    "page": "https://commons.wikimedia.org/wiki/File:Grenadiers_%C3%A0_cheval_fran%C3%A7ais_contre_cuirassiers_prussiens_au_combat_de_Liebertwolkwitz,_le_14_octobre_1813.jpg"
+  },
+  "sides": {
+    "French": {
+      "commander": "Marshal Murat",
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Murat_%28Gerard%29.jpg/250px-Murat_%28Gerard%29.jpg",
+        "title": "Marshal Joachim Murat",
+        "artist": "François Gérard",
+        "page": "https://commons.wikimedia.org/wiki/File:Murat_%28Gerard%29.jpg",
+        "focus": "50% 20%"
+      }
+    },
+    "Russian": {
+      "commander": "General Wittgenstein",
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Pjotr-christianowitsch-wittgenstein.jpg/250px-Pjotr-christianowitsch-wittgenstein.jpg",
+        "title": "Count Peter Wittgenstein",
+        "artist": "George Dawe",
+        "page": "https://commons.wikimedia.org/wiki/File:Pjotr-christianowitsch-wittgenstein.jpg",
+        "focus": "50% 18%"
+      }
+    },
+    "Prussian": {
+      "commander": "Gen-Lt von Kleist",
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Hermann_Scherenberg-Friedrich_Graf_Kleist_von_Nollendorf.jpg/250px-Hermann_Scherenberg-Friedrich_Graf_Kleist_von_Nollendorf.jpg",
+        "title": "Friedrich Kleist von Nollendorf",
+        "artist": "Hermann Scherenberg",
+        "page": "https://commons.wikimedia.org/wiki/File:Hermann_Scherenberg-Friedrich_Graf_Kleist_von_Nollendorf.jpg",
+        "focus": "50% 20%",
+        "date": "1863"
+      }
+    },
+    "Austrian": {
+      "commander": "General Klenau"
+    }
+  },
+  "alliances": [
+    [
+      "Russian",
+      "Prussian",
+      "Austrian"
+    ]
+  ],
+  "summary": "Two days before Leipzig, Schwarzenberg sent Wittgenstein forward to feel out the French line south of the city, held by Murat with Poniatowski's, Victor's and Lauriston's corps. Klenau's Austrians took Liebertwolkwitz and lost it again, while Pahlen's Russian and Röder's Prussian cavalry met Murat's on the open ground round Wachau and Güldengossa, charge and counter-charge through the afternoon, in what is often called the greatest cavalry battle of the wars. By evening both sides held what they had held in the morning; the same villages were fought for again on the 16th.",
+  "sources": [
+    {
+      "label": "Liste der französischen Truppen in der Völkerschlacht bei Leipzig (German Wikipedia, after Digby Smith and Clément)",
+      "url": "https://de.wikipedia.org/wiki/Liste_der_franz%C3%B6sischen_Truppen_in_der_V%C3%B6lkerschlacht_bei_Leipzig"
+    },
+    {
+      "label": "Allied Order-of-Battle at Leipzig, 16–18 October 1813 (Stephen Millar, the Napoleon Series)",
+      "url": "https://www.napoleon-series.org/military-info/battles/1813/CentralGermany/leipzig/c_leipzigoob.html"
+    },
+    {
+      "label": "Battle of Liebertwolkwitz (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Liebertwolkwitz"
+    }
+  ],
+  "forces": [
+    {
+      "id": "liebertwolkwitz-poniatowski",
+      "nationId": "grand-duchy-of-warsaw",
+      "name": "Poniatowski's Corps",
+      "formation": "VIII (Polish) Corps",
+      "side": "French",
+      "summary": "The Poles held Markkleeberg and the line of the Pleisse on the French right. Pahlen's and Röder's cavalry charged them again and again and could not drive them out; Poniatowski's own attempts to break out of Markkleeberg failed as bloodily.",
+      "notes": [
+        "Built from A Clash of Eagles' Grand Duchy of Warsaw list, the nearest to 1813.",
+        "As at Leipzig two days later, after German Wikipedia's order of battle there: there is none for Liebertwolkwitz itself. Wikipedia's account of the battle names the corps and divisions engaged.",
+        "Kamieniecki's 26th Division was all the corps' infantry: fourteen battalions of about 350 men. Poniatowski is the list's named commander. The Vistula Regiment is shown as Polish infantry.",
+        "The Krakus, Cracow light horse with lances, about 180 men, are the list's Uhlans with its Small upgrade.",
+        "Three infantry brigades, where the list allows two, and three regiments in a brigade, where it takes two, show as historical departures.",
+        "Commanders are at Staff Rating 8, the default for historical forces, except the book's named Marshal Prince Poniatowski, with his own rating."
+      ],
+      "command": [
+        {
+          "unit": "gdw-cmd-poniatowski"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "gdw-infantry-brigade",
+          "name": "Sierawski's Brigade",
+          "commander": {
+            "name": "Gén. de Brigade Sierawski",
+            "variant": "Staff rating 8"
+          },
+          "regiments": [
+            {
+              "name": "Vistula Regiment",
+              "units": [
+                {
+                  "unit": "gdw-polish-infantry",
+                  "name": "I/Vistula Regiment"
+                },
+                {
+                  "unit": "gdw-polish-infantry",
+                  "name": "II/Vistula Regiment"
+                }
+              ]
+            },
+            {
+              "name": "1st Polish Infantry",
+              "units": [
+                {
+                  "unit": "gdw-polish-infantry",
+                  "name": "I/1st Polish"
+                },
+                {
+                  "unit": "gdw-polish-infantry",
+                  "name": "II/1st Polish"
+                }
+              ]
+            },
+            {
+              "name": "16th Polish Infantry",
+              "units": [
+                {
+                  "unit": "gdw-polish-infantry",
+                  "name": "I/16th Polish"
+                },
+                {
+                  "unit": "gdw-polish-infantry",
+                  "name": "II/16th Polish"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "gdw-infantry-brigade",
+          "name": "Malachowski's Brigade",
+          "commander": {
+            "name": "Gén. de Brigade Malachowski",
+            "variant": "Staff rating 8"
+          },
+          "regiments": [
+            {
+              "name": "8th Polish Infantry",
+              "units": [
+                {
+                  "unit": "gdw-polish-infantry",
+                  "name": "I/8th Polish"
+                },
+                {
+                  "unit": "gdw-polish-infantry",
+                  "name": "II/8th Polish"
+                }
+              ]
+            },
+            {
+              "name": "15th Polish Infantry",
+              "units": [
+                {
+                  "unit": "gdw-polish-infantry",
+                  "name": "I/15th Polish"
+                },
+                {
+                  "unit": "gdw-polish-infantry",
+                  "name": "II/15th Polish"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "gdw-infantry-brigade",
+          "name": "Grabowski's Brigade",
+          "commander": {
+            "name": "Gén. de Brigade Grabowski",
+            "variant": "Staff rating 8"
+          },
+          "regiments": [
+            {
+              "name": "12th Polish Infantry",
+              "units": [
+                {
+                  "unit": "gdw-polish-infantry",
+                  "name": "I/12th Polish"
+                },
+                {
+                  "unit": "gdw-polish-infantry",
+                  "name": "II/12th Polish"
+                }
+              ]
+            },
+            {
+              "name": "14th Polish Infantry",
+              "units": [
+                {
+                  "unit": "gdw-polish-infantry",
+                  "name": "I/14th Polish"
+                },
+                {
+                  "unit": "gdw-polish-infantry",
+                  "name": "II/14th Polish"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "gdw-cavalry-brigade",
+          "name": "Umiński's Brigade",
+          "commander": {
+            "name": "Gén. de Brigade Umiński",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "gdw-uhlan",
+              "name": "Krakus (4 squadrons)",
+              "options": [
+                "small-cavalry"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "gdw-divisional-artillery",
+          "name": "Foot Artillery",
+          "units": [
+            {
+              "unit": "gdw-foot-arty",
+              "name": "Polish Foot Artillery (1st to 4th companies)"
+            }
+          ]
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Prince_J%C3%B3zef_Poniatowski.jpg/250px-Prince_J%C3%B3zef_Poniatowski.jpg",
+        "title": "Prince Józef Poniatowski",
+        "artist": "attributed to Jean-Urbain Guérin",
+        "page": "https://commons.wikimedia.org/wiki/File:Prince_J%C3%B3zef_Poniatowski.jpg",
+        "focus": "50% 20%"
+      }
+    },
+    {
+      "id": "liebertwolkwitz-kellermann",
+      "nationId": "grand-duchy-of-warsaw",
+      "name": "Kellermann's Polish Cavalry",
+      "formation": "IV Cavalry Corps",
+      "side": "French",
+      "summary": "The two thousand Polish horse in Murat's reserve, which rode in the day's great cavalry fight.",
+      "notes": [
+        "Built from A Clash of Eagles' Grand Duchy of Warsaw list, the nearest to 1813.",
+        "As at Leipzig two days later, after German Wikipedia's order of battle there: there is none for Liebertwolkwitz itself. Wikipedia's account of the battle names the corps and divisions engaged.",
+        "Sokolnicki's 7th and Sulkowski's 8th Light Cavalry Divisions, a brigade each; four regiments of about 730. Their two horse companies of four guns are one battery here.",
+        "Cavalry with no infantry brigade to allow it, and a horse battery with no infantry battalions, show as historical departures.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "gdw-div-cmd",
+          "name": "Gén. de Division Kellermann",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "gdw-cavalry-brigade",
+          "name": "Tolinski's Brigade",
+          "commander": {
+            "name": "Gén. de Brigade Tolinski",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "gdw-chasseur-a-cheval",
+              "name": "1st Polish Chasseurs à Cheval"
+            },
+            {
+              "unit": "gdw-uhlan",
+              "name": "3rd Uhlans"
+            }
+          ]
+        },
+        {
+          "type": "gdw-cavalry-brigade",
+          "name": "Krukowiecki's Brigade",
+          "commander": {
+            "name": "Gén. de Brigade Krukowiecki",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "gdw-uhlan",
+              "name": "6th Uhlans"
+            },
+            {
+              "unit": "gdw-uhlan",
+              "name": "8th Uhlans"
+            }
+          ]
+        },
+        {
+          "type": "gdw-reserve-artillery",
+          "name": "Horse Artillery",
+          "units": [
+            {
+              "unit": "gdw-horse-arty",
+              "name": "Polish Horse Artillery (two companies of four guns)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "liebertwolkwitz-dubreton",
+      "nationId": "france",
+      "name": "Dubreton's Division",
+      "formation": "4th Division, II Corps (Victor)",
+      "side": "French",
+      "summary": "Victor's corps held Wachau under the allied cannonade from the Wachtberg. About two in the afternoon the Prussian and Russian cavalry broke through on either side of the French centre and rode as far as Wachau, where its fire drove them off.",
+      "notes": [
+        "Built from A Clash of Eagles' French 1812 list, the nearest to 1813: there is no list for the army Napoleon raised after Russia, largely of conscripts and of battalions drawn from depots all over the Empire.",
+        "As at Leipzig two days later, after German Wikipedia's order of battle there: there is none for Liebertwolkwitz itself. Wikipedia's account of the battle names the corps and divisions engaged.",
+        "Regiments of 1,140 to 1,440 men. German Wikipedia's entry for the division's artillery repeats the Old Guard's; its battery is from Nafziger's Dresden return. Victor's reserve, a 12-pdr and a horse battery, is with this division.",
+        "The reserve's horse battery, with no cavalry to allow it, shows as a historical departure.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "fr-div-cmd",
+          "name": "Gén. de Division Dubreton",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "fr-infantry-brigade",
+          "name": "Ferrière's Brigade",
+          "commander": {
+            "name": "Gén. de Brigade Ferrière",
+            "variant": "Staff rating 8"
+          },
+          "regiments": [
+            {
+              "name": "24th Léger",
+              "units": [
+                {
+                  "unit": "fr-light-infantry",
+                  "name": "1/24th Léger"
+                },
+                {
+                  "unit": "fr-light-infantry",
+                  "name": "2/24th Léger"
+                },
+                {
+                  "unit": "fr-light-infantry",
+                  "name": "4/24th Léger"
+                }
+              ]
+            },
+            {
+              "name": "19th Line",
+              "units": [
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "1/19th Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "2/19th Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "4/19th Line"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "fr-infantry-brigade",
+          "name": "Brun's Brigade",
+          "commander": {
+            "name": "Gén. de Brigade Brun",
+            "variant": "Staff rating 8"
+          },
+          "regiments": [
+            {
+              "name": "37th Line",
+              "units": [
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "1/37th Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "2/37th Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "4/37th Line"
+                }
+              ]
+            },
+            {
+              "name": "56th Line",
+              "units": [
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "1/56th Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "2/56th Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "4/56th Line"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "fr-divisional-artillery",
+          "name": "Divisional Artillery",
+          "units": [
+            {
+              "unit": "fr-foot-arty",
+              "name": "7/2nd Foot Artillery"
+            }
+          ]
+        },
+        {
+          "type": "fr-artillery-brigade",
+          "name": "II Corps Reserve Artillery (Mongenet)",
+          "units": [
+            {
+              "unit": "fr-heavy-foot-arty",
+              "name": "10/6th Foot Artillery (12-pdrs)"
+            },
+            {
+              "unit": "fr-horse-arty",
+              "name": "10/2nd Horse Artillery"
+            }
+          ]
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/J._L._Dubreton_Lieut._G%C3%A9n%C3%A9ral%2C_Pair_de_France_%28BM_1929%2C0608.24%29.jpg/250px-J._L._Dubreton_Lieut._G%C3%A9n%C3%A9ral%2C_Pair_de_France_%28BM_1929%2C0608.24%29.jpg",
+        "title": "Jean-Louis Dubreton",
+        "artist": "unknown artist",
+        "page": "https://commons.wikimedia.org/wiki/File:J._L._Dubreton_Lieut._G%C3%A9n%C3%A9ral%2C_Pair_de_France_%28BM_1929%2C0608.24%29.jpg",
+        "focus": "50% 25%"
+      }
+    },
+    {
+      "id": "liebertwolkwitz-dufour",
+      "nationId": "france",
+      "name": "Dufour's Division",
+      "formation": "5th Division, II Corps (Victor)",
+      "side": "French",
+      "summary": "Victor's corps held Wachau under the allied cannonade from the Wachtberg. About two in the afternoon the Prussian and Russian cavalry broke through on either side of the French centre and rode as far as Wachau, where its fire drove them off.",
+      "notes": [
+        "Built from A Clash of Eagles' French 1812 list, the nearest to 1813: there is no list for the army Napoleon raised after Russia, largely of conscripts and of battalions drawn from depots all over the Empire.",
+        "As at Leipzig two days later, after German Wikipedia's order of battle there: there is none for Liebertwolkwitz itself. Wikipedia's account of the battle names the corps and divisions engaged.",
+        "Revest's brigade was all that came back of Prince Reuss's from Kulm: a battalion each of the 46th and 72nd.",
+        "The division's two foot batteries, where the list allows one, show as a historical departure.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "fr-div-cmd",
+          "name": "Gén. de Division Dufour",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "fr-infantry-brigade",
+          "name": "d'Estko's Brigade",
+          "commander": {
+            "name": "Gén. de Brigade d'Estko",
+            "variant": "Staff rating 8"
+          },
+          "regiments": [
+            {
+              "name": "26th Léger",
+              "units": [
+                {
+                  "unit": "fr-light-infantry",
+                  "name": "1/26th Léger"
+                },
+                {
+                  "unit": "fr-light-infantry",
+                  "name": "2/26th Léger"
+                },
+                {
+                  "unit": "fr-light-infantry",
+                  "name": "4/26th Léger"
+                }
+              ]
+            },
+            {
+              "name": "93rd Line",
+              "units": [
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "1/93rd Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "2/93rd Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "4/93rd Line"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "fr-infantry-brigade",
+          "name": "Revest's Brigade",
+          "commander": {
+            "name": "Gén. de Brigade Revest",
+            "variant": "Staff rating 8"
+          },
+          "regiments": [
+            {
+              "name": "46th Line",
+              "units": [
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "1/46th Line"
+                }
+              ]
+            },
+            {
+              "name": "72nd Line",
+              "units": [
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "1/72nd Line"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "fr-divisional-artillery",
+          "name": "Divisional Artillery",
+          "units": [
+            {
+              "unit": "fr-foot-arty",
+              "name": "13/5th Foot Artillery"
+            },
+            {
+              "unit": "fr-foot-arty",
+              "name": "12/8th Foot Artillery"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "liebertwolkwitz-vial",
+      "nationId": "france",
+      "name": "Vial's Division",
+      "formation": "6th Division, II Corps (Victor)",
+      "side": "French",
+      "summary": "Victor's corps held Wachau under the allied cannonade from the Wachtberg. About two in the afternoon the Prussian and Russian cavalry broke through on either side of the French centre and rode as far as Wachau, where its fire drove them off.",
+      "notes": [
+        "Built from A Clash of Eagles' French 1812 list, the nearest to 1813: there is no list for the army Napoleon raised after Russia, largely of conscripts and of battalions drawn from depots all over the Empire.",
+        "As at Leipzig two days later, after German Wikipedia's order of battle there: there is none for Liebertwolkwitz itself. Wikipedia's account of the battle names the corps and divisions engaged.",
+        "Regiments of 1,380 to 1,600 men. Vial was killed on the 18th.",
+        "The division's two foot batteries, where the list allows one, show as a historical departure.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "fr-div-cmd",
+          "name": "Gén. de Division Vial",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "fr-infantry-brigade",
+          "name": "Valory's Brigade",
+          "commander": {
+            "name": "Gén. de Brigade Valory",
+            "variant": "Staff rating 8"
+          },
+          "regiments": [
+            {
+              "name": "11th Léger",
+              "units": [
+                {
+                  "unit": "fr-light-infantry",
+                  "name": "1/11th Léger"
+                },
+                {
+                  "unit": "fr-light-infantry",
+                  "name": "2/11th Léger"
+                },
+                {
+                  "unit": "fr-light-infantry",
+                  "name": "4/11th Léger"
+                }
+              ]
+            },
+            {
+              "name": "4th Line",
+              "units": [
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "1/4th Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "2/4th Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "4/4th Line"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "fr-infantry-brigade",
+          "name": "Bronikowski's Brigade",
+          "commander": {
+            "name": "Gén. de Brigade Bronikowski",
+            "variant": "Staff rating 8"
+          },
+          "regiments": [
+            {
+              "name": "2nd Line",
+              "units": [
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "1/2nd Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "2/2nd Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "4/2nd Line"
+                }
+              ]
+            },
+            {
+              "name": "18th Line",
+              "units": [
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "1/18th Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "2/18th Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "4/18th Line"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "fr-divisional-artillery",
+          "name": "Divisional Artillery",
+          "units": [
+            {
+              "unit": "fr-foot-arty",
+              "name": "25/3rd Foot Artillery"
+            },
+            {
+              "unit": "fr-foot-arty",
+              "name": "26/3rd Foot Artillery"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "liebertwolkwitz-albert",
+      "nationId": "france",
+      "name": "Albert's Division",
+      "formation": "10th Division, V Corps (Lauriston)",
+      "side": "French",
+      "summary": "Lauriston's corps held Liebertwolkwitz. Klenau's Austrians took the village about midday; Murat's counter-attack at two took it back, and the French held it when the fighting died away in the evening.",
+      "notes": [
+        "Built from A Clash of Eagles' French 1812 list, the nearest to 1813: there is no list for the army Napoleon raised after Russia, largely of conscripts and of battalions drawn from depots all over the Empire.",
+        "As at Leipzig two days later, after German Wikipedia's order of battle there: there is none for Liebertwolkwitz itself. Wikipedia's account of the battle names the corps and divisions engaged.",
+        "Its battalions were mostly young conscripts of the classes of 1813 and 1814. They are rated as ordinary Line, as they fought: the list's Wavering or Morale 5 would suit those who broke more readily.",
+        "Regiments of 530 to 1,440 men. Dermoncourt's corps cavalry, 540 men, is with this division; the 2nd Chasseurs takes the list's Small upgrade.",
+        "The division's two foot batteries, where the list allows one, show as a historical departure.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "fr-div-cmd",
+          "name": "Gén. de Division Albert",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "fr-infantry-brigade",
+          "name": "Bachelet-Damville's Brigade",
+          "commander": {
+            "name": "Gén. de Brigade Bachelet-Damville",
+            "variant": "Staff rating 8"
+          },
+          "regiments": [
+            {
+              "name": "4th Provisional Léger",
+              "units": [
+                {
+                  "unit": "fr-light-infantry",
+                  "name": "1/4th Provisional Léger"
+                },
+                {
+                  "unit": "fr-light-infantry",
+                  "name": "2/4th Provisional Léger"
+                }
+              ]
+            },
+            {
+              "name": "139th Line",
+              "units": [
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "1/139th Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "2/139th Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "3/139th Line"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "fr-infantry-brigade",
+          "name": "Bertrand's Brigade",
+          "commander": {
+            "name": "Gén. de Brigade Bertrand",
+            "variant": "Staff rating 8"
+          },
+          "regiments": [
+            {
+              "name": "140th Line",
+              "units": [
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "1/140th Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "2/140th Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "3/140th Line"
+                }
+              ]
+            },
+            {
+              "name": "141st Line",
+              "units": [
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "1/141st Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "2/141st Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "3/141st Line"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "fr-divisional-artillery",
+          "name": "Divisional Artillery",
+          "units": [
+            {
+              "unit": "fr-foot-arty",
+              "name": "3/7th Foot Artillery"
+            },
+            {
+              "unit": "fr-foot-arty",
+              "name": "4/7th Foot Artillery"
+            }
+          ]
+        },
+        {
+          "type": "fr-light-cavalry-brigade",
+          "name": "Dermoncourt's Brigade",
+          "commander": {
+            "name": "Gén. de Brigade Dermoncourt",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "fr-chasseur-a-cheval",
+              "name": "2nd Chasseurs à Cheval",
+              "options": [
+                "small-cavalry"
+              ]
+            },
+            {
+              "unit": "fr-chasseur-a-cheval",
+              "name": "6th Chasseurs à Cheval"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "liebertwolkwitz-maison",
+      "nationId": "france",
+      "name": "Maison's Division",
+      "formation": "16th Division, V Corps (Lauriston)",
+      "side": "French",
+      "summary": "Lauriston's division east of Liebertwolkwitz, which the Austrians surrounded about eleven at Seifertshain, Holzhausen and the Kolmberg. Lauriston's corps held Liebertwolkwitz. Klenau's Austrians took the village about midday; Murat's counter-attack at two took it back, and the French held it when the fighting died away in the evening.",
+      "notes": [
+        "Built from A Clash of Eagles' French 1812 list, the nearest to 1813: there is no list for the army Napoleon raised after Russia, largely of conscripts and of battalions drawn from depots all over the Empire.",
+        "As at Leipzig two days later, after German Wikipedia's order of battle there: there is none for Liebertwolkwitz itself. Wikipedia's account of the battle names the corps and divisions engaged.",
+        "Its battalions were mostly young conscripts of the classes of 1813 and 1814. They are rated as ordinary Line, as they fought: the list's Wavering or Morale 5 would suit those who broke more readily.",
+        "Two regiments of about 1,100 and 1,300 men.",
+        "The division's two foot batteries, where the list allows one, show as a historical departure.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "fr-div-cmd",
+          "name": "Gén. de Division Maison",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "fr-infantry-brigade",
+          "name": "Mandeville's Brigade",
+          "commander": {
+            "name": "Gén. de Brigade Mandeville",
+            "variant": "Staff rating 8"
+          },
+          "regiments": [
+            {
+              "name": "152nd Line",
+              "units": [
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "1/152nd Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "2/152nd Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "3/152nd Line"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "fr-infantry-brigade",
+          "name": "Simmer's Brigade",
+          "commander": {
+            "name": "Gén. de Brigade Simmer",
+            "variant": "Staff rating 8"
+          },
+          "regiments": [
+            {
+              "name": "154th Line",
+              "units": [
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "1/154th Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "2/154th Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "3/154th Line"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "fr-divisional-artillery",
+          "name": "Divisional Artillery",
+          "units": [
+            {
+              "unit": "fr-foot-arty",
+              "name": "1/1st Foot Artillery"
+            },
+            {
+              "unit": "fr-foot-arty",
+              "name": "3/1st Foot Artillery"
+            }
+          ]
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Maison%2C_Nicolas-Joseph.jpg",
+        "title": "Nicolas Joseph Maison",
+        "artist": "Alois Senefelder",
+        "page": "https://commons.wikimedia.org/wiki/File:Maison%2C_Nicolas-Joseph.jpg",
+        "focus": "50% 20%"
+      }
+    },
+    {
+      "id": "liebertwolkwitz-rochambeau",
+      "nationId": "france",
+      "name": "Rochambeau's Division",
+      "formation": "19th Division, V Corps (Lauriston)",
+      "side": "French",
+      "summary": "Lauriston's corps held Liebertwolkwitz. Klenau's Austrians took the village about midday; Murat's counter-attack at two took it back, and the French held it when the fighting died away in the evening.",
+      "notes": [
+        "Built from A Clash of Eagles' French 1812 list, the nearest to 1813: there is no list for the army Napoleon raised after Russia, largely of conscripts and of battalions drawn from depots all over the Empire.",
+        "As at Leipzig two days later, after German Wikipedia's order of battle there: there is none for Liebertwolkwitz itself. Wikipedia's account of the battle names the corps and divisions engaged.",
+        "Its battalions were mostly young conscripts of the classes of 1813 and 1814. They are rated as ordinary Line, as they fought: the list's Wavering or Morale 5 would suit those who broke more readily.",
+        "The division's two foot batteries, where the list allows one, show as a historical departure.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "fr-div-cmd",
+          "name": "Gén. de Division Rochambeau",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "fr-infantry-brigade",
+          "name": "Lafitte's Brigade",
+          "commander": {
+            "name": "Gén. de Brigade Lafitte",
+            "variant": "Staff rating 8"
+          },
+          "regiments": [
+            {
+              "name": "135th Line",
+              "units": [
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "1/135th Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "2/135th Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "3/135th Line"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "fr-infantry-brigade",
+          "name": "Harlet's Brigade",
+          "commander": {
+            "name": "Gén. de Brigade Harlet",
+            "variant": "Staff rating 8"
+          },
+          "regiments": [
+            {
+              "name": "150th Line",
+              "units": [
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "1/150th Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "2/150th Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "3/150th Line"
+                }
+              ]
+            },
+            {
+              "name": "155th Line",
+              "units": [
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "1/155th Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "2/155th Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "3/155th Line"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "fr-divisional-artillery",
+          "name": "Divisional Artillery",
+          "units": [
+            {
+              "unit": "fr-foot-arty",
+              "name": "12/5th Foot Artillery"
+            },
+            {
+              "unit": "fr-foot-arty",
+              "name": "17/5th Foot Artillery"
+            }
+          ]
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Donatien_de_Rochambeau.jpg/250px-Donatien_de_Rochambeau.jpg",
+        "title": "Donatien de Rochambeau",
+        "artist": "unknown artist",
+        "page": "https://commons.wikimedia.org/wiki/File:Donatien_de_Rochambeau.jpg",
+        "focus": "50% 20%"
+      }
+    },
+    {
+      "id": "liebertwolkwitz-berckheim",
+      "nationId": "france",
+      "name": "Berckheim's Light Cavalry",
+      "formation": "1st Light Cavalry Division, I Cavalry Corps (Latour-Maubourg)",
+      "side": "French",
+      "summary": "Part of the four thousand horse Murat held in reserve, thrown into the charges and counter-charges round Wachau and Güldengossa, which some fourteen thousand cavalry fought out through the afternoon; Murat himself was nearly taken.",
+      "notes": [
+        "Built from A Clash of Eagles' French 1812 list, the nearest to 1813: there is no list for the army Napoleon raised after Russia, largely of conscripts and of battalions drawn from depots all over the Empire.",
+        "As at Leipzig two days later, after German Wikipedia's order of battle there: there is none for Liebertwolkwitz itself. Wikipedia's account of the battle names the corps and divisions engaged.",
+        "Each regiment about three hundred men. The chevau-légers lanciers are the list's Lancers.",
+        "A cavalry force on its own has no infantry brigade, which the list needs to allow its cavalry, so this shows as a historical departure. Play it alongside infantry, or agree it with your opponent.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "fr-div-cmd",
+          "name": "Gén. de Division Berckheim",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "fr-light-cavalry-brigade",
+          "name": "Montmarie's Brigade",
+          "commander": {
+            "name": "Gén. de Brigade Montmarie",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "fr-chasseur-a-cheval",
+              "name": "16th Chasseurs à Cheval"
+            },
+            {
+              "unit": "fr-lancer",
+              "name": "1st Chevau-légers Lanciers"
+            }
+          ]
+        },
+        {
+          "type": "fr-light-cavalry-brigade",
+          "name": "Piquet's Brigade",
+          "commander": {
+            "name": "Gén. de Brigade Piquet",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "fr-lancer",
+              "name": "5th Chevau-légers Lanciers"
+            },
+            {
+              "unit": "fr-lancer",
+              "name": "8th Chevau-légers Lanciers"
+            },
+            {
+              "unit": "fr-chasseur-a-cheval",
+              "name": "1st Italian Chasseurs à Cheval"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "liebertwolkwitz-milhaud",
+      "nationId": "france",
+      "name": "Milhaud's Dragoons",
+      "formation": "6th Heavy Cavalry Division, V Cavalry Corps",
+      "side": "French",
+      "summary": "Part of the four thousand horse Murat held in reserve, thrown into the charges and counter-charges round Wachau and Güldengossa, which some fourteen thousand cavalry fought out through the afternoon; Murat himself was nearly taken.",
+      "notes": [
+        "Built from A Clash of Eagles' French 1812 list, the nearest to 1813: there is no list for the army Napoleon raised after Russia, largely of conscripts and of battalions drawn from depots all over the Empire.",
+        "As at Leipzig two days later, after German Wikipedia's order of battle there: there is none for Liebertwolkwitz itself. Wikipedia's account of the battle names the corps and divisions engaged.",
+        "Regiments of 220 to 480 men.",
+        "A cavalry force on its own has no infantry brigade, which the list needs to allow its cavalry, so this shows as a historical departure. Play it alongside infantry, or agree it with your opponent.",
+        "Two heavy brigades, where the list allows one for each two infantry brigades, show as a historical departure.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "fr-div-cmd",
+          "name": "Gén. de Division Milhaud",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "fr-heavy-cavalry-brigade",
+          "name": "Lamotte's Brigade",
+          "commander": {
+            "name": "Gén. de Brigade Lamotte",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "fr-dragoon",
+              "name": "18th Dragoons",
+              "options": [
+                "small-cavalry"
+              ]
+            },
+            {
+              "unit": "fr-dragoon",
+              "name": "19th Dragoons"
+            },
+            {
+              "unit": "fr-dragoon",
+              "name": "20th Dragoons"
+            }
+          ]
+        },
+        {
+          "type": "fr-heavy-cavalry-brigade",
+          "name": "Montélégier's Brigade",
+          "commander": {
+            "name": "Gén. de Brigade Montélégier",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "fr-dragoon",
+              "name": "22nd Dragoons"
+            },
+            {
+              "unit": "fr-dragoon",
+              "name": "25th Dragoons"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "liebertwolkwitz-lheritier",
+      "nationId": "france",
+      "name": "L'Héritier's Dragoons",
+      "formation": "5th Heavy Cavalry Division, V Cavalry Corps",
+      "side": "French",
+      "summary": "Part of the four thousand horse Murat held in reserve, thrown into the charges and counter-charges round Wachau and Güldengossa, which some fourteen thousand cavalry fought out through the afternoon; Murat himself was nearly taken.",
+      "notes": [
+        "Built from A Clash of Eagles' French 1812 list, the nearest to 1813: there is no list for the army Napoleon raised after Russia, largely of conscripts and of battalions drawn from depots all over the Empire.",
+        "As at Leipzig two days later, after German Wikipedia's order of battle there: there is none for Liebertwolkwitz itself. Wikipedia's account of the battle names the corps and divisions engaged.",
+        "Regiments of 240 to 380 men.",
+        "A cavalry force on its own has no infantry brigade, which the list needs to allow its cavalry, so this shows as a historical departure. Play it alongside infantry, or agree it with your opponent.",
+        "Two heavy brigades, where the list allows one for each two infantry brigades, show as a historical departure.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "fr-div-cmd",
+          "name": "Gén. de Division L'Héritier",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "fr-heavy-cavalry-brigade",
+          "name": "Queunot's Brigade",
+          "commander": {
+            "name": "Gén. de Brigade Queunot",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "fr-dragoon",
+              "name": "2nd Dragoons"
+            },
+            {
+              "unit": "fr-dragoon",
+              "name": "6th Dragoons"
+            },
+            {
+              "unit": "fr-dragoon",
+              "name": "11th Dragoons"
+            }
+          ]
+        },
+        {
+          "type": "fr-heavy-cavalry-brigade",
+          "name": "Collaert's Brigade",
+          "commander": {
+            "name": "Gén. de Brigade Collaert",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "fr-dragoon",
+              "name": "13th Dragoons",
+              "options": [
+                "small-cavalry"
+              ]
+            },
+            {
+              "unit": "fr-dragoon",
+              "name": "15th Dragoons"
+            }
+          ]
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/G%C3%A9n%C3%A9ral_Samuel_Fran%C3%A7ois_Lh%C3%A9ritier_de_Ch%C3%A9zelles.jpg/250px-G%C3%A9n%C3%A9ral_Samuel_Fran%C3%A7ois_Lh%C3%A9ritier_de_Ch%C3%A9zelles.jpg",
+        "title": "Samuel-François Lhéritier",
+        "artist": "unknown artist",
+        "page": "https://commons.wikimedia.org/wiki/File:G%C3%A9n%C3%A9ral_Samuel_Fran%C3%A7ois_Lh%C3%A9ritier_de_Ch%C3%A9zelles.jpg",
+        "focus": "50% 20%"
+      }
+    },
+    {
+      "id": "liebertwolkwitz-eugen",
+      "nationId": "russia",
+      "name": "Eugen of Württemberg's Corps",
+      "formation": "II Corps, Wittgenstein's column",
+      "side": "Russian",
+      "summary": "Eugen's corps came up about noon and took post between Wachau and Güldengossa, under the cannonade from the French guns on the Galgenberg.",
+      "notes": [
+        "Built from A Clash of Eagles' Russian list, which covers 1812-15.",
+        "As at Leipzig two days later, after Stephen Millar's allied order of battle there: there is none for Liebertwolkwitz itself. Wikipedia's account of the battle names the corps engaged.",
+        "Prince Eugen of Württemberg is one of the list's named commanders. Shakhovskoi's 3rd Division (the first three brigades) and Pyshnitsky's 4th (the last three); Millar gives the 4th and 34th Jäger to the 4th Division's two brigades, and they're a Jäger brigade here.",
+        "Four infantry brigades and two Jäger, where the list allows three and one, show as historical departures.",
+        "The corps' two horse batteries are left out.",
+        "Commanders are at Staff Rating 8, the default for historical forces, except the book's named Major General Eugene von Württemberg, with his own rating; but 3 of the 6 brigade commanders at 7, as the list rates at most half of them higher."
+      ],
+      "command": [
+        {
+          "unit": "ru-cmd-eugene-wurttemberg"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ru-jager-brigade",
+          "name": "Shakhovskoi's Jäger",
+          "units": [
+            {
+              "unit": "ru-position-arty",
+              "name": "Position Battery"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "20th Jäger",
+              "units": [
+                {
+                  "unit": "ru-jager",
+                  "name": "I/20th Jäger"
+                },
+                {
+                  "unit": "ru-jager",
+                  "name": "II/20th Jäger"
+                }
+              ]
+            },
+            {
+              "name": "21st Jäger",
+              "units": [
+                {
+                  "unit": "ru-jager",
+                  "name": "I/21st Jäger"
+                },
+                {
+                  "unit": "ru-jager",
+                  "name": "II/21st Jäger"
+                }
+              ]
+            }
+          ],
+          "commander": {
+            "variant": "Staff rating 8"
+          }
+        },
+        {
+          "type": "ru-infantry-brigade",
+          "name": "Shakhovskoi's First Brigade",
+          "units": [
+            {
+              "unit": "ru-light-arty",
+              "name": "Light Battery"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "Murom Infantry",
+              "units": [
+                {
+                  "unit": "ru-inf-combined-grenadier",
+                  "name": "I/Murom Infantry"
+                },
+                {
+                  "unit": "ru-inf-combined-grenadier",
+                  "name": "II/Murom Infantry"
+                }
+              ]
+            },
+            {
+              "name": "Reval Infantry",
+              "units": [
+                {
+                  "unit": "ru-inf-combined-grenadier",
+                  "name": "I/Reval Infantry"
+                },
+                {
+                  "unit": "ru-inf-combined-grenadier",
+                  "name": "II/Reval Infantry"
+                }
+              ]
+            }
+          ],
+          "commander": {
+            "variant": "Staff rating 8"
+          }
+        },
+        {
+          "type": "ru-infantry-brigade",
+          "name": "Shakhovskoi's Second Brigade",
+          "regiments": [
+            {
+              "name": "Chernigov Infantry",
+              "units": [
+                {
+                  "unit": "ru-inf-combined-grenadier",
+                  "name": "I/Chernigov Infantry"
+                },
+                {
+                  "unit": "ru-inf-combined-grenadier",
+                  "name": "II/Chernigov Infantry"
+                }
+              ]
+            },
+            {
+              "name": "Selenginsk Infantry",
+              "units": [
+                {
+                  "unit": "ru-inf-combined-grenadier",
+                  "name": "I/Selenginsk Infantry"
+                },
+                {
+                  "unit": "ru-inf-combined-grenadier",
+                  "name": "II/Selenginsk Infantry"
+                }
+              ]
+            }
+          ],
+          "commander": {
+            "variant": "Staff rating 8"
+          }
+        },
+        {
+          "type": "ru-infantry-brigade",
+          "name": "Reibnitz's Brigade",
+          "commander": {
+            "name": "Col Reibnitz",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "ru-position-arty",
+              "name": "Position Battery"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "Kremenchug Infantry",
+              "units": [
+                {
+                  "unit": "ru-inf-combined-grenadier",
+                  "name": "I/Kremenchug Infantry"
+                },
+                {
+                  "unit": "ru-inf-combined-grenadier",
+                  "name": "II/Kremenchug Infantry"
+                }
+              ]
+            },
+            {
+              "name": "Minsk Infantry",
+              "units": [
+                {
+                  "unit": "ru-inf-combined-grenadier",
+                  "name": "I/Minsk Infantry"
+                },
+                {
+                  "unit": "ru-inf-combined-grenadier",
+                  "name": "II/Minsk Infantry"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ru-infantry-brigade",
+          "name": "Fedorov's Brigade",
+          "commander": {
+            "name": "Col Fedorov",
+            "variant": "Staff rating 7"
+          },
+          "regiments": [
+            {
+              "name": "Tobolsk Infantry",
+              "units": [
+                {
+                  "unit": "ru-inf-combined-grenadier",
+                  "name": "I/Tobolsk Infantry"
+                },
+                {
+                  "unit": "ru-inf-combined-grenadier",
+                  "name": "II/Tobolsk Infantry"
+                }
+              ]
+            },
+            {
+              "name": "Volhynia Infantry",
+              "units": [
+                {
+                  "unit": "ru-inf-combined-grenadier",
+                  "name": "I/Volhynia Infantry"
+                },
+                {
+                  "unit": "ru-inf-combined-grenadier",
+                  "name": "II/Volhynia Infantry"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ru-jager-brigade",
+          "name": "Pyshnitsky's Jäger",
+          "regiments": [
+            {
+              "name": "4th Jäger",
+              "units": [
+                {
+                  "unit": "ru-jager",
+                  "name": "I/4th Jäger"
+                },
+                {
+                  "unit": "ru-jager",
+                  "name": "II/4th Jäger"
+                }
+              ]
+            },
+            {
+              "name": "34th Jäger",
+              "units": [
+                {
+                  "unit": "ru-jager",
+                  "name": "I/34th Jäger"
+                },
+                {
+                  "unit": "ru-jager",
+                  "name": "II/34th Jäger"
+                }
+              ]
+            }
+          ],
+          "commander": {
+            "variant": "Staff rating 7"
+          }
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Eugen_von_W%C3%BCrttemberg_%281788%E2%80%931857%29_by_Louis_de_Saint-Aubin_-_Hermitage.jpg/250px-Eugen_von_W%C3%BCrttemberg_%281788%E2%80%931857%29_by_Louis_de_Saint-Aubin_-_Hermitage.jpg",
+        "title": "Duke Eugen of Württemberg",
+        "artist": "Louis de Saint-Aubin",
+        "page": "https://commons.wikimedia.org/wiki/File:Eugen_von_W%C3%BCrttemberg_%281788%E2%80%931857%29_by_Louis_de_Saint-Aubin_-_Hermitage.jpg",
+        "focus": "50% 20%"
+      }
+    },
+    {
+      "id": "liebertwolkwitz-gorchakov",
+      "nationId": "russia",
+      "name": "Gorchakov's Corps",
+      "formation": "I Corps, Wittgenstein's column",
+      "side": "Russian",
+      "summary": "One of the two Russian infantry corps under Wittgenstein's command that day, as the allies fed more and more troops in from the south.",
+      "notes": [
+        "Built from A Clash of Eagles' Russian list, which covers 1812-15.",
+        "As at Leipzig two days later, after Stephen Millar's allied order of battle there: there is none for Liebertwolkwitz itself. Wikipedia's account of the battle names the corps engaged.",
+        "Mezentsov's 5th Division (the first three brigades) and Helfreich's 14th (the last two), with the corps' three batteries.",
+        "Grand Duchess Catherine's Battalion, raised from the militia, is attached to the Mogilev regiment as the list's Volunteer Jäger.",
+        "Two Jäger brigades, where the list allows one, show as a historical departure.",
+        "Commanders are at Staff Rating 8, the default for historical forces; but 3 of the 5 brigade commanders at 7, as the list rates at most half of them higher."
+      ],
+      "command": [
+        {
+          "unit": "ru-div-cmd",
+          "name": "Gen-Lt Prince Gorchakov",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ru-jager-brigade",
+          "name": "Mezentsov's Jäger",
+          "regiments": [
+            {
+              "name": "23rd Jäger",
+              "units": [
+                {
+                  "unit": "ru-jager",
+                  "name": "I/23rd Jäger"
+                },
+                {
+                  "unit": "ru-jager",
+                  "name": "II/23rd Jäger"
+                }
+              ]
+            },
+            {
+              "name": "24th Jäger",
+              "units": [
+                {
+                  "unit": "ru-jager",
+                  "name": "I/24th Jäger"
+                },
+                {
+                  "unit": "ru-jager",
+                  "name": "II/24th Jäger"
+                }
+              ]
+            }
+          ],
+          "commander": {
+            "variant": "Staff rating 8"
+          }
+        },
+        {
+          "type": "ru-infantry-brigade",
+          "name": "Vlastov's Brigade",
+          "commander": {
+            "name": "Maj-Gen Vlastov",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ru-position-arty",
+              "name": "Position Battery"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "Sevsk Infantry",
+              "units": [
+                {
+                  "unit": "ru-inf-combined-grenadier",
+                  "name": "I/Sevsk Infantry"
+                },
+                {
+                  "unit": "ru-inf-combined-grenadier",
+                  "name": "II/Sevsk Infantry"
+                }
+              ]
+            },
+            {
+              "name": "Kaluga Infantry",
+              "units": [
+                {
+                  "unit": "ru-inf-combined-grenadier",
+                  "name": "I/Kaluga Infantry"
+                },
+                {
+                  "unit": "ru-inf-combined-grenadier",
+                  "name": "II/Kaluga Infantry"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ru-infantry-brigade",
+          "name": "Lukov's Brigade",
+          "commander": {
+            "name": "Maj-Gen Lukov",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "ru-light-arty",
+              "name": "Light Battery"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "Perm Infantry",
+              "units": [
+                {
+                  "unit": "ru-inf-combined-grenadier",
+                  "name": "I/Perm Infantry"
+                },
+                {
+                  "unit": "ru-inf-combined-grenadier",
+                  "name": "II/Perm Infantry"
+                }
+              ]
+            },
+            {
+              "name": "Mogilev Infantry with Grand Duchess Catherine's Battalion",
+              "units": [
+                {
+                  "unit": "ru-inf-combined-grenadier",
+                  "name": "I/Mogilev Infantry"
+                },
+                {
+                  "unit": "ru-inf-combined-grenadier",
+                  "name": "II/Mogilev Infantry"
+                },
+                {
+                  "unit": "ru-volunteer-jager",
+                  "name": "Grand Duchess Catherine's Battalion"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ru-jager-brigade",
+          "name": "Winstof's Brigade",
+          "commander": {
+            "name": "Maj-Gen Winstof",
+            "variant": "Staff rating 7"
+          },
+          "regiments": [
+            {
+              "name": "25th Jäger",
+              "units": [
+                {
+                  "unit": "ru-jager",
+                  "name": "I/25th Jäger"
+                },
+                {
+                  "unit": "ru-jager",
+                  "name": "II/25th Jäger"
+                }
+              ]
+            },
+            {
+              "name": "26th Jäger",
+              "units": [
+                {
+                  "unit": "ru-jager",
+                  "name": "I/26th Jäger"
+                },
+                {
+                  "unit": "ru-jager",
+                  "name": "II/26th Jäger"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ru-infantry-brigade",
+          "name": "Helfreich's Infantry",
+          "units": [
+            {
+              "unit": "ru-light-arty",
+              "name": "Light Battery"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "Tenginsk Infantry",
+              "units": [
+                {
+                  "unit": "ru-inf-combined-grenadier",
+                  "name": "I/Tenginsk Infantry"
+                },
+                {
+                  "unit": "ru-inf-combined-grenadier",
+                  "name": "II/Tenginsk Infantry"
+                }
+              ]
+            },
+            {
+              "name": "Estonia Infantry",
+              "units": [
+                {
+                  "unit": "ru-inf-combined-grenadier",
+                  "name": "I/Estonia Infantry"
+                },
+                {
+                  "unit": "ru-inf-combined-grenadier",
+                  "name": "II/Estonia Infantry"
+                }
+              ]
+            }
+          ],
+          "commander": {
+            "variant": "Staff rating 7"
+          }
+        }
+      ]
+    },
+    {
+      "id": "liebertwolkwitz-pahlen",
+      "nationId": "russia",
+      "name": "Pahlen's Cavalry",
+      "formation": "Cavalry Corps, Wittgenstein's column",
+      "side": "Russian",
+      "summary": "Wittgenstein's reconnaissance in force was led by Pahlen's horse. With Röder's Prussians on the allied left it charged the Poles at Markkleeberg again and again without driving them out.",
+      "notes": [
+        "Built from A Clash of Eagles' Russian list, which covers 1812-15.",
+        "As at Leipzig two days later, after Stephen Millar's allied order of battle there: there is none for Liebertwolkwitz itself. Wikipedia's account of the battle names the corps engaged.",
+        "Millar doesn't name the Cossack regiments; the Tatars are the list's irregular Cossacks.",
+        "Two light cavalry brigades and a Cossack brigade with no infantry brigade to allow them show as historical departures.",
+        "Commanders are at Staff Rating 8, the default for historical forces; but 2 of the 3 brigade commanders at 7, as the list rates at most half of them higher."
+      ],
+      "command": [
+        {
+          "unit": "ru-div-cmd",
+          "name": "Gen-Lt Count Pahlen",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ru-light-cavalry-brigade",
+          "name": "Rüdinger's Brigade",
+          "commander": {
+            "name": "Maj-Gen Rüdinger",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ru-hussar",
+              "name": "Grodno Hussars"
+            },
+            {
+              "unit": "ru-hussar",
+              "name": "Sumy Hussars"
+            }
+          ]
+        },
+        {
+          "type": "ru-light-cavalry-brigade",
+          "name": "Lissanevich's Brigade",
+          "commander": {
+            "name": "Maj-Gen Lissanevich",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "ru-hussar",
+              "name": "Lubny Hussars (4 squadrons)"
+            },
+            {
+              "unit": "ru-uhlan",
+              "name": "Chuguev Uhlans (6 squadrons)"
+            }
+          ]
+        },
+        {
+          "type": "ru-cossack-brigade",
+          "name": "Ilovaisky's Brigade",
+          "commander": {
+            "name": "Maj-Gen Ilovaisky XII",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "ru-mounted-cossack",
+              "name": "Don Cossacks"
+            },
+            {
+              "unit": "ru-mounted-cossack",
+              "name": "Don Cossacks"
+            },
+            {
+              "unit": "ru-mounted-cossack",
+              "name": "Don Cossacks"
+            },
+            {
+              "unit": "ru-irregular-mounted-cossack",
+              "name": "Tatar Regiment"
+            }
+          ]
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Peter_Graf_von_der_Pahlen.jpg/250px-Peter_Graf_von_der_Pahlen.jpg",
+        "title": "Count Peter von der Pahlen",
+        "artist": "George Dawe",
+        "page": "https://commons.wikimedia.org/wiki/File:Peter_Graf_von_der_Pahlen.jpg",
+        "focus": "50% 18%"
+      }
+    },
+    {
+      "id": "liebertwolkwitz-mohr",
+      "nationId": "austria",
+      "name": "Mohr's Light Division",
+      "formation": "Light Division, IV Corps (Klenau)",
+      "side": "Austrian",
+      "summary": "Klenau's corps opened the attack on the allied right, taking Grosspösna, and about midday took Liebertwolkwitz. Murat's counter-attack at two drove it out again, and in the evening it fell back on Grosspösna.",
+      "notes": [
+        "Built from A Clash of Eagles' Austrian 1812 list, the nearest to 1813.",
+        "As at Leipzig two days later, after Stephen Millar's allied order of battle there: there is none for Liebertwolkwitz itself. Wikipedia's account of the battle names the corps engaged.",
+        "Millar gives the division as one brigade; its second and third cavalry regiments are a light cavalry brigade here, with the second horse battery.",
+        "An advanced guard brigade with three Grenz battalions, where it takes two, a light cavalry brigade, both with no line infantry brigade to allow them, and a horse battery with a brigade of two regiments, where the list wants three, show as historical departures.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "at-inf-div-cmd",
+          "name": "FML Baron Mohr",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "at-advanced-guard-brigade",
+          "name": "Paumgartten's Brigade",
+          "commander": {
+            "name": "Gen-Maj Paumgartten",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "at-grenz",
+              "name": "1st Walachian Grenz (IR 16)"
+            },
+            {
+              "unit": "at-grenz",
+              "name": "I/Walachian-Illyrian Grenz (IR 13)"
+            },
+            {
+              "unit": "at-grenz",
+              "name": "II/Walachian-Illyrian Grenz (IR 13)"
+            },
+            {
+              "unit": "at-hussar",
+              "name": "Palatinal Hussars (HR 12)"
+            },
+            {
+              "unit": "at-cavalry-arty",
+              "name": "6-pdr Horse Battery"
+            }
+          ]
+        },
+        {
+          "type": "at-light-cavalry-brigade",
+          "name": "Paumgartten's Cavalry",
+          "units": [
+            {
+              "unit": "at-hussar",
+              "name": "Archduke Ferdinand Hussars (HR 3)"
+            },
+            {
+              "unit": "at-chevauleger",
+              "name": "Hohenzollern Chevau-légers (CL 2)"
+            },
+            {
+              "unit": "at-cavalry-arty",
+              "name": "6-pdr Horse Battery"
+            }
+          ],
+          "commander": {
+            "variant": "Staff rating 8"
+          }
+        }
+      ]
+    },
+    {
+      "id": "liebertwolkwitz-hohenlohe",
+      "nationId": "austria",
+      "name": "Hohenlohe-Bartenstein's Division",
+      "formation": "Line Division, IV Corps (Klenau)",
+      "side": "Austrian",
+      "summary": "Klenau's corps opened the attack on the allied right, taking Grosspösna, and about midday took Liebertwolkwitz. Murat's counter-attack at two drove it out again, and in the evening it fell back on Grosspösna.",
+      "notes": [
+        "Built from A Clash of Eagles' Austrian 1812 list, the nearest to 1813.",
+        "As at Leipzig two days later, after Stephen Millar's allied order of battle there: there is none for Liebertwolkwitz itself. Wikipedia's account of the battle names the corps engaged.",
+        "Its brigade batteries are one with each brigade.",
+        "Two brigade batteries, where the list allows one for each six line battalions, and regiments of three battalions, where it takes two, show as historical departures.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "at-inf-div-cmd",
+          "name": "FML Prince Hohenlohe-Bartenstein",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "at-line-infantry-brigade",
+          "name": "Schäffer's Brigade",
+          "commander": {
+            "name": "Gen-Maj Schäffer",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "at-6pdr-brigade-battery",
+              "name": "6-pdr Brigade Battery"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "Joseph Colloredo Infantry (IR 57)",
+              "units": [
+                {
+                  "unit": "at-infantry-german",
+                  "name": "I/Joseph Colloredo"
+                },
+                {
+                  "unit": "at-infantry-german",
+                  "name": "II/Joseph Colloredo"
+                }
+              ]
+            },
+            {
+              "name": "Zach Infantry (IR 15)",
+              "units": [
+                {
+                  "unit": "at-infantry-german",
+                  "name": "I/Zach"
+                },
+                {
+                  "unit": "at-infantry-german",
+                  "name": "II/Zach"
+                },
+                {
+                  "unit": "at-infantry-german",
+                  "name": "III/Zach"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "at-line-infantry-brigade",
+          "name": "Splényi's Brigade",
+          "commander": {
+            "name": "Gen-Maj Splényi",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "at-6pdr-brigade-battery",
+              "name": "6-pdr Brigade Battery"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "Württemberg Infantry (IR 40)",
+              "units": [
+                {
+                  "unit": "at-infantry-german",
+                  "name": "I/Württemberg"
+                },
+                {
+                  "unit": "at-infantry-german",
+                  "name": "II/Württemberg"
+                },
+                {
+                  "unit": "at-infantry-german",
+                  "name": "III/Württemberg"
+                }
+              ]
+            },
+            {
+              "name": "Lindenau Infantry (IR 29)",
+              "units": [
+                {
+                  "unit": "at-infantry-german",
+                  "name": "I/Lindenau"
+                },
+                {
+                  "unit": "at-infantry-german",
+                  "name": "II/Lindenau"
+                },
+                {
+                  "unit": "at-infantry-german",
+                  "name": "III/Lindenau"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "liebertwolkwitz-mayer",
+      "nationId": "austria",
+      "name": "Mayer's Division",
+      "formation": "Line Division, IV Corps (Klenau)",
+      "side": "Austrian",
+      "summary": "Klenau's corps opened the attack on the allied right, taking Grosspösna, and about midday took Liebertwolkwitz. Murat's counter-attack at two drove it out again, and in the evening it fell back on Grosspösna.",
+      "notes": [
+        "Built from A Clash of Eagles' Austrian 1812 list, the nearest to 1813.",
+        "As at Leipzig two days later, after Stephen Millar's allied order of battle there: there is none for Liebertwolkwitz itself. Wikipedia's account of the battle names the corps engaged.",
+        "Its brigade batteries are one with each brigade.",
+        "Klenau's corps cavalry, Desfours's brigade of a cuirassier and a chevau-léger regiment, is with this division, split into a heavy and a light brigade as the list takes them.",
+        "Two brigade batteries, where the list allows one for each six line battalions, and regiments of three battalions, where it takes two, show as historical departures.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "at-inf-div-cmd",
+          "name": "FML Mayer",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "at-line-infantry-brigade",
+          "name": "Abele's Brigade",
+          "commander": {
+            "name": "Gen-Maj Abele",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "at-6pdr-brigade-battery",
+              "name": "6-pdr Brigade Battery"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "Alois Liechtenstein Infantry (IR 12)",
+              "units": [
+                {
+                  "unit": "at-infantry-german",
+                  "name": "I/Alois Liechtenstein"
+                },
+                {
+                  "unit": "at-infantry-german",
+                  "name": "II/Alois Liechtenstein"
+                },
+                {
+                  "unit": "at-infantry-german",
+                  "name": "III/Alois Liechtenstein"
+                }
+              ]
+            },
+            {
+              "name": "Coburg Infantry (IR 22)",
+              "units": [
+                {
+                  "unit": "at-infantry-german",
+                  "name": "I/Coburg"
+                },
+                {
+                  "unit": "at-infantry-german",
+                  "name": "II/Coburg"
+                },
+                {
+                  "unit": "at-infantry-german",
+                  "name": "III/Coburg"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "at-line-infantry-brigade",
+          "name": "de Best's Brigade",
+          "commander": {
+            "name": "Gen-Maj de Best",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "at-6pdr-brigade-battery",
+              "name": "6-pdr Brigade Battery"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "Archduke Karl Infantry (IR 3)",
+              "units": [
+                {
+                  "unit": "at-infantry-german",
+                  "name": "I/Archduke Karl"
+                },
+                {
+                  "unit": "at-infantry-german",
+                  "name": "II/Archduke Karl"
+                }
+              ]
+            },
+            {
+              "name": "Kerpen Infantry (IR 49)",
+              "units": [
+                {
+                  "unit": "at-infantry-german",
+                  "name": "I/Kerpen"
+                },
+                {
+                  "unit": "at-infantry-german",
+                  "name": "II/Kerpen"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "at-heavy-cavalry-brigade",
+          "name": "Desfours's Brigade",
+          "commander": {
+            "name": "Gen-Maj Count Desfours",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "at-cuirassier",
+              "name": "Kaiser Franz Cuirassiers (CR 1)"
+            }
+          ]
+        },
+        {
+          "type": "at-light-cavalry-brigade",
+          "name": "O'Reilly Chevau-légers",
+          "units": [
+            {
+              "unit": "at-chevauleger",
+              "name": "O'Reilly Chevau-légers (CL 3)"
+            }
+          ],
+          "commander": {
+            "variant": "Staff rating 8"
+          }
+        }
+      ]
+    },
+    {
+      "id": "liebertwolkwitz-kleist",
+      "nationId": "prussians-1815",
+      "name": "Kleist's Corps",
+      "formation": "II Corps, Kleist's column",
+      "side": "Prussian",
+      "summary": "Kleist sent Prussian cavalry in south of Güldengossa at ten, and Röder's reserve cavalry advanced on Wachau and Markkleeberg. About two the Prussian and Russian horse broke through on either side of the French centre and pursued as far as Wachau; Murat's counter-attacks were broken by the Prussian guns on the Wachtberg.",
+      "notes": [
+        "Built from Albion Triumphant's Prussian 1815 list, the nearest to 1813: its Prussian Infantry Brigade is the 1813 brigade, the size of another army's division, with line, reserve and Landwehr battalions.",
+        "As at Leipzig two days later, after Stephen Millar's allied order of battle there: there is none for Liebertwolkwitz itself. Wikipedia's account of the battle names the corps engaged.",
+        "A Prussian brigade was the size of another army's division, so the whole corps is here. Take the brigades you want; each is a force in itself.",
+        "Brigades of three regiments or more have a Subordinate Commander, named where the order of battle names the brigade's infantry commander.",
+        "Röder commanded the reserve cavalry, Wrangel's cuirassiers and Mutius's Landwehr. The list has no cuirassiers: Wrangel's are its Dragoons, its only heavy cavalry. The Neumark Dragoons and Silesian Uhlans with the brigades are its attached Hussars, the only line cavalry it lets a brigade take.",
+        "Reserve regiments of three battalions and Landwehr of four, where the list takes two and three, Schützen with two brigades, where it allows them with one, line cavalry attached to two brigades, where it allows one, three cuirassier regiments in Wrangel's brigade, where it takes two, a Landwehr and a line cavalry brigade together, and more reserve batteries than it takes, show as historical departures.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "pr15-corps-cmd",
+          "name": "Gen-Lt von Kleist",
+          "variant": "Staff rating 8 (4 re-rolls)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "pr15-infantry-brigade",
+          "name": "9th Brigade (Klüx)",
+          "commander": {
+            "name": "Gen-Maj von Klüx",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "pr15-sub-cmd"
+            },
+            {
+              "unit": "pr15-schutzen",
+              "name": "Silesian Schützen (2 companies)"
+            },
+            {
+              "unit": "pr15-mounted-landwehr-attached",
+              "name": "1st Silesian Landwehr Cavalry (1 squadron)"
+            },
+            {
+              "unit": "pr15-foot-arty",
+              "name": "6-pdr Foot Battery"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "1st West Prussian Infantry",
+              "units": [
+                {
+                  "unit": "pr15-musketeer",
+                  "name": "I/1st West Prussian Infantry"
+                },
+                {
+                  "unit": "pr15-musketeer",
+                  "name": "II/1st West Prussian Infantry"
+                },
+                {
+                  "unit": "pr15-fusilier",
+                  "name": "F/1st West Prussian Infantry"
+                }
+              ]
+            },
+            {
+              "name": "6th Reserve Infantry",
+              "units": [
+                {
+                  "unit": "pr15-musketeer",
+                  "name": "I/6th Reserve Infantry"
+                },
+                {
+                  "unit": "pr15-musketeer",
+                  "name": "II/6th Reserve Infantry"
+                },
+                {
+                  "unit": "pr15-musketeer",
+                  "name": "III/6th Reserve Infantry"
+                }
+              ]
+            },
+            {
+              "name": "7th Silesian Landwehr",
+              "units": [
+                {
+                  "unit": "pr15-landwehr",
+                  "name": "I/7th Silesian Landwehr"
+                },
+                {
+                  "unit": "pr15-landwehr",
+                  "name": "II/7th Silesian Landwehr"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "pr15-infantry-brigade",
+          "name": "10th Brigade (Pirch)",
+          "commander": {
+            "name": "Gen-Maj von Pirch I",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "pr15-sub-cmd"
+            },
+            {
+              "unit": "pr15-mounted-landwehr-attached",
+              "name": "Silesian Landwehr Cavalry (2 squadrons)"
+            },
+            {
+              "unit": "pr15-foot-arty",
+              "name": "6-pdr Foot Battery"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "2nd West Prussian Infantry",
+              "units": [
+                {
+                  "unit": "pr15-musketeer",
+                  "name": "I/2nd West Prussian Infantry"
+                },
+                {
+                  "unit": "pr15-musketeer",
+                  "name": "II/2nd West Prussian Infantry"
+                },
+                {
+                  "unit": "pr15-fusilier",
+                  "name": "F/2nd West Prussian Infantry"
+                }
+              ]
+            },
+            {
+              "name": "7th Reserve Infantry",
+              "units": [
+                {
+                  "unit": "pr15-musketeer",
+                  "name": "I/7th Reserve Infantry"
+                },
+                {
+                  "unit": "pr15-musketeer",
+                  "name": "II/7th Reserve Infantry"
+                },
+                {
+                  "unit": "pr15-musketeer",
+                  "name": "III/7th Reserve Infantry"
+                }
+              ]
+            },
+            {
+              "name": "9th Silesian Landwehr",
+              "units": [
+                {
+                  "unit": "pr15-landwehr",
+                  "name": "I/9th Silesian Landwehr"
+                },
+                {
+                  "unit": "pr15-landwehr",
+                  "name": "II/9th Silesian Landwehr"
+                },
+                {
+                  "unit": "pr15-landwehr",
+                  "name": "III/9th Silesian Landwehr"
+                },
+                {
+                  "unit": "pr15-landwehr",
+                  "name": "IV/9th Silesian Landwehr"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "pr15-infantry-brigade",
+          "name": "11th Brigade (Zieten)",
+          "commander": {
+            "name": "Gen-Maj von Zieten",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "pr15-sub-cmd"
+            },
+            {
+              "unit": "pr15-schutzen",
+              "name": "Silesian Schützen"
+            },
+            {
+              "unit": "pr15-hussar-attached",
+              "name": "Neumark Dragoons"
+            },
+            {
+              "unit": "pr15-mounted-landwehr-attached",
+              "name": "1st Silesian Landwehr Cavalry (1 squadron)"
+            },
+            {
+              "unit": "pr15-foot-arty",
+              "name": "6-pdr Foot Battery"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "1st Silesian Infantry",
+              "units": [
+                {
+                  "unit": "pr15-musketeer",
+                  "name": "I/1st Silesian Infantry"
+                },
+                {
+                  "unit": "pr15-musketeer",
+                  "name": "II/1st Silesian Infantry"
+                },
+                {
+                  "unit": "pr15-fusilier",
+                  "name": "F/1st Silesian Infantry"
+                }
+              ]
+            },
+            {
+              "name": "10th Reserve Infantry",
+              "units": [
+                {
+                  "unit": "pr15-musketeer",
+                  "name": "I/10th Reserve Infantry"
+                },
+                {
+                  "unit": "pr15-musketeer",
+                  "name": "II/10th Reserve Infantry"
+                },
+                {
+                  "unit": "pr15-musketeer",
+                  "name": "III/10th Reserve Infantry"
+                }
+              ]
+            },
+            {
+              "name": "8th Silesian Landwehr",
+              "units": [
+                {
+                  "unit": "pr15-landwehr",
+                  "name": "I/8th Silesian Landwehr"
+                },
+                {
+                  "unit": "pr15-landwehr",
+                  "name": "II/8th Silesian Landwehr"
+                },
+                {
+                  "unit": "pr15-landwehr",
+                  "name": "III/8th Silesian Landwehr"
+                },
+                {
+                  "unit": "pr15-landwehr",
+                  "name": "IV/8th Silesian Landwehr"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "pr15-infantry-brigade",
+          "name": "12th Brigade (Prince August)",
+          "commander": {
+            "name": "Gen-Maj Prince August of Prussia",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "pr15-sub-cmd"
+            },
+            {
+              "unit": "pr15-hussar-attached",
+              "name": "Silesian Uhlans"
+            },
+            {
+              "unit": "pr15-mounted-landwehr-attached",
+              "name": "1st Silesian Landwehr Cavalry (1 squadron)"
+            },
+            {
+              "unit": "pr15-foot-arty",
+              "name": "6-pdr Foot Battery"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "2nd Silesian Infantry",
+              "units": [
+                {
+                  "unit": "pr15-musketeer",
+                  "name": "I/2nd Silesian Infantry"
+                },
+                {
+                  "unit": "pr15-musketeer",
+                  "name": "II/2nd Silesian Infantry"
+                },
+                {
+                  "unit": "pr15-fusilier",
+                  "name": "F/2nd Silesian Infantry"
+                }
+              ]
+            },
+            {
+              "name": "11th Reserve Infantry",
+              "units": [
+                {
+                  "unit": "pr15-musketeer",
+                  "name": "I/11th Reserve Infantry"
+                },
+                {
+                  "unit": "pr15-musketeer",
+                  "name": "II/11th Reserve Infantry"
+                },
+                {
+                  "unit": "pr15-musketeer",
+                  "name": "III/11th Reserve Infantry"
+                }
+              ]
+            },
+            {
+              "name": "10th Silesian Landwehr",
+              "units": [
+                {
+                  "unit": "pr15-landwehr",
+                  "name": "I/10th Silesian Landwehr"
+                },
+                {
+                  "unit": "pr15-landwehr",
+                  "name": "II/10th Silesian Landwehr"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "pr15-cavalry-brigade",
+          "name": "Reserve Cavalry (Wrangel)",
+          "commander": {
+            "name": "Gen-Maj von Wrangel",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "pr15-dragoon",
+              "name": "East Prussian Cuirassiers"
+            },
+            {
+              "unit": "pr15-dragoon",
+              "name": "Silesian Cuirassiers"
+            },
+            {
+              "unit": "pr15-dragoon",
+              "name": "Brandenburg Cuirassiers"
+            },
+            {
+              "unit": "pr15-horse-arty",
+              "name": "Horse Battery"
+            }
+          ]
+        },
+        {
+          "type": "pr15-landwehr-cavalry-brigade",
+          "name": "Reserve Cavalry (Mutius)",
+          "commander": {
+            "name": "Col von Mutius",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "pr15-mounted-landwehr",
+              "name": "7th Silesian Landwehr Cavalry"
+            },
+            {
+              "unit": "pr15-mounted-landwehr",
+              "name": "8th Silesian Landwehr Cavalry"
+            },
+            {
+              "unit": "pr15-horse-arty",
+              "name": "Horse Battery"
+            }
+          ]
+        },
+        {
+          "type": "pr15-army-reserve-artillery",
+          "name": "Corps Artillery",
+          "units": [
+            {
+              "unit": "pr15-heavy-arty",
+              "name": "12-pdr Foot Battery"
+            },
+            {
+              "unit": "pr15-heavy-arty",
+              "name": "12-pdr Foot Battery"
+            },
+            {
+              "unit": "pr15-foot-arty",
+              "name": "6-pdr Foot Battery"
+            },
+            {
+              "unit": "pr15-horse-arty",
+              "name": "6-pdr Horse Battery"
+            }
+          ]
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Hermann_Scherenberg-Friedrich_Graf_Kleist_von_Nollendorf.jpg/250px-Hermann_Scherenberg-Friedrich_Graf_Kleist_von_Nollendorf.jpg",
+        "title": "Friedrich Kleist von Nollendorf",
+        "artist": "Hermann Scherenberg",
+        "page": "https://commons.wikimedia.org/wiki/File:Hermann_Scherenberg-Friedrich_Graf_Kleist_von_Nollendorf.jpg",
+        "focus": "50% 20%",
+        "date": "1863"
+      }
+    }
+  ]
+}

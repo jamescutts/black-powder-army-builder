@@ -200,7 +200,8 @@ COMMANDERS.update({
                 "Swedish": ("The Crown Prince of Sweden", "bernadotte")},    "gohrde": {"French": ("Gén. de Division Pécheux", None), "Russian": ("Gen-Lt Count Wallmoden", None),
                "Prussian": ("Under Wallmoden", None), "British": ("Under Wallmoden", None)},
     "altenburg": {"French": ("Gén. de Division Lefebvre-Desnouettes", "lefebvre_desnouettes"), "Russian": ("Gen-Lt Thielmann, with Platov", "thielmann"),
-                  "Austrian": ("Col Mensdorff-Pouilly", "mensdorff"), "Prussian": ("Under Thielmann", "thielmann")},
+                  "Austrian": ("Col Mensdorff-Pouilly", "mensdorff"), "Prussian": ("Under Thielmann", "thielmann")},    "liebertwolkwitz": {"French": ("Marshal Murat", "murat"), "Russian": ("General Wittgenstein", "wittgenstein"),
+                        "Prussian": ("Gen-Lt von Kleist", "kleist"), "Austrian": ("General Klenau", None)},
 })
 
 # A force's own commander, by force id, for a portrait on its card
@@ -770,7 +771,9 @@ FORCE_PORTRAITS.update({
     "leipzig-saint-priest": "st_priest", "leipzig-olsufiev": "olsufiev", "leipzig-kaptsevich": "kaptsevich", "leipzig-korff": "korff",
     "leipzig-sacken": "sacken", "leipzig-vasilchikov": "ilarion_vasilchikov", "leipzig-yorck": "yorck", "leipzig-bulow": "bulow",
     "leipzig-vorontsov": "vorontsov", "leipzig-wintzingerode-cavalry": "winzingerode", "leipzig-stroganov": "stroganov",
-    "leipzig-paskevich": "paskevich", "leipzig-chaplitz": "chaplitz",
+    "leipzig-paskevich": "paskevich", "leipzig-chaplitz": "chaplitz",    "liebertwolkwitz-poniatowski": "poniatowski", "liebertwolkwitz-dubreton": "dubreton", "liebertwolkwitz-maison": "maison",
+    "liebertwolkwitz-rochambeau": "rochambeau", "liebertwolkwitz-lheritier": "lheritier", "liebertwolkwitz-eugen": "eugen_wurttemberg",
+    "liebertwolkwitz-pahlen": "pahlen", "liebertwolkwitz-kleist": "kleist",
 })
 
 if __name__ == "__main__":

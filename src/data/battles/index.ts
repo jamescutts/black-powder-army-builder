@@ -24,6 +24,7 @@ import kulm from "./kulm.json";
 import gohrde from "./gohrde.json";
 import altenburg from "./altenburg.json";
 import leipzig from "./leipzig.json";
+import liebertwolkwitz from "./liebertwolkwitz.json";
 import laRothiere from "./la-rothiere.json";
 import champaubert from "./champaubert.json";
 import montmirail from "./montmirail.json";
@@ -96,7 +97,6 @@ import {
   kitzen,
   lowenberg,
   goldberg,
-  liebertwolkwitz,
   torgau,
   hamburg,
   sehested,
@@ -423,7 +423,7 @@ const allBattles: HistoricalBattle[] = [
   gohrde as HistoricalBattle,
   altenburg as HistoricalBattle,
   wartenburg as HistoricalBattle,
-  liebertwolkwitz,
+  liebertwolkwitz as HistoricalBattle,
   mockernLeipzig as HistoricalBattle,
   leipzig as HistoricalBattle,
   torgau,
