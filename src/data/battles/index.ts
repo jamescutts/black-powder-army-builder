@@ -313,6 +313,21 @@ const allCampaigns: HistoricalCampaign[] = [
     summary:
       "Napoleon's return from Elba ended in four days in Belgium. He struck between Wellington's Anglo-allied army and Blücher's Prussians, beating the Prussians at Ligny while Ney held Wellington at Quatre Bras; two days later the allies joined to defeat him at Waterloo, while Grouchy fought the Prussian rearguard at Wavre.",
   },
+  // Still to come, from Glory Hallelujah!: its points lists, for each side by theatre and year, aren't written yet
+  {
+    id: "american-civil-war",
+    name: "The American Civil War",
+    dates: "1861–1865",
+    art: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Thure_de_Thulstrup_-_L._Prang_and_Co._-_Battle_of_Gettysburg_-_Restoration_by_Adam_Cuerden.jpg/960px-Thure_de_Thulstrup_-_L._Prang_and_Co._-_Battle_of_Gettysburg_-_Restoration_by_Adam_Cuerden.jpg",
+      title: "Battle of Gettysburg",
+      artist: "Thure de Thulstrup",
+      date: "1887",
+      page: "https://commons.wikimedia.org/wiki/File:Thure_de_Thulstrup_-_L._Prang_and_Co._-_Battle_of_Gettysburg_-_Restoration_by_Adam_Cuerden.jpg",
+    },
+    summary:
+      "The Southern states left the Union and for four years the Federal and Confederate armies fought across the continent: in the East between Washington and Richmond, from First Manassas through Antietam and Gettysburg to Appomattox, and in the West along the great rivers, from Shiloh and Vicksburg to Chattanooga and Sherman's march through Georgia.",
+  },
   // Still to come, from Black Powder's Zulu supplement: like Rebellion!, scenarios with stats of their own and no
   // points or army lists
   {
