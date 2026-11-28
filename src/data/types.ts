@@ -471,6 +471,11 @@ export interface Nation {
    * Peninsular lists: Early, Middle and Late). The player picks one, or none to see every choice.
    */
   periods?: CampaignPeriod[];
+  /**
+   * The list is always built for one of its periods, with no "Any": Glory Hallelujah!'s years are each a
+   * list of their own. New lists start in the first.
+   */
+  periodRequired?: boolean;
   /** Brigade types available to this nation. Infantry/Cavalry/Artillery units can only be added inside a brigade instance. */
   brigades: BrigadeType[];
   /**

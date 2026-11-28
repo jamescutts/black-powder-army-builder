@@ -1,3 +1,4 @@
+import { defaultPeriod } from "@/lib/periods";
 import type { BrigadeType, Nation, UnitOption } from "@/data/types";
 import type { RosterRegimentInstance, RosterState, RosterUnitLine } from "@/types/army";
 import { newKey } from "@/lib/id";
@@ -198,7 +199,7 @@ function tidy(nation: Nation, saved: RosterState): RosterState | null {
       // "My Army" was the old placeholder rather than a name anyone chose
       armyName: saved.armyName && saved.armyName !== "My Army" ? saved.armyName : "",
       // A period the list's book still has; otherwise the list is for any period
-      period: nation.periods?.some((p) => p.id === saved.period) ? saved.period : undefined,
+      period: nation.periods?.some((p) => p.id === saved.period) ? saved.period : defaultPeriod(nation),
       // The historical force it was started from, while that force is still in the data
       sourceForceId:
         typeof saved.sourceForceId === "string" && getForce(saved.sourceForceId)?.nationId === nation.id

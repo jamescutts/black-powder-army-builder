@@ -367,7 +367,7 @@ NATIONS = [
 ]
 
 COMMON_NOTES = [
-    "Pick the year at the top of the builder: each year is the book's list for that year, with its own units, costs, limits and generals. On Any, every year's units and rules are offered but no year's army-wide limits are checked.",
+    "Pick the year at the top of the builder: each year is the book's list for that year, with its own units, costs, limits and generals.",
     "Units are standard sized regiments and batteries, all of Stamina 2 for artillery. Unit limits such as \"Up to ½\" are a share of that arm (infantry, cavalry or artillery), rounding up.",
     "Brigades are typically four or five regiments, with perhaps one or two of three, and very occasionally one of two or six. The builder allows two to six in any brigade.",
     "Artillery batteries should never be more than a third of the army's units.",
@@ -709,6 +709,7 @@ def build(nation):
         blurb=nation["blurb"],
         flagFile=nation["flag"],
         periods=[dict(id=y, label=y, years="") for y in YEARS],
+        periodRequired=True,
         unitNouns={"Infantry": ["infantry regiment", "infantry regiments"], "Cavalry": ["cavalry regiment", "cavalry regiments"]},
         units=[*commanders, *all_units],
         brigades=brigades,

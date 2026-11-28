@@ -29,18 +29,23 @@ export function PeriodPicker({
         fullWidth
         color="brown"
         aria-labelledby="period-picker-label"
-        value={period ?? ANY}
+        value={period ?? (nation.periodRequired ? nation.periods[0].id : ANY)}
         onChange={(value) => onChange(value === ANY ? undefined : value)}
         data={[
-          {
-            value: ANY,
-            label: (
-              <span className="period-option">
-                <span>Any</span>
-                <span className="period-years">every period</span>
-              </span>
-            ),
-          },
+          // A list whose periods are each a list of their own (Glory Hallelujah!'s years) has no "Any"
+          ...(nation.periodRequired
+            ? []
+            : [
+                {
+                  value: ANY,
+                  label: (
+                    <span className="period-option">
+                      <span>Any</span>
+                      <span className="period-years">every period</span>
+                    </span>
+                  ),
+                },
+              ]),
           ...nation.periods.map((p) => ({
             value: p.id,
             label: (

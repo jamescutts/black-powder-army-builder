@@ -99,3 +99,8 @@ export function unitPeriodBlocked(nation: Nation, slot: BrigadeSlot, unitId: str
   const periods = slot.unitPeriods?.[unitId];
   return periods && !inPeriod(periods, period) ? periodOnlyText(nation, periods) : null;
 }
+
+/** The period a list starts in, or falls back to when it has none: the first, for a list that must have one */
+export function defaultPeriod(nation: Nation): string | undefined {
+  return nation.periodRequired ? nation.periods?.[0]?.id : undefined;
+}
