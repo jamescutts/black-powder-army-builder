@@ -316,3 +316,339 @@ lubeck.art = {
   "date": "1901",
   "page": "https://commons.wikimedia.org/wiki/File:Bl%C3%BCcher%27s_capitulation_at_Ratekau,_7_November_1806.jpg"
 };
+
+// The American Civil War, in both theatres: still to come until the Glory Hallelujah! lists are written
+const ACW = "american-civil-war";
+
+export const firstBullRun = planned("first-bull-run", "First Bull Run (First Manassas)", "21 July 1861", ACW,
+  "McDowell's untried army crossed Bull Run to turn the Confederate left, but Jackson's brigade held Henry Hill and Johnston's men, brought by rail from the Valley, sent the Federals streaming back to Washington.");
+export const wilsonsCreek = planned("wilsons-creek", "Wilson's Creek", "10 August 1861", ACW,
+  "Lyon attacked Price and McCulloch's larger Southern army at dawn south of Springfield, Missouri, and was killed on Bloody Hill; the Federals fell back and left southwest Missouri to the Confederates.");
+export const millSprings = planned("mill-springs", "Mill Springs", "19 January 1862", ACW,
+  "Thomas beat back Crittenden's attack in the rain in eastern Kentucky; Zollicoffer was killed and the eastern end of the Confederate line in Kentucky gave way.");
+export const fortDonelson = planned("fort-donelson", "Fort Donelson", "11–16 February 1862", ACW,
+  "Grant's army and Foote's gunboats closed on the Cumberland River fort; the garrison broke out, was ordered back in, and Buckner surrendered some twelve thousand men on Grant's terms.");
+export const peaRidge = planned("pea-ridge", "Pea Ridge", "7–8 March 1862", ACW,
+  "Van Dorn marched round Curtis's army in northwest Arkansas to strike it from behind, but McCulloch was killed at Leetown and the Federals turned about to drive the Confederates from Elkhorn Tavern, keeping Missouri in the Union.");
+export const kernstown = planned("kernstown", "First Kernstown", "23 March 1862", ACW,
+  "Jackson attacked what he took for a rearguard south of Winchester and was beaten by Shields's division, yet the blow kept Federal troops in the Shenandoah and away from McClellan.");
+export const shiloh = planned("shiloh", "Shiloh", "6–7 April 1862", ACW,
+  "Albert Sidney Johnston fell on Grant's camps by Pittsburg Landing at dawn and drove them back to the river past the Hornet's Nest before he was killed; Buell's army came up overnight and the Federals retook the field next day.");
+export const firstWinchester = planned("first-winchester", "First Winchester", "25 May 1862", ACW,
+  "Two days after taking Front Royal, Jackson's army drove Banks out of Winchester and chased him back over the Potomac, alarming Washington.");
+export const sevenPines = planned("seven-pines", "Seven Pines (Fair Oaks)", "31 May – 1 June 1862", ACW,
+  "Johnston struck the two Federal corps cut off south of the flooded Chickahominy before Richmond; the attacks went in piecemeal, Johnston was badly wounded, and Lee took command of the army.");
+export const crossKeysPortRepublic = planned("cross-keys-port-republic", "Cross Keys and Port Republic", "8–9 June 1862", ACW,
+  "Caught between Frémont and Shields, Jackson held off Frémont at Cross Keys with Ewell's division, then beat Shields's vanguard at Port Republic, closing his Valley campaign.");
+export const gainesMill = planned("gaines-mill", "Gaines' Mill", "27 June 1862", ACW,
+  "In the greatest attack of the Seven Days, Lee threw his army at Porter's corps behind Boatswain's Swamp and broke it at dusk, and McClellan began his retreat to the James.");
+export const malvernHill = planned("malvern-hill", "Malvern Hill", "1 July 1862", ACW,
+  "The last of the Seven Days: Lee's brigades went up the open slope against massed Federal guns and were cut down, but McClellan still withdrew to Harrison's Landing and Richmond was saved.");
+export const cedarMountain = planned("cedar-mountain", "Cedar Mountain", "9 August 1862", ACW,
+  "Jackson met Banks's corps south of Culpeper; a Federal attack routed his left until A. P. Hill's division counter-attacked and drove Banks from the field.");
+export const secondManassas = planned("second-manassas", "Second Manassas (Second Bull Run)", "28–30 August 1862", ACW,
+  "Jackson held the unfinished railroad embankment against Pope's assaults until Longstreet's wing came in on the Federal left in one huge attack and drove Pope back to Washington.");
+export const antietam = planned("antietam", "Antietam (Sharpsburg)", "17 September 1862", ACW,
+  "The bloodiest single day in American history: McClellan's attacks went in one after another, through the Cornfield, the Sunken Road and Burnside's Bridge, until A. P. Hill came up from Harpers Ferry to save Lee's army.");
+export const corinth = planned("corinth", "Second Corinth", "3–4 October 1862", ACW,
+  "Van Dorn and Price attacked Rosecrans in the earthworks round the Mississippi railroad junction and were thrown back with heavy loss at Battery Robinett.");
+export const perryville = planned("perryville", "Perryville", "8 October 1862", ACW,
+  "Bragg's invasion of Kentucky met Buell's army in a drought, in a fight that began over water; Polk and Hardee drove back McCook's corps while much of Buell's army never knew a battle was being fought, but Bragg withdrew to Tennessee.");
+export const fredericksburg = planned("fredericksburg", "Fredericksburg", "13 December 1862", ACW,
+  "Burnside crossed the Rappahannock on pontoon bridges and sent division after division against the stone wall below Marye's Heights, while Meade's break into Jackson's line to the south went unsupported.");
+export const stonesRiver = planned("stones-river", "Stones River (Murfreesboro)", "31 December 1862 – 2 January 1863", ACW,
+  "Bragg's dawn attack folded Rosecrans's right back onto the Nashville Pike, but the Federal line held; Breckinridge's charge on 2 January was broken by massed guns and Bragg fell back.");
+export const chancellorsville = planned("chancellorsville", "Chancellorsville", "30 April – 6 May 1863", ACW,
+  "Hooker's march round Lee's flank caught him from behind, but Lee split his army again and sent Jackson round the Federal right to rout Howard's corps; the victory cost him Jackson, shot by his own men in the dark.");
+export const championHill = planned("champion-hill", "Champion Hill", "16 May 1863", ACW,
+  "Having crossed the Mississippi below Vicksburg and marched inland, Grant beat Pemberton in the hardest fight of the campaign and drove him back into the city's defences.");
+export const vicksburg = planned("vicksburg", "Siege of Vicksburg", "18 May – 4 July 1863", ACW,
+  "Two assaults on the city's earthworks failed and Grant settled to a siege; after six weeks of shelling and hunger Pemberton surrendered his army on Independence Day, and the Union had the Mississippi.");
+export const brandyStation = planned("brandy-station", "Brandy Station", "9 June 1863", ACW,
+  "Pleasonton's horsemen crossed the Rappahannock and surprised Stuart in the largest cavalry battle of the war; Stuart kept Fleetwood Hill, but the Federal cavalry had shown it could stand against him.");
+export const gettysburg = planned("gettysburg", "Gettysburg", "1–3 July 1863", ACW,
+  "Lee's invasion of the North met Meade's army at a Pennsylvania crossroads town; the Federals were driven through it onto Cemetery Hill, held Little Round Top and Culp's Hill on the second day, and broke Pickett's Charge on the third.");
+export const fortWagner = planned("fort-wagner", "Second Fort Wagner", "18 July 1863", ACW,
+  "The 54th Massachusetts, a Black regiment, led the evening assault across the sands of Morris Island on the fort guarding Charleston harbour; Shaw was killed on the parapet and the attack failed with heavy loss.");
+export const chickamauga = planned("chickamauga", "Chickamauga", "18–20 September 1863", ACW,
+  "Bragg, reinforced by Longstreet's corps from Virginia, attacked Rosecrans in the north Georgia woods; Longstreet's column went through a gap opened by a mistaken order, but Thomas held Snodgrass Hill until dark and the army got away to Chattanooga.");
+export const chattanooga = planned("chattanooga", "Chattanooga", "23–25 November 1863", ACW,
+  "Grant came to lift the siege of Chattanooga; Hooker took Lookout Mountain, and Thomas's men, sent only to take the rifle pits at the foot of Missionary Ridge, went on up the slope without orders and broke Bragg's army.");
+export const wilderness = planned("wilderness", "The Wilderness", "5–7 May 1864", ACW,
+  "Grant's spring campaign opened in the thickets west of Chancellorsville, where the armies fought blind among burning undergrowth; Longstreet's flank attack nearly broke Hancock, but Grant marched on south instead of retreating.");
+export const spotsylvania = planned("spotsylvania", "Spotsylvania Court House", "8–21 May 1864", ACW,
+  "Two weeks of assaults on Lee's entrenchments, worst at the Mule Shoe salient, where the two sides fought hand to hand over the Bloody Angle for nearly a day.");
+export const newMarket = planned("new-market", "New Market", "15 May 1864", ACW,
+  "Breckinridge beat Sigel's advance up the Shenandoah, with the cadets of the Virginia Military Institute put into his line.");
+export const resaca = planned("resaca", "Resaca", "13–15 May 1864", ACW,
+  "The first big battle of Sherman's drive on Atlanta: Johnston held his lines at Resaca until Federal troops crossed the Oostanaula behind him, and he fell back.");
+export const coldHarbor = planned("cold-harbor", "Cold Harbor", "31 May – 12 June 1864", ACW,
+  "Grant's massed dawn assault of 3 June on Lee's entrenchments failed within the hour at terrible cost; after ten days in the trenches he slipped away to cross the James for Petersburg.");
+export const kennesawMountain = planned("kennesaw-mountain", "Kennesaw Mountain", "27 June 1864", ACW,
+  "Sherman broke off his flanking marches to attack Johnston head-on at Kennesaw Mountain and was thrown back, then went back to manoeuvring him out of his lines.");
+export const monocacy = planned("monocacy", "Monocacy", "9 July 1864", ACW,
+  "Lew Wallace's scratch force stood for a day on the Monocacy against Early's march on Washington; it was beaten, but the day it bought let veterans reach the capital's forts first.");
+export const peachtreeCreek = planned("peachtree-creek", "Peachtree Creek", "20 July 1864", ACW,
+  "Hood, newly given Johnston's army, attacked Thomas as he crossed Peachtree Creek north of Atlanta, and was beaten off.");
+export const atlanta = planned("atlanta", "Atlanta", "22 July 1864", ACW,
+  "Hood sent Hardee on a night march to strike McPherson's army east of the city from behind; McPherson was killed, but the Army of the Tennessee fought from both sides of its works and held.");
+export const crater = planned("crater", "The Crater", "30 July 1864", ACW,
+  "Pennsylvania miners blew a great hole in the Confederate line at Petersburg, but the attacking divisions crowded into the crater instead of past it, and Mahone's counter-attack slaughtered them there.");
+export const cedarCreek = planned("cedar-creek", "Cedar Creek", "19 October 1864", ACW,
+  "Early's dawn surprise routed two Federal corps along Cedar Creek, but Sheridan rode back from Winchester, rallied his army and in the afternoon destroyed Early's, ending the war in the Valley.");
+export const franklin = planned("franklin", "Franklin", "30 November 1864", ACW,
+  "Hood sent the Army of Tennessee across two miles of open ground against Schofield's entrenchments at Franklin, and in five hours lost six generals killed, Cleburne among them.");
+export const nashville = planned("nashville", "Nashville", "15–16 December 1864", ACW,
+  "Thomas, in his own time, came out of the city's defences and in two days all but destroyed Hood's army.");
+export const bentonville = planned("bentonville", "Bentonville", "19–21 March 1865", ACW,
+  "Johnston struck Slocum's wing of Sherman's army in North Carolina in the last great Confederate attack of the war, but Sherman's other wing came up and Johnston withdrew.");
+export const fiveForks = planned("five-forks", "Five Forks", "1 April 1865", ACW,
+  "Sheridan's cavalry and Warren's corps overwhelmed Pickett at the crossroads guarding Lee's last railroad, and Lee abandoned Petersburg and Richmond the next day.");
+export const sailorsCreek = planned("sailors-creek", "Sailor's Creek", "6 April 1865", ACW,
+  "Federal cavalry and infantry cut off the rear of Lee's retreating army and took Ewell and thousands of his men, close to a quarter of what Lee had left.");
+export const appomattox = planned("appomattox", "Appomattox Court House", "9 April 1865", ACW,
+  "Lee's last attempt to break out westward found the road blocked by Federal infantry, and that afternoon he surrendered the Army of Northern Virginia to Grant.");
+
+// Paintings for the American Civil War's battles still to come
+firstBullRun.art = {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Battle_of_Bull_Run-July_21st_1861-Federal_%28Gen._McDowell%29_..._Confederate_%28Gen._Beauregard%29_..._LCCN91481737.jpg/960px-Battle_of_Bull_Run-July_21st_1861-Federal_%28Gen._McDowell%29_..._Confederate_%28Gen._Beauregard%29_..._LCCN91481737.jpg",
+  "title": "The Battle of Bull Run",
+  "artist": "Kurz & Allison",
+  "date": "1889",
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Bull_Run-July_21st_1861-Federal_(Gen._McDowell)_..._Confederate_(Gen._Beauregard)_..._LCCN91481737.jpg"
+};
+wilsonsCreek.art = {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Battle_of_Wilson%27s_Creek-Aug._10%2C_1861-Union_%28Gen._Lyon%29_..._Conf._%28Gen._McCulloch%29_..._LCCN91482217.jpg/960px-Battle_of_Wilson%27s_Creek-Aug._10%2C_1861-Union_%28Gen._Lyon%29_..._Conf._%28Gen._McCulloch%29_..._LCCN91482217.jpg",
+  "title": "The Battle of Wilson's Creek",
+  "artist": "Kurz & Allison",
+  "date": "1893",
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Wilson%27s_Creek-Aug._10,_1861-Union_(Gen._Lyon)_..._Conf._(Gen._McCulloch)_..._LCCN91482217.jpg"
+};
+millSprings.art = {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Battle_of_Somerset_or_Mill_Springs%2C_Harper%27s_Weekly.jpg/960px-Battle_of_Somerset_or_Mill_Springs%2C_Harper%27s_Weekly.jpg",
+  "title": "The Battle of Mill Springs",
+  "artist": "Harper's Weekly",
+  "date": "1862",
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Somerset_or_Mill_Springs,_Harper%27s_Weekly.jpg"
+};
+fortDonelson.art = {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Battle_of_Fort_Donelson-Capture_of_Generals_S.B._Buckner_and_his_army%2C_February_16th_1862_LCCN91482118.jpg/960px-Battle_of_Fort_Donelson-Capture_of_Generals_S.B._Buckner_and_his_army%2C_February_16th_1862_LCCN91482118.jpg",
+  "title": "The Battle of Fort Donelson",
+  "artist": "Kurz & Allison",
+  "date": "1887",
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Fort_Donelson-Capture_of_Generals_S.B._Buckner_and_his_army,_February_16th_1862_LCCN91482118.jpg"
+};
+peaRidge.art = {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Battle_of_Pea_Ridge%2C_Ark._LCCN2013645343.jpg/960px-Battle_of_Pea_Ridge%2C_Ark._LCCN2013645343.jpg",
+  "title": "The Battle of Pea Ridge",
+  "artist": "Kurz & Allison",
+  "date": "1889",
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Pea_Ridge,_Ark._LCCN2013645343.jpg"
+};
+shiloh.art = {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Thure_de_Thulstrup_-_Battle_of_Shiloh.jpg/960px-Thure_de_Thulstrup_-_Battle_of_Shiloh.jpg",
+  "title": "The Battle of Shiloh",
+  "artist": "Thure de Thulstrup",
+  "date": "1888",
+  "page": "https://commons.wikimedia.org/wiki/File:Thure_de_Thulstrup_-_Battle_of_Shiloh.jpg"
+};
+sevenPines.art = {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Battle_of_Fair_Oaks%2C_Va._May_31st_1862_LCCN90709054.jpg/960px-Battle_of_Fair_Oaks%2C_Va._May_31st_1862_LCCN90709054.jpg",
+  "title": "The Battle of Fair Oaks",
+  "artist": "Currier & Ives",
+  "date": "1862",
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Fair_Oaks,_Va._May_31st_1862_LCCN90709054.jpg"
+};
+gainesMill.art = {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Battle_of_Gaines%27_Mill_22393u.jpg/960px-Battle_of_Gaines%27_Mill_22393u.jpg",
+  "title": "The Battle of Gaines' Mill",
+  "artist": "Alfred Waud",
+  "date": "1862",
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Gaines%27_Mill_22393u.jpg"
+};
+malvernHill.art = {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/The_battle_of_Malvern_Hill%2C_Va._July_1st_1862_LCCN90709064.jpg/960px-The_battle_of_Malvern_Hill%2C_Va._July_1st_1862_LCCN90709064.jpg",
+  "title": "The Battle of Malvern Hill",
+  "artist": "Currier & Ives",
+  "date": "1862",
+  "page": "https://commons.wikimedia.org/wiki/File:The_battle_of_Malvern_Hill,_Va._July_1st_1862_LCCN90709064.jpg"
+};
+secondManassas.art = {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/The_second_battle_of_Bull_Run%2C_fought_Augt._29th_1862._LCCN91721281.jpg/960px-The_second_battle_of_Bull_Run%2C_fought_Augt._29th_1862._LCCN91721281.jpg",
+  "title": "The Second Battle of Bull Run",
+  "artist": "Currier & Ives",
+  "date": "1862",
+  "page": "https://commons.wikimedia.org/wiki/File:The_second_battle_of_Bull_Run,_fought_Augt._29th_1862._LCCN91721281.jpg"
+};
+antietam.art = {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Thure_de_Thulstrup_-_Battle_of_Antietam.jpg/960px-Thure_de_Thulstrup_-_Battle_of_Antietam.jpg",
+  "title": "The Battle of Antietam",
+  "artist": "Thure de Thulstrup",
+  "date": "1887",
+  "page": "https://commons.wikimedia.org/wiki/File:Thure_de_Thulstrup_-_Battle_of_Antietam.jpg"
+};
+corinth.art = {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Second_Battle_of_Corinth.jpg/960px-Second_Battle_of_Corinth.jpg",
+  "title": "The Battle of Corinth",
+  "artist": "Kurz & Allison",
+  "date": "c. 1891",
+  "page": "https://commons.wikimedia.org/wiki/File:Second_Battle_of_Corinth.jpg"
+};
+perryville.art = {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Harpers-perryville-battle.jpg/960px-Harpers-perryville-battle.jpg",
+  "title": "The Battle of Perryville",
+  "artist": "Harper's Weekly",
+  "page": "https://commons.wikimedia.org/wiki/File:Harpers-perryville-battle.jpg"
+};
+fredericksburg.art = {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Battle_of_Fredericksburg-the_Army_o.t._Potomac_crossing_the_Rappahannock_in_the_morning_of_Dec._13%27_1862%2C_under_t._comd._of_Gen%27s_Burnside%2C_Sumner%2C_Hooker_%26_Franklin_LCCN91482051.jpg/960px-thumbnail.jpg",
+  "title": "The Battle of Fredericksburg",
+  "artist": "Kurz & Allison",
+  "date": "1888",
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Fredericksburg-the_Army_o.t._Potomac_crossing_the_Rappahannock_in_the_morning_of_Dec._13%27_1862,_under_t._comd._of_Gen%27s_Burnside,_Sumner,_Hooker_%26_Franklin_LCCN91482051.jpg"
+};
+stonesRiver.art = {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Rosecrans_at_Stones_River.jpg/960px-Rosecrans_at_Stones_River.jpg",
+  "title": "Rosecrans at Stones River",
+  "artist": "Kurz & Allison",
+  "date": "1891",
+  "page": "https://commons.wikimedia.org/wiki/File:Rosecrans_at_Stones_River.jpg"
+};
+chancellorsville.art = {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Battle_of_Chancellorsville_LCCN91482103.jpg/960px-Battle_of_Chancellorsville_LCCN91482103.jpg",
+  "title": "The Battle of Chancellorsville",
+  "artist": "Kurz & Allison",
+  "date": "1889",
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Chancellorsville_LCCN91482103.jpg"
+};
+championHill.art = {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Battle_of_Champion-Hills._-_DPLA_-_d72cefd7f9b00e74c6c511eb46fec65d.jpg/960px-Battle_of_Champion-Hills._-_DPLA_-_d72cefd7f9b00e74c6c511eb46fec65d.jpg",
+  "title": "The Battle of Champion Hill",
+  "artist": "Kurz & Allison",
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Champion-Hills._-_DPLA_-_d72cefd7f9b00e74c6c511eb46fec65d.jpg"
+};
+vicksburg.art = {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Siege_of_Vicksburg-13%2C_15%2C_%26_17_Corps%2C_Commanded_by_Gen._U.S._Grant%2C_assisted_by_the_Navy_under_Admiral_Porter-Surrender%2C_July_4%2C_1863_LCCN91481552.jpg/960px-Siege_of_Vicksburg-13%2C_15%2C_%26_17_Corps%2C_Commanded_by_Gen._U.S._Grant%2C_assisted_by_the_Navy_under_Admiral_Porter-Surrender%2C_July_4%2C_1863_LCCN91481552.jpg",
+  "title": "The Siege of Vicksburg",
+  "artist": "Kurz & Allison",
+  "date": "1888",
+  "page": "https://commons.wikimedia.org/wiki/File:Siege_of_Vicksburg-13,_15,_%26_17_Corps,_Commanded_by_Gen._U.S._Grant,_assisted_by_the_Navy_under_Admiral_Porter-Surrender,_July_4,_1863_LCCN91481552.jpg"
+};
+brandyStation.art = {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Cavalry_Charge_Near_Brandy_Station.jpg/960px-Cavalry_Charge_Near_Brandy_Station.jpg",
+  "title": "Cavalry Charge near Brandy Station",
+  "artist": "Edwin Forbes",
+  "date": "1864",
+  "page": "https://commons.wikimedia.org/wiki/File:Cavalry_Charge_Near_Brandy_Station.jpg"
+};
+gettysburg.art = {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Thure_de_Thulstrup_-_L._Prang_and_Co._-_Battle_of_Gettysburg_-_Restoration_by_Adam_Cuerden_%28cropped%29.jpg/960px-Thure_de_Thulstrup_-_L._Prang_and_Co._-_Battle_of_Gettysburg_-_Restoration_by_Adam_Cuerden_%28cropped%29.jpg",
+  "title": "Hancock at Gettysburg",
+  "artist": "Thure de Thulstrup",
+  "date": "1887",
+  "page": "https://commons.wikimedia.org/wiki/File:Thure_de_Thulstrup_-_L._Prang_and_Co._-_Battle_of_Gettysburg_-_Restoration_by_Adam_Cuerden_(cropped).jpg"
+};
+fortWagner.art = {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Storming_Fort_Wagner_LCCN2012647346.jpg/960px-Storming_Fort_Wagner_LCCN2012647346.jpg",
+  "title": "Storming Fort Wagner",
+  "artist": "Kurz & Allison",
+  "date": "1890",
+  "page": "https://commons.wikimedia.org/wiki/File:Storming_Fort_Wagner_LCCN2012647346.jpg"
+};
+chickamauga.art = {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Battle_of_Chickamauga-Sept._19%27_%26_20%27_1863-Federal_..._%28Gen._Rosecrans_com.%29_Confederate_..._%28Gen._Bragg_com.%29_LCCN91482113.jpg/960px-Battle_of_Chickamauga-Sept._19%27_%26_20%27_1863-Federal_..._%28Gen._Rosecrans_com.%29_Confederate_..._%28Gen._Bragg_com.%29_LCCN91482113.jpg",
+  "title": "The Battle of Chickamauga",
+  "artist": "Kurz & Allison",
+  "date": "1890",
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Chickamauga-Sept._19%27_%26_20%27_1863-Federal_..._(Gen._Rosecrans_com.)_Confederate_..._(Gen._Bragg_com.)_LCCN91482113.jpg"
+};
+chattanooga.art = {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Battle_of_Chattanooga_-_Thulstrup_%3B_Fac-simile_print_by_L._Prang_%26_Co._LCCN93510295.jpg/960px-Battle_of_Chattanooga_-_Thulstrup_%3B_Fac-simile_print_by_L._Prang_%26_Co._LCCN93510295.jpg",
+  "title": "The Battle of Chattanooga",
+  "artist": "Thure de Thulstrup",
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Chattanooga_-_Thulstrup_;_Fac-simile_print_by_L._Prang_%26_Co._LCCN93510295.jpg"
+};
+wilderness.art = {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Battle_of_the_Wilderness-Desperate_fight_on_the_Orange_C.H._Plank_Road%2C_near_Todd%27s_Tavern%2C_May_6th%2C_1864_LCCN91721585.jpg/960px-Battle_of_the_Wilderness-Desperate_fight_on_the_Orange_C.H._Plank_Road%2C_near_Todd%27s_Tavern%2C_May_6th%2C_1864_LCCN91721585.jpg",
+  "title": "The Battle of the Wilderness",
+  "artist": "Kurz & Allison",
+  "date": "1887",
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_the_Wilderness-Desperate_fight_on_the_Orange_C.H._Plank_Road,_near_Todd%27s_Tavern,_May_6th,_1864_LCCN91721585.jpg"
+};
+spotsylvania.art = {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Battle_of_Spottsylvania_by_Thure_de_Thulstrup.jpg/960px-Battle_of_Spottsylvania_by_Thure_de_Thulstrup.jpg",
+  "title": "The Battle of Spotsylvania",
+  "artist": "Thure de Thulstrup",
+  "date": "1887",
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Spottsylvania_by_Thure_de_Thulstrup.jpg"
+};
+coldHarbor.art = {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Battle_of_Cold_Harbor_by_Kurz_%26_Allison.jpg/960px-Battle_of_Cold_Harbor_by_Kurz_%26_Allison.jpg",
+  "title": "The Battle of Cold Harbor",
+  "artist": "Kurz & Allison",
+  "date": "1888",
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Cold_Harbor_by_Kurz_%26_Allison.jpg"
+};
+kennesawMountain.art = {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Battle_of_Kenesaw_Mountian.01850u.jpg/960px-Battle_of_Kenesaw_Mountian.01850u.jpg",
+  "title": "The Battle of Kennesaw Mountain",
+  "artist": "Kurz & Allison",
+  "date": "1891",
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Kenesaw_Mountian.01850u.jpg"
+};
+peachtreeCreek.art = {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Battle_of_Peach_Tree_Creek%2C_Georgia%2C_July_20%2C_1864_LCCN2017646908.jpg/960px-Battle_of_Peach_Tree_Creek%2C_Georgia%2C_July_20%2C_1864_LCCN2017646908.jpg",
+  "title": "The Battle of Peach Tree Creek",
+  "artist": "Adolph Metzner",
+  "date": "1864",
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Peach_Tree_Creek,_Georgia,_July_20,_1864_LCCN2017646908.jpg"
+};
+atlanta.art = {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Battle_of_Atlanta-Death_of_Gen._James_B._McPherson-July_22d_1864-Army_of_the_Tennessee_engaged_LCCN91482104.jpg/960px-Battle_of_Atlanta-Death_of_Gen._James_B._McPherson-July_22d_1864-Army_of_the_Tennessee_engaged_LCCN91482104.jpg",
+  "title": "The Battle of Atlanta",
+  "artist": "Kurz & Allison",
+  "date": "1888",
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Atlanta-Death_of_Gen._James_B._McPherson-July_22d_1864-Army_of_the_Tennessee_engaged_LCCN91482104.jpg"
+};
+cedarCreek.art = {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Battle_of_Cedar_Creek_by_Kurz_%26_Allison.jpg/960px-Battle_of_Cedar_Creek_by_Kurz_%26_Allison.jpg",
+  "title": "The Battle of Cedar Creek",
+  "artist": "Kurz & Allison",
+  "date": "c. 1890",
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Cedar_Creek_by_Kurz_%26_Allison.jpg"
+};
+franklin.art = {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Kurz_and_Allison_-_Battle_of_Franklin%2C_November_30%2C_1864.jpg/960px-Kurz_and_Allison_-_Battle_of_Franklin%2C_November_30%2C_1864.jpg",
+  "title": "The Battle of Franklin",
+  "artist": "Kurz & Allison",
+  "date": "1891",
+  "page": "https://commons.wikimedia.org/wiki/File:Kurz_and_Allison_-_Battle_of_Franklin,_November_30,_1864.jpg"
+};
+nashville.art = {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Battle_of_Nashville_Kurz_%26_Allison.jpg/960px-Battle_of_Nashville_Kurz_%26_Allison.jpg",
+  "title": "The Battle of Nashville",
+  "artist": "Kurz & Allison",
+  "date": "c. 1888",
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Nashville_Kurz_%26_Allison.jpg"
+};
+fiveForks.art = {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Battle_of_Five_Forks%2C_VA._-_DPLA_-_0abf06af147ceddd89561f07baa1b29f.jpg/960px-Battle_of_Five_Forks%2C_VA._-_DPLA_-_0abf06af147ceddd89561f07baa1b29f.jpg",
+  "title": "The Battle of Five Forks",
+  "artist": "Kurz & Allison",
+  "date": "1886",
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Five_Forks,_VA._-_DPLA_-_0abf06af147ceddd89561f07baa1b29f.jpg"
+};
+sailorsCreek.art = {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/April_6._Custer_ready_for_his_3rd_charge_at_Sailors_Creek_1865_LCCN2004660781.jpg/960px-April_6._Custer_ready_for_his_3rd_charge_at_Sailors_Creek_1865_LCCN2004660781.jpg",
+  "title": "Custer Ready for His Third Charge at Sailor's Creek",
+  "artist": "Alfred Waud",
+  "date": "1865",
+  "page": "https://commons.wikimedia.org/wiki/File:April_6._Custer_ready_for_his_3rd_charge_at_Sailors_Creek_1865_LCCN2004660781.jpg"
+};
+appomattox.art = {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Alonzo_Chappel_-_Lee_Surrendering_to_Grant_at_Appomattox_-_Smithsonian_American_Art_Museum.jpg/960px-Alonzo_Chappel_-_Lee_Surrendering_to_Grant_at_Appomattox_-_Smithsonian_American_Art_Museum.jpg",
+  "title": "Lee Surrendering to Grant at Appomattox",
+  "artist": "Alonzo Chappel",
+  "date": "c. 1870",
+  "page": "https://commons.wikimedia.org/wiki/File:Alonzo_Chappel_-_Lee_Surrendering_to_Grant_at_Appomattox_-_Smithsonian_American_Art_Museum.jpg"
+};
