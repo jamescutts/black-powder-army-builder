@@ -702,9 +702,11 @@ function rulesIssues(nation: Nation, roster: RosterState): ValidationIssue[] {
   // ─── How many generals may (or must) have each Staff Rating (Glory Hallelujah!) ───
   const ratingLimits = (nation.commanderRatingLimits ?? []).filter((l) => limitInPeriod(l.periods, roster.period));
   if (ratingLimits.length) {
+    // Famous generals are their own choice, outside these limits
     const ratingOf = (line: RosterUnitLine | null | undefined) => {
       const unit = line && nation.units.find((u) => u.id === line.unitId);
-      return unit?.staffRating ?? unit?.variants?.find((v) => v.label === line?.variantLabel)?.staffRating;
+      const variant = unit?.variants?.find((v) => v.label === line?.variantLabel);
+      return variant?.famous ? undefined : (unit?.staffRating ?? variant?.staffRating);
     };
     const ratings = [...roster.commandItems, ...roster.brigadeInstances.map((bi) => bi.commanderLine)].map(ratingOf);
     for (const limit of ratingLimits) {

@@ -6,6 +6,11 @@ export interface UnitVariant {
   cost: number;
   /** Staff rating for this variant (commanders only), e.g. 7, 8, or 9 */
   staffRating?: number;
+  /**
+   * A famous general (Lee, Custer), bought at his own cost and outside the list's limits on how many
+   * generals may have each Staff Rating
+   */
+  famous?: boolean;
   /** Optional stat overrides for this variant, merged over the base unit stats */
   handToHand?: string;
   shooting?: string;

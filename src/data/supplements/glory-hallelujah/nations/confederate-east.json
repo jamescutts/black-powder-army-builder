@@ -64,6 +64,41 @@
           "label": "Staff rating 9",
           "cost": 85,
           "staffRating": 9
+        },
+        {
+          "label": "Robert E. Lee, to June 1863 (Staff rating 10)",
+          "cost": 120,
+          "staffRating": 10,
+          "famous": true,
+          "periods": ["1862", "1863"]
+        },
+        {
+          "label": "Robert E. Lee, from July 1863 (Staff rating 9)",
+          "cost": 100,
+          "staffRating": 9,
+          "famous": true,
+          "periods": ["1863", "1864", "1865"]
+        },
+        {
+          "label": "Thomas J. \"Stonewall\" Jackson (Staff rating 9)",
+          "cost": 90,
+          "staffRating": 9,
+          "famous": true,
+          "periods": ["1862", "1863"]
+        },
+        {
+          "label": "James Longstreet (Staff rating 8)",
+          "cost": 85,
+          "staffRating": 8,
+          "famous": true,
+          "periods": ["1862", "1863", "1864", "1865"]
+        },
+        {
+          "label": "John Bell Hood (Staff rating 8)",
+          "cost": 80,
+          "staffRating": 8,
+          "famous": true,
+          "periods": ["1863"]
         }
       ]
     },
@@ -95,6 +130,88 @@
           "label": "Staff rating 9",
           "cost": 85,
           "staffRating": 9
+        },
+        {
+          "label": "John Bell Hood (Staff rating 8)",
+          "cost": 80,
+          "staffRating": 8,
+          "famous": true,
+          "periods": ["1862", "1863"]
+        }
+      ]
+    },
+    {
+      "id": "ce-cavalry-general",
+      "name": "Cavalry Brigade General",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Staff rating 7",
+          "cost": 60,
+          "staffRating": 7,
+          "periods": ["1861", "1862", "1863", "1864"]
+        },
+        {
+          "label": "Staff rating 7 (1865)",
+          "cost": 70,
+          "staffRating": 7,
+          "periods": ["1865"]
+        },
+        {
+          "label": "Staff rating 8",
+          "cost": 70,
+          "staffRating": 8
+        },
+        {
+          "label": "Staff rating 9",
+          "cost": 85,
+          "staffRating": 9
+        },
+        {
+          "label": "J. E. B. Stuart (Staff rating 9)",
+          "cost": 90,
+          "staffRating": 9,
+          "famous": true
+        }
+      ]
+    },
+    {
+      "id": "ce-stonewall-general",
+      "name": "Stonewall Brigade General",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Staff rating 7",
+          "cost": 60,
+          "staffRating": 7,
+          "periods": ["1861", "1862", "1863", "1864"]
+        },
+        {
+          "label": "Staff rating 7 (1865)",
+          "cost": 70,
+          "staffRating": 7,
+          "periods": ["1865"]
+        },
+        {
+          "label": "Staff rating 8",
+          "cost": 70,
+          "staffRating": 8
+        },
+        {
+          "label": "Staff rating 9",
+          "cost": 85,
+          "staffRating": 9
+        },
+        {
+          "label": "Thomas J. Jackson (Staff rating 9)",
+          "cost": 90,
+          "staffRating": 9,
+          "famous": true,
+          "periods": ["1861"]
         }
       ]
     },
@@ -425,6 +542,191 @@
       "morale": "4+",
       "stamina": "3",
       "cost": 41
+    },
+    {
+      "id": "ce-stonewall-brigade-sb",
+      "name": "Stonewall Brigade Infantry, Smoothbore",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "3+",
+      "stamina": "4",
+      "cost": 44
+    },
+    {
+      "id": "ce-stonewall-brigade-rm",
+      "name": "Stonewall Brigade Infantry, Rifled",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Rifled Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "3+",
+      "stamina": "4",
+      "cost": 47
+    },
+    {
+      "id": "ce-stonewall-brigade-bty",
+      "name": "Rockbridge Artillery",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "6 pdr Smoothbore",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "4+",
+      "stamina": "2",
+      "cost": 23
+    },
+    {
+      "id": "ce-foot-cavalry-sb",
+      "name": "Foot Cavalry Infantry, Smoothbore",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "3+",
+      "stamina": "4",
+      "cost": 44
+    },
+    {
+      "id": "ce-foot-cavalry-rm",
+      "name": "Foot Cavalry Infantry, Rifled",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Rifled Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "3+",
+      "stamina": "4",
+      "cost": 47
+    },
+    {
+      "id": "ce-texas-brigade-sb",
+      "name": "Texas Brigade Infantry, Smoothbore",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "3+",
+      "stamina": "4",
+      "special": ["Rebel Yell", "Uppity"],
+      "cost": 48
+    },
+    {
+      "id": "ce-texas-brigade-rm",
+      "name": "Texas Brigade Infantry, Rifled",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Rifled Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "3+",
+      "stamina": "4",
+      "special": ["Rebel Yell", "Uppity"],
+      "cost": 51
+    },
+    {
+      "id": "ce-texas-brigade-late-rm",
+      "name": "Texas Brigade Infantry, Rifled",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Rifled Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "3+",
+      "stamina": "4",
+      "special": ["Rebel Yell", "Uppity"],
+      "cost": 51
+    },
+    {
+      "id": "ce-barksdale-rm",
+      "name": "Mississippi Infantry",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Rifled Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "3+",
+      "stamina": "4",
+      "special": ["Rebel Yell", "Uppity"],
+      "cost": 51
+    },
+    {
+      "id": "ce-pickett-rm",
+      "name": "Virginia Infantry (Pickett's)",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Rifled Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "3",
+      "cost": 39
+    },
+    {
+      "id": "ce-elite-anv-rm",
+      "name": "Elite ANV Infantry",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Rifled Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "3",
+      "cost": 39
+    },
+    {
+      "id": "ce-jenkins-cav",
+      "name": "Jenkins's Mounted Infantry",
+      "category": "Cavalry",
+      "type": "Cavalry",
+      "armament": "Rifled Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "3",
+      "cost": 45
+    },
+    {
+      "id": "ce-jenkins-bty",
+      "name": "Horse Artillery, 12 pdr Howitzer",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "12 pdr Howitzer",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "4+",
+      "stamina": "2",
+      "special": ["Horse Artillery", "Howitzer: ignores overhead fire restrictions"],
+      "cost": 37
+    },
+    {
+      "id": "ce-stuart-cavalry-sbc",
+      "name": "Elite Cavalry, Smoothbore Carbine",
+      "category": "Cavalry",
+      "type": "Cavalry",
+      "armament": "Smoothbore Carbine",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "3+",
+      "stamina": "4",
+      "cost": 47
+    },
+    {
+      "id": "ce-stuart-cavalry-rc",
+      "name": "Elite Cavalry, Rifled Carbine",
+      "category": "Cavalry",
+      "type": "Cavalry",
+      "armament": "Rifled Carbine",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "3+",
+      "stamina": "4",
+      "cost": 50
     }
   ],
   "brigades": [
@@ -470,7 +772,7 @@
           "id": "unreliable",
           "label": "Unreliable",
           "cost": -5,
-          "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"],
+          "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-stonewall-brigade-sb", "ce-stonewall-brigade-rm", "ce-stonewall-brigade-bty", "ce-foot-cavalry-sb", "ce-foot-cavalry-rm", "ce-texas-brigade-sb", "ce-texas-brigade-rm", "ce-texas-brigade-late-rm", "ce-barksdale-rm", "ce-pickett-rm", "ce-elite-anv-rm", "ce-jenkins-cav", "ce-jenkins-bty", "ce-stuart-cavalry-sbc", "ce-stuart-cavalry-rc"],
           "group": "special",
           "addSpecial": ["Unreliable"],
           "periods": ["1861", "1862"],
@@ -850,7 +1152,7 @@
             },
             "1864": {
               "cost": 5,
-              "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"],
+              "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-stonewall-brigade-sb", "ce-stonewall-brigade-rm", "ce-stonewall-brigade-bty", "ce-foot-cavalry-sb", "ce-foot-cavalry-rm", "ce-texas-brigade-sb", "ce-texas-brigade-rm", "ce-texas-brigade-late-rm", "ce-barksdale-rm", "ce-pickett-rm", "ce-elite-anv-rm", "ce-jenkins-cav", "ce-jenkins-bty", "ce-stuart-cavalry-sbc", "ce-stuart-cavalry-rc"],
               "limit": {
                 "share": {
                   "fraction": 0.5
@@ -860,7 +1162,7 @@
             },
             "1865": {
               "cost": 5,
-              "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"]
+              "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-stonewall-brigade-sb", "ce-stonewall-brigade-rm", "ce-stonewall-brigade-bty", "ce-foot-cavalry-sb", "ce-foot-cavalry-rm", "ce-texas-brigade-sb", "ce-texas-brigade-rm", "ce-texas-brigade-late-rm", "ce-barksdale-rm", "ce-pickett-rm", "ce-elite-anv-rm", "ce-jenkins-cav", "ce-jenkins-bty", "ce-stuart-cavalry-sbc", "ce-stuart-cavalry-rc"]
             }
           }
         },
@@ -888,7 +1190,7 @@
           "id": "horse-artillery",
           "label": "Horse Artillery",
           "cost": 5,
-          "appliesTo": ["ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"],
+          "appliesTo": ["ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-stonewall-brigade-bty", "ce-jenkins-bty"],
           "group": "special",
           "addSpecial": ["Horse Artillery"],
           "limit": {
@@ -946,7 +1248,7 @@
       "name": "Cavalry Brigade",
       "min": 0,
       "max": 30,
-      "commanderUnitId": "ce-brigade-general",
+      "commanderUnitId": "ce-cavalry-general",
       "slots": [
         {
           "label": "Cavalry Regiments",
@@ -991,7 +1293,7 @@
           "id": "unreliable",
           "label": "Unreliable",
           "cost": -5,
-          "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"],
+          "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-stonewall-brigade-sb", "ce-stonewall-brigade-rm", "ce-stonewall-brigade-bty", "ce-foot-cavalry-sb", "ce-foot-cavalry-rm", "ce-texas-brigade-sb", "ce-texas-brigade-rm", "ce-texas-brigade-late-rm", "ce-barksdale-rm", "ce-pickett-rm", "ce-elite-anv-rm", "ce-jenkins-cav", "ce-jenkins-bty", "ce-stuart-cavalry-sbc", "ce-stuart-cavalry-rc"],
           "group": "special",
           "addSpecial": ["Unreliable"],
           "periods": ["1861", "1862"],
@@ -1371,7 +1673,7 @@
             },
             "1864": {
               "cost": 5,
-              "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"],
+              "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-stonewall-brigade-sb", "ce-stonewall-brigade-rm", "ce-stonewall-brigade-bty", "ce-foot-cavalry-sb", "ce-foot-cavalry-rm", "ce-texas-brigade-sb", "ce-texas-brigade-rm", "ce-texas-brigade-late-rm", "ce-barksdale-rm", "ce-pickett-rm", "ce-elite-anv-rm", "ce-jenkins-cav", "ce-jenkins-bty", "ce-stuart-cavalry-sbc", "ce-stuart-cavalry-rc"],
               "limit": {
                 "share": {
                   "fraction": 0.5
@@ -1381,7 +1683,7 @@
             },
             "1865": {
               "cost": 5,
-              "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"]
+              "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-stonewall-brigade-sb", "ce-stonewall-brigade-rm", "ce-stonewall-brigade-bty", "ce-foot-cavalry-sb", "ce-foot-cavalry-rm", "ce-texas-brigade-sb", "ce-texas-brigade-rm", "ce-texas-brigade-late-rm", "ce-barksdale-rm", "ce-pickett-rm", "ce-elite-anv-rm", "ce-jenkins-cav", "ce-jenkins-bty", "ce-stuart-cavalry-sbc", "ce-stuart-cavalry-rc"]
             }
           }
         },
@@ -1409,7 +1711,7 @@
           "id": "horse-artillery",
           "label": "Horse Artillery",
           "cost": 5,
-          "appliesTo": ["ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"],
+          "appliesTo": ["ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-stonewall-brigade-bty", "ce-jenkins-bty"],
           "group": "special",
           "addSpecial": ["Horse Artillery"],
           "limit": {
@@ -1502,7 +1804,7 @@
           "id": "unreliable",
           "label": "Unreliable",
           "cost": -5,
-          "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"],
+          "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-stonewall-brigade-sb", "ce-stonewall-brigade-rm", "ce-stonewall-brigade-bty", "ce-foot-cavalry-sb", "ce-foot-cavalry-rm", "ce-texas-brigade-sb", "ce-texas-brigade-rm", "ce-texas-brigade-late-rm", "ce-barksdale-rm", "ce-pickett-rm", "ce-elite-anv-rm", "ce-jenkins-cav", "ce-jenkins-bty", "ce-stuart-cavalry-sbc", "ce-stuart-cavalry-rc"],
           "group": "special",
           "addSpecial": ["Unreliable"],
           "periods": ["1861", "1862"],
@@ -1882,7 +2184,7 @@
             },
             "1864": {
               "cost": 5,
-              "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"],
+              "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-stonewall-brigade-sb", "ce-stonewall-brigade-rm", "ce-stonewall-brigade-bty", "ce-foot-cavalry-sb", "ce-foot-cavalry-rm", "ce-texas-brigade-sb", "ce-texas-brigade-rm", "ce-texas-brigade-late-rm", "ce-barksdale-rm", "ce-pickett-rm", "ce-elite-anv-rm", "ce-jenkins-cav", "ce-jenkins-bty", "ce-stuart-cavalry-sbc", "ce-stuart-cavalry-rc"],
               "limit": {
                 "share": {
                   "fraction": 0.5
@@ -1892,7 +2194,7 @@
             },
             "1865": {
               "cost": 5,
-              "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"]
+              "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-stonewall-brigade-sb", "ce-stonewall-brigade-rm", "ce-stonewall-brigade-bty", "ce-foot-cavalry-sb", "ce-foot-cavalry-rm", "ce-texas-brigade-sb", "ce-texas-brigade-rm", "ce-texas-brigade-late-rm", "ce-barksdale-rm", "ce-pickett-rm", "ce-elite-anv-rm", "ce-jenkins-cav", "ce-jenkins-bty", "ce-stuart-cavalry-sbc", "ce-stuart-cavalry-rc"]
             }
           }
         },
@@ -1920,7 +2222,7 @@
           "id": "horse-artillery",
           "label": "Horse Artillery",
           "cost": 5,
-          "appliesTo": ["ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"],
+          "appliesTo": ["ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-stonewall-brigade-bty", "ce-jenkins-bty"],
           "group": "special",
           "addSpecial": ["Horse Artillery"],
           "limit": {
@@ -2038,7 +2340,7 @@
           "id": "unreliable",
           "label": "Unreliable",
           "cost": -5,
-          "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"],
+          "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-stonewall-brigade-sb", "ce-stonewall-brigade-rm", "ce-stonewall-brigade-bty", "ce-foot-cavalry-sb", "ce-foot-cavalry-rm", "ce-texas-brigade-sb", "ce-texas-brigade-rm", "ce-texas-brigade-late-rm", "ce-barksdale-rm", "ce-pickett-rm", "ce-elite-anv-rm", "ce-jenkins-cav", "ce-jenkins-bty", "ce-stuart-cavalry-sbc", "ce-stuart-cavalry-rc"],
           "group": "special",
           "addSpecial": ["Unreliable"],
           "periods": ["1861", "1862"],
@@ -2418,7 +2720,7 @@
             },
             "1864": {
               "cost": 5,
-              "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"],
+              "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-stonewall-brigade-sb", "ce-stonewall-brigade-rm", "ce-stonewall-brigade-bty", "ce-foot-cavalry-sb", "ce-foot-cavalry-rm", "ce-texas-brigade-sb", "ce-texas-brigade-rm", "ce-texas-brigade-late-rm", "ce-barksdale-rm", "ce-pickett-rm", "ce-elite-anv-rm", "ce-jenkins-cav", "ce-jenkins-bty", "ce-stuart-cavalry-sbc", "ce-stuart-cavalry-rc"],
               "limit": {
                 "share": {
                   "fraction": 0.5
@@ -2428,7 +2730,7 @@
             },
             "1865": {
               "cost": 5,
-              "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"]
+              "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-stonewall-brigade-sb", "ce-stonewall-brigade-rm", "ce-stonewall-brigade-bty", "ce-foot-cavalry-sb", "ce-foot-cavalry-rm", "ce-texas-brigade-sb", "ce-texas-brigade-rm", "ce-texas-brigade-late-rm", "ce-barksdale-rm", "ce-pickett-rm", "ce-elite-anv-rm", "ce-jenkins-cav", "ce-jenkins-bty", "ce-stuart-cavalry-sbc", "ce-stuart-cavalry-rc"]
             }
           }
         },
@@ -2456,7 +2758,7 @@
           "id": "horse-artillery",
           "label": "Horse Artillery",
           "cost": 5,
-          "appliesTo": ["ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"],
+          "appliesTo": ["ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-stonewall-brigade-bty", "ce-jenkins-bty"],
           "group": "special",
           "addSpecial": ["Horse Artillery"],
           "limit": {
@@ -2508,6 +2810,690 @@
           }
         }
       ]
+    },
+    {
+      "id": "ce-stonewall-brigade",
+      "name": "The Stonewall Brigade",
+      "min": 0,
+      "max": 1,
+      "commanderUnitId": "ce-stonewall-general",
+      "slots": [
+        {
+          "label": "Virginia Infantry Regiments",
+          "unitIds": ["ce-stonewall-brigade-sb", "ce-stonewall-brigade-rm"],
+          "min": 2,
+          "max": 5,
+          "unitLimits": [
+            {
+              "unitId": "ce-stonewall-brigade-sb",
+              "max": 3
+            },
+            {
+              "unitId": "ce-stonewall-brigade-rm",
+              "max": 2
+            }
+          ]
+        },
+        {
+          "label": "Battery",
+          "unitIds": ["ce-stonewall-brigade-bty"],
+          "min": 0,
+          "max": 1
+        }
+      ],
+      "options": [
+        {
+          "id": "stonewall-brigade-brave",
+          "label": "Brave",
+          "cost": 5,
+          "appliesTo": ["ce-stonewall-brigade-sb", "ce-stonewall-brigade-rm", "ce-stonewall-brigade-bty"],
+          "addSpecial": ["Brave"]
+        },
+        {
+          "id": "stonewall-brigade-elite6",
+          "label": "Elite 6",
+          "cost": 2,
+          "appliesTo": ["ce-stonewall-brigade-sb", "ce-stonewall-brigade-rm", "ce-stonewall-brigade-bty"],
+          "group": "elite",
+          "addSpecial": ["Elite 6"]
+        },
+        {
+          "id": "stonewall-brigade-elite5",
+          "label": "Elite 5+",
+          "cost": 4,
+          "appliesTo": ["ce-stonewall-brigade-sb", "ce-stonewall-brigade-rm", "ce-stonewall-brigade-bty"],
+          "group": "elite",
+          "addSpecial": ["Elite 5+"]
+        },
+        {
+          "id": "stonewall-brigade-tough",
+          "label": "Tough Fighters",
+          "cost": 1,
+          "appliesTo": ["ce-stonewall-brigade-sb", "ce-stonewall-brigade-rm"],
+          "group": "yell-or-tough",
+          "addSpecial": ["Tough Fighters"]
+        },
+        {
+          "id": "stonewall-brigade-rebel",
+          "label": "Rebel Yell",
+          "cost": 3,
+          "appliesTo": ["ce-stonewall-brigade-sb", "ce-stonewall-brigade-rm"],
+          "group": "yell-or-tough",
+          "addSpecial": ["Rebel Yell"]
+        },
+        {
+          "id": "stonewall-brigade-stubborn",
+          "label": "Stubborn",
+          "cost": 5,
+          "appliesTo": ["ce-stonewall-brigade-sb", "ce-stonewall-brigade-rm"],
+          "addSpecial": ["Stubborn"]
+        }
+      ],
+      "note": "The 2nd, 4th, 5th, 27th and 33rd Virginia, from First Manassas to April 1863; from May 1863 it's taken from the main list. Jackson may lead it in 1861. The book names no battery: the Rockbridge Artillery served with it.",
+      "periods": ["1861", "1862", "1863"]
+    },
+    {
+      "id": "ce-foot-cavalry",
+      "name": "Jackson's Foot Cavalry",
+      "min": 0,
+      "max": 3,
+      "commanderUnitId": "ce-brigade-general",
+      "slots": [
+        {
+          "label": "Infantry Regiments",
+          "unitIds": ["ce-foot-cavalry-sb", "ce-foot-cavalry-rm"],
+          "min": 2,
+          "max": 5,
+          "unitLimits": [
+            {
+              "unitId": "ce-foot-cavalry-sb",
+              "max": 3
+            },
+            {
+              "unitId": "ce-foot-cavalry-rm",
+              "max": 2
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "foot-cavalry-brave",
+          "label": "Brave",
+          "cost": 5,
+          "appliesTo": ["ce-foot-cavalry-sb", "ce-foot-cavalry-rm"],
+          "addSpecial": ["Brave"],
+          "limit": {
+            "share": {
+              "fraction": 0.5
+            },
+            "armyWide": true
+          }
+        },
+        {
+          "id": "foot-cavalry-elite6",
+          "label": "Elite 6",
+          "cost": 2,
+          "appliesTo": ["ce-foot-cavalry-sb", "ce-foot-cavalry-rm"],
+          "group": "elite",
+          "addSpecial": ["Elite 6"],
+          "limit": {
+            "share": {
+              "fraction": 0.5
+            },
+            "armyWide": true
+          }
+        },
+        {
+          "id": "foot-cavalry-elite5",
+          "label": "Elite 5+",
+          "cost": 4,
+          "appliesTo": ["ce-foot-cavalry-sb", "ce-foot-cavalry-rm"],
+          "group": "elite",
+          "addSpecial": ["Elite 5+"],
+          "limit": {
+            "share": {
+              "fraction": 0.3333333333333333
+            },
+            "armyWide": true
+          }
+        },
+        {
+          "id": "foot-cavalry-rebel",
+          "label": "Rebel Yell",
+          "cost": 3,
+          "appliesTo": ["ce-foot-cavalry-sb", "ce-foot-cavalry-rm"],
+          "group": "yell-or-tough",
+          "addSpecial": ["Rebel Yell"]
+        },
+        {
+          "id": "foot-cavalry-tough",
+          "label": "Tough Fighters",
+          "cost": 1,
+          "appliesTo": ["ce-foot-cavalry-sb", "ce-foot-cavalry-rm"],
+          "group": "yell-or-tough",
+          "addSpecial": ["Tough Fighters"],
+          "limit": {
+            "share": {
+              "fraction": 0.5
+            },
+            "armyWide": true
+          }
+        },
+        {
+          "id": "foot-cavalry-stubborn",
+          "label": "Stubborn",
+          "cost": 5,
+          "appliesTo": ["ce-foot-cavalry-sb", "ce-foot-cavalry-rm"],
+          "addSpecial": ["Stubborn"],
+          "limit": {
+            "share": {
+              "fraction": 0.5
+            },
+            "armyWide": true
+          }
+        }
+      ],
+      "note": "Jackson's command in the Shenandoah Valley: up to three brigades. Up to five regiments may take two special rules, the rest one each.",
+      "periods": ["1862"]
+    },
+    {
+      "id": "ce-texas-brigade",
+      "name": "The Texas Brigade",
+      "min": 0,
+      "max": 1,
+      "commanderUnitId": "ce-brigade-general",
+      "slots": [
+        {
+          "label": "Infantry Regiments",
+          "unitIds": ["ce-texas-brigade-sb", "ce-texas-brigade-rm"],
+          "min": 2,
+          "max": 5,
+          "unitLimits": [
+            {
+              "unitId": "ce-texas-brigade-sb",
+              "max": 2
+            },
+            {
+              "unitId": "ce-texas-brigade-rm",
+              "max": 3
+            }
+          ],
+          "periodOverrides": {
+            "1863": {
+              "max": 4
+            }
+          }
+        }
+      ],
+      "options": [
+        {
+          "id": "texas-brigade-brave",
+          "label": "Brave",
+          "cost": 5,
+          "appliesTo": ["ce-texas-brigade-sb", "ce-texas-brigade-rm"],
+          "addSpecial": ["Brave"]
+        },
+        {
+          "id": "texas-brigade-elite6",
+          "label": "Elite 6",
+          "cost": 2,
+          "appliesTo": ["ce-texas-brigade-sb", "ce-texas-brigade-rm"],
+          "group": "elite",
+          "addSpecial": ["Elite 6"]
+        },
+        {
+          "id": "texas-brigade-elite5",
+          "label": "Elite 5+",
+          "cost": 4,
+          "appliesTo": ["ce-texas-brigade-sb", "ce-texas-brigade-rm"],
+          "group": "elite",
+          "addSpecial": ["Elite 5+"]
+        },
+        {
+          "id": "texas-brigade-stubborn",
+          "label": "Stubborn",
+          "cost": 5,
+          "appliesTo": ["ce-texas-brigade-sb", "ce-texas-brigade-rm"],
+          "addSpecial": ["Stubborn"]
+        },
+        {
+          "id": "texas-brigade-tough",
+          "label": "Tough Fighters",
+          "cost": 1,
+          "appliesTo": ["ce-texas-brigade-sb", "ce-texas-brigade-rm"],
+          "addSpecial": ["Tough Fighters"],
+          "limit": {
+            "share": {
+              "fraction": 0.5
+            },
+            "armyWide": true
+          }
+        }
+      ],
+      "note": "Hood's, then Robertson's, Texans of the Army of Northern Virginia: up to five regiments until December 1862, four after.",
+      "periods": ["1862", "1863"]
+    },
+    {
+      "id": "ce-texas-brigade-late",
+      "name": "The Texas Brigade (1864 and beyond)",
+      "min": 0,
+      "max": 1,
+      "commanderUnitId": "ce-brigade-general",
+      "slots": [
+        {
+          "label": "Infantry Regiments",
+          "unitIds": ["ce-texas-brigade-late-rm"],
+          "min": 2,
+          "max": 4
+        }
+      ],
+      "options": [
+        {
+          "id": "texas-brigade-late-brave",
+          "label": "Brave",
+          "cost": 5,
+          "appliesTo": ["ce-texas-brigade-late-rm"],
+          "group": "special",
+          "addSpecial": ["Brave"]
+        },
+        {
+          "id": "texas-brigade-late-rebel",
+          "label": "Rebel Yell",
+          "cost": 5,
+          "appliesTo": ["ce-texas-brigade-late-rm"],
+          "group": "special",
+          "addSpecial": ["Rebel Yell"]
+        },
+        {
+          "id": "texas-brigade-late-elite5",
+          "label": "Elite 5+",
+          "cost": 4,
+          "appliesTo": ["ce-texas-brigade-late-rm"],
+          "group": "special",
+          "addSpecial": ["Elite 5+"]
+        },
+        {
+          "id": "texas-brigade-late-stubborn",
+          "label": "Stubborn",
+          "cost": 5,
+          "appliesTo": ["ce-texas-brigade-late-rm"],
+          "group": "special",
+          "addSpecial": ["Stubborn"]
+        },
+        {
+          "id": "texas-brigade-late-tough",
+          "label": "Tough Fighters",
+          "cost": 1,
+          "appliesTo": ["ce-texas-brigade-late-rm"],
+          "group": "special",
+          "addSpecial": ["Tough Fighters"],
+          "limit": {
+            "share": {
+              "fraction": 0.5
+            },
+            "armyWide": true
+          }
+        },
+        {
+          "id": "texas-brigade-late-elephant",
+          "label": "Seen the Elephant",
+          "cost": -2,
+          "appliesTo": ["ce-texas-brigade-late-rm"],
+          "group": "special",
+          "addSpecial": ["Seen the Elephant"]
+        }
+      ],
+      "note": "Gregg's Texans in the Wilderness and after: still above average, but past their best.",
+      "periods": ["1864", "1865"]
+    },
+    {
+      "id": "ce-barksdale",
+      "name": "Barksdale's Mississippians",
+      "min": 0,
+      "max": 1,
+      "commanderUnitId": "ce-brigade-general",
+      "slots": [
+        {
+          "label": "Mississippi Infantry Regiments",
+          "unitIds": ["ce-barksdale-rm"],
+          "min": 2,
+          "max": 4
+        }
+      ],
+      "options": [
+        {
+          "id": "barksdale-brave",
+          "label": "Brave",
+          "cost": 5,
+          "appliesTo": ["ce-barksdale-rm"],
+          "addSpecial": ["Brave"]
+        },
+        {
+          "id": "barksdale-elite6",
+          "label": "Elite 6",
+          "cost": 2,
+          "appliesTo": ["ce-barksdale-rm"],
+          "group": "elite",
+          "addSpecial": ["Elite 6"]
+        },
+        {
+          "id": "barksdale-stubborn",
+          "label": "Stubborn",
+          "cost": 5,
+          "appliesTo": ["ce-barksdale-rm"],
+          "addSpecial": ["Stubborn"]
+        }
+      ],
+      "note": "The 13th, 17th, 18th and 21st Mississippi of Longstreet's corps, who took the Peach Orchard at Gettysburg.",
+      "periods": ["1863"]
+    },
+    {
+      "id": "ce-pickett",
+      "name": "Pickett's Division Brigade",
+      "min": 0,
+      "max": 3,
+      "commanderUnitId": "ce-brigade-general",
+      "slots": [
+        {
+          "label": "Virginia Infantry Regiments",
+          "unitIds": ["ce-pickett-rm"],
+          "min": 2,
+          "max": 5
+        }
+      ],
+      "options": [
+        {
+          "id": "pickett-brave",
+          "label": "Brave",
+          "cost": 5,
+          "appliesTo": ["ce-pickett-rm"],
+          "addSpecial": ["Brave"]
+        },
+        {
+          "id": "pickett-elite5",
+          "label": "Elite 5+",
+          "cost": 4,
+          "appliesTo": ["ce-pickett-rm"],
+          "group": "elite",
+          "addSpecial": ["Elite 5+"]
+        },
+        {
+          "id": "pickett-rebel",
+          "label": "Rebel Yell",
+          "cost": 3,
+          "appliesTo": ["ce-pickett-rm"],
+          "group": "yell-or-tough",
+          "addSpecial": ["Rebel Yell"]
+        },
+        {
+          "id": "pickett-tough",
+          "label": "Tough Fighters",
+          "cost": 1,
+          "appliesTo": ["ce-pickett-rm"],
+          "group": "yell-or-tough",
+          "addSpecial": ["Tough Fighters"]
+        },
+        {
+          "id": "pickett-stubborn",
+          "label": "Stubborn",
+          "cost": 5,
+          "appliesTo": ["ce-pickett-rm"],
+          "addSpecial": ["Stubborn"]
+        }
+      ],
+      "note": "Garnett's, Kemper's and Armistead's brigades of five Virginia regiments each.",
+      "periods": ["1863"]
+    },
+    {
+      "id": "ce-elite-anv",
+      "name": "Elite Brigade of the ANV",
+      "min": 0,
+      "max": 4,
+      "commanderUnitId": "ce-brigade-general",
+      "slots": [
+        {
+          "label": "Infantry Regiments",
+          "unitIds": ["ce-elite-anv-rm"],
+          "min": 4,
+          "max": 6
+        }
+      ],
+      "options": [
+        {
+          "id": "elite-anv-brave",
+          "label": "Brave",
+          "cost": 5,
+          "appliesTo": ["ce-elite-anv-rm"],
+          "addSpecial": ["Brave"],
+          "limit": {
+            "share": {
+              "fraction": 0.5
+            },
+            "armyWide": true
+          }
+        },
+        {
+          "id": "elite-anv-elite6",
+          "label": "Elite 6",
+          "cost": 2,
+          "appliesTo": ["ce-elite-anv-rm"],
+          "group": "elite",
+          "addSpecial": ["Elite 6"]
+        },
+        {
+          "id": "elite-anv-rebel",
+          "label": "Rebel Yell",
+          "cost": 3,
+          "appliesTo": ["ce-elite-anv-rm"],
+          "group": "yell-or-tough",
+          "addSpecial": ["Rebel Yell"],
+          "limit": {
+            "share": {
+              "fraction": 0.5
+            },
+            "armyWide": true
+          }
+        },
+        {
+          "id": "elite-anv-tough",
+          "label": "Tough Fighters",
+          "cost": 1,
+          "appliesTo": ["ce-elite-anv-rm"],
+          "group": "yell-or-tough",
+          "addSpecial": ["Tough Fighters"]
+        },
+        {
+          "id": "elite-anv-stubborn",
+          "label": "Stubborn",
+          "cost": 5,
+          "appliesTo": ["ce-elite-anv-rm"],
+          "addSpecial": ["Stubborn"]
+        }
+      ],
+      "note": "Benning's, Kershaw's, Wofford's and Law's brigades, each of four to six regiments.",
+      "periods": ["1863"]
+    },
+    {
+      "id": "ce-jenkins",
+      "name": "Jenkins's Mounted Infantry",
+      "min": 0,
+      "max": 1,
+      "commanderUnitId": "ce-cavalry-general",
+      "slots": [
+        {
+          "label": "Mounted Infantry Regiments",
+          "unitIds": ["ce-jenkins-cav"],
+          "min": 2,
+          "max": 4
+        },
+        {
+          "label": "Horse Artillery",
+          "unitIds": ["ce-jenkins-bty"],
+          "min": 0,
+          "max": 1
+        }
+      ],
+      "options": [
+        {
+          "id": "jenkins-rebel",
+          "label": "Rebel Yell",
+          "cost": 3,
+          "appliesTo": ["ce-jenkins-cav"],
+          "group": "special",
+          "addSpecial": ["Rebel Yell"],
+          "limit": {
+            "share": {
+              "fraction": 0.5
+            },
+            "armyWide": true
+          }
+        },
+        {
+          "id": "jenkins-tough",
+          "label": "Tough Fighters",
+          "cost": 2,
+          "appliesTo": ["ce-jenkins-cav"],
+          "group": "special",
+          "addSpecial": ["Tough Fighters"],
+          "limit": {
+            "share": {
+              "fraction": 0.5
+            },
+            "armyWide": true
+          }
+        },
+        {
+          "id": "jenkins-brave",
+          "label": "Brave",
+          "cost": 3,
+          "appliesTo": ["ce-jenkins-cav"],
+          "group": "special",
+          "addSpecial": ["Brave"],
+          "limit": {
+            "share": {
+              "fraction": 0.5
+            },
+            "armyWide": true
+          }
+        }
+      ],
+      "note": "Jenkins's brigade at Gettysburg, armed with rifles rather than carbines.",
+      "periods": ["1863"]
+    },
+    {
+      "id": "ce-stuart-cavalry",
+      "name": "Stuart's Elite Cavalry Brigade",
+      "min": 0,
+      "max": 3,
+      "commanderUnitId": "ce-cavalry-general",
+      "slots": [
+        {
+          "label": "Cavalry Regiments",
+          "unitIds": ["ce-stuart-cavalry-sbc", "ce-stuart-cavalry-rc"],
+          "min": 2,
+          "max": 6,
+          "unitLimits": [
+            {
+              "unitId": "ce-stuart-cavalry-sbc",
+              "max": 2
+            },
+            {
+              "unitId": "ce-stuart-cavalry-rc",
+              "max": 4
+            }
+          ],
+          "periodOverrides": {
+            "1863": {
+              "unitLimits": [
+                {
+                  "unitId": "ce-stuart-cavalry-sbc",
+                  "max": 2
+                },
+                {
+                  "unitId": "ce-stuart-cavalry-rc",
+                  "max": 6
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "options": [
+        {
+          "id": "stuart-cavalry-rebel",
+          "label": "Rebel Yell",
+          "cost": 3,
+          "appliesTo": ["ce-stuart-cavalry-sbc", "ce-stuart-cavalry-rc"],
+          "group": "yell-or-tough",
+          "addSpecial": ["Rebel Yell"]
+        },
+        {
+          "id": "stuart-cavalry-tough",
+          "label": "Tough Fighters",
+          "cost": 2,
+          "appliesTo": ["ce-stuart-cavalry-sbc", "ce-stuart-cavalry-rc"],
+          "group": "yell-or-tough",
+          "addSpecial": ["Tough Fighters"],
+          "limit": {
+            "share": {
+              "fraction": 0.5
+            },
+            "armyWide": true
+          }
+        },
+        {
+          "id": "stuart-cavalry-brave",
+          "label": "Brave",
+          "cost": 3,
+          "appliesTo": ["ce-stuart-cavalry-sbc", "ce-stuart-cavalry-rc"],
+          "addSpecial": ["Brave"],
+          "limit": {
+            "share": {
+              "fraction": 0.75
+            },
+            "armyWide": true
+          }
+        },
+        {
+          "id": "stuart-cavalry-multi7",
+          "label": "Sabre and revolver (Hand-to-Hand 7)",
+          "cost": 2,
+          "appliesTo": ["ce-stuart-cavalry-sbc", "ce-stuart-cavalry-rc"],
+          "group": "weapons",
+          "statBonus": {
+            "handToHand": 1
+          }
+        },
+        {
+          "id": "stuart-cavalry-multi8",
+          "label": "Sabre and revolver (Hand-to-Hand 8)",
+          "cost": 4,
+          "appliesTo": ["ce-stuart-cavalry-sbc", "ce-stuart-cavalry-rc"],
+          "group": "weapons",
+          "statBonus": {
+            "handToHand": 2
+          }
+        },
+        {
+          "id": "stuart-cavalry-elite6",
+          "label": "Elite 6",
+          "cost": 2,
+          "appliesTo": ["ce-stuart-cavalry-sbc", "ce-stuart-cavalry-rc"],
+          "group": "elite",
+          "addSpecial": ["Elite 6"]
+        },
+        {
+          "id": "stuart-cavalry-elite5",
+          "label": "Elite 5+",
+          "cost": 4,
+          "appliesTo": ["ce-stuart-cavalry-sbc", "ce-stuart-cavalry-rc"],
+          "group": "elite",
+          "addSpecial": ["Elite 5+"]
+        }
+      ],
+      "note": "W. H. F. Lee's, Fitz Lee's and Hampton's brigades, up to six regiments each. By 1864 they're taken from the main list.",
+      "periods": ["1862", "1863"]
     }
   ],
   "armyUnitCaps": [
@@ -2649,7 +3635,7 @@
     {
       "unitIds": ["ce-art-3in-31"],
       "share": {
-        "of": ["ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"],
+        "of": ["ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-stonewall-brigade-bty", "ce-jenkins-bty"],
         "fraction": 0.3333333333333333
       },
       "periods": ["1863"],
@@ -2682,7 +3668,7 @@
     {
       "unitIds": ["ce-art-3in-31"],
       "share": {
-        "of": ["ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"],
+        "of": ["ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-stonewall-brigade-bty", "ce-jenkins-bty"],
         "fraction": 0.3333333333333333
       },
       "periods": ["1864"],
@@ -2721,7 +3707,7 @@
     {
       "unitIds": ["ce-art-3in-31"],
       "share": {
-        "of": ["ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"],
+        "of": ["ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-stonewall-brigade-bty", "ce-jenkins-bty"],
         "fraction": 0.3333333333333333
       },
       "periods": ["1865"],
@@ -2740,9 +3726,9 @@
       "label": "12 pdr Smoothbore Battery (6 guns)"
     },
     {
-      "unitIds": ["ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"],
+      "unitIds": ["ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-stonewall-brigade-bty", "ce-jenkins-bty"],
       "share": {
-        "of": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"],
+        "of": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-stonewall-brigade-sb", "ce-stonewall-brigade-rm", "ce-stonewall-brigade-bty", "ce-foot-cavalry-sb", "ce-foot-cavalry-rm", "ce-texas-brigade-sb", "ce-texas-brigade-rm", "ce-texas-brigade-late-rm", "ce-barksdale-rm", "ce-pickett-rm", "ce-elite-anv-rm", "ce-jenkins-cav", "ce-jenkins-bty", "ce-stuart-cavalry-sbc", "ce-stuart-cavalry-rc"],
         "fraction": 0.3333333333333333
       },
       "label": "batteries"
@@ -2791,6 +3777,6 @@
     }
   ],
   "upgradesModelled": true,
-  "notes": ["Pick the year at the top of the builder: each year is the book's list for that year, with its own units, costs, limits and generals.", "Units are standard sized regiments and batteries, all of Stamina 2 for artillery. Unit limits such as \"Up to ½\" are a share of that arm (infantry, cavalry or artillery), rounding up.", "Brigades are typically four or five regiments, with perhaps one or two of three, and very occasionally one of two or six. The builder allows two to six in any brigade.", "Artillery batteries should never be more than a third of the army's units.", "Horse artillery may be attached to infantry or cavalry brigades; foot artillery only supports infantry brigades. The builder doesn't check which.", "Each unit may take only one of its list's special rules.", "Divisional generals (an optional rule when two or more divisions are fielded) aren't built here. Nor are the famous units and formations, or the famous commanders, which are still to come.", "Marauders cost double their points.", "1861: batteries are attached to brigades, one at most to each, and there are no artillery battalions.", "1862: batteries are attached to brigades, one at most to each (as in Jackson's Valley campaign), or grouped into a division's artillery battalion of four to six.", "1863-1865: batteries are attached to brigades, one at most to each, or grouped into artillery battalions of two to four. A corps' artillery, usually up to two more battalions, may be fielded if at least a division is.", "1861-1862: a Confederate army may have one Legion, a brigade of a regiment each of infantry and cavalry and a battery.", "Costs are as the book prints them, though some look like misprints: 1861: the 12 pdr Howitzer battery costs 28, against 32 in the later lists. 1862: the 3\" Rifle battery (four guns, 3-2-1) costs 41, the price of a six-gun battery; 31 elsewhere. 1864: the Stamina 3 Rifled Musket infantry costs 36, against 39 elsewhere. 1865: a Staff Rating 7 general costs 70, against 60 elsewhere; the Stamina 2 cavalry costs 35 and the Stamina 3 cavalry 41. 1863: the Stamina 2 Rifled Carbine cavalry costs 41, against 38 elsewhere."],
-  "specialRules": ["Brigade morale: an attached battery counts towards its brigade's size but not its losses, so a brigade of four regiments and a battery breaks only when three of its regiments are broken.", "In large games, a division breaks when half its brigades are broken, and the army when half its divisions are.", "Marauders: artillery can't be marauders."]
+  "notes": ["Pick the year at the top of the builder: each year is the book's list for that year, with its own units, costs, limits and generals.", "Units are standard sized regiments and batteries, all of Stamina 2 for artillery. Unit limits such as \"Up to ½\" are a share of that arm (infantry, cavalry or artillery), rounding up.", "Brigades are typically four or five regiments, with perhaps one or two of three, and very occasionally one of two or six. The builder allows two to six in any brigade.", "Artillery batteries should never be more than a third of the army's units.", "Horse artillery may be attached to infantry or cavalry brigades; foot artillery only supports infantry brigades. The builder doesn't check which.", "Each unit may take only one of its list's special rules.", "Divisional generals (an optional rule when two or more divisions are fielded) aren't built here, so famous generals who served as divisional commanders are offered only as the army's commander or a brigade's. Nor are the guerrilla, ranger and partisan forces.", "Famous generals are choices of Staff Rating on the general who may be them, in the years the book allows, at their own cost; what each one does is under the list's special rules.", "Marauders cost double their points.", "1861: batteries are attached to brigades, one at most to each, and there are no artillery battalions.", "1862: batteries are attached to brigades, one at most to each (as in Jackson's Valley campaign), or grouped into a division's artillery battalion of four to six.", "1863-1865: batteries are attached to brigades, one at most to each, or grouped into artillery battalions of two to four. A corps' artillery, usually up to two more battalions, may be fielded if at least a division is.", "1861-1862: a Confederate army may have one Legion, a brigade of a regiment each of infantry and cavalry and a battery.", "Famous units and formations are brigades of their own, offered in the years the book gives for them: The Stonewall Brigade, Jackson's Foot Cavalry, The Texas Brigade, The Texas Brigade (1864 and beyond), Barksdale's Mississippians, Pickett's Division Brigade, Elite Brigade of the ANV, Jenkins's Mounted Infantry, Stuart's Elite Cavalry Brigade. Each brigade's card says what it was and any rule the builder doesn't check.", "Where a famous formation's regiments may take up to two special rules, the builder keeps apart only those that can't be combined (two Elite ratings, or Rebel Yell with Tough Fighters where the book says or); check you've taken no more than two.", "Costs are as the book prints them, though some look like misprints: 1861: the 12 pdr Howitzer battery costs 28, against 32 in the later lists. 1862: the 3\" Rifle battery (four guns, 3-2-1) costs 41, the price of a six-gun battery; 31 elsewhere. 1864: the Stamina 3 Rifled Musket infantry costs 36, against 39 elsewhere. 1865: a Staff Rating 7 general costs 70, against 60 elsewhere; the Stamina 2 cavalry costs 35 and the Stamina 3 cavalry 41. 1863: the Stamina 2 Rifled Carbine cavalry costs 41, against 38 elsewhere."],
+  "specialRules": ["Brigade morale: an attached battery counts towards its brigade's size but not its losses, so a brigade of four regiments and a battery breaks only when three of its regiments are broken.", "In large games, a division breaks when half its brigades are broken, and the army when half its divisions are.", "Marauders: artillery can't be marauders.", "Lee (Commanding General): Staff Rating 10 up to June 1863, 9 after. From 1863 any unit testing morale within 12\" of him may re-roll a failed test. But if he gives a rally order within 12\" of the enemy, on a 4+ the unit retires a move and takes him with it; and if he leads a unit into melee, on a 3+ it retires instead of charging.", "Jackson: decisive. Any unit within 12\" of him may re-roll a failed break test. He may lead the Stonewall Brigade in 1861, and command the army (as with his Foot Cavalry) in 1862 and until May 1863.", "Longstreet (Commanding General or corps commander, from 1862): decisive, but a failed re-roll is only a blunder on a 12.", "Hood: a brigade general in 1862-1863, and Commanding General in 1863. Aggressive (+1 to charge orders) and headstrong (+1 more if he's the first to give orders that turn).", "Stuart (cavalry brigade general): aggressive (+1 to charge orders) and headstrong (+1 more if he's the first to give orders that turn). Eastern armies only."]
 }

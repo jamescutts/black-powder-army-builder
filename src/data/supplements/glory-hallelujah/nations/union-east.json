@@ -64,6 +64,20 @@
           "cost": 85,
           "staffRating": 9,
           "periods": ["1862", "1863", "1864", "1865"]
+        },
+        {
+          "label": "George B. McClellan (Staff rating 8)",
+          "cost": 100,
+          "staffRating": 8,
+          "famous": true,
+          "periods": ["1862"]
+        },
+        {
+          "label": "Ulysses S. Grant (Staff rating 9)",
+          "cost": 120,
+          "staffRating": 9,
+          "famous": true,
+          "periods": ["1864", "1865"]
         }
       ]
     },
@@ -95,6 +109,44 @@
           "cost": 85,
           "staffRating": 9,
           "periods": ["1862", "1863", "1864", "1865"]
+        }
+      ]
+    },
+    {
+      "id": "ue-cavalry-general",
+      "name": "Cavalry Brigade General",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Staff rating 6",
+          "cost": 40,
+          "staffRating": 6,
+          "periods": ["1861"]
+        },
+        {
+          "label": "Staff rating 7",
+          "cost": 60,
+          "staffRating": 7
+        },
+        {
+          "label": "Staff rating 8",
+          "cost": 70,
+          "staffRating": 8
+        },
+        {
+          "label": "Staff rating 9",
+          "cost": 85,
+          "staffRating": 9,
+          "periods": ["1862", "1863", "1864", "1865"]
+        },
+        {
+          "label": "George A. Custer (Staff rating 8)",
+          "cost": 75,
+          "staffRating": 8,
+          "famous": true,
+          "periods": ["1863"]
         }
       ]
     },
@@ -385,6 +437,185 @@
       "stamina": "3",
       "special": ["Repeating: may re-roll up to 2 shooting dice, but must test for ammunition"],
       "cost": 52
+    },
+    {
+      "id": "ue-iron-brigade-inf",
+      "name": "Iron Brigade Infantry",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Rifled Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "3+",
+      "stamina": "4",
+      "special": ["Immune to Rebel Yell"],
+      "cost": 43
+    },
+    {
+      "id": "ue-iron-brigade-bty",
+      "name": "Battery B, 4th US Artillery",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "12 pdr Smoothbore (6 guns)",
+      "handToHand": "1",
+      "shooting": "5-3-1",
+      "morale": "4+",
+      "stamina": "2",
+      "special": ["Six-gun battery", "Immune to Rebel Yell"],
+      "cost": 37
+    },
+    {
+      "id": "ue-irish-brigade-sb",
+      "name": "Irish Brigade Infantry, Smoothbore",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "3+",
+      "stamina": "4",
+      "special": ["Pour It On (four shooting dice in closing fire and at short range)", "Fág an Bealach! (ignores For God's sake, come on! tests)", "Immune to Rebel Yell"],
+      "cost": 45
+    },
+    {
+      "id": "ue-irish-brigade-rm",
+      "name": "Irish Brigade Infantry, Rifled",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Rifled Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "3+",
+      "stamina": "4",
+      "special": ["Fág an Bealach! (ignores For God's sake, come on! tests)", "Immune to Rebel Yell"],
+      "cost": 47
+    },
+    {
+      "id": "ue-union-regulars-inf",
+      "name": "US Regulars",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Rifled Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "3",
+      "cost": 39
+    },
+    {
+      "id": "ue-wolverines-blc",
+      "name": "Michigan Cavalry, Breech-loading Carbine",
+      "category": "Cavalry",
+      "type": "Cavalry",
+      "armament": "Breech-loading Carbine",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "3",
+      "special": ["Breech-loading: may re-roll 1 shooting die, but must test for ammunition", "Immune to Rebel Yell"],
+      "cost": 45
+    },
+    {
+      "id": "ue-wolverines-rep",
+      "name": "Michigan Cavalry, Repeating Rifle",
+      "category": "Cavalry",
+      "type": "Cavalry",
+      "armament": "Repeating Rifle",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "3",
+      "special": ["Repeating: may re-roll up to 2 shooting dice, but must test for ammunition", "Immune to Rebel Yell"],
+      "cost": 51
+    },
+    {
+      "id": "ue-xi-corps-s2",
+      "name": "XI Corps Infantry (Stamina 2)",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Rifled Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "2",
+      "cost": 35
+    },
+    {
+      "id": "ue-xi-corps-s3",
+      "name": "XI Corps Infantry (Stamina 3)",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Rifled Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "3",
+      "cost": 39
+    },
+    {
+      "id": "ue-naval-marines",
+      "name": "US Marines",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Muzzle-loading Rifle",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "3",
+      "special": ["Ahoy! Who are you?: can't take brigade orders, ordered one by one", "Immune to Rebel Yell"],
+      "cost": 39
+    },
+    {
+      "id": "ue-naval-sailors",
+      "name": "Sailors, Rifles",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Muzzle-loading Rifle",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "3+",
+      "stamina": "3",
+      "special": ["Ahoy! Who are you?: can't take brigade orders, ordered one by one", "Immune to Rebel Yell"],
+      "cost": 43
+    },
+    {
+      "id": "ue-naval-cutlass",
+      "name": "Sailors, Cutlass and Pistol",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Cutlass and Pistol",
+      "handToHand": "8",
+      "shooting": "3",
+      "morale": "3+",
+      "stamina": "3",
+      "special": ["Ahoy! Who are you?: can't take brigade orders, ordered one by one", "Immune to Rebel Yell"],
+      "cost": 36
+    },
+    {
+      "id": "ue-usct-inf",
+      "name": "USCT Infantry",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Muzzle-loading Rifle",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "Untested",
+      "special": ["Untested"],
+      "cost": 39
+    },
+    {
+      "id": "ue-usct-cav",
+      "name": "USCT Cavalry",
+      "category": "Cavalry",
+      "type": "Cavalry",
+      "armament": "Breech-loading Carbine",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "Untested",
+      "special": ["Untested", "Breech-loading: may re-roll 1 shooting die, but must test for ammunition"],
+      "cost": 45
     }
   ],
   "brigades": [
@@ -429,7 +660,7 @@
           "id": "unreliable",
           "label": "Unreliable",
           "cost": -5,
-          "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-s2", "ue-cav-blc-m3-s3", "ue-cav-blc-m3-s4", "ue-cav-repc-s3", "ue-cav-repc-m3-s3", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37"],
+          "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-s2", "ue-cav-blc-m3-s3", "ue-cav-blc-m3-s4", "ue-cav-repc-s3", "ue-cav-repc-m3-s3", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37", "ue-iron-brigade-inf", "ue-iron-brigade-bty", "ue-irish-brigade-sb", "ue-irish-brigade-rm", "ue-union-regulars-inf", "ue-wolverines-blc", "ue-wolverines-rep", "ue-xi-corps-s2", "ue-xi-corps-s3", "ue-naval-marines", "ue-naval-sailors", "ue-naval-cutlass", "ue-usct-inf", "ue-usct-cav"],
           "group": "special",
           "addSpecial": ["Unreliable"],
           "periods": ["1861", "1862", "1863", "1864"],
@@ -645,7 +876,7 @@
           "id": "horse-artillery",
           "label": "Horse Artillery",
           "cost": 5,
-          "appliesTo": ["ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37"],
+          "appliesTo": ["ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37", "ue-iron-brigade-bty"],
           "group": "special",
           "addSpecial": ["Horse Artillery"],
           "limit": {
@@ -705,7 +936,7 @@
           "id": "brave",
           "label": "Brave",
           "cost": 5,
-          "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-s2", "ue-cav-blc-m3-s3", "ue-cav-blc-m3-s4", "ue-cav-repc-s3", "ue-cav-repc-m3-s3", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37"],
+          "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-s2", "ue-cav-blc-m3-s3", "ue-cav-blc-m3-s4", "ue-cav-repc-s3", "ue-cav-repc-m3-s3", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37", "ue-iron-brigade-inf", "ue-iron-brigade-bty", "ue-irish-brigade-sb", "ue-irish-brigade-rm", "ue-union-regulars-inf", "ue-wolverines-blc", "ue-wolverines-rep", "ue-xi-corps-s2", "ue-xi-corps-s3", "ue-naval-marines", "ue-naval-sailors", "ue-naval-cutlass", "ue-usct-inf", "ue-usct-cav"],
           "group": "special",
           "addSpecial": ["Brave"],
           "limit": {
@@ -741,7 +972,7 @@
           "id": "seen-the-elephant",
           "label": "Seen the Elephant",
           "cost": -2,
-          "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-s2", "ue-cav-blc-m3-s3", "ue-cav-blc-m3-s4", "ue-cav-repc-s3", "ue-cav-repc-m3-s3", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37"],
+          "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-s2", "ue-cav-blc-m3-s3", "ue-cav-blc-m3-s4", "ue-cav-repc-s3", "ue-cav-repc-m3-s3", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37", "ue-iron-brigade-inf", "ue-iron-brigade-bty", "ue-irish-brigade-sb", "ue-irish-brigade-rm", "ue-union-regulars-inf", "ue-wolverines-blc", "ue-wolverines-rep", "ue-xi-corps-s2", "ue-xi-corps-s3", "ue-naval-marines", "ue-naval-sailors", "ue-naval-cutlass", "ue-usct-inf", "ue-usct-cav"],
           "group": "special",
           "addSpecial": ["Seen the Elephant"],
           "limit": {
@@ -790,7 +1021,7 @@
       "name": "Cavalry Brigade",
       "min": 0,
       "max": 30,
-      "commanderUnitId": "ue-brigade-general",
+      "commanderUnitId": "ue-cavalry-general",
       "slots": [
         {
           "label": "Cavalry Regiments",
@@ -833,7 +1064,7 @@
           "id": "unreliable",
           "label": "Unreliable",
           "cost": -5,
-          "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-s2", "ue-cav-blc-m3-s3", "ue-cav-blc-m3-s4", "ue-cav-repc-s3", "ue-cav-repc-m3-s3", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37"],
+          "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-s2", "ue-cav-blc-m3-s3", "ue-cav-blc-m3-s4", "ue-cav-repc-s3", "ue-cav-repc-m3-s3", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37", "ue-iron-brigade-inf", "ue-iron-brigade-bty", "ue-irish-brigade-sb", "ue-irish-brigade-rm", "ue-union-regulars-inf", "ue-wolverines-blc", "ue-wolverines-rep", "ue-xi-corps-s2", "ue-xi-corps-s3", "ue-naval-marines", "ue-naval-sailors", "ue-naval-cutlass", "ue-usct-inf", "ue-usct-cav"],
           "group": "special",
           "addSpecial": ["Unreliable"],
           "periods": ["1861", "1862", "1863", "1864"],
@@ -1049,7 +1280,7 @@
           "id": "horse-artillery",
           "label": "Horse Artillery",
           "cost": 5,
-          "appliesTo": ["ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37"],
+          "appliesTo": ["ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37", "ue-iron-brigade-bty"],
           "group": "special",
           "addSpecial": ["Horse Artillery"],
           "limit": {
@@ -1109,7 +1340,7 @@
           "id": "brave",
           "label": "Brave",
           "cost": 5,
-          "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-s2", "ue-cav-blc-m3-s3", "ue-cav-blc-m3-s4", "ue-cav-repc-s3", "ue-cav-repc-m3-s3", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37"],
+          "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-s2", "ue-cav-blc-m3-s3", "ue-cav-blc-m3-s4", "ue-cav-repc-s3", "ue-cav-repc-m3-s3", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37", "ue-iron-brigade-inf", "ue-iron-brigade-bty", "ue-irish-brigade-sb", "ue-irish-brigade-rm", "ue-union-regulars-inf", "ue-wolverines-blc", "ue-wolverines-rep", "ue-xi-corps-s2", "ue-xi-corps-s3", "ue-naval-marines", "ue-naval-sailors", "ue-naval-cutlass", "ue-usct-inf", "ue-usct-cav"],
           "group": "special",
           "addSpecial": ["Brave"],
           "limit": {
@@ -1145,7 +1376,7 @@
           "id": "seen-the-elephant",
           "label": "Seen the Elephant",
           "cost": -2,
-          "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-s2", "ue-cav-blc-m3-s3", "ue-cav-blc-m3-s4", "ue-cav-repc-s3", "ue-cav-repc-m3-s3", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37"],
+          "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-s2", "ue-cav-blc-m3-s3", "ue-cav-blc-m3-s4", "ue-cav-repc-s3", "ue-cav-repc-m3-s3", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37", "ue-iron-brigade-inf", "ue-iron-brigade-bty", "ue-irish-brigade-sb", "ue-irish-brigade-rm", "ue-union-regulars-inf", "ue-wolverines-blc", "ue-wolverines-rep", "ue-xi-corps-s2", "ue-xi-corps-s3", "ue-naval-marines", "ue-naval-sailors", "ue-naval-cutlass", "ue-usct-inf", "ue-usct-cav"],
           "group": "special",
           "addSpecial": ["Seen the Elephant"],
           "limit": {
@@ -1225,7 +1456,7 @@
           "id": "unreliable",
           "label": "Unreliable",
           "cost": -5,
-          "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-s2", "ue-cav-blc-m3-s3", "ue-cav-blc-m3-s4", "ue-cav-repc-s3", "ue-cav-repc-m3-s3", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37"],
+          "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-s2", "ue-cav-blc-m3-s3", "ue-cav-blc-m3-s4", "ue-cav-repc-s3", "ue-cav-repc-m3-s3", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37", "ue-iron-brigade-inf", "ue-iron-brigade-bty", "ue-irish-brigade-sb", "ue-irish-brigade-rm", "ue-union-regulars-inf", "ue-wolverines-blc", "ue-wolverines-rep", "ue-xi-corps-s2", "ue-xi-corps-s3", "ue-naval-marines", "ue-naval-sailors", "ue-naval-cutlass", "ue-usct-inf", "ue-usct-cav"],
           "group": "special",
           "addSpecial": ["Unreliable"],
           "periods": ["1861", "1862", "1863", "1864"],
@@ -1441,7 +1672,7 @@
           "id": "horse-artillery",
           "label": "Horse Artillery",
           "cost": 5,
-          "appliesTo": ["ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37"],
+          "appliesTo": ["ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37", "ue-iron-brigade-bty"],
           "group": "special",
           "addSpecial": ["Horse Artillery"],
           "limit": {
@@ -1501,7 +1732,7 @@
           "id": "brave",
           "label": "Brave",
           "cost": 5,
-          "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-s2", "ue-cav-blc-m3-s3", "ue-cav-blc-m3-s4", "ue-cav-repc-s3", "ue-cav-repc-m3-s3", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37"],
+          "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-s2", "ue-cav-blc-m3-s3", "ue-cav-blc-m3-s4", "ue-cav-repc-s3", "ue-cav-repc-m3-s3", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37", "ue-iron-brigade-inf", "ue-iron-brigade-bty", "ue-irish-brigade-sb", "ue-irish-brigade-rm", "ue-union-regulars-inf", "ue-wolverines-blc", "ue-wolverines-rep", "ue-xi-corps-s2", "ue-xi-corps-s3", "ue-naval-marines", "ue-naval-sailors", "ue-naval-cutlass", "ue-usct-inf", "ue-usct-cav"],
           "group": "special",
           "addSpecial": ["Brave"],
           "limit": {
@@ -1537,7 +1768,7 @@
           "id": "seen-the-elephant",
           "label": "Seen the Elephant",
           "cost": -2,
-          "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-s2", "ue-cav-blc-m3-s3", "ue-cav-blc-m3-s4", "ue-cav-repc-s3", "ue-cav-repc-m3-s3", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37"],
+          "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-s2", "ue-cav-blc-m3-s3", "ue-cav-blc-m3-s4", "ue-cav-repc-s3", "ue-cav-repc-m3-s3", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37", "ue-iron-brigade-inf", "ue-iron-brigade-bty", "ue-irish-brigade-sb", "ue-irish-brigade-rm", "ue-union-regulars-inf", "ue-wolverines-blc", "ue-wolverines-rep", "ue-xi-corps-s2", "ue-xi-corps-s3", "ue-naval-marines", "ue-naval-sailors", "ue-naval-cutlass", "ue-usct-inf", "ue-usct-cav"],
           "group": "special",
           "addSpecial": ["Seen the Elephant"],
           "limit": {
@@ -1581,6 +1812,474 @@
         }
       ],
       "periods": ["1862", "1863", "1864", "1865"]
+    },
+    {
+      "id": "ue-iron-brigade",
+      "name": "The Iron Brigade",
+      "min": 0,
+      "max": 1,
+      "commanderUnitId": "ue-brigade-general",
+      "slots": [
+        {
+          "label": "Infantry Regiments",
+          "unitIds": ["ue-iron-brigade-inf"],
+          "min": 2,
+          "max": 5
+        },
+        {
+          "label": "Battery B, 4th US Artillery",
+          "unitIds": ["ue-iron-brigade-bty"],
+          "min": 0,
+          "max": 1
+        }
+      ],
+      "options": [
+        {
+          "id": "iron-brigade-brave",
+          "label": "Brave",
+          "cost": 5,
+          "appliesTo": ["ue-iron-brigade-inf", "ue-iron-brigade-bty"],
+          "group": "special",
+          "addSpecial": ["Brave"]
+        },
+        {
+          "id": "iron-brigade-elite6",
+          "label": "Elite 6",
+          "cost": 2,
+          "appliesTo": ["ue-iron-brigade-inf", "ue-iron-brigade-bty"],
+          "group": "special",
+          "addSpecial": ["Elite 6"]
+        },
+        {
+          "id": "iron-brigade-elite5",
+          "label": "Elite 5+",
+          "cost": 4,
+          "appliesTo": ["ue-iron-brigade-inf", "ue-iron-brigade-bty"],
+          "group": "special",
+          "addSpecial": ["Elite 5+"]
+        },
+        {
+          "id": "iron-brigade-elite4",
+          "label": "Elite 4+",
+          "cost": 6,
+          "appliesTo": ["ue-iron-brigade-inf", "ue-iron-brigade-bty"],
+          "group": "special",
+          "addSpecial": ["Elite 4+"]
+        },
+        {
+          "id": "iron-brigade-tough",
+          "label": "Tough Fighters",
+          "cost": 1,
+          "appliesTo": ["ue-iron-brigade-inf"],
+          "group": "special",
+          "addSpecial": ["Tough Fighters"]
+        },
+        {
+          "id": "iron-brigade-stubborn",
+          "label": "Stubborn",
+          "cost": 5,
+          "appliesTo": ["ue-iron-brigade-inf"],
+          "group": "special",
+          "addSpecial": ["Stubborn"]
+        }
+      ],
+      "note": "1st Brigade, 1st Division, I Corps: the Black Hats in their prime, from 1862 to Gettysburg, with the battery that often fought alongside them.",
+      "periods": ["1862", "1863"]
+    },
+    {
+      "id": "ue-irish-brigade",
+      "name": "The Irish Brigade",
+      "min": 0,
+      "max": 1,
+      "commanderUnitId": "ue-brigade-general",
+      "slots": [
+        {
+          "label": "Infantry Regiments",
+          "unitIds": ["ue-irish-brigade-sb", "ue-irish-brigade-rm"],
+          "min": 2,
+          "max": 5,
+          "unitLimits": [
+            {
+              "unitId": "ue-irish-brigade-sb",
+              "max": 4
+            },
+            {
+              "unitId": "ue-irish-brigade-rm",
+              "max": 1
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "irish-brigade-brave",
+          "label": "Brave",
+          "cost": 5,
+          "appliesTo": ["ue-irish-brigade-sb", "ue-irish-brigade-rm"],
+          "group": "special",
+          "addSpecial": ["Brave"]
+        },
+        {
+          "id": "irish-brigade-elite5",
+          "label": "Elite 5+",
+          "cost": 2,
+          "appliesTo": ["ue-irish-brigade-sb", "ue-irish-brigade-rm"],
+          "group": "special",
+          "addSpecial": ["Elite 5+"]
+        },
+        {
+          "id": "irish-brigade-elite4",
+          "label": "Elite 4+",
+          "cost": 4,
+          "appliesTo": ["ue-irish-brigade-sb", "ue-irish-brigade-rm"],
+          "group": "special",
+          "addSpecial": ["Elite 4+"]
+        },
+        {
+          "id": "irish-brigade-tough",
+          "label": "Tough Fighters",
+          "cost": 1,
+          "appliesTo": ["ue-irish-brigade-sb", "ue-irish-brigade-rm"],
+          "group": "special",
+          "addSpecial": ["Tough Fighters"]
+        },
+        {
+          "id": "irish-brigade-stubborn",
+          "label": "Stubborn",
+          "cost": 5,
+          "appliesTo": ["ue-irish-brigade-sb", "ue-irish-brigade-rm"],
+          "group": "special",
+          "addSpecial": ["Stubborn"]
+        }
+      ],
+      "note": "2nd Brigade, 1st Division, II Corps, which assaulted Marye's Heights at Fredericksburg and held the line against Pickett's Charge."
+    },
+    {
+      "id": "ue-union-regulars",
+      "name": "Union Regulars",
+      "min": 0,
+      "max": 1,
+      "commanderUnitId": "ue-brigade-general",
+      "slots": [
+        {
+          "label": "Regular Infantry Regiments",
+          "unitIds": ["ue-union-regulars-inf"],
+          "min": 2,
+          "max": 5
+        }
+      ],
+      "options": [
+        {
+          "id": "union-regulars-brave",
+          "label": "Brave",
+          "cost": 5,
+          "appliesTo": ["ue-union-regulars-inf"],
+          "group": "special",
+          "addSpecial": ["Brave"]
+        },
+        {
+          "id": "union-regulars-elite6",
+          "label": "Elite 6",
+          "cost": 2,
+          "appliesTo": ["ue-union-regulars-inf"],
+          "group": "special",
+          "addSpecial": ["Elite 6"]
+        },
+        {
+          "id": "union-regulars-elite5",
+          "label": "Elite 5+",
+          "cost": 4,
+          "appliesTo": ["ue-union-regulars-inf"],
+          "group": "special",
+          "addSpecial": ["Elite 5+"]
+        },
+        {
+          "id": "union-regulars-tough",
+          "label": "Tough Fighters",
+          "cost": 1,
+          "appliesTo": ["ue-union-regulars-inf"],
+          "group": "special",
+          "addSpecial": ["Tough Fighters"]
+        },
+        {
+          "id": "union-regulars-stubborn",
+          "label": "Stubborn",
+          "cost": 5,
+          "appliesTo": ["ue-union-regulars-inf"],
+          "group": "special",
+          "addSpecial": ["Stubborn"]
+        },
+        {
+          "id": "union-regulars-breech",
+          "label": "Breech-loading rifles",
+          "cost": 3,
+          "appliesTo": ["ue-union-regulars-inf"],
+          "group": "special",
+          "addSpecial": ["Breech-loading: may re-roll 1 shooting die, but must test for ammunition"],
+          "limit": {
+            "max": 2,
+            "armyWide": true
+          },
+          "periods": ["1863", "1864", "1865"]
+        }
+      ],
+      "note": "2nd Brigade, 2nd Division, V Corps. From 1863, two of its regiments must have breech-loading rifles (+3 points each), which the builder doesn't insist on."
+    },
+    {
+      "id": "ue-wolverines",
+      "name": "Custer's Wolverines",
+      "min": 0,
+      "max": 1,
+      "commanderUnitId": "ue-cavalry-general",
+      "slots": [
+        {
+          "label": "Michigan Cavalry Regiments",
+          "unitIds": ["ue-wolverines-blc", "ue-wolverines-rep"],
+          "min": 2,
+          "max": 4,
+          "unitLimits": [
+            {
+              "unitId": "ue-wolverines-blc",
+              "max": 4
+            },
+            {
+              "unitId": "ue-wolverines-rep",
+              "max": 2
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "wolverines-brave",
+          "label": "Brave",
+          "cost": 5,
+          "appliesTo": ["ue-wolverines-blc", "ue-wolverines-rep"],
+          "group": "special",
+          "addSpecial": ["Brave"]
+        },
+        {
+          "id": "wolverines-elite6",
+          "label": "Elite 6",
+          "cost": 2,
+          "appliesTo": ["ue-wolverines-blc", "ue-wolverines-rep"],
+          "group": "special",
+          "addSpecial": ["Elite 6"]
+        },
+        {
+          "id": "wolverines-multi7",
+          "label": "Sabre and revolver (Hand-to-Hand 7)",
+          "cost": 2,
+          "appliesTo": ["ue-wolverines-blc", "ue-wolverines-rep"],
+          "group": "special",
+          "statBonus": {
+            "handToHand": 1
+          }
+        }
+      ],
+      "note": "The 1st, 5th, 6th and 7th Michigan Cavalry, so no more than four regiments.",
+      "periods": ["1863", "1864", "1865"]
+    },
+    {
+      "id": "ue-xi-corps",
+      "name": "XI Corps Brigade (\"The Flying Dutchmen\")",
+      "min": 0,
+      "max": 6,
+      "commanderUnitId": "ue-brigade-general",
+      "slots": [
+        {
+          "label": "Infantry Regiments",
+          "unitIds": ["ue-xi-corps-s2", "ue-xi-corps-s3"],
+          "min": 4,
+          "max": 5,
+          "unitCaps": [
+            {
+              "unitId": "ue-xi-corps-s3",
+              "armyMax": 3
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "xi-corps-wavering",
+          "label": "Wavering",
+          "cost": -4,
+          "appliesTo": ["ue-xi-corps-s2", "ue-xi-corps-s3"],
+          "group": "special",
+          "addSpecial": ["Wavering"]
+        },
+        {
+          "id": "xi-corps-unreliable",
+          "label": "Unreliable",
+          "cost": -3,
+          "appliesTo": ["ue-xi-corps-s2", "ue-xi-corps-s3"],
+          "group": "special",
+          "addSpecial": ["Unreliable"]
+        },
+        {
+          "id": "xi-corps-elephant",
+          "label": "Seen the Elephant",
+          "cost": -2,
+          "appliesTo": ["ue-xi-corps-s2", "ue-xi-corps-s3"],
+          "group": "special",
+          "addSpecial": ["Seen the Elephant"]
+        }
+      ],
+      "note": "Three divisions of two brigades, each of four or five regiments, with no more than three Stamina 3 regiments across the corps. Its artillery, a brigade of five batteries, comes from the main 1863 list.",
+      "periods": ["1863"]
+    },
+    {
+      "id": "ue-naval",
+      "name": "Naval Landing Party",
+      "min": 0,
+      "max": 30,
+      "commanderUnitId": "ue-brigade-general",
+      "slots": [
+        {
+          "label": "Marines and Sailors",
+          "unitIds": ["ue-naval-marines", "ue-naval-sailors", "ue-naval-cutlass"],
+          "min": 2,
+          "max": 6,
+          "unitCaps": [
+            {
+              "unitId": "ue-naval-marines",
+              "armyMax": 2
+            },
+            {
+              "unitId": "ue-naval-sailors",
+              "armyMax": 1
+            },
+            {
+              "unitId": "ue-naval-cutlass",
+              "armyMax": 3
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "naval-brave",
+          "label": "Brave",
+          "cost": 5,
+          "appliesTo": ["ue-naval-marines"],
+          "addSpecial": ["Brave"]
+        },
+        {
+          "id": "naval-elite6",
+          "label": "Elite 6",
+          "cost": 2,
+          "appliesTo": ["ue-naval-marines", "ue-naval-sailors", "ue-naval-cutlass"],
+          "group": "elite",
+          "addSpecial": ["Elite 6"]
+        },
+        {
+          "id": "naval-elite5",
+          "label": "Elite 5+",
+          "cost": 4,
+          "appliesTo": ["ue-naval-marines", "ue-naval-sailors", "ue-naval-cutlass"],
+          "group": "elite",
+          "addSpecial": ["Elite 5+"]
+        },
+        {
+          "id": "naval-tough",
+          "label": "Tough Fighters",
+          "cost": 1,
+          "appliesTo": ["ue-naval-marines", "ue-naval-sailors", "ue-naval-cutlass"],
+          "addSpecial": ["Tough Fighters"]
+        },
+        {
+          "id": "naval-stubborn",
+          "label": "Stubborn",
+          "cost": 5,
+          "appliesTo": ["ue-naval-marines", "ue-naval-sailors", "ue-naval-cutlass"],
+          "addSpecial": ["Stubborn"]
+        }
+      ],
+      "note": "Marines and sailors landed from the fleet, as at Fort Fisher: their own brigade, under a general on foot and with no attached artillery. They may instead join an infantry brigade under its commander, which the builder doesn't do."
+    },
+    {
+      "id": "ue-usct",
+      "name": "USCT Brigade",
+      "min": 0,
+      "max": 4,
+      "commanderUnitId": "ue-brigade-general",
+      "slots": [
+        {
+          "label": "USCT Infantry Regiments",
+          "unitIds": ["ue-usct-inf"],
+          "min": 0,
+          "max": 6,
+          "unitCaps": [
+            {
+              "unitId": "ue-usct-inf",
+              "armyMax": 8
+            }
+          ]
+        },
+        {
+          "label": "USCT Cavalry Regiments",
+          "unitIds": ["ue-usct-cav"],
+          "min": 0,
+          "max": 2,
+          "unitCaps": [
+            {
+              "unitId": "ue-usct-cav",
+              "armyMax": 2
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "usct-brave",
+          "label": "Brave",
+          "cost": 5,
+          "appliesTo": ["ue-usct-inf", "ue-usct-cav"],
+          "addSpecial": ["Brave"]
+        },
+        {
+          "id": "usct-elite6",
+          "label": "Elite 6",
+          "cost": 2,
+          "appliesTo": ["ue-usct-inf", "ue-usct-cav"],
+          "group": "elite",
+          "addSpecial": ["Elite 6"]
+        },
+        {
+          "id": "usct-untested1",
+          "label": "Untested, +1",
+          "cost": 4,
+          "appliesTo": ["ue-usct-inf", "ue-usct-cav"],
+          "group": "untested",
+          "addSpecial": ["Untested (+1 to the roll)"]
+        },
+        {
+          "id": "usct-untested2",
+          "label": "Untested, +2",
+          "cost": 8,
+          "appliesTo": ["ue-usct-inf", "ue-usct-cav"],
+          "group": "untested",
+          "addSpecial": ["Untested (+2 to the roll)"]
+        },
+        {
+          "id": "usct-multi7",
+          "label": "Sabre and revolver (Hand-to-Hand 7)",
+          "cost": 2,
+          "appliesTo": ["ue-usct-cav"],
+          "group": "weapons",
+          "statBonus": {
+            "handToHand": 1
+          }
+        }
+      ],
+      "note": "United States Coloured Troops, from mid-1863: up to eight infantry and two cavalry regiments in the army. Untested units roll for their Stamina when first tested, adding any modifier bought, to no more than 4.",
+      "periods": ["1863", "1864", "1865"],
+      "maxBattalions": {
+        "min": 2,
+        "max": 6,
+        "noun": "regiments"
+      }
     }
   ],
   "armyUnitCaps": [
@@ -1749,7 +2448,7 @@
     {
       "unitIds": ["ue-art-3in6"],
       "share": {
-        "of": ["ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37"],
+        "of": ["ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37", "ue-iron-brigade-bty"],
         "fraction": 0.5
       },
       "periods": ["1863"],
@@ -1758,7 +2457,7 @@
     {
       "unitIds": ["ue-art-12pdr6-37"],
       "share": {
-        "of": ["ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37"],
+        "of": ["ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37", "ue-iron-brigade-bty"],
         "fraction": 0.5
       },
       "periods": ["1863"],
@@ -1812,7 +2511,7 @@
     {
       "unitIds": ["ue-art-3in"],
       "share": {
-        "of": ["ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37"],
+        "of": ["ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37", "ue-iron-brigade-bty"],
         "fraction": 0.6666666666666666
       },
       "periods": ["1864"],
@@ -1821,7 +2520,7 @@
     {
       "unitIds": ["ue-art-12pdr"],
       "share": {
-        "of": ["ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37"],
+        "of": ["ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37", "ue-iron-brigade-bty"],
         "fraction": 0.5
       },
       "periods": ["1864"],
@@ -1876,9 +2575,9 @@
       "label": "12 pdr Smoothbore Battery (6 guns)"
     },
     {
-      "unitIds": ["ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37"],
+      "unitIds": ["ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37", "ue-iron-brigade-bty"],
       "share": {
-        "of": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-s2", "ue-cav-blc-m3-s3", "ue-cav-blc-m3-s4", "ue-cav-repc-s3", "ue-cav-repc-m3-s3", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37"],
+        "of": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-s2", "ue-cav-blc-m3-s3", "ue-cav-blc-m3-s4", "ue-cav-repc-s3", "ue-cav-repc-m3-s3", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37", "ue-iron-brigade-inf", "ue-iron-brigade-bty", "ue-irish-brigade-sb", "ue-irish-brigade-rm", "ue-union-regulars-inf", "ue-wolverines-blc", "ue-wolverines-rep", "ue-xi-corps-s2", "ue-xi-corps-s3", "ue-naval-marines", "ue-naval-sailors", "ue-naval-cutlass", "ue-usct-inf", "ue-usct-cav"],
         "fraction": 0.3333333333333333
       },
       "label": "batteries"
@@ -1937,6 +2636,6 @@
     }
   ],
   "upgradesModelled": true,
-  "notes": ["Pick the year at the top of the builder: each year is the book's list for that year, with its own units, costs, limits and generals.", "Units are standard sized regiments and batteries, all of Stamina 2 for artillery. Unit limits such as \"Up to ½\" are a share of that arm (infantry, cavalry or artillery), rounding up.", "Brigades are typically four or five regiments, with perhaps one or two of three, and very occasionally one of two or six. The builder allows two to six in any brigade.", "Artillery batteries should never be more than a third of the army's units.", "Horse artillery may be attached to infantry or cavalry brigades; foot artillery only supports infantry brigades. The builder doesn't check which.", "Each unit may take only one of its list's special rules.", "Divisional generals (an optional rule when two or more divisions are fielded) aren't built here. Nor are the famous units and formations, or the famous commanders, which are still to come.", "Marauders cost double their points.", "1861: batteries are attached to brigades, one at most to each, and there are no artillery brigades.", "1862: batteries are attached to brigades, one at most to each, or grouped into artillery brigades of up to four.", "1863: batteries are attached to brigades, one at most to each, or grouped into artillery brigades for the corps; up to six more batteries may come from the artillery reserve, attached to brigades or as one artillery brigade. The book gives no size for the corps' artillery brigades, so up to six are allowed here.", "1864: batteries are attached to brigades, one at most to each, or grouped into artillery brigades of up to five.", "1865: batteries are attached to brigades, two at most to each, or grouped into artillery brigades of up to five.", "1861: if US Regulars are fielded (the Steady regiments), they may also be made Brave (+5 points). Not built here, as each regiment takes only one special rule.", "Costs are as the book prints them, though some look like misprints: 1861: the 12 pdr Howitzer battery costs 28 and the six-gun 12 pdr Smoothbore 35, against 32 and 37 in the other years' lists; the book's figures are kept."],
-  "specialRules": ["Brigade morale: an attached battery counts towards its brigade's size but not its losses, so a brigade of four regiments and a battery breaks only when three of its regiments are broken.", "In large games, a division breaks when half its brigades are broken, and the army when half its divisions are.", "Marauders: artillery can't be marauders."]
+  "notes": ["Pick the year at the top of the builder: each year is the book's list for that year, with its own units, costs, limits and generals.", "Units are standard sized regiments and batteries, all of Stamina 2 for artillery. Unit limits such as \"Up to ½\" are a share of that arm (infantry, cavalry or artillery), rounding up.", "Brigades are typically four or five regiments, with perhaps one or two of three, and very occasionally one of two or six. The builder allows two to six in any brigade.", "Artillery batteries should never be more than a third of the army's units.", "Horse artillery may be attached to infantry or cavalry brigades; foot artillery only supports infantry brigades. The builder doesn't check which.", "Each unit may take only one of its list's special rules.", "Divisional generals (an optional rule when two or more divisions are fielded) aren't built here, so famous generals who served as divisional commanders are offered only as the army's commander or a brigade's. Nor are the guerrilla, ranger and partisan forces.", "Famous generals are choices of Staff Rating on the general who may be them, in the years the book allows, at their own cost; what each one does is under the list's special rules.", "Marauders cost double their points.", "1861: batteries are attached to brigades, one at most to each, and there are no artillery brigades.", "1862: batteries are attached to brigades, one at most to each, or grouped into artillery brigades of up to four.", "1863: batteries are attached to brigades, one at most to each, or grouped into artillery brigades for the corps; up to six more batteries may come from the artillery reserve, attached to brigades or as one artillery brigade. The book gives no size for the corps' artillery brigades, so up to six are allowed here.", "1864: batteries are attached to brigades, one at most to each, or grouped into artillery brigades of up to five.", "1865: batteries are attached to brigades, two at most to each, or grouped into artillery brigades of up to five.", "1861: if US Regulars are fielded (the Steady regiments), they may also be made Brave (+5 points). Not built here, as each regiment takes only one special rule.", "Famous units and formations are brigades of their own, offered in the years the book gives for them: The Iron Brigade, The Irish Brigade, Union Regulars, Custer's Wolverines, XI Corps Brigade (\"The Flying Dutchmen\"), Naval Landing Party, USCT Brigade. Each brigade's card says what it was and any rule the builder doesn't check.", "Where a famous formation's regiments may take up to two special rules, the builder keeps apart only those that can't be combined (two Elite ratings, or Rebel Yell with Tough Fighters where the book says or); check you've taken no more than two.", "Costs are as the book prints them, though some look like misprints: 1861: the 12 pdr Howitzer battery costs 28 and the six-gun 12 pdr Smoothbore 35, against 32 and 37 in the other years' lists; the book's figures are kept."],
+  "specialRules": ["Brigade morale: an attached battery counts towards its brigade's size but not its losses, so a brigade of four regiments and a battery breaks only when three of its regiments are broken.", "In large games, a division breaks when half its brigades are broken, and the army when half its divisions are.", "Marauders: artillery can't be marauders.", "McClellan (Commanding General, 1862): hesitant, re-rolling any order that gives three moves and taking the second roll; he can't join a unit. His army may field one extra infantry brigade of up to four regiments from the 1862 list (Rifled Musket, Stamina 2, under a plain Staff Rating 8 general), not its largest, which can't advance past the table's halfway line.", "Grant (Commanding General, 1864-1865): decisive, re-rolling a failed order but blundering if it fails again. Brigades under him, and the whole army when he commands it, break only once more than half of their units (or brigades) are lost.", "Custer (cavalry brigade general, 1863): aggressive (+1 to charge orders) and headstrong (+1 more if he's the first to give orders that turn). From 1864 he commands a cavalry division, which isn't built here."]
 }

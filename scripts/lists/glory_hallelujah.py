@@ -13,6 +13,8 @@ import json
 from fractions import Fraction
 from pathlib import Path
 
+from glory_hallelujah_famous import FAMOUS, GROUPS, KINDS, NAMED, NAMED_RULES
+
 OUT = Path(__file__).resolve().parents[2] / "src/data/supplements/glory-hallelujah/nations"
 YEARS = ["1861", "1862", "1863", "1864", "1865"]
 
@@ -373,7 +375,8 @@ COMMON_NOTES = [
     "Artillery batteries should never be more than a third of the army's units.",
     "Horse artillery may be attached to infantry or cavalry brigades; foot artillery only supports infantry brigades. The builder doesn't check which.",
     "Each unit may take only one of its list's special rules.",
-    "Divisional generals (an optional rule when two or more divisions are fielded) aren't built here. Nor are the famous units and formations, or the famous commanders, which are still to come.",
+    "Divisional generals (an optional rule when two or more divisions are fielded) aren't built here, so famous generals who served as divisional commanders are offered only as the army's commander or a brigade's. Nor are the guerrilla, ranger and partisan forces.",
+    "Famous generals are choices of Staff Rating on the general who may be them, in the years the book allows, at their own cost; what each one does is under the list's special rules.",
     "Marauders cost double their points.",
 ]
 
@@ -517,12 +520,28 @@ def build(nation):
         if v["periods"] == YEARS:
             del v["periods"]
     general_variants = sorted(variants.values(), key=lambda v: (v["staffRating"], v["label"]))
+
+    # Famous generals are choices on the general who may be them, after the book's ordinary ratings
+    def with_named(role):
+        named = [
+            dict(label=f"{name} (Staff rating {rating})", cost=cost, staffRating=rating, famous=True,
+                 **({"periods": years} if years != YEARS else {}))
+            for r, name, rating, cost, years in NAMED.get(nation["id"], []) if r == role
+        ]
+        return general_variants + named
+
+    roles = {r for r, *_ in NAMED.get(nation["id"], [])}
     commanders = [
         dict(id=f"{p}-commanding-general", name="Commanding General", category="Command", type="Command",
-             armament="-", variants=general_variants),
+             armament="-", variants=with_named("commanding")),
         dict(id=f"{p}-brigade-general", name="Brigade General", category="Command", type="Command",
-             armament="-", variants=general_variants),
+             armament="-", variants=with_named("brigade")),
+        dict(id=f"{p}-cavalry-general", name="Cavalry Brigade General", category="Command", type="Command",
+             armament="-", variants=with_named("cavalry")),
     ]
+    if "stonewall" in roles:
+        commanders.append(dict(id=f"{p}-stonewall-general", name="Stonewall Brigade General", category="Command",
+                               type="Command", armament="-", variants=with_named("stonewall")))
 
     # The special rules box: one option per rule, offered in the years that list it, with each year's own
     # limit and cost
@@ -665,7 +684,7 @@ def build(nation):
         dict(id=f"{p}-infantry-brigade", name="Infantry Brigade", min=0, max=30, commanderUnitId=cmd,
              slots=[regiment_slot("Infantry Regiments", infantry), battery_slot("Attached Batteries", "attach")],
              options=options),
-        dict(id=f"{p}-cavalry-brigade", name="Cavalry Brigade", min=0, max=30, commanderUnitId=cmd,
+        dict(id=f"{p}-cavalry-brigade", name="Cavalry Brigade", min=0, max=30, commanderUnitId=f"{p}-cavalry-general",
              slots=[regiment_slot("Cavalry Regiments", cavalry), battery_slot("Attached Batteries", "attach")],
              options=options),
     ]
@@ -699,7 +718,82 @@ def build(nation):
             options=options,
         ))
 
+    # Famous units and formations, each a brigade type of its own
+    famous_units = []
+    for f in FAMOUS.get(nation["id"], []):
+        fid = f["id"]
+        ids = {key: f"{p}-{fid}-{key}" for key in f["units"]}
+        for key, (name, cat, arm, h2h, shooting, morale, stam, cost, special) in f["units"].items():
+            famous_units.append(dict(
+                id=ids[key], name=name, category=cat, type=cat, armament=arm, handToHand=h2h, shooting=shooting,
+                morale=morale, stamina=stam, **({"special": special} if special else {}), cost=cost,
+            ))
+        cats = {ids[k]: v[1] for k, v in f["units"].items()}
+        slots = []
+        for slot in f["slots"]:
+            label, keys, lo, hi, *rest = slot
+            limits, army_caps, over = (rest + [None, None, None])[:3]
+            entry = dict(label=label, unitIds=[ids[k] for k in keys], min=lo, max=hi)
+            if limits:
+                entry["unitLimits"] = [dict(unitId=ids[k], max=n) for k, n in limits.items()]
+            if army_caps:
+                entry["unitCaps"] = [dict(unitId=ids[k], armyMax=n) for k, n in army_caps.items()]
+            if over:
+                entry["periodOverrides"] = {
+                    y: {k: ([dict(unitId=ids[u], max=n) for u, n in v.items()] if k == "unitLimits" else v)
+                        for k, v in o.items()}
+                    for y, o in over.items()
+                }
+            slots.append(entry)
+        opts = []
+        for opt in f["options"]:
+            kind, cost, applies, limit, *periods = opt
+            label, gains, h2h = KINDS[kind]
+            if applies == "all":
+                applied = list(cats)
+            elif applies in ("infantry", "cavalry"):
+                applied = [i for i, c in cats.items() if c.lower() == applies]
+            else:
+                applied = [ids[k] for k in applies]
+            o = dict(id=f"{fid}-{kind}", label=label, cost=cost, appliesTo=applied)
+            group = "special" if f["per_regiment"] == "one" else GROUPS.get(kind)
+            if f["per_regiment"] == "two-or" and kind in ("rebel", "tough"):
+                group = "yell-or-tough"
+            if group:
+                o["group"] = group
+            if gains:
+                o["addSpecial"] = gains
+            if h2h:
+                o["statBonus"] = {"handToHand": h2h}
+            if isinstance(limit, int):
+                o["limit"] = {"max": limit, "armyWide": True}
+            elif limit:
+                o["limit"] = {"share": {"fraction": fraction(limit)}, "armyWide": True}
+            if periods:
+                o["periods"] = periods[0]
+            opts.append(o)
+        commander = {"cavalry": f"{p}-cavalry-general", "stonewall": f"{p}-stonewall-general"}.get(f.get("commander"), cmd)
+        brigade = dict(id=f"{p}-{fid}", name=f["name"], min=0, max=f["max"], commanderUnitId=commander, slots=slots,
+                       options=opts, note=f["note"])
+        if f.get("periods") and f["periods"] != YEARS:
+            brigade["periods"] = f["periods"]
+        if f.get("regiments"):
+            lo, hi = f["regiments"]
+            brigade["maxBattalions"] = dict(min=lo, max=hi, noun="regiments")
+        brigades.append(brigade)
+    for cap in caps:
+        if cap.get("label") == "batteries":
+            cap["unitIds"] += [u["id"] for u in famous_units if u["category"] == "Artillery"]
+            cap["share"]["of"] += [u["id"] for u in famous_units]
+
     notes = [*COMMON_NOTES, *nation["org"]]
+    if FAMOUS.get(nation["id"]):
+        notes.append(
+            "Famous units and formations are brigades of their own, offered in the years the book gives for them: "
+            + ", ".join(f["name"] for f in FAMOUS[nation["id"]]) + ". Each brigade's card says what it was and any rule the builder doesn't check."
+        )
+    if any(f["per_regiment"] != "one" for f in FAMOUS.get(nation["id"], [])):
+        notes.append("Where a famous formation's regiments may take up to two special rules, the builder keeps apart only those that can't be combined (two Elite ratings, or Rebel Yell with Tough Fighters where the book says or); check you've taken no more than two.")
     if nation["misprints"]:
         notes.append("Costs are as the book prints them, though some look like misprints: " + " ".join(nation["misprints"]))
 
@@ -711,13 +805,13 @@ def build(nation):
         periods=[dict(id=y, label=y, years="") for y in YEARS],
         periodRequired=True,
         unitNouns={"Infantry": ["infantry regiment", "infantry regiments"], "Cavalry": ["cavalry regiment", "cavalry regiments"]},
-        units=[*commanders, *all_units],
+        units=[*commanders, *all_units, *famous_units],
         brigades=brigades,
         armyUnitCaps=caps,
         commanderRatingLimits=rating_limits,
         upgradesModelled=True,
         notes=notes,
-        specialRules=SPECIAL_RULES,
+        specialRules=[*SPECIAL_RULES, *NAMED_RULES.get(nation["id"], [])],
     )
 
 
