@@ -13,7 +13,7 @@ import json
 from fractions import Fraction
 from pathlib import Path
 
-from glory_hallelujah_famous import FAMOUS, GROUPS, KINDS, NAMED, NAMED_RULES
+from glory_hallelujah_famous import FAMOUS, GROUPS, KINDS, NAMED, NAMED_NOTES
 
 OUT = Path(__file__).resolve().parents[2] / "src/data/supplements/glory-hallelujah/nations"
 YEARS = ["1861", "1862", "1863", "1864", "1865"]
@@ -376,7 +376,7 @@ COMMON_NOTES = [
     "Horse artillery may be attached to infantry or cavalry brigades; foot artillery only supports infantry brigades. The builder doesn't check which.",
     "Each unit may take only one of its list's special rules.",
     "Divisional generals (an optional rule when two or more divisions are fielded) aren't built here, so famous generals who served as divisional commanders are offered only as the army's commander or a brigade's. Nor are the guerrilla, ranger and partisan forces.",
-    "Famous generals are choices of Staff Rating on the general who may be them, in the years the book allows, at their own cost; what each one does is under the list's special rules.",
+    "Famous generals are offered in the years the book allows, at their own cost and outside the year's limits on Staff Ratings: those who command the army as commanders of their own, those who lead a brigade as a choice on its general.",
     "Marauders cost double their points.",
 ]
 
@@ -521,19 +521,38 @@ def build(nation):
             del v["periods"]
     general_variants = sorted(variants.values(), key=lambda v: (v["staffRating"], v["label"]))
 
-    # Famous generals are choices on the general who may be them, after the book's ordinary ratings
+    # Famous generals: a Commanding General one is a commander of his own; one who leads a brigade is a choice
+    # of its general's Staff Rating, by name
+    def ratings(entries, name=None, special=None):
+        out = []
+        for rating, cost, years, note in entries:
+            label = f"Staff rating {rating}" + (f" ({note})" if note else "")
+            if name:
+                label = f"{name} ({label})"
+            v = dict(label=label, cost=cost, staffRating=rating, famous=True)
+            if years != YEARS:
+                v["periods"] = years
+            if name:
+                v["name"] = name
+                v["special"] = special
+            out.append(v)
+        return out
+
     def with_named(role):
-        named = [
-            dict(label=f"{name} (Staff rating {rating})", cost=cost, staffRating=rating, famous=True,
-                 **({"periods": years} if years != YEARS else {}))
-            for r, name, rating, cost, years in NAMED.get(nation["id"], []) if r == role
+        return general_variants + [
+            v for r, name, entries, special in NAMED.get(nation["id"], []) if r == role
+            for v in ratings(entries, name, special)
         ]
-        return general_variants + named
 
     roles = {r for r, *_ in NAMED.get(nation["id"], [])}
     commanders = [
         dict(id=f"{p}-commanding-general", name="Commanding General", category="Command", type="Command",
-             armament="-", variants=with_named("commanding")),
+             armament="-", variants=general_variants),
+        *[
+            dict(id=f"{p}-cmd-{slug(name.split()[-1])}", name=name, category="Command", type="Named Commander",
+                 armament="-", special=special, variants=ratings(entries))
+            for r, name, entries, special in NAMED.get(nation["id"], []) if r == "commanding"
+        ],
         dict(id=f"{p}-brigade-general", name="Brigade General", category="Command", type="Command",
              armament="-", variants=with_named("brigade")),
         dict(id=f"{p}-cavalry-general", name="Cavalry Brigade General", category="Command", type="Command",
@@ -786,7 +805,7 @@ def build(nation):
             cap["unitIds"] += [u["id"] for u in famous_units if u["category"] == "Artillery"]
             cap["share"]["of"] += [u["id"] for u in famous_units]
 
-    notes = [*COMMON_NOTES, *nation["org"]]
+    notes = [*COMMON_NOTES, *nation["org"], *NAMED_NOTES.get(nation["id"], [])]
     if FAMOUS.get(nation["id"]):
         notes.append(
             "Famous units and formations are brigades of their own, offered in the years the book gives for them: "
@@ -811,7 +830,7 @@ def build(nation):
         commanderRatingLimits=rating_limits,
         upgradesModelled=True,
         notes=notes,
-        specialRules=[*SPECIAL_RULES, *NAMED_RULES.get(nation["id"], [])],
+        specialRules=SPECIAL_RULES,
     )
 
 

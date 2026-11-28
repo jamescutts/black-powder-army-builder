@@ -240,58 +240,62 @@ USCT = dict(
 FAMOUS["union-east"] += [NAVAL, USCT]
 FAMOUS["union-west"] = [NAVAL, USCT]
 
-# Famous generals: who may be them, in which years, at what Staff Rating and cost
-# (role: "commanding" | "brigade" | "cavalry" | "stonewall")
+# Famous generals: the Commanding General ones are commanders of their own, as the Napoleonic lists' named
+# commanders are; the ones who lead a brigade are choices on its general, by name. Each: role
+# ("commanding" | "brigade" | "cavalry" | "stonewall"), name, [(Staff Rating, cost, years, label note)], rules
+# (our own summary of the book's)
+AGGRESSIVE = "Aggressive: +1 to charge orders"
+HEADSTRONG = "Headstrong: +1 more to orders if he's the first to give orders that turn"
+DECISIVE = "Decisive: may re-roll a failed order, but a second failure is a blunder"
+GRANT = "Grant don't scare worth a damn: brigades under him (and the whole army when he commands it) break only once more than half their units (or brigades) are lost"
+
 NAMED = {
     "union-east": [
-        ("commanding", "George B. McClellan", 8, 100, ["1862"]),
-        ("commanding", "Ulysses S. Grant", 9, 120, ["1864", "1865"]),
-        ("cavalry", "George A. Custer", 8, 75, ["1863"]),
+        ("commanding", "George B. McClellan", [(8, 100, ["1862"], None)], [
+            "Hesitant: an order that gives three moves is re-rolled, and the second roll stands",
+            "Can't join a unit, so can't give Follow me or Rally on me orders or help in hand-to-hand",
+            "His army may field one extra infantry brigade (Rifled Musket, Stamina 2; up to four regiments, not its largest) from the 1862 list, under a plain Staff Rating 8 general, which can't advance past the table's halfway line",
+        ]),
+        ("commanding", "Ulysses S. Grant", [(9, 120, ["1864", "1865"], None)], [DECISIVE, GRANT]),
+        ("cavalry", "George A. Custer", [(8, 75, ["1863"], None)], [AGGRESSIVE, HEADSTRONG]),
     ],
     "union-west": [
-        ("brigade", "Ulysses S. Grant, 1861", 8, 90, ["1861"]),
-        ("commanding", "Ulysses S. Grant, 1862", 8, 90, ["1862"]),
-        ("commanding", "Ulysses S. Grant", 9, 120, ["1863"]),
-        ("commanding", "William T. Sherman", 9, 90, ALL),
+        ("brigade", "Ulysses S. Grant", [(8, 90, ["1861"], None)], [DECISIVE, GRANT]),
+        ("commanding", "Ulysses S. Grant", [(8, 90, ["1862"], "1862"), (9, 120, ["1863"], "1863")], [DECISIVE, GRANT]),
+        ("commanding", "William T. Sherman", [(9, 90, ALL, None)], [DECISIVE]),
     ],
     "confederate-east": [
-        ("commanding", "Robert E. Lee, to June 1863", 10, 120, ["1862", "1863"]),
-        ("commanding", "Robert E. Lee, from July 1863", 9, 100, ["1863", "1864", "1865"]),
-        ("commanding", "Thomas J. \"Stonewall\" Jackson", 9, 90, ["1862", "1863"]),
-        ("stonewall", "Thomas J. Jackson", 9, 90, ["1861"]),
-        ("commanding", "James Longstreet", 8, 85, ["1862", "1863", "1864", "1865"]),
-        ("commanding", "John Bell Hood", 8, 80, ["1863"]),
-        ("brigade", "John Bell Hood", 8, 80, ["1862", "1863"]),
-        ("cavalry", "J. E. B. Stuart", 9, 90, ALL),
+        ("commanding", "Robert E. Lee", [(10, 120, ["1862", "1863"], "to June 1863"), (9, 100, ["1863", "1864", "1865"], "from July 1863")], [
+            "From 1863, any unit testing morale within 12\" of him may re-roll a failed test",
+            "If he gives a rally order within 12\" of the enemy, on a 4+ the unit retires a move and takes him with it",
+            "If he leads a unit into melee, on a 3+ it retires a move instead of charging, taking him with it",
+        ]),
+        ("commanding", "Thomas J. \"Stonewall\" Jackson", [(9, 90, ["1862", "1863"], None)], [
+            DECISIVE, "Any unit within 12\" of him may re-roll a failed break test",
+        ]),
+        ("stonewall", "Thomas J. Jackson", [(9, 90, ["1861"], None)], [
+            DECISIVE, "Any unit within 12\" of him may re-roll a failed break test",
+        ]),
+        ("commanding", "James Longstreet", [(8, 85, ["1862", "1863", "1864", "1865"], None)], [
+            "Reliable: may re-roll a failed order, and the re-roll is only a blunder on a 12",
+        ]),
+        ("commanding", "John Bell Hood", [(8, 80, ["1863"], None)], [AGGRESSIVE, HEADSTRONG]),
+        ("brigade", "John Bell Hood", [(8, 80, ["1862", "1863"], None)], [AGGRESSIVE, HEADSTRONG]),
+        ("cavalry", "J. E. B. Stuart", [(9, 90, ALL, None)], [AGGRESSIVE, HEADSTRONG]),
     ],
     "confederate-west": [
-        ("commanding", "Braxton Bragg", 8, 65, ALL),
-        ("commanding", "John Bell Hood", 8, 80, ["1863", "1864", "1865"]),
-        ("cavalry", "Nathan Bedford Forrest", 9, 90, ALL),
+        ("commanding", "Braxton Bragg", [(8, 65, ALL, None)], ["Can't give Follow me or Rally on me orders"]),
+        ("commanding", "John Bell Hood", [(8, 80, ["1863", "1864", "1865"], None)], [AGGRESSIVE, HEADSTRONG]),
+        ("cavalry", "Nathan Bedford Forrest", [(9, 90, ALL, None)], [
+            "Adds two dice to a unit he's with in hand-to-hand combat", AGGRESSIVE, HEADSTRONG,
+        ]),
     ],
 }
 
-# What each famous general does, for the list's special rules (our own summary of the book's)
-NAMED_RULES = {
-    "union-east": [
-        "McClellan (Commanding General, 1862): hesitant, re-rolling any order that gives three moves and taking the second roll; he can't join a unit. His army may field one extra infantry brigade of up to four regiments from the 1862 list (Rifled Musket, Stamina 2, under a plain Staff Rating 8 general), not its largest, which can't advance past the table's halfway line.",
-        "Grant (Commanding General, 1864-1865): decisive, re-rolling a failed order but blundering if it fails again. Brigades under him, and the whole army when he commands it, break only once more than half of their units (or brigades) are lost.",
-        "Custer (cavalry brigade general, 1863): aggressive (+1 to charge orders) and headstrong (+1 more if he's the first to give orders that turn). From 1864 he commands a cavalry division, which isn't built here.",
-    ],
-    "union-west": [
-        "Grant: a brigade (or division) commander in 1861, then Commanding General, at Staff Rating 8 in 1862 and 9 from 1863. Decisive, re-rolling a failed order but blundering if it fails again. Brigades under him, and the whole army when he commands it, break only once more than half of their units (or brigades) are lost.",
-        "Sherman (Commanding General): decisive, re-rolling a failed order but blundering if it fails again. In the East in 1861 he was simply a Staff Rating 8 brigade commander.",
-    ],
-    "confederate-east": [
-        "Lee (Commanding General): Staff Rating 10 up to June 1863, 9 after. From 1863 any unit testing morale within 12\" of him may re-roll a failed test. But if he gives a rally order within 12\" of the enemy, on a 4+ the unit retires a move and takes him with it; and if he leads a unit into melee, on a 3+ it retires instead of charging.",
-        "Jackson: decisive. Any unit within 12\" of him may re-roll a failed break test. He may lead the Stonewall Brigade in 1861, and command the army (as with his Foot Cavalry) in 1862 and until May 1863.",
-        "Longstreet (Commanding General or corps commander, from 1862): decisive, but a failed re-roll is only a blunder on a 12.",
-        "Hood: a brigade general in 1862-1863, and Commanding General in 1863. Aggressive (+1 to charge orders) and headstrong (+1 more if he's the first to give orders that turn).",
-        "Stuart (cavalry brigade general): aggressive (+1 to charge orders) and headstrong (+1 more if he's the first to give orders that turn). Eastern armies only.",
-    ],
-    "confederate-west": [
-        "Bragg (Commanding General): can't give Follow me or Rally on me orders.",
-        "Hood (Commanding General, from 1863): aggressive (+1 to charge orders) and headstrong (+1 more if he's the first to give orders that turn).",
-        "Forrest (cavalry brigade general): adds two dice to a unit he's with in hand-to-hand combat; aggressive (+1 to charge orders) and headstrong (+1 more if he's the first to give orders that turn). Western armies only.",
-    ],
+# Where the famous generals' posts are narrower than the builder offers
+NAMED_NOTES = {
+    "union-east": ["Custer commands a cavalry division from 1864, and Sherman was simply a Staff Rating 8 brigade commander in the East in 1861; neither is offered here."],
+    "union-west": ["Grant and Sherman could also command a division, which isn't built here."],
+    "confederate-east": ["Longstreet could also command a corps, which isn't built here."],
+    "confederate-west": [],
 }

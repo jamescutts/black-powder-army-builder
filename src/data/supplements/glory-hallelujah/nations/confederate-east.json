@@ -64,37 +64,77 @@
           "label": "Staff rating 9",
           "cost": 85,
           "staffRating": 9
-        },
+        }
+      ]
+    },
+    {
+      "id": "ce-cmd-lee",
+      "name": "Robert E. Lee",
+      "category": "Command",
+      "type": "Named Commander",
+      "armament": "-",
+      "special": ["From 1863, any unit testing morale within 12\" of him may re-roll a failed test", "If he gives a rally order within 12\" of the enemy, on a 4+ the unit retires a move and takes him with it", "If he leads a unit into melee, on a 3+ it retires a move instead of charging, taking him with it"],
+      "variants": [
         {
-          "label": "Robert E. Lee, to June 1863 (Staff rating 10)",
+          "label": "Staff rating 10 (to June 1863)",
           "cost": 120,
           "staffRating": 10,
           "famous": true,
           "periods": ["1862", "1863"]
         },
         {
-          "label": "Robert E. Lee, from July 1863 (Staff rating 9)",
+          "label": "Staff rating 9 (from July 1863)",
           "cost": 100,
           "staffRating": 9,
           "famous": true,
           "periods": ["1863", "1864", "1865"]
-        },
+        }
+      ]
+    },
+    {
+      "id": "ce-cmd-jackson",
+      "name": "Thomas J. \"Stonewall\" Jackson",
+      "category": "Command",
+      "type": "Named Commander",
+      "armament": "-",
+      "special": ["Decisive: may re-roll a failed order, but a second failure is a blunder", "Any unit within 12\" of him may re-roll a failed break test"],
+      "variants": [
         {
-          "label": "Thomas J. \"Stonewall\" Jackson (Staff rating 9)",
+          "label": "Staff rating 9",
           "cost": 90,
           "staffRating": 9,
           "famous": true,
           "periods": ["1862", "1863"]
-        },
+        }
+      ]
+    },
+    {
+      "id": "ce-cmd-longstreet",
+      "name": "James Longstreet",
+      "category": "Command",
+      "type": "Named Commander",
+      "armament": "-",
+      "special": ["Reliable: may re-roll a failed order, and the re-roll is only a blunder on a 12"],
+      "variants": [
         {
-          "label": "James Longstreet (Staff rating 8)",
+          "label": "Staff rating 8",
           "cost": 85,
           "staffRating": 8,
           "famous": true,
           "periods": ["1862", "1863", "1864", "1865"]
-        },
+        }
+      ]
+    },
+    {
+      "id": "ce-cmd-hood",
+      "name": "John Bell Hood",
+      "category": "Command",
+      "type": "Named Commander",
+      "armament": "-",
+      "special": ["Aggressive: +1 to charge orders", "Headstrong: +1 more to orders if he's the first to give orders that turn"],
+      "variants": [
         {
-          "label": "John Bell Hood (Staff rating 8)",
+          "label": "Staff rating 8",
           "cost": 80,
           "staffRating": 8,
           "famous": true,
@@ -136,7 +176,9 @@
           "cost": 80,
           "staffRating": 8,
           "famous": true,
-          "periods": ["1862", "1863"]
+          "periods": ["1862", "1863"],
+          "name": "John Bell Hood",
+          "special": ["Aggressive: +1 to charge orders", "Headstrong: +1 more to orders if he's the first to give orders that turn"]
         }
       ]
     },
@@ -173,7 +215,9 @@
           "label": "J. E. B. Stuart (Staff rating 9)",
           "cost": 90,
           "staffRating": 9,
-          "famous": true
+          "famous": true,
+          "name": "J. E. B. Stuart",
+          "special": ["Aggressive: +1 to charge orders", "Headstrong: +1 more to orders if he's the first to give orders that turn"]
         }
       ]
     },
@@ -211,7 +255,9 @@
           "cost": 90,
           "staffRating": 9,
           "famous": true,
-          "periods": ["1861"]
+          "periods": ["1861"],
+          "name": "Thomas J. Jackson",
+          "special": ["Decisive: may re-roll a failed order, but a second failure is a blunder", "Any unit within 12\" of him may re-roll a failed break test"]
         }
       ]
     },
@@ -3777,6 +3823,6 @@
     }
   ],
   "upgradesModelled": true,
-  "notes": ["Pick the year at the top of the builder: each year is the book's list for that year, with its own units, costs, limits and generals.", "Units are standard sized regiments and batteries, all of Stamina 2 for artillery. Unit limits such as \"Up to ½\" are a share of that arm (infantry, cavalry or artillery), rounding up.", "Brigades are typically four or five regiments, with perhaps one or two of three, and very occasionally one of two or six. The builder allows two to six in any brigade.", "Artillery batteries should never be more than a third of the army's units.", "Horse artillery may be attached to infantry or cavalry brigades; foot artillery only supports infantry brigades. The builder doesn't check which.", "Each unit may take only one of its list's special rules.", "Divisional generals (an optional rule when two or more divisions are fielded) aren't built here, so famous generals who served as divisional commanders are offered only as the army's commander or a brigade's. Nor are the guerrilla, ranger and partisan forces.", "Famous generals are choices of Staff Rating on the general who may be them, in the years the book allows, at their own cost; what each one does is under the list's special rules.", "Marauders cost double their points.", "1861: batteries are attached to brigades, one at most to each, and there are no artillery battalions.", "1862: batteries are attached to brigades, one at most to each (as in Jackson's Valley campaign), or grouped into a division's artillery battalion of four to six.", "1863-1865: batteries are attached to brigades, one at most to each, or grouped into artillery battalions of two to four. A corps' artillery, usually up to two more battalions, may be fielded if at least a division is.", "1861-1862: a Confederate army may have one Legion, a brigade of a regiment each of infantry and cavalry and a battery.", "Famous units and formations are brigades of their own, offered in the years the book gives for them: The Stonewall Brigade, Jackson's Foot Cavalry, The Texas Brigade, The Texas Brigade (1864 and beyond), Barksdale's Mississippians, Pickett's Division Brigade, Elite Brigade of the ANV, Jenkins's Mounted Infantry, Stuart's Elite Cavalry Brigade. Each brigade's card says what it was and any rule the builder doesn't check.", "Where a famous formation's regiments may take up to two special rules, the builder keeps apart only those that can't be combined (two Elite ratings, or Rebel Yell with Tough Fighters where the book says or); check you've taken no more than two.", "Costs are as the book prints them, though some look like misprints: 1861: the 12 pdr Howitzer battery costs 28, against 32 in the later lists. 1862: the 3\" Rifle battery (four guns, 3-2-1) costs 41, the price of a six-gun battery; 31 elsewhere. 1864: the Stamina 3 Rifled Musket infantry costs 36, against 39 elsewhere. 1865: a Staff Rating 7 general costs 70, against 60 elsewhere; the Stamina 2 cavalry costs 35 and the Stamina 3 cavalry 41. 1863: the Stamina 2 Rifled Carbine cavalry costs 41, against 38 elsewhere."],
-  "specialRules": ["Brigade morale: an attached battery counts towards its brigade's size but not its losses, so a brigade of four regiments and a battery breaks only when three of its regiments are broken.", "In large games, a division breaks when half its brigades are broken, and the army when half its divisions are.", "Marauders: artillery can't be marauders.", "Lee (Commanding General): Staff Rating 10 up to June 1863, 9 after. From 1863 any unit testing morale within 12\" of him may re-roll a failed test. But if he gives a rally order within 12\" of the enemy, on a 4+ the unit retires a move and takes him with it; and if he leads a unit into melee, on a 3+ it retires instead of charging.", "Jackson: decisive. Any unit within 12\" of him may re-roll a failed break test. He may lead the Stonewall Brigade in 1861, and command the army (as with his Foot Cavalry) in 1862 and until May 1863.", "Longstreet (Commanding General or corps commander, from 1862): decisive, but a failed re-roll is only a blunder on a 12.", "Hood: a brigade general in 1862-1863, and Commanding General in 1863. Aggressive (+1 to charge orders) and headstrong (+1 more if he's the first to give orders that turn).", "Stuart (cavalry brigade general): aggressive (+1 to charge orders) and headstrong (+1 more if he's the first to give orders that turn). Eastern armies only."]
+  "notes": ["Pick the year at the top of the builder: each year is the book's list for that year, with its own units, costs, limits and generals.", "Units are standard sized regiments and batteries, all of Stamina 2 for artillery. Unit limits such as \"Up to ½\" are a share of that arm (infantry, cavalry or artillery), rounding up.", "Brigades are typically four or five regiments, with perhaps one or two of three, and very occasionally one of two or six. The builder allows two to six in any brigade.", "Artillery batteries should never be more than a third of the army's units.", "Horse artillery may be attached to infantry or cavalry brigades; foot artillery only supports infantry brigades. The builder doesn't check which.", "Each unit may take only one of its list's special rules.", "Divisional generals (an optional rule when two or more divisions are fielded) aren't built here, so famous generals who served as divisional commanders are offered only as the army's commander or a brigade's. Nor are the guerrilla, ranger and partisan forces.", "Famous generals are offered in the years the book allows, at their own cost and outside the year's limits on Staff Ratings: those who command the army as commanders of their own, those who lead a brigade as a choice on its general.", "Marauders cost double their points.", "1861: batteries are attached to brigades, one at most to each, and there are no artillery battalions.", "1862: batteries are attached to brigades, one at most to each (as in Jackson's Valley campaign), or grouped into a division's artillery battalion of four to six.", "1863-1865: batteries are attached to brigades, one at most to each, or grouped into artillery battalions of two to four. A corps' artillery, usually up to two more battalions, may be fielded if at least a division is.", "1861-1862: a Confederate army may have one Legion, a brigade of a regiment each of infantry and cavalry and a battery.", "Longstreet could also command a corps, which isn't built here.", "Famous units and formations are brigades of their own, offered in the years the book gives for them: The Stonewall Brigade, Jackson's Foot Cavalry, The Texas Brigade, The Texas Brigade (1864 and beyond), Barksdale's Mississippians, Pickett's Division Brigade, Elite Brigade of the ANV, Jenkins's Mounted Infantry, Stuart's Elite Cavalry Brigade. Each brigade's card says what it was and any rule the builder doesn't check.", "Where a famous formation's regiments may take up to two special rules, the builder keeps apart only those that can't be combined (two Elite ratings, or Rebel Yell with Tough Fighters where the book says or); check you've taken no more than two.", "Costs are as the book prints them, though some look like misprints: 1861: the 12 pdr Howitzer battery costs 28, against 32 in the later lists. 1862: the 3\" Rifle battery (four guns, 3-2-1) costs 41, the price of a six-gun battery; 31 elsewhere. 1864: the Stamina 3 Rifled Musket infantry costs 36, against 39 elsewhere. 1865: a Staff Rating 7 general costs 70, against 60 elsewhere; the Stamina 2 cavalry costs 35 and the Stamina 3 cavalry 41. 1863: the Stamina 2 Rifled Carbine cavalry costs 41, against 38 elsewhere."],
+  "specialRules": ["Brigade morale: an attached battery counts towards its brigade's size but not its losses, so a brigade of four regiments and a battery breaks only when three of its regiments are broken.", "In large games, a division breaks when half its brigades are broken, and the army when half its divisions are.", "Marauders: artillery can't be marauders."]
 }

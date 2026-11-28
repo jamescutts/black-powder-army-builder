@@ -36,3 +36,20 @@ export function variantSelectData(unit: UnitEntry, current?: string): { value: s
       label: v.periodBlocked ? `${v.label} (${v.cost} pts, ${v.periodBlocked})` : `${v.label} (${v.cost} pts)`,
     }));
 }
+
+/**
+ * A commander's name and rules as fielded: a famous general picked as one of a brigade general's Staff
+ * Ratings (Custer as a Cavalry Brigade General) goes by his own name and rules, any other by the unit's
+ */
+export function commanderOf(unit: UnitEntry, variantLabel?: string): { name: string; special: string[]; named: boolean } {
+  const variant = unit.variants?.find((v) => v.label === variantLabel);
+  return variant?.name
+    ? { name: variant.name, special: [...(unit.special ?? []), ...(variant.special ?? [])], named: true }
+    : { name: unit.name, special: unit.special ?? [], named: false };
+}
+
+/** Why a commander can't be picked in the list's period: every one of his choices belongs to another, or null */
+export function commanderPeriodBlocked(unit: UnitEntry): string | null {
+  const variants = unit.variants ?? [];
+  return variants.length > 0 && variants.every((v) => v.periodBlocked) ? (variants[0].periodBlocked ?? null) : null;
+}

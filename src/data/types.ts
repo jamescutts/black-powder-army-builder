@@ -11,6 +11,13 @@ export interface UnitVariant {
    * generals may have each Staff Rating
    */
   famous?: boolean;
+  /**
+   * The general this choice makes the commander, for a famous general picked as a brigade general's Staff
+   * Rating (Glory Hallelujah!'s Custer or Stuart): shown as his name, with his rules, wherever the list is
+   */
+  name?: string;
+  /** That general's own rules, e.g. "Aggressive: +1 to charge orders" */
+  special?: string[];
   /** Optional stat overrides for this variant, merged over the base unit stats */
   handToHand?: string;
   shooting?: string;

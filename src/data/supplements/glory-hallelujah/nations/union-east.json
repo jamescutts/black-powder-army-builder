@@ -64,16 +64,36 @@
           "cost": 85,
           "staffRating": 9,
           "periods": ["1862", "1863", "1864", "1865"]
-        },
+        }
+      ]
+    },
+    {
+      "id": "ue-cmd-mcclellan",
+      "name": "George B. McClellan",
+      "category": "Command",
+      "type": "Named Commander",
+      "armament": "-",
+      "special": ["Hesitant: an order that gives three moves is re-rolled, and the second roll stands", "Can't join a unit, so can't give Follow me or Rally on me orders or help in hand-to-hand", "His army may field one extra infantry brigade (Rifled Musket, Stamina 2; up to four regiments, not its largest) from the 1862 list, under a plain Staff Rating 8 general, which can't advance past the table's halfway line"],
+      "variants": [
         {
-          "label": "George B. McClellan (Staff rating 8)",
+          "label": "Staff rating 8",
           "cost": 100,
           "staffRating": 8,
           "famous": true,
           "periods": ["1862"]
-        },
+        }
+      ]
+    },
+    {
+      "id": "ue-cmd-grant",
+      "name": "Ulysses S. Grant",
+      "category": "Command",
+      "type": "Named Commander",
+      "armament": "-",
+      "special": ["Decisive: may re-roll a failed order, but a second failure is a blunder", "Grant don't scare worth a damn: brigades under him (and the whole army when he commands it) break only once more than half their units (or brigades) are lost"],
+      "variants": [
         {
-          "label": "Ulysses S. Grant (Staff rating 9)",
+          "label": "Staff rating 9",
           "cost": 120,
           "staffRating": 9,
           "famous": true,
@@ -146,7 +166,9 @@
           "cost": 75,
           "staffRating": 8,
           "famous": true,
-          "periods": ["1863"]
+          "periods": ["1863"],
+          "name": "George A. Custer",
+          "special": ["Aggressive: +1 to charge orders", "Headstrong: +1 more to orders if he's the first to give orders that turn"]
         }
       ]
     },
@@ -2636,6 +2658,6 @@
     }
   ],
   "upgradesModelled": true,
-  "notes": ["Pick the year at the top of the builder: each year is the book's list for that year, with its own units, costs, limits and generals.", "Units are standard sized regiments and batteries, all of Stamina 2 for artillery. Unit limits such as \"Up to ½\" are a share of that arm (infantry, cavalry or artillery), rounding up.", "Brigades are typically four or five regiments, with perhaps one or two of three, and very occasionally one of two or six. The builder allows two to six in any brigade.", "Artillery batteries should never be more than a third of the army's units.", "Horse artillery may be attached to infantry or cavalry brigades; foot artillery only supports infantry brigades. The builder doesn't check which.", "Each unit may take only one of its list's special rules.", "Divisional generals (an optional rule when two or more divisions are fielded) aren't built here, so famous generals who served as divisional commanders are offered only as the army's commander or a brigade's. Nor are the guerrilla, ranger and partisan forces.", "Famous generals are choices of Staff Rating on the general who may be them, in the years the book allows, at their own cost; what each one does is under the list's special rules.", "Marauders cost double their points.", "1861: batteries are attached to brigades, one at most to each, and there are no artillery brigades.", "1862: batteries are attached to brigades, one at most to each, or grouped into artillery brigades of up to four.", "1863: batteries are attached to brigades, one at most to each, or grouped into artillery brigades for the corps; up to six more batteries may come from the artillery reserve, attached to brigades or as one artillery brigade. The book gives no size for the corps' artillery brigades, so up to six are allowed here.", "1864: batteries are attached to brigades, one at most to each, or grouped into artillery brigades of up to five.", "1865: batteries are attached to brigades, two at most to each, or grouped into artillery brigades of up to five.", "1861: if US Regulars are fielded (the Steady regiments), they may also be made Brave (+5 points). Not built here, as each regiment takes only one special rule.", "Famous units and formations are brigades of their own, offered in the years the book gives for them: The Iron Brigade, The Irish Brigade, Union Regulars, Custer's Wolverines, XI Corps Brigade (\"The Flying Dutchmen\"), Naval Landing Party, USCT Brigade. Each brigade's card says what it was and any rule the builder doesn't check.", "Where a famous formation's regiments may take up to two special rules, the builder keeps apart only those that can't be combined (two Elite ratings, or Rebel Yell with Tough Fighters where the book says or); check you've taken no more than two.", "Costs are as the book prints them, though some look like misprints: 1861: the 12 pdr Howitzer battery costs 28 and the six-gun 12 pdr Smoothbore 35, against 32 and 37 in the other years' lists; the book's figures are kept."],
-  "specialRules": ["Brigade morale: an attached battery counts towards its brigade's size but not its losses, so a brigade of four regiments and a battery breaks only when three of its regiments are broken.", "In large games, a division breaks when half its brigades are broken, and the army when half its divisions are.", "Marauders: artillery can't be marauders.", "McClellan (Commanding General, 1862): hesitant, re-rolling any order that gives three moves and taking the second roll; he can't join a unit. His army may field one extra infantry brigade of up to four regiments from the 1862 list (Rifled Musket, Stamina 2, under a plain Staff Rating 8 general), not its largest, which can't advance past the table's halfway line.", "Grant (Commanding General, 1864-1865): decisive, re-rolling a failed order but blundering if it fails again. Brigades under him, and the whole army when he commands it, break only once more than half of their units (or brigades) are lost.", "Custer (cavalry brigade general, 1863): aggressive (+1 to charge orders) and headstrong (+1 more if he's the first to give orders that turn). From 1864 he commands a cavalry division, which isn't built here."]
+  "notes": ["Pick the year at the top of the builder: each year is the book's list for that year, with its own units, costs, limits and generals.", "Units are standard sized regiments and batteries, all of Stamina 2 for artillery. Unit limits such as \"Up to ½\" are a share of that arm (infantry, cavalry or artillery), rounding up.", "Brigades are typically four or five regiments, with perhaps one or two of three, and very occasionally one of two or six. The builder allows two to six in any brigade.", "Artillery batteries should never be more than a third of the army's units.", "Horse artillery may be attached to infantry or cavalry brigades; foot artillery only supports infantry brigades. The builder doesn't check which.", "Each unit may take only one of its list's special rules.", "Divisional generals (an optional rule when two or more divisions are fielded) aren't built here, so famous generals who served as divisional commanders are offered only as the army's commander or a brigade's. Nor are the guerrilla, ranger and partisan forces.", "Famous generals are offered in the years the book allows, at their own cost and outside the year's limits on Staff Ratings: those who command the army as commanders of their own, those who lead a brigade as a choice on its general.", "Marauders cost double their points.", "1861: batteries are attached to brigades, one at most to each, and there are no artillery brigades.", "1862: batteries are attached to brigades, one at most to each, or grouped into artillery brigades of up to four.", "1863: batteries are attached to brigades, one at most to each, or grouped into artillery brigades for the corps; up to six more batteries may come from the artillery reserve, attached to brigades or as one artillery brigade. The book gives no size for the corps' artillery brigades, so up to six are allowed here.", "1864: batteries are attached to brigades, one at most to each, or grouped into artillery brigades of up to five.", "1865: batteries are attached to brigades, two at most to each, or grouped into artillery brigades of up to five.", "1861: if US Regulars are fielded (the Steady regiments), they may also be made Brave (+5 points). Not built here, as each regiment takes only one special rule.", "Custer commands a cavalry division from 1864, and Sherman was simply a Staff Rating 8 brigade commander in the East in 1861; neither is offered here.", "Famous units and formations are brigades of their own, offered in the years the book gives for them: The Iron Brigade, The Irish Brigade, Union Regulars, Custer's Wolverines, XI Corps Brigade (\"The Flying Dutchmen\"), Naval Landing Party, USCT Brigade. Each brigade's card says what it was and any rule the builder doesn't check.", "Where a famous formation's regiments may take up to two special rules, the builder keeps apart only those that can't be combined (two Elite ratings, or Rebel Yell with Tough Fighters where the book says or); check you've taken no more than two.", "Costs are as the book prints them, though some look like misprints: 1861: the 12 pdr Howitzer battery costs 28 and the six-gun 12 pdr Smoothbore 35, against 32 and 37 in the other years' lists; the book's figures are kept."],
+  "specialRules": ["Brigade morale: an attached battery counts towards its brigade's size but not its losses, so a brigade of four regiments and a battery breaks only when three of its regiments are broken.", "In large games, a division breaks when half its brigades are broken, and the army when half its divisions are.", "Marauders: artillery can't be marauders."]
 }

@@ -1,5 +1,6 @@
 "use client";
 
+import { commanderOf } from "@/lib/units";
 import { Badge, Divider, Group, List, Paper, Stack, Text, TextInput, UnstyledButton } from "@mantine/core";
 import { IconAlertTriangle, IconBook2, IconCircleCheck, IconListCheck } from "@tabler/icons-react";
 import type { BrigadeType, Nation, UnitEntry } from "@/data/types";
@@ -58,7 +59,8 @@ function LineList({
         const unit = nation.units.find((u) => u.id === line.unitId);
         if (!unit) return null;
         const sr = unit.category === "Command" ? getStaffRating(unit, line.variantLabel) : undefined;
-        const type = commander ? unit.name : (resolveLine(nation, line, ctx)?.name ?? unit.name);
+        // A famous general picked as a Staff Rating (Custer) by his own name
+        const type = commander ? commanderOf(unit, line.variantLabel).name : (resolveLine(nation, line, ctx)?.name ?? unit.name);
         // A named unit or commander by its name, with its type after it
         const own = line.name?.trim();
         const name = own ? `${own} \u00b7 ${type}` : type;

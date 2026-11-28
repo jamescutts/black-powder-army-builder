@@ -6,7 +6,7 @@ import { IconAlertTriangle, IconDownload, IconEye, IconPrinter } from "@tabler/i
 import { useDisclosure } from "@mantine/hooks";
 import type { AlliesRule, Nation, UnitEntry } from "@/data/types";
 import type { RosterState, RosterUnitLine } from "@/types/army";
-import { unitStatLine } from "@/lib/units";
+import { commanderOf, unitStatLine } from "@/lib/units";
 import { brigadeTotal, lineTotal, rosterTotal } from "@/lib/points";
 import { freeLines, resolveLine, type LineContext } from "@/lib/options";
 import { periodText, rosterPeriod } from "@/lib/periods";
@@ -229,9 +229,9 @@ function RosterContent({ nation, roster }: Props) {
                     </Group>
                   )}
                   <Stack gap={2} style={{ flex: 1, minWidth: 0 }}>
-                    <Text fw={600} size="sm">{unit.name}</Text>
-                    {unit.special && unit.special.length > 0 && (
-                      <Text size="xs" c="dimmed">{unit.special.join(", ")}</Text>
+                    <Text fw={600} size="sm">{commanderOf(unit, line.variantLabel).name}</Text>
+                    {commanderOf(unit, line.variantLabel).special.length > 0 && (
+                      <Text size="xs" c="dimmed">{commanderOf(unit, line.variantLabel).special.join(", ")}</Text>
                     )}
                   </Stack>
                   <Text fw={700} size="sm" style={{ whiteSpace: "nowrap", flexShrink: 0 }}>{cost} pts</Text>
@@ -286,15 +286,21 @@ function RosterContent({ nation, roster }: Props) {
                     <Text size="lg" fw={700} c="dark" lh={1}>{commanderSr}</Text>
                   </Group>
                 )}
-                <Text fw={600} size="sm" style={{ flex: 1, minWidth: 0 }}>
-                  {commanderLine.name?.trim() || commanderUnit.name}
-                  {commanderLine.name?.trim() && (
-                    <Text span size="xs" c="dimmed" fw={400}>
-                      {" "}
-                      · {commanderUnit.name}
-                    </Text>
+                <Stack gap={2} style={{ flex: 1, minWidth: 0 }}>
+                  <Text fw={600} size="sm">
+                    {/* The player's name for him, else a famous general's own (Custer), with his post after it */}
+                    {commanderLine.name?.trim() || commanderOf(commanderUnit, commanderLine.variantLabel).name}
+                    {(commanderLine.name?.trim() || commanderOf(commanderUnit, commanderLine.variantLabel).named) && (
+                      <Text span size="xs" c="dimmed" fw={400}>
+                        {" "}
+                        · {commanderUnit.name}
+                      </Text>
+                    )}
+                  </Text>
+                  {commanderOf(commanderUnit, commanderLine.variantLabel).special.length > 0 && (
+                    <Text size="xs" c="dimmed">{commanderOf(commanderUnit, commanderLine.variantLabel).special.join(", ")}</Text>
                   )}
-                </Text>
+                </Stack>
                 <Text fw={600} size="sm" c="dimmed" style={{ whiteSpace: "nowrap", flexShrink: 0 }}>
                   {commanderCost} pts
                 </Text>

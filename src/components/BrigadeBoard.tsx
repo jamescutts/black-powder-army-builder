@@ -26,7 +26,7 @@ import { UnitLineEditor } from "./UnitLineEditor";
 import { InlineName } from "./InlineName";
 import { PeriodPicker } from "./PeriodPicker";
 import { unitPeriodBlocked } from "@/lib/periods";
-import { defaultVariantLabel, unitCost } from "@/lib/units";
+import { commanderOf, commanderPeriodBlocked, defaultVariantLabel, unitCost } from "@/lib/units";
 import { brigadeTotal, lineTotal, rosterTotal } from "@/lib/points";
 import { newBrigadeInstance } from "@/lib/newRoster";
 import { regimentBlockedReason, slotLockedReason, unitBlockedInRegimentSlot, unitBlockedInSlot } from "@/lib/availability";
@@ -175,9 +175,16 @@ export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false,
   const brigadeSummary = (bi: RosterBrigadeInstance) => {
     const bt = nation.brigades.find((b) => b.id === bi.brigadeTypeId);
     const commanderUnit = bi.commanderLine ? nation.units.find((u) => u.id === bi.commanderLine!.unitId) : undefined;
-    const rating = bi.commanderLine?.variantLabel ? ` (${bi.commanderLine.variantLabel})` : "";
+    // A famous general picked as a Staff Rating (Custer) by his own name, with just the rating after it
+    const fielded = commanderUnit ? commanderOf(commanderUnit, bi.commanderLine?.variantLabel) : undefined;
+    const variant = commanderUnit?.variants?.find((v) => v.label === bi.commanderLine?.variantLabel);
+    const rating = fielded?.named
+      ? ` (Staff rating ${variant?.staffRating})`
+      : bi.commanderLine?.variantLabel
+        ? ` (${bi.commanderLine.variantLabel})`
+        : "";
     const commander = commanderUnit
-      ? `${bi.commanderLine!.name?.trim() ? `${bi.commanderLine!.name.trim()} \u00b7 ` : ""}${commanderUnit.name}${rating}`
+      ? `${bi.commanderLine!.name?.trim() ? `${bi.commanderLine!.name.trim()} \u00b7 ` : ""}${fielded!.name}${rating}`
       : null;
 
     // "2× Musketeer, Fusilier (Veteran)": units with the same type and upgrades counted together
@@ -487,6 +494,11 @@ export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false,
               onChange={(lines) => onChange({ ...roster, commandItems: lines })}
               maxTotal={1}
               highlightLabel="Army Commander"
+              // A famous general from other years only (Lee before 1862) can't be picked
+              unitBlocked={(id) => {
+                const unit = commandUnits.find((u) => u.id === id);
+                return unit ? commanderPeriodBlocked(unit) : null;
+              }}
             />
           ) : (
             <Text size="sm" c="dimmed">
