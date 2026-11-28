@@ -1,6 +1,7 @@
 """
-Writes the great battles of the autumn of 1813 (src/data/battles/{dresden,kulm}.json): every side's forces from
-Nafziger's orders of battle, one force a division (or a corps, for the Prussians, as liberation_1813.py does).
+Writes the battles of 1813 outside Leipzig (src/data/battles/{dresden,kulm,gohrde,altenburg,lowenberg,goldberg,luneburg,
+kitzen}.json): every side's forces from Nafziger's orders of battle where he has them, or the nearest he has, and
+the accounts named in each battle's sources otherwise, one force a division (or a corps, for the Prussians, as liberation_1813.py does).
 
     python3 scripts/forces/autumn_1813.py && npm run check:forces
 
@@ -1371,6 +1372,130 @@ GOLDBERG = battle(
     alliances=(("Prussian", "Russian"),))
 
 
+# ================================================================ Lüneburg, 2 April 1813
+
+LU_WIKI = wiki("Battle of Lüneburg", "Battle_of_L%C3%BCneburg")
+LU_DE = {"label": "Gefecht bei Lüneburg (German Wikipedia)", "url": "https://de.wikipedia.org/wiki/Gefecht_bei_L%C3%BCneburg"}
+LU_BAUER = {"label": "Das Gefecht bei Lüneburg (Frank Bauer, with the Saxon General Staff's account of 1821)",
+            "url": "https://edition-koenig-und-vaterland.info/beitraege/73-gefechtsberichte-das-gefecht-bei-lueneburg"}
+LU_NOTE = ("After the Saxon General Staff's account of the fight (Cerrini, 1821), which Frank Bauer reproduces, and Wikipedia's; "
+           "there is no order of battle for Lüneburg in Nafziger's collection.")
+LU_FIGHT = ("On the 2nd Dörnberg's and Chernyshev's columns closed on the town from the south, drew Morand's few horsemen and "
+            "two guns out into an ambush by the Russian hussars, and stormed the gates while the townspeople rose in the streets. "
+            "Morand, mortally wounded, tried to break out towards Reppenstedt, but the Cossacks and a horse battery had closed "
+            "the road, and about five in the afternoon the whole division surrendered.")
+
+LU_MORAND = force(
+    "luneburg-morand", FR, "Morand's French", "34th Division (Morand)", "French",
+    "The French of Morand's small division, sent to punish Lüneburg for rising against its French officials: a battalion of "
+    "the 54th Cohort, which held the high ground before the New Gate, with companies of customs men and marines. " + LU_FIGHT,
+    [bde("fr-infantry-brigade", "Morand's French Infantry", regiments=[
+        regt("54th Cohort", [u("fr-line-infantry", "Battalion of the 54th Cohort")]),
+        regt("Douaniers and Marines", [u("fr-line-infantry", "Douaniers (3 companies)"), u("fr-line-infantry", "Marines (2 companies) and a march company")])]),
+     foot("French Foot Battery (6 guns)")],
+    command=[cmd("fr-div-cmd", "Gén. de Division Morand")],
+    notes=[LIST_FR, LU_NOTE,
+           "The cohort battalion, of National Guards called up for the army, had about 450 men; the three companies of "
+           "douaniers, two of marines and a march company are shown as a second battalion. They are rated as ordinary Line.",
+           "The foot battery, with three battalions where the list wants six for one, shows as a historical departure."])
+LU_MORAND["missing"] = [{"name": "Morand's cavalry", "reason": "About 75 horsemen: mounted douaniers, gendarmes and men of the 20th and 23rd Dragoons and Chasseurs, too few for a unit."}]
+
+LU_EHRENSTEIN = force(
+    "luneburg-ehrenstein", SAX, "Ehrenstein's Saxons", "Saxon contingent, 34th Division (Morand)", "French",
+    "The core of Morand's division, two battalions of the Saxon regiment Prinz Maximilian and Essenius's battery. They held "
+    "the eastern gates against the Russian Jäger until Borcke's Prussian fusiliers broke in behind them. " + LU_FIGHT,
+    [bde("sax-infantry-brigade", "Ehrenstein's Brigade", "Col von Ehrenstein",
+         units=[u("sax-foot-arty", "Saxon Foot Battery (Essenius)")],
+         regiments=[regt("Prinz Maximilian Infantry", [u("sax-musketeer", "I/Prinz Maximilian"), u("sax-musketeer", "II/Prinz Maximilian")])])],
+    command=[cmd("sax-div-cmd", "Col von Ehrenstein")],
+    notes=[LIST_SAX, LU_NOTE, "Two of the regiment's three battalions; the battery had six guns.",
+           "A battery with a brigade of two battalions, where the list wants six for one, shows as a historical departure."])
+
+LU_DORNBERG = force(
+    "luneburg-dornberg", RU, "Dörnberg's Column", "Russian flying column (Dörnberg), with Benckendorff's Cossacks", "Russian",
+    "Dörnberg's Russians, crossed over the Elbe at Lenzen to help the town. Its hussars sprang the ambush at the "
+    "southern gate, taking Morand's two guns, and the Jäger attacked the Saxons at the eastern gates. " + LU_FIGHT,
+    [bde("ru-jager-brigade", "Russian Jäger", regiments=[ru_regt("Jäger Battalion", 1, "ru-jager")]),
+     bde("ru-light-cavalry-brigade", "Dörnberg's Cavalry", units=[u("ru-hussar", "Izyum Hussars (4 squadrons)"), u("ru-dragoon", "Dragoons (2 squadrons)")]),
+     bde("ru-cossack-brigade", "Benckendorff's Cossacks", "Col Benckendorff",
+         units=[u("ru-mounted-cossack", "Cossack Pulk"), u("ru-mounted-cossack", "Cossack Pulk"), u("ru-mounted-cossack", "Cossack Pulk"),
+                u("ru-irregular-mounted-cossack", "Bashkir Pulk")])],
+    command=[cmd("ru-div-cmd", "Gen-Maj von Dörnberg")],
+    notes=[LIST_RU, LU_NOTE,
+           "Wikipedia gives Dörnberg a Jäger battalion, four squadrons of hussars and two of dragoons, with Benckendorff's three "
+           "Cossack pulks and one of Bashkirs; the Saxon account names the hussars as the Izyum regiment. No source names the "
+           "Jäger or the dragoons. The Bashkirs are the list's irregular Cossacks.",
+           "A Jäger brigade of one battalion, where the list wants two regiments, and cavalry with no infantry brigade to allow it, "
+           "show as historical departures."])
+LU_DORNBERG["missing"] = [{"name": "Benckendorff's two guns", "reason": "Two guns with the Cossacks, too few for a battery the list's Cossack brigade can take."}]
+
+LU_BORCKE = force(
+    "luneburg-borcke", PR15, "Borcke's Fusiliers", "Fusilier Battalion, 2nd (1st Pomeranian) Infantry, from Borstell's brigade", "Prussian",
+    "The Prussian battalion with Dörnberg, which took the Lüner Gate after a two-hour fight and broke in behind the Saxons; "
+    "Johanna Stegen, a Lüneburg girl, carried ammunition to its men from an abandoned wagon under fire. " + LU_FIGHT,
+    [pi("Borcke's Battalion", "Maj von Borcke", [("1st Pomeranian Infantry", [(F_, "F/1st Pomeranian Infantry")])],
+        [u("pr15-foot-arty", "½ Foot Battery (4 guns)", options=["half-battery"])])],
+    command=[cmd("pr15-corps-cmd", "Maj von Borcke")],
+    notes=[PR_LIST, LU_NOTE,
+           "Lent to Dörnberg from Borstell's brigade with half a battery of four guns. Borcke won one of the first Iron Crosses here.",
+           "A brigade of one battalion, with no Musketeers or Landwehr, and its half battery with one battalion, where the list "
+           "wants four for a battery, show as historical departures."])
+
+LUNEBURG = battle(
+    "luneburg", "Lüneburg", "2 April 1813",
+    "In March 1813 northern Germany rose against the French, and the townspeople of Lüneburg drove out their French "
+    "officials. Vandamme sent Morand's small French and Saxon division to punish the town; it retook it on 1 April and "
+    "condemned fifty citizens to be shot. Next morning Dörnberg's and Chernyshev's flying columns, with a Prussian fusilier "
+    "battalion, stormed the gates while the townspeople rose in the streets, and by evening Morand was mortally wounded and "
+    "his whole division taken: the first allied victory of the war in Germany.",
+    [LU_WIKI, LU_DE, LU_BAUER],
+    [LU_MORAND, LU_EHRENSTEIN, LU_DORNBERG, LU_BORCKE],
+    [{"side": "Russian", "name": "Chernyshev's Streifkorps", "formation": "Russian flying column (Chernyshev)",
+      "summary": "About 1,800 horse, most of them Cossacks, with four guns, which joined Dörnberg before the attack and closed Morand's road of retreat. No source gives its regiments.",
+      "flag": "/flags/russia.svg"}],
+    alliances=(("Russian", "Prussian"),))
+
+# ================================================================ Kitzen, 17 June 1813
+
+KI_LUTZOW_SRC = {"label": "Lützow's Freikorps and the armistice: the attack near Kitzen (Geschichte des Lützowschen Freikorps, 1826, tr. Geert van Uythoven)",
+                 "url": "https://losthistory.net/g.vanuythoven/1813%20Lutzow%20Freikorps.htm"}
+KI_NOTE = ("After the history of the Free Corps published in 1826, translated by Geert van Uythoven, which names its "
+           "squadrons but gives no strengths; there is no order of battle for Kitzen in Nafziger's collection.")
+
+KI_LUTZOW = force(
+    "kitzen-lutzow", PR15, "Lützow's Free Corps", "Lützow's mounted detachment, Free Corps", "Prussian",
+    "Lützow's horse, raiding behind the French lines when the armistice was signed, were marching back to the Elbe under "
+    "safe-conduct when the Württemberg and French cavalry, given their word that there would be no fighting, turned on "
+    "the column near Kitzen at dusk. The Cossacks and uhlans at its head cut their way out and reached the Elbe; the hussars "
+    "and infantry behind were cut down or taken, Theodor Körner among the wounded, and Lützow escaped on a hussar's horse "
+    "with twenty men.",
+    [pc("Lützow's Cavalry", "Maj von Lützow",
+        [u("pr15-uhlan", "Lützow Uhlan Squadron"), u("pr15-hussar", "Lützow Hussars")])],
+    command=[cmd("pr15-corps-cmd", "Maj von Lützow")],
+    notes=[PR_LIST, KI_NOTE,
+           "The Free Corps' uhlan squadron, led that night by Oberjäger Beczwarzowsky, and its hussars, are the list's Uhlans and Hussars.",
+           "Cavalry with no infantry brigade to allow it shows as a historical departure."])
+KI_LUTZOW["missing"] = [{"name": "Cossacks", "reason": "A detachment of Winzingerode's Cossacks riding with the Free Corps, which a force from the Prussian list can't take."},
+                        {"name": "Infantry detachment", "reason": "The few infantry at the tail of the column, whose strength the account doesn't give."}]
+
+KITZEN = battle(
+    "kitzen", "Kitzen", "17 June 1813",
+    "During the armistice Lützow's Free Corps, raiding behind the French lines, was marching back to the Elbe under "
+    "safe-conduct when it was stopped near Kitzen, south-west of Leipzig, by Württemberg and French cavalry under Normann "
+    "and Fournier, about five thousand men. Their commanders gave their word there would be no fighting; then, as Fournier "
+    "told Lützow, the armistice held 'for everyone except you'. The column was attacked at dusk and cut to pieces; the poet "
+    "Theodor Körner was among the wounded, and the prisoners spent the rest of the war in French hulks.",
+    [KI_LUTZOW_SRC],
+    [KI_LUTZOW],
+    [{"side": "French", "name": "Normann's Württemberg Cavalry", "formation": "First column, under the Duke of Padua (Arrighi)",
+      "summary": "The Württemberg horse whose general, Normann, gave Lützow his word and then led the attack. The account doesn't name its regiments.",
+      "flag": "/flags/wurttemberg.svg"},
+     {"side": "French", "name": "Fournier's Cavalry", "formation": "Second column, III Cavalry Corps (Arrighi)",
+      "summary": "French cavalry, its dragoons among them, under Fournier, who commanded both columns. The account doesn't name its regiments.",
+      "flag": "/flags/france.svg"}],
+    alliances=())
+
+
 if __name__ == "__main__":
-    for b in (DRESDEN, KULM, GOHRDE, ALTENBURG, LOWENBERG, GOLDBERG):
+    for b in (DRESDEN, KULM, GOHRDE, ALTENBURG, LOWENBERG, GOLDBERG, LUNEBURG, KITZEN):
         write(b)

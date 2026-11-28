@@ -153,10 +153,6 @@ const F = "france-1814";
 // More of 1813: the smaller actions and the sieges
 export const danzig = planned("danzig", "Siege of Danzig", "16 January – 29 November 1813", L,
   "Rapp held the Vistula fortress with the frozen remnants of the Grande Armée and a garrison of a dozen nations through the whole of 1813, beating off Russian and Prussian besiegers until hunger and disease forced him to terms in November.");
-export const luneburg = planned("luneburg", "Lüneburg", "2 April 1813", L,
-  "Dörnberg's and Chernyshev's flying columns stormed Lüneburg, held by Morand's small division, and took most of it prisoner after the townspeople helped them in: the first allied victory of the war in Germany.");
-export const kitzen = planned("kitzen", "Kitzen", "17 June 1813", L,
-  "During the armistice Lützow's Free Corps, marching back to Prussian lines, was surrounded at Kitzen by French and Württemberg cavalry who held it was outside the truce, and cut to pieces; the poet Theodor Körner was among the wounded.");
 export const torgau = planned("torgau", "Siege of Torgau", "18 October 1813 – 10 January 1814", L,
   "The Elbe fortress, crowded with sick and wounded from Leipzig and swept by typhus, was besieged by Tauentzien's Prussians and surrendered in January.");
 export const hamburg = planned("hamburg", "Siege of Hamburg", "3 December 1813 – 27 May 1814", L,
@@ -175,12 +171,6 @@ danzig.art = {
   "artist": "Johann Michael Voltz",
   "date": "c. 1820",
   "page": "https://commons.wikimedia.org/wiki/File:Die_Russen_belagern_Danzig.jpg"
-};
-luneburg.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/L%C3%BCneburg_Schlacht_1813.jpg/960px-L%C3%BCneburg_Schlacht_1813.jpg",
-  "title": "The Fight at Lüneburg, 2 April 1813",
-  "artist": "F. A. Frenzel",
-  "page": "https://commons.wikimedia.org/wiki/File:L%C3%BCneburg_Schlacht_1813.jpg"
 };
 sehested.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/J%C3%B8rgen_V_Sonne%2C_Slaget_ved_Sehested%2C_KMS42%2C_Statens_Museum_for_Kunst.jpg/960px-J%C3%B8rgen_V_Sonne%2C_Slaget_ved_Sehested%2C_KMS42%2C_Statens_Museum_for_Kunst.jpg",

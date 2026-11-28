@@ -202,7 +202,9 @@ COMMANDERS.update({
     "altenburg": {"French": ("Gén. de Division Lefebvre-Desnouettes", "lefebvre_desnouettes"), "Russian": ("Gen-Lt Thielmann, with Platov", "thielmann"),
                   "Austrian": ("Col Mensdorff-Pouilly", "mensdorff"), "Prussian": ("Under Thielmann", "thielmann")},    "liebertwolkwitz": {"French": ("Marshal Murat", "murat"), "Russian": ("General Wittgenstein", "wittgenstein"),
                         "Prussian": ("Gen-Lt von Kleist", "kleist"), "Austrian": ("General Klenau", None)},    "lowenberg": {"French": ("Napoleon", "napoleon"), "Prussian": ("General Blücher", "blucher"), "Russian": ("Under Blücher", "blucher")},
-    "goldberg": {"French": ("Général Lauriston", None), "Prussian": ("Under Blücher", "blucher"), "Russian": ("General Langeron", "langeron")},
+    "goldberg": {"French": ("Général Lauriston", None), "Prussian": ("Under Blücher", "blucher"), "Russian": ("General Langeron", "langeron")},    "luneburg": {"French": ("Gén. de Division Morand", None), "Russian": ("Gen-Maj von Dörnberg, with Chernyshev", None),
+                 "Prussian": ("Maj von Borcke", None)},
+    "kitzen": {"French": ("Gén. de Division Fournier, under the Duke of Padua", None), "Prussian": ("Maj von Lützow", None)},
 })
 
 # A force's own commander, by force id, for a portrait on its card

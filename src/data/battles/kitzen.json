@@ -1,0 +1,91 @@
+{
+  "id": "kitzen",
+  "name": "Kitzen",
+  "date": "17 June 1813",
+  "campaign": "liberation-1813",
+  "sides": {
+    "French": {
+      "commander": "Gén. de Division Fournier, under the Duke of Padua"
+    },
+    "Prussian": {
+      "commander": "Maj von Lützow"
+    }
+  },
+  "summary": "During the armistice Lützow's Free Corps, raiding behind the French lines, was marching back to the Elbe under safe-conduct when it was stopped near Kitzen, south-west of Leipzig, by Württemberg and French cavalry under Normann and Fournier, about five thousand men. Their commanders gave their word there would be no fighting; then, as Fournier told Lützow, the armistice held 'for everyone except you'. The column was attacked at dusk and cut to pieces; the poet Theodor Körner was among the wounded, and the prisoners spent the rest of the war in French hulks.",
+  "sources": [
+    {
+      "label": "Lützow's Freikorps and the armistice: the attack near Kitzen (Geschichte des Lützowschen Freikorps, 1826, tr. Geert van Uythoven)",
+      "url": "https://losthistory.net/g.vanuythoven/1813%20Lutzow%20Freikorps.htm"
+    }
+  ],
+  "forces": [
+    {
+      "id": "kitzen-lutzow",
+      "nationId": "prussians-1815",
+      "name": "Lützow's Free Corps",
+      "formation": "Lützow's mounted detachment, Free Corps",
+      "side": "Prussian",
+      "summary": "Lützow's horse, raiding behind the French lines when the armistice was signed, were marching back to the Elbe under safe-conduct when the Württemberg and French cavalry, given their word that there would be no fighting, turned on the column near Kitzen at dusk. The Cossacks and uhlans at its head cut their way out and reached the Elbe; the hussars and infantry behind were cut down or taken, Theodor Körner among the wounded, and Lützow escaped on a hussar's horse with twenty men.",
+      "notes": [
+        "Built from Albion Triumphant's Prussian 1815 list, the nearest to 1813: its Prussian Infantry Brigade is the 1813 brigade, the size of another army's division, with line, reserve and Landwehr battalions.",
+        "After the history of the Free Corps published in 1826, translated by Geert van Uythoven, which names its squadrons but gives no strengths; there is no order of battle for Kitzen in Nafziger's collection.",
+        "The Free Corps' uhlan squadron, led that night by Oberjäger Beczwarzowsky, and its hussars, are the list's Uhlans and Hussars.",
+        "Cavalry with no infantry brigade to allow it shows as a historical departure.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "pr15-corps-cmd",
+          "name": "Maj von Lützow",
+          "variant": "Staff rating 8 (4 re-rolls)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "pr15-cavalry-brigade",
+          "name": "Lützow's Cavalry",
+          "commander": {
+            "name": "Maj von Lützow",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "pr15-uhlan",
+              "name": "Lützow Uhlan Squadron"
+            },
+            {
+              "unit": "pr15-hussar",
+              "name": "Lützow Hussars"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "name": "Cossacks",
+          "reason": "A detachment of Winzingerode's Cossacks riding with the Free Corps, which a force from the Prussian list can't take."
+        },
+        {
+          "name": "Infantry detachment",
+          "reason": "The few infantry at the tail of the column, whose strength the account doesn't give."
+        }
+      ]
+    }
+  ],
+  "toCome": [
+    {
+      "side": "French",
+      "name": "Normann's Württemberg Cavalry",
+      "formation": "First column, under the Duke of Padua (Arrighi)",
+      "summary": "The Württemberg horse whose general, Normann, gave Lützow his word and then led the attack. The account doesn't name its regiments.",
+      "flag": "/flags/wurttemberg.svg"
+    },
+    {
+      "side": "French",
+      "name": "Fournier's Cavalry",
+      "formation": "Second column, III Cavalry Corps (Arrighi)",
+      "summary": "French cavalry, its dragoons among them, under Fournier, who commanded both columns. The account doesn't name its regiments.",
+      "flag": "/flags/france.svg"
+    }
+  ]
+}

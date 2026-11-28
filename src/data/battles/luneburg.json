@@ -1,0 +1,322 @@
+{
+  "id": "luneburg",
+  "name": "Lüneburg",
+  "date": "2 April 1813",
+  "campaign": "liberation-1813",
+  "art": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/L%C3%BCneburg_Schlacht_1813.jpg/960px-L%C3%BCneburg_Schlacht_1813.jpg",
+    "title": "The Fight at Lüneburg, 2 April 1813",
+    "artist": "F. A. Frenzel",
+    "page": "https://commons.wikimedia.org/wiki/File:L%C3%BCneburg_Schlacht_1813.jpg"
+  },
+  "sides": {
+    "French": {
+      "commander": "Gén. de Division Morand"
+    },
+    "Russian": {
+      "commander": "Gen-Maj von Dörnberg, with Chernyshev"
+    },
+    "Prussian": {
+      "commander": "Maj von Borcke"
+    }
+  },
+  "alliances": [
+    [
+      "Russian",
+      "Prussian"
+    ]
+  ],
+  "summary": "In March 1813 northern Germany rose against the French, and the townspeople of Lüneburg drove out their French officials. Vandamme sent Morand's small French and Saxon division to punish the town; it retook it on 1 April and condemned fifty citizens to be shot. Next morning Dörnberg's and Chernyshev's flying columns, with a Prussian fusilier battalion, stormed the gates while the townspeople rose in the streets, and by evening Morand was mortally wounded and his whole division taken: the first allied victory of the war in Germany.",
+  "sources": [
+    {
+      "label": "Battle of Lüneburg (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_L%C3%BCneburg"
+    },
+    {
+      "label": "Gefecht bei Lüneburg (German Wikipedia)",
+      "url": "https://de.wikipedia.org/wiki/Gefecht_bei_L%C3%BCneburg"
+    },
+    {
+      "label": "Das Gefecht bei Lüneburg (Frank Bauer, with the Saxon General Staff's account of 1821)",
+      "url": "https://edition-koenig-und-vaterland.info/beitraege/73-gefechtsberichte-das-gefecht-bei-lueneburg"
+    }
+  ],
+  "forces": [
+    {
+      "id": "luneburg-morand",
+      "nationId": "france",
+      "name": "Morand's French",
+      "formation": "34th Division (Morand)",
+      "side": "French",
+      "summary": "The French of Morand's small division, sent to punish Lüneburg for rising against its French officials: a battalion of the 54th Cohort, which held the high ground before the New Gate, with companies of customs men and marines. On the 2nd Dörnberg's and Chernyshev's columns closed on the town from the south, drew Morand's few horsemen and two guns out into an ambush by the Russian hussars, and stormed the gates while the townspeople rose in the streets. Morand, mortally wounded, tried to break out towards Reppenstedt, but the Cossacks and a horse battery had closed the road, and about five in the afternoon the whole division surrendered.",
+      "notes": [
+        "Built from A Clash of Eagles' French 1812 list, the nearest to 1813: there is no list for the army Napoleon raised after Russia, largely of conscripts and of battalions drawn from depots all over the Empire.",
+        "After the Saxon General Staff's account of the fight (Cerrini, 1821), which Frank Bauer reproduces, and Wikipedia's; there is no order of battle for Lüneburg in Nafziger's collection.",
+        "The cohort battalion, of National Guards called up for the army, had about 450 men; the three companies of douaniers, two of marines and a march company are shown as a second battalion. They are rated as ordinary Line.",
+        "The foot battery, with three battalions where the list wants six for one, shows as a historical departure.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "fr-div-cmd",
+          "name": "Gén. de Division Morand",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "fr-infantry-brigade",
+          "name": "Morand's French Infantry",
+          "regiments": [
+            {
+              "name": "54th Cohort",
+              "units": [
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "Battalion of the 54th Cohort"
+                }
+              ]
+            },
+            {
+              "name": "Douaniers and Marines",
+              "units": [
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "Douaniers (3 companies)"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "Marines (2 companies) and a march company"
+                }
+              ]
+            }
+          ],
+          "commander": {
+            "variant": "Staff rating 8"
+          }
+        },
+        {
+          "type": "fr-divisional-artillery",
+          "name": "Divisional Artillery",
+          "units": [
+            {
+              "unit": "fr-foot-arty",
+              "name": "French Foot Battery (6 guns)"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "name": "Morand's cavalry",
+          "reason": "About 75 horsemen: mounted douaniers, gendarmes and men of the 20th and 23rd Dragoons and Chasseurs, too few for a unit."
+        }
+      ]
+    },
+    {
+      "id": "luneburg-ehrenstein",
+      "nationId": "saxony",
+      "name": "Ehrenstein's Saxons",
+      "formation": "Saxon contingent, 34th Division (Morand)",
+      "side": "French",
+      "summary": "The core of Morand's division, two battalions of the Saxon regiment Prinz Maximilian and Essenius's battery. They held the eastern gates against the Russian Jäger until Borcke's Prussian fusiliers broke in behind them. On the 2nd Dörnberg's and Chernyshev's columns closed on the town from the south, drew Morand's few horsemen and two guns out into an ambush by the Russian hussars, and stormed the gates while the townspeople rose in the streets. Morand, mortally wounded, tried to break out towards Reppenstedt, but the Cossacks and a horse battery had closed the road, and about five in the afternoon the whole division surrendered.",
+      "notes": [
+        "Built from A Clash of Eagles' Saxon 1812 list, the nearest to 1813: the Saxon army that fought in 1813 was rebuilt from the survivors of Russia on the same lines.",
+        "After the Saxon General Staff's account of the fight (Cerrini, 1821), which Frank Bauer reproduces, and Wikipedia's; there is no order of battle for Lüneburg in Nafziger's collection.",
+        "Two of the regiment's three battalions; the battery had six guns.",
+        "A battery with a brigade of two battalions, where the list wants six for one, shows as a historical departure.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "sax-div-cmd",
+          "name": "Col von Ehrenstein",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "sax-infantry-brigade",
+          "name": "Ehrenstein's Brigade",
+          "commander": {
+            "name": "Col von Ehrenstein",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "sax-foot-arty",
+              "name": "Saxon Foot Battery (Essenius)"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "Prinz Maximilian Infantry",
+              "units": [
+                {
+                  "unit": "sax-musketeer",
+                  "name": "I/Prinz Maximilian"
+                },
+                {
+                  "unit": "sax-musketeer",
+                  "name": "II/Prinz Maximilian"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luneburg-dornberg",
+      "nationId": "russia",
+      "name": "Dörnberg's Column",
+      "formation": "Russian flying column (Dörnberg), with Benckendorff's Cossacks",
+      "side": "Russian",
+      "summary": "Dörnberg's Russians, crossed over the Elbe at Lenzen to help the town. Its hussars sprang the ambush at the southern gate, taking Morand's two guns, and the Jäger attacked the Saxons at the eastern gates. On the 2nd Dörnberg's and Chernyshev's columns closed on the town from the south, drew Morand's few horsemen and two guns out into an ambush by the Russian hussars, and stormed the gates while the townspeople rose in the streets. Morand, mortally wounded, tried to break out towards Reppenstedt, but the Cossacks and a horse battery had closed the road, and about five in the afternoon the whole division surrendered.",
+      "notes": [
+        "Built from A Clash of Eagles' Russian list, which covers 1812-15.",
+        "After the Saxon General Staff's account of the fight (Cerrini, 1821), which Frank Bauer reproduces, and Wikipedia's; there is no order of battle for Lüneburg in Nafziger's collection.",
+        "Wikipedia gives Dörnberg a Jäger battalion, four squadrons of hussars and two of dragoons, with Benckendorff's three Cossack pulks and one of Bashkirs; the Saxon account names the hussars as the Izyum regiment. No source names the Jäger or the dragoons. The Bashkirs are the list's irregular Cossacks.",
+        "A Jäger brigade of one battalion, where the list wants two regiments, and cavalry with no infantry brigade to allow it, show as historical departures.",
+        "Commanders are at Staff Rating 8, the default for historical forces; but 2 of the 3 brigade commanders at 7, as the list rates at most half of them higher."
+      ],
+      "command": [
+        {
+          "unit": "ru-div-cmd",
+          "name": "Gen-Maj von Dörnberg",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ru-jager-brigade",
+          "name": "Russian Jäger",
+          "regiments": [
+            {
+              "name": "Jäger Battalion",
+              "units": [
+                {
+                  "unit": "ru-jager",
+                  "name": "Jäger Battalion"
+                }
+              ]
+            }
+          ],
+          "commander": {
+            "variant": "Staff rating 8"
+          }
+        },
+        {
+          "type": "ru-light-cavalry-brigade",
+          "name": "Dörnberg's Cavalry",
+          "units": [
+            {
+              "unit": "ru-hussar",
+              "name": "Izyum Hussars (4 squadrons)"
+            },
+            {
+              "unit": "ru-dragoon",
+              "name": "Dragoons (2 squadrons)"
+            }
+          ],
+          "commander": {
+            "variant": "Staff rating 7"
+          }
+        },
+        {
+          "type": "ru-cossack-brigade",
+          "name": "Benckendorff's Cossacks",
+          "commander": {
+            "name": "Col Benckendorff",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "ru-mounted-cossack",
+              "name": "Cossack Pulk"
+            },
+            {
+              "unit": "ru-mounted-cossack",
+              "name": "Cossack Pulk"
+            },
+            {
+              "unit": "ru-mounted-cossack",
+              "name": "Cossack Pulk"
+            },
+            {
+              "unit": "ru-irregular-mounted-cossack",
+              "name": "Bashkir Pulk"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "name": "Benckendorff's two guns",
+          "reason": "Two guns with the Cossacks, too few for a battery the list's Cossack brigade can take."
+        }
+      ]
+    },
+    {
+      "id": "luneburg-borcke",
+      "nationId": "prussians-1815",
+      "name": "Borcke's Fusiliers",
+      "formation": "Fusilier Battalion, 2nd (1st Pomeranian) Infantry, from Borstell's brigade",
+      "side": "Prussian",
+      "summary": "The Prussian battalion with Dörnberg, which took the Lüner Gate after a two-hour fight and broke in behind the Saxons; Johanna Stegen, a Lüneburg girl, carried ammunition to its men from an abandoned wagon under fire. On the 2nd Dörnberg's and Chernyshev's columns closed on the town from the south, drew Morand's few horsemen and two guns out into an ambush by the Russian hussars, and stormed the gates while the townspeople rose in the streets. Morand, mortally wounded, tried to break out towards Reppenstedt, but the Cossacks and a horse battery had closed the road, and about five in the afternoon the whole division surrendered.",
+      "notes": [
+        "Built from Albion Triumphant's Prussian 1815 list, the nearest to 1813: its Prussian Infantry Brigade is the 1813 brigade, the size of another army's division, with line, reserve and Landwehr battalions.",
+        "After the Saxon General Staff's account of the fight (Cerrini, 1821), which Frank Bauer reproduces, and Wikipedia's; there is no order of battle for Lüneburg in Nafziger's collection.",
+        "Lent to Dörnberg from Borstell's brigade with half a battery of four guns. Borcke won one of the first Iron Crosses here.",
+        "A brigade of one battalion, with no Musketeers or Landwehr, and its half battery with one battalion, where the list wants four for a battery, show as historical departures.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "pr15-corps-cmd",
+          "name": "Maj von Borcke",
+          "variant": "Staff rating 8 (4 re-rolls)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "pr15-infantry-brigade",
+          "name": "Borcke's Battalion",
+          "commander": {
+            "name": "Maj von Borcke",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "pr15-foot-arty",
+              "name": "½ Foot Battery (4 guns)",
+              "options": [
+                "half-battery"
+              ]
+            }
+          ],
+          "regiments": [
+            {
+              "name": "1st Pomeranian Infantry",
+              "units": [
+                {
+                  "unit": "pr15-fusilier",
+                  "name": "F/1st Pomeranian Infantry"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "toCome": [
+    {
+      "side": "Russian",
+      "name": "Chernyshev's Streifkorps",
+      "formation": "Russian flying column (Chernyshev)",
+      "summary": "About 1,800 horse, most of them Cossacks, with four guns, which joined Dörnberg before the attack and closed Morand's road of retreat. No source gives its regiments.",
+      "flag": "/flags/russia.svg"
+    }
+  ]
+}
