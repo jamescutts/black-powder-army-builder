@@ -146,8 +146,6 @@ const L = "liberation-1813";
 
 export const kulm = planned("kulm", "Kulm", "29–30 August 1813", L,
   "Vandamme's corps, pressing down from the mountains to cut off the allies retreating from Dresden, was held at Kulm by Ostermann-Tolstoy and the Russian Guard, then taken in the rear by Kleist's Prussians coming over the hills behind; Vandamme and most of his corps were captured.");
-export const gohrde = planned("gohrde", "The Göhrde", "16 September 1813", L,
-  "In the forests of the Göhrde, east of Lüneburg, Wallmoden's army of Russians, Hanoverians, the King's German Legion and Lützow's Free Corps surrounded and broke Pécheux's division of Davout's corps. Eleonore Prochaska, serving disguised as a man with Lützow's infantry, was mortally wounded there.");
 
 const F = "france-1814";
 
@@ -163,8 +161,6 @@ export const lowenberg = planned("lowenberg", "Löwenberg", "21 August 1813", L,
   "As the armistice ended Napoleon came at Blücher on the Bober with the Guard and three corps; Blücher, under orders to avoid a battle with the Emperor himself, fought and fell back.");
 export const goldberg = planned("goldberg", "Goldberg", "23 August 1813", L,
   "Macdonald's corps attacked Blücher's army around Goldberg, taking the Wolfsberg after a fight in which the Prussian infantry and Russian Jäger held on until ordered back.");
-export const altenburg = planned("altenburg", "Altenburg", "28 September 1813", L,
-  "Thielmann's and Platov's raiders surprised Lefebvre-Desnouettes's cavalry at Altenburg behind the French lines and drove it back with heavy loss.");
 export const liebertwolkwitz = planned("liebertwolkwitz", "Liebertwolkwitz", "14 October 1813", L,
   "Two days before Leipzig, Murat's cavalry met Wittgenstein's and Pahlen's on the open plain south of the city in the greatest cavalry battle of the wars, charge and counter-charge through the day with nothing decided.");
 export const torgau = planned("torgau", "Siege of Torgau", "18 October 1813 – 10 January 1814", L,
@@ -211,13 +207,6 @@ sehested.art = {
   "artist": "Jørgen Sonne",
   "date": "1822",
   "page": "https://commons.wikimedia.org/wiki/File:J%C3%B8rgen_V_Sonne,_Slaget_ved_Sehested,_KMS42,_Statens_Museum_for_Kunst.jpg"
-};
-gohrde.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Carl_R%C3%B6chling_-_Eleonore_Prochaska.jpg/960px-Carl_R%C3%B6chling_-_Eleonore_Prochaska.jpg",
-  "title": "Eleonore Prochaska at the Göhrde",
-  "artist": "Carl Röchling",
-  "date": "1900",
-  "page": "https://commons.wikimedia.org/wiki/File:Carl_R%C3%B6chling_-_Eleonore_Prochaska.jpg"
 };
 lowenberg.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Pierwsza_bitwa_nad_Bobrem.png/960px-Pierwsza_bitwa_nad_Bobrem.png",

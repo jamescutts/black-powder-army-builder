@@ -1116,6 +1116,157 @@ KULM = battle(
     [], alliances=(("Russian", "Austrian", "Prussian"),))
 
 
+# ================================================================ The Göhrde, 16 September 1813
+
+AN = "anglo-netherlands-british"
+GO_FR = {"label": "French Forces, Battle of Göhrde, 16 September 1813 (Nafziger Collection 813IIO)", "url": NAF + "813IIO.pdf"}
+GO_AL = {"label": "Corps of Count Wallmoden, Battle of Göhrde, 16 September 1813 (Nafziger Collection 813IIH)", "url": NAF + "813IIH.pdf"}
+GO_WIKI = {"label": "Schlacht an der Göhrde (German Wikipedia)", "url": "https://de.wikipedia.org/wiki/Schlacht_an_der_G%C3%B6hrde"}
+GO_NOTE = "After Nafziger's order of battle for the Göhrde, from the French archives, with each battalion's strength."
+GO_AL_NOTE = "After Nafziger's order of battle for the Göhrde, from Schwertfeger's history of the King's German Legion."
+LIST_AN = ("Built from Albion Triumphant's British list for 1815, the nearest to 1813: its Hanoverian battalions, King's "
+           "German Legion and British infantry are the same army two years on.")
+RGL = ("The Russian-German Legion, raised in Russian service from Germans who had deserted or been taken in 1812, became the "
+       "Prussian 30th and 31st Infantry and 8th Uhlans in 1815, so it is built from the Prussian list.")
+GO_FIGHT = ("On the 16th Wallmoden's columns came up one after another on the Steinker heights and attacked Pécheux's "
+            "squares piecemeal; each attack was beaten off, until in the evening Halkett's Hanoverian brigade broke the "
+            "French centre. ")
+
+GO_PECHEUX = force(
+    "gohrde-pecheux", FR, "Pécheux's Division", "50th Division, XIII Corps (Davout)", "French",
+    "Davout sent Pécheux over the Elbe to clear the raiders from the Magdeburg road. Caught by Wallmoden's whole corps in the "
+    "forest, his three thousand men formed on the heights and beat off attack after attack until the evening, when the line "
+    "broke; Mielczynski was taken with 1,100 men.",
+    [bde("fr-infantry-brigade", "Mielczynski's Brigade", "Gén. de Brigade Mielczynski",
+         regiments=[bn_list("fr-line-infantry", "3rd Line", ["2", "3", "4", "6"]), bn_list("fr-line-infantry", "105th Line", ["3", "6"])]),
+     foot("12/9th Foot Artillery"),
+     bde("fr-light-cavalry-brigade", "Attached Cavalry", units=[u("fr-chasseur-a-cheval", "2/28th Chasseurs à Cheval", **SMALL)])],
+    command=[cmd("fr-div-cmd", "Gén. de Division Pécheux")],
+    notes=[LIST_FR, GO_NOTE,
+           "Battalions of 430 to 790 men, mostly conscripts; the one squadron of the 28th Chasseurs, a hundred men, takes the "
+           "list's Small upgrade. The battery had six 6-pdrs and two howitzers.",
+           "The chasseur squadron, a cavalry brigade with one infantry brigade, where the list wants more for it, shows as a historical departure."])
+
+GO_ARENTSCHILDT = force(
+    "gohrde-arentschildt", PR15, "Arentschildt's Russian-German Legion", "1st (Left) Division, Wallmoden's Corps", "Russian",
+    "The Russian-German Legion, on Wallmoden's left. " + GO_FIGHT.strip(),
+    [pi("Natzmer's Brigade", "Maj von Natzmer",
+        [("Russian-German Legion (1st and 2nd)", [(M, "1st Battalion, Russian-German Legion"), (M, "2nd Battalion, Russian-German Legion")]),
+         ("Russian-German Legion (5th)", [(M, "5th Battalion, Russian-German Legion")])],
+        [u("pr15-foot-arty", "Erlenbusch Foot Battery")]),
+     pi("Wardenburg's Brigade", "Lt-Col von Wardenburg",
+        [("Russian-German Legion (3rd and 4th)", [(M, "3rd Battalion, Russian-German Legion"), (M, "4th Battalion, Russian-German Legion")]),
+         ("Russian-German Legion (6th)", [(M, "6th Battalion, Russian-German Legion")])],
+        [u("pr15-foot-arty", "2nd Legion Battery (Tiedemann)")]),
+     pc("Legion Cavalry", "", [u("pr15-hussar", "1st Hussars, Russian-German Legion"), u("pr15-horse-arty", "1st Legion Horse Battery (Scheele)")])],
+    command=[cmd("pr15-corps-cmd", "Col von Arentschildt")],
+    notes=[PR_LIST, GO_AL_NOTE, RGL,
+           "Battalions of 480 to 770 men. Nafziger lists Tiedemann's battery after the corps' artillery; it is with Wardenburg's brigade here.",
+           "Nafziger gives the Legion's battalions without regiments; each brigade's are split into two regiments here, as the list takes them.",
+           "Brigades with no Landwehr, a foot battery with each brigade of three battalions, where the list wants four for one, and "
+           "the hussars alone in a cavalry brigade with the horse battery, where it wants two regiments, show as historical departures."])
+
+GO_TETTENBORN = force(
+    "gohrde-tettenborn", PR15, "Lützow's Free Corps and Tettenborn's Jäger", "2nd (Centre) Division, Wallmoden's Corps", "Prussian",
+    "Tettenborn's division in Wallmoden's centre, Lützow's volunteers and the Jäger. Eleonore Prochaska, serving disguised as "
+    "a man in Lützow's infantry, was mortally wounded in the attacks. " + GO_FIGHT.strip(),
+    [pi("Tettenborn's Infantry", "Gen-Maj von Tettenborn",
+        [("Lützow's Free Corps", [(F_, "Lützow Infantry")]),
+         ("Reiche's and Staalts's Battalions", [(F_, "Reiche Jäger Battalion"), (M, "Staalts Foot Battalion")])],
+        [u("pr15-jager-coy", "Kielmannsegge Hanoverian Jäger (2 companies)"), u("pr15-jager-coy", "Jäger Company, Russian-German Legion")]),
+     pc("Lützow's Cavalry", "", [u("pr15-uhlan", "Lützow Free Corps Cavalry (5 squadrons)"), u("pr15-horse-arty", "Hanseatic Horse Battery (4 guns)", options=["half-battery"])])],
+    command=[cmd("pr15-corps-cmd", "Gen-Maj von Tettenborn")],
+    notes=[PR_LIST, GO_AL_NOTE,
+           "Lützow's Free Corps, Prussian volunteers from all over Germany, are the list's Fusiliers; its cavalry, 427 men, its "
+           "Uhlans. Nafziger gives Lützow's infantry, Reiche's Jäger and the battalion he calls Staalts's as 1,470 men together. "
+           "The Hanoverian and Legion Jäger companies are the list's Jäger companies.",
+           "A brigade with no Musketeers in its first regiment and no Landwehr, and a cavalry brigade of one regiment with one "
+           "infantry brigade, where the list wants two regiments and more brigades, show as historical departures."])
+
+GO_COSSACKS = force(
+    "gohrde-cossacks", RU, "Tettenborn's Cossacks", "2nd (Centre) Division, Wallmoden's Corps", "Russian",
+    "Three regiments of Don Cossacks with Tettenborn, six hundred men. " + GO_FIGHT.strip(),
+    [bde("ru-cossack-brigade", "Tettenborn's Cossacks",
+         units=[u("ru-mounted-cossack", "Komissarov #1 Cossacks"), u("ru-mounted-cossack", "Sulima #9 Cossacks"), u("ru-mounted-cossack", "Denisov #7 Cossacks")])],
+    command=[cmd("ru-div-cmd", "Gen-Maj von Tettenborn")],
+    notes=[LIST_RU, GO_AL_NOTE, "Komissarov's regiment had 394 men; Sulima's and Denisov's 602 together.",
+           "A Cossack brigade with no infantry brigade to allow it shows as a historical departure."])
+
+GO_LYON = force(
+    "gohrde-lyon", AN, "Lyon's Division", "3rd (Right) Division, Wallmoden's Corps", "British",
+    "Hanoverian battalions, a composite battalion of the King's German Legion and the 2nd battalion of the 73rd, on "
+    "Wallmoden's right, with the British rocket half troop, whose rockets were fired on German soil for the first time. "
+    "After the corps' piecemeal attacks had been beaten off, Halkett's Hanoverians broke the French centre in the evening.",
+    [bde("anb-hanoverian-brigade", "Halkett's Brigade", "Lt-Col Halkett",
+         [u("anb-hanover-line", "Langrehr Battalion"), u("anb-hanover-line", "Bennigsen Battalion"), u("anb-hanover-line", "Lauenburg Battalion")]),
+     bde("anb-hanoverian-brigade", "Martin's Brigade", "Lt-Col Martin",
+         [u("anb-hanover-light", "Bremen and Verden Battalion"), u("anb-hanover-line", "Anhalt-Dessau Battalion")]),
+     bde("anb-british-infantry-brigade", "73rd Foot", "", [u("anb-line", "2/73rd (Highland) Regiment")]),
+     bde("anb-kgl-infantry-brigade", "Holtzermann's Battalion", "", [u("anb-kgl-line", "KGL Composite Battalion (Holtzermann)", options=["kgl-light-infantry"])]),
+     bde("anb-divisional-artillery", "Wiering's Battery", "", [u("anb-hanover-foot-arty", "Hanoverian Foot Battery (Wiering)")]),
+     bde("anb-horse-artillery", "Brückmann's Horse Artillery", "Maj Brückmann",
+         [u("anb-royal-horse-arty", "1st KGL Horse Battery (Sympher)"), u("anb-royal-horse-arty", "2nd KGL Horse Battery")])],
+    command=[cmd("anb-div-cmd", "Maj-Gen Lyon")],
+    notes=[LIST_AN, GO_AL_NOTE,
+           "The Hanoverians were 2,554 men in four battalions of six or eight companies. The Anhalt-Dessau battalion, 534 men, is "
+           "shown as a Hanoverian field battalion; the 73rd, 500 men, as British line. The KGL battalion, two hundred men from "
+           "the 1st and 2nd Light and 5th Line, takes the list's light infantry option.",
+           "Martin's light brigade is split between a Hanoverian brigade and the 73rd as the list takes them. Brückmann's horse "
+           "artillery of the KGL is with this division.",
+           "The 73rd and the KGL battalion alone in their brigades, where the list wants two battalions, the KGL battalion as light "
+           "infantry, and two horse batteries with no cavalry to allow them, show as historical departures."])
+GO_LYON["missing"] = [{"name": "British rocket half troop (Strangways)", "reason": "Sixteen Congreve rocket launchers, which the 1815 list doesn't have."}]
+
+GO_DORNBERG = force(
+    "gohrde-dornberg", AN, "Dörnberg's Cavalry", "4th (Cavalry) Division, Wallmoden's Corps", "British",
+    "The King's German Legion's 3rd Hussars, with two Hanoverian hussar regiments. " + GO_FIGHT.strip(),
+    [bde("anb-light-cavalry-brigade", "KGL Hussars", "", [u("anb-light-dragoon-hussar", "3rd Hussars, KGL (5 squadrons)")]),
+     bde("anb-hanoverian-cavalry-brigade", "Hanoverian Hussars", "",
+         [u("anb-hanover-light-cav", "Lüneburg Hussars (2 squadrons)"), u("anb-hanover-light-cav", "Bremen and Verden Hussars (1 squadron)")])],
+    command=[cmd("anb-div-cmd", "Gen-Maj von Dörnberg")],
+    notes=[LIST_AN, GO_AL_NOTE, "The 3rd KGL Hussars had 805 men; the Lüneburg Hussars 240 and the Bremen and Verden squadron 180.",
+           "Cavalry with no infantry brigade to allow it, and the KGL Hussars alone in their brigade, where the list wants two regiments, show as historical departures."])
+
+GOHRDE = battle(
+    "gohrde", "The Göhrde", "16 September 1813",
+    "In the forests of the Göhrde, east of Lüneburg, Wallmoden's army of Russians, Hanoverians, the King's German Legion "
+    "and Lützow's Free Corps caught Pécheux's division of Davout's corps, sent over the Elbe to clear the road to "
+    "Magdeburg. Wallmoden's twelve thousand came up in column after column and attacked piecemeal; Pécheux's three thousand "
+    "held the heights until the evening, when Halkett's Hanoverians broke their centre. British rockets were fired in "
+    "Germany for the first time, and Eleonore Prochaska, serving disguised as a man with Lützow's infantry, was mortally "
+    "wounded.",
+    [GO_FR, GO_AL, GO_WIKI],
+    [GO_PECHEUX, GO_ARENTSCHILDT, GO_TETTENBORN, GO_COSSACKS, GO_LYON, GO_DORNBERG],
+    [], alliances=(("Russian", "Prussian", "British"),))
+
+# ================================================================ Altenburg, 28 September 1813: the armies still to come
+
+AL_WIKI = wiki("Battle of Altenburg", "Battle_of_Altenburg")
+AL_DE = {"label": "Gefecht bei Altenburg (German Wikipedia)", "url": "https://de.wikipedia.org/wiki/Gefecht_bei_Altenburg"}
+
+
+def tc(side, name, formation, summary, flag):
+    return {"side": side, "name": name, "formation": formation, "summary": summary, "flag": flag}
+
+
+ALTENBURG = battle(
+    "altenburg", "Altenburg", "28 September 1813",
+    "Through September the allies' raiding columns cut the roads between Erfurt and Leipzig, taking couriers and convoys and "
+    "the garrisons of Naumburg and Merseburg. Napoleon sent Lefebvre-Desnouettes with eight thousand men to put an end to "
+    "them; on the 28th Thielmann's and Platov's raiders, joined by Mensdorff's Austrians, surprised him south of Altenburg "
+    "and drove him back on Zeitz, taking some 1,500 prisoners, five guns and three standards.",
+    [AL_WIKI, AL_DE], [],
+    [tc("French", "Lefebvre-Desnouettes's Command", "Guard and line cavalry, with the 2nd Baden Infantry",
+        "About 6,500 horse, the Guard cavalry among them, and 1,500 foot with six guns. The Baden infantry were taken trying to hold the retreat.", "/flags/france.svg"),
+     tc("Russian", "Thielmann's Streifkorps", "Cossacks, Saxon horse and volunteers, in Russian service",
+        "About 2,200 men: seven regiments of Cossacks, a squadron each of Saxon hussars and dragoons and Saxon volunteers, under the Saxon general Thielmann.", "/flags/russia.svg"),
+     tc("Russian", "Platov's Cossacks", "Cossack Corps", "Platov's Cossacks, who led the attack on Altenburg itself.", "/flags/russia.svg"),
+     tc("Austrian", "Mensdorff's Streifkorps", "Austrian raiding column", "About a thousand Austrian horse under Colonel Mensdorff-Pouilly.", "/flags/austria.svg"),
+     tc("Prussian", "Colomb's and Pückler's Streifkorps", "Prussian raiding columns",
+        "The raiding columns of the Prussian majors Colomb and Pückler-Muskau, which joined Thielmann before the attack.", "/flags/prussia.png")],
+    alliances=(("Russian", "Austrian", "Prussian"),))
+
+
 if __name__ == "__main__":
-    for b in (DRESDEN, KULM):
+    for b in (DRESDEN, KULM, GOHRDE, ALTENBURG):
         write(b)

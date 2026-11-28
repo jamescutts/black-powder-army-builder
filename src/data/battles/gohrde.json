@@ -1,0 +1,576 @@
+{
+  "id": "gohrde",
+  "name": "The Göhrde",
+  "date": "16 September 1813",
+  "campaign": "liberation-1813",
+  "art": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Carl_R%C3%B6chling_-_Eleonore_Prochaska.jpg/960px-Carl_R%C3%B6chling_-_Eleonore_Prochaska.jpg",
+    "title": "Eleonore Prochaska at the Göhrde",
+    "artist": "Carl Röchling",
+    "date": "1900",
+    "page": "https://commons.wikimedia.org/wiki/File:Carl_R%C3%B6chling_-_Eleonore_Prochaska.jpg"
+  },
+  "sides": {
+    "French": {
+      "commander": "Gén. de Division Pécheux"
+    },
+    "Russian": {
+      "commander": "Gen-Lt Count Wallmoden"
+    },
+    "Prussian": {
+      "commander": "Under Wallmoden"
+    },
+    "British": {
+      "commander": "Under Wallmoden"
+    }
+  },
+  "alliances": [
+    [
+      "Russian",
+      "Prussian",
+      "British"
+    ]
+  ],
+  "summary": "In the forests of the Göhrde, east of Lüneburg, Wallmoden's army of Russians, Hanoverians, the King's German Legion and Lützow's Free Corps caught Pécheux's division of Davout's corps, sent over the Elbe to clear the road to Magdeburg. Wallmoden's twelve thousand came up in column after column and attacked piecemeal; Pécheux's three thousand held the heights until the evening, when Halkett's Hanoverians broke their centre. British rockets were fired in Germany for the first time, and Eleonore Prochaska, serving disguised as a man with Lützow's infantry, was mortally wounded.",
+  "sources": [
+    {
+      "label": "French Forces, Battle of Göhrde, 16 September 1813 (Nafziger Collection 813IIO)",
+      "url": "https://www.napoleon-series.org/nafzigger/813IIO.pdf"
+    },
+    {
+      "label": "Corps of Count Wallmoden, Battle of Göhrde, 16 September 1813 (Nafziger Collection 813IIH)",
+      "url": "https://www.napoleon-series.org/nafzigger/813IIH.pdf"
+    },
+    {
+      "label": "Schlacht an der Göhrde (German Wikipedia)",
+      "url": "https://de.wikipedia.org/wiki/Schlacht_an_der_G%C3%B6hrde"
+    }
+  ],
+  "forces": [
+    {
+      "id": "gohrde-pecheux",
+      "nationId": "france",
+      "name": "Pécheux's Division",
+      "formation": "50th Division, XIII Corps (Davout)",
+      "side": "French",
+      "summary": "Davout sent Pécheux over the Elbe to clear the raiders from the Magdeburg road. Caught by Wallmoden's whole corps in the forest, his three thousand men formed on the heights and beat off attack after attack until the evening, when the line broke; Mielczynski was taken with 1,100 men.",
+      "notes": [
+        "Built from A Clash of Eagles' French 1812 list, the nearest to 1813: there is no list for the army Napoleon raised after Russia, largely of conscripts and of battalions drawn from depots all over the Empire.",
+        "After Nafziger's order of battle for the Göhrde, from the French archives, with each battalion's strength.",
+        "Battalions of 430 to 790 men, mostly conscripts; the one squadron of the 28th Chasseurs, a hundred men, takes the list's Small upgrade. The battery had six 6-pdrs and two howitzers.",
+        "The chasseur squadron, a cavalry brigade with one infantry brigade, where the list wants more for it, shows as a historical departure.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "fr-div-cmd",
+          "name": "Gén. de Division Pécheux",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "fr-infantry-brigade",
+          "name": "Mielczynski's Brigade",
+          "commander": {
+            "name": "Gén. de Brigade Mielczynski",
+            "variant": "Staff rating 8"
+          },
+          "regiments": [
+            {
+              "name": "3rd Line",
+              "units": [
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "2/3rd Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "3/3rd Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "4/3rd Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "6/3rd Line"
+                }
+              ]
+            },
+            {
+              "name": "105th Line",
+              "units": [
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "3/105th Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "6/105th Line"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "fr-divisional-artillery",
+          "name": "Divisional Artillery",
+          "units": [
+            {
+              "unit": "fr-foot-arty",
+              "name": "12/9th Foot Artillery"
+            }
+          ]
+        },
+        {
+          "type": "fr-light-cavalry-brigade",
+          "name": "Attached Cavalry",
+          "units": [
+            {
+              "unit": "fr-chasseur-a-cheval",
+              "name": "2/28th Chasseurs à Cheval",
+              "options": [
+                "small-cavalry"
+              ]
+            }
+          ],
+          "commander": {
+            "variant": "Staff rating 8"
+          }
+        }
+      ]
+    },
+    {
+      "id": "gohrde-arentschildt",
+      "nationId": "prussians-1815",
+      "name": "Arentschildt's Russian-German Legion",
+      "formation": "1st (Left) Division, Wallmoden's Corps",
+      "side": "Russian",
+      "summary": "The Russian-German Legion, on Wallmoden's left. On the 16th Wallmoden's columns came up one after another on the Steinker heights and attacked Pécheux's squares piecemeal; each attack was beaten off, until in the evening Halkett's Hanoverian brigade broke the French centre.",
+      "notes": [
+        "Built from Albion Triumphant's Prussian 1815 list, the nearest to 1813: its Prussian Infantry Brigade is the 1813 brigade, the size of another army's division, with line, reserve and Landwehr battalions.",
+        "After Nafziger's order of battle for the Göhrde, from Schwertfeger's history of the King's German Legion.",
+        "The Russian-German Legion, raised in Russian service from Germans who had deserted or been taken in 1812, became the Prussian 30th and 31st Infantry and 8th Uhlans in 1815, so it is built from the Prussian list.",
+        "Battalions of 480 to 770 men. Nafziger lists Tiedemann's battery after the corps' artillery; it is with Wardenburg's brigade here.",
+        "Nafziger gives the Legion's battalions without regiments; each brigade's are split into two regiments here, as the list takes them.",
+        "Brigades with no Landwehr, a foot battery with each brigade of three battalions, where the list wants four for one, and the hussars alone in a cavalry brigade with the horse battery, where it wants two regiments, show as historical departures.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "pr15-corps-cmd",
+          "name": "Col von Arentschildt",
+          "variant": "Staff rating 8 (4 re-rolls)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "pr15-infantry-brigade",
+          "name": "Natzmer's Brigade",
+          "commander": {
+            "name": "Maj von Natzmer",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "pr15-foot-arty",
+              "name": "Erlenbusch Foot Battery"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "Russian-German Legion (1st and 2nd)",
+              "units": [
+                {
+                  "unit": "pr15-musketeer",
+                  "name": "1st Battalion, Russian-German Legion"
+                },
+                {
+                  "unit": "pr15-musketeer",
+                  "name": "2nd Battalion, Russian-German Legion"
+                }
+              ]
+            },
+            {
+              "name": "Russian-German Legion (5th)",
+              "units": [
+                {
+                  "unit": "pr15-musketeer",
+                  "name": "5th Battalion, Russian-German Legion"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "pr15-infantry-brigade",
+          "name": "Wardenburg's Brigade",
+          "commander": {
+            "name": "Lt-Col von Wardenburg",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "pr15-foot-arty",
+              "name": "2nd Legion Battery (Tiedemann)"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "Russian-German Legion (3rd and 4th)",
+              "units": [
+                {
+                  "unit": "pr15-musketeer",
+                  "name": "3rd Battalion, Russian-German Legion"
+                },
+                {
+                  "unit": "pr15-musketeer",
+                  "name": "4th Battalion, Russian-German Legion"
+                }
+              ]
+            },
+            {
+              "name": "Russian-German Legion (6th)",
+              "units": [
+                {
+                  "unit": "pr15-musketeer",
+                  "name": "6th Battalion, Russian-German Legion"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "pr15-cavalry-brigade",
+          "name": "Legion Cavalry",
+          "units": [
+            {
+              "unit": "pr15-hussar",
+              "name": "1st Hussars, Russian-German Legion"
+            },
+            {
+              "unit": "pr15-horse-arty",
+              "name": "1st Legion Horse Battery (Scheele)"
+            }
+          ],
+          "commander": {
+            "variant": "Staff rating 8"
+          }
+        }
+      ]
+    },
+    {
+      "id": "gohrde-tettenborn",
+      "nationId": "prussians-1815",
+      "name": "Lützow's Free Corps and Tettenborn's Jäger",
+      "formation": "2nd (Centre) Division, Wallmoden's Corps",
+      "side": "Prussian",
+      "summary": "Tettenborn's division in Wallmoden's centre, Lützow's volunteers and the Jäger. Eleonore Prochaska, serving disguised as a man in Lützow's infantry, was mortally wounded in the attacks. On the 16th Wallmoden's columns came up one after another on the Steinker heights and attacked Pécheux's squares piecemeal; each attack was beaten off, until in the evening Halkett's Hanoverian brigade broke the French centre.",
+      "notes": [
+        "Built from Albion Triumphant's Prussian 1815 list, the nearest to 1813: its Prussian Infantry Brigade is the 1813 brigade, the size of another army's division, with line, reserve and Landwehr battalions.",
+        "After Nafziger's order of battle for the Göhrde, from Schwertfeger's history of the King's German Legion.",
+        "Lützow's Free Corps, Prussian volunteers from all over Germany, are the list's Fusiliers; its cavalry, 427 men, its Uhlans. Nafziger gives Lützow's infantry, Reiche's Jäger and the battalion he calls Staalts's as 1,470 men together. The Hanoverian and Legion Jäger companies are the list's Jäger companies.",
+        "A brigade with no Musketeers in its first regiment and no Landwehr, and a cavalry brigade of one regiment with one infantry brigade, where the list wants two regiments and more brigades, show as historical departures.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "pr15-corps-cmd",
+          "name": "Gen-Maj von Tettenborn",
+          "variant": "Staff rating 8 (4 re-rolls)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "pr15-infantry-brigade",
+          "name": "Tettenborn's Infantry",
+          "commander": {
+            "name": "Gen-Maj von Tettenborn",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "pr15-jager-coy",
+              "name": "Kielmannsegge Hanoverian Jäger (2 companies)"
+            },
+            {
+              "unit": "pr15-jager-coy",
+              "name": "Jäger Company, Russian-German Legion"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "Lützow's Free Corps",
+              "units": [
+                {
+                  "unit": "pr15-fusilier",
+                  "name": "Lützow Infantry"
+                }
+              ]
+            },
+            {
+              "name": "Reiche's and Staalts's Battalions",
+              "units": [
+                {
+                  "unit": "pr15-fusilier",
+                  "name": "Reiche Jäger Battalion"
+                },
+                {
+                  "unit": "pr15-musketeer",
+                  "name": "Staalts Foot Battalion"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "pr15-cavalry-brigade",
+          "name": "Lützow's Cavalry",
+          "units": [
+            {
+              "unit": "pr15-uhlan",
+              "name": "Lützow Free Corps Cavalry (5 squadrons)"
+            },
+            {
+              "unit": "pr15-horse-arty",
+              "name": "Hanseatic Horse Battery (4 guns)",
+              "options": [
+                "half-battery"
+              ]
+            }
+          ],
+          "commander": {
+            "variant": "Staff rating 8"
+          }
+        }
+      ]
+    },
+    {
+      "id": "gohrde-cossacks",
+      "nationId": "russia",
+      "name": "Tettenborn's Cossacks",
+      "formation": "2nd (Centre) Division, Wallmoden's Corps",
+      "side": "Russian",
+      "summary": "Three regiments of Don Cossacks with Tettenborn, six hundred men. On the 16th Wallmoden's columns came up one after another on the Steinker heights and attacked Pécheux's squares piecemeal; each attack was beaten off, until in the evening Halkett's Hanoverian brigade broke the French centre.",
+      "notes": [
+        "Built from A Clash of Eagles' Russian list, which covers 1812-15.",
+        "After Nafziger's order of battle for the Göhrde, from Schwertfeger's history of the King's German Legion.",
+        "Komissarov's regiment had 394 men; Sulima's and Denisov's 602 together.",
+        "A Cossack brigade with no infantry brigade to allow it shows as a historical departure.",
+        "Commanders are at Staff Rating 8, the default for historical forces; but the brigade commander at 7, as the list rates at most half of them higher."
+      ],
+      "command": [
+        {
+          "unit": "ru-div-cmd",
+          "name": "Gen-Maj von Tettenborn",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ru-cossack-brigade",
+          "name": "Tettenborn's Cossacks",
+          "units": [
+            {
+              "unit": "ru-mounted-cossack",
+              "name": "Komissarov #1 Cossacks"
+            },
+            {
+              "unit": "ru-mounted-cossack",
+              "name": "Sulima #9 Cossacks"
+            },
+            {
+              "unit": "ru-mounted-cossack",
+              "name": "Denisov #7 Cossacks"
+            }
+          ],
+          "commander": {
+            "variant": "Staff rating 7"
+          }
+        }
+      ]
+    },
+    {
+      "id": "gohrde-lyon",
+      "nationId": "anglo-netherlands-british",
+      "name": "Lyon's Division",
+      "formation": "3rd (Right) Division, Wallmoden's Corps",
+      "side": "British",
+      "summary": "Hanoverian battalions, a composite battalion of the King's German Legion and the 2nd battalion of the 73rd, on Wallmoden's right, with the British rocket half troop, whose rockets were fired on German soil for the first time. After the corps' piecemeal attacks had been beaten off, Halkett's Hanoverians broke the French centre in the evening.",
+      "notes": [
+        "Built from Albion Triumphant's British list for 1815, the nearest to 1813: its Hanoverian battalions, King's German Legion and British infantry are the same army two years on.",
+        "After Nafziger's order of battle for the Göhrde, from Schwertfeger's history of the King's German Legion.",
+        "The Hanoverians were 2,554 men in four battalions of six or eight companies. The Anhalt-Dessau battalion, 534 men, is shown as a Hanoverian field battalion; the 73rd, 500 men, as British line. The KGL battalion, two hundred men from the 1st and 2nd Light and 5th Line, takes the list's light infantry option.",
+        "Martin's light brigade is split between a Hanoverian brigade and the 73rd as the list takes them. Brückmann's horse artillery of the KGL is with this division.",
+        "The 73rd and the KGL battalion alone in their brigades, where the list wants two battalions, the KGL battalion as light infantry, and two horse batteries with no cavalry to allow them, show as historical departures.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "anb-div-cmd",
+          "name": "Maj-Gen Lyon",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "anb-hanoverian-brigade",
+          "name": "Halkett's Brigade",
+          "commander": {
+            "name": "Lt-Col Halkett",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "anb-hanover-line",
+              "name": "Langrehr Battalion"
+            },
+            {
+              "unit": "anb-hanover-line",
+              "name": "Bennigsen Battalion"
+            },
+            {
+              "unit": "anb-hanover-line",
+              "name": "Lauenburg Battalion"
+            }
+          ]
+        },
+        {
+          "type": "anb-hanoverian-brigade",
+          "name": "Martin's Brigade",
+          "commander": {
+            "name": "Lt-Col Martin",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "anb-hanover-light",
+              "name": "Bremen and Verden Battalion"
+            },
+            {
+              "unit": "anb-hanover-line",
+              "name": "Anhalt-Dessau Battalion"
+            }
+          ]
+        },
+        {
+          "type": "anb-british-infantry-brigade",
+          "name": "73rd Foot",
+          "units": [
+            {
+              "unit": "anb-line",
+              "name": "2/73rd (Highland) Regiment"
+            }
+          ],
+          "commander": {
+            "variant": "Staff rating 8"
+          }
+        },
+        {
+          "type": "anb-kgl-infantry-brigade",
+          "name": "Holtzermann's Battalion",
+          "units": [
+            {
+              "unit": "anb-kgl-line",
+              "name": "KGL Composite Battalion (Holtzermann)",
+              "options": [
+                "kgl-light-infantry"
+              ]
+            }
+          ],
+          "commander": {
+            "variant": "Staff rating 8"
+          }
+        },
+        {
+          "type": "anb-divisional-artillery",
+          "name": "Wiering's Battery",
+          "units": [
+            {
+              "unit": "anb-hanover-foot-arty",
+              "name": "Hanoverian Foot Battery (Wiering)"
+            }
+          ]
+        },
+        {
+          "type": "anb-horse-artillery",
+          "name": "Brückmann's Horse Artillery",
+          "commander": {
+            "name": "Maj Brückmann"
+          },
+          "units": [
+            {
+              "unit": "anb-royal-horse-arty",
+              "name": "1st KGL Horse Battery (Sympher)"
+            },
+            {
+              "unit": "anb-royal-horse-arty",
+              "name": "2nd KGL Horse Battery"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "name": "British rocket half troop (Strangways)",
+          "reason": "Sixteen Congreve rocket launchers, which the 1815 list doesn't have."
+        }
+      ]
+    },
+    {
+      "id": "gohrde-dornberg",
+      "nationId": "anglo-netherlands-british",
+      "name": "Dörnberg's Cavalry",
+      "formation": "4th (Cavalry) Division, Wallmoden's Corps",
+      "side": "British",
+      "summary": "The King's German Legion's 3rd Hussars, with two Hanoverian hussar regiments. On the 16th Wallmoden's columns came up one after another on the Steinker heights and attacked Pécheux's squares piecemeal; each attack was beaten off, until in the evening Halkett's Hanoverian brigade broke the French centre.",
+      "notes": [
+        "Built from Albion Triumphant's British list for 1815, the nearest to 1813: its Hanoverian battalions, King's German Legion and British infantry are the same army two years on.",
+        "After Nafziger's order of battle for the Göhrde, from Schwertfeger's history of the King's German Legion.",
+        "The 3rd KGL Hussars had 805 men; the Lüneburg Hussars 240 and the Bremen and Verden squadron 180.",
+        "Cavalry with no infantry brigade to allow it, and the KGL Hussars alone in their brigade, where the list wants two regiments, show as historical departures.",
+        "Commanders are at Staff Rating 8, the default for historical forces; but Hanoverian Hussars at 7, the most the list allows."
+      ],
+      "command": [
+        {
+          "unit": "anb-div-cmd",
+          "name": "Gen-Maj von Dörnberg",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "anb-light-cavalry-brigade",
+          "name": "KGL Hussars",
+          "units": [
+            {
+              "unit": "anb-light-dragoon-hussar",
+              "name": "3rd Hussars, KGL (5 squadrons)"
+            }
+          ],
+          "commander": {
+            "variant": "Staff rating 8"
+          }
+        },
+        {
+          "type": "anb-hanoverian-cavalry-brigade",
+          "name": "Hanoverian Hussars",
+          "units": [
+            {
+              "unit": "anb-hanover-light-cav",
+              "name": "Lüneburg Hussars (2 squadrons)"
+            },
+            {
+              "unit": "anb-hanover-light-cav",
+              "name": "Bremen and Verden Hussars (1 squadron)"
+            }
+          ],
+          "commander": {
+            "variant": "Staff rating 7"
+          }
+        }
+      ]
+    }
+  ]
+}

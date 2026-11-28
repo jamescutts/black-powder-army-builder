@@ -197,7 +197,10 @@ COMMANDERS.update({
                 "Russian": ("General Barclay de Tolly, with Wittgenstein", "barclay"), "Prussian": ("Gen-Lt von Kleist", "kleist")},    "kulm": {"French": ("General Vandamme", None), "Russian": ("Gen-Lt Count Ostermann-Tolstoy, then Barclay de Tolly", "ostermann"),
              "Austrian": ("FML Count Colloredo-Mansfeld", None), "Prussian": ("Gen-Lt von Kleist", "kleist")},    "leipzig": {"French": ("Napoleon", "napoleon"), "Austrian": ("Field Marshal Schwarzenberg", "schwarzenberg"),
                 "Russian": ("General Barclay de Tolly, with Bennigsen", "barclay"), "Prussian": ("Field Marshal Blücher", "blucher"),
-                "Swedish": ("The Crown Prince of Sweden", "bernadotte")},
+                "Swedish": ("The Crown Prince of Sweden", "bernadotte")},    "gohrde": {"French": ("Gén. de Division Pécheux", None), "Russian": ("Gen-Lt Count Wallmoden", None),
+               "Prussian": ("Under Wallmoden", None), "British": ("Under Wallmoden", None)},
+    "altenburg": {"French": ("Gén. de Division Lefebvre-Desnouettes", "lefebvre_desnouettes"), "Russian": ("Gen-Lt Thielmann, with Platov", "thielmann"),
+                  "Austrian": ("Col Mensdorff-Pouilly", "mensdorff"), "Prussian": ("Under Thielmann", "thielmann")},
 })
 
 # A force's own commander, by force id, for a portrait on its card
