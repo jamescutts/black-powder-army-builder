@@ -181,13 +181,6 @@ export const soissons = planned("soissons", "Soissons", "3 March 1814", F,
   "With Blücher's army trapped against the Aisne, Moreau's small garrison gave up Soissons and its bridge to Bülow and Winzingerode, letting the Army of Silesia across; Napoleon called it the worst blow of the campaign.");
 
 // Paintings for 1813 and 1814
-kulm.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Battle_of_Kulm_by_Kotsebu.jpg/960px-Battle_of_Kulm_by_Kotsebu.jpg",
-  "title": "The Battle of Kulm",
-  "artist": "Alexander von Kotzebue",
-  "date": "1843",
-  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Kulm_by_Kotsebu.jpg"
-};
 leipzig.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Sauerweid_A.I._Battle_of_Leipzig%2C_from_2_to_7_october_1813.jpg/960px-Sauerweid_A.I._Battle_of_Leipzig%2C_from_2_to_7_october_1813.jpg",
   "title": "The Battle of Leipzig",

@@ -110,7 +110,7 @@ DR_FRIANT["missing"] = [{"name": "The Guard's reserve artillery",
 
 DR_DUMOUSTIER = force(
     "dresden-dumoustier", FIG, "Dumoustier's Division", "1st Young Guard Division, Imperial Guard", "French",
-    YG_SUMMARY + " Dumoustier was wounded on the 26th, and Curial took the division over.",
+    "Dumoustier was wounded on the 26th, and Curial took the division over. " + YG_SUMMARY,
     [bde("fig-young-guard-brigade", "Rousseau's Brigade", "Col Rousseau",
          units=[u("fig-yg-foot-arty", "1st Young Guard Foot Battery")],
          regiments=[og("Fusilier-Chasseurs", "fig-fusilier-chasseurs"), og("Fusilier-Grenadiers", "fig-fusilier-grenadiers")]),
@@ -142,7 +142,7 @@ DR_BARROIS = force(
 
 DR_DECOUZ = force(
     "dresden-decouz", FIG, "Decouz's Division", "3rd Young Guard Division, Imperial Guard", "French",
-    YG_SUMMARY + " Delaborde had been wounded the day before, and Decouz led it.",
+    "Delaborde had been wounded the day before, and Decouz led the division. " + YG_SUMMARY,
     [bde("fig-young-guard-brigade", "Decouz's First Brigade",
          units=[u("fig-yg-foot-arty", "5th Young Guard Foot Battery"), u("fig-yg-foot-arty", "6th Young Guard Foot Battery")],
          regiments=[yg("4th Voltigeurs"), yg("5th Voltigeurs")]),
@@ -228,7 +228,7 @@ DR_VICTOR = ("Victor's corps came up overnight and attacked on the French right 
 
 DR_DUBRETON = victor(
     "dresden-dubreton", "Dubreton's Division", "4th Division, II Corps (Victor)",
-    DR_VICTOR + "In the rain the Austrians' muskets would not fire, and Victor's infantry and Murat's horsemen took them by battalions.",
+    "Victor's leading division. " + DR_VICTOR + "In the rain the Austrians' muskets would not fire, and Victor's infantry and Murat's horsemen took them by battalions.",
     [bde("fr-infantry-brigade", "Ferrière's Brigade", "Gén. de Brigade Ferrière",
          regiments=[bn_list("fr-light-infantry", "24th Léger", ["1", "2", "4"]), bn_list("fr-line-infantry", "19th Line", ["1", "2", "4"])]),
      bde("fr-infantry-brigade", "Brun's Brigade", "Gén. de Brigade Brun",
@@ -242,7 +242,7 @@ DR_DUBRETON = victor(
 
 DR_DUFOUR = victor(
     "dresden-dufour", "Dufour's Division", "5th Division, II Corps (Victor)",
-    DR_VICTOR + "Only d'Estko's brigade was with it; Reuss's was with Vandamme at Pirna.",
+    "Only d'Estko's brigade of the division was at Dresden; Reuss's was with Vandamme at Pirna. " + DR_VICTOR.strip(),
     [bde("fr-infantry-brigade", "d'Estko's Brigade", "Gén. de Brigade d'Estko",
          regiments=[bn_list("fr-light-infantry", "26th Léger", ["1", "2", "4"]), bn_list("fr-line-infantry", "93rd Line", ["1", "2", "4"])]),
      foot("13/5th Foot Artillery", "12/8th Foot Artillery")],
@@ -250,7 +250,7 @@ DR_DUFOUR = victor(
     ["Prince Reuss's brigade, the division's other, was detached to Vandamme at Pirna and fought at Kulm.", "The division's two foot batteries, where the list allows one, show as a historical departure."])
 
 DR_VIAL = victor(
-    "dresden-vial", "Vial's Division", "6th Division, II Corps (Victor)", DR_VICTOR,
+    "dresden-vial", "Vial's Division", "6th Division, II Corps (Victor)", "Victor's third division. " + DR_VICTOR.strip(),
     [bde("fr-infantry-brigade", "Valory's Brigade", "Gén. de Brigade Valory",
          regiments=[bn_list("fr-light-infantry", "11th Léger", ["1", "2", "4"]), bn_list("fr-line-infantry", "2nd Line", ["1", "2", "4"])]),
      bde("fr-infantry-brigade", "Bronikowski's Brigade", "Gén. de Brigade Bronikowski",
@@ -373,7 +373,8 @@ DR_MURAT = ("Latour-Maubourg's corps rode with Murat on the 27th against the Aus
             "down or laid down its arms. ")
 
 DR_CHASTEL = force(
-    "dresden-chastel", FR, "Chastel's Light Cavalry", "3rd Light Cavalry Division, I Cavalry Corps (Latour-Maubourg)", "French", DR_MURAT,
+    "dresden-chastel", FR, "Chastel's Light Cavalry", "3rd Light Cavalry Division, I Cavalry Corps (Latour-Maubourg)", "French",
+    "The chasseurs of Latour-Maubourg's corps. " + DR_MURAT.strip(),
     [bde("fr-light-cavalry-brigade", "Vallin's Brigade", "Gén. de Brigade Vallin",
          units=[u("fr-chasseur-a-cheval", "1st Chasseurs à Cheval"), u("fr-chasseur-a-cheval", "19th Chasseurs à Cheval")]),
      bde("fr-light-cavalry-brigade", "Van Merlen's Brigade", "Gén. de Brigade Van Merlen",
@@ -385,8 +386,8 @@ DR_CHASTEL = force(
 
 DR_BORDESOULLE = force(
     "dresden-bordesoulle", FR, "Bordesoulle's Cuirassiers", "1st Heavy Cavalry Division, I Cavalry Corps (Latour-Maubourg)", "French",
-    DR_MURAT + "One Austrian division stood in square and refused to surrender until Bordesoulle brought up six guns to "
-    "within thirty paces.",
+    "The cuirassiers of Latour-Maubourg's corps. One Austrian division stood in square and refused to surrender to them "
+    "until Bordesoulle brought up six guns to within thirty paces. " + DR_MURAT.strip(),
     [bde("fr-heavy-cavalry-brigade", "Berckheim's Brigade", "Gén. de Brigade Berckheim",
          units=[u("fr-cuirassier", "2nd Cuirassiers"), u("fr-cuirassier", "3rd Cuirassiers"), u("fr-cuirassier", "6th Cuirassiers")]),
      bde("fr-heavy-cavalry-brigade", "Bessières's Brigade", "Gén. de Brigade Bessières",
@@ -407,7 +408,8 @@ DR_LESSING = force(
            "Cavalry with no infantry brigade to allow it shows as a historical departure."])
 
 DR_DOUMERC = force(
-    "dresden-doumerc", FR, "Doumerc's Heavy Cavalry", "3rd Heavy Cavalry Division, I Cavalry Corps (Latour-Maubourg)", "French", DR_MURAT,
+    "dresden-doumerc", FR, "Doumerc's Heavy Cavalry", "3rd Heavy Cavalry Division, I Cavalry Corps (Latour-Maubourg)", "French",
+    "Cuirassiers and dragoons of Latour-Maubourg's corps. " + DR_MURAT.strip(),
     [bde("fr-heavy-cavalry-brigade", "d'Audenarde's Brigade", "Gén. de Brigade d'Audenarde",
          units=[u("fr-cuirassier", "4th Cuirassiers"), u("fr-cuirassier", "7th Cuirassiers"), u("fr-cuirassier", "14th Cuirassiers"),
                 u("fr-dragoon", "Italian Napoleon Dragoons")]),
@@ -456,7 +458,7 @@ def austrian(id_, name, formation, summary, brigades, commander, notes=()):
 
 DR_M_LIECHTENSTEIN = austrian(
     "dresden-m-liechtenstein", "Moritz Liechtenstein's Light Division", "1st Light Division, Austrian Right (Hessen-Homburg)",
-    DR_HOMBURG + "Its Jäger and chevau-légers covered the Austrian line.",
+    "Jäger, Grenzers and chevau-légers covering the Austrian line. " + DR_HOMBURG.strip(),
     [bde("at-advanced-guard-brigade", "Hardegg's Brigade", "Gen-Maj Hardegg",
          units=[u("at-jager", "1st Jäger Battalion"), u("at-jager", "2nd Jäger Battalion"), u("at-chevauleger", "Kaiser Chevau-légers (CL 1)"),
                 u("at-cavalry-arty", "Cavalry Battery")]),
@@ -469,7 +471,7 @@ DR_M_LIECHTENSTEIN = austrian(
 
 DR_COLLOREDO = austrian(
     "dresden-colloredo", "Colloredo's Division", "1st Line Division, Austrian Right (Hessen-Homburg)",
-    DR_HOMBURG + "Its regiments drove the French out of a lunette, but were stopped at a garden wall beyond it.",
+    "Colloredo's regiments drove the French out of a lunette on the 26th, but were stopped at a garden wall beyond it. " + DR_HOMBURG.strip(),
     [au_bde("Chiesa's Brigade", "Gen-Maj Chiesa", [au("Froon Infantry (IR 54)", 2), au("Devaux Infantry (IR 25)", 2)]),
      au_bde("Drechsel's Brigade", "Gen-Maj Drechsel", [au("Argenteau Infantry (IR 35)", 2), au("Erbach Infantry (IR 42)", 2)]),
      au_bde("Andrassy's Brigade", "Gen-Maj Andrassy", [au("de Ligne Infantry (IR 30)", 3), au("Czartoryski Infantry (IR 9)", 2)])],
@@ -572,8 +574,9 @@ DR_LEDERER = austrian(
      "list takes one or the other, show as historical departures."])
 
 DR_MESKO = austrian(
-    "dresden-mesko", "Mesko's Light Division", "3rd Light Division, Klenau's Corps", DR_KLENAU +
-    "Mesko's division, on the extreme left, was surrounded and forced to surrender, and Mesko was wounded.",
+    "dresden-mesko", "Mesko's Light Division", "3rd Light Division, Klenau's Corps",
+    "The division on the extreme left of the allied army, which was surrounded by Murat's cavalry on the 27th and forced to "
+    "surrender; Mesko was wounded. " + DR_KLENAU.strip(),
     [bde("at-advanced-guard-brigade", "Paumgarten's Brigade", "Gen-Maj Paumgarten",
          units=[u("at-grenz", "I/1st Walachian Grenz (IR 16)"), u("at-grenz", "II/German-Banat Grenz (IR 12)"),
                 u("at-grenz", "II/Walachian-Illyrian Grenz (IR 13)"), u("at-hussar", "Palatinal Hussars (HR 12)"),
@@ -833,6 +836,286 @@ DRESDEN = battle(
     [], alliances=(("Austrian", "Russian", "Prussian"),))
 
 
+# ================================================================ Kulm, 29–30 August 1813
+
+KU_FR = {"label": "French Forces, Battle of Kulm, 30 August 1813 (Nafziger Collection 813HHK)", "url": NAF + "813HHK.pdf"}
+KU_AL = {"label": "Allied Forces at the Battle of Kulm, 30 August 1813 (Nafziger Collection 813HHD)", "url": NAF + "813HHD.pdf"}
+KU_WIKI = wiki("Battle of Kulm", "Battle_of_Kulm")
+KU_NOTE = ("After Nafziger's order of battle for Kulm, from Simon's history of the fighting between Teplitz and Pirna; its "
+           "battalion numbers are from his return for Dresden.")
+KU_AL_NOTE = "After Nafziger's order of battle for Kulm, from the Austrian war archives' history of the battle and Simon's."
+KU_FRONT = ("Vandamme came down from the mountains on the 29th with his corps to cut the road the allies were retreating "
+            "along from Dresden, and attacked Ostermann's Russians before Kulm. On the 30th, as he renewed the attack, Kleist's "
+            "Prussians came over the hills behind him; attacked front and rear, the corps broke, and Vandamme was taken. ")
+
+
+def vandamme(id_, name, formation, summary, brigades, commander, notes=()):
+    return force(id_, FR, name, formation, "French", (summary + " " if summary else "") + KU_FRONT.strip(), brigades, command=[cmd("fr-div-cmd", commander)],
+                 notes=[LIST_FR, KU_NOTE] + list(notes))
+
+
+KU_PHILIPPON = vandamme(
+    "kulm-philippon", "Philippon's Division", "1st Division, I Corps (Vandamme)",
+    "The leading division of Vandamme's own corps; Pouchelon, commanding its first brigade, was wounded.",
+    [bde("fr-infantry-brigade", "Pouchelon's Brigade", "Gén. de Brigade Pouchelon",
+         regiments=[bn_list("fr-light-infantry", "7th Léger", ["1", "2", "3", "4"]), bn_list("fr-line-infantry", "12th Line", ["1", "2", "3", "4"])]),
+     bde("fr-infantry-brigade", "Fezensac's Brigade", "Gén. de Brigade Fezensac",
+         regiments=[bn_list("fr-line-infantry", "17th Line", ["1", "2", "3", "4"]), bn_list("fr-line-infantry", "36th Line", ["3", "4"])]),
+     foot("8/2nd Foot Artillery", "15/9th Foot Artillery"),
+     bde("fr-artillery-brigade", "I Corps Reserve Artillery (Coisy)",
+         units=[u("fr-heavy-foot-arty", "6/7th Foot Artillery (12-pdrs)"), u("fr-heavy-foot-arty", "9/8th Foot Artillery (12-pdrs)"),
+                u("fr-horse-arty", "2/4th Horse Artillery")])],
+    "Gén. de Division Philippon",
+    ["Vandamme's corps reserve, two 12-pdr batteries and a horse battery, is with this division. Of his 84 guns, 82 were lost.",
+     "Its two foot batteries, where the list allows one, two 12-pdr batteries, where it allows one for the division's "
+     "battalions, and a horse battery with no cavalry to allow it, show as historical departures."])
+KU_PHILIPPON["missing"] = [{"name": "5/6th Horse Artillery", "reason": "The corps reserve's second horse battery, more than the list takes."}]
+
+KU_DUMONCEAU = vandamme(
+    "kulm-dumonceau", "Dumonceau's Division", "2nd Division, I Corps (Vandamme)",
+    "Vandamme's second division; Dunesme, commanding its first brigade, was killed.",
+    [bde("fr-infantry-brigade", "Dunesme's Brigade", "Gén. de Brigade Dunesme",
+         regiments=[bn_list("fr-light-infantry", "13th Léger", ["1", "2", "3", "4"]), bn_list("fr-line-infantry", "25th Line", ["1", "2", "3", "4"])]),
+     bde("fr-infantry-brigade", "Doucet's Brigade", "Gén. de Brigade Doucet",
+         regiments=[bn_list("fr-line-infantry", "57th Line", ["1", "2", "3", "4"]), bn_list("fr-line-infantry", "51st Line", ["3", "4"])]),
+     foot("23/3rd Foot Artillery", "24/3rd Foot Artillery")],
+    "Gén. de Division Dumonceau",
+    ["The division's two foot batteries, where the list allows one, show as a historical departure."])
+
+KU_QUIOT = vandamme(
+    "kulm-quiot", "Quiot's Brigade", "2nd Brigade, 23rd Division, I Corps (Vandamme)",
+    "The brigade of Teste's division that marched with Vandamme; Quiot was wounded and taken.",
+    [bde("fr-infantry-brigade", "Quiot's Brigade", "Gén. de Brigade Quiot",
+         regiments=[bn_list("fr-line-infantry", "85th Line", ["1", "2", "3", "4"]), bn_list("fr-line-infantry", "55th Line", ["3", "4"])]),
+     foot("21/4th Foot Artillery")],
+    "Gén. de Brigade Quiot",
+    ["The brigade of Teste's division that went with Vandamme to Pirna; Teste's other brigade stayed at Dresden."])
+
+KU_REUSS = vandamme(
+    "kulm-reuss", "Reuss's Brigade", "Brigade of the 5th Division, II Corps, with Vandamme's advance guard",
+    "A brigade of Victor's corps sent ahead with Vandamme's advance guard.",
+    [bde("fr-infantry-brigade", "Reuss's Brigade", "Gén. de Brigade Revest",
+         regiments=[bn_list("fr-line-infantry", "46th Line", ["1", "2", "4"]), bn_list("fr-line-infantry", "72nd Line", ["1", "2", "4"])])],
+    "Gén. de Brigade Prince Reuss",
+    ["The brigade of Dufour's division of Victor's corps detached to Vandamme. Nafziger gives it as Prince Reuss's brigade, "
+     "under Revest on the 30th."])
+
+KU_MOUTON = vandamme(
+    "kulm-mouton-duvernet", "Mouton-Duvernet's Division", "42nd Division, XIV Corps, with Vandamme's advance guard",
+    "The division of Saint-Cyr's corps sent ahead with Vandamme's advance guard, its demi-brigades put together from depot battalions of conscripts.",
+    [bde("fr-infantry-brigade", "Mouton-Duvernet's First Brigade",
+         regiments=[provisional("4th Provisional Demi-brigade", ["3/28th Léger"], True), provisional("3rd Provisional Demi-brigade", ["4/10th Léger", "3/21st Léger"], True)]),
+     bde("fr-infantry-brigade", "Creutzer's Brigade", "Gén. de Brigade Creutzer",
+         regiments=[provisional("17th Provisional Demi-brigade", ["3/27th Line", "3/63rd Line"]),
+                    provisional("16th Provisional Demi-brigade", ["4/40th Line", "3/43rd Line"]), bn_list("fr-line-infantry", "96th Line", ["2", "3"])]),
+     foot("1/7th Foot Artillery", "9/7th Foot Artillery")],
+    "Gén. de Division Mouton-Duvernet",
+    ["The division of Saint-Cyr's corps sent to Vandamme. The 4th Provisional's other battalion, the 6/9th Léger, its "
+     "22nd Provisional and the 76th Line were at Aussig, with Creutzer, whom Nafziger names there too.",
+     "Two light demi-brigades, where the list allows one light regiment in a division, and its two foot batteries, where it "
+     "allows one, show as historical departures."])
+
+KU_CORBINEAU = force(
+    "kulm-corbineau", FR, "Corbineau's Light Cavalry", "1st Light Cavalry Division, I Cavalry Corps", "French",
+    "The light horse with Vandamme. On the 30th, as the corps broke, Corbineau's squadrons cut their way out through "
+    "Kleist's Prussians on the Nollendorf road; Heimrodt was killed. " + KU_FRONT.strip(),
+    [bde("fr-light-cavalry-brigade", "Montmarie's Brigade", "Gén. de Brigade Montmarie",
+         units=[u("fr-lancer", "1st Chevau-légers Lanciers"), u("fr-lancer", "3rd Chevau-légers Lanciers"), u("fr-chasseur-a-cheval", "16th Chasseurs à Cheval")]),
+     bde("fr-light-cavalry-brigade", "Heimrodt's Brigade", "Gén. de Brigade Heimrodt",
+         units=[u("fr-lancer", "5th Chevau-légers Lanciers"), u("fr-lancer", "8th Chevau-légers Lanciers"), u("fr-chasseur-a-cheval", "1st Italian Chasseurs à Cheval")]),
+     bde("fr-divisional-artillery", "Horse Artillery", units=[u("fr-horse-arty", "Horse Battery")])],
+    command=[cmd("fr-div-cmd", "Gén. de Division Corbineau")],
+    notes=[LIST_FR, KU_NOTE, "Regiments of two or three squadrons, and the Italian chasseurs four. The chevau-légers lanciers are the "
+           "list's Lancers; Nafziger doesn't identify the horse battery.", CAV_ONLY])
+
+KU_GOBRECHT = force(
+    "kulm-gobrecht", FR, "Gobrecht's Light Cavalry", "21st Light Cavalry Brigade, I Corps (Vandamme)", "French",
+    "Vandamme's corps cavalry. " + KU_FRONT.strip(),
+    [bde("fr-light-cavalry-brigade", "Gobrecht's Brigade", "Gén. de Brigade Gobrecht",
+         units=[u("fr-lancer", "9th Chevau-légers Lanciers"), u("fr-wurttemberg-horse-jager", "Anhalt Jäger zu Pferd")])],
+    command=[cmd("fr-div-cmd", "Gén. de Brigade Gobrecht")],
+    notes=[LIST_FR, KU_NOTE, "Two squadrons each. The Anhalt Jäger zu Pferd, of a Confederation duchy, are the list's Württemberg Jäger zu Pferd, its German light horse.",
+           CAV_ONLY])
+
+# --- The allies
+
+KU_OSTERMANN = ("On the 29th Ostermann's Russians, the Guard among them, held the road to Teplitz before Kulm against "
+                "Vandamme's attacks through the day; Ostermann lost an arm, and Yermolov took command. ")
+KU_30TH = ("On the 30th the allied army coming down from the passes joined in the counter-attack, as Kleist came on the "
+           "French rear. ")
+
+
+def ru_kulm(f, id_, summary, notes=(), formation=None):
+    return again(f, id_, summary, [LIST_RU, KU_AL_NOTE] + list(notes), formation)
+
+
+KU_ROSEN = force(
+    "kulm-rosen", RU, "Rosen's Guard Division", "1st Guard Infantry Division, V (Guard) Corps (Yermolov)", "Russian",
+    "The Russian Guard's first division, which bore the brunt of the 29th and lost heavily. " + KU_OSTERMANN.strip(),
+    [bde("ru-guard-infantry-brigade", "Potemkin's Brigade", "Maj-Gen Potemkin", units=[u("ru-guard-position-arty", "2nd Guard Position Battery")],
+         regiments=[guard("Preobrazhensky Guard", 3), guard("Semenovsky Guard", 3)]),
+     bde("ru-guard-infantry-brigade", "Krapovitsky's Brigade", "Maj-Gen Krapovitsky", units=[u("ru-guard-light-arty", "1st Guard Light Battery")],
+         regiments=[guard("Izmailovsky Guard", 3), guard("Guard Jäger", 3, "ru-life-guard-jager")])],
+    command=[cmd("ru-div-cmd", "Maj-Gen Baron Rosen")],
+    notes=[LIST_RU, KU_AL_NOTE,
+           "Nafziger's Dresden return gives the division the Guard Equipage battalion, of about six hundred sailors, as well.",
+           "Guard brigades with no line brigades to allow them, and the Guard making up more than a quarter of the force, show "
+           "as historical departures."])
+KU_ROSEN["missing"] = [{"name": "1st Guard Horse Battery", "reason": "Horse guns with the division, which the list's Guard infantry brigade can't take."}]
+
+KU_UDOM = ru_kulm(DR_UDOM, "kulm-udom", "The Guard's second division, which came up with the army. " + KU_30TH.strip(),
+                  ["The Life Guard and Pavlov Grenadiers, raised to the Guard in 1813, are the list's Life Guard infantry. Nafziger's "
+                   "Kulm return gives the division no battery; the one here is from his Dresden return.",
+                   "Guard brigades with no line brigades to allow them, and the Guard making up more than a quarter of the force, "
+                   "show as historical departures."])
+KU_UDOM["brigades"][0]["commander"] = {"name": "Maj-Gen Kryzhanovsky"}
+KU_UDOM["brigades"][0]["name"] = "Kryzhanovsky's Brigade"
+
+KU_RAEVSKY = force(
+    "kulm-raevsky", RU, "Raevsky's Grenadiers", "1st Grenadier Division, III (Grenadier) Corps (Raevsky)", "Russian",
+    "The grenadiers, who came up with Barclay's army. " + KU_30TH.strip(),
+    [ru_bde("ru-grenadier-brigade", "Kniazhnin's Brigade", "Maj-Gen Kniazhnin", [gren("Count Arakcheyev Grenadiers"), gren("Ekaterinoslav Grenadiers")],
+            units=[u("ru-position-arty", "Position Battery #33")]),
+     ru_bde("ru-grenadier-brigade", "Acht's Brigade", "Col Acht", [gren("Tauride Grenadiers"), gren("St Petersburg Grenadiers")],
+            units=[u("ru-light-arty", "Light Battery #14")]),
+     ru_bde("ru-grenadier-brigade", "Yemelianov's Brigade", "Col Yemelianov", [gren("Kexholm Grenadiers"), gren("Pernau Grenadiers")])],
+    command=[{"unit": "ru-cmd-raevsky"}],
+    notes=[LIST_RU, KU_AL_NOTE, "Raevsky, the corps commander, is one of the book's named commanders; Pisarev commanded the division.",
+           "Nafziger's Kulm return gives the division no batteries; its two are from his Dresden return.",
+           "Three grenadier brigades, where the list allows one, and grenadiers with no infantry brigade to allow them, show as "
+           "historical departures."])
+
+KU_EUGEN = force(
+    "kulm-eugen", RU, "Eugen of Württemberg's Corps", "II Corps, with Ostermann", "Russian",
+    "Eugen's corps had faced Vandamme by Pirna since the 26th, and fell back with Ostermann. " + KU_OSTERMANN.strip(),
+    [ru_bde("ru-infantry-brigade", "Wolff's Brigade", "Col Baron Wolff", [ru_regt("Murom Infantry", 2), ru_regt("Chernigov Infantry", 2)],
+            units=[u("ru-position-arty", "Position Battery #5")]),
+     ru_bde("ru-infantry-brigade", "Schelwinsky's Brigade", "Col Schelwinsky", [ru_regt("Reval Infantry", 2)]),
+     ru_bde("ru-jager-brigade", "4th Jäger", "", [jager("4th Jäger", 2)]),
+     ru_bde("ru-infantry-brigade", "Treffurt's Brigade", "Col Treffurt", [ru_regt("Tobolsk Infantry", 2), ru_regt("Minsk Infantry", 1)],
+            units=[u("ru-light-arty", "Light Battery #13")]),
+     ru_bde("ru-infantry-brigade", "Mononov's Brigade", "Col Mononov", [ru_regt("Volhynia Infantry", 2), ru_regt("Kremenchug Infantry", 2)])],
+    command=[{"unit": "ru-cmd-eugene-wurttemberg"}],
+    notes=[LIST_RU, KU_AL_NOTE,
+           "Prince Eugen of Württemberg is one of the list's named commanders. Shakhovskoi's 3rd Division (the first three "
+           "brigades) and Pyshnitsky's 4th (the last two); Nafziger gives the 4th Jäger to Schelwinsky's brigade, and they're "
+           "a Jäger brigade here, as the list takes them. His Dresden return gives the 4th Division the 34th Jäger as well.",
+           "Four infantry brigades, where the list allows three, and a Jäger brigade of one regiment, where it wants two, show "
+           "as historical departures."])
+
+KU_HELFREICH = force(
+    "kulm-helfreich", RU, "Helfreich's Division", "14th Division, I Corps, with Ostermann", "Russian",
+    "Gorchakov's other division, which had been with Eugen at Pirna. " + KU_OSTERMANN.strip(),
+    [ru_bde("ru-infantry-brigade", "Lyalin's Brigade", "Maj-Gen Lyalin",
+            [ru_regt("Tenginsk Infantry", 2),
+             regt("Estonia Infantry with Grand Duchess Catherine's Battalion",
+                  bns("ru-inf-combined-grenadier", "Estonia Infantry", 2) + [u("ru-volunteer-jager", "Grand Duchess Catherine's Battalion")])],
+            units=[u("ru-light-arty-half", "½ Light Battery #6")])],
+    command=[cmd("ru-div-cmd", "Maj-Gen Helfreich")],
+    notes=[LIST_RU, KU_AL_NOTE,
+           "Grand Duchess Catherine's Battalion, raised from the militia, is attached to the Estonia regiment as the list's "
+           "Volunteer Jäger. Nafziger's Dresden return names the brigade's commander, Lyalin.",
+           "Its half battery, with five battalions where the list wants six for a light battery, shows as a historical departure."])
+
+KU_CHEVICH = force(
+    "kulm-chevich", RU, "Chevich's Guard Light Cavalry", "Guard Light Cavalry Division", "Russian",
+    "The Guard's hussars, dragoons and uhlans. " + KU_OSTERMANN.strip(),
+    [bde("ru-guard-light-cavalry-brigade", "Chevich's Hussars and Dragoons",
+         units=[u("ru-lg-hussar", "Guard Hussars (6 squadrons)"), u("ru-lg-dragoon", "Guard Dragoons (6 squadrons)")]),
+     bde("ru-guard-light-cavalry-brigade", "Guard Uhlans", units=[u("ru-life-guard-uhlan", "Guard Uhlans (6 squadrons)")])],
+    command=[cmd("ru-div-cmd", "Gen-Lt Chevich")],
+    notes=[LIST_RU, KU_AL_NOTE, "Nafziger gives the division's regiments without brigades.",
+           "Guard light brigades with no line brigades to allow them, and the Guard making up more than a quarter of the "
+           "force, show as historical departures."])
+
+KU_KNORRING = force(
+    "kulm-knorring", RU, "Knorring's Cavalry", "Cavalry Division, with Ostermann", "Russian",
+    "Ostermann's cavalry, of the Empress's Cuirassiers, uhlans, hussars and Cossacks. " + KU_OSTERMANN.strip(),
+    [bde("ru-guard-heavy-cavalry-brigade", "Empress's Cuirassiers", units=[u("ru-life-guard-cuirassier", "Empress's Cuirassiers (4 squadrons)")]),
+     bde("ru-light-cavalry-brigade", "Uhlans and Hussars", units=[u("ru-uhlan", "Tatar Uhlans (6 squadrons)"), u("ru-hussar", "Lubny Hussars (2 squadrons)")]),
+     bde("ru-light-cavalry-brigade", "Serpukhov Uhlans and Cossacks",
+         units=[u("ru-uhlan", "Serpukhov Uhlans (3 squadrons)"), u("ru-mounted-cossack", "Ilovaisky #12 Cossacks")])],
+    command=[cmd("ru-div-cmd", "Maj-Gen Knorring")],
+    notes=[LIST_RU, KU_AL_NOTE,
+           "Nafziger gives the division's regiments without brigades. The Empress's Cuirassiers, raised to the Guard in 1813, "
+           "are the list's Life Guard Cuirassiers. His Dresden return gives Ostermann a cavalry brigade under Prince Leopold of "
+           "Saxe-Coburg, of the Empress's Cuirassiers, Guard and Tatar Uhlans and Olviopol Hussars.",
+           "Two light brigades and a Guard heavy brigade with no infantry to allow them, and the Guard cuirassiers making up more "
+           "than a quarter of the force, show as historical departures."])
+
+KU_DEPRERADOVICH = ru_kulm(DR_DEPRERADOVICH, "kulm-depreradovich", "The Guard's heavy horse. " + KU_30TH.strip(),
+                           ["The Leib Cuirassiers, the Emperor's, raised to the Guard in 1813, are the list's Life Guard Cuirassiers. "
+                            "Nafziger's Kulm return gives the division no horse artillery; its batteries are from his Dresden return.",
+                            "Guard heavy brigades with no line brigades to allow them, the Guard making up more than a quarter of the "
+                            "force, and two horse batteries in a brigade, show as historical departures."])
+KU_KRETOV = ru_kulm(DR_KRETOV, "kulm-kretov", "Line cuirassiers of Golitsyn's reserve. " + KU_30TH.strip(), ["Heavy cavalry with no infantry brigade to allow it shows as a historical departure."])
+KU_DUKA = ru_kulm(DR_DUKA, "kulm-duka", "Line cuirassiers of Golitsyn's reserve. " + KU_30TH.strip(), ["Nafziger's Kulm return gives the division Horse Battery #3 as well.",
+                                                   "Heavy cavalry with no infantry brigade to allow it shows as a historical departure."])
+
+KU_COLLOREDO = force(
+    "kulm-colloredo", AU, "Colloredo's Division", "1st Line Division, Army of Bohemia", "Austrian",
+    "Colloredo's Austrians, who attacked on the allied left on the 30th. " + KU_30TH.strip(),
+    [au_bde("Abele's Brigade", "Col Abele", [au("Erbach Infantry (IR 42)", 2), au("Argenteau Infantry (IR 35)", 2)]),
+     au_bde("Chiesa's Brigade", "Gen-Maj Chiesa", [au("Devaux Infantry (IR 25)", 2), au("Froon Infantry (IR 54)", 2)]),
+     au_bde("Kolb's Brigade", "Col Kolb", [au("de Ligne Infantry (IR 30)", 3), au("Czartoryski Infantry (IR 9)", 2)]),
+     bde("at-heavy-cavalry-brigade", "Sorbenberg's Brigade", "Gen-Maj Sorbenberg",
+         units=[u("at-cuirassier", "Kaiser Cuirassiers (CR 1, 2 squadrons)"), u("at-dragoon", "Archduke Johann Dragoons (DR 1)")])],
+    command=[cmd("at-inf-div-cmd", "FML Count Colloredo-Mansfeld")],
+    notes=[LIST_AU, KU_AL_NOTE, AU_BDE, "Sorbenberg's cavalry brigade, Nafziger's last Austrian unit, is with this division here.",
+           "The de Ligne regiment's three battalions, where the list takes two, three brigade batteries, where it allows one for "
+           "each six line battalions, and cuirassiers with dragoons in Sorbenberg's brigade, where it takes one or the other, "
+           "show as historical departures."])
+
+KU_BIANCHI = force(
+    "kulm-bianchi", AU, "Bianchi's Division", "1st Reserve Division, Army of Bohemia", "Austrian",
+    "Bianchi's Hungarians, who came up behind Colloredo's division. " + KU_30TH.strip(),
+    [au_bde("Quallenberg's Brigade", "Gen-Maj Quallenberg", [au("Davidovich Infantry (IR 34)", 2, True), au("Esterházy Infantry (IR 32)", 2, True)]),
+     au_bde("Mariassy's Brigade", "Gen-Maj Mariassy", [au("Hessen-Homburg Infantry (IR 19)", 2, True), au("Simbschen Infantry (IR 48)", 2, True)]),
+     au_bde("Philipp of Hessen-Homburg's Brigade", "Gen-Maj Prince Philipp of Hessen-Homburg",
+            [au("Hiller Infantry (IR 2)", 2, True), au("Hieronymus Colloredo Infantry (IR 33)", 2, True)])],
+    command=[{"unit": "at-cmd-bianchi"}],
+    notes=[LIST_AU, KU_AL_NOTE, "Bianchi is the book's named commander.", AU_BDE,
+           "All six regiments were recruited in Hungary, and are the list's Hungarian infantry.",
+           "Hungarian regiments only, where the list wants as many German, and three brigade batteries, where it allows one for "
+           "each six line battalions, show as historical departures."])
+
+KU_KLEIST = again(
+    DR_KLEIST, "kulm-kleist",
+    "Kleist's corps, retreating from Dresden by the mountain roads, found its way south blocked and came down from the "
+    "Nollendorf heights on the 30th straight into Vandamme's rear. Corbineau's horsemen cut their way out through it, but "
+    "the French infantry, attacked from both sides, broke; Kleist took the title of Nollendorf from the day.",
+    [PR_LIST, KU_AL_NOTE, PR_WHOLE, PR_SUB] + DR_KLEIST["notes"][4:-1] + [
+     "Only a detachment of Klüx's 9th Brigade was with the corps: the Schützen, the Fusilier battalion of the 1st West "
+     "Prussian, the 6th Reserve Infantry and two squadrons of the Neumark Dragoons. Nafziger gives the corps' reserve "
+     "artillery as at Dresden.",
+     "Reserve regiments of three battalions and Landwehr of four, where the list takes two and three, Schützen with two "
+     "brigades, where it allows them with one, the Neumark Dragoons and Silesian Hussars attached to three brigades, where "
+     "it allows one, three cuirassier regiments in Wrangel's brigade, where it takes two, a Landwehr and a line cavalry "
+     "brigade together, more reserve batteries than it takes, and Klüx's detachment with a Fusilier battalion and no "
+     "Musketeers or Landwehr, show as historical departures."])
+KU_KLEIST["brigades"][0] = pi(
+    "9th Brigade (Klüx, detachment)", "Gen-Maj von Klüx",
+    [("1st West Prussian Infantry", [(F_, "F/1st West Prussian Infantry")]),
+     ("6th Reserve Infantry", [(M, "I/6th Reserve Infantry"), (M, "II/6th Reserve Infantry"), (M, "III/6th Reserve Infantry")])],
+    [u("pr15-schutzen", "Silesian Schützen (1st and 2nd companies)"), u("pr15-hussar-attached", "Neumark Dragoons (1st and 3rd squadrons)")])
+KU_KLEIST["missing"] = [{"name": "7-pdr Howitzer Battery #1", "reason": "A battery of howitzers in the reserve artillery, which the list doesn't have."}]
+
+KU_SUMMARY = (
+    "As the Army of Bohemia fell back from Dresden over the Erzgebirge, Napoleon sent Vandamme's corps from Pirna to cut "
+    "its road into Bohemia. On the 29th Vandamme came down on Ostermann-Tolstoy's Russians, the Guard among them, before "
+    "Kulm; they held him all day, Ostermann losing an arm, until the army came up behind them. On the 30th Barclay's "
+    "Russians and Colloredo's Austrians counter-attacked, and Kleist's Prussians, retreating by the mountain roads, came "
+    "down the Nollendorf pass straight into the French rear. Attacked front and rear, the corps broke: Vandamme was taken "
+    "with thousands of his men and 82 of his 84 guns, undoing the victory at Dresden.")
+
+KULM = battle(
+    "kulm", "Kulm", "29–30 August 1813", KU_SUMMARY, [KU_FR, KU_AL, KU_WIKI],
+    [KU_PHILIPPON, KU_DUMONCEAU, KU_QUIOT, KU_REUSS, KU_MOUTON, KU_CORBINEAU, KU_GOBRECHT,
+     KU_ROSEN, KU_UDOM, KU_EUGEN, KU_HELFREICH, KU_CHEVICH, KU_KNORRING, KU_RAEVSKY, KU_DEPRERADOVICH, KU_KRETOV, KU_DUKA,
+     KU_COLLOREDO, KU_BIANCHI, KU_KLEIST],
+    [], alliances=(("Russian", "Austrian", "Prussian"),))
+
+
 if __name__ == "__main__":
-    for b in (DRESDEN,):
+    for b in (DRESDEN, KULM):
         write(b)

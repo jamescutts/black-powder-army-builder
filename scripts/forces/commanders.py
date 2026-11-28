@@ -194,7 +194,8 @@ COMMANDERS.update({
                     "Württemberg": ("Under Blücher", "blucher"), "Bavarian": ("Under Blücher", "blucher"),
                     "Prussian": ("Under Blücher", "blucher")},
     "hanau": {"French": ("Napoleon", "napoleon"), "Bavarian": ("General Wrede", "wrede"), "Austrian": ("Under Wrede", "wrede"), "Russian": ("Under Wrede", "wrede")},    "dresden": {"French": ("Napoleon", "napoleon"), "Austrian": ("Field Marshal Schwarzenberg", "schwarzenberg"),
-                "Russian": ("General Barclay de Tolly, with Wittgenstein", "barclay"), "Prussian": ("Gen-Lt von Kleist", "kleist")},
+                "Russian": ("General Barclay de Tolly, with Wittgenstein", "barclay"), "Prussian": ("Gen-Lt von Kleist", "kleist")},    "kulm": {"French": ("General Vandamme", None), "Russian": ("Gen-Lt Count Ostermann-Tolstoy, then Barclay de Tolly", "ostermann"),
+             "Austrian": ("FML Count Colloredo-Mansfeld", None), "Prussian": ("Gen-Lt von Kleist", "kleist")},
 })
 
 # A force's own commander, by force id, for a portrait on its card
@@ -749,6 +750,9 @@ FORCE_PORTRAITS.update({
     "dresden-lheritier": "lheritier", "dresden-bianchi": "bianchi", "dresden-pahlen": "pahlen",
     "dresden-raevsky": "raevsky", "dresden-udom": "udom", "dresden-depreradovich": "depreradovich", "dresden-duka": "duka",
     "dresden-kleist": "kleist",
+    "kulm-corbineau": "corbineau", "kulm-udom": "udom", "kulm-raevsky": "raevsky", "kulm-eugen": "eugen_wurttemberg",
+    "kulm-helfreich": "helfreich", "kulm-depreradovich": "depreradovich", "kulm-duka": "duka", "kulm-bianchi": "bianchi",
+    "kulm-kleist": "kleist",
 })
 
 if __name__ == "__main__":

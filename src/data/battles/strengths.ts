@@ -190,6 +190,12 @@ export const battleStrengths: Record<string, SideStrength[]> = {
     { label: "French", men: "100,000–135,000" },
     { label: "Austrian, Russian and Prussian", men: "200,000–215,000" },
   ],
+  // Kulm's allied strength grew through the battle: Ostermann's 15,000–16,000 on the 29th; the infobox's 54,000 is the
+  // Russians and Prussians engaged on the 30th, of the 103,000 Bodart counts in all
+  kulm: [
+    { label: "French", men: "32,000–37,000", guns: "84" },
+    { label: "Russian, Austrian and Prussian", men: "54,000–103,000", extra: "15,000–16,000 on the first day" },
+  ],
   "mockern-leipzig": [
     { label: "French", men: "c. 19,000", extra: "with Dombrowski's 2,350 Poles besides" },
     { label: "Prussian", men: "c. 22,600" },

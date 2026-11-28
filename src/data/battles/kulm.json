@@ -1,0 +1,2502 @@
+{
+  "id": "kulm",
+  "name": "Kulm",
+  "date": "29–30 August 1813",
+  "campaign": "liberation-1813",
+  "art": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Battle_of_Kulm_by_Kotsebu.jpg/960px-Battle_of_Kulm_by_Kotsebu.jpg",
+    "title": "The Battle of Kulm",
+    "artist": "Alexander von Kotzebue",
+    "date": "1843",
+    "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Kulm_by_Kotsebu.jpg"
+  },
+  "sides": {
+    "French": {
+      "commander": "General Vandamme"
+    },
+    "Russian": {
+      "commander": "Gen-Lt Count Ostermann-Tolstoy, then Barclay de Tolly",
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Ostermann-tolstoi.jpg/250px-Ostermann-tolstoi.jpg",
+        "title": "Count Alexander Ostermann-Tolstoy",
+        "artist": "George Dawe",
+        "page": "https://commons.wikimedia.org/wiki/File:Ostermann-tolstoi.jpg",
+        "focus": "50% 18%",
+        "date": "1825"
+      }
+    },
+    "Austrian": {
+      "commander": "FML Count Colloredo-Mansfeld"
+    },
+    "Prussian": {
+      "commander": "Gen-Lt von Kleist",
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Hermann_Scherenberg-Friedrich_Graf_Kleist_von_Nollendorf.jpg/250px-Hermann_Scherenberg-Friedrich_Graf_Kleist_von_Nollendorf.jpg",
+        "title": "Friedrich Kleist von Nollendorf",
+        "artist": "Hermann Scherenberg",
+        "page": "https://commons.wikimedia.org/wiki/File:Hermann_Scherenberg-Friedrich_Graf_Kleist_von_Nollendorf.jpg",
+        "focus": "50% 20%",
+        "date": "1863"
+      }
+    }
+  },
+  "alliances": [
+    [
+      "Russian",
+      "Austrian",
+      "Prussian"
+    ]
+  ],
+  "summary": "As the Army of Bohemia fell back from Dresden over the Erzgebirge, Napoleon sent Vandamme's corps from Pirna to cut its road into Bohemia. On the 29th Vandamme came down on Ostermann-Tolstoy's Russians, the Guard among them, before Kulm; they held him all day, Ostermann losing an arm, until the army came up behind them. On the 30th Barclay's Russians and Colloredo's Austrians counter-attacked, and Kleist's Prussians, retreating by the mountain roads, came down the Nollendorf pass straight into the French rear. Attacked front and rear, the corps broke: Vandamme was taken with thousands of his men and 82 of his 84 guns, undoing the victory at Dresden.",
+  "sources": [
+    {
+      "label": "French Forces, Battle of Kulm, 30 August 1813 (Nafziger Collection 813HHK)",
+      "url": "https://www.napoleon-series.org/nafzigger/813HHK.pdf"
+    },
+    {
+      "label": "Allied Forces at the Battle of Kulm, 30 August 1813 (Nafziger Collection 813HHD)",
+      "url": "https://www.napoleon-series.org/nafzigger/813HHD.pdf"
+    },
+    {
+      "label": "Battle of Kulm (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Kulm"
+    }
+  ],
+  "forces": [
+    {
+      "id": "kulm-philippon",
+      "nationId": "france",
+      "name": "Philippon's Division",
+      "formation": "1st Division, I Corps (Vandamme)",
+      "side": "French",
+      "summary": "The leading division of Vandamme's own corps; Pouchelon, commanding its first brigade, was wounded. Vandamme came down from the mountains on the 29th with his corps to cut the road the allies were retreating along from Dresden, and attacked Ostermann's Russians before Kulm. On the 30th, as he renewed the attack, Kleist's Prussians came over the hills behind him; attacked front and rear, the corps broke, and Vandamme was taken.",
+      "notes": [
+        "Built from A Clash of Eagles' French 1812 list, the nearest to 1813: there is no list for the army Napoleon raised after Russia, largely of conscripts and of battalions drawn from depots all over the Empire.",
+        "After Nafziger's order of battle for Kulm, from Simon's history of the fighting between Teplitz and Pirna; its battalion numbers are from his return for Dresden.",
+        "Vandamme's corps reserve, two 12-pdr batteries and a horse battery, is with this division. Of his 84 guns, 82 were lost.",
+        "Its two foot batteries, where the list allows one, two 12-pdr batteries, where it allows one for the division's battalions, and a horse battery with no cavalry to allow it, show as historical departures.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "fr-div-cmd",
+          "name": "Gén. de Division Philippon",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "fr-infantry-brigade",
+          "name": "Pouchelon's Brigade",
+          "commander": {
+            "name": "Gén. de Brigade Pouchelon",
+            "variant": "Staff rating 8"
+          },
+          "regiments": [
+            {
+              "name": "7th Léger",
+              "units": [
+                {
+                  "unit": "fr-light-infantry",
+                  "name": "1/7th Léger"
+                },
+                {
+                  "unit": "fr-light-infantry",
+                  "name": "2/7th Léger"
+                },
+                {
+                  "unit": "fr-light-infantry",
+                  "name": "3/7th Léger"
+                },
+                {
+                  "unit": "fr-light-infantry",
+                  "name": "4/7th Léger"
+                }
+              ]
+            },
+            {
+              "name": "12th Line",
+              "units": [
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "1/12th Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "2/12th Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "3/12th Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "4/12th Line"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "fr-infantry-brigade",
+          "name": "Fezensac's Brigade",
+          "commander": {
+            "name": "Gén. de Brigade Fezensac",
+            "variant": "Staff rating 8"
+          },
+          "regiments": [
+            {
+              "name": "17th Line",
+              "units": [
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "1/17th Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "2/17th Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "3/17th Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "4/17th Line"
+                }
+              ]
+            },
+            {
+              "name": "36th Line",
+              "units": [
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "3/36th Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "4/36th Line"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "fr-divisional-artillery",
+          "name": "Divisional Artillery",
+          "units": [
+            {
+              "unit": "fr-foot-arty",
+              "name": "8/2nd Foot Artillery"
+            },
+            {
+              "unit": "fr-foot-arty",
+              "name": "15/9th Foot Artillery"
+            }
+          ]
+        },
+        {
+          "type": "fr-artillery-brigade",
+          "name": "I Corps Reserve Artillery (Coisy)",
+          "units": [
+            {
+              "unit": "fr-heavy-foot-arty",
+              "name": "6/7th Foot Artillery (12-pdrs)"
+            },
+            {
+              "unit": "fr-heavy-foot-arty",
+              "name": "9/8th Foot Artillery (12-pdrs)"
+            },
+            {
+              "unit": "fr-horse-arty",
+              "name": "2/4th Horse Artillery"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "name": "5/6th Horse Artillery",
+          "reason": "The corps reserve's second horse battery, more than the list takes."
+        }
+      ]
+    },
+    {
+      "id": "kulm-dumonceau",
+      "nationId": "france",
+      "name": "Dumonceau's Division",
+      "formation": "2nd Division, I Corps (Vandamme)",
+      "side": "French",
+      "summary": "Vandamme's second division; Dunesme, commanding its first brigade, was killed. Vandamme came down from the mountains on the 29th with his corps to cut the road the allies were retreating along from Dresden, and attacked Ostermann's Russians before Kulm. On the 30th, as he renewed the attack, Kleist's Prussians came over the hills behind him; attacked front and rear, the corps broke, and Vandamme was taken.",
+      "notes": [
+        "Built from A Clash of Eagles' French 1812 list, the nearest to 1813: there is no list for the army Napoleon raised after Russia, largely of conscripts and of battalions drawn from depots all over the Empire.",
+        "After Nafziger's order of battle for Kulm, from Simon's history of the fighting between Teplitz and Pirna; its battalion numbers are from his return for Dresden.",
+        "The division's two foot batteries, where the list allows one, show as a historical departure.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "fr-div-cmd",
+          "name": "Gén. de Division Dumonceau",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "fr-infantry-brigade",
+          "name": "Dunesme's Brigade",
+          "commander": {
+            "name": "Gén. de Brigade Dunesme",
+            "variant": "Staff rating 8"
+          },
+          "regiments": [
+            {
+              "name": "13th Léger",
+              "units": [
+                {
+                  "unit": "fr-light-infantry",
+                  "name": "1/13th Léger"
+                },
+                {
+                  "unit": "fr-light-infantry",
+                  "name": "2/13th Léger"
+                },
+                {
+                  "unit": "fr-light-infantry",
+                  "name": "3/13th Léger"
+                },
+                {
+                  "unit": "fr-light-infantry",
+                  "name": "4/13th Léger"
+                }
+              ]
+            },
+            {
+              "name": "25th Line",
+              "units": [
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "1/25th Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "2/25th Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "3/25th Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "4/25th Line"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "fr-infantry-brigade",
+          "name": "Doucet's Brigade",
+          "commander": {
+            "name": "Gén. de Brigade Doucet",
+            "variant": "Staff rating 8"
+          },
+          "regiments": [
+            {
+              "name": "57th Line",
+              "units": [
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "1/57th Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "2/57th Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "3/57th Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "4/57th Line"
+                }
+              ]
+            },
+            {
+              "name": "51st Line",
+              "units": [
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "3/51st Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "4/51st Line"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "fr-divisional-artillery",
+          "name": "Divisional Artillery",
+          "units": [
+            {
+              "unit": "fr-foot-arty",
+              "name": "23/3rd Foot Artillery"
+            },
+            {
+              "unit": "fr-foot-arty",
+              "name": "24/3rd Foot Artillery"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kulm-quiot",
+      "nationId": "france",
+      "name": "Quiot's Brigade",
+      "formation": "2nd Brigade, 23rd Division, I Corps (Vandamme)",
+      "side": "French",
+      "summary": "The brigade of Teste's division that marched with Vandamme; Quiot was wounded and taken. Vandamme came down from the mountains on the 29th with his corps to cut the road the allies were retreating along from Dresden, and attacked Ostermann's Russians before Kulm. On the 30th, as he renewed the attack, Kleist's Prussians came over the hills behind him; attacked front and rear, the corps broke, and Vandamme was taken.",
+      "notes": [
+        "Built from A Clash of Eagles' French 1812 list, the nearest to 1813: there is no list for the army Napoleon raised after Russia, largely of conscripts and of battalions drawn from depots all over the Empire.",
+        "After Nafziger's order of battle for Kulm, from Simon's history of the fighting between Teplitz and Pirna; its battalion numbers are from his return for Dresden.",
+        "The brigade of Teste's division that went with Vandamme to Pirna; Teste's other brigade stayed at Dresden.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "fr-div-cmd",
+          "name": "Gén. de Brigade Quiot",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "fr-infantry-brigade",
+          "name": "Quiot's Brigade",
+          "commander": {
+            "name": "Gén. de Brigade Quiot",
+            "variant": "Staff rating 8"
+          },
+          "regiments": [
+            {
+              "name": "85th Line",
+              "units": [
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "1/85th Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "2/85th Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "3/85th Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "4/85th Line"
+                }
+              ]
+            },
+            {
+              "name": "55th Line",
+              "units": [
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "3/55th Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "4/55th Line"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "fr-divisional-artillery",
+          "name": "Divisional Artillery",
+          "units": [
+            {
+              "unit": "fr-foot-arty",
+              "name": "21/4th Foot Artillery"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kulm-reuss",
+      "nationId": "france",
+      "name": "Reuss's Brigade",
+      "formation": "Brigade of the 5th Division, II Corps, with Vandamme's advance guard",
+      "side": "French",
+      "summary": "A brigade of Victor's corps sent ahead with Vandamme's advance guard. Vandamme came down from the mountains on the 29th with his corps to cut the road the allies were retreating along from Dresden, and attacked Ostermann's Russians before Kulm. On the 30th, as he renewed the attack, Kleist's Prussians came over the hills behind him; attacked front and rear, the corps broke, and Vandamme was taken.",
+      "notes": [
+        "Built from A Clash of Eagles' French 1812 list, the nearest to 1813: there is no list for the army Napoleon raised after Russia, largely of conscripts and of battalions drawn from depots all over the Empire.",
+        "After Nafziger's order of battle for Kulm, from Simon's history of the fighting between Teplitz and Pirna; its battalion numbers are from his return for Dresden.",
+        "The brigade of Dufour's division of Victor's corps detached to Vandamme. Nafziger gives it as Prince Reuss's brigade, under Revest on the 30th.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "fr-div-cmd",
+          "name": "Gén. de Brigade Prince Reuss",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "fr-infantry-brigade",
+          "name": "Reuss's Brigade",
+          "commander": {
+            "name": "Gén. de Brigade Revest",
+            "variant": "Staff rating 8"
+          },
+          "regiments": [
+            {
+              "name": "46th Line",
+              "units": [
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "1/46th Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "2/46th Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "4/46th Line"
+                }
+              ]
+            },
+            {
+              "name": "72nd Line",
+              "units": [
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "1/72nd Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "2/72nd Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "4/72nd Line"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kulm-mouton-duvernet",
+      "nationId": "france",
+      "name": "Mouton-Duvernet's Division",
+      "formation": "42nd Division, XIV Corps, with Vandamme's advance guard",
+      "side": "French",
+      "summary": "The division of Saint-Cyr's corps sent ahead with Vandamme's advance guard, its demi-brigades put together from depot battalions of conscripts. Vandamme came down from the mountains on the 29th with his corps to cut the road the allies were retreating along from Dresden, and attacked Ostermann's Russians before Kulm. On the 30th, as he renewed the attack, Kleist's Prussians came over the hills behind him; attacked front and rear, the corps broke, and Vandamme was taken.",
+      "notes": [
+        "Built from A Clash of Eagles' French 1812 list, the nearest to 1813: there is no list for the army Napoleon raised after Russia, largely of conscripts and of battalions drawn from depots all over the Empire.",
+        "After Nafziger's order of battle for Kulm, from Simon's history of the fighting between Teplitz and Pirna; its battalion numbers are from his return for Dresden.",
+        "The division of Saint-Cyr's corps sent to Vandamme. The 4th Provisional's other battalion, the 6/9th Léger, its 22nd Provisional and the 76th Line were at Aussig, with Creutzer, whom Nafziger names there too.",
+        "Two light demi-brigades, where the list allows one light regiment in a division, and its two foot batteries, where it allows one, show as historical departures.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "fr-div-cmd",
+          "name": "Gén. de Division Mouton-Duvernet",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "fr-infantry-brigade",
+          "name": "Mouton-Duvernet's First Brigade",
+          "regiments": [
+            {
+              "name": "4th Provisional Demi-brigade",
+              "units": [
+                {
+                  "unit": "fr-light-infantry",
+                  "name": "3/28th Léger"
+                }
+              ]
+            },
+            {
+              "name": "3rd Provisional Demi-brigade",
+              "units": [
+                {
+                  "unit": "fr-light-infantry",
+                  "name": "4/10th Léger"
+                },
+                {
+                  "unit": "fr-light-infantry",
+                  "name": "3/21st Léger"
+                }
+              ]
+            }
+          ],
+          "commander": {
+            "variant": "Staff rating 8"
+          }
+        },
+        {
+          "type": "fr-infantry-brigade",
+          "name": "Creutzer's Brigade",
+          "commander": {
+            "name": "Gén. de Brigade Creutzer",
+            "variant": "Staff rating 8"
+          },
+          "regiments": [
+            {
+              "name": "17th Provisional Demi-brigade",
+              "units": [
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "3/27th Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "3/63rd Line"
+                }
+              ]
+            },
+            {
+              "name": "16th Provisional Demi-brigade",
+              "units": [
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "4/40th Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "3/43rd Line"
+                }
+              ]
+            },
+            {
+              "name": "96th Line",
+              "units": [
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "2/96th Line"
+                },
+                {
+                  "unit": "fr-line-infantry",
+                  "name": "3/96th Line"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "fr-divisional-artillery",
+          "name": "Divisional Artillery",
+          "units": [
+            {
+              "unit": "fr-foot-arty",
+              "name": "1/7th Foot Artillery"
+            },
+            {
+              "unit": "fr-foot-arty",
+              "name": "9/7th Foot Artillery"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kulm-corbineau",
+      "nationId": "france",
+      "name": "Corbineau's Light Cavalry",
+      "formation": "1st Light Cavalry Division, I Cavalry Corps",
+      "side": "French",
+      "summary": "The light horse with Vandamme. On the 30th, as the corps broke, Corbineau's squadrons cut their way out through Kleist's Prussians on the Nollendorf road; Heimrodt was killed. Vandamme came down from the mountains on the 29th with his corps to cut the road the allies were retreating along from Dresden, and attacked Ostermann's Russians before Kulm. On the 30th, as he renewed the attack, Kleist's Prussians came over the hills behind him; attacked front and rear, the corps broke, and Vandamme was taken.",
+      "notes": [
+        "Built from A Clash of Eagles' French 1812 list, the nearest to 1813: there is no list for the army Napoleon raised after Russia, largely of conscripts and of battalions drawn from depots all over the Empire.",
+        "After Nafziger's order of battle for Kulm, from Simon's history of the fighting between Teplitz and Pirna; its battalion numbers are from his return for Dresden.",
+        "Regiments of two or three squadrons, and the Italian chasseurs four. The chevau-légers lanciers are the list's Lancers; Nafziger doesn't identify the horse battery.",
+        "A cavalry force on its own has no infantry brigade, which the list needs to allow its cavalry, so this shows as a historical departure. Play it alongside infantry, or agree it with your opponent.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "fr-div-cmd",
+          "name": "Gén. de Division Corbineau",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "fr-light-cavalry-brigade",
+          "name": "Montmarie's Brigade",
+          "commander": {
+            "name": "Gén. de Brigade Montmarie",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "fr-lancer",
+              "name": "1st Chevau-légers Lanciers"
+            },
+            {
+              "unit": "fr-lancer",
+              "name": "3rd Chevau-légers Lanciers"
+            },
+            {
+              "unit": "fr-chasseur-a-cheval",
+              "name": "16th Chasseurs à Cheval"
+            }
+          ]
+        },
+        {
+          "type": "fr-light-cavalry-brigade",
+          "name": "Heimrodt's Brigade",
+          "commander": {
+            "name": "Gén. de Brigade Heimrodt",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "fr-lancer",
+              "name": "5th Chevau-légers Lanciers"
+            },
+            {
+              "unit": "fr-lancer",
+              "name": "8th Chevau-légers Lanciers"
+            },
+            {
+              "unit": "fr-chasseur-a-cheval",
+              "name": "1st Italian Chasseurs à Cheval"
+            }
+          ]
+        },
+        {
+          "type": "fr-divisional-artillery",
+          "name": "Horse Artillery",
+          "units": [
+            {
+              "unit": "fr-horse-arty",
+              "name": "Horse Battery"
+            }
+          ]
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Lieutenant-g%C3%A9n%C3%A9ral_Corbineau.jpg/250px-Lieutenant-g%C3%A9n%C3%A9ral_Corbineau.jpg",
+        "title": "Jean-Baptiste Corbineau",
+        "artist": "unknown artist",
+        "page": "https://commons.wikimedia.org/wiki/File:Lieutenant-g%C3%A9n%C3%A9ral_Corbineau.jpg",
+        "focus": "50% 20%",
+        "date": "c. 1830"
+      }
+    },
+    {
+      "id": "kulm-gobrecht",
+      "nationId": "france",
+      "name": "Gobrecht's Light Cavalry",
+      "formation": "21st Light Cavalry Brigade, I Corps (Vandamme)",
+      "side": "French",
+      "summary": "Vandamme's corps cavalry. Vandamme came down from the mountains on the 29th with his corps to cut the road the allies were retreating along from Dresden, and attacked Ostermann's Russians before Kulm. On the 30th, as he renewed the attack, Kleist's Prussians came over the hills behind him; attacked front and rear, the corps broke, and Vandamme was taken.",
+      "notes": [
+        "Built from A Clash of Eagles' French 1812 list, the nearest to 1813: there is no list for the army Napoleon raised after Russia, largely of conscripts and of battalions drawn from depots all over the Empire.",
+        "After Nafziger's order of battle for Kulm, from Simon's history of the fighting between Teplitz and Pirna; its battalion numbers are from his return for Dresden.",
+        "Two squadrons each. The Anhalt Jäger zu Pferd, of a Confederation duchy, are the list's Württemberg Jäger zu Pferd, its German light horse.",
+        "A cavalry force on its own has no infantry brigade, which the list needs to allow its cavalry, so this shows as a historical departure. Play it alongside infantry, or agree it with your opponent.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "fr-div-cmd",
+          "name": "Gén. de Brigade Gobrecht",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "fr-light-cavalry-brigade",
+          "name": "Gobrecht's Brigade",
+          "commander": {
+            "name": "Gén. de Brigade Gobrecht",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "fr-lancer",
+              "name": "9th Chevau-légers Lanciers"
+            },
+            {
+              "unit": "fr-wurttemberg-horse-jager",
+              "name": "Anhalt Jäger zu Pferd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kulm-rosen",
+      "nationId": "russia",
+      "name": "Rosen's Guard Division",
+      "formation": "1st Guard Infantry Division, V (Guard) Corps (Yermolov)",
+      "side": "Russian",
+      "summary": "The Russian Guard's first division, which bore the brunt of the 29th and lost heavily. On the 29th Ostermann's Russians, the Guard among them, held the road to Teplitz before Kulm against Vandamme's attacks through the day; Ostermann lost an arm, and Yermolov took command.",
+      "notes": [
+        "Built from A Clash of Eagles' Russian list, which covers 1812-15.",
+        "After Nafziger's order of battle for Kulm, from the Austrian war archives' history of the battle and Simon's.",
+        "Nafziger's Dresden return gives the division the Guard Equipage battalion, of about six hundred sailors, as well.",
+        "Guard brigades with no line brigades to allow them, and the Guard making up more than a quarter of the force, show as historical departures.",
+        "Commanders are at Staff Rating 8, the default for historical forces; but 1 of the 2 brigade commanders at 7, as the list rates at most half of them higher."
+      ],
+      "command": [
+        {
+          "unit": "ru-div-cmd",
+          "name": "Maj-Gen Baron Rosen",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ru-guard-infantry-brigade",
+          "name": "Potemkin's Brigade",
+          "commander": {
+            "name": "Maj-Gen Potemkin",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ru-guard-position-arty",
+              "name": "2nd Guard Position Battery"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "Preobrazhensky Guard",
+              "units": [
+                {
+                  "unit": "ru-life-guard-infantry",
+                  "name": "I/Preobrazhensky Guard"
+                },
+                {
+                  "unit": "ru-life-guard-infantry",
+                  "name": "II/Preobrazhensky Guard"
+                },
+                {
+                  "unit": "ru-life-guard-infantry",
+                  "name": "III/Preobrazhensky Guard"
+                }
+              ]
+            },
+            {
+              "name": "Semenovsky Guard",
+              "units": [
+                {
+                  "unit": "ru-life-guard-infantry",
+                  "name": "I/Semenovsky Guard"
+                },
+                {
+                  "unit": "ru-life-guard-infantry",
+                  "name": "II/Semenovsky Guard"
+                },
+                {
+                  "unit": "ru-life-guard-infantry",
+                  "name": "III/Semenovsky Guard"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ru-guard-infantry-brigade",
+          "name": "Krapovitsky's Brigade",
+          "commander": {
+            "name": "Maj-Gen Krapovitsky",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "ru-guard-light-arty",
+              "name": "1st Guard Light Battery"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "Izmailovsky Guard",
+              "units": [
+                {
+                  "unit": "ru-life-guard-infantry",
+                  "name": "I/Izmailovsky Guard"
+                },
+                {
+                  "unit": "ru-life-guard-infantry",
+                  "name": "II/Izmailovsky Guard"
+                },
+                {
+                  "unit": "ru-life-guard-infantry",
+                  "name": "III/Izmailovsky Guard"
+                }
+              ]
+            },
+            {
+              "name": "Guard Jäger",
+              "units": [
+                {
+                  "unit": "ru-life-guard-jager",
+                  "name": "I/Guard Jäger"
+                },
+                {
+                  "unit": "ru-life-guard-jager",
+                  "name": "II/Guard Jäger"
+                },
+                {
+                  "unit": "ru-life-guard-jager",
+                  "name": "III/Guard Jäger"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "name": "1st Guard Horse Battery",
+          "reason": "Horse guns with the division, which the list's Guard infantry brigade can't take."
+        }
+      ]
+    },
+    {
+      "id": "kulm-udom",
+      "nationId": "russia",
+      "name": "Udom's Guard Division",
+      "formation": "2nd Guard Infantry Division, V (Guard) Corps",
+      "side": "Russian",
+      "summary": "The Guard's second division, which came up with the army. On the 30th the allied army coming down from the passes joined in the counter-attack, as Kleist came on the French rear.",
+      "notes": [
+        "Built from A Clash of Eagles' Russian list, which covers 1812-15.",
+        "After Nafziger's order of battle for Kulm, from the Austrian war archives' history of the battle and Simon's.",
+        "The Life Guard and Pavlov Grenadiers, raised to the Guard in 1813, are the list's Life Guard infantry. Nafziger's Kulm return gives the division no battery; the one here is from his Dresden return.",
+        "Guard brigades with no line brigades to allow them, and the Guard making up more than a quarter of the force, show as historical departures.",
+        "Commanders are at Staff Rating 8, the default for historical forces; but 1 of the 2 brigade commanders at 7, as the list rates at most half of them higher."
+      ],
+      "command": [
+        {
+          "unit": "ru-div-cmd",
+          "name": "Maj-Gen Udom",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ru-guard-infantry-brigade",
+          "name": "Kryzhanovsky's Brigade",
+          "commander": {
+            "name": "Maj-Gen Kryzhanovsky",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ru-guard-light-arty",
+              "name": "2nd Guard Light Battery"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "Lithuania Guard",
+              "units": [
+                {
+                  "unit": "ru-life-guard-infantry",
+                  "name": "I/Lithuania Guard"
+                },
+                {
+                  "unit": "ru-life-guard-infantry",
+                  "name": "II/Lithuania Guard"
+                },
+                {
+                  "unit": "ru-life-guard-infantry",
+                  "name": "III/Lithuania Guard"
+                }
+              ]
+            },
+            {
+              "name": "Finland Guard",
+              "units": [
+                {
+                  "unit": "ru-life-guard-infantry",
+                  "name": "I/Finland Guard"
+                },
+                {
+                  "unit": "ru-life-guard-infantry",
+                  "name": "II/Finland Guard"
+                },
+                {
+                  "unit": "ru-life-guard-infantry",
+                  "name": "III/Finland Guard"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ru-guard-infantry-brigade",
+          "name": "Sheltukhin's Brigade",
+          "commander": {
+            "name": "Maj-Gen Sheltukhin II",
+            "variant": "Staff rating 7"
+          },
+          "regiments": [
+            {
+              "name": "Life Guard Grenadiers",
+              "units": [
+                {
+                  "unit": "ru-life-guard-infantry",
+                  "name": "I/Life Guard Grenadiers"
+                },
+                {
+                  "unit": "ru-life-guard-infantry",
+                  "name": "II/Life Guard Grenadiers"
+                }
+              ]
+            },
+            {
+              "name": "Pavlov Grenadiers",
+              "units": [
+                {
+                  "unit": "ru-life-guard-infantry",
+                  "name": "I/Pavlov Grenadiers"
+                },
+                {
+                  "unit": "ru-life-guard-infantry",
+                  "name": "II/Pavlov Grenadiers"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Udom_2_Evstafy_Evstafyevich.jpg/250px-Udom_2_Evstafy_Evstafyevich.jpg",
+        "title": "Yevstafy Udom",
+        "artist": "George Dawe",
+        "page": "https://commons.wikimedia.org/wiki/File:Udom_2_Evstafy_Evstafyevich.jpg",
+        "focus": "50% 18%"
+      }
+    },
+    {
+      "id": "kulm-eugen",
+      "nationId": "russia",
+      "name": "Eugen of Württemberg's Corps",
+      "formation": "II Corps, with Ostermann",
+      "side": "Russian",
+      "summary": "Eugen's corps had faced Vandamme by Pirna since the 26th, and fell back with Ostermann. On the 29th Ostermann's Russians, the Guard among them, held the road to Teplitz before Kulm against Vandamme's attacks through the day; Ostermann lost an arm, and Yermolov took command.",
+      "notes": [
+        "Built from A Clash of Eagles' Russian list, which covers 1812-15.",
+        "After Nafziger's order of battle for Kulm, from the Austrian war archives' history of the battle and Simon's.",
+        "Prince Eugen of Württemberg is one of the list's named commanders. Shakhovskoi's 3rd Division (the first three brigades) and Pyshnitsky's 4th (the last two); Nafziger gives the 4th Jäger to Schelwinsky's brigade, and they're a Jäger brigade here, as the list takes them. His Dresden return gives the 4th Division the 34th Jäger as well.",
+        "Four infantry brigades, where the list allows three, and a Jäger brigade of one regiment, where it wants two, show as historical departures.",
+        "Commanders are at Staff Rating 8, the default for historical forces, except the book's named Major General Eugene von Württemberg, with his own rating; but 3 of the 5 brigade commanders at 7, as the list rates at most half of them higher."
+      ],
+      "command": [
+        {
+          "unit": "ru-cmd-eugene-wurttemberg"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ru-infantry-brigade",
+          "name": "Wolff's Brigade",
+          "commander": {
+            "name": "Col Baron Wolff",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ru-position-arty",
+              "name": "Position Battery #5"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "Murom Infantry",
+              "units": [
+                {
+                  "unit": "ru-inf-combined-grenadier",
+                  "name": "I/Murom Infantry"
+                },
+                {
+                  "unit": "ru-inf-combined-grenadier",
+                  "name": "II/Murom Infantry"
+                }
+              ]
+            },
+            {
+              "name": "Chernigov Infantry",
+              "units": [
+                {
+                  "unit": "ru-inf-combined-grenadier",
+                  "name": "I/Chernigov Infantry"
+                },
+                {
+                  "unit": "ru-inf-combined-grenadier",
+                  "name": "II/Chernigov Infantry"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ru-infantry-brigade",
+          "name": "Schelwinsky's Brigade",
+          "commander": {
+            "name": "Col Schelwinsky",
+            "variant": "Staff rating 8"
+          },
+          "regiments": [
+            {
+              "name": "Reval Infantry",
+              "units": [
+                {
+                  "unit": "ru-inf-combined-grenadier",
+                  "name": "I/Reval Infantry"
+                },
+                {
+                  "unit": "ru-inf-combined-grenadier",
+                  "name": "II/Reval Infantry"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ru-jager-brigade",
+          "name": "4th Jäger",
+          "regiments": [
+            {
+              "name": "4th Jäger",
+              "units": [
+                {
+                  "unit": "ru-jager",
+                  "name": "I/4th Jäger"
+                },
+                {
+                  "unit": "ru-jager",
+                  "name": "II/4th Jäger"
+                }
+              ]
+            }
+          ],
+          "commander": {
+            "variant": "Staff rating 7"
+          }
+        },
+        {
+          "type": "ru-infantry-brigade",
+          "name": "Treffurt's Brigade",
+          "commander": {
+            "name": "Col Treffurt",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "ru-light-arty",
+              "name": "Light Battery #13"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "Tobolsk Infantry",
+              "units": [
+                {
+                  "unit": "ru-inf-combined-grenadier",
+                  "name": "I/Tobolsk Infantry"
+                },
+                {
+                  "unit": "ru-inf-combined-grenadier",
+                  "name": "II/Tobolsk Infantry"
+                }
+              ]
+            },
+            {
+              "name": "Minsk Infantry",
+              "units": [
+                {
+                  "unit": "ru-inf-combined-grenadier",
+                  "name": "Minsk Infantry"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ru-infantry-brigade",
+          "name": "Mononov's Brigade",
+          "commander": {
+            "name": "Col Mononov",
+            "variant": "Staff rating 7"
+          },
+          "regiments": [
+            {
+              "name": "Volhynia Infantry",
+              "units": [
+                {
+                  "unit": "ru-inf-combined-grenadier",
+                  "name": "I/Volhynia Infantry"
+                },
+                {
+                  "unit": "ru-inf-combined-grenadier",
+                  "name": "II/Volhynia Infantry"
+                }
+              ]
+            },
+            {
+              "name": "Kremenchug Infantry",
+              "units": [
+                {
+                  "unit": "ru-inf-combined-grenadier",
+                  "name": "I/Kremenchug Infantry"
+                },
+                {
+                  "unit": "ru-inf-combined-grenadier",
+                  "name": "II/Kremenchug Infantry"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Eugen_von_W%C3%BCrttemberg_%281788%E2%80%931857%29_by_Louis_de_Saint-Aubin_-_Hermitage.jpg/250px-Eugen_von_W%C3%BCrttemberg_%281788%E2%80%931857%29_by_Louis_de_Saint-Aubin_-_Hermitage.jpg",
+        "title": "Duke Eugen of Württemberg",
+        "artist": "Louis de Saint-Aubin",
+        "page": "https://commons.wikimedia.org/wiki/File:Eugen_von_W%C3%BCrttemberg_%281788%E2%80%931857%29_by_Louis_de_Saint-Aubin_-_Hermitage.jpg",
+        "focus": "50% 20%"
+      }
+    },
+    {
+      "id": "kulm-helfreich",
+      "nationId": "russia",
+      "name": "Helfreich's Division",
+      "formation": "14th Division, I Corps, with Ostermann",
+      "side": "Russian",
+      "summary": "Gorchakov's other division, which had been with Eugen at Pirna. On the 29th Ostermann's Russians, the Guard among them, held the road to Teplitz before Kulm against Vandamme's attacks through the day; Ostermann lost an arm, and Yermolov took command.",
+      "notes": [
+        "Built from A Clash of Eagles' Russian list, which covers 1812-15.",
+        "After Nafziger's order of battle for Kulm, from the Austrian war archives' history of the battle and Simon's.",
+        "Grand Duchess Catherine's Battalion, raised from the militia, is attached to the Estonia regiment as the list's Volunteer Jäger. Nafziger's Dresden return names the brigade's commander, Lyalin.",
+        "Its half battery, with five battalions where the list wants six for a light battery, shows as a historical departure.",
+        "Commanders are at Staff Rating 8, the default for historical forces; but the brigade commander at 7, as the list rates at most half of them higher."
+      ],
+      "command": [
+        {
+          "unit": "ru-div-cmd",
+          "name": "Maj-Gen Helfreich",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ru-infantry-brigade",
+          "name": "Lyalin's Brigade",
+          "commander": {
+            "name": "Maj-Gen Lyalin",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "ru-light-arty-half",
+              "name": "½ Light Battery #6"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "Tenginsk Infantry",
+              "units": [
+                {
+                  "unit": "ru-inf-combined-grenadier",
+                  "name": "I/Tenginsk Infantry"
+                },
+                {
+                  "unit": "ru-inf-combined-grenadier",
+                  "name": "II/Tenginsk Infantry"
+                }
+              ]
+            },
+            {
+              "name": "Estonia Infantry with Grand Duchess Catherine's Battalion",
+              "units": [
+                {
+                  "unit": "ru-inf-combined-grenadier",
+                  "name": "I/Estonia Infantry"
+                },
+                {
+                  "unit": "ru-inf-combined-grenadier",
+                  "name": "II/Estonia Infantry"
+                },
+                {
+                  "unit": "ru-volunteer-jager",
+                  "name": "Grand Duchess Catherine's Battalion"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Gelfrejh_Bogdan_Borisovich.jpg/250px-Gelfrejh_Bogdan_Borisovich.jpg",
+        "title": "Bogdan von Helfreich",
+        "artist": "George Dawe",
+        "page": "https://commons.wikimedia.org/wiki/File:Gelfrejh_Bogdan_Borisovich.jpg",
+        "focus": "50% 18%"
+      }
+    },
+    {
+      "id": "kulm-chevich",
+      "nationId": "russia",
+      "name": "Chevich's Guard Light Cavalry",
+      "formation": "Guard Light Cavalry Division",
+      "side": "Russian",
+      "summary": "The Guard's hussars, dragoons and uhlans. On the 29th Ostermann's Russians, the Guard among them, held the road to Teplitz before Kulm against Vandamme's attacks through the day; Ostermann lost an arm, and Yermolov took command.",
+      "notes": [
+        "Built from A Clash of Eagles' Russian list, which covers 1812-15.",
+        "After Nafziger's order of battle for Kulm, from the Austrian war archives' history of the battle and Simon's.",
+        "Nafziger gives the division's regiments without brigades.",
+        "Guard light brigades with no line brigades to allow them, and the Guard making up more than a quarter of the force, show as historical departures.",
+        "Commanders are at Staff Rating 8, the default for historical forces; but 1 of the 2 brigade commanders at 7, as the list rates at most half of them higher."
+      ],
+      "command": [
+        {
+          "unit": "ru-div-cmd",
+          "name": "Gen-Lt Chevich",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ru-guard-light-cavalry-brigade",
+          "name": "Chevich's Hussars and Dragoons",
+          "units": [
+            {
+              "unit": "ru-lg-hussar",
+              "name": "Guard Hussars (6 squadrons)"
+            },
+            {
+              "unit": "ru-lg-dragoon",
+              "name": "Guard Dragoons (6 squadrons)"
+            }
+          ],
+          "commander": {
+            "variant": "Staff rating 8"
+          }
+        },
+        {
+          "type": "ru-guard-light-cavalry-brigade",
+          "name": "Guard Uhlans",
+          "units": [
+            {
+              "unit": "ru-life-guard-uhlan",
+              "name": "Guard Uhlans (6 squadrons)"
+            }
+          ],
+          "commander": {
+            "variant": "Staff rating 7"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kulm-knorring",
+      "nationId": "russia",
+      "name": "Knorring's Cavalry",
+      "formation": "Cavalry Division, with Ostermann",
+      "side": "Russian",
+      "summary": "Ostermann's cavalry, of the Empress's Cuirassiers, uhlans, hussars and Cossacks. On the 29th Ostermann's Russians, the Guard among them, held the road to Teplitz before Kulm against Vandamme's attacks through the day; Ostermann lost an arm, and Yermolov took command.",
+      "notes": [
+        "Built from A Clash of Eagles' Russian list, which covers 1812-15.",
+        "After Nafziger's order of battle for Kulm, from the Austrian war archives' history of the battle and Simon's.",
+        "Nafziger gives the division's regiments without brigades. The Empress's Cuirassiers, raised to the Guard in 1813, are the list's Life Guard Cuirassiers. His Dresden return gives Ostermann a cavalry brigade under Prince Leopold of Saxe-Coburg, of the Empress's Cuirassiers, Guard and Tatar Uhlans and Olviopol Hussars.",
+        "Two light brigades and a Guard heavy brigade with no infantry to allow them, and the Guard cuirassiers making up more than a quarter of the force, show as historical departures.",
+        "Commanders are at Staff Rating 8, the default for historical forces; but 2 of the 3 brigade commanders at 7, as the list rates at most half of them higher."
+      ],
+      "command": [
+        {
+          "unit": "ru-div-cmd",
+          "name": "Maj-Gen Knorring",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ru-guard-heavy-cavalry-brigade",
+          "name": "Empress's Cuirassiers",
+          "units": [
+            {
+              "unit": "ru-life-guard-cuirassier",
+              "name": "Empress's Cuirassiers (4 squadrons)"
+            }
+          ],
+          "commander": {
+            "variant": "Staff rating 8"
+          }
+        },
+        {
+          "type": "ru-light-cavalry-brigade",
+          "name": "Uhlans and Hussars",
+          "units": [
+            {
+              "unit": "ru-uhlan",
+              "name": "Tatar Uhlans (6 squadrons)"
+            },
+            {
+              "unit": "ru-hussar",
+              "name": "Lubny Hussars (2 squadrons)"
+            }
+          ],
+          "commander": {
+            "variant": "Staff rating 7"
+          }
+        },
+        {
+          "type": "ru-light-cavalry-brigade",
+          "name": "Serpukhov Uhlans and Cossacks",
+          "units": [
+            {
+              "unit": "ru-uhlan",
+              "name": "Serpukhov Uhlans (3 squadrons)"
+            },
+            {
+              "unit": "ru-mounted-cossack",
+              "name": "Ilovaisky #12 Cossacks"
+            }
+          ],
+          "commander": {
+            "variant": "Staff rating 7"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kulm-raevsky",
+      "nationId": "russia",
+      "name": "Raevsky's Grenadiers",
+      "formation": "1st Grenadier Division, III (Grenadier) Corps (Raevsky)",
+      "side": "Russian",
+      "summary": "The grenadiers, who came up with Barclay's army. On the 30th the allied army coming down from the passes joined in the counter-attack, as Kleist came on the French rear.",
+      "notes": [
+        "Built from A Clash of Eagles' Russian list, which covers 1812-15.",
+        "After Nafziger's order of battle for Kulm, from the Austrian war archives' history of the battle and Simon's.",
+        "Raevsky, the corps commander, is one of the book's named commanders; Pisarev commanded the division.",
+        "Nafziger's Kulm return gives the division no batteries; its two are from his Dresden return.",
+        "Three grenadier brigades, where the list allows one, and grenadiers with no infantry brigade to allow them, show as historical departures.",
+        "Commanders are at Staff Rating 8, the default for historical forces, except the book's named Lieutenant-General Raevsky, with his own rating; but 2 of the 3 brigade commanders at 7, as the list rates at most half of them higher."
+      ],
+      "command": [
+        {
+          "unit": "ru-cmd-raevsky"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ru-grenadier-brigade",
+          "name": "Kniazhnin's Brigade",
+          "commander": {
+            "name": "Maj-Gen Kniazhnin",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ru-position-arty",
+              "name": "Position Battery #33"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "Count Arakcheyev Grenadiers",
+              "units": [
+                {
+                  "unit": "ru-grenadier",
+                  "name": "I/Count Arakcheyev Grenadiers"
+                },
+                {
+                  "unit": "ru-grenadier",
+                  "name": "II/Count Arakcheyev Grenadiers"
+                }
+              ]
+            },
+            {
+              "name": "Ekaterinoslav Grenadiers",
+              "units": [
+                {
+                  "unit": "ru-grenadier",
+                  "name": "I/Ekaterinoslav Grenadiers"
+                },
+                {
+                  "unit": "ru-grenadier",
+                  "name": "II/Ekaterinoslav Grenadiers"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ru-grenadier-brigade",
+          "name": "Acht's Brigade",
+          "commander": {
+            "name": "Col Acht",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "ru-light-arty",
+              "name": "Light Battery #14"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "Tauride Grenadiers",
+              "units": [
+                {
+                  "unit": "ru-grenadier",
+                  "name": "I/Tauride Grenadiers"
+                },
+                {
+                  "unit": "ru-grenadier",
+                  "name": "II/Tauride Grenadiers"
+                }
+              ]
+            },
+            {
+              "name": "St Petersburg Grenadiers",
+              "units": [
+                {
+                  "unit": "ru-grenadier",
+                  "name": "I/St Petersburg Grenadiers"
+                },
+                {
+                  "unit": "ru-grenadier",
+                  "name": "II/St Petersburg Grenadiers"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ru-grenadier-brigade",
+          "name": "Yemelianov's Brigade",
+          "commander": {
+            "name": "Col Yemelianov",
+            "variant": "Staff rating 7"
+          },
+          "regiments": [
+            {
+              "name": "Kexholm Grenadiers",
+              "units": [
+                {
+                  "unit": "ru-grenadier",
+                  "name": "I/Kexholm Grenadiers"
+                },
+                {
+                  "unit": "ru-grenadier",
+                  "name": "II/Kexholm Grenadiers"
+                }
+              ]
+            },
+            {
+              "name": "Pernau Grenadiers",
+              "units": [
+                {
+                  "unit": "ru-grenadier",
+                  "name": "I/Pernau Grenadiers"
+                },
+                {
+                  "unit": "ru-grenadier",
+                  "name": "II/Pernau Grenadiers"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Rajevskij_N_N.jpg/250px-Rajevskij_N_N.jpg",
+        "title": "Nikolay Raevsky",
+        "artist": "George Dawe",
+        "page": "https://commons.wikimedia.org/wiki/File:Rajevskij_N_N.jpg",
+        "focus": "50% 18%"
+      }
+    },
+    {
+      "id": "kulm-depreradovich",
+      "nationId": "russia",
+      "name": "Depreradovich's Guard Cuirassiers",
+      "formation": "1st Cuirassier Division, Reserve Cavalry (Golitsyn)",
+      "side": "Russian",
+      "summary": "The Guard's heavy horse. On the 30th the allied army coming down from the passes joined in the counter-attack, as Kleist came on the French rear.",
+      "notes": [
+        "Built from A Clash of Eagles' Russian list, which covers 1812-15.",
+        "After Nafziger's order of battle for Kulm, from the Austrian war archives' history of the battle and Simon's.",
+        "The Leib Cuirassiers, the Emperor's, raised to the Guard in 1813, are the list's Life Guard Cuirassiers. Nafziger's Kulm return gives the division no horse artillery; its batteries are from his Dresden return.",
+        "Guard heavy brigades with no line brigades to allow them, the Guard making up more than a quarter of the force, and two horse batteries in a brigade, show as historical departures.",
+        "Commanders are at Staff Rating 8, the default for historical forces; but 1 of the 2 brigade commanders at 7, as the list rates at most half of them higher."
+      ],
+      "command": [
+        {
+          "unit": "ru-div-cmd",
+          "name": "Gen-Lt Depreradovich",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ru-guard-heavy-cavalry-brigade",
+          "name": "Arsenyev's Brigade",
+          "commander": {
+            "name": "Maj-Gen Arsenyev",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ru-chevalier-guard",
+              "name": "Chevalier Guard (6 squadrons)"
+            },
+            {
+              "unit": "ru-life-guard-horse",
+              "name": "Horse Guard (6 squadrons)"
+            }
+          ]
+        },
+        {
+          "type": "ru-guard-heavy-cavalry-brigade",
+          "name": "Rosen's Brigade",
+          "commander": {
+            "name": "Maj-Gen Rosen",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "ru-life-guard-cuirassier",
+              "name": "Leib Cuirassiers (3 squadrons)"
+            },
+            {
+              "unit": "ru-guard-horse-arty",
+              "name": "1st Guard Horse Battery"
+            },
+            {
+              "unit": "ru-guard-horse-arty",
+              "name": "2nd Guard Horse Battery"
+            }
+          ]
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Depreradovich_Nikolay_Ivanovich.jpg/250px-Depreradovich_Nikolay_Ivanovich.jpg",
+        "title": "Nikolay Depreradovich",
+        "artist": "George Dawe",
+        "page": "https://commons.wikimedia.org/wiki/File:Depreradovich_Nikolay_Ivanovich.jpg",
+        "focus": "50% 18%"
+      }
+    },
+    {
+      "id": "kulm-kretov",
+      "nationId": "russia",
+      "name": "Kretov's Cuirassiers",
+      "formation": "2nd Cuirassier Division, Reserve Cavalry (Golitsyn)",
+      "side": "Russian",
+      "summary": "Line cuirassiers of Golitsyn's reserve. On the 30th the allied army coming down from the passes joined in the counter-attack, as Kleist came on the French rear.",
+      "notes": [
+        "Built from A Clash of Eagles' Russian list, which covers 1812-15.",
+        "After Nafziger's order of battle for Kulm, from the Austrian war archives' history of the battle and Simon's.",
+        "Heavy cavalry with no infantry brigade to allow it shows as a historical departure.",
+        "Commanders are at Staff Rating 8, the default for historical forces; but 1 of the 2 brigade commanders at 7, as the list rates at most half of them higher."
+      ],
+      "command": [
+        {
+          "unit": "ru-div-cmd",
+          "name": "Maj-Gen Kretov",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ru-heavy-cavalry-brigade",
+          "name": "Leontiev's Brigade",
+          "commander": {
+            "name": "Maj-Gen Leontiev",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ru-cuirassier",
+              "name": "Glukhov Cuirassiers (5 squadrons)"
+            },
+            {
+              "unit": "ru-cuirassier",
+              "name": "Pskov Cuirassiers (3 squadrons)"
+            }
+          ]
+        },
+        {
+          "type": "ru-heavy-cavalry-brigade",
+          "name": "Karatiev's Brigade",
+          "commander": {
+            "name": "Maj-Gen Karatiev",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "ru-cuirassier",
+              "name": "Astrakhan Cuirassiers (3 squadrons)"
+            },
+            {
+              "unit": "ru-cuirassier",
+              "name": "Ekaterinoslav Cuirassiers (3 squadrons)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kulm-duka",
+      "nationId": "russia",
+      "name": "Duka's Cuirassiers",
+      "formation": "3rd Cuirassier Division, Reserve Cavalry (Golitsyn)",
+      "side": "Russian",
+      "summary": "Line cuirassiers of Golitsyn's reserve. On the 30th the allied army coming down from the passes joined in the counter-attack, as Kleist came on the French rear.",
+      "notes": [
+        "Built from A Clash of Eagles' Russian list, which covers 1812-15.",
+        "After Nafziger's order of battle for Kulm, from the Austrian war archives' history of the battle and Simon's.",
+        "Nafziger's Kulm return gives the division Horse Battery #3 as well.",
+        "Heavy cavalry with no infantry brigade to allow it shows as a historical departure.",
+        "Commanders are at Staff Rating 8, the default for historical forces; but 1 of the 2 brigade commanders at 7, as the list rates at most half of them higher."
+      ],
+      "command": [
+        {
+          "unit": "ru-div-cmd",
+          "name": "Maj-Gen Duka",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ru-heavy-cavalry-brigade",
+          "name": "Gudovich's Brigade",
+          "commander": {
+            "name": "Maj-Gen Gudovich",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ru-cuirassier",
+              "name": "Military Order Cuirassiers (4 squadrons)"
+            },
+            {
+              "unit": "ru-cuirassier",
+              "name": "Little Russia Cuirassiers (4 squadrons)"
+            }
+          ]
+        },
+        {
+          "type": "ru-heavy-cavalry-brigade",
+          "name": "Levashov's Brigade",
+          "commander": {
+            "name": "Maj-Gen Levashov",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "ru-cuirassier",
+              "name": "Novgorod Cuirassiers (4 squadrons)"
+            },
+            {
+              "unit": "ru-cuirassier",
+              "name": "Starodub Cuirassiers (4 squadrons)"
+            }
+          ]
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Duka_Ilya_Michailovich.jpg/250px-Duka_Ilya_Michailovich.jpg",
+        "title": "Ilya Duka",
+        "artist": "George Dawe",
+        "page": "https://commons.wikimedia.org/wiki/File:Duka_Ilya_Michailovich.jpg",
+        "focus": "50% 18%"
+      }
+    },
+    {
+      "id": "kulm-colloredo",
+      "nationId": "austria",
+      "name": "Colloredo's Division",
+      "formation": "1st Line Division, Army of Bohemia",
+      "side": "Austrian",
+      "summary": "Colloredo's Austrians, who attacked on the allied left on the 30th. On the 30th the allied army coming down from the passes joined in the counter-attack, as Kleist came on the French rear.",
+      "notes": [
+        "Built from A Clash of Eagles' Austrian 1812 list, the nearest to 1813.",
+        "After Nafziger's order of battle for Kulm, from the Austrian war archives' history of the battle and Simon's.",
+        "Its brigade batteries are one with each brigade.",
+        "Sorbenberg's cavalry brigade, Nafziger's last Austrian unit, is with this division here.",
+        "The de Ligne regiment's three battalions, where the list takes two, three brigade batteries, where it allows one for each six line battalions, and cuirassiers with dragoons in Sorbenberg's brigade, where it takes one or the other, show as historical departures.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "at-inf-div-cmd",
+          "name": "FML Count Colloredo-Mansfeld",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "at-line-infantry-brigade",
+          "name": "Abele's Brigade",
+          "commander": {
+            "name": "Col Abele",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "at-6pdr-brigade-battery",
+              "name": "6-pdr Brigade Battery"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "Erbach Infantry (IR 42)",
+              "units": [
+                {
+                  "unit": "at-infantry-german",
+                  "name": "I/Erbach"
+                },
+                {
+                  "unit": "at-infantry-german",
+                  "name": "II/Erbach"
+                }
+              ]
+            },
+            {
+              "name": "Argenteau Infantry (IR 35)",
+              "units": [
+                {
+                  "unit": "at-infantry-german",
+                  "name": "I/Argenteau"
+                },
+                {
+                  "unit": "at-infantry-german",
+                  "name": "II/Argenteau"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "at-line-infantry-brigade",
+          "name": "Chiesa's Brigade",
+          "commander": {
+            "name": "Gen-Maj Chiesa",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "at-6pdr-brigade-battery",
+              "name": "6-pdr Brigade Battery"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "Devaux Infantry (IR 25)",
+              "units": [
+                {
+                  "unit": "at-infantry-german",
+                  "name": "I/Devaux"
+                },
+                {
+                  "unit": "at-infantry-german",
+                  "name": "II/Devaux"
+                }
+              ]
+            },
+            {
+              "name": "Froon Infantry (IR 54)",
+              "units": [
+                {
+                  "unit": "at-infantry-german",
+                  "name": "I/Froon"
+                },
+                {
+                  "unit": "at-infantry-german",
+                  "name": "II/Froon"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "at-line-infantry-brigade",
+          "name": "Kolb's Brigade",
+          "commander": {
+            "name": "Col Kolb",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "at-6pdr-brigade-battery",
+              "name": "6-pdr Brigade Battery"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "de Ligne Infantry (IR 30)",
+              "units": [
+                {
+                  "unit": "at-infantry-german",
+                  "name": "I/de Ligne"
+                },
+                {
+                  "unit": "at-infantry-german",
+                  "name": "II/de Ligne"
+                },
+                {
+                  "unit": "at-infantry-german",
+                  "name": "III/de Ligne"
+                }
+              ]
+            },
+            {
+              "name": "Czartoryski Infantry (IR 9)",
+              "units": [
+                {
+                  "unit": "at-infantry-german",
+                  "name": "I/Czartoryski"
+                },
+                {
+                  "unit": "at-infantry-german",
+                  "name": "II/Czartoryski"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "at-heavy-cavalry-brigade",
+          "name": "Sorbenberg's Brigade",
+          "commander": {
+            "name": "Gen-Maj Sorbenberg",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "at-cuirassier",
+              "name": "Kaiser Cuirassiers (CR 1, 2 squadrons)"
+            },
+            {
+              "unit": "at-dragoon",
+              "name": "Archduke Johann Dragoons (DR 1)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kulm-bianchi",
+      "nationId": "austria",
+      "name": "Bianchi's Division",
+      "formation": "1st Reserve Division, Army of Bohemia",
+      "side": "Austrian",
+      "summary": "Bianchi's Hungarians, who came up behind Colloredo's division. On the 30th the allied army coming down from the passes joined in the counter-attack, as Kleist came on the French rear.",
+      "notes": [
+        "Built from A Clash of Eagles' Austrian 1812 list, the nearest to 1813.",
+        "After Nafziger's order of battle for Kulm, from the Austrian war archives' history of the battle and Simon's.",
+        "Bianchi is the book's named commander.",
+        "Its brigade batteries are one with each brigade.",
+        "All six regiments were recruited in Hungary, and are the list's Hungarian infantry.",
+        "Hungarian regiments only, where the list wants as many German, and three brigade batteries, where it allows one for each six line battalions, show as historical departures.",
+        "Commanders are at Staff Rating 8, the default for historical forces, except the book's named Feldmarschall-Leutnant Bianchi, with his own rating."
+      ],
+      "command": [
+        {
+          "unit": "at-cmd-bianchi"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "at-line-infantry-brigade",
+          "name": "Quallenberg's Brigade",
+          "commander": {
+            "name": "Gen-Maj Quallenberg",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "at-6pdr-brigade-battery",
+              "name": "6-pdr Brigade Battery"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "Davidovich Infantry (IR 34)",
+              "units": [
+                {
+                  "unit": "at-infantry-hungarian",
+                  "name": "I/Davidovich"
+                },
+                {
+                  "unit": "at-infantry-hungarian",
+                  "name": "II/Davidovich"
+                }
+              ]
+            },
+            {
+              "name": "Esterházy Infantry (IR 32)",
+              "units": [
+                {
+                  "unit": "at-infantry-hungarian",
+                  "name": "I/Esterházy"
+                },
+                {
+                  "unit": "at-infantry-hungarian",
+                  "name": "II/Esterházy"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "at-line-infantry-brigade",
+          "name": "Mariassy's Brigade",
+          "commander": {
+            "name": "Gen-Maj Mariassy",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "at-6pdr-brigade-battery",
+              "name": "6-pdr Brigade Battery"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "Hessen-Homburg Infantry (IR 19)",
+              "units": [
+                {
+                  "unit": "at-infantry-hungarian",
+                  "name": "I/Hessen-Homburg"
+                },
+                {
+                  "unit": "at-infantry-hungarian",
+                  "name": "II/Hessen-Homburg"
+                }
+              ]
+            },
+            {
+              "name": "Simbschen Infantry (IR 48)",
+              "units": [
+                {
+                  "unit": "at-infantry-hungarian",
+                  "name": "I/Simbschen"
+                },
+                {
+                  "unit": "at-infantry-hungarian",
+                  "name": "II/Simbschen"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "at-line-infantry-brigade",
+          "name": "Philipp of Hessen-Homburg's Brigade",
+          "commander": {
+            "name": "Gen-Maj Prince Philipp of Hessen-Homburg",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "at-6pdr-brigade-battery",
+              "name": "6-pdr Brigade Battery"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "Hiller Infantry (IR 2)",
+              "units": [
+                {
+                  "unit": "at-infantry-hungarian",
+                  "name": "I/Hiller"
+                },
+                {
+                  "unit": "at-infantry-hungarian",
+                  "name": "II/Hiller"
+                }
+              ]
+            },
+            {
+              "name": "Hieronymus Colloredo Infantry (IR 33)",
+              "units": [
+                {
+                  "unit": "at-infantry-hungarian",
+                  "name": "I/Hieronymus Colloredo"
+                },
+                {
+                  "unit": "at-infantry-hungarian",
+                  "name": "II/Hieronymus Colloredo"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Vinzenz_Ferrerius_von_Bianchi.jpg",
+        "title": "Friedrich von Bianchi",
+        "artist": "unknown artist",
+        "page": "https://commons.wikimedia.org/wiki/File:Vinzenz_Ferrerius_von_Bianchi.jpg",
+        "focus": "50% 20%"
+      }
+    },
+    {
+      "id": "kulm-kleist",
+      "nationId": "prussians-1815",
+      "name": "Kleist's Corps",
+      "formation": "II Corps, Army of Bohemia",
+      "side": "Prussian",
+      "summary": "Kleist's corps, retreating from Dresden by the mountain roads, found its way south blocked and came down from the Nollendorf heights on the 30th straight into Vandamme's rear. Corbineau's horsemen cut their way out through it, but the French infantry, attacked from both sides, broke; Kleist took the title of Nollendorf from the day.",
+      "notes": [
+        "Built from Albion Triumphant's Prussian 1815 list, the nearest to 1813: its Prussian Infantry Brigade is the 1813 brigade, the size of another army's division, with line, reserve and Landwehr battalions.",
+        "After Nafziger's order of battle for Kulm, from the Austrian war archives' history of the battle and Simon's.",
+        "A Prussian brigade was the size of another army's division, so the whole corps is here. Take the brigades you want; each is a force in itself.",
+        "Brigades of three regiments or more have a Subordinate Commander, named where the order of battle names the brigade's infantry commander.",
+        "Each brigade was a regiment of line infantry, one of reserve and one of Silesian Landwehr, with its own cavalry and battery: the list's brigade, with Landwehr of four battalions where it takes three.",
+        "The list has no cuirassiers: Wrangel's three cuirassier regiments are its Dragoons, its only heavy cavalry. The Neumark Dragoons, two squadrons with each of two brigades, are its attached Hussars, the only line cavalry it lets a brigade take.",
+        "Röder commanded the reserve cavalry, of three brigades; Nafziger doesn't give which horse battery was with which.",
+        "Only a detachment of Klüx's 9th Brigade was with the corps: the Schützen, the Fusilier battalion of the 1st West Prussian, the 6th Reserve Infantry and two squadrons of the Neumark Dragoons. Nafziger gives the corps' reserve artillery as at Dresden.",
+        "Reserve regiments of three battalions and Landwehr of four, where the list takes two and three, Schützen with two brigades, where it allows them with one, the Neumark Dragoons and Silesian Hussars attached to three brigades, where it allows one, three cuirassier regiments in Wrangel's brigade, where it takes two, a Landwehr and a line cavalry brigade together, more reserve batteries than it takes, and Klüx's detachment with a Fusilier battalion and no Musketeers or Landwehr, show as historical departures.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "pr15-corps-cmd",
+          "name": "Gen-Lt von Kleist",
+          "variant": "Staff rating 8 (4 re-rolls)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "pr15-infantry-brigade",
+          "name": "9th Brigade (Klüx, detachment)",
+          "commander": {
+            "name": "Gen-Maj von Klüx",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "pr15-schutzen",
+              "name": "Silesian Schützen (1st and 2nd companies)"
+            },
+            {
+              "unit": "pr15-hussar-attached",
+              "name": "Neumark Dragoons (1st and 3rd squadrons)"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "1st West Prussian Infantry",
+              "units": [
+                {
+                  "unit": "pr15-fusilier",
+                  "name": "F/1st West Prussian Infantry"
+                }
+              ]
+            },
+            {
+              "name": "6th Reserve Infantry",
+              "units": [
+                {
+                  "unit": "pr15-musketeer",
+                  "name": "I/6th Reserve Infantry"
+                },
+                {
+                  "unit": "pr15-musketeer",
+                  "name": "II/6th Reserve Infantry"
+                },
+                {
+                  "unit": "pr15-musketeer",
+                  "name": "III/6th Reserve Infantry"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "pr15-infantry-brigade",
+          "name": "10th Brigade (Pirch)",
+          "commander": {
+            "name": "Gen-Maj von Pirch I",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "pr15-sub-cmd",
+              "name": "Lt-Col von Jagow"
+            },
+            {
+              "unit": "pr15-hussar-attached",
+              "name": "Neumark Dragoons (2nd and 4th squadrons)"
+            },
+            {
+              "unit": "pr15-mounted-landwehr-attached",
+              "name": "1st Silesian Landwehr Cavalry (3rd and 4th squadrons)"
+            },
+            {
+              "unit": "pr15-foot-arty",
+              "name": "6-pdr Foot Battery #8"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "2nd West Prussian Infantry",
+              "units": [
+                {
+                  "unit": "pr15-musketeer",
+                  "name": "I/2nd West Prussian Infantry"
+                },
+                {
+                  "unit": "pr15-musketeer",
+                  "name": "II/2nd West Prussian Infantry"
+                },
+                {
+                  "unit": "pr15-fusilier",
+                  "name": "F/2nd West Prussian Infantry"
+                }
+              ]
+            },
+            {
+              "name": "7th Reserve Infantry",
+              "units": [
+                {
+                  "unit": "pr15-musketeer",
+                  "name": "I/7th Reserve Infantry"
+                },
+                {
+                  "unit": "pr15-musketeer",
+                  "name": "II/7th Reserve Infantry"
+                },
+                {
+                  "unit": "pr15-musketeer",
+                  "name": "III/7th Reserve Infantry"
+                }
+              ]
+            },
+            {
+              "name": "9th Silesian Landwehr",
+              "units": [
+                {
+                  "unit": "pr15-landwehr",
+                  "name": "I/9th Silesian Landwehr"
+                },
+                {
+                  "unit": "pr15-landwehr",
+                  "name": "II/9th Silesian Landwehr"
+                },
+                {
+                  "unit": "pr15-landwehr",
+                  "name": "III/9th Silesian Landwehr"
+                },
+                {
+                  "unit": "pr15-landwehr",
+                  "name": "IV/9th Silesian Landwehr"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "pr15-infantry-brigade",
+          "name": "11th Brigade (Zieten)",
+          "commander": {
+            "name": "Gen-Maj von Zieten",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "pr15-sub-cmd",
+              "name": "Lt-Col von Carnall"
+            },
+            {
+              "unit": "pr15-schutzen",
+              "name": "Silesian Schützen (3rd and 4th companies)"
+            },
+            {
+              "unit": "pr15-hussar-attached",
+              "name": "1st Silesian Hussars"
+            },
+            {
+              "unit": "pr15-mounted-landwehr-attached",
+              "name": "2nd Silesian Landwehr Cavalry (1st and 2nd squadrons)"
+            },
+            {
+              "unit": "pr15-foot-arty",
+              "name": "6-pdr Foot Battery #9"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "1st Silesian Infantry",
+              "units": [
+                {
+                  "unit": "pr15-musketeer",
+                  "name": "I/1st Silesian Infantry"
+                },
+                {
+                  "unit": "pr15-musketeer",
+                  "name": "II/1st Silesian Infantry"
+                },
+                {
+                  "unit": "pr15-fusilier",
+                  "name": "F/1st Silesian Infantry"
+                }
+              ]
+            },
+            {
+              "name": "10th Reserve Infantry",
+              "units": [
+                {
+                  "unit": "pr15-musketeer",
+                  "name": "I/10th Reserve Infantry"
+                },
+                {
+                  "unit": "pr15-musketeer",
+                  "name": "II/10th Reserve Infantry"
+                },
+                {
+                  "unit": "pr15-musketeer",
+                  "name": "III/10th Reserve Infantry"
+                }
+              ]
+            },
+            {
+              "name": "8th Silesian Landwehr",
+              "units": [
+                {
+                  "unit": "pr15-landwehr",
+                  "name": "I/8th Silesian Landwehr"
+                },
+                {
+                  "unit": "pr15-landwehr",
+                  "name": "II/8th Silesian Landwehr"
+                },
+                {
+                  "unit": "pr15-landwehr",
+                  "name": "III/8th Silesian Landwehr"
+                },
+                {
+                  "unit": "pr15-landwehr",
+                  "name": "IV/8th Silesian Landwehr"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "pr15-infantry-brigade",
+          "name": "12th Brigade (Prince August)",
+          "commander": {
+            "name": "Gen-Lt Prince August of Prussia",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "pr15-sub-cmd",
+              "name": "Lt-Col von Funck"
+            },
+            {
+              "unit": "pr15-mounted-landwehr-attached",
+              "name": "2nd Silesian Landwehr Cavalry (3rd and 4th squadrons)"
+            },
+            {
+              "unit": "pr15-foot-arty",
+              "name": "6-pdr Foot Battery #13"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "2nd Silesian Infantry",
+              "units": [
+                {
+                  "unit": "pr15-musketeer",
+                  "name": "I/2nd Silesian Infantry"
+                },
+                {
+                  "unit": "pr15-musketeer",
+                  "name": "II/2nd Silesian Infantry"
+                },
+                {
+                  "unit": "pr15-fusilier",
+                  "name": "F/2nd Silesian Infantry"
+                }
+              ]
+            },
+            {
+              "name": "11th Reserve Infantry",
+              "units": [
+                {
+                  "unit": "pr15-musketeer",
+                  "name": "I/11th Reserve Infantry"
+                },
+                {
+                  "unit": "pr15-musketeer",
+                  "name": "II/11th Reserve Infantry"
+                },
+                {
+                  "unit": "pr15-musketeer",
+                  "name": "III/11th Reserve Infantry"
+                }
+              ]
+            },
+            {
+              "name": "10th Silesian Landwehr",
+              "units": [
+                {
+                  "unit": "pr15-landwehr",
+                  "name": "I/10th Silesian Landwehr"
+                },
+                {
+                  "unit": "pr15-landwehr",
+                  "name": "II/10th Silesian Landwehr"
+                },
+                {
+                  "unit": "pr15-landwehr",
+                  "name": "III/10th Silesian Landwehr"
+                },
+                {
+                  "unit": "pr15-landwehr",
+                  "name": "IV/10th Silesian Landwehr"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "pr15-cavalry-brigade",
+          "name": "Reserve Cavalry (Wrangel)",
+          "commander": {
+            "name": "Col von Wrangel",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "pr15-dragoon",
+              "name": "East Prussian Cuirassiers"
+            },
+            {
+              "unit": "pr15-dragoon",
+              "name": "Silesian Cuirassiers"
+            },
+            {
+              "unit": "pr15-dragoon",
+              "name": "Brandenburg Cuirassiers"
+            },
+            {
+              "unit": "pr15-horse-arty",
+              "name": "Horse Battery #7"
+            }
+          ]
+        },
+        {
+          "type": "pr15-cavalry-brigade",
+          "name": "Reserve Cavalry (Laroche)",
+          "commander": {
+            "name": "Col Laroche von Starkenfels",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "pr15-uhlan",
+              "name": "Silesian Uhlans"
+            },
+            {
+              "unit": "pr15-hussar",
+              "name": "Silesian National Cavalry"
+            },
+            {
+              "unit": "pr15-hussar",
+              "name": "2nd Silesian Hussars"
+            },
+            {
+              "unit": "pr15-horse-arty",
+              "name": "Horse Battery #8"
+            }
+          ]
+        },
+        {
+          "type": "pr15-landwehr-cavalry-brigade",
+          "name": "Reserve Cavalry (Mutius)",
+          "commander": {
+            "name": "Col von Mutius",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "pr15-mounted-landwehr",
+              "name": "7th Silesian Landwehr Cavalry"
+            },
+            {
+              "unit": "pr15-mounted-landwehr",
+              "name": "8th Silesian Landwehr Cavalry"
+            }
+          ]
+        },
+        {
+          "type": "pr15-army-reserve-artillery",
+          "name": "Corps Artillery",
+          "units": [
+            {
+              "unit": "pr15-heavy-arty",
+              "name": "12-pdr Foot Battery #3"
+            },
+            {
+              "unit": "pr15-heavy-arty",
+              "name": "12-pdr Foot Battery #6"
+            },
+            {
+              "unit": "pr15-foot-arty",
+              "name": "6-pdr Foot Battery #14"
+            },
+            {
+              "unit": "pr15-foot-arty",
+              "name": "6-pdr Foot Battery #21"
+            },
+            {
+              "unit": "pr15-horse-arty",
+              "name": "Horse Battery #9"
+            },
+            {
+              "unit": "pr15-horse-arty",
+              "name": "Horse Battery #10"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "name": "7-pdr Howitzer Battery #1",
+          "reason": "A battery of howitzers in the reserve artillery, which the list doesn't have."
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Hermann_Scherenberg-Friedrich_Graf_Kleist_von_Nollendorf.jpg/250px-Hermann_Scherenberg-Friedrich_Graf_Kleist_von_Nollendorf.jpg",
+        "title": "Friedrich Kleist von Nollendorf",
+        "artist": "Hermann Scherenberg",
+        "page": "https://commons.wikimedia.org/wiki/File:Hermann_Scherenberg-Friedrich_Graf_Kleist_von_Nollendorf.jpg",
+        "focus": "50% 20%",
+        "date": "1863"
+      }
+    }
+  ]
+}
