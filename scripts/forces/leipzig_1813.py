@@ -929,7 +929,370 @@ LP_SHEVICH = force(
     notes=[LIST_RU, LP_AL_NOTE, "The Black Sea Cossack squadron of the Guard is left out.",
            "Guard light brigades with no line brigades to allow them, and the Guard making up more than a quarter of the force, show as historical departures."])
 
-# ================================================================ Still to come: the northern and eastern fronts
+# ================================================================ Ney's wing, the north and east
+
+from liberation_1813 import (ML_BRAYER, ML_COMPANS, ML_DELMAS, ML_DOMBROWSKI, ML_FRIEDERICHS, ML_LAGRANGE, ML_LORGE, ML_NORMANN,
+                             ML_NOTE, ML_YORCK)
+
+LP_EAST = ("Ney's wing held the eastern front on the 18th, between Schönefeld and Paunsdorf, against Langeron's Russians, "
+           "Bülow's Prussians and Bernadotte's army; in the afternoon the Saxons went over, and Langeron took Schönefeld. ")
+LP_ML_NOTE = "After Nafziger's order of battle for Möckern, two days before; German Wikipedia gives its regiments as he does."
+
+
+def at_leipzig(f, id_, summary):
+    """A Möckern force as it fought on the 18th, its notes carried over with Möckern's source named for them"""
+    notes = [LP_ML_NOTE if n == ML_NOTE else n for n in f["notes"]]
+    return again(f, id_, summary, notes)
+
+
+LP_COMPANS = at_leipzig(ML_COMPANS, "leipzig-compans",
+                        "Marmont's corps, beaten at Möckern on the 16th, held Schönefeld on the 18th until Langeron's Russians stormed it in the evening; "
+                        "the village burned in the fighting.")
+LP_LAGRANGE = at_leipzig(ML_LAGRANGE, "leipzig-lagrange", "Marmont's second division, at Schönefeld with the first on the 18th. " + LP_EAST.strip())
+LP_FRIEDERICHS = at_leipzig(ML_FRIEDERICHS, "leipzig-friederichs", "Marmont's third division, at Schönefeld on the 18th. " + LP_EAST.strip())
+LP_NORMANN = at_leipzig(ML_NORMANN, "leipzig-normann",
+                        "Marmont's Württemberg cavalry, which went over to the allies on the 18th with the Saxons. " + LP_EAST.strip())
+LP_BRAYER = at_leipzig(ML_BRAYER, "leipzig-brayer", "Souham's leading division, marched between the fronts on the 16th. " + LP_EAST.strip())
+LP_DELMAS = at_leipzig(ML_DELMAS, "leipzig-delmas", "Souham's second division, marched between the fronts on the 16th. " + LP_EAST.strip())
+
+LP_RICARD = fr_div(
+    "leipzig-ricard", "Ricard's Division", "11th Division, III Corps (Souham)", "Souham's third division. " + LP_EAST.strip(),
+    [bde("fr-infantry-brigade", "Charrière's Brigade", "Gén. de Brigade Charrière",
+         regiments=lines(("9th Léger", ["3", "4", "6"]), ("50th Line", ["2", "3", "4"]), ("65th Line", ["3", "4"]))),
+     bde("fr-infantry-brigade", "Vergez's Brigade", "Gén. de Brigade Vergez", regiments=lines(("142nd Line", ["1", "2", "3"]), ("144th Line", ["1", "2", "3"]))),
+     foot("5/9th Foot Artillery", "19/7th Foot Artillery")],
+    "Gén. de Division Ricard", [CONSCRIPTS, "Regiments of 750 to 1,130 men.", TWO])
+
+LP_REYNIER = ("Reynier's corps came up late, on the 17th, and stood round Paunsdorf on the 18th; Platov's guns and the British "
+              "rockets fell on it there, and in the afternoon its Saxons went over to the allies. ")
+
+LP_GUILLEMINOT = fr_div(
+    "leipzig-guilleminot", "Guilleminot's Division", "13th Division, VII Corps (Reynier)", "The French division of Reynier's corps. " + LP_REYNIER.strip(),
+    [bde("fr-infantry-brigade", "Gruyer's Brigade", "Gén. de Brigade Gruyer",
+         regiments=lines(("1st Léger", ["4"]), ("18th Léger", ["1", "2"]), ("7th Line", ["3"]), ("156th Line", ["1"]))),
+     bde("fr-infantry-brigade", "Lejeune's Brigade", "Gén. de Brigade Lejeune",
+         regiments=lines(("Illyrian Regiment", ["2"]), ("52nd Line", ["3"]), ("67th Line", ["3"]), ("101st Line", ["2", "3"]))),
+     foot("Foot Battery")],
+    "Gén. de Division Guilleminot",
+    ["Battalions of about five hundred men. German Wikipedia numbers it the 31st Division; it was the 13th. The Illyrian "
+     "Regiment, raised in Napoleon's Adriatic provinces, is shown as line infantry.",
+     "Four regiments in each brigade, where the list takes three, and two light regiments, where it allows one in a division, show as historical departures."])
+
+LP_DURUTTE = fr_div(
+    "leipzig-durutte", "Durutte's Division", "32nd Division, VII Corps (Reynier)",
+    "Durutte's French held Paunsdorf with the Saxons until the rockets and Bülow's Prussians drove them out; left alone when "
+    "the Saxons went over, they fell back on Sellerhausen.",
+    [bde("fr-infantry-brigade", "Devaux's Brigade", "Gén. de Brigade Devaux", regiments=lines(("35th Léger", ["1"]), ("132nd Line", ["3"]), ("131st Line", ["3"]))),
+     bde("fr-infantry-brigade", "Jarry's Brigade", "Gén. de Brigade Jarry",
+         regiments=lines(("36th Léger", ["1"]), ("133rd Line", ["3"])) + [regt("Würzburg Infantry", [u("fr-rheinbund-infantry", "3/Würzburg Infantry")])]),
+     foot("Foot Battery")],
+    "Gén. de Division Durutte",
+    ["Single battalions of about five hundred men. The Würzburg battalion is the list's Rheinbund infantry.",
+     "Two light regiments, where the list allows one in a division, show as a historical departure."])
+
+LP_ZESCHAU = force(
+    "leipzig-zeschau", SAX, "Zeschau's Saxons", "24th Division, VII Corps (Reynier)", "French",
+    "The Saxon division, with Reynier at Paunsdorf on the 18th. In the afternoon, as Bülow's Prussians came on, its "
+    "battalions marched over to the allies, five thousand men and their guns, and Lindenau's hussars and uhlans with them.",
+    [bde("sax-infantry-brigade", "Brause's Brigade", "Gen-Maj von Brause",
+         units=[u("sax-grenadier", "Grenadier Battalion von Spiegel"), u("sax-foot-arty", "Saxon Foot Battery")],
+         regiments=[regt("Line Battalions", [u("sax-musketeer", "Infantry Regiment von Steindel"), u("sax-musketeer", "Infantry Regiment Prinz Friedrich August"),
+                                             u("sax-musketeer", "Infantry Regiment von Rechten")]),
+                    regt("Saxon Light Infantry", [u("sax-light-infantry", "I/Saxon Light Infantry")])]),
+     bde("sax-infantry-brigade", "Ryssel's Brigade", "Gen-Maj von Ryssel",
+         units=[u("sax-grenadier", "Grenadier Battalion von Anger"), u("sax-foot-arty", "Saxon Foot Battery")],
+         regiments=[regt("Infantry Regiment von Niesemeuschel", [u("sax-musketeer", "Infantry Regiment von Niesemeuschel")]),
+                    regt("Saxon Light Infantry and Jäger", [u("sax-light-infantry", "II/Saxon Light Infantry"), u("sax-light-infantry", "Saxon Jäger")])]),
+     bde("sax-cavalry-brigade", "Lindenau's Brigade", "Gen-Maj von Lindenau",
+         units=[u("sax-hussar", "Saxon Hussars (6 squadrons)"), u("sax-uhlan", "Saxon Uhlans (5 squadrons)"), u("sax-horse-arty", "Saxon Horse Battery")])],
+    command=[cmd("sax-div-cmd", "Gen-Lt von Zeschau")],
+    notes=[LIST_SAX, LP_NOTE,
+           "Single battalions of 160 to 900 men, grouped into regiments here as the list takes them. German Wikipedia's 'von "
+           "Speidel' is the Steindel regiment. The Saxon Jäger, about nine hundred, are shown as light infantry, the list having no Jäger.",
+           "Reynier's corps cavalry, Lindenau's Saxon hussars and uhlans, is with this division, with the corps' Saxon horse battery.",
+           "Three line battalions together in Brause's brigade, where the list's regiment takes two, and a foot battery with each "
+           "brigade, of five and four battalions where it wants six for one, show as historical departures."])
+
+LP_ARRIGHI = "Arrighi's cavalry stood north of the city, and on the 17th Lanskoi's Russian hussars charged it and drove it back with heavy losses. "
+LP_LORGE = at_leipzig(ML_LORGE, "leipzig-lorge", "The chasseurs of Arrighi's corps. " + LP_ARRIGHI.strip())
+
+LP_FOURNIER = fr_div(
+    "leipzig-fournier", "Fournier's Light Cavalry", "6th Light Cavalry Division, III Cavalry Corps (Arrighi)", "Squadrons of hussars and chasseurs. " + LP_ARRIGHI.strip(),
+    [bde("fr-light-cavalry-brigade", "Fournier's First Brigade", units=cav(ch("29th", True), ch("31st", True), hu("1st"))),
+     bde("fr-light-cavalry-brigade", "Ameil's Brigade", "Gén. de Brigade Ameil", units=cav(hu("2nd"), hu("4th", True), hu("12th", True))),
+     bde("fr-divisional-artillery", "Horse Artillery", units=[u("fr-horse-arty", "Horse Artillery (half battery)", options=["half-battery"])])],
+    "Gén. de Division Fournier",
+    ["Squadrons of 30 to 350 men, one or two of each regiment; the weakest take the list's Small upgrade. German Wikipedia "
+     "gives the first brigade to Merlin, whom it also gives Lorge's second.", CAV_ONLY,
+     "Three hussar regiments in Ameil's brigade, where the list takes two, show as a historical departure."])
+
+LP_DEFRANCE = fr_div(
+    "leipzig-defrance", "Defrance's Heavy Cavalry", "4th Heavy Cavalry Division, III Cavalry Corps (Arrighi)", "Squadrons of dragoons. " + LP_ARRIGHI.strip(),
+    [bde("fr-heavy-cavalry-brigade", "Axamitowski's Brigade", "Gén. de Brigade Axamitowski",
+         units=cav(("fr-dragoon", "4th and 5th Dragoons", False), ("fr-dragoon", "12th Dragoons", False), ("fr-dragoon", "14th and 24th Dragoons", True))),
+     bde("fr-heavy-cavalry-brigade", "Quinette's Brigade", "Gén. de Brigade Quinette",
+         units=cav(("fr-dragoon", "16th and 17th Dragoons", False), ("fr-dragoon", "21st, 26th and 27th Dragoons", False), cu("13th", True)))],
+    "Gén. de Division Defrance",
+    ["A squadron each of eleven regiments, 33 to 340 men; those of the same brigade are put together here as units of two "
+     "or three hundred.", CAV_ONLY,
+     "Two heavy brigades, where the list allows one for each two infantry brigades, and a cuirassier squadron with dragoons in "
+     "Quinette's, where it takes one or the other, show as historical departures."])
+
+LP_DOMBROWSKI = at_leipzig(ML_DOMBROWSKI, "leipzig-dombrowski",
+                           "Dombrowski's Poles held Wiederitzsch against Langeron on the 16th, and Gohlis against Sacken on the 17th, "
+                           "until they were driven back on Pfaffendorf.")
+
+# --- The Army of Silesia
+
+LP_LANGERON = ("Langeron's corps took Gross- and Klein-Wiederitzsch from Dombrowski's Poles on the 16th. On the 18th it crossed "
+               "the Parthe on pontoons at Mockau and stormed Schönefeld, which was taken and lost again until the evening. ")
+
+
+def rcorps(id_, name, formation, summary, brigades, commander, notes=()):
+    return force(id_, RU, name, formation, "Russian", summary, brigades,
+                 command=[commander if isinstance(commander, dict) else cmd("ru-div-cmd", commander)], notes=[LIST_RU, LP_AL_NOTE] + list(notes))
+
+
+def inf(name, commander, regs, units=()):
+    return ru_bde("ru-infantry-brigade", name, commander, regs, units=list(units))
+
+
+def jag(name, commander, regs, units=()):
+    return ru_bde("ru-jager-brigade", name, commander, regs, units=list(units))
+
+
+LP_ST_PRIEST = rcorps(
+    "leipzig-saint-priest", "Saint-Priest's Corps", "VIII Corps (Langeron's group), Army of Silesia", LP_LANGERON,
+    [jag("Bistrom's Brigade", "Maj-Gen Bistrom II", jpairs(["1st Jäger", "33rd Jäger"], 3), [u("ru-position-arty", "Position Battery")]),
+     inf("Turgenev's Brigade", "Col Turgenev", pairs(["Ekaterinburg Infantry", "Rylsk Infantry"], 3), [u("ru-light-arty", "Light Battery")]),
+     inf("Karpenko's Brigade", "Maj-Gen Karpenko", pairs(["Yelets Infantry", "Polotsk Infantry"], 3)),
+     jag("Kharitonov's Brigade", "Lt-Col Kharitonov", jpairs(["30th Jäger", "48th Jäger"], 4)),
+     inf("Kern's Brigade", "Maj-Gen Kern", pairs(["Ryazan Infantry", "Belozersk Infantry"], 4), [u("ru-light-arty", "Light Battery")]),
+     inf("Chertov's Brigade", "Lt-Col Chertov", pairs(["Wilmanstrand Infantry", "Brest Infantry"], 4))],
+    "Gen-Lt Count Saint-Priest",
+    ["Gurialov's 11th Division (the first three brigades) and Pillar's 17th (the last three), with the corps' three batteries.",
+     "Four infantry brigades and two Jäger, where the list allows three and one, show as historical departures."])
+
+LP_OLSUFIEV = rcorps(
+    "leipzig-olsufiev", "Olsufiev's Corps", "IX Corps (Langeron's group), Army of Silesia", LP_LANGERON,
+    [jag("Tikhanovsky's Brigade", "Col Tikhanovsky", jpairs(["12th Jäger", "22nd Jäger"], 3), [u("ru-light-arty", "Light Battery")]),
+     inf("Anensur's and Tern's Brigades", "Col Tern", [ru_regt("Kolyvan Infantry", 2)] + pairs(["Kozlov Infantry", "Vitebsk Infantry"], 2)),
+     jag("Grimbladt's Brigade", "Col Grimbladt", jpairs(["10th Jäger", "38th Jäger"], 2)),
+     inf("Poltaratsky's Brigade", "Col Poltaratsky", pairs(["Apsheron Infantry", "Nasheburg Infantry"], 3)),
+     inf("Yuskov's Brigade", "Col Yuskov", pairs(["Ryazhsk Infantry", "Yakutsk Infantry"], 2))],
+    "Gen-Lt Olsufiev",
+    ["Kornilov's 15th Division (the first two brigades, Anensur's Kolyvan regiment put with Tern's) and Udom II's 9th (the "
+     "last three). Millar gives Poltaratsky's regiments as the Anapa and Nasheburg; the 9th Division's were the Apsheron and Nasheburg.",
+     "Two Jäger brigades, where the list allows one, and three regiments in a brigade, where it takes two, show as historical departures."])
+LP_OLSUFIEV["missing"] = [{"name": "Horse Battery", "reason": "The corps' horse battery, with no cavalry to take it."}]
+
+LP_KAPTSEVICH = rcorps(
+    "leipzig-kaptsevich", "Kaptsevich's Corps", "X Corps (Langeron's group), Army of Silesia", LP_LANGERON,
+    [jag("Reren's Jäger", "Col Reren", jpairs(["7th Jäger", "37th Jäger"], 3), [u("ru-position-arty", "Position Battery")]),
+     inf("Reren's Infantry", "", [ru_regt("Old Ingermanland Infantry", 2)], [u("ru-light-arty", "Light Battery")]),
+     inf("Shenshin's Brigade", "Maj-Gen Shenshin II", pairs(["Arkhangelsk Infantry", "Schlüsselburg Infantry"], 3), [u("ru-position-arty", "Position Battery")]),
+     jag("Durnovo's Brigade", "Col Durnovo", jpairs(["29th Jäger", "45th Jäger"], 4), [u("ru-light-arty", "Light Battery")]),
+     inf("Shkapsky's Brigade", "Maj-Gen Shkapsky", pairs(["Vyatka Infantry", "Staroskol Infantry", "Olonets Infantry"], 5))],
+    "Gen-Lt Kaptsevich",
+    ["Urusov's 8th Division (the first three brigades) and Turchaninov's 22nd (the last two). Millar gives Reren's Jäger as "
+     "the 7th and 38th; the 8th Division's were the 7th and 37th. Four of the corps' seven foot batteries are here.",
+     "Two Jäger brigades, where the list allows one, three regiments in Shkapsky's, where it takes two, and two position "
+     "batteries, where it allows one for each nine battalions, show as historical departures."])
+LP_KAPTSEVICH["missing"] = [{"name": "Three more foot batteries and a Cossack horse battery", "reason": "The rest of the corps' artillery, more than the list's brigades take."}]
+
+LP_KORFF = rcorps(
+    "leipzig-korff", "Korff's Cavalry", "I Cavalry Corps (Langeron's group), Army of Silesia", LP_LANGERON,
+    [bde("ru-light-cavalry-brigade", "Emmanuel's Dragoons", "Maj-Gen Emmanuel",
+         units=[u("ru-dragoon", "Kargopol Dragoons"), u("ru-dragoon", "Kiev Dragoons")]),
+     bde("ru-light-cavalry-brigade", "Kinburn and Tver Dragoons", units=[u("ru-dragoon", "Kinburn Dragoons (2 squadrons)"), u("ru-dragoon", "Tver Dragoons (2 squadrons)")]),
+     bde("ru-light-cavalry-brigade", "Horse Jäger", units=[u("ru-mounted-jager", "Arzamas Horse Jäger"), u("ru-mounted-jager", "Seversk Horse Jäger")]),
+     bde("ru-light-cavalry-brigade", "Pahlen's Horse Jäger", "Col Pahlen", units=[u("ru-mounted-jager", "Lithuania Horse Jäger"), u("ru-mounted-jager", "Dorpat Horse Jäger")]),
+     bde("ru-cossack-brigade", "Witte's Cossacks", "Maj-Gen de Witte", units=[u("ru-mounted-cossack", "Cossacks") for _ in range(4)])],
+    "Gen-Lt Baron Korff",
+    ["Regiments of two to four squadrons. Millar doesn't name the Cossack regiments.",
+     "Four light cavalry brigades and a Cossack brigade with no infantry brigade to allow them show as historical departures."])
+
+LP_SACKEN = rcorps(
+    "leipzig-sacken", "Sacken's Corps", "XI Corps, Army of Silesia",
+    "Sacken's Russians attacked Dombrowski's Poles at Gohlis on the 17th and drove them back on Pfaffendorf, and on the 18th "
+    "and 19th fought into the northern suburbs.",
+    [jag("Akhlestyshev's Brigade", "Col Akhlestyshev", jpairs(["8th Jäger", "39th Jäger"], 3), [u("ru-position-arty", "Position Battery")]),
+     inf("Agalin's and Zass's Brigades", "Maj-Gen Zass II", [ru_regt("Yaroslavl Infantry", 2)] + pairs(["Crimea Infantry", "Belostok Infantry"], 3),
+         [u("ru-light-arty", "Light Battery")]),
+     inf("Rakhmanov's Brigade", "Col Rakhmanov", pairs(["Okhotsk Infantry", "Kamchatka Infantry"], 4), [u("ru-position-arty", "Position Battery")]),
+     jag("Kologrivov's Brigade", "Maj-Gen Kologrivov", jpairs(["49th Jäger", "50th Jäger"], 3)),
+     inf("Stavitsky's Brigade", "Col Stavitsky", pairs(["Vilna Infantry", "Simbirsk Infantry"], 2), [u("ru-light-arty", "Light Battery")]),
+     inf("Alexeiev's Brigade", "Col Alexeiev", pairs(["Odessa Infantry", "Tarnopol Infantry"], 2))],
+    "Gen-Lt Baron Sacken",
+    ["Lieven's 10th Division (the first two brigades, Agalin's Yaroslavl regiment put with Zass's), Repninsky's 16th (the "
+     "third) and Neverovsky's 27th (the last three). Millar gives Zass's second regiment as the Belozersk, which he also "
+     "gives the 17th Division; the 10th Division's was the Belostok.",
+     "Four infantry brigades and two Jäger, where the list allows three and one, and three regiments in a brigade, where it "
+     "takes two, show as historical departures."])
+LP_SACKEN["missing"] = [{"name": "Horse battery", "reason": "The corps' horse battery, with no cavalry to take it."}]
+
+LP_VASILCHIKOV = rcorps(
+    "leipzig-vasilchikov", "Vasilchikov's Cavalry", "IV Cavalry Corps, Army of Silesia",
+    "Sacken's cavalry. On the 17th Lanskoi's hussar division, at Blücher's order, charged Arrighi's cavalry north of the "
+    "city and drove it back with heavy losses.",
+    [bde("ru-light-cavalry-brigade", "Yurkovsky's Brigade", "Col Yurkovsky", units=[u("ru-hussar", "White Russia Hussars"), u("ru-hussar", "Akhtyrka Hussars")]),
+     bde("ru-light-cavalry-brigade", "Lanskoi's Second Brigade", units=[u("ru-hussar", "Mariupol Hussars"), u("ru-hussar", "Alexandria Hussars")]),
+     bde("ru-light-cavalry-brigade", "Ushakov's Brigade", "Maj-Gen Ushakov", units=[u("ru-dragoon", "Smolensk Dragoons"), u("ru-dragoon", "Courland Dragoons")]),
+     bde("ru-cossack-brigade", "Karpov's Brigade", "Maj-Gen Karpov II",
+         units=[u("ru-mounted-cossack", "Don Cossacks") for _ in range(6)] + [u("ru-irregular-mounted-cossack", "Kalmyks and Bashkirs") for _ in range(3)])],
+    "Gen-Lt Vasilchikov",
+    ["Lanskoi's 2nd Hussar Division (the first two brigades and Karpov's Cossacks) and Panchulidzev's 3rd Dragoon "
+     "Division. Millar gives Karpov nine Cossack, Kalmyk and Bashkir regiments without naming them; six are shown as Don "
+     "Cossacks and three as the list's irregulars.",
+     "Three light cavalry brigades and a Cossack brigade with no infantry to allow them, and nine regiments in the Cossack "
+     "brigade, where the list takes six, show as historical departures."])
+
+LP_YORCK = again(
+    ML_YORCK, "leipzig-yorck",
+    "Yorck's corps fought Marmont at Möckern on the 16th, a battle of its own here, and lost a third of its men there; this "
+    "is the corps as it began the battle.",
+    ML_YORCK["notes"])
+
+# --- The Army of the North
+
+LP_BULOW = force(
+    "leipzig-bulow", PR15, "Bülow's Corps", "III Corps, Army of the North", "Prussian",
+    "Bülow's Prussians came up with Bernadotte's army on the 18th and attacked Paunsdorf, which the British rocket battery "
+    "helped them take; two of their battalions followed the French back to Sellerhausen as the Saxons came over. On the "
+    "19th they broke into the city by the Grimma gate.",
+    [pi("3rd Brigade (Hessen-Homburg)", "Gen-Maj Prince Ludwig of Hessen-Homburg",
+        [("East Prussian Infantry", [(M, "II/2nd East Prussian Infantry"), (M, "I/3rd East Prussian Infantry"), (F_, "F/3rd East Prussian Infantry")]),
+         ("4th Reserve Infantry", [(M, "I/4th Reserve Infantry"), (M, "II/4th Reserve Infantry"), (M, "III/4th Reserve Infantry")]),
+         ("4th East Prussian Landwehr", [(LW, f"{r}/4th East Prussian Landwehr") for r in ("I", "II", "III", "IV")])],
+        [u("pr15-hussar-attached", "1st Leib Hussars"), u("pr15-foot-arty", "6-pdr Foot Battery")]),
+     pi("5th Brigade (Schön)", "Lt-Col von Schön",
+        [("1st Pomeranian Infantry", [(M, "I/1st Pomeranian Infantry"), (M, "II/1st Pomeranian Infantry"), (F_, "F/1st Pomeranian Infantry")]),
+         ("2nd Reserve Infantry", [(M, "I/2nd Reserve Infantry"), (M, "II/2nd Reserve Infantry"), (M, "III/2nd Reserve Infantry")]),
+         ("2nd Kurmark Landwehr", [(LW, f"{r}/2nd Kurmark Landwehr") for r in ("I", "II", "III", "IV")])],
+        [u("pr15-foot-arty", "6-pdr Foot Battery")]),
+     pc("5th Brigade Cavalry (Hobe)", "Col von Hobe", [u("pr15-hussar", "Pomeranian Hussars"), u("pr15-uhlan", "East Prussian Uhlans")]),
+     pi("6th Brigade (Krafft)", "Gen-Maj von Krafft",
+        [("Colberg Infantry", [(M, "I/Colberg Infantry"), (M, "II/Colberg Infantry")]),
+         ("9th Reserve Infantry", [(M, "I/9th Reserve Infantry"), (M, "II/9th Reserve Infantry"), (M, "III/9th Reserve Infantry")]),
+         ("1st Neumark Landwehr", [(LW, f"{r}/1st Neumark Landwehr") for r in ("I", "II", "III", "IV")])],
+        [u("pr15-mounted-landwehr-attached", "Pomeranian Landwehr Cavalry (3 squadrons)"), u("pr15-foot-arty", "6-pdr Foot Battery")]),
+     pc("Reserve Cavalry (Treskow)", "Col von Treskow",
+        [u("pr15-dragoon", "Queen's Dragoons"), u("pr15-dragoon", "Brandenburg Dragoons"), u("pr15-dragoon", "2nd West Prussian Dragoons"),
+         u("pr15-horse-arty", "Horse Battery")]),
+     pc("Reserve Cavalry (Sydow)", "Lt-Col von Sydow",
+        [u("pr15-mounted-landwehr", "2nd Kurmark Landwehr Cavalry"), u("pr15-mounted-landwehr", "4th Kurmark Landwehr Cavalry"),
+         u("pr15-horse-arty", "Horse Battery")], landwehr=True),
+     pres(u("pr15-heavy-arty", "12-pdr Foot Battery"), u("pr15-heavy-arty", "12-pdr Foot Battery"), u("pr15-foot-arty", "6-pdr Foot Battery"),
+          u("pr15-horse-arty", "Horse Battery"))],
+    command=[cmd("pr15-corps-cmd", "Gen-Lt von Bülow")],
+    notes=[PR_LIST, LP_AL_NOTE, PR_WHOLE, PR_SUB, PR_GROUPED,
+           "Thümen's 4th Brigade was away; Schön led Borstell's 5th. Oppen commanded the reserve cavalry, Treskow's dragoons "
+           "and Sydow's Landwehr, with a squadron of Pomeranian cavalry left out.",
+           "Reserve regiments of three battalions and Landwehr of four, where the list takes two and three, more cavalry brigades "
+           "than the infantry allows, a Landwehr and a line cavalry brigade together, three dragoon regiments in Treskow's, "
+           "where it takes two, and two 12-pdr batteries in the reserve, where it takes one, show as historical departures."])
+
+LP_WINTZ = "Wintzingerode's Russians came up with Bernadotte's army east of the city on the 18th. "
+
+LP_VORONTSOV = rcorps(
+    "leipzig-vorontsov", "Vorontsov's Advance Guard and Laptev's Division", "Wintzingerode's Corps, Army of the North", LP_WINTZ,
+    [jag("Kniper's Brigade", "Maj-Gen Kniper", [jager("2nd Jäger", 2), jager("13th Jäger", 2), jager("14th Jäger", 1)], [u("ru-position-arty", "12-pdr Battery")]),
+     jag("Rüdiger's Jäger", "Col Rüdiger", [jager("44th Jäger", 2)], [u("ru-light-arty", "6-pdr Battery")]),
+     inf("Rosen's Brigade", "Col Rosen", [ru_regt("Neva Infantry", 1)] + pairs(["Petrovsk Infantry", "Podolsk Infantry", "Lithuania Infantry"], 3))],
+    {"unit": "ru-cmd-vorontsov"},
+    ["Vorontsov, who led the advance guard, is one of the list's named commanders. Laptev's 21st Division is the last two "
+     "brigades; Millar gives the Neva regiment to Rüdiger's, and it is with Rosen's here.",
+     "Two Jäger brigades, where the list allows one, a Jäger brigade of one regiment, where it wants two, and four regiments "
+     "in Rosen's, where it takes two, show as historical departures."])
+
+LP_VUICH = rcorps(
+    "leipzig-vuich", "Vuich's Division", "24th Division, Wintzingerode's Corps", LP_WINTZ,
+    [jag("Bulinsky's Brigade", "Col Bulinsky", jpairs(["19th Jäger", "40th Jäger"], 3), [u("ru-light-arty", "6-pdr Battery")]),
+     inf("Maznev's Brigade", "Col Maznev", pairs(["Butyrsk Infantry", "Tomsk Infantry"], 3)),
+     inf("Zvarykin's Brigade", "Col Zvarykin", pairs(["Shirvan Infantry", "Ufa Infantry"], 4))],
+    "Maj-Gen Vuich", [])
+
+LP_HARPE = rcorps(
+    "leipzig-harpe", "Harpe's Division", "Combined Division, Wintzingerode's Corps", LP_WINTZ,
+    [inf("Harpe's Infantry", "", pairs(["Tula Infantry", "Navaginsk Infantry"], 4), [u("ru-position-arty", "12-pdr Battery")]),
+     bde("ru-combined-grenadier-brigade", "Converged Grenadiers", units=[u("ru-inf-combined-grenadier", f"{n} Converged Grenadier Battalion") for n in ("1st", "2nd", "3rd")])],
+    "Maj-Gen Harpe",
+    ["Three converged grenadier battalions, the grenadier companies of regiments left in the rear, are the list's Combined Grenadiers.",
+     "Its 12-pdr battery, with seven battalions where the list wants nine for one, shows as a historical departure."])
+
+LP_WINTZ_CAV = rcorps(
+    "leipzig-wintzingerode-cavalry", "Wintzingerode's Cavalry", "Wintzingerode's Corps, Army of the North", LP_WINTZ,
+    [bde("ru-light-cavalry-brigade", "Manteuffel's Brigade", "Maj-Gen Manteuffel",
+         units=[u("ru-dragoon", "St Petersburg Dragoons (4 squadrons)"), u("ru-hussar", "Elisavetgrad Hussars (6 squadrons)"), u("ru-horse-arty", "Horse Battery")]),
+     bde("ru-light-cavalry-brigade", "Pahlen's Brigade", "Maj-Gen Paul Pahlen",
+         units=[u("ru-dragoon", "Riga and Finland Dragoons (5 squadrons)"), u("ru-hussar", "Izyum Hussars (4 squadrons)"), u("ru-horse-arty-half", "½ Horse Battery")]),
+     bde("ru-light-cavalry-brigade", "Zagryazhsky's Brigade", "Maj-Gen Zagryazhsky",
+         units=[u("ru-mounted-jager", "Nezhin Horse Jäger (2 squadrons)"), u("ru-uhlan", "Polish Uhlans (6 squadrons)")]),
+     bde("ru-cossack-brigade", "Ilovaisky's Cossacks", "Maj-Gen Ilovaisky IV", units=[u("ru-mounted-cossack", "Don Cossacks") for _ in range(4)])],
+    "Gen Wintzingerode",
+    ["The Riga and Finland Dragoons, five squadrons between them, are one unit here.",
+     "Three light cavalry brigades and a Cossack brigade with no infantry to allow them show as historical departures."])
+
+LP_OROURKE = rcorps(
+    "leipzig-orourke", "O'Rourke's Cavalry", "Cavalry Corps, Army of the North", LP_WINTZ,
+    [bde("ru-light-cavalry-brigade", "Benckendorff's Brigade", "Maj-Gen Benckendorff",
+         units=[u("ru-uhlan", "Volhynia Uhlans (3 squadrons)"), u("ru-hussar", "Pavlograd Hussars (6 squadrons)"), u("ru-horse-arty", "Horse Battery")]),
+     bde("ru-cossack-brigade", "Cossacks", units=[u("ru-mounted-cossack", "Don Cossacks") for _ in range(4)] + [u("ru-irregular-mounted-cossack", "Bashkirs")])],
+    "Gen-Lt O'Rourke",
+    ["Millar gives O'Rourke's Cossacks in three small brigades, under Melnikov, Stahl and Brandel, with one more with "
+     "Benckendorff's; they're one brigade here.",
+     "A light cavalry and a Cossack brigade with no infantry to allow them show as historical departures."])
+
+# --- The Army of Poland
+
+LP_BENNIGSEN = "Bennigsen's Army of Poland came up on the 17th and attacked from the south-east on the 18th, beside the Army of Bohemia. "
+
+LP_STROGANOV = rcorps(
+    "leipzig-stroganov", "Stroganov's Advance Guard", "Advance Guard, Dokhturov's Corps, Army of Poland", LP_BENNIGSEN,
+    [jag("Glebov's Brigade", "Maj-Gen Glebov", jpairs(["6th Jäger", "41st Jäger"], 4), [u("ru-light-arty", "6-pdr Battery")]),
+     bde("ru-light-cavalry-brigade", "Stroganov's Cavalry", units=[u("ru-hussar", "1st Combined Hussars (5 squadrons)"), u("ru-uhlan", "1st Combined Uhlans (5 squadrons)")]),
+     bde("ru-cossack-brigade", "Cossacks and Bashkirs",
+         units=[u("ru-mounted-cossack", "Cossacks") for _ in range(4)] + [u("ru-irregular-mounted-cossack", "Bashkirs"), u("ru-irregular-mounted-cossack", "Bashkirs")])],
+    {"unit": "ru-cmd-stroganov"},
+    ["Stroganov is one of the list's named commanders. The combined regiments were made up of the reserve squadrons of "
+     "several. Tenishev's two regiments of Cossacks on foot are left out.",
+     "Cavalry with no infantry brigade to allow it, and a light battery with four battalions, where the list wants six for one, show as historical departures."])
+
+LP_KHOVANSKY = rcorps(
+    "leipzig-khovansky", "Khovansky's Division", "12th Division, Dokhturov's Corps, Army of Poland", LP_BENNIGSEN,
+    [inf("Sanders's Brigade", "Maj-Gen Sanders", pairs(["Smolensk Infantry", "Narva Infantry"], 4), [u("ru-position-arty", "12-pdr Battery")]),
+     inf("Sheltukhin's Brigade", "Maj-Gen Sheltukhin", pairs(["Alexopol Infantry", "New Ingermanland Infantry"], 4), [u("ru-light-arty", "6-pdr Battery")])],
+    "Maj-Gen Prince Khovansky", ["Its position battery, with eight battalions where the list wants nine for one, shows as a historical departure."])
+
+LP_LINDFORS = rcorps(
+    "leipzig-lindfors", "Lindfors's Division", "13th Division, Dokhturov's Corps, Army of Poland", LP_BENNIGSEN,
+    [inf("Rossi's Brigade", "Maj-Gen Rossi", pairs(["Velikie Luki Infantry", "Galicia Infantry"], 6)),
+     inf("Ivanov's Brigade", "Maj-Gen Ivanov", pairs(["Saratov Infantry", "Penza Infantry"], 5))],
+    "Maj-Gen Lindfors",
+    ["Millar gives the division no artillery."])
+
+LP_PASKEVICH = rcorps(
+    "leipzig-paskevich", "Paskevich's Division", "26th Division, Dokhturov's Corps, Army of Poland", LP_BENNIGSEN,
+    [jag("Paskevich's Jäger", "", jpairs(["5th Jäger", "42nd Jäger"], 4), [u("ru-position-arty", "12-pdr Battery")]),
+     inf("Savoini's Brigade", "Maj-Gen Savoini", pairs(["Ladoga Infantry", "Poltava Infantry"], 4), [u("ru-light-arty", "6-pdr Battery")]),
+     inf("Paskevich's Third Brigade", "", pairs(["Nizhegorod Infantry", "Orel Infantry"], 4))],
+    "Maj-Gen Paskevich", [])
+
+LP_CHAPLITZ = rcorps(
+    "leipzig-chaplitz", "Chaplitz's Cavalry", "Cavalry Division, Army of Poland", LP_BENNIGSEN,
+    [bde("ru-light-cavalry-brigade", "Repninsky's Brigade", "Maj-Gen Repninsky",
+         units=[u("ru-dragoon", "Combined Dragoons (5 squadrons)"), u("ru-mounted-jager", "1st Combined Horse Jäger"), u("ru-mounted-jager", "2nd Combined Horse Jäger")]),
+     bde("ru-light-cavalry-brigade", "Kreutz's Brigade", "Maj-Gen Kreutz",
+         units=[u("ru-uhlan", "2nd Combined Uhlans (4 squadrons)"), u("ru-uhlan", "Taganrog, Siberia and Zhitomir Uhlans (8 squadrons)"),
+                u("ru-horse-arty", "Horse Battery")]),
+     bde("ru-light-cavalry-brigade", "Knorring's Brigade", "Maj-Gen Knorring",
+         units=[u("ru-uhlan", "Tatar Uhlans (6 squadrons)"), u("ru-mounted-cossack", "Cossacks"), u("ru-irregular-mounted-cossack", "Bashkirs")])],
+    "Gen-Lt Chaplitz",
+    ["The combined regiments were made up of the reserve squadrons of several. The foot Cossacks with Knorring's brigade are left out.",
+     "Three light cavalry brigades with no infantry to allow them, and two uhlan regiments in Kreutz's, where the list takes one, show as historical departures."])
+
+
+# ================================================================ Still to come
 
 FR_FLAG, RU_FLAG, PR_FLAG, SW_FLAG = "/flags/france.svg", "/flags/russia.svg", "/flags/prussia.png", "/flags/sweden.svg"
 
@@ -939,22 +1302,6 @@ def tc(side, name, formation, summary, flag):
 
 
 TO_COME = [
-    tc("French", "Souham's Corps", "III Corps (Ney's wing): Brayer's, Delmas's and Ricard's divisions",
-       "Marched between the northern and southern fronts on the 16th; held Schönefeld against Langeron on the 18th.", FR_FLAG),
-    tc("French", "Marmont's Corps", "VI Corps: Compans's, Lagrange's and Friederichs's divisions, Normann's Württembergers",
-       "Beaten at Möckern on the 16th; fought for Schönefeld on the 18th.", FR_FLAG),
-    tc("French", "Reynier's Corps", "VII Corps: Guilleminot's and Durutte's French, Zeschau's Saxons",
-       "Came up on the 17th to Paunsdorf, where the Saxons went over to the allies on the 18th.", FR_FLAG),
-    tc("French", "Arrighi's Cavalry", "III Cavalry Corps: Lorge's, Fournier's and Defrance's divisions",
-       "Broken by Lanskoi's hussars on the 17th.", FR_FLAG),
-    tc("French", "Dombrowski's Division", "27th (Polish) Division", "Held Wiederitzsch against Langeron on the 16th and Gohlis against Sacken on the 17th.", FR_FLAG),
-    tc("Russian", "Langeron's Corps", "VIII, IX and X Corps and Korff's cavalry, Army of Silesia",
-       "Took Wiederitzsch on the 16th, crossed the Parthe and stormed Schönefeld on the 18th.", RU_FLAG),
-    tc("Russian", "Sacken's Corps", "XI Corps and Vasilchikov's cavalry, Army of Silesia",
-       "Drove the Poles from Gohlis on the 17th; Lanskoi's hussars broke Arrighi's cavalry.", RU_FLAG),
-    tc("Prussian", "Bülow's Corps", "III Corps, Army of the North", "Attacked Paunsdorf on the 18th and stormed the Grimma gate on the 19th.", PR_FLAG),
-    tc("Russian", "Wintzingerode's Corps", "Russian corps, Army of the North", "Came up with Bernadotte's army on the 18th.", RU_FLAG),
-    tc("Russian", "Bennigsen's Army of Poland", "Dokhturov's corps and Chaplitz's cavalry", "Came up on the south-east on the 18th.", RU_FLAG),
     tc("Swedish", "The Swedish Army", "Stedingk's two divisions and cavalry, Army of the North",
        "Its light infantry joined the storm of the city on the 19th. There is no Swedish army list, so its forces can't be built.", SW_FLAG),
 ]
@@ -979,7 +1326,12 @@ LEIPZIG = battle(
      LP_M_LIECHTENSTEIN, LP_BUBNA, LP_LEDERER, LP_A_LIECHTENSTEIN, LP_CRENNEVILLE, LP_MURRAY, LP_P_HOMBURG, LP_WEISSENWOLF, LP_BIANCHI,
      LP_NOSTITZ, LP_HARDEGG, LP_WIMPFFEN, LP_GRETH, LP_MOHR, LP_HOHENLOHE, LP_MAYER,
      LP_GORCHAKOV, LP_EUGEN, LP_KLEIST, LP_PAHLEN, LP_PLATOV, LP_PISAREV, LP_CHOGLOKOV, LP_ROSEN, LP_UDOM, LP_PR_GUARD,
-     LP_DEPRERADOVICH, LP_KRETOV, LP_DUKA, LP_SHEVICH],
+     LP_DEPRERADOVICH, LP_KRETOV, LP_DUKA, LP_SHEVICH,
+     LP_BRAYER, LP_DELMAS, LP_RICARD, LP_COMPANS, LP_LAGRANGE, LP_FRIEDERICHS, LP_NORMANN, LP_GUILLEMINOT, LP_DURUTTE, LP_ZESCHAU,
+     LP_LORGE, LP_FOURNIER, LP_DEFRANCE, LP_DOMBROWSKI,
+     LP_ST_PRIEST, LP_OLSUFIEV, LP_KAPTSEVICH, LP_KORFF, LP_SACKEN, LP_VASILCHIKOV, LP_YORCK,
+     LP_BULOW, LP_VORONTSOV, LP_VUICH, LP_HARPE, LP_WINTZ_CAV, LP_OROURKE,
+     LP_STROGANOV, LP_KHOVANSKY, LP_LINDFORS, LP_PASKEVICH, LP_CHAPLITZ],
     TO_COME, alliances=(("Austrian", "Russian", "Prussian", "Swedish"),))
 
 

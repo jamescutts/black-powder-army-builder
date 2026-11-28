@@ -762,6 +762,12 @@ FORCE_PORTRAITS.update({
     "leipzig-fontanelli": "fontanelli", "leipzig-franquemont": "franquemont", "leipzig-bianchi": "bianchi", "leipzig-eugen": "eugen_wurttemberg",
     "leipzig-kleist": "kleist", "leipzig-pahlen": "pahlen", "leipzig-platov": "platov", "leipzig-pisarev": "raevsky", "leipzig-udom": "udom",
     "leipzig-depreradovich": "depreradovich", "leipzig-duka": "duka",
+    "leipzig-brayer": "brayer", "leipzig-delmas": "delmas", "leipzig-ricard": "ricard", "leipzig-compans": "compans", "leipzig-normann": "normann",
+    "leipzig-guilleminot": "guilleminot", "leipzig-durutte": "durutte", "leipzig-zeschau": "zeschau", "leipzig-dombrowski": "dombrowski",
+    "leipzig-saint-priest": "st_priest", "leipzig-olsufiev": "olsufiev", "leipzig-kaptsevich": "kaptsevich", "leipzig-korff": "korff",
+    "leipzig-sacken": "sacken", "leipzig-vasilchikov": "ilarion_vasilchikov", "leipzig-yorck": "yorck", "leipzig-bulow": "bulow",
+    "leipzig-vorontsov": "vorontsov", "leipzig-wintzingerode-cavalry": "winzingerode", "leipzig-stroganov": "stroganov",
+    "leipzig-paskevich": "paskevich", "leipzig-chaplitz": "chaplitz",
 })
 
 if __name__ == "__main__":
