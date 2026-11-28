@@ -14,7 +14,8 @@ import {
   unitCapRequirementMet,
 } from "@/lib/brigadeLimits";
 import { unitNoun } from "@/lib/options";
-import { unitPeriodBlocked } from "@/lib/periods";
+import { limitInPeriod, unitPeriodBlocked } from "@/lib/periods";
+import { fractionText, shareOf } from "@/lib/fractions";
 
 // What the builder can still add, and why not when it can't: the same rules validate.ts checks, asked
 // before a unit is added rather than after, so the pickers can grey out what isn't allowed.
@@ -66,6 +67,25 @@ export function brigadeFullReason(place: SlotPlace, unitId?: string): string | n
 }
 
 /**
+ * Why one more of a unit can't be added anywhere in the army, by the list's army-wide limits (a number, or a
+ * share of a troop type, e.g. "Up to ½" of the infantry), or null
+ */
+export function armyUnitCapBlocked(nation: Nation, roster: RosterState, unitId: string): string | null {
+  for (const cap of nation.armyUnitCaps ?? []) {
+    if (!cap.unitIds.includes(unitId) || !limitInPeriod(cap.periods, roster.period)) continue;
+    const have = countUnitsInArmy(roster.brigadeInstances, cap.unitIds);
+    if (cap.max !== undefined && have >= cap.max) return `Up to ${cap.max} ${cap.label} in the army`;
+    if (cap.share) {
+      const of = countUnitsInArmy(roster.brigadeInstances, cap.share.of) + (cap.share.of.includes(unitId) ? 1 : 0);
+      if (have + 1 > shareOf(of, cap.share.fraction)) {
+        return `Up to ${fractionText(cap.share.fraction)} of the ${unitNoun(nation, cap.share.of, 2)} may be ${cap.label}`;
+      }
+    }
+  }
+  return null;
+}
+
+/**
  * Why one more of a unit can't be added to a brigade's (flat) slot right now, or null if it can. Only
  * the per-unit rules: the slot's own total and locks are shown by its badge and `slotLockedReason`.
  */
@@ -79,11 +99,8 @@ export function unitBlockedInSlot(place: SlotPlace, slot: BrigadeSlot, lines: Ro
   if (full) return full;
 
   // Units limited across the army whichever brigade they're in (the Peninsular Brunswick Light Infantry)
-  for (const cap of nation.armyUnitCaps ?? []) {
-    if (cap.unitIds.includes(unitId) && countUnitsInArmy(roster.brigadeInstances, cap.unitIds) >= cap.max) {
-      return `Up to ${cap.max} ${cap.label} in the army`;
-    }
-  }
+  const capped = armyUnitCapBlocked(nation, roster, unitId);
+  if (capped) return capped;
 
   // A brigade mostly of one class, with only so many of another (Peninsular French cavalry)
   if (bt.mixLimit && mixedOthers(bt, instance, unitId) > bt.mixLimit.maxOthers) {

@@ -46,7 +46,7 @@ export function PeriodPicker({
             label: (
               <span className="period-option">
                 <span>{p.label}</span>
-                <span className="period-years">{p.years}</span>
+                {p.years && <span className="period-years">{p.years}</span>}
               </span>
             ),
           })),

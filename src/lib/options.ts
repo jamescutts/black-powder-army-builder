@@ -1,6 +1,7 @@
 import type { BrigadeType, Nation, UnitEntry, UnitOption } from "@/data/types";
 import type { RosterBrigadeInstance, RosterRegimentInstance, RosterState, RosterUnitLine } from "@/types/army";
 import { unitCost } from "@/lib/units";
+import { fractionText, shareOf } from "@/lib/fractions";
 
 /** Where a unit line sits, which decides which options it can have and which apply to it */
 export interface LineContext {
@@ -141,6 +142,14 @@ export function optionAllowance(o: UnitOption, instance: RosterBrigadeInstance, 
       .reduce((s, { line }) => s + line.qty, 0);
     allowed = Math.min(allowed, Math.floor(count / o.limit.per.ratio));
   }
+  if (o.limit?.share) {
+    const ids = new Set(o.limit.share.unitIds ?? o.appliesTo);
+    const count = limitScope(o, instance, army)
+      .flatMap((bi) => brigadeUnitLines(bi))
+      .filter(({ line }) => ids.has(line.unitId))
+      .reduce((s, { line }) => s + line.qty, 0);
+    allowed = Math.min(allowed, shareOf(count, o.limit.share.fraction));
+  }
   return allowed;
 }
 
@@ -207,7 +216,8 @@ const NOUNS: Record<string, [string, string]> = {
  */
 export function unitNoun(nation: Nation, unitIds: string[], count: number): string {
   const categories = new Set(unitIds.map((id) => nation.units.find((u) => u.id === id)?.category));
-  const [one, many] = (categories.size === 1 && NOUNS[[...categories][0] ?? ""]) || ["unit", "units"];
+  const category = categories.size === 1 ? ([...categories][0] ?? "") : "";
+  const [one, many] = (category && (nation.unitNouns?.[category as keyof typeof nation.unitNouns] ?? NOUNS[category])) || ["unit", "units"];
   return count === 1 ? one : many;
 }
 
@@ -220,6 +230,11 @@ export function limitText(nation: Nation, o: UnitOption): string | null {
     return ratio === 2
       ? `up to half of the ${unitNoun(nation, unitIds, 2)}${o.limit.armyWide ? " in the army" : " in the brigade"}`
       : `1 per ${ratio} ${noun}${o.limit.armyWide ? " in the army" : ""}`;
+  }
+  if (o.limit?.share) {
+    const { fraction } = o.limit.share;
+    const unitIds = o.limit.share.unitIds ?? o.appliesTo;
+    return `up to ${fractionText(fraction)} of the ${unitNoun(nation, unitIds, 2)}${o.limit.armyWide ? " in the army" : " in the brigade"}`;
   }
   if (o.limit?.max !== undefined) return `${o.limit.max} ${where}`;
   return null;

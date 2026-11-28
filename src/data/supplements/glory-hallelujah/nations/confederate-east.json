@@ -1,0 +1,2795 @@
+{
+  "id": "confederate-east",
+  "name": "Confederate, Eastern Theatre",
+  "blurb": "The Army of Northern Virginia and the Confederate forces in the East, from First Manassas to Appomattox.",
+  "flagFile": "/flags/csa-1861.svg",
+  "periods": [
+    {
+      "id": "1861",
+      "label": "1861",
+      "years": ""
+    },
+    {
+      "id": "1862",
+      "label": "1862",
+      "years": ""
+    },
+    {
+      "id": "1863",
+      "label": "1863",
+      "years": ""
+    },
+    {
+      "id": "1864",
+      "label": "1864",
+      "years": ""
+    },
+    {
+      "id": "1865",
+      "label": "1865",
+      "years": ""
+    }
+  ],
+  "unitNouns": {
+    "Infantry": ["infantry regiment", "infantry regiments"],
+    "Cavalry": ["cavalry regiment", "cavalry regiments"]
+  },
+  "units": [
+    {
+      "id": "ce-commanding-general",
+      "name": "Commanding General",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Staff rating 7",
+          "cost": 60,
+          "staffRating": 7,
+          "periods": ["1861", "1862", "1863", "1864"]
+        },
+        {
+          "label": "Staff rating 7 (1865)",
+          "cost": 70,
+          "staffRating": 7,
+          "periods": ["1865"]
+        },
+        {
+          "label": "Staff rating 8",
+          "cost": 70,
+          "staffRating": 8
+        },
+        {
+          "label": "Staff rating 9",
+          "cost": 85,
+          "staffRating": 9
+        }
+      ]
+    },
+    {
+      "id": "ce-brigade-general",
+      "name": "Brigade General",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Staff rating 7",
+          "cost": 60,
+          "staffRating": 7,
+          "periods": ["1861", "1862", "1863", "1864"]
+        },
+        {
+          "label": "Staff rating 7 (1865)",
+          "cost": 70,
+          "staffRating": 7,
+          "periods": ["1865"]
+        },
+        {
+          "label": "Staff rating 8",
+          "cost": 70,
+          "staffRating": 8
+        },
+        {
+          "label": "Staff rating 9",
+          "cost": 85,
+          "staffRating": 9
+        }
+      ]
+    },
+    {
+      "id": "ce-inf-sb-s2",
+      "name": "Smoothbore Musket Infantry (Stamina 2)",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "2",
+      "cost": 32
+    },
+    {
+      "id": "ce-inf-rm-s2",
+      "name": "Rifled Musket Infantry (Stamina 2)",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Rifled Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "2",
+      "cost": 35
+    },
+    {
+      "id": "ce-inf-sb-s3",
+      "name": "Smoothbore Musket Infantry (Stamina 3)",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "3",
+      "cost": 36
+    },
+    {
+      "id": "ce-inf-rm-s3",
+      "name": "Rifled Musket Infantry (Stamina 3)",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Rifled Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "3",
+      "cost": 39
+    },
+    {
+      "id": "ce-cav-sp-s2",
+      "name": "Shotguns and Pistols Cavalry (Stamina 2)",
+      "category": "Cavalry",
+      "type": "Cavalry",
+      "armament": "Shotguns and Pistols",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "2",
+      "cost": 32
+    },
+    {
+      "id": "ce-cav-sbc-s2",
+      "name": "Smoothbore Carbine Cavalry (Stamina 2)",
+      "category": "Cavalry",
+      "type": "Cavalry",
+      "armament": "Smoothbore Carbine",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "2",
+      "cost": 35
+    },
+    {
+      "id": "ce-cav-rc-s2",
+      "name": "Rifled Carbine Cavalry (Stamina 2)",
+      "category": "Cavalry",
+      "type": "Cavalry",
+      "armament": "Rifled Carbine",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "2",
+      "cost": 38
+    },
+    {
+      "id": "ce-cav-sp-s3",
+      "name": "Shotguns and Pistols Cavalry (Stamina 3)",
+      "category": "Cavalry",
+      "type": "Cavalry",
+      "armament": "Shotguns and Pistols",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "3",
+      "cost": 36
+    },
+    {
+      "id": "ce-cav-sbc-s3",
+      "name": "Smoothbore Carbine Cavalry (Stamina 3)",
+      "category": "Cavalry",
+      "type": "Cavalry",
+      "armament": "Smoothbore Carbine",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "3",
+      "cost": 39
+    },
+    {
+      "id": "ce-cav-rc-s3",
+      "name": "Rifled Carbine Cavalry (Stamina 3)",
+      "category": "Cavalry",
+      "type": "Cavalry",
+      "armament": "Rifled Carbine",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "3",
+      "cost": 42
+    },
+    {
+      "id": "ce-art-6pdr",
+      "name": "6 pdr Smoothbore Battery",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "6 pdr Smoothbore",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "4+",
+      "stamina": "2",
+      "cost": 23
+    },
+    {
+      "id": "ce-art-how",
+      "name": "12 pdr Howitzer Battery",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "12 pdr Howitzer",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "4+",
+      "stamina": "2",
+      "special": ["Howitzer: ignores overhead fire restrictions"],
+      "cost": 28
+    },
+    {
+      "id": "ce-art-3in6",
+      "name": "3\" Rifle Battery (6 guns)",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "3\" Rifle",
+      "handToHand": "1",
+      "shooting": "4-3-1",
+      "morale": "4+",
+      "stamina": "2",
+      "special": ["Six-gun battery"],
+      "cost": 41
+    },
+    {
+      "id": "ce-inf-rm-m3-s3",
+      "name": "Rifled Musket Infantry (Morale 3+, Stamina 3)",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Rifled Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "3+",
+      "stamina": "3",
+      "cost": 43
+    },
+    {
+      "id": "ce-cav-rc-m3-s3",
+      "name": "Rifled Carbine Cavalry (Morale 3+, Stamina 3)",
+      "category": "Cavalry",
+      "type": "Cavalry",
+      "armament": "Rifled Carbine",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "3+",
+      "stamina": "3",
+      "cost": 46
+    },
+    {
+      "id": "ce-art-12pdr",
+      "name": "12 pdr Smoothbore Battery",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "12 pdr Smoothbore",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "4+",
+      "stamina": "2",
+      "cost": 27
+    },
+    {
+      "id": "ce-art-how-32",
+      "name": "12 pdr Howitzer Battery",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "12 pdr Howitzer",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "4+",
+      "stamina": "2",
+      "special": ["Howitzer: ignores overhead fire restrictions"],
+      "cost": 32
+    },
+    {
+      "id": "ce-art-3in",
+      "name": "3\" Rifle Battery",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "3\" Rifle",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "4+",
+      "stamina": "2",
+      "cost": 41
+    },
+    {
+      "id": "ce-cav-rc-s2-41",
+      "name": "Rifled Carbine Cavalry (Stamina 2)",
+      "category": "Cavalry",
+      "type": "Cavalry",
+      "armament": "Rifled Carbine",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "2",
+      "cost": 41
+    },
+    {
+      "id": "ce-art-3in-31",
+      "name": "3\" Rifle Battery",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "3\" Rifle",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "4+",
+      "stamina": "2",
+      "cost": 31
+    },
+    {
+      "id": "ce-inf-rm-s3-36",
+      "name": "Rifled Musket Infantry (Stamina 3)",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Rifled Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "3",
+      "cost": 36
+    },
+    {
+      "id": "ce-cav-rm-s2",
+      "name": "Rifled Musket Cavalry (Stamina 2)",
+      "category": "Cavalry",
+      "type": "Cavalry",
+      "armament": "Rifled Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "2",
+      "cost": 41
+    },
+    {
+      "id": "ce-cav-rm-s3",
+      "name": "Rifled Musket Cavalry (Stamina 3)",
+      "category": "Cavalry",
+      "type": "Cavalry",
+      "armament": "Rifled Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "3",
+      "cost": 45
+    },
+    {
+      "id": "ce-cav-rm-m3-s3",
+      "name": "Rifled Musket Cavalry (Morale 3+, Stamina 3)",
+      "category": "Cavalry",
+      "type": "Cavalry",
+      "armament": "Rifled Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "3+",
+      "stamina": "3",
+      "cost": 49
+    },
+    {
+      "id": "ce-art-12pdr6",
+      "name": "12 pdr Smoothbore Battery (6 guns)",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "12 pdr Smoothbore",
+      "handToHand": "1",
+      "shooting": "5-3-1",
+      "morale": "4+",
+      "stamina": "2",
+      "special": ["Six-gun battery"],
+      "cost": 37
+    },
+    {
+      "id": "ce-cav-rm-s2-35",
+      "name": "Rifled Musket Cavalry (Stamina 2)",
+      "category": "Cavalry",
+      "type": "Cavalry",
+      "armament": "Rifled Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "2",
+      "cost": 35
+    },
+    {
+      "id": "ce-cav-rm-s3-41",
+      "name": "Rifled Musket Cavalry (Stamina 3)",
+      "category": "Cavalry",
+      "type": "Cavalry",
+      "armament": "Rifled Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "3",
+      "cost": 41
+    }
+  ],
+  "brigades": [
+    {
+      "id": "ce-infantry-brigade",
+      "name": "Infantry Brigade",
+      "min": 0,
+      "max": 30,
+      "commanderUnitId": "ce-brigade-general",
+      "slots": [
+        {
+          "label": "Infantry Regiments",
+          "unitIds": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36"],
+          "min": 2,
+          "max": 6,
+          "unitPeriods": {
+            "ce-inf-sb-s2": ["1861", "1862", "1863"],
+            "ce-inf-sb-s3": ["1861", "1862", "1863"],
+            "ce-inf-rm-s3": ["1861", "1862", "1863", "1865"],
+            "ce-inf-rm-m3-s3": ["1862", "1864"],
+            "ce-inf-rm-s3-36": ["1864"]
+          }
+        },
+        {
+          "label": "Attached Batteries",
+          "unitIds": ["ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"],
+          "min": 0,
+          "max": 1,
+          "unitPeriods": {
+            "ce-art-6pdr": ["1861", "1862", "1863"],
+            "ce-art-how": ["1861"],
+            "ce-art-3in6": ["1861", "1864", "1865"],
+            "ce-art-12pdr": ["1862", "1863", "1864", "1865"],
+            "ce-art-how-32": ["1862", "1863"],
+            "ce-art-3in": ["1862"],
+            "ce-art-3in-31": ["1863", "1864", "1865"],
+            "ce-art-12pdr6": ["1864", "1865"]
+          }
+        }
+      ],
+      "options": [
+        {
+          "id": "unreliable",
+          "label": "Unreliable",
+          "cost": -5,
+          "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"],
+          "group": "special",
+          "addSpecial": ["Unreliable"],
+          "periods": ["1861", "1862"],
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "share": {
+                  "fraction": 0.5
+                },
+                "armyWide": true
+              }
+            }
+          }
+        },
+        {
+          "id": "freshly-raised",
+          "label": "Freshly Raised",
+          "cost": -3,
+          "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41"],
+          "group": "special",
+          "addSpecial": ["Freshly Raised"],
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "share": {
+                  "fraction": 0.25
+                },
+                "armyWide": true
+              }
+            },
+            "1863": {
+              "limit": {
+                "share": {
+                  "fraction": 0.25
+                },
+                "armyWide": true
+              }
+            },
+            "1864": {
+              "limit": {
+                "share": {
+                  "fraction": 0.25
+                },
+                "armyWide": true
+              }
+            },
+            "1865": {
+              "limit": {
+                "share": {
+                  "fraction": 0.5
+                },
+                "armyWide": true
+              }
+            }
+          }
+        },
+        {
+          "id": "hand-to-hand-5",
+          "label": "Hand-to-Hand 5",
+          "cost": -1,
+          "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s2-35"],
+          "group": "special",
+          "statBonus": {
+            "handToHand": -1
+          },
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "share": {
+                  "fraction": 0.5
+                },
+                "armyWide": true
+              }
+            },
+            "1863": {
+              "limit": {
+                "share": {
+                  "fraction": 0.25
+                },
+                "armyWide": true
+              }
+            }
+          }
+        },
+        {
+          "id": "hand-to-hand-4",
+          "label": "Hand-to-Hand 4",
+          "cost": -2,
+          "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s2-35"],
+          "group": "special",
+          "statBonus": {
+            "handToHand": -2
+          },
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "share": {
+                  "fraction": 0.5
+                },
+                "armyWide": true
+              }
+            },
+            "1863": {
+              "limit": {
+                "share": {
+                  "fraction": 0.25
+                },
+                "armyWide": true
+              }
+            },
+            "1864": {
+              "limit": {
+                "share": {
+                  "fraction": 0.5
+                },
+                "armyWide": true
+              }
+            }
+          }
+        },
+        {
+          "id": "wavering",
+          "label": "Wavering",
+          "cost": -4,
+          "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s2-35", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"],
+          "group": "special",
+          "addSpecial": ["Wavering"],
+          "limit": {
+            "armyWide": true,
+            "sharedWith": ["wavering-3"]
+          },
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering-3"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s2-35", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.25
+                }
+              }
+            },
+            "1863": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering-3"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s2-35", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.25
+                }
+              }
+            },
+            "1864": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering-3"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s2-35", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.25
+                }
+              }
+            },
+            "1865": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering-3"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s2-35", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.5
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "wavering-3",
+          "label": "Wavering",
+          "cost": -6,
+          "appliesTo": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+          "group": "special",
+          "addSpecial": ["Wavering"],
+          "limit": {
+            "armyWide": true,
+            "sharedWith": ["wavering"]
+          },
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s2-35", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.25
+                }
+              }
+            },
+            "1863": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s2-35", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.25
+                }
+              }
+            },
+            "1864": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s2-35", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.25
+                }
+              }
+            },
+            "1865": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s2-35", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.5
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "tough-fighters",
+          "label": "Tough Fighters",
+          "cost": 1,
+          "appliesTo": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36"],
+          "group": "special",
+          "addSpecial": ["Tough Fighters"],
+          "limit": {
+            "armyWide": true,
+            "sharedWith": ["tough-fighters-cavalry"],
+            "share": {
+              "unitIds": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+              "fraction": 0.25
+            }
+          },
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["tough-fighters-cavalry"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.5
+                }
+              }
+            },
+            "1863": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["tough-fighters-cavalry"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.5
+                }
+              }
+            },
+            "1864": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["tough-fighters-cavalry"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.5
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "tough-fighters-cavalry",
+          "label": "Tough Fighters",
+          "cost": 2,
+          "appliesTo": ["ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+          "group": "special",
+          "addSpecial": ["Tough Fighters"],
+          "limit": {
+            "armyWide": true,
+            "sharedWith": ["tough-fighters"],
+            "share": {
+              "unitIds": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+              "fraction": 0.25
+            }
+          },
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["tough-fighters"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.5
+                }
+              }
+            },
+            "1863": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["tough-fighters"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.5
+                }
+              }
+            },
+            "1864": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["tough-fighters"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.5
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "rebel-yell",
+          "label": "Rebel Yell",
+          "cost": 3,
+          "appliesTo": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+          "group": "special",
+          "addSpecial": ["Rebel Yell"],
+          "limit": {
+            "share": {
+              "fraction": 0.5
+            },
+            "armyWide": true
+          },
+          "periods": ["1861", "1862", "1863"],
+          "periodOverrides": {
+            "1862": {
+              "limit": null
+            },
+            "1863": {
+              "limit": null
+            }
+          }
+        },
+        {
+          "id": "brave",
+          "label": "Brave",
+          "cost": 3,
+          "appliesTo": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+          "group": "special",
+          "addSpecial": ["Brave"],
+          "limit": {
+            "share": {
+              "fraction": 0.25
+            },
+            "armyWide": true
+          },
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "share": {
+                  "fraction": 0.5
+                },
+                "armyWide": true
+              }
+            },
+            "1863": {
+              "limit": {
+                "share": {
+                  "fraction": 0.5
+                },
+                "armyWide": true
+              }
+            },
+            "1864": {
+              "cost": 5,
+              "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"],
+              "limit": {
+                "share": {
+                  "fraction": 0.5
+                },
+                "armyWide": true
+              }
+            },
+            "1865": {
+              "cost": 5,
+              "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"]
+            }
+          }
+        },
+        {
+          "id": "multiple-weapons-7",
+          "label": "Sabre and revolver (Hand-to-Hand 7)",
+          "cost": 2,
+          "appliesTo": ["ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41"],
+          "group": "special",
+          "statBonus": {
+            "handToHand": 1
+          }
+        },
+        {
+          "id": "multiple-weapons-8",
+          "label": "Sabre and revolver (Hand-to-Hand 8)",
+          "cost": 4,
+          "appliesTo": ["ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41"],
+          "group": "special",
+          "statBonus": {
+            "handToHand": 2
+          }
+        },
+        {
+          "id": "horse-artillery",
+          "label": "Horse Artillery",
+          "cost": 5,
+          "appliesTo": ["ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"],
+          "group": "special",
+          "addSpecial": ["Horse Artillery"],
+          "limit": {
+            "max": 2,
+            "armyWide": true
+          },
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "max": 5,
+                "armyWide": true
+              }
+            },
+            "1863": {
+              "limit": {
+                "max": 6,
+                "armyWide": true
+              }
+            },
+            "1864": {
+              "limit": {
+                "max": 5,
+                "armyWide": true
+              }
+            }
+          }
+        },
+        {
+          "id": "seen-the-elephant",
+          "label": "Seen the Elephant",
+          "cost": -2,
+          "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41"],
+          "group": "special",
+          "addSpecial": ["Seen the Elephant"],
+          "limit": {
+            "share": {
+              "fraction": 0.25
+            },
+            "armyWide": true
+          },
+          "periods": ["1863", "1864", "1865"],
+          "periodOverrides": {
+            "1864": {
+              "limit": null
+            },
+            "1865": {
+              "limit": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ce-cavalry-brigade",
+      "name": "Cavalry Brigade",
+      "min": 0,
+      "max": 30,
+      "commanderUnitId": "ce-brigade-general",
+      "slots": [
+        {
+          "label": "Cavalry Regiments",
+          "unitIds": ["ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41"],
+          "min": 2,
+          "max": 6,
+          "unitPeriods": {
+            "ce-cav-sp-s2": ["1861", "1862"],
+            "ce-cav-sbc-s2": ["1861", "1862", "1863"],
+            "ce-cav-rc-s2": ["1861", "1862"],
+            "ce-cav-sp-s3": ["1861", "1862"],
+            "ce-cav-sbc-s3": ["1861", "1862", "1863"],
+            "ce-cav-rc-s3": ["1861", "1862", "1863"],
+            "ce-cav-rc-m3-s3": ["1862", "1863"],
+            "ce-cav-rc-s2-41": ["1863"],
+            "ce-cav-rm-s2": ["1864"],
+            "ce-cav-rm-s3": ["1864"],
+            "ce-cav-rm-m3-s3": ["1864"],
+            "ce-cav-rm-s2-35": ["1865"],
+            "ce-cav-rm-s3-41": ["1865"]
+          }
+        },
+        {
+          "label": "Attached Batteries",
+          "unitIds": ["ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"],
+          "min": 0,
+          "max": 1,
+          "unitPeriods": {
+            "ce-art-6pdr": ["1861", "1862", "1863"],
+            "ce-art-how": ["1861"],
+            "ce-art-3in6": ["1861", "1864", "1865"],
+            "ce-art-12pdr": ["1862", "1863", "1864", "1865"],
+            "ce-art-how-32": ["1862", "1863"],
+            "ce-art-3in": ["1862"],
+            "ce-art-3in-31": ["1863", "1864", "1865"],
+            "ce-art-12pdr6": ["1864", "1865"]
+          }
+        }
+      ],
+      "options": [
+        {
+          "id": "unreliable",
+          "label": "Unreliable",
+          "cost": -5,
+          "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"],
+          "group": "special",
+          "addSpecial": ["Unreliable"],
+          "periods": ["1861", "1862"],
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "share": {
+                  "fraction": 0.5
+                },
+                "armyWide": true
+              }
+            }
+          }
+        },
+        {
+          "id": "freshly-raised",
+          "label": "Freshly Raised",
+          "cost": -3,
+          "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41"],
+          "group": "special",
+          "addSpecial": ["Freshly Raised"],
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "share": {
+                  "fraction": 0.25
+                },
+                "armyWide": true
+              }
+            },
+            "1863": {
+              "limit": {
+                "share": {
+                  "fraction": 0.25
+                },
+                "armyWide": true
+              }
+            },
+            "1864": {
+              "limit": {
+                "share": {
+                  "fraction": 0.25
+                },
+                "armyWide": true
+              }
+            },
+            "1865": {
+              "limit": {
+                "share": {
+                  "fraction": 0.5
+                },
+                "armyWide": true
+              }
+            }
+          }
+        },
+        {
+          "id": "hand-to-hand-5",
+          "label": "Hand-to-Hand 5",
+          "cost": -1,
+          "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s2-35"],
+          "group": "special",
+          "statBonus": {
+            "handToHand": -1
+          },
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "share": {
+                  "fraction": 0.5
+                },
+                "armyWide": true
+              }
+            },
+            "1863": {
+              "limit": {
+                "share": {
+                  "fraction": 0.25
+                },
+                "armyWide": true
+              }
+            }
+          }
+        },
+        {
+          "id": "hand-to-hand-4",
+          "label": "Hand-to-Hand 4",
+          "cost": -2,
+          "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s2-35"],
+          "group": "special",
+          "statBonus": {
+            "handToHand": -2
+          },
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "share": {
+                  "fraction": 0.5
+                },
+                "armyWide": true
+              }
+            },
+            "1863": {
+              "limit": {
+                "share": {
+                  "fraction": 0.25
+                },
+                "armyWide": true
+              }
+            },
+            "1864": {
+              "limit": {
+                "share": {
+                  "fraction": 0.5
+                },
+                "armyWide": true
+              }
+            }
+          }
+        },
+        {
+          "id": "wavering",
+          "label": "Wavering",
+          "cost": -4,
+          "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s2-35", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"],
+          "group": "special",
+          "addSpecial": ["Wavering"],
+          "limit": {
+            "armyWide": true,
+            "sharedWith": ["wavering-3"]
+          },
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering-3"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s2-35", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.25
+                }
+              }
+            },
+            "1863": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering-3"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s2-35", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.25
+                }
+              }
+            },
+            "1864": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering-3"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s2-35", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.25
+                }
+              }
+            },
+            "1865": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering-3"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s2-35", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.5
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "wavering-3",
+          "label": "Wavering",
+          "cost": -6,
+          "appliesTo": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+          "group": "special",
+          "addSpecial": ["Wavering"],
+          "limit": {
+            "armyWide": true,
+            "sharedWith": ["wavering"]
+          },
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s2-35", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.25
+                }
+              }
+            },
+            "1863": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s2-35", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.25
+                }
+              }
+            },
+            "1864": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s2-35", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.25
+                }
+              }
+            },
+            "1865": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s2-35", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.5
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "tough-fighters",
+          "label": "Tough Fighters",
+          "cost": 1,
+          "appliesTo": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36"],
+          "group": "special",
+          "addSpecial": ["Tough Fighters"],
+          "limit": {
+            "armyWide": true,
+            "sharedWith": ["tough-fighters-cavalry"],
+            "share": {
+              "unitIds": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+              "fraction": 0.25
+            }
+          },
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["tough-fighters-cavalry"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.5
+                }
+              }
+            },
+            "1863": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["tough-fighters-cavalry"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.5
+                }
+              }
+            },
+            "1864": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["tough-fighters-cavalry"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.5
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "tough-fighters-cavalry",
+          "label": "Tough Fighters",
+          "cost": 2,
+          "appliesTo": ["ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+          "group": "special",
+          "addSpecial": ["Tough Fighters"],
+          "limit": {
+            "armyWide": true,
+            "sharedWith": ["tough-fighters"],
+            "share": {
+              "unitIds": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+              "fraction": 0.25
+            }
+          },
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["tough-fighters"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.5
+                }
+              }
+            },
+            "1863": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["tough-fighters"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.5
+                }
+              }
+            },
+            "1864": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["tough-fighters"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.5
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "rebel-yell",
+          "label": "Rebel Yell",
+          "cost": 3,
+          "appliesTo": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+          "group": "special",
+          "addSpecial": ["Rebel Yell"],
+          "limit": {
+            "share": {
+              "fraction": 0.5
+            },
+            "armyWide": true
+          },
+          "periods": ["1861", "1862", "1863"],
+          "periodOverrides": {
+            "1862": {
+              "limit": null
+            },
+            "1863": {
+              "limit": null
+            }
+          }
+        },
+        {
+          "id": "brave",
+          "label": "Brave",
+          "cost": 3,
+          "appliesTo": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+          "group": "special",
+          "addSpecial": ["Brave"],
+          "limit": {
+            "share": {
+              "fraction": 0.25
+            },
+            "armyWide": true
+          },
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "share": {
+                  "fraction": 0.5
+                },
+                "armyWide": true
+              }
+            },
+            "1863": {
+              "limit": {
+                "share": {
+                  "fraction": 0.5
+                },
+                "armyWide": true
+              }
+            },
+            "1864": {
+              "cost": 5,
+              "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"],
+              "limit": {
+                "share": {
+                  "fraction": 0.5
+                },
+                "armyWide": true
+              }
+            },
+            "1865": {
+              "cost": 5,
+              "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"]
+            }
+          }
+        },
+        {
+          "id": "multiple-weapons-7",
+          "label": "Sabre and revolver (Hand-to-Hand 7)",
+          "cost": 2,
+          "appliesTo": ["ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41"],
+          "group": "special",
+          "statBonus": {
+            "handToHand": 1
+          }
+        },
+        {
+          "id": "multiple-weapons-8",
+          "label": "Sabre and revolver (Hand-to-Hand 8)",
+          "cost": 4,
+          "appliesTo": ["ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41"],
+          "group": "special",
+          "statBonus": {
+            "handToHand": 2
+          }
+        },
+        {
+          "id": "horse-artillery",
+          "label": "Horse Artillery",
+          "cost": 5,
+          "appliesTo": ["ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"],
+          "group": "special",
+          "addSpecial": ["Horse Artillery"],
+          "limit": {
+            "max": 2,
+            "armyWide": true
+          },
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "max": 5,
+                "armyWide": true
+              }
+            },
+            "1863": {
+              "limit": {
+                "max": 6,
+                "armyWide": true
+              }
+            },
+            "1864": {
+              "limit": {
+                "max": 5,
+                "armyWide": true
+              }
+            }
+          }
+        },
+        {
+          "id": "seen-the-elephant",
+          "label": "Seen the Elephant",
+          "cost": -2,
+          "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41"],
+          "group": "special",
+          "addSpecial": ["Seen the Elephant"],
+          "limit": {
+            "share": {
+              "fraction": 0.25
+            },
+            "armyWide": true
+          },
+          "periods": ["1863", "1864", "1865"],
+          "periodOverrides": {
+            "1864": {
+              "limit": null
+            },
+            "1865": {
+              "limit": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ce-artillery-brigade",
+      "name": "Artillery Battalion",
+      "min": 0,
+      "max": 30,
+      "commanderUnitId": "ce-brigade-general",
+      "slots": [
+        {
+          "label": "Batteries",
+          "unitIds": ["ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"],
+          "min": 2,
+          "max": 6,
+          "unitPeriods": {
+            "ce-art-6pdr": ["1861", "1862", "1863"],
+            "ce-art-how": ["1861"],
+            "ce-art-3in6": ["1861", "1864", "1865"],
+            "ce-art-12pdr": ["1862", "1863", "1864", "1865"],
+            "ce-art-how-32": ["1862", "1863"],
+            "ce-art-3in": ["1862"],
+            "ce-art-3in-31": ["1863", "1864", "1865"],
+            "ce-art-12pdr6": ["1864", "1865"]
+          },
+          "periodOverrides": {
+            "1863": {
+              "max": 4
+            },
+            "1864": {
+              "max": 4
+            },
+            "1865": {
+              "max": 4
+            }
+          }
+        }
+      ],
+      "options": [
+        {
+          "id": "unreliable",
+          "label": "Unreliable",
+          "cost": -5,
+          "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"],
+          "group": "special",
+          "addSpecial": ["Unreliable"],
+          "periods": ["1861", "1862"],
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "share": {
+                  "fraction": 0.5
+                },
+                "armyWide": true
+              }
+            }
+          }
+        },
+        {
+          "id": "freshly-raised",
+          "label": "Freshly Raised",
+          "cost": -3,
+          "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41"],
+          "group": "special",
+          "addSpecial": ["Freshly Raised"],
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "share": {
+                  "fraction": 0.25
+                },
+                "armyWide": true
+              }
+            },
+            "1863": {
+              "limit": {
+                "share": {
+                  "fraction": 0.25
+                },
+                "armyWide": true
+              }
+            },
+            "1864": {
+              "limit": {
+                "share": {
+                  "fraction": 0.25
+                },
+                "armyWide": true
+              }
+            },
+            "1865": {
+              "limit": {
+                "share": {
+                  "fraction": 0.5
+                },
+                "armyWide": true
+              }
+            }
+          }
+        },
+        {
+          "id": "hand-to-hand-5",
+          "label": "Hand-to-Hand 5",
+          "cost": -1,
+          "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s2-35"],
+          "group": "special",
+          "statBonus": {
+            "handToHand": -1
+          },
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "share": {
+                  "fraction": 0.5
+                },
+                "armyWide": true
+              }
+            },
+            "1863": {
+              "limit": {
+                "share": {
+                  "fraction": 0.25
+                },
+                "armyWide": true
+              }
+            }
+          }
+        },
+        {
+          "id": "hand-to-hand-4",
+          "label": "Hand-to-Hand 4",
+          "cost": -2,
+          "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s2-35"],
+          "group": "special",
+          "statBonus": {
+            "handToHand": -2
+          },
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "share": {
+                  "fraction": 0.5
+                },
+                "armyWide": true
+              }
+            },
+            "1863": {
+              "limit": {
+                "share": {
+                  "fraction": 0.25
+                },
+                "armyWide": true
+              }
+            },
+            "1864": {
+              "limit": {
+                "share": {
+                  "fraction": 0.5
+                },
+                "armyWide": true
+              }
+            }
+          }
+        },
+        {
+          "id": "wavering",
+          "label": "Wavering",
+          "cost": -4,
+          "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s2-35", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"],
+          "group": "special",
+          "addSpecial": ["Wavering"],
+          "limit": {
+            "armyWide": true,
+            "sharedWith": ["wavering-3"]
+          },
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering-3"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s2-35", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.25
+                }
+              }
+            },
+            "1863": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering-3"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s2-35", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.25
+                }
+              }
+            },
+            "1864": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering-3"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s2-35", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.25
+                }
+              }
+            },
+            "1865": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering-3"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s2-35", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.5
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "wavering-3",
+          "label": "Wavering",
+          "cost": -6,
+          "appliesTo": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+          "group": "special",
+          "addSpecial": ["Wavering"],
+          "limit": {
+            "armyWide": true,
+            "sharedWith": ["wavering"]
+          },
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s2-35", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.25
+                }
+              }
+            },
+            "1863": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s2-35", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.25
+                }
+              }
+            },
+            "1864": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s2-35", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.25
+                }
+              }
+            },
+            "1865": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s2-35", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.5
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "tough-fighters",
+          "label": "Tough Fighters",
+          "cost": 1,
+          "appliesTo": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36"],
+          "group": "special",
+          "addSpecial": ["Tough Fighters"],
+          "limit": {
+            "armyWide": true,
+            "sharedWith": ["tough-fighters-cavalry"],
+            "share": {
+              "unitIds": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+              "fraction": 0.25
+            }
+          },
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["tough-fighters-cavalry"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.5
+                }
+              }
+            },
+            "1863": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["tough-fighters-cavalry"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.5
+                }
+              }
+            },
+            "1864": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["tough-fighters-cavalry"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.5
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "tough-fighters-cavalry",
+          "label": "Tough Fighters",
+          "cost": 2,
+          "appliesTo": ["ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+          "group": "special",
+          "addSpecial": ["Tough Fighters"],
+          "limit": {
+            "armyWide": true,
+            "sharedWith": ["tough-fighters"],
+            "share": {
+              "unitIds": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+              "fraction": 0.25
+            }
+          },
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["tough-fighters"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.5
+                }
+              }
+            },
+            "1863": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["tough-fighters"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.5
+                }
+              }
+            },
+            "1864": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["tough-fighters"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.5
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "rebel-yell",
+          "label": "Rebel Yell",
+          "cost": 3,
+          "appliesTo": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+          "group": "special",
+          "addSpecial": ["Rebel Yell"],
+          "limit": {
+            "share": {
+              "fraction": 0.5
+            },
+            "armyWide": true
+          },
+          "periods": ["1861", "1862", "1863"],
+          "periodOverrides": {
+            "1862": {
+              "limit": null
+            },
+            "1863": {
+              "limit": null
+            }
+          }
+        },
+        {
+          "id": "brave",
+          "label": "Brave",
+          "cost": 3,
+          "appliesTo": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+          "group": "special",
+          "addSpecial": ["Brave"],
+          "limit": {
+            "share": {
+              "fraction": 0.25
+            },
+            "armyWide": true
+          },
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "share": {
+                  "fraction": 0.5
+                },
+                "armyWide": true
+              }
+            },
+            "1863": {
+              "limit": {
+                "share": {
+                  "fraction": 0.5
+                },
+                "armyWide": true
+              }
+            },
+            "1864": {
+              "cost": 5,
+              "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"],
+              "limit": {
+                "share": {
+                  "fraction": 0.5
+                },
+                "armyWide": true
+              }
+            },
+            "1865": {
+              "cost": 5,
+              "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"]
+            }
+          }
+        },
+        {
+          "id": "multiple-weapons-7",
+          "label": "Sabre and revolver (Hand-to-Hand 7)",
+          "cost": 2,
+          "appliesTo": ["ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41"],
+          "group": "special",
+          "statBonus": {
+            "handToHand": 1
+          }
+        },
+        {
+          "id": "multiple-weapons-8",
+          "label": "Sabre and revolver (Hand-to-Hand 8)",
+          "cost": 4,
+          "appliesTo": ["ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41"],
+          "group": "special",
+          "statBonus": {
+            "handToHand": 2
+          }
+        },
+        {
+          "id": "horse-artillery",
+          "label": "Horse Artillery",
+          "cost": 5,
+          "appliesTo": ["ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"],
+          "group": "special",
+          "addSpecial": ["Horse Artillery"],
+          "limit": {
+            "max": 2,
+            "armyWide": true
+          },
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "max": 5,
+                "armyWide": true
+              }
+            },
+            "1863": {
+              "limit": {
+                "max": 6,
+                "armyWide": true
+              }
+            },
+            "1864": {
+              "limit": {
+                "max": 5,
+                "armyWide": true
+              }
+            }
+          }
+        },
+        {
+          "id": "seen-the-elephant",
+          "label": "Seen the Elephant",
+          "cost": -2,
+          "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41"],
+          "group": "special",
+          "addSpecial": ["Seen the Elephant"],
+          "limit": {
+            "share": {
+              "fraction": 0.25
+            },
+            "armyWide": true
+          },
+          "periods": ["1863", "1864", "1865"],
+          "periodOverrides": {
+            "1864": {
+              "limit": null
+            },
+            "1865": {
+              "limit": null
+            }
+          }
+        }
+      ],
+      "periods": ["1862", "1863", "1864", "1865"]
+    },
+    {
+      "id": "ce-legion",
+      "name": "Legion",
+      "min": 0,
+      "max": 1,
+      "commanderUnitId": "ce-brigade-general",
+      "periods": ["1861", "1862"],
+      "slots": [
+        {
+          "label": "Infantry Regiment",
+          "unitIds": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36"],
+          "min": 1,
+          "max": 1,
+          "unitPeriods": {
+            "ce-inf-sb-s2": ["1861", "1862", "1863"],
+            "ce-inf-sb-s3": ["1861", "1862", "1863"],
+            "ce-inf-rm-s3": ["1861", "1862", "1863", "1865"],
+            "ce-inf-rm-m3-s3": ["1862", "1864"],
+            "ce-inf-rm-s3-36": ["1864"]
+          }
+        },
+        {
+          "label": "Cavalry Regiment",
+          "unitIds": ["ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41"],
+          "min": 1,
+          "max": 1,
+          "unitPeriods": {
+            "ce-cav-sp-s2": ["1861", "1862"],
+            "ce-cav-sbc-s2": ["1861", "1862", "1863"],
+            "ce-cav-rc-s2": ["1861", "1862"],
+            "ce-cav-sp-s3": ["1861", "1862"],
+            "ce-cav-sbc-s3": ["1861", "1862", "1863"],
+            "ce-cav-rc-s3": ["1861", "1862", "1863"],
+            "ce-cav-rc-m3-s3": ["1862", "1863"],
+            "ce-cav-rc-s2-41": ["1863"],
+            "ce-cav-rm-s2": ["1864"],
+            "ce-cav-rm-s3": ["1864"],
+            "ce-cav-rm-m3-s3": ["1864"],
+            "ce-cav-rm-s2-35": ["1865"],
+            "ce-cav-rm-s3-41": ["1865"]
+          }
+        },
+        {
+          "label": "Battery",
+          "unitIds": ["ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"],
+          "min": 1,
+          "max": 1,
+          "unitPeriods": {
+            "ce-art-6pdr": ["1861", "1862", "1863"],
+            "ce-art-how": ["1861"],
+            "ce-art-3in6": ["1861", "1864", "1865"],
+            "ce-art-12pdr": ["1862", "1863", "1864", "1865"],
+            "ce-art-how-32": ["1862", "1863"],
+            "ce-art-3in": ["1862"],
+            "ce-art-3in-31": ["1863", "1864", "1865"],
+            "ce-art-12pdr6": ["1864", "1865"]
+          }
+        }
+      ],
+      "options": [
+        {
+          "id": "unreliable",
+          "label": "Unreliable",
+          "cost": -5,
+          "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"],
+          "group": "special",
+          "addSpecial": ["Unreliable"],
+          "periods": ["1861", "1862"],
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "share": {
+                  "fraction": 0.5
+                },
+                "armyWide": true
+              }
+            }
+          }
+        },
+        {
+          "id": "freshly-raised",
+          "label": "Freshly Raised",
+          "cost": -3,
+          "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41"],
+          "group": "special",
+          "addSpecial": ["Freshly Raised"],
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "share": {
+                  "fraction": 0.25
+                },
+                "armyWide": true
+              }
+            },
+            "1863": {
+              "limit": {
+                "share": {
+                  "fraction": 0.25
+                },
+                "armyWide": true
+              }
+            },
+            "1864": {
+              "limit": {
+                "share": {
+                  "fraction": 0.25
+                },
+                "armyWide": true
+              }
+            },
+            "1865": {
+              "limit": {
+                "share": {
+                  "fraction": 0.5
+                },
+                "armyWide": true
+              }
+            }
+          }
+        },
+        {
+          "id": "hand-to-hand-5",
+          "label": "Hand-to-Hand 5",
+          "cost": -1,
+          "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s2-35"],
+          "group": "special",
+          "statBonus": {
+            "handToHand": -1
+          },
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "share": {
+                  "fraction": 0.5
+                },
+                "armyWide": true
+              }
+            },
+            "1863": {
+              "limit": {
+                "share": {
+                  "fraction": 0.25
+                },
+                "armyWide": true
+              }
+            }
+          }
+        },
+        {
+          "id": "hand-to-hand-4",
+          "label": "Hand-to-Hand 4",
+          "cost": -2,
+          "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s2-35"],
+          "group": "special",
+          "statBonus": {
+            "handToHand": -2
+          },
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "share": {
+                  "fraction": 0.5
+                },
+                "armyWide": true
+              }
+            },
+            "1863": {
+              "limit": {
+                "share": {
+                  "fraction": 0.25
+                },
+                "armyWide": true
+              }
+            },
+            "1864": {
+              "limit": {
+                "share": {
+                  "fraction": 0.5
+                },
+                "armyWide": true
+              }
+            }
+          }
+        },
+        {
+          "id": "wavering",
+          "label": "Wavering",
+          "cost": -4,
+          "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s2-35", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"],
+          "group": "special",
+          "addSpecial": ["Wavering"],
+          "limit": {
+            "armyWide": true,
+            "sharedWith": ["wavering-3"]
+          },
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering-3"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s2-35", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.25
+                }
+              }
+            },
+            "1863": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering-3"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s2-35", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.25
+                }
+              }
+            },
+            "1864": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering-3"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s2-35", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.25
+                }
+              }
+            },
+            "1865": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering-3"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s2-35", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.5
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "wavering-3",
+          "label": "Wavering",
+          "cost": -6,
+          "appliesTo": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+          "group": "special",
+          "addSpecial": ["Wavering"],
+          "limit": {
+            "armyWide": true,
+            "sharedWith": ["wavering"]
+          },
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s2-35", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.25
+                }
+              }
+            },
+            "1863": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s2-35", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.25
+                }
+              }
+            },
+            "1864": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s2-35", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.25
+                }
+              }
+            },
+            "1865": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s2-35", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.5
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "tough-fighters",
+          "label": "Tough Fighters",
+          "cost": 1,
+          "appliesTo": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36"],
+          "group": "special",
+          "addSpecial": ["Tough Fighters"],
+          "limit": {
+            "armyWide": true,
+            "sharedWith": ["tough-fighters-cavalry"],
+            "share": {
+              "unitIds": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+              "fraction": 0.25
+            }
+          },
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["tough-fighters-cavalry"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.5
+                }
+              }
+            },
+            "1863": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["tough-fighters-cavalry"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.5
+                }
+              }
+            },
+            "1864": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["tough-fighters-cavalry"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.5
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "tough-fighters-cavalry",
+          "label": "Tough Fighters",
+          "cost": 2,
+          "appliesTo": ["ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+          "group": "special",
+          "addSpecial": ["Tough Fighters"],
+          "limit": {
+            "armyWide": true,
+            "sharedWith": ["tough-fighters"],
+            "share": {
+              "unitIds": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+              "fraction": 0.25
+            }
+          },
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["tough-fighters"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.5
+                }
+              }
+            },
+            "1863": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["tough-fighters"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.5
+                }
+              }
+            },
+            "1864": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["tough-fighters"],
+                "share": {
+                  "unitIds": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+                  "fraction": 0.5
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "rebel-yell",
+          "label": "Rebel Yell",
+          "cost": 3,
+          "appliesTo": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+          "group": "special",
+          "addSpecial": ["Rebel Yell"],
+          "limit": {
+            "share": {
+              "fraction": 0.5
+            },
+            "armyWide": true
+          },
+          "periods": ["1861", "1862", "1863"],
+          "periodOverrides": {
+            "1862": {
+              "limit": null
+            },
+            "1863": {
+              "limit": null
+            }
+          }
+        },
+        {
+          "id": "brave",
+          "label": "Brave",
+          "cost": 3,
+          "appliesTo": ["ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s3-41"],
+          "group": "special",
+          "addSpecial": ["Brave"],
+          "limit": {
+            "share": {
+              "fraction": 0.25
+            },
+            "armyWide": true
+          },
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "share": {
+                  "fraction": 0.5
+                },
+                "armyWide": true
+              }
+            },
+            "1863": {
+              "limit": {
+                "share": {
+                  "fraction": 0.5
+                },
+                "armyWide": true
+              }
+            },
+            "1864": {
+              "cost": 5,
+              "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"],
+              "limit": {
+                "share": {
+                  "fraction": 0.5
+                },
+                "armyWide": true
+              }
+            },
+            "1865": {
+              "cost": 5,
+              "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"]
+            }
+          }
+        },
+        {
+          "id": "multiple-weapons-7",
+          "label": "Sabre and revolver (Hand-to-Hand 7)",
+          "cost": 2,
+          "appliesTo": ["ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41"],
+          "group": "special",
+          "statBonus": {
+            "handToHand": 1
+          }
+        },
+        {
+          "id": "multiple-weapons-8",
+          "label": "Sabre and revolver (Hand-to-Hand 8)",
+          "cost": 4,
+          "appliesTo": ["ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41"],
+          "group": "special",
+          "statBonus": {
+            "handToHand": 2
+          }
+        },
+        {
+          "id": "horse-artillery",
+          "label": "Horse Artillery",
+          "cost": 5,
+          "appliesTo": ["ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"],
+          "group": "special",
+          "addSpecial": ["Horse Artillery"],
+          "limit": {
+            "max": 2,
+            "armyWide": true
+          },
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "max": 5,
+                "armyWide": true
+              }
+            },
+            "1863": {
+              "limit": {
+                "max": 6,
+                "armyWide": true
+              }
+            },
+            "1864": {
+              "limit": {
+                "max": 5,
+                "armyWide": true
+              }
+            }
+          }
+        },
+        {
+          "id": "seen-the-elephant",
+          "label": "Seen the Elephant",
+          "cost": -2,
+          "appliesTo": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41"],
+          "group": "special",
+          "addSpecial": ["Seen the Elephant"],
+          "limit": {
+            "share": {
+              "fraction": 0.25
+            },
+            "armyWide": true
+          },
+          "periods": ["1863", "1864", "1865"],
+          "periodOverrides": {
+            "1864": {
+              "limit": null
+            },
+            "1865": {
+              "limit": null
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": ["ce-inf-sb-s3"],
+      "share": {
+        "of": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36"],
+        "fraction": 0.5
+      },
+      "periods": ["1861"],
+      "label": "Smoothbore Musket Infantry (Stamina 3)"
+    },
+    {
+      "unitIds": ["ce-art-how"],
+      "max": 1,
+      "periods": ["1861"],
+      "label": "12 pdr Howitzer Battery"
+    },
+    {
+      "unitIds": ["ce-art-3in6"],
+      "max": 1,
+      "periods": ["1861"],
+      "label": "3\" Rifle Battery (6 guns)"
+    },
+    {
+      "unitIds": ["ce-inf-rm-s2"],
+      "share": {
+        "of": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36"],
+        "fraction": 0.75
+      },
+      "periods": ["1862"],
+      "label": "Rifled Musket Infantry (Stamina 2)"
+    },
+    {
+      "unitIds": ["ce-inf-rm-s3"],
+      "share": {
+        "of": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36"],
+        "fraction": 0.75
+      },
+      "periods": ["1862"],
+      "label": "Rifled Musket Infantry (Stamina 3)"
+    },
+    {
+      "unitIds": ["ce-inf-rm-m3-s3"],
+      "max": 5,
+      "periods": ["1862"],
+      "label": "Rifled Musket Infantry (Morale 3+, Stamina 3)"
+    },
+    {
+      "unitIds": ["ce-cav-sp-s2"],
+      "max": 1,
+      "periods": ["1862"],
+      "label": "Shotguns and Pistols Cavalry (Stamina 2)"
+    },
+    {
+      "unitIds": ["ce-cav-rc-s2"],
+      "share": {
+        "of": ["ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41"],
+        "fraction": 0.75
+      },
+      "periods": ["1862"],
+      "label": "Rifled Carbine Cavalry (Stamina 2)"
+    },
+    {
+      "unitIds": ["ce-cav-sp-s3"],
+      "max": 1,
+      "periods": ["1862"],
+      "label": "Shotguns and Pistols Cavalry (Stamina 3)"
+    },
+    {
+      "unitIds": ["ce-cav-rc-s3"],
+      "share": {
+        "of": ["ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41"],
+        "fraction": 0.75
+      },
+      "periods": ["1862"],
+      "label": "Rifled Carbine Cavalry (Stamina 3)"
+    },
+    {
+      "unitIds": ["ce-cav-rc-m3-s3"],
+      "max": 3,
+      "periods": ["1862"],
+      "label": "Rifled Carbine Cavalry (Morale 3+, Stamina 3)"
+    },
+    {
+      "unitIds": ["ce-art-12pdr"],
+      "max": 1,
+      "periods": ["1862"],
+      "label": "12 pdr Smoothbore Battery"
+    },
+    {
+      "unitIds": ["ce-art-how-32"],
+      "max": 2,
+      "periods": ["1862"],
+      "label": "12 pdr Howitzer Battery"
+    },
+    {
+      "unitIds": ["ce-art-3in"],
+      "max": 3,
+      "periods": ["1862"],
+      "label": "3\" Rifle Battery"
+    },
+    {
+      "unitIds": ["ce-inf-sb-s2"],
+      "share": {
+        "of": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36"],
+        "fraction": 0.1
+      },
+      "periods": ["1863"],
+      "label": "Smoothbore Musket Infantry (Stamina 2)"
+    },
+    {
+      "unitIds": ["ce-inf-sb-s3"],
+      "share": {
+        "of": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36"],
+        "fraction": 0.1
+      },
+      "periods": ["1863"],
+      "label": "Smoothbore Musket Infantry (Stamina 3)"
+    },
+    {
+      "unitIds": ["ce-cav-sbc-s2"],
+      "share": {
+        "of": ["ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41"],
+        "fraction": 0.1
+      },
+      "periods": ["1863"],
+      "label": "Smoothbore Carbine Cavalry (Stamina 2)"
+    },
+    {
+      "unitIds": ["ce-cav-sbc-s3"],
+      "share": {
+        "of": ["ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41"],
+        "fraction": 0.1
+      },
+      "periods": ["1863"],
+      "label": "Smoothbore Carbine Cavalry (Stamina 3)"
+    },
+    {
+      "unitIds": ["ce-art-3in-31"],
+      "share": {
+        "of": ["ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"],
+        "fraction": 0.3333333333333333
+      },
+      "periods": ["1863"],
+      "label": "3\" Rifle Battery"
+    },
+    {
+      "unitIds": ["ce-art-how-32"],
+      "max": 2,
+      "periods": ["1863"],
+      "label": "12 pdr Howitzer Battery"
+    },
+    {
+      "unitIds": ["ce-inf-rm-m3-s3"],
+      "max": 5,
+      "periods": ["1864"],
+      "label": "Rifled Musket Infantry (Morale 3+, Stamina 3)"
+    },
+    {
+      "unitIds": ["ce-cav-rm-s2"],
+      "max": 1,
+      "periods": ["1864"],
+      "label": "Rifled Musket Cavalry (Stamina 2)"
+    },
+    {
+      "unitIds": ["ce-cav-rm-m3-s3"],
+      "max": 3,
+      "periods": ["1864"],
+      "label": "Rifled Musket Cavalry (Morale 3+, Stamina 3)"
+    },
+    {
+      "unitIds": ["ce-art-3in-31"],
+      "share": {
+        "of": ["ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"],
+        "fraction": 0.3333333333333333
+      },
+      "periods": ["1864"],
+      "label": "3\" Rifle Battery"
+    },
+    {
+      "unitIds": ["ce-art-3in6"],
+      "max": 1,
+      "periods": ["1864"],
+      "label": "3\" Rifle Battery (6 guns)"
+    },
+    {
+      "unitIds": ["ce-art-12pdr6"],
+      "max": 1,
+      "periods": ["1864"],
+      "label": "12 pdr Smoothbore Battery (6 guns)"
+    },
+    {
+      "unitIds": ["ce-inf-rm-s2"],
+      "share": {
+        "of": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36"],
+        "fraction": 0.5
+      },
+      "periods": ["1865"],
+      "label": "Rifled Musket Infantry (Stamina 2)"
+    },
+    {
+      "unitIds": ["ce-cav-rm-s2-35"],
+      "share": {
+        "of": ["ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41"],
+        "fraction": 0.5
+      },
+      "periods": ["1865"],
+      "label": "Rifled Musket Cavalry (Stamina 2)"
+    },
+    {
+      "unitIds": ["ce-art-3in-31"],
+      "share": {
+        "of": ["ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"],
+        "fraction": 0.3333333333333333
+      },
+      "periods": ["1865"],
+      "label": "3\" Rifle Battery"
+    },
+    {
+      "unitIds": ["ce-art-3in6"],
+      "max": 1,
+      "periods": ["1865"],
+      "label": "3\" Rifle Battery (6 guns)"
+    },
+    {
+      "unitIds": ["ce-art-12pdr6"],
+      "max": 1,
+      "periods": ["1865"],
+      "label": "12 pdr Smoothbore Battery (6 guns)"
+    },
+    {
+      "unitIds": ["ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"],
+      "share": {
+        "of": ["ce-inf-sb-s2", "ce-inf-rm-s2", "ce-inf-sb-s3", "ce-inf-rm-s3", "ce-inf-rm-m3-s3", "ce-inf-rm-s3-36", "ce-cav-sp-s2", "ce-cav-sbc-s2", "ce-cav-rc-s2", "ce-cav-sp-s3", "ce-cav-sbc-s3", "ce-cav-rc-s3", "ce-cav-rc-m3-s3", "ce-cav-rc-s2-41", "ce-cav-rm-s2", "ce-cav-rm-s3", "ce-cav-rm-m3-s3", "ce-cav-rm-s2-35", "ce-cav-rm-s3-41", "ce-art-6pdr", "ce-art-how", "ce-art-3in6", "ce-art-12pdr", "ce-art-how-32", "ce-art-3in", "ce-art-3in-31", "ce-art-12pdr6"],
+        "fraction": 0.3333333333333333
+      },
+      "label": "batteries"
+    }
+  ],
+  "commanderRatingLimits": [
+    {
+      "rating": 7,
+      "min": 1,
+      "periods": ["1861"]
+    },
+    {
+      "rating": 9,
+      "max": 1,
+      "periods": ["1861"]
+    },
+    {
+      "rating": 9,
+      "max": 1,
+      "periods": ["1862"]
+    },
+    {
+      "rating": 9,
+      "max": 2,
+      "periods": ["1863"]
+    },
+    {
+      "rating": 7,
+      "max": 1,
+      "periods": ["1864"]
+    },
+    {
+      "rating": 9,
+      "max": 1,
+      "periods": ["1864"]
+    },
+    {
+      "rating": 7,
+      "max": 1,
+      "periods": ["1865"]
+    },
+    {
+      "rating": 9,
+      "max": 1,
+      "periods": ["1865"]
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": ["Pick the year at the top of the builder: each year is the book's list for that year, with its own units, costs, limits and generals. On Any, every year's units and rules are offered but no year's army-wide limits are checked.", "Units are standard sized regiments and batteries, all of Stamina 2 for artillery. Unit limits such as \"Up to ½\" are a share of that arm (infantry, cavalry or artillery), rounding up.", "Brigades are typically four or five regiments, with perhaps one or two of three, and very occasionally one of two or six. The builder allows two to six in any brigade.", "Artillery batteries should never be more than a third of the army's units.", "Horse artillery may be attached to infantry or cavalry brigades; foot artillery only supports infantry brigades. The builder doesn't check which.", "Each unit may take only one of its list's special rules.", "Divisional generals (an optional rule when two or more divisions are fielded) aren't built here. Nor are the famous units and formations, or the famous commanders, which are still to come.", "Marauders cost double their points.", "1861: batteries are attached to brigades, one at most to each, and there are no artillery battalions.", "1862: batteries are attached to brigades, one at most to each (as in Jackson's Valley campaign), or grouped into a division's artillery battalion of four to six.", "1863-1865: batteries are attached to brigades, one at most to each, or grouped into artillery battalions of two to four. A corps' artillery, usually up to two more battalions, may be fielded if at least a division is.", "1861-1862: a Confederate army may have one Legion, a brigade of a regiment each of infantry and cavalry and a battery.", "Costs are as the book prints them, though some look like misprints: 1861: the 12 pdr Howitzer battery costs 28, against 32 in the later lists. 1862: the 3\" Rifle battery (four guns, 3-2-1) costs 41, the price of a six-gun battery; 31 elsewhere. 1864: the Stamina 3 Rifled Musket infantry costs 36, against 39 elsewhere. 1865: a Staff Rating 7 general costs 70, against 60 elsewhere; the Stamina 2 cavalry costs 35 and the Stamina 3 cavalry 41. 1863: the Stamina 2 Rifled Carbine cavalry costs 41, against 38 elsewhere."],
+  "specialRules": ["Brigade morale: an attached battery counts towards its brigade's size but not its losses, so a brigade of four regiments and a battery breaks only when three of its regiments are broken.", "In large games, a division breaks when half its brigades are broken, and the army when half its divisions are.", "Marauders: artillery can't be marauders."]
+}

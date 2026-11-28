@@ -33,4 +33,10 @@ export const ARTWORK: Record<string, Artwork> = {
     artist: "Elizabeth Thompson",
     page: "https://commons.wikimedia.org/wiki/File:Scotland_Forever!.jpg",
   },
+  "glory-hallelujah": {
+    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Thure_de_Thulstrup_-_L._Prang_and_Co._-_Battle_of_Gettysburg_-_Restoration_by_Adam_Cuerden.jpg/960px-Thure_de_Thulstrup_-_L._Prang_and_Co._-_Battle_of_Gettysburg_-_Restoration_by_Adam_Cuerden.jpg",
+    title: "Battle of Gettysburg",
+    artist: "Thure de Thulstrup",
+    page: "https://commons.wikimedia.org/wiki/File:Thure_de_Thulstrup_-_L._Prang_and_Co._-_Battle_of_Gettysburg_-_Restoration_by_Adam_Cuerden.jpg",
+  },
 };

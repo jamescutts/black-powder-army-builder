@@ -34,6 +34,14 @@ import at2FrenchArmyCorps from "./supplements/albion-triumphant-2/nations/french
 import at2FrenchImperialGuard from "./supplements/albion-triumphant-2/nations/french-imperial-guard-1815.json";
 import at2Prussians from "./supplements/albion-triumphant-2/nations/prussians-1815.json";
 
+// --- Glory Hallelujah! (Black Powder, the American Civil War) ---
+// Written by scripts/lists/glory_hallelujah.py: change the tables there and run it, rather than editing these
+import gloryHallelujahSupplement from "./supplements/glory-hallelujah/supplement.json";
+import ghUnionEast from "./supplements/glory-hallelujah/nations/union-east.json";
+import ghConfederateEast from "./supplements/glory-hallelujah/nations/confederate-east.json";
+import ghUnionWest from "./supplements/glory-hallelujah/nations/union-west.json";
+import ghConfederateWest from "./supplements/glory-hallelujah/nations/confederate-west.json";
+
 // --- Community Lists ---
 import communityListsSupplement from "./supplements/community-lists/supplement.json";
 import clOttomanEmpire from "./supplements/community-lists/nations/ottoman-empire.json";
@@ -62,6 +70,7 @@ export const supplements: Supplement[] = [
   clashOfEaglesSupplement as Supplement,
   albionTriumphant1Supplement as Supplement,
   albionTriumphant2Supplement as Supplement,
+  gloryHallelujahSupplement as Supplement,
   ...(showCommunityLists ? [communityListsSupplement as Supplement] : []),
 ];
 
@@ -97,6 +106,13 @@ const albionTriumphant2Nations = withSupplement("albion-triumphant-2", [
   at2Prussians,
 ] as NationSource[]);
 
+const gloryHallelujahNations = withSupplement("glory-hallelujah", [
+  ghUnionEast,
+  ghConfederateEast,
+  ghUnionWest,
+  ghConfederateWest,
+] as unknown as NationSource[]);
+
 const communityListsNations = withSupplement("community-lists", [
   clOttomanEmpire,
   clPrussia1806,
@@ -106,6 +122,7 @@ export const nations: Nation[] = [
   ...clashOfEaglesNations,
   ...albionTriumphant1Nations,
   ...albionTriumphant2Nations,
+  ...gloryHallelujahNations,
   ...(showCommunityLists ? communityListsNations : []),
 ];
 

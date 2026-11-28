@@ -84,8 +84,14 @@ export function UnitLineEditor({
   const chosen = eligibleUnits.find((u) => u.id === pickedUnitId);
   const pickedUnit = chosen && !blockedReason(chosen.id) ? chosen : firstAvailable;
   // The option picked for it (weapon, battery size), or its first when the fallback unit is showing
+  // (and its first allowed one when the list's period has since ruled the picked one out)
+  const pickedAllowed = !pickedUnit?.variants?.find((v) => v.label === pickedVariant)?.periodBlocked;
   const variant =
-    pickedUnit && pickedUnit.id === pickedUnitId ? pickedVariant : pickedUnit ? defaultVariantLabel(pickedUnit) : undefined;
+    pickedUnit && pickedUnit.id === pickedUnitId && pickedAllowed
+      ? pickedVariant
+      : pickedUnit
+        ? defaultVariantLabel(pickedUnit)
+        : undefined;
 
   const total = lines.reduce((s, l) => s + l.qty, 0);
   const effectiveMaxValue = computeMax ? computeMax(lines) : max;

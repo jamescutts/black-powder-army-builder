@@ -9,7 +9,10 @@ export function unitCost(unit: UnitEntry, variantLabel?: string): number {
 }
 
 export function defaultVariantLabel(unit: UnitEntry): string | undefined {
-  return unit.variants && unit.variants.length > 0 ? unit.variants[0].label : undefined;
+  // The first the list's period allows, when it has one (a Union general of 1862 can't be Staff Rating 6)
+  return unit.variants && unit.variants.length > 0
+    ? (unit.variants.find((v) => !v.periodBlocked) ?? unit.variants[0]).label
+    : undefined;
 }
 
 export function unitStatLine(unit: UnitEntry): string {

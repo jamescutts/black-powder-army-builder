@@ -1,0 +1,1941 @@
+{
+  "id": "union-east",
+  "name": "Union, Eastern Theatre",
+  "blurb": "The Army of the Potomac and the Union forces in Virginia, Maryland and Pennsylvania, from First Bull Run to Appomattox.",
+  "flagFile": "/flags/usa-1861.svg",
+  "periods": [
+    {
+      "id": "1861",
+      "label": "1861",
+      "years": ""
+    },
+    {
+      "id": "1862",
+      "label": "1862",
+      "years": ""
+    },
+    {
+      "id": "1863",
+      "label": "1863",
+      "years": ""
+    },
+    {
+      "id": "1864",
+      "label": "1864",
+      "years": ""
+    },
+    {
+      "id": "1865",
+      "label": "1865",
+      "years": ""
+    }
+  ],
+  "unitNouns": {
+    "Infantry": ["infantry regiment", "infantry regiments"],
+    "Cavalry": ["cavalry regiment", "cavalry regiments"]
+  },
+  "units": [
+    {
+      "id": "ue-commanding-general",
+      "name": "Commanding General",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Staff rating 6",
+          "cost": 40,
+          "staffRating": 6,
+          "periods": ["1861"]
+        },
+        {
+          "label": "Staff rating 7",
+          "cost": 60,
+          "staffRating": 7
+        },
+        {
+          "label": "Staff rating 8",
+          "cost": 70,
+          "staffRating": 8
+        },
+        {
+          "label": "Staff rating 9",
+          "cost": 85,
+          "staffRating": 9,
+          "periods": ["1862", "1863", "1864", "1865"]
+        }
+      ]
+    },
+    {
+      "id": "ue-brigade-general",
+      "name": "Brigade General",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Staff rating 6",
+          "cost": 40,
+          "staffRating": 6,
+          "periods": ["1861"]
+        },
+        {
+          "label": "Staff rating 7",
+          "cost": 60,
+          "staffRating": 7
+        },
+        {
+          "label": "Staff rating 8",
+          "cost": 70,
+          "staffRating": 8
+        },
+        {
+          "label": "Staff rating 9",
+          "cost": 85,
+          "staffRating": 9,
+          "periods": ["1862", "1863", "1864", "1865"]
+        }
+      ]
+    },
+    {
+      "id": "ue-inf-sb-s2",
+      "name": "Smoothbore Musket Infantry (Stamina 2)",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "2",
+      "cost": 32
+    },
+    {
+      "id": "ue-inf-rm-s2",
+      "name": "Rifled Musket Infantry (Stamina 2)",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Rifled Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "2",
+      "cost": 35
+    },
+    {
+      "id": "ue-inf-sb-s3",
+      "name": "Smoothbore Musket Infantry (Stamina 3)",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "3",
+      "cost": 36
+    },
+    {
+      "id": "ue-inf-rm-s3",
+      "name": "Rifled Musket Infantry (Stamina 3)",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Rifled Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "3",
+      "cost": 39
+    },
+    {
+      "id": "ue-inf-bl-s3",
+      "name": "Breech-loading Rifle Infantry (Stamina 3)",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Breech-loading Rifle",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "3",
+      "special": ["Breech-loading: may re-roll 1 shooting die, but must test for ammunition"],
+      "cost": 42
+    },
+    {
+      "id": "ue-cav-sbc-s2",
+      "name": "Smoothbore Carbine Cavalry (Stamina 2)",
+      "category": "Cavalry",
+      "type": "Cavalry",
+      "armament": "Smoothbore Carbine",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "2",
+      "cost": 35
+    },
+    {
+      "id": "ue-cav-rc-s2",
+      "name": "Rifled Carbine Cavalry (Stamina 2)",
+      "category": "Cavalry",
+      "type": "Cavalry",
+      "armament": "Rifled Carbine",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "2",
+      "cost": 38
+    },
+    {
+      "id": "ue-cav-sbc-s3",
+      "name": "Smoothbore Carbine Cavalry (Stamina 3)",
+      "category": "Cavalry",
+      "type": "Cavalry",
+      "armament": "Smoothbore Carbine",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "3",
+      "cost": 39
+    },
+    {
+      "id": "ue-cav-rc-s3",
+      "name": "Rifled Carbine Cavalry (Stamina 3)",
+      "category": "Cavalry",
+      "type": "Cavalry",
+      "armament": "Rifled Carbine",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "3",
+      "cost": 42
+    },
+    {
+      "id": "ue-art-6pdr",
+      "name": "6 pdr Smoothbore Battery",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "6 pdr Smoothbore",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "4+",
+      "stamina": "2",
+      "cost": 23
+    },
+    {
+      "id": "ue-art-how",
+      "name": "12 pdr Howitzer Battery",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "12 pdr Howitzer",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "4+",
+      "stamina": "2",
+      "special": ["Howitzer: ignores overhead fire restrictions"],
+      "cost": 28
+    },
+    {
+      "id": "ue-art-12pdr",
+      "name": "12 pdr Smoothbore Battery",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "12 pdr Smoothbore",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "4+",
+      "stamina": "2",
+      "cost": 27
+    },
+    {
+      "id": "ue-art-12pdr6",
+      "name": "12 pdr Smoothbore Battery (6 guns)",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "12 pdr Smoothbore",
+      "handToHand": "1",
+      "shooting": "5-3-1",
+      "morale": "4+",
+      "stamina": "2",
+      "special": ["Six-gun battery"],
+      "cost": 35
+    },
+    {
+      "id": "ue-art-3in",
+      "name": "3\" Rifle Battery",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "3\" Rifle",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "4+",
+      "stamina": "2",
+      "cost": 31
+    },
+    {
+      "id": "ue-art-3in6",
+      "name": "3\" Rifle Battery (6 guns)",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "3\" Rifle",
+      "handToHand": "1",
+      "shooting": "4-3-1",
+      "morale": "4+",
+      "stamina": "2",
+      "special": ["Six-gun battery"],
+      "cost": 41
+    },
+    {
+      "id": "ue-cav-blc-s3",
+      "name": "Breech-loading Carbine Cavalry (Stamina 3)",
+      "category": "Cavalry",
+      "type": "Cavalry",
+      "armament": "Breech-loading Carbine",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "3",
+      "special": ["Breech-loading: may re-roll 1 shooting die, but must test for ammunition"],
+      "cost": 45
+    },
+    {
+      "id": "ue-art-12pdr6-37",
+      "name": "12 pdr Smoothbore Battery (6 guns)",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "12 pdr Smoothbore",
+      "handToHand": "1",
+      "shooting": "5-3-1",
+      "morale": "4+",
+      "stamina": "2",
+      "special": ["Six-gun battery"],
+      "cost": 37
+    },
+    {
+      "id": "ue-cav-blc-s2",
+      "name": "Breech-loading Carbine Cavalry (Stamina 2)",
+      "category": "Cavalry",
+      "type": "Cavalry",
+      "armament": "Breech-loading Carbine",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "2",
+      "special": ["Breech-loading: may re-roll 1 shooting die, but must test for ammunition"],
+      "cost": 41
+    },
+    {
+      "id": "ue-cav-blc-m3-s3",
+      "name": "Breech-loading Carbine Cavalry (Morale 3+, Stamina 3)",
+      "category": "Cavalry",
+      "type": "Cavalry",
+      "armament": "Breech-loading Carbine",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "3+",
+      "stamina": "3",
+      "special": ["Breech-loading: may re-roll 1 shooting die, but must test for ammunition"],
+      "cost": 49
+    },
+    {
+      "id": "ue-inf-rep-s3",
+      "name": "Repeating Rifle Infantry (Stamina 3)",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Repeating Rifle",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "3",
+      "special": ["Repeating: may re-roll up to 2 shooting dice, but must test for ammunition"],
+      "cost": 45
+    },
+    {
+      "id": "ue-cav-blc-m3-s4",
+      "name": "Breech-loading Carbine Cavalry (Morale 3+, Stamina 4)",
+      "category": "Cavalry",
+      "type": "Cavalry",
+      "armament": "Breech-loading Carbine",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "3+",
+      "stamina": "4",
+      "special": ["Breech-loading: may re-roll 1 shooting die, but must test for ammunition"],
+      "cost": 53
+    },
+    {
+      "id": "ue-cav-repc-s3",
+      "name": "Repeating Carbine Cavalry (Stamina 3)",
+      "category": "Cavalry",
+      "type": "Cavalry",
+      "armament": "Repeating Carbine",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "3",
+      "special": ["Repeating: may re-roll up to 2 shooting dice, but must test for ammunition"],
+      "cost": 48
+    },
+    {
+      "id": "ue-cav-repc-m3-s3",
+      "name": "Repeating Carbine Cavalry (Morale 3+, Stamina 3)",
+      "category": "Cavalry",
+      "type": "Cavalry",
+      "armament": "Repeating Carbine",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "3+",
+      "stamina": "3",
+      "special": ["Repeating: may re-roll up to 2 shooting dice, but must test for ammunition"],
+      "cost": 52
+    }
+  ],
+  "brigades": [
+    {
+      "id": "ue-infantry-brigade",
+      "name": "Infantry Brigade",
+      "min": 0,
+      "max": 30,
+      "commanderUnitId": "ue-brigade-general",
+      "slots": [
+        {
+          "label": "Infantry Regiments",
+          "unitIds": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3"],
+          "min": 2,
+          "max": 6,
+          "unitPeriods": {
+            "ue-inf-sb-s2": ["1861", "1862", "1863", "1864"],
+            "ue-inf-sb-s3": ["1861", "1862", "1863", "1864"],
+            "ue-inf-rep-s3": ["1864", "1865"]
+          }
+        },
+        {
+          "label": "Attached Batteries",
+          "unitIds": ["ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37"],
+          "min": 0,
+          "max": 1,
+          "unitPeriods": {
+            "ue-art-6pdr": ["1861"],
+            "ue-art-how": ["1861"],
+            "ue-art-12pdr6": ["1861"],
+            "ue-art-12pdr6-37": ["1862", "1863", "1864", "1865"]
+          },
+          "periodOverrides": {
+            "1865": {
+              "max": 2
+            }
+          }
+        }
+      ],
+      "options": [
+        {
+          "id": "unreliable",
+          "label": "Unreliable",
+          "cost": -5,
+          "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-s2", "ue-cav-blc-m3-s3", "ue-cav-blc-m3-s4", "ue-cav-repc-s3", "ue-cav-repc-m3-s3", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37"],
+          "group": "special",
+          "addSpecial": ["Unreliable"],
+          "periods": ["1861", "1862", "1863", "1864"],
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "share": {
+                  "fraction": 0.5
+                },
+                "armyWide": true
+              }
+            },
+            "1863": {
+              "limit": {
+                "share": {
+                  "fraction": 0.25
+                },
+                "armyWide": true
+              }
+            },
+            "1864": {
+              "limit": {
+                "share": {
+                  "fraction": 0.25
+                },
+                "armyWide": true
+              }
+            }
+          }
+        },
+        {
+          "id": "freshly-raised",
+          "label": "Freshly Raised",
+          "cost": -3,
+          "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-s2", "ue-cav-blc-m3-s3", "ue-cav-blc-m3-s4", "ue-cav-repc-s3", "ue-cav-repc-m3-s3"],
+          "group": "special",
+          "addSpecial": ["Freshly Raised"],
+          "periods": ["1861", "1862", "1863", "1864"],
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "share": {
+                  "fraction": 0.5
+                },
+                "armyWide": true
+              }
+            },
+            "1863": {
+              "limit": {
+                "share": {
+                  "fraction": 0.25
+                },
+                "armyWide": true
+              }
+            },
+            "1864": {
+              "limit": {
+                "share": {
+                  "fraction": 0.25
+                },
+                "armyWide": true
+              }
+            }
+          }
+        },
+        {
+          "id": "hand-to-hand-5",
+          "label": "Hand-to-Hand 5",
+          "cost": -1,
+          "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-blc-s2"],
+          "group": "special",
+          "statBonus": {
+            "handToHand": -1
+          }
+        },
+        {
+          "id": "hand-to-hand-4",
+          "label": "Hand-to-Hand 4",
+          "cost": -2,
+          "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-blc-s2"],
+          "group": "special",
+          "statBonus": {
+            "handToHand": -2
+          }
+        },
+        {
+          "id": "wavering",
+          "label": "Wavering",
+          "cost": -4,
+          "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-blc-s2", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37"],
+          "group": "special",
+          "addSpecial": ["Wavering"],
+          "limit": {
+            "armyWide": true,
+            "sharedWith": ["wavering-3"]
+          },
+          "periods": ["1861", "1862", "1863", "1864"],
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering-3"],
+                "share": {
+                  "unitIds": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-blc-s2", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-m3-s3", "ue-cav-repc-s3", "ue-cav-repc-m3-s3"],
+                  "fraction": 0.5
+                }
+              }
+            },
+            "1863": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering-3"],
+                "share": {
+                  "unitIds": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-blc-s2", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-m3-s3", "ue-cav-repc-s3", "ue-cav-repc-m3-s3"],
+                  "fraction": 0.25
+                }
+              }
+            },
+            "1864": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering-3"],
+                "share": {
+                  "unitIds": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-blc-s2", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-m3-s3", "ue-cav-repc-s3", "ue-cav-repc-m3-s3"],
+                  "fraction": 0.25
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "wavering-3",
+          "label": "Wavering",
+          "cost": -6,
+          "appliesTo": ["ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-m3-s3", "ue-cav-repc-s3", "ue-cav-repc-m3-s3"],
+          "group": "special",
+          "addSpecial": ["Wavering"],
+          "limit": {
+            "armyWide": true,
+            "sharedWith": ["wavering"]
+          },
+          "periods": ["1861", "1862", "1863", "1864"],
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering"],
+                "share": {
+                  "unitIds": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-blc-s2", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-m3-s3", "ue-cav-repc-s3", "ue-cav-repc-m3-s3"],
+                  "fraction": 0.5
+                }
+              }
+            },
+            "1863": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering"],
+                "share": {
+                  "unitIds": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-blc-s2", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-m3-s3", "ue-cav-repc-s3", "ue-cav-repc-m3-s3"],
+                  "fraction": 0.25
+                }
+              }
+            },
+            "1864": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering"],
+                "share": {
+                  "unitIds": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-blc-s2", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-m3-s3", "ue-cav-repc-s3", "ue-cav-repc-m3-s3"],
+                  "fraction": 0.25
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "steady-infantry",
+          "label": "Steady (US Regulars)",
+          "cost": 5,
+          "appliesTo": ["ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3"],
+          "group": "special",
+          "addSpecial": ["Steady"],
+          "limit": {
+            "max": 2,
+            "armyWide": true
+          },
+          "periods": ["1861"]
+        },
+        {
+          "id": "steady-cavalry",
+          "label": "Steady (US Regulars)",
+          "cost": 5,
+          "appliesTo": ["ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-m3-s3", "ue-cav-repc-s3", "ue-cav-repc-m3-s3"],
+          "group": "special",
+          "addSpecial": ["Steady"],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "periods": ["1861"]
+        },
+        {
+          "id": "multiple-weapons-7",
+          "label": "Sabre and revolver (Hand-to-Hand 7)",
+          "cost": 2,
+          "appliesTo": ["ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-s2", "ue-cav-blc-m3-s3", "ue-cav-blc-m3-s4", "ue-cav-repc-s3", "ue-cav-repc-m3-s3"],
+          "group": "special",
+          "statBonus": {
+            "handToHand": 1
+          }
+        },
+        {
+          "id": "horse-artillery",
+          "label": "Horse Artillery",
+          "cost": 5,
+          "appliesTo": ["ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37"],
+          "group": "special",
+          "addSpecial": ["Horse Artillery"],
+          "limit": {
+            "max": 3,
+            "armyWide": true
+          },
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "max": 5,
+                "armyWide": true
+              }
+            },
+            "1863": {
+              "limit": {
+                "max": 6,
+                "armyWide": true
+              }
+            },
+            "1864": {
+              "limit": {
+                "max": 6,
+                "armyWide": true
+              }
+            },
+            "1865": {
+              "limit": {
+                "max": 6,
+                "armyWide": true
+              }
+            }
+          }
+        },
+        {
+          "id": "sharpshooter",
+          "label": "Sharpshooter",
+          "cost": 3,
+          "appliesTo": ["ue-inf-bl-s3"],
+          "group": "special",
+          "addSpecial": ["Sharpshooter"],
+          "periods": ["1862"]
+        },
+        {
+          "id": "lances",
+          "label": "Lances (Rush's Lancers)",
+          "cost": 5,
+          "appliesTo": ["ue-cav-rc-s2", "ue-cav-rc-s3"],
+          "group": "special",
+          "addSpecial": ["Lancers"],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "periods": ["1862"]
+        },
+        {
+          "id": "brave",
+          "label": "Brave",
+          "cost": 5,
+          "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-s2", "ue-cav-blc-m3-s3", "ue-cav-blc-m3-s4", "ue-cav-repc-s3", "ue-cav-repc-m3-s3", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37"],
+          "group": "special",
+          "addSpecial": ["Brave"],
+          "limit": {
+            "share": {
+              "fraction": 0.25
+            },
+            "armyWide": true
+          },
+          "periods": ["1862", "1863", "1864", "1865"],
+          "periodOverrides": {
+            "1863": {
+              "limit": {
+                "share": {
+                  "fraction": 0.3333333333333333
+                },
+                "armyWide": true
+              }
+            },
+            "1864": {
+              "limit": {
+                "share": {
+                  "fraction": 0.5
+                },
+                "armyWide": true
+              }
+            },
+            "1865": {
+              "limit": null
+            }
+          }
+        },
+        {
+          "id": "seen-the-elephant",
+          "label": "Seen the Elephant",
+          "cost": -2,
+          "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-s2", "ue-cav-blc-m3-s3", "ue-cav-blc-m3-s4", "ue-cav-repc-s3", "ue-cav-repc-m3-s3", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37"],
+          "group": "special",
+          "addSpecial": ["Seen the Elephant"],
+          "limit": {
+            "share": {
+              "fraction": 0.25
+            },
+            "armyWide": true
+          },
+          "periods": ["1863", "1864", "1865"],
+          "periodOverrides": {
+            "1864": {
+              "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-s2", "ue-cav-blc-m3-s3", "ue-cav-blc-m3-s4", "ue-cav-repc-s3", "ue-cav-repc-m3-s3"],
+              "limit": null
+            },
+            "1865": {
+              "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-s2", "ue-cav-blc-m3-s3", "ue-cav-blc-m3-s4", "ue-cav-repc-s3", "ue-cav-repc-m3-s3"],
+              "limit": null
+            }
+          }
+        },
+        {
+          "id": "uppity",
+          "label": "Uppity",
+          "cost": 1,
+          "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3"],
+          "group": "special",
+          "addSpecial": ["Uppity"],
+          "limit": {
+            "max": 3,
+            "armyWide": true
+          },
+          "periods": ["1864", "1865"],
+          "periodOverrides": {
+            "1865": {
+              "limit": {
+                "max": 2,
+                "armyWide": true
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ue-cavalry-brigade",
+      "name": "Cavalry Brigade",
+      "min": 0,
+      "max": 30,
+      "commanderUnitId": "ue-brigade-general",
+      "slots": [
+        {
+          "label": "Cavalry Regiments",
+          "unitIds": ["ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-s2", "ue-cav-blc-m3-s3", "ue-cav-blc-m3-s4", "ue-cav-repc-s3", "ue-cav-repc-m3-s3"],
+          "min": 2,
+          "max": 6,
+          "unitPeriods": {
+            "ue-cav-sbc-s2": ["1861", "1862"],
+            "ue-cav-rc-s2": ["1861", "1862"],
+            "ue-cav-sbc-s3": ["1861", "1862"],
+            "ue-cav-rc-s3": ["1861", "1862"],
+            "ue-cav-blc-s3": ["1862", "1863", "1864", "1865"],
+            "ue-cav-blc-s2": ["1863", "1864", "1865"],
+            "ue-cav-blc-m3-s3": ["1863", "1865"],
+            "ue-cav-blc-m3-s4": ["1864"],
+            "ue-cav-repc-s3": ["1864", "1865"],
+            "ue-cav-repc-m3-s3": ["1864", "1865"]
+          }
+        },
+        {
+          "label": "Attached Batteries",
+          "unitIds": ["ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37"],
+          "min": 0,
+          "max": 1,
+          "unitPeriods": {
+            "ue-art-6pdr": ["1861"],
+            "ue-art-how": ["1861"],
+            "ue-art-12pdr6": ["1861"],
+            "ue-art-12pdr6-37": ["1862", "1863", "1864", "1865"]
+          },
+          "periodOverrides": {
+            "1865": {
+              "max": 2
+            }
+          }
+        }
+      ],
+      "options": [
+        {
+          "id": "unreliable",
+          "label": "Unreliable",
+          "cost": -5,
+          "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-s2", "ue-cav-blc-m3-s3", "ue-cav-blc-m3-s4", "ue-cav-repc-s3", "ue-cav-repc-m3-s3", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37"],
+          "group": "special",
+          "addSpecial": ["Unreliable"],
+          "periods": ["1861", "1862", "1863", "1864"],
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "share": {
+                  "fraction": 0.5
+                },
+                "armyWide": true
+              }
+            },
+            "1863": {
+              "limit": {
+                "share": {
+                  "fraction": 0.25
+                },
+                "armyWide": true
+              }
+            },
+            "1864": {
+              "limit": {
+                "share": {
+                  "fraction": 0.25
+                },
+                "armyWide": true
+              }
+            }
+          }
+        },
+        {
+          "id": "freshly-raised",
+          "label": "Freshly Raised",
+          "cost": -3,
+          "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-s2", "ue-cav-blc-m3-s3", "ue-cav-blc-m3-s4", "ue-cav-repc-s3", "ue-cav-repc-m3-s3"],
+          "group": "special",
+          "addSpecial": ["Freshly Raised"],
+          "periods": ["1861", "1862", "1863", "1864"],
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "share": {
+                  "fraction": 0.5
+                },
+                "armyWide": true
+              }
+            },
+            "1863": {
+              "limit": {
+                "share": {
+                  "fraction": 0.25
+                },
+                "armyWide": true
+              }
+            },
+            "1864": {
+              "limit": {
+                "share": {
+                  "fraction": 0.25
+                },
+                "armyWide": true
+              }
+            }
+          }
+        },
+        {
+          "id": "hand-to-hand-5",
+          "label": "Hand-to-Hand 5",
+          "cost": -1,
+          "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-blc-s2"],
+          "group": "special",
+          "statBonus": {
+            "handToHand": -1
+          }
+        },
+        {
+          "id": "hand-to-hand-4",
+          "label": "Hand-to-Hand 4",
+          "cost": -2,
+          "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-blc-s2"],
+          "group": "special",
+          "statBonus": {
+            "handToHand": -2
+          }
+        },
+        {
+          "id": "wavering",
+          "label": "Wavering",
+          "cost": -4,
+          "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-blc-s2", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37"],
+          "group": "special",
+          "addSpecial": ["Wavering"],
+          "limit": {
+            "armyWide": true,
+            "sharedWith": ["wavering-3"]
+          },
+          "periods": ["1861", "1862", "1863", "1864"],
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering-3"],
+                "share": {
+                  "unitIds": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-blc-s2", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-m3-s3", "ue-cav-repc-s3", "ue-cav-repc-m3-s3"],
+                  "fraction": 0.5
+                }
+              }
+            },
+            "1863": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering-3"],
+                "share": {
+                  "unitIds": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-blc-s2", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-m3-s3", "ue-cav-repc-s3", "ue-cav-repc-m3-s3"],
+                  "fraction": 0.25
+                }
+              }
+            },
+            "1864": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering-3"],
+                "share": {
+                  "unitIds": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-blc-s2", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-m3-s3", "ue-cav-repc-s3", "ue-cav-repc-m3-s3"],
+                  "fraction": 0.25
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "wavering-3",
+          "label": "Wavering",
+          "cost": -6,
+          "appliesTo": ["ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-m3-s3", "ue-cav-repc-s3", "ue-cav-repc-m3-s3"],
+          "group": "special",
+          "addSpecial": ["Wavering"],
+          "limit": {
+            "armyWide": true,
+            "sharedWith": ["wavering"]
+          },
+          "periods": ["1861", "1862", "1863", "1864"],
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering"],
+                "share": {
+                  "unitIds": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-blc-s2", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-m3-s3", "ue-cav-repc-s3", "ue-cav-repc-m3-s3"],
+                  "fraction": 0.5
+                }
+              }
+            },
+            "1863": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering"],
+                "share": {
+                  "unitIds": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-blc-s2", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-m3-s3", "ue-cav-repc-s3", "ue-cav-repc-m3-s3"],
+                  "fraction": 0.25
+                }
+              }
+            },
+            "1864": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering"],
+                "share": {
+                  "unitIds": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-blc-s2", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-m3-s3", "ue-cav-repc-s3", "ue-cav-repc-m3-s3"],
+                  "fraction": 0.25
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "steady-infantry",
+          "label": "Steady (US Regulars)",
+          "cost": 5,
+          "appliesTo": ["ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3"],
+          "group": "special",
+          "addSpecial": ["Steady"],
+          "limit": {
+            "max": 2,
+            "armyWide": true
+          },
+          "periods": ["1861"]
+        },
+        {
+          "id": "steady-cavalry",
+          "label": "Steady (US Regulars)",
+          "cost": 5,
+          "appliesTo": ["ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-m3-s3", "ue-cav-repc-s3", "ue-cav-repc-m3-s3"],
+          "group": "special",
+          "addSpecial": ["Steady"],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "periods": ["1861"]
+        },
+        {
+          "id": "multiple-weapons-7",
+          "label": "Sabre and revolver (Hand-to-Hand 7)",
+          "cost": 2,
+          "appliesTo": ["ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-s2", "ue-cav-blc-m3-s3", "ue-cav-blc-m3-s4", "ue-cav-repc-s3", "ue-cav-repc-m3-s3"],
+          "group": "special",
+          "statBonus": {
+            "handToHand": 1
+          }
+        },
+        {
+          "id": "horse-artillery",
+          "label": "Horse Artillery",
+          "cost": 5,
+          "appliesTo": ["ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37"],
+          "group": "special",
+          "addSpecial": ["Horse Artillery"],
+          "limit": {
+            "max": 3,
+            "armyWide": true
+          },
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "max": 5,
+                "armyWide": true
+              }
+            },
+            "1863": {
+              "limit": {
+                "max": 6,
+                "armyWide": true
+              }
+            },
+            "1864": {
+              "limit": {
+                "max": 6,
+                "armyWide": true
+              }
+            },
+            "1865": {
+              "limit": {
+                "max": 6,
+                "armyWide": true
+              }
+            }
+          }
+        },
+        {
+          "id": "sharpshooter",
+          "label": "Sharpshooter",
+          "cost": 3,
+          "appliesTo": ["ue-inf-bl-s3"],
+          "group": "special",
+          "addSpecial": ["Sharpshooter"],
+          "periods": ["1862"]
+        },
+        {
+          "id": "lances",
+          "label": "Lances (Rush's Lancers)",
+          "cost": 5,
+          "appliesTo": ["ue-cav-rc-s2", "ue-cav-rc-s3"],
+          "group": "special",
+          "addSpecial": ["Lancers"],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "periods": ["1862"]
+        },
+        {
+          "id": "brave",
+          "label": "Brave",
+          "cost": 5,
+          "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-s2", "ue-cav-blc-m3-s3", "ue-cav-blc-m3-s4", "ue-cav-repc-s3", "ue-cav-repc-m3-s3", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37"],
+          "group": "special",
+          "addSpecial": ["Brave"],
+          "limit": {
+            "share": {
+              "fraction": 0.25
+            },
+            "armyWide": true
+          },
+          "periods": ["1862", "1863", "1864", "1865"],
+          "periodOverrides": {
+            "1863": {
+              "limit": {
+                "share": {
+                  "fraction": 0.3333333333333333
+                },
+                "armyWide": true
+              }
+            },
+            "1864": {
+              "limit": {
+                "share": {
+                  "fraction": 0.5
+                },
+                "armyWide": true
+              }
+            },
+            "1865": {
+              "limit": null
+            }
+          }
+        },
+        {
+          "id": "seen-the-elephant",
+          "label": "Seen the Elephant",
+          "cost": -2,
+          "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-s2", "ue-cav-blc-m3-s3", "ue-cav-blc-m3-s4", "ue-cav-repc-s3", "ue-cav-repc-m3-s3", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37"],
+          "group": "special",
+          "addSpecial": ["Seen the Elephant"],
+          "limit": {
+            "share": {
+              "fraction": 0.25
+            },
+            "armyWide": true
+          },
+          "periods": ["1863", "1864", "1865"],
+          "periodOverrides": {
+            "1864": {
+              "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-s2", "ue-cav-blc-m3-s3", "ue-cav-blc-m3-s4", "ue-cav-repc-s3", "ue-cav-repc-m3-s3"],
+              "limit": null
+            },
+            "1865": {
+              "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-s2", "ue-cav-blc-m3-s3", "ue-cav-blc-m3-s4", "ue-cav-repc-s3", "ue-cav-repc-m3-s3"],
+              "limit": null
+            }
+          }
+        },
+        {
+          "id": "uppity",
+          "label": "Uppity",
+          "cost": 1,
+          "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3"],
+          "group": "special",
+          "addSpecial": ["Uppity"],
+          "limit": {
+            "max": 3,
+            "armyWide": true
+          },
+          "periods": ["1864", "1865"],
+          "periodOverrides": {
+            "1865": {
+              "limit": {
+                "max": 2,
+                "armyWide": true
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ue-artillery-brigade",
+      "name": "Artillery Brigade",
+      "min": 0,
+      "max": 30,
+      "commanderUnitId": "ue-brigade-general",
+      "slots": [
+        {
+          "label": "Batteries",
+          "unitIds": ["ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37"],
+          "min": 2,
+          "max": 4,
+          "unitPeriods": {
+            "ue-art-6pdr": ["1861"],
+            "ue-art-how": ["1861"],
+            "ue-art-12pdr6": ["1861"],
+            "ue-art-12pdr6-37": ["1862", "1863", "1864", "1865"]
+          },
+          "periodOverrides": {
+            "1863": {
+              "max": 6
+            },
+            "1864": {
+              "max": 5
+            },
+            "1865": {
+              "max": 5
+            }
+          }
+        }
+      ],
+      "options": [
+        {
+          "id": "unreliable",
+          "label": "Unreliable",
+          "cost": -5,
+          "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-s2", "ue-cav-blc-m3-s3", "ue-cav-blc-m3-s4", "ue-cav-repc-s3", "ue-cav-repc-m3-s3", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37"],
+          "group": "special",
+          "addSpecial": ["Unreliable"],
+          "periods": ["1861", "1862", "1863", "1864"],
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "share": {
+                  "fraction": 0.5
+                },
+                "armyWide": true
+              }
+            },
+            "1863": {
+              "limit": {
+                "share": {
+                  "fraction": 0.25
+                },
+                "armyWide": true
+              }
+            },
+            "1864": {
+              "limit": {
+                "share": {
+                  "fraction": 0.25
+                },
+                "armyWide": true
+              }
+            }
+          }
+        },
+        {
+          "id": "freshly-raised",
+          "label": "Freshly Raised",
+          "cost": -3,
+          "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-s2", "ue-cav-blc-m3-s3", "ue-cav-blc-m3-s4", "ue-cav-repc-s3", "ue-cav-repc-m3-s3"],
+          "group": "special",
+          "addSpecial": ["Freshly Raised"],
+          "periods": ["1861", "1862", "1863", "1864"],
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "share": {
+                  "fraction": 0.5
+                },
+                "armyWide": true
+              }
+            },
+            "1863": {
+              "limit": {
+                "share": {
+                  "fraction": 0.25
+                },
+                "armyWide": true
+              }
+            },
+            "1864": {
+              "limit": {
+                "share": {
+                  "fraction": 0.25
+                },
+                "armyWide": true
+              }
+            }
+          }
+        },
+        {
+          "id": "hand-to-hand-5",
+          "label": "Hand-to-Hand 5",
+          "cost": -1,
+          "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-blc-s2"],
+          "group": "special",
+          "statBonus": {
+            "handToHand": -1
+          }
+        },
+        {
+          "id": "hand-to-hand-4",
+          "label": "Hand-to-Hand 4",
+          "cost": -2,
+          "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-blc-s2"],
+          "group": "special",
+          "statBonus": {
+            "handToHand": -2
+          }
+        },
+        {
+          "id": "wavering",
+          "label": "Wavering",
+          "cost": -4,
+          "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-blc-s2", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37"],
+          "group": "special",
+          "addSpecial": ["Wavering"],
+          "limit": {
+            "armyWide": true,
+            "sharedWith": ["wavering-3"]
+          },
+          "periods": ["1861", "1862", "1863", "1864"],
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering-3"],
+                "share": {
+                  "unitIds": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-blc-s2", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-m3-s3", "ue-cav-repc-s3", "ue-cav-repc-m3-s3"],
+                  "fraction": 0.5
+                }
+              }
+            },
+            "1863": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering-3"],
+                "share": {
+                  "unitIds": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-blc-s2", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-m3-s3", "ue-cav-repc-s3", "ue-cav-repc-m3-s3"],
+                  "fraction": 0.25
+                }
+              }
+            },
+            "1864": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering-3"],
+                "share": {
+                  "unitIds": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-blc-s2", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-m3-s3", "ue-cav-repc-s3", "ue-cav-repc-m3-s3"],
+                  "fraction": 0.25
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "wavering-3",
+          "label": "Wavering",
+          "cost": -6,
+          "appliesTo": ["ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-m3-s3", "ue-cav-repc-s3", "ue-cav-repc-m3-s3"],
+          "group": "special",
+          "addSpecial": ["Wavering"],
+          "limit": {
+            "armyWide": true,
+            "sharedWith": ["wavering"]
+          },
+          "periods": ["1861", "1862", "1863", "1864"],
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering"],
+                "share": {
+                  "unitIds": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-blc-s2", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-m3-s3", "ue-cav-repc-s3", "ue-cav-repc-m3-s3"],
+                  "fraction": 0.5
+                }
+              }
+            },
+            "1863": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering"],
+                "share": {
+                  "unitIds": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-blc-s2", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-m3-s3", "ue-cav-repc-s3", "ue-cav-repc-m3-s3"],
+                  "fraction": 0.25
+                }
+              }
+            },
+            "1864": {
+              "limit": {
+                "armyWide": true,
+                "sharedWith": ["wavering"],
+                "share": {
+                  "unitIds": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-blc-s2", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-m3-s3", "ue-cav-repc-s3", "ue-cav-repc-m3-s3"],
+                  "fraction": 0.25
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "steady-infantry",
+          "label": "Steady (US Regulars)",
+          "cost": 5,
+          "appliesTo": ["ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3"],
+          "group": "special",
+          "addSpecial": ["Steady"],
+          "limit": {
+            "max": 2,
+            "armyWide": true
+          },
+          "periods": ["1861"]
+        },
+        {
+          "id": "steady-cavalry",
+          "label": "Steady (US Regulars)",
+          "cost": 5,
+          "appliesTo": ["ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-m3-s3", "ue-cav-repc-s3", "ue-cav-repc-m3-s3"],
+          "group": "special",
+          "addSpecial": ["Steady"],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "periods": ["1861"]
+        },
+        {
+          "id": "multiple-weapons-7",
+          "label": "Sabre and revolver (Hand-to-Hand 7)",
+          "cost": 2,
+          "appliesTo": ["ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-s2", "ue-cav-blc-m3-s3", "ue-cav-blc-m3-s4", "ue-cav-repc-s3", "ue-cav-repc-m3-s3"],
+          "group": "special",
+          "statBonus": {
+            "handToHand": 1
+          }
+        },
+        {
+          "id": "horse-artillery",
+          "label": "Horse Artillery",
+          "cost": 5,
+          "appliesTo": ["ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37"],
+          "group": "special",
+          "addSpecial": ["Horse Artillery"],
+          "limit": {
+            "max": 3,
+            "armyWide": true
+          },
+          "periodOverrides": {
+            "1862": {
+              "limit": {
+                "max": 5,
+                "armyWide": true
+              }
+            },
+            "1863": {
+              "limit": {
+                "max": 6,
+                "armyWide": true
+              }
+            },
+            "1864": {
+              "limit": {
+                "max": 6,
+                "armyWide": true
+              }
+            },
+            "1865": {
+              "limit": {
+                "max": 6,
+                "armyWide": true
+              }
+            }
+          }
+        },
+        {
+          "id": "sharpshooter",
+          "label": "Sharpshooter",
+          "cost": 3,
+          "appliesTo": ["ue-inf-bl-s3"],
+          "group": "special",
+          "addSpecial": ["Sharpshooter"],
+          "periods": ["1862"]
+        },
+        {
+          "id": "lances",
+          "label": "Lances (Rush's Lancers)",
+          "cost": 5,
+          "appliesTo": ["ue-cav-rc-s2", "ue-cav-rc-s3"],
+          "group": "special",
+          "addSpecial": ["Lancers"],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "periods": ["1862"]
+        },
+        {
+          "id": "brave",
+          "label": "Brave",
+          "cost": 5,
+          "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-s2", "ue-cav-blc-m3-s3", "ue-cav-blc-m3-s4", "ue-cav-repc-s3", "ue-cav-repc-m3-s3", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37"],
+          "group": "special",
+          "addSpecial": ["Brave"],
+          "limit": {
+            "share": {
+              "fraction": 0.25
+            },
+            "armyWide": true
+          },
+          "periods": ["1862", "1863", "1864", "1865"],
+          "periodOverrides": {
+            "1863": {
+              "limit": {
+                "share": {
+                  "fraction": 0.3333333333333333
+                },
+                "armyWide": true
+              }
+            },
+            "1864": {
+              "limit": {
+                "share": {
+                  "fraction": 0.5
+                },
+                "armyWide": true
+              }
+            },
+            "1865": {
+              "limit": null
+            }
+          }
+        },
+        {
+          "id": "seen-the-elephant",
+          "label": "Seen the Elephant",
+          "cost": -2,
+          "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-s2", "ue-cav-blc-m3-s3", "ue-cav-blc-m3-s4", "ue-cav-repc-s3", "ue-cav-repc-m3-s3", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37"],
+          "group": "special",
+          "addSpecial": ["Seen the Elephant"],
+          "limit": {
+            "share": {
+              "fraction": 0.25
+            },
+            "armyWide": true
+          },
+          "periods": ["1863", "1864", "1865"],
+          "periodOverrides": {
+            "1864": {
+              "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-s2", "ue-cav-blc-m3-s3", "ue-cav-blc-m3-s4", "ue-cav-repc-s3", "ue-cav-repc-m3-s3"],
+              "limit": null
+            },
+            "1865": {
+              "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-s2", "ue-cav-blc-m3-s3", "ue-cav-blc-m3-s4", "ue-cav-repc-s3", "ue-cav-repc-m3-s3"],
+              "limit": null
+            }
+          }
+        },
+        {
+          "id": "uppity",
+          "label": "Uppity",
+          "cost": 1,
+          "appliesTo": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3"],
+          "group": "special",
+          "addSpecial": ["Uppity"],
+          "limit": {
+            "max": 3,
+            "armyWide": true
+          },
+          "periods": ["1864", "1865"],
+          "periodOverrides": {
+            "1865": {
+              "limit": {
+                "max": 2,
+                "armyWide": true
+              }
+            }
+          }
+        }
+      ],
+      "periods": ["1862", "1863", "1864", "1865"]
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": ["ue-inf-sb-s3"],
+      "share": {
+        "of": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3"],
+        "fraction": 0.5
+      },
+      "periods": ["1861"],
+      "label": "Smoothbore Musket Infantry (Stamina 3)"
+    },
+    {
+      "unitIds": ["ue-inf-bl-s3"],
+      "max": 1,
+      "periods": ["1861"],
+      "label": "Breech-loading Rifle Infantry (Stamina 3)"
+    },
+    {
+      "unitIds": ["ue-cav-sbc-s2"],
+      "max": 1,
+      "periods": ["1861"],
+      "label": "Smoothbore Carbine Cavalry (Stamina 2)"
+    },
+    {
+      "unitIds": ["ue-cav-sbc-s3"],
+      "max": 1,
+      "periods": ["1861"],
+      "label": "Smoothbore Carbine Cavalry (Stamina 3)"
+    },
+    {
+      "unitIds": ["ue-art-how"],
+      "max": 1,
+      "periods": ["1861"],
+      "label": "12 pdr Howitzer Battery"
+    },
+    {
+      "unitIds": ["ue-art-12pdr"],
+      "max": 2,
+      "periods": ["1861"],
+      "label": "12 pdr Smoothbore Battery"
+    },
+    {
+      "unitIds": ["ue-art-12pdr6"],
+      "max": 1,
+      "periods": ["1861"],
+      "label": "12 pdr Smoothbore Battery (6 guns)"
+    },
+    {
+      "unitIds": ["ue-art-3in"],
+      "max": 1,
+      "periods": ["1861"],
+      "label": "3\" Rifle Battery"
+    },
+    {
+      "unitIds": ["ue-art-3in6"],
+      "max": 2,
+      "periods": ["1861"],
+      "label": "3\" Rifle Battery (6 guns)"
+    },
+    {
+      "unitIds": ["ue-inf-sb-s2"],
+      "share": {
+        "of": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3"],
+        "fraction": 0.1
+      },
+      "periods": ["1862"],
+      "label": "Smoothbore Musket Infantry (Stamina 2)"
+    },
+    {
+      "unitIds": ["ue-inf-sb-s3"],
+      "share": {
+        "of": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3"],
+        "fraction": 0.1
+      },
+      "periods": ["1862"],
+      "label": "Smoothbore Musket Infantry (Stamina 3)"
+    },
+    {
+      "unitIds": ["ue-inf-bl-s3"],
+      "max": 2,
+      "periods": ["1862"],
+      "label": "Breech-loading Rifle Infantry (Stamina 3)"
+    },
+    {
+      "unitIds": ["ue-cav-sbc-s2"],
+      "max": 1,
+      "periods": ["1862"],
+      "label": "Smoothbore Carbine Cavalry (Stamina 2)"
+    },
+    {
+      "unitIds": ["ue-cav-sbc-s3"],
+      "max": 1,
+      "periods": ["1862"],
+      "label": "Smoothbore Carbine Cavalry (Stamina 3)"
+    },
+    {
+      "unitIds": ["ue-cav-blc-s3"],
+      "max": 5,
+      "periods": ["1862"],
+      "label": "Breech-loading Carbine Cavalry (Stamina 3)"
+    },
+    {
+      "unitIds": ["ue-art-3in"],
+      "max": 1,
+      "periods": ["1862"],
+      "label": "3\" Rifle Battery"
+    },
+    {
+      "unitIds": ["ue-art-12pdr"],
+      "max": 1,
+      "periods": ["1862"],
+      "label": "12 pdr Smoothbore Battery"
+    },
+    {
+      "unitIds": ["ue-inf-sb-s2"],
+      "share": {
+        "of": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3"],
+        "fraction": 0.1
+      },
+      "periods": ["1863"],
+      "label": "Smoothbore Musket Infantry (Stamina 2)"
+    },
+    {
+      "unitIds": ["ue-inf-rm-s2"],
+      "share": {
+        "of": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3"],
+        "fraction": 0.3333333333333333
+      },
+      "periods": ["1863"],
+      "label": "Rifled Musket Infantry (Stamina 2)"
+    },
+    {
+      "unitIds": ["ue-inf-sb-s3"],
+      "share": {
+        "of": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3"],
+        "fraction": 0.1
+      },
+      "periods": ["1863"],
+      "label": "Smoothbore Musket Infantry (Stamina 3)"
+    },
+    {
+      "unitIds": ["ue-inf-bl-s3"],
+      "max": 2,
+      "periods": ["1863"],
+      "label": "Breech-loading Rifle Infantry (Stamina 3)"
+    },
+    {
+      "unitIds": ["ue-cav-blc-m3-s3"],
+      "max": 1,
+      "periods": ["1863"],
+      "label": "Breech-loading Carbine Cavalry (Morale 3+, Stamina 3)"
+    },
+    {
+      "unitIds": ["ue-art-3in"],
+      "max": 1,
+      "periods": ["1863"],
+      "label": "3\" Rifle Battery"
+    },
+    {
+      "unitIds": ["ue-art-12pdr"],
+      "max": 1,
+      "periods": ["1863"],
+      "label": "12 pdr Smoothbore Battery"
+    },
+    {
+      "unitIds": ["ue-art-3in6"],
+      "share": {
+        "of": ["ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37"],
+        "fraction": 0.5
+      },
+      "periods": ["1863"],
+      "label": "3\" Rifle Battery (6 guns)"
+    },
+    {
+      "unitIds": ["ue-art-12pdr6-37"],
+      "share": {
+        "of": ["ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37"],
+        "fraction": 0.5
+      },
+      "periods": ["1863"],
+      "label": "12 pdr Smoothbore Battery (6 guns)"
+    },
+    {
+      "unitIds": ["ue-inf-sb-s2"],
+      "max": 5,
+      "periods": ["1864"],
+      "label": "Smoothbore Musket Infantry (Stamina 2)"
+    },
+    {
+      "unitIds": ["ue-inf-sb-s3"],
+      "max": 5,
+      "periods": ["1864"],
+      "label": "Smoothbore Musket Infantry (Stamina 3)"
+    },
+    {
+      "unitIds": ["ue-inf-rm-s3"],
+      "share": {
+        "of": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3"],
+        "fraction": 0.9
+      },
+      "periods": ["1864"],
+      "label": "Rifled Musket Infantry (Stamina 3)"
+    },
+    {
+      "unitIds": ["ue-inf-bl-s3"],
+      "max": 5,
+      "periods": ["1864"],
+      "label": "Breech-loading Rifle Infantry (Stamina 3)"
+    },
+    {
+      "unitIds": ["ue-inf-rep-s3"],
+      "max": 2,
+      "periods": ["1864"],
+      "label": "Repeating Rifle Infantry (Stamina 3)"
+    },
+    {
+      "unitIds": ["ue-cav-repc-s3"],
+      "max": 2,
+      "periods": ["1864"],
+      "label": "Repeating Carbine Cavalry (Stamina 3)"
+    },
+    {
+      "unitIds": ["ue-cav-repc-m3-s3"],
+      "max": 2,
+      "periods": ["1864"],
+      "label": "Repeating Carbine Cavalry (Morale 3+, Stamina 3)"
+    },
+    {
+      "unitIds": ["ue-art-3in"],
+      "share": {
+        "of": ["ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37"],
+        "fraction": 0.6666666666666666
+      },
+      "periods": ["1864"],
+      "label": "3\" Rifle Battery"
+    },
+    {
+      "unitIds": ["ue-art-12pdr"],
+      "share": {
+        "of": ["ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37"],
+        "fraction": 0.5
+      },
+      "periods": ["1864"],
+      "label": "12 pdr Smoothbore Battery"
+    },
+    {
+      "unitIds": ["ue-art-3in6"],
+      "max": 1,
+      "periods": ["1864"],
+      "label": "3\" Rifle Battery (6 guns)"
+    },
+    {
+      "unitIds": ["ue-art-12pdr6-37"],
+      "max": 1,
+      "periods": ["1864"],
+      "label": "12 pdr Smoothbore Battery (6 guns)"
+    },
+    {
+      "unitIds": ["ue-inf-bl-s3"],
+      "max": 5,
+      "periods": ["1865"],
+      "label": "Breech-loading Rifle Infantry (Stamina 3)"
+    },
+    {
+      "unitIds": ["ue-inf-rep-s3"],
+      "max": 2,
+      "periods": ["1865"],
+      "label": "Repeating Rifle Infantry (Stamina 3)"
+    },
+    {
+      "unitIds": ["ue-cav-repc-s3"],
+      "max": 2,
+      "periods": ["1865"],
+      "label": "Repeating Carbine Cavalry (Stamina 3)"
+    },
+    {
+      "unitIds": ["ue-cav-repc-m3-s3"],
+      "max": 2,
+      "periods": ["1865"],
+      "label": "Repeating Carbine Cavalry (Morale 3+, Stamina 3)"
+    },
+    {
+      "unitIds": ["ue-art-3in6"],
+      "max": 1,
+      "periods": ["1865"],
+      "label": "3\" Rifle Battery (6 guns)"
+    },
+    {
+      "unitIds": ["ue-art-12pdr6-37"],
+      "max": 1,
+      "periods": ["1865"],
+      "label": "12 pdr Smoothbore Battery (6 guns)"
+    },
+    {
+      "unitIds": ["ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37"],
+      "share": {
+        "of": ["ue-inf-sb-s2", "ue-inf-rm-s2", "ue-inf-sb-s3", "ue-inf-rm-s3", "ue-inf-bl-s3", "ue-inf-rep-s3", "ue-cav-sbc-s2", "ue-cav-rc-s2", "ue-cav-sbc-s3", "ue-cav-rc-s3", "ue-cav-blc-s3", "ue-cav-blc-s2", "ue-cav-blc-m3-s3", "ue-cav-blc-m3-s4", "ue-cav-repc-s3", "ue-cav-repc-m3-s3", "ue-art-6pdr", "ue-art-how", "ue-art-12pdr", "ue-art-12pdr6", "ue-art-3in", "ue-art-3in6", "ue-art-12pdr6-37"],
+        "fraction": 0.3333333333333333
+      },
+      "label": "batteries"
+    }
+  ],
+  "commanderRatingLimits": [
+    {
+      "rating": 6,
+      "min": 1,
+      "periods": ["1861"]
+    },
+    {
+      "rating": 7,
+      "min": 1,
+      "periods": ["1861"]
+    },
+    {
+      "rating": 7,
+      "min": 1,
+      "periods": ["1862"]
+    },
+    {
+      "rating": 9,
+      "max": 1,
+      "periods": ["1862"]
+    },
+    {
+      "rating": 7,
+      "min": 1,
+      "periods": ["1863"]
+    },
+    {
+      "rating": 9,
+      "max": 1,
+      "periods": ["1863"]
+    },
+    {
+      "rating": 7,
+      "max": 1,
+      "periods": ["1864"]
+    },
+    {
+      "rating": 9,
+      "max": 1,
+      "periods": ["1864"]
+    },
+    {
+      "rating": 7,
+      "max": 1,
+      "periods": ["1865"]
+    },
+    {
+      "rating": 9,
+      "max": 1,
+      "periods": ["1865"]
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": ["Pick the year at the top of the builder: each year is the book's list for that year, with its own units, costs, limits and generals. On Any, every year's units and rules are offered but no year's army-wide limits are checked.", "Units are standard sized regiments and batteries, all of Stamina 2 for artillery. Unit limits such as \"Up to ½\" are a share of that arm (infantry, cavalry or artillery), rounding up.", "Brigades are typically four or five regiments, with perhaps one or two of three, and very occasionally one of two or six. The builder allows two to six in any brigade.", "Artillery batteries should never be more than a third of the army's units.", "Horse artillery may be attached to infantry or cavalry brigades; foot artillery only supports infantry brigades. The builder doesn't check which.", "Each unit may take only one of its list's special rules.", "Divisional generals (an optional rule when two or more divisions are fielded) aren't built here. Nor are the famous units and formations, or the famous commanders, which are still to come.", "Marauders cost double their points.", "1861: batteries are attached to brigades, one at most to each, and there are no artillery brigades.", "1862: batteries are attached to brigades, one at most to each, or grouped into artillery brigades of up to four.", "1863: batteries are attached to brigades, one at most to each, or grouped into artillery brigades for the corps; up to six more batteries may come from the artillery reserve, attached to brigades or as one artillery brigade. The book gives no size for the corps' artillery brigades, so up to six are allowed here.", "1864: batteries are attached to brigades, one at most to each, or grouped into artillery brigades of up to five.", "1865: batteries are attached to brigades, two at most to each, or grouped into artillery brigades of up to five.", "1861: if US Regulars are fielded (the Steady regiments), they may also be made Brave (+5 points). Not built here, as each regiment takes only one special rule.", "Costs are as the book prints them, though some look like misprints: 1861: the 12 pdr Howitzer battery costs 28 and the six-gun 12 pdr Smoothbore 35, against 32 and 37 in the other years' lists; the book's figures are kept."],
+  "specialRules": ["Brigade morale: an attached battery counts towards its brigade's size but not its losses, so a brigade of four regiments and a battery breaks only when three of its regiments are broken.", "In large games, a division breaks when half its brigades are broken, and the army when half its divisions are.", "Marauders: artillery can't be marauders."]
+}

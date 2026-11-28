@@ -6,9 +6,9 @@ export function rosterPeriod(nation: Nation, roster: RosterState): CampaignPerio
   return roster.period ? nation.periods?.find((p) => p.id === roster.period) : undefined;
 }
 
-/** "Middle period (1809-1812)" */
+/** "Middle period (1809-1812)", or just "1863" for a period that is a year */
 export function periodText(period: CampaignPeriod): string {
-  return `${period.label} period (${period.years})`;
+  return period.years ? `${period.label} period (${period.years})` : period.label;
 }
 
 /**
@@ -17,6 +17,14 @@ export function periodText(period: CampaignPeriod): string {
  */
 export function inPeriod(periods: string[] | undefined, period: string | undefined): boolean {
   return !periods?.length || !period || periods.includes(period);
+}
+
+/**
+ * Whether an army-wide limit tagged with `periods` applies: untagged limits always do, tagged ones only once
+ * the list has one of their periods (so a list on Any isn't held to every year's limits at once)
+ */
+export function limitInPeriod(periods: string[] | undefined, period: string | undefined): boolean {
+  return !periods?.length || (!!period && periods.includes(period));
 }
 
 /** "Middle, Late" for the periods a choice belongs to, in the book's order */

@@ -2,7 +2,8 @@ import type { Nation } from "@/data/types";
 import { getForce } from "@/data/battles";
 import { rosterFromForce } from "@/lib/forces";
 import type { RosterState, RosterUnitLine } from "@/types/army";
-import { unitPeriodBlocked } from "@/lib/periods";
+import { limitInPeriod, unitPeriodBlocked } from "@/lib/periods";
+import { fractionText, shareOf } from "@/lib/fractions";
 import { brigadeTotal, rosterTotal } from "@/lib/points";
 import {
   attachRule,
@@ -678,9 +679,42 @@ function rulesIssues(nation: Nation, roster: RosterState): ValidationIssue[] {
   // ─── Army-wide unit ratio caps (e.g. 1 Light battery per 6 battalions) ─────
   // ─── Units limited across the army, whichever brigade types they're in ───
   for (const cap of nation.armyUnitCaps ?? []) {
+    if (!limitInPeriod(cap.periods, roster.period)) continue;
     const have = countUnitsInArmy(roster.brigadeInstances, cap.unitIds);
-    if (have > cap.max) {
+    if (cap.max !== undefined && have > cap.max) {
       issues.push({ level: "error", message: `Army: up to ${cap.max} ${cap.label} (have ${have})` });
+    }
+    if (cap.min !== undefined && have < cap.min) {
+      issues.push({ level: "todo", message: `Army: needs at least ${cap.min} ${cap.label} (have ${have})` });
+    }
+    if (cap.share && have > 0) {
+      const of = countUnitsInArmy(roster.brigadeInstances, cap.share.of);
+      const allowed = shareOf(of, cap.share.fraction);
+      if (have > allowed) {
+        issues.push({
+          level: "error",
+          message: `Army: up to ${fractionText(cap.share.fraction)} of the ${unitNoun(nation, cap.share.of, 2)} may be ${cap.label} (have ${have} of ${of}, ${allowed} allowed)`,
+        });
+      }
+    }
+  }
+
+  // ─── How many generals may (or must) have each Staff Rating (Glory Hallelujah!) ───
+  const ratingLimits = (nation.commanderRatingLimits ?? []).filter((l) => limitInPeriod(l.periods, roster.period));
+  if (ratingLimits.length) {
+    const ratingOf = (line: RosterUnitLine | null | undefined) => {
+      const unit = line && nation.units.find((u) => u.id === line.unitId);
+      return unit?.staffRating ?? unit?.variants?.find((v) => v.label === line?.variantLabel)?.staffRating;
+    };
+    const ratings = [...roster.commandItems, ...roster.brigadeInstances.map((bi) => bi.commanderLine)].map(ratingOf);
+    for (const limit of ratingLimits) {
+      const have = ratings.filter((r) => r === limit.rating).length;
+      if (limit.max !== undefined && have > limit.max) {
+        issues.push({ level: "error", message: `Generals: up to ${limit.max} of Staff Rating ${limit.rating} (have ${have})` });
+      }
+      if (limit.min !== undefined && have < limit.min) {
+        issues.push({ level: "todo", message: `Generals: needs at least ${limit.min} of Staff Rating ${limit.rating} (have ${have})` });
+      }
     }
   }
 

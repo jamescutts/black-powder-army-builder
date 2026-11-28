@@ -24,7 +24,7 @@ export interface CampaignPeriod {
   id: string;
   /** e.g. "Early" */
   label: string;
-  /** e.g. "1806-1808" */
+  /** e.g. "1806-1808"; empty when the label is itself the year, as Glory Hallelujah!'s "1863" */
   years: string;
 }
 
@@ -260,6 +260,12 @@ export interface UnitOption {
      * battalions to Light infantry (maximum of 3 in army)". Counted by option id, like `armyWide`.
      */
     armyMax?: number;
+    /**
+     * At most a fraction of the listed units may take it, rounding up, e.g. Glory Hallelujah!'s "Up to ¼ of
+     * the infantry or cavalry of stamina 3 may be Tough Fighters" → { unitIds: [...], fraction: 0.25 }.
+     * Counted over the brigade, or the army with `armyWide`; over the units it applies to when `unitIds` is left out.
+     */
+    share?: { unitIds?: string[]; fraction: number };
   };
   /**
    * The size the unit becomes. Each step from its own size (Small, standard, Large) changes Hand-to-Hand
@@ -484,7 +490,32 @@ export interface Nation {
    * Peninsular British "Brunswick Light Infantry (only unit such per army)", offered in both the Infantry
    * Brigade and the KGL Light Brigade
    */
-  armyUnitCaps?: { unitIds: string[]; max: number; label: string }[];
+  armyUnitCaps?: {
+    unitIds: string[];
+    /** At most this many in the army */
+    max?: number;
+    /** At least this many in the army, e.g. Glory Hallelujah!'s "At least 1" */
+    min?: number;
+    /**
+     * At most a fraction of the units listed in `of`, rounding up, e.g. "Up to ½" of the infantry →
+     * { of: [<every infantry unit>], fraction: 0.5 }
+     */
+    share?: { of: string[]; fraction: number };
+    /** The campaign periods it applies in; in every period when left out, and only once a period is chosen when given */
+    periods?: string[];
+    label: string;
+  }[];
+  /**
+   * How many of the army's generals, its commander and the brigades' together, may (or must) have a Staff
+   * Rating, e.g. Glory Hallelujah!'s Union 1861 "Staff Rating 6: must have at least 1", "Staff Rating 9: may
+   * have up to 1". Period-tagged limits apply only once that period is chosen.
+   */
+  commanderRatingLimits?: { rating: number; min?: number; max?: number; periods?: string[] }[];
+  /**
+   * What the list calls its units, where the book doesn't call infantry battalions, e.g. Civil War infantry
+   * regiments → { Infantry: ["regiment", "regiments"] }
+   */
+  unitNouns?: Partial<Record<UnitCategory, [string, string]>>;
   unitRatioCaps?: {
     capUnitIds: string[];
     /** Count `capUnitIds` only in these brigade types (e.g. the Divisional Artillery, not a cavalry brigade's own battery) */
