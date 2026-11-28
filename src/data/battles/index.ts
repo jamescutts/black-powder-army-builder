@@ -148,6 +148,22 @@ const FRANCE = { name: "France", src: "/flags/france.svg" };
  * it breaks of its list's rules.
  */
 const allCampaigns: HistoricalCampaign[] = [
+  // Still to come, from Rebellion!: the book has no points or army lists for its forces to be built from, only
+  // scenarios with stats of their own
+  {
+    id: "american-revolution",
+    name: "The American War of Independence",
+    dates: "1775–1783",
+    art: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Surrender_of_Lord_Cornwallis.jpg/960px-Surrender_of_Lord_Cornwallis.jpg",
+      title: "Surrender of Lord Cornwallis",
+      artist: "John Trumbull",
+      date: "1820",
+      page: "https://commons.wikimedia.org/wiki/File:Surrender_of_Lord_Cornwallis.jpg",
+    },
+    summary:
+      "Britain's American colonies rose against the Crown, and for eight years redcoats, Hessians and Loyalists fought Washington's Continentals and the militia, from Bunker Hill and Saratoga to the war in the South at Camden, Cowpens and Guilford Courthouse, until the French helped trap Cornwallis at Yorktown.",
+  },
   // Army lists: A Clash of Eagles' 1812 lists stand in for every army of 1805 (France, Bavaria, Württemberg,
   // Austria and Russia); there is no list of the 1805 Austrians or Russians of its own.
   {
@@ -296,6 +312,22 @@ const allCampaigns: HistoricalCampaign[] = [
     ],
     summary:
       "Napoleon's return from Elba ended in four days in Belgium. He struck between Wellington's Anglo-allied army and Blücher's Prussians, beating the Prussians at Ligny while Ney held Wellington at Quatre Bras; two days later the allies joined to defeat him at Waterloo, while Grouchy fought the Prussian rearguard at Wavre.",
+  },
+  // Still to come, from Black Powder's Zulu supplement: like Rebellion!, scenarios with stats of their own and no
+  // points or army lists
+  {
+    id: "anglo-zulu-war",
+    name: "The Anglo-Zulu War",
+    dates: "January–July 1879",
+    art: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Alphonse_de_Neuville_-_The_defence_of_Rorke%27s_Drift_1879_-_Google_Art_Project.jpg/960px-Alphonse_de_Neuville_-_The_defence_of_Rorke%27s_Drift_1879_-_Google_Art_Project.jpg",
+      title: "The Defence of Rorke's Drift",
+      artist: "Alphonse de Neuville",
+      date: "1880",
+      page: "https://commons.wikimedia.org/wiki/File:Alphonse_de_Neuville_-_The_defence_of_Rorke%27s_Drift_1879_-_Google_Art_Project.jpg",
+    },
+    summary:
+      "Lord Chelmsford's columns crossed into Zululand to break King Cetshwayo's kingdom. The impis destroyed the camp at Isandlwana and attacked the mission station at Rorke's Drift through the night; Wood's column was routed at Hlobane but held its laager at Khambula the next day, and after Gingindlovu the British came back and burned the royal kraal at Ulundi.",
   },
 ];
 
