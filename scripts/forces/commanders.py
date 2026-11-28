@@ -193,7 +193,8 @@ COMMANDERS.update({
     "la-rothiere": {"French": ("Napoleon", "napoleon"), "Russian": ("Field Marshal Blücher", "blucher"), "Austrian": ("Under Blücher", "blucher"),
                     "Württemberg": ("Under Blücher", "blucher"), "Bavarian": ("Under Blücher", "blucher"),
                     "Prussian": ("Under Blücher", "blucher")},
-    "hanau": {"French": ("Napoleon", "napoleon"), "Bavarian": ("General Wrede", "wrede"), "Austrian": ("Under Wrede", "wrede"), "Russian": ("Under Wrede", "wrede")},
+    "hanau": {"French": ("Napoleon", "napoleon"), "Bavarian": ("General Wrede", "wrede"), "Austrian": ("Under Wrede", "wrede"), "Russian": ("Under Wrede", "wrede")},    "dresden": {"French": ("Napoleon", "napoleon"), "Austrian": ("Field Marshal Schwarzenberg", "schwarzenberg"),
+                "Russian": ("General Barclay de Tolly, with Wittgenstein", "barclay"), "Prussian": ("Gen-Lt von Kleist", "kleist")},
 })
 
 # A force's own commander, by force id, for a portrait on its card
@@ -739,6 +740,16 @@ FORCE_PORTRAITS.update({
     "montmirail-vasilchikov": "ilarion_vasilchikov", "chateau-thierry-vasilchikov": "ilarion_vasilchikov",
 })
 
+
+# The autumn of 1813: Dresden, Kulm and Leipzig
+FORCE_PORTRAITS.update({
+    "dresden-friant": "friant", "dresden-roguet": "roguet", "dresden-lefebvre-desnouettes": "lefebvre_desnouettes",
+    "dresden-dubreton": "dubreton", "dresden-compans": "compans", "dresden-normann": "normann", "dresden-claparede": "claparede",
+    "dresden-berthezene": "berthezene", "dresden-pajol": "pajol", "dresden-bordesoulle": "bordessoulle", "dresden-doumerc": "doumerc",
+    "dresden-lheritier": "lheritier", "dresden-bianchi": "bianchi", "dresden-pahlen": "pahlen",
+    "dresden-raevsky": "raevsky", "dresden-udom": "udom", "dresden-depreradovich": "depreradovich", "dresden-duka": "duka",
+    "dresden-kleist": "kleist",
+})
 
 if __name__ == "__main__":
     write_named()

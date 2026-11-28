@@ -186,6 +186,10 @@ export const battleStrengths: Record<string, SideStrength[]> = {
   ],
   // No article gives Möckern's own strengths: the French figure is the men of Marmont's VI Corps on Nafziger's
   // order of battle (813JJG); the Prussian, Yorck's on his return the day after (813JJH) and the 7,969 he lost
+  dresden: [
+    { label: "French", men: "100,000–135,000" },
+    { label: "Austrian, Russian and Prussian", men: "200,000–215,000" },
+  ],
   "mockern-leipzig": [
     { label: "French", men: "c. 19,000", extra: "with Dombrowski's 2,350 Poles besides" },
     { label: "Prussian", men: "c. 22,600" },

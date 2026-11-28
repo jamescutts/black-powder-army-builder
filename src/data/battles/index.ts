@@ -19,6 +19,7 @@ import brienne from "./brienne.json";
 import grossbeeren from "./grossbeeren.json";
 import wartenburg from "./wartenburg.json";
 import hagelberg from "./hagelberg.json";
+import dresden from "./dresden.json";
 import laRothiere from "./la-rothiere.json";
 import champaubert from "./champaubert.json";
 import montmirail from "./montmirail.json";
@@ -78,7 +79,6 @@ import {
   toulouse,
   almeida,
   badajoz,
-  dresden,
   gohrde,
   kulm,
   leipzig,
@@ -415,7 +415,7 @@ const allBattles: HistoricalBattle[] = [
   grossbeeren as HistoricalBattle,
   goldberg,
   katzbach as HistoricalBattle,
-  dresden,
+  dresden as HistoricalBattle,
   hagelberg as HistoricalBattle,
   plagwitz as HistoricalBattle,
   kulm,

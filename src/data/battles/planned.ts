@@ -144,8 +144,6 @@ sanSebastian.art = {
 
 const L = "liberation-1813";
 
-export const dresden = planned("dresden", "Dresden", "26–27 August 1813", L,
-  "Schwarzenberg's Army of Bohemia attacked Dresden just as Napoleon reached it with the Guard. Next day, in pouring rain, Murat's cavalry broke the Austrian left cut off by the flooded Weisseritz: Napoleon's last great victory in Germany.");
 export const kulm = planned("kulm", "Kulm", "29–30 August 1813", L,
   "Vandamme's corps, pressing down from the mountains to cut off the allies retreating from Dresden, was held at Kulm by Ostermann-Tolstoy and the Russian Guard, then taken in the rear by Kleist's Prussians coming over the hills behind; Vandamme and most of his corps were captured.");
 export const gohrde = planned("gohrde", "The Göhrde", "16 September 1813", L,
@@ -183,12 +181,6 @@ export const soissons = planned("soissons", "Soissons", "3 March 1814", F,
   "With Blücher's army trapped against the Aisne, Moreau's small garrison gave up Soissons and its bridge to Bülow and Winzingerode, letting the Army of Silesia across; Napoleon called it the worst blow of the campaign.");
 
 // Paintings for 1813 and 1814
-dresden.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Napoleon.Dresden.jpg/960px-Napoleon.Dresden.jpg",
-  "title": "The Battle of Dresden, 27 August 1813",
-  "artist": "Carle Vernet and Jacques-François Swebach",
-  "page": "https://commons.wikimedia.org/wiki/File:Napoleon.Dresden.jpg"
-};
 kulm.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Battle_of_Kulm_by_Kotsebu.jpg/960px-Battle_of_Kulm_by_Kotsebu.jpg",
   "title": "The Battle of Kulm",
