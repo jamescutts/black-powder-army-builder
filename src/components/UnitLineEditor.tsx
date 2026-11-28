@@ -274,14 +274,12 @@ export function UnitLineEditor({
                 {chips}
                 <Group gap={4} wrap="nowrap" className="unit-row-meta">
                   {maxTotal !== undefined && (unit.variants?.length ?? 0) > 0 && (
-                    <Select
-                      size="xs"
+                    <VariantSelect
                       w={150}
                       aria-label={`${unit.name} option`}
                       data={variantSelectData(unit, line.variantLabel)}
                       value={line.variantLabel}
-                      onChange={(v) => v && handleVariant(line.key, v)}
-                      allowDeselect={false}
+                      onChange={(v) => handleVariant(line.key, v)}
                     />
                   )}
                   <Text size="xs" c="dimmed" w={48} ta="right">
@@ -366,14 +364,12 @@ export function UnitLineEditor({
                   <Text size="xs" fw={600} className="add-unit-label">
                     {onlyUnit.name}
                   </Text>
-                  <Select
-                    size="xs"
+                  <VariantSelect
                     w={170}
                     aria-label={`${onlyUnit.name} option`}
                     data={variantSelectData(onlyUnit)}
                     value={variant}
-                    onChange={(v) => v && setPickedVariant(v)}
-                    allowDeselect={false}
+                    onChange={setPickedVariant}
                   />
                 </>
               ) : (
@@ -393,19 +389,16 @@ export function UnitLineEditor({
                     allowDeselect={false}
                   />
                   {pickedUnit && (pickedUnit.variants?.length ?? 0) > 0 && (
-                    <Select
-                      size="xs"
+                    <VariantSelect
                       w={150}
                       aria-label={`${pickedUnit.name} option`}
                       data={variantSelectData(pickedUnit)}
                       value={variant}
                       onChange={(v) => {
-                        if (!v) return;
                         // Choosing an option for the fallback unit makes it the picked one
                         setPickedUnitId(pickedUnit.id);
                         setPickedVariant(v);
                       }}
-                      allowDeselect={false}
                     />
                   )}
                 </>
@@ -425,5 +418,33 @@ export function UnitLineEditor({
         );
       })()}
     </Stack>
+  );
+}
+
+/**
+ * A unit's priced choices (a commander's Staff Rating, a battery's size) as a Select, or just the one as text
+ * when there's nothing to choose between, as for a famous general with a single rating (Lee after 1863)
+ */
+function VariantSelect({
+  data,
+  value,
+  onChange,
+  ...rest
+}: {
+  data: { value: string; label: string }[];
+  value: string | undefined;
+  onChange: (value: string) => void;
+  w?: number;
+  "aria-label": string;
+}) {
+  if (data.length === 1) {
+    return (
+      <Text size="xs" w={rest.w} className="variant-fixed">
+        {data[0].value}
+      </Text>
+    );
+  }
+  return (
+    <Select size="xs" data={data} value={value} onChange={(v) => v && onChange(v)} allowDeselect={false} {...rest} />
   );
 }
