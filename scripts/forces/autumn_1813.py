@@ -1267,6 +1267,110 @@ ALTENBURG = battle(
     alliances=(("Russian", "Austrian", "Prussian"),))
 
 
+# ================================================================ Löwenberg (21 August) and Goldberg (23 August) 1813
+
+from liberation_1813 import (KB_AL, KB_ALBERT, KB_BEURMANN, KB_BRAYER, KB_CHARPENTIER, KB_DELMAS, KB_DERMONCOURT, KB_FR, KB_HENIN,
+                             KB_KAPTSEVICH, KB_KARPOV, KB_KORFF, KB_MAISON, KB_MARCHAND, KB_NOTE, KB_OLSUFIEV, KB_RICARD, KB_ROCHAMBEAU,
+                             KB_SACKEN, KB_SHCHERBATOV, KB_VASILCHIKOV, KB_WET, KB_XI_CAV, KB_YORCK, PW_FR, PW_PUTHOD,
+                             PW_RU_NOTE)
+
+LO_HOW = {"label": "Combat of the Bobr or Lowenberg, 21 August 1813 (History of War)", "url": "https://www.historyofwar.org/articles/combat_bobr.html"}
+GL_HOW = {"label": "Combat of Goldberg, 23 August 1813 (History of War)", "url": "https://www.historyofwar.org/articles/combat_goldberg.html"}
+GL_WIKI = wiki("Combat of Goldberg", "Battle_of_Goldberg")
+
+
+def nearest(battle_name, days_kb, days_dr):
+    """The note naming each force's order of battle, by which of Nafziger's returns it came from"""
+    return {KB_NOTE: f"After Nafziger's order of battle for the Katzbach, {days_kb} days later; he has none for {battle_name}, and History "
+                     "of War's account names the corps engaged.",
+            DR_NOTE: f"After Nafziger's order of battle for Dresden, {days_dr} days later; he has none for {battle_name}, and History of "
+                     "War's account names the corps engaged."}
+
+
+def earlier(f, id_, summary, notes_for):
+    """A force from the Katzbach, Dresden or Plagwitz, days before, its source note saying so and the Katzbach's rain left out"""
+    notes = []
+    for n in f["notes"]:
+        if n in (KB_WET, PW_RU_NOTE):
+            continue
+        if n.startswith("After Nafziger's return of the Grande Armée for 15 August"):
+            n = "After Nafziger's return of the Grande Armée for 15 August, the nearest to the day; History of War's account names the corps engaged."
+        notes.append(notes_for.get(n, n))
+    return again(f, id_, summary, notes)
+
+
+LO_NOTES = nearest("Löwenberg", "five", "five")
+LO_V_XI = ("Lauriston's corps took Löwenberg without trouble on the 21st and at noon crossed the Bober by the town's bridges, "
+           "Macdonald's following. Blücher, ordered not to risk a battle with the Emperor himself, fell back before them, and "
+           "Yorck's corps went back along the road to Goldberg.")
+LO_NORTH = ("Further north Ney's and Marmont's corps crossed the Bober at Bunzlau, where Sacken's Russians fell back before them.")
+
+
+def lo(f, summary):
+    return earlier(f, f["id"].replace("katzbach-", "lowenberg-").replace("plagwitz-", "lowenberg-").replace("dresden-", "lowenberg-"),
+                   summary, LO_NOTES)
+
+
+LOWENBERG = battle(
+    "lowenberg", "Löwenberg", "21 August 1813",
+    "As the armistice ended Blücher pushed west into the neutral ground, and Napoleon turned on him with Ney's, Lauriston's, "
+    "Macdonald's and Marmont's corps, the Guard coming up behind. On the 21st the French took Löwenberg and crossed the Bober there and at Bunzlau, but Blücher, under the "
+    "Trachenberg Plan's orders not to fight the Emperor himself, fell back behind the Katzbach. Napoleon, called back to "
+    "Dresden, left Macdonald to follow him with three corps.",
+    [KB_FR, KB_AL, PW_FR, DR_FR, LO_HOW],
+    [lo(KB_MAISON, LO_V_XI), lo(KB_ROCHAMBEAU, LO_V_XI), lo(PW_PUTHOD, LO_V_XI), lo(KB_DERMONCOURT, LO_V_XI),
+     lo(KB_HENIN, LO_V_XI), lo(KB_CHARPENTIER, LO_V_XI), lo(KB_XI_CAV, LO_V_XI),
+     lo(KB_BRAYER, LO_NORTH), lo(KB_DELMAS, LO_NORTH), lo(KB_ALBERT, LO_NORTH), lo(KB_RICARD, LO_NORTH), lo(KB_MARCHAND, LO_NORTH),
+     lo(KB_BEURMANN, LO_NORTH), lo(DR_COMPANS, LO_NORTH), lo(DR_LAGRANGE, LO_NORTH), lo(DR_FRIEDERICHS, LO_NORTH), lo(DR_NORMANN, LO_NORTH),
+     lo(KB_YORCK, "Yorck's corps faced Löwenberg across the Bober, and fell back before Lauriston's and Macdonald's crossing along the road to Goldberg."),
+     lo(KB_SACKEN, "Sacken's Russians, on the allied right at Bunzlau, fell back before Ney's and Marmont's crossing."),
+     lo(KB_VASILCHIKOV, "Sacken's cavalry, on the allied right at Bunzlau, as Ney's and Marmont's corps crossed the Bober."),
+     lo(KB_KARPOV, "Sacken's Cossacks, on the allied right at Bunzlau, as Ney's and Marmont's corps crossed the Bober.")],
+    [], alliances=(("Prussian", "Russian"),))
+
+GL_NOTES = nearest("Goldberg", "three", "three")
+GL_XI = ("On the 23rd Lauriston, commanding while Macdonald was away, sent Macdonald's corps against Goldberg on the left bank "
+         "of the Katzbach: its leading division attacked the Prince of Mecklenburg's Prussians at Niederau, which held until its "
+         "guns were dismounted, and the Russian advance guard was driven out of Oberau.")
+GL_V = ("Lauriston's own corps came out of Seiffenau, up the river, against Langeron's Russians on the Wolfsberg; the heights "
+        "were taken and retaken three times before a charge of Rochambeau's cavalry left them in French hands, and the Russians "
+        "were driven off with heavy loss.")
+GL_LANGERON = ("Langeron's corps held the allied left on the Wolfsberg and in Oberau. Lauriston's corps took the heights at the "
+               "third attempt, and the Russians fell back with heavy loss.")
+
+
+def gl(f, summary):
+    return earlier(f, f["id"].replace("katzbach-", "goldberg-").replace("plagwitz-", "goldberg-"), summary, GL_NOTES)
+
+
+GL_MECKLENBURG = gl(KB_YORCK, "The Prince of Mecklenburg's brigade of Yorck's corps held Niederau, before Goldberg, against Macdonald's leading "
+                              "division, until the French guns dismounted its own and it fell back.")
+GL_MECKLENBURG["id"] = "goldberg-mecklenburg"
+GL_MECKLENBURG["name"], GL_MECKLENBURG["formation"] = "Mecklenburg's Brigade", "2nd Brigade, I Corps (Yorck), Army of Silesia"
+GL_MECKLENBURG["brigades"] = [b for b in GL_MECKLENBURG["brigades"] if b["name"] == "2nd Brigade (Mecklenburg)"]
+GL_MECKLENBURG["command"] = [cmd("pr15-corps-cmd", "Gen-Maj Prince Karl of Mecklenburg")]
+GL_MECKLENBURG["notes"] = [PR_LIST, GL_NOTES[KB_NOTE],
+                           "Only Mecklenburg's brigade of Yorck's corps fought at Goldberg; the rest of the corps is at the Katzbach and Löwenberg.",
+                           "Its Landwehr regiment of four battalions, where the list takes three, shows as a historical departure."]
+
+GOLDBERG = battle(
+    "goldberg", "Goldberg", "23 August 1813",
+    "With Napoleon gone back to Dresden, Lauriston, commanding Macdonald's army while the marshal was away, attacked "
+    "Blücher's rearguards round Goldberg on the Katzbach. Macdonald's corps drove the Prince of Mecklenburg's Prussians out "
+    "of Niederau once their guns were dismounted, and Lauriston's took the Wolfsberg from Langeron's Russians at the third "
+    "attempt. It was a French success, but three days later Blücher turned on Macdonald at the Katzbach.",
+    [KB_FR, KB_AL, PW_FR, GL_HOW, GL_WIKI],
+    [gl(KB_HENIN, "Macdonald's leading division, which the accounts call Gérard's. " + GL_XI),
+     gl(KB_CHARPENTIER, GL_XI), gl(KB_XI_CAV, GL_XI),
+     gl(KB_MAISON, GL_V), gl(KB_ROCHAMBEAU, GL_V), gl(PW_PUTHOD, GL_V), gl(KB_DERMONCOURT, GL_V),
+     GL_MECKLENBURG,
+     gl(KB_SHCHERBATOV, GL_LANGERON), gl(KB_OLSUFIEV, GL_LANGERON), gl(KB_KAPTSEVICH, GL_LANGERON), gl(KB_KORFF, GL_LANGERON)],
+    [{"side": "French", "name": "Latour-Maubourg's Light Cavalry", "formation": "A light cavalry division of the I Cavalry Corps",
+      "summary": "Supported Macdonald's corps on the left bank; History of War doesn't say which of Latour-Maubourg's divisions it was.",
+      "flag": "/flags/france.svg"}],
+    alliances=(("Prussian", "Russian"),))
+
+
 if __name__ == "__main__":
-    for b in (DRESDEN, KULM, GOHRDE, ALTENBURG):
+    for b in (DRESDEN, KULM, GOHRDE, ALTENBURG, LOWENBERG, GOLDBERG):
         write(b)

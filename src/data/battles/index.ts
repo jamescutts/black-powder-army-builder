@@ -21,6 +21,8 @@ import wartenburg from "./wartenburg.json";
 import hagelberg from "./hagelberg.json";
 import dresden from "./dresden.json";
 import kulm from "./kulm.json";
+import lowenberg from "./lowenberg.json";
+import goldberg from "./goldberg.json";
 import gohrde from "./gohrde.json";
 import altenburg from "./altenburg.json";
 import leipzig from "./leipzig.json";
@@ -95,8 +97,6 @@ import {
   danzig,
   luneburg,
   kitzen,
-  lowenberg,
-  goldberg,
   torgau,
   hamburg,
   sehested,
@@ -411,9 +411,9 @@ const allBattles: HistoricalBattle[] = [
   haynau as HistoricalBattle,
   luckau as HistoricalBattle,
   kitzen,
-  lowenberg,
+  lowenberg as HistoricalBattle,
   grossbeeren as HistoricalBattle,
-  goldberg,
+  goldberg as HistoricalBattle,
   katzbach as HistoricalBattle,
   dresden as HistoricalBattle,
   hagelberg as HistoricalBattle,

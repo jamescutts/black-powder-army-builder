@@ -201,7 +201,8 @@ COMMANDERS.update({
                "Prussian": ("Under Wallmoden", None), "British": ("Under Wallmoden", None)},
     "altenburg": {"French": ("Gén. de Division Lefebvre-Desnouettes", "lefebvre_desnouettes"), "Russian": ("Gen-Lt Thielmann, with Platov", "thielmann"),
                   "Austrian": ("Col Mensdorff-Pouilly", "mensdorff"), "Prussian": ("Under Thielmann", "thielmann")},    "liebertwolkwitz": {"French": ("Marshal Murat", "murat"), "Russian": ("General Wittgenstein", "wittgenstein"),
-                        "Prussian": ("Gen-Lt von Kleist", "kleist"), "Austrian": ("General Klenau", None)},
+                        "Prussian": ("Gen-Lt von Kleist", "kleist"), "Austrian": ("General Klenau", None)},    "lowenberg": {"French": ("Napoleon", "napoleon"), "Prussian": ("General Blücher", "blucher"), "Russian": ("Under Blücher", "blucher")},
+    "goldberg": {"French": ("Général Lauriston", None), "Prussian": ("Under Blücher", "blucher"), "Russian": ("General Langeron", "langeron")},
 })
 
 # A force's own commander, by force id, for a portrait on its card
@@ -775,6 +776,14 @@ FORCE_PORTRAITS.update({
     "liebertwolkwitz-rochambeau": "rochambeau", "liebertwolkwitz-lheritier": "lheritier", "liebertwolkwitz-eugen": "eugen_wurttemberg",
     "liebertwolkwitz-pahlen": "pahlen", "liebertwolkwitz-kleist": "kleist",
 })
+
+# Löwenberg's and Goldberg's forces are the Katzbach's, Plagwitz's and Dresden's, days apart: their commanders' portraits too
+for _k, _v in list(FORCE_PORTRAITS.items()):
+    for _from, _to in (("katzbach-", ("lowenberg-", "goldberg-")), ("plagwitz-", ("lowenberg-", "goldberg-")), ("dresden-", ("lowenberg-",))):
+        if _k.startswith(_from):
+            for _t in _to:
+                FORCE_PORTRAITS.setdefault(_t + _k[len(_from):], _v)
+
 
 if __name__ == "__main__":
     write_named()

@@ -157,10 +157,6 @@ export const luneburg = planned("luneburg", "Lüneburg", "2 April 1813", L,
   "Dörnberg's and Chernyshev's flying columns stormed Lüneburg, held by Morand's small division, and took most of it prisoner after the townspeople helped them in: the first allied victory of the war in Germany.");
 export const kitzen = planned("kitzen", "Kitzen", "17 June 1813", L,
   "During the armistice Lützow's Free Corps, marching back to Prussian lines, was surrounded at Kitzen by French and Württemberg cavalry who held it was outside the truce, and cut to pieces; the poet Theodor Körner was among the wounded.");
-export const lowenberg = planned("lowenberg", "Löwenberg", "21 August 1813", L,
-  "As the armistice ended Napoleon came at Blücher on the Bober with the Guard and three corps; Blücher, under orders to avoid a battle with the Emperor himself, fought and fell back.");
-export const goldberg = planned("goldberg", "Goldberg", "23 August 1813", L,
-  "Macdonald's corps attacked Blücher's army around Goldberg, taking the Wolfsberg after a fight in which the Prussian infantry and Russian Jäger held on until ordered back.");
 export const torgau = planned("torgau", "Siege of Torgau", "18 October 1813 – 10 January 1814", L,
   "The Elbe fortress, crowded with sick and wounded from Leipzig and swept by typhus, was besieged by Tauentzien's Prussians and surrendered in January.");
 export const hamburg = planned("hamburg", "Siege of Hamburg", "3 December 1813 – 27 May 1814", L,
@@ -186,25 +182,12 @@ luneburg.art = {
   "artist": "F. A. Frenzel",
   "page": "https://commons.wikimedia.org/wiki/File:L%C3%BCneburg_Schlacht_1813.jpg"
 };
-goldberg.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Das_Gefecht_bei_Goldberg%2C_den_23.n_August_1813_-_estampe_-_btv1b6953922v.jpg/960px-Das_Gefecht_bei_Goldberg%2C_den_23.n_August_1813_-_estampe_-_btv1b6953922v.jpg",
-  "title": "The Fight at Goldberg, 23 August 1813",
-  "artist": "unknown artist",
-  "page": "https://commons.wikimedia.org/wiki/File:Das_Gefecht_bei_Goldberg,_den_23.n_August_1813_-_estampe_-_btv1b6953922v.jpg"
-};
 sehested.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/J%C3%B8rgen_V_Sonne%2C_Slaget_ved_Sehested%2C_KMS42%2C_Statens_Museum_for_Kunst.jpg/960px-J%C3%B8rgen_V_Sonne%2C_Slaget_ved_Sehested%2C_KMS42%2C_Statens_Museum_for_Kunst.jpg",
   "title": "The Battle of Sehested",
   "artist": "Jørgen Sonne",
   "date": "1822",
   "page": "https://commons.wikimedia.org/wiki/File:J%C3%B8rgen_V_Sonne,_Slaget_ved_Sehested,_KMS42,_Statens_Museum_for_Kunst.jpg"
-};
-lowenberg.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Pierwsza_bitwa_nad_Bobrem.png/960px-Pierwsza_bitwa_nad_Bobrem.png",
-  "title": "The First Battle on the Bober, 21 August 1813",
-  "artist": "unknown artist",
-  "date": "1813",
-  "page": "https://commons.wikimedia.org/wiki/File:Pierwsza_bitwa_nad_Bobrem.png"
 };
 
 // The Ulm and Austerlitz Campaign, 1805
