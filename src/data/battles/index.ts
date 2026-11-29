@@ -7,6 +7,8 @@ import berezina from "./berezina.json";
 import borodino from "./borodino.json";
 import bussaco from "./bussaco.json";
 import corunna from "./corunna.json";
+import vicksburg from "./vicksburg.json";
+import championHill from "./champion-hill.json";
 import chancellorsville from "./chancellorsville.json";
 import stonesRiver from "./stones-river.json";
 import fredericksburg from "./fredericksburg.json";
@@ -157,8 +159,6 @@ import {
   raab,
   wagram,
   znaim,
-  championHill,
-  vicksburg,
   brandyStation,
   gettysburg,
   fortWagner,
@@ -882,8 +882,8 @@ const allBattles: HistoricalBattle[] = [
   fredericksburg as HistoricalBattle,
   stonesRiver as HistoricalBattle,
   chancellorsville as HistoricalBattle,
-  championHill,
-  vicksburg,
+  championHill as HistoricalBattle,
+  vicksburg as HistoricalBattle,
   brandyStation,
   gettysburg,
   fortWagner,

@@ -1,0 +1,1835 @@
+{
+  "id": "vicksburg",
+  "name": "Vicksburg",
+  "date": "18 May – 4 July 1863",
+  "campaign": "american-civil-war",
+  "summary": "After Champion Hill and the Big Black, Pemberton's army fell back into the ring of forts round Vicksburg. Grant, hoping to take the city before its defenders recovered, assaulted on 19 May and again along the whole front on the 22nd, against the Stockade Redan, the Great Redoubt, the 2nd Texas Lunette and the Railroad Redoubt; each attack was thrown back, with more than three thousand Federal losses. Grant settled down to a siege, his trenches creeping up to the Confederate works and his mines blowing a crater under the 3rd Louisiana Redan, while the gunboats shelled the town and its people sheltered in caves. Starving and with no hope of relief from Johnston, Pemberton surrendered on 4 July, the day after Gettysburg, and the Mississippi was opened to the Union.",
+  "sources": [
+    {
+      "label": "Siege of Vicksburg order of battle: Union (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Vicksburg_order_of_battle:_Union"
+    },
+    {
+      "label": "Siege of Vicksburg order of battle: Confederate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Vicksburg_order_of_battle:_Confederate"
+    },
+    {
+      "label": "Siege of Vicksburg (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Vicksburg"
+    }
+  ],
+  "forces": [
+    {
+      "id": "vicksburg-blair",
+      "nationId": "union-west",
+      "name": "Blair's Division",
+      "formation": "2nd Division, Sherman's XV Corps, Grant's Army of the Tennessee",
+      "side": "Union",
+      "summary": "Led the attacks on the Stockade Redan on 19 and 22 May. On the 22nd a forlorn hope of volunteers carrying planks and ladders ran ahead of the column; few reached the ditch, and the brigades behind them were stopped on the slope.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms. The 1863 list allows no more than two in three of the Union's western regiments as Rifled Musket Infantry at Stamina 3 and one in three at Stamina 2, so they're built in that proportion in the order listed, with any left over as Smoothbore Musket Infantry at Stamina 3.",
+        "The orders of battle don't give the batteries' guns, so they're a mix of 12 pdr Napoleons, 3\" Rifles and 6 pdrs within the list's limits; batteries listed with the division are shared out among its brigades.",
+        "The 13th US Infantry planted its colours on the Stockade Redan on the 19th, the only regiment to reach it; its commander was killed.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "uw-commanding-general",
+          "name": "Maj-Gen Francis P. Blair Jr",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "uw-infantry-brigade",
+          "name": "Giles Smith's 1st Brigade",
+          "commander": {
+            "name": "Col Giles A. Smith",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "113th Illinois"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "116th Illinois"
+            },
+            {
+              "unit": "uw-inf-rm-s2",
+              "name": "6th Missouri"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "8th Missouri"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "13th US Infantry (1st Battalion)"
+            },
+            {
+              "unit": "uw-art-12pdr",
+              "name": "Battery A, 1st Illinois Light Artillery"
+            }
+          ]
+        },
+        {
+          "type": "uw-infantry-brigade",
+          "name": "Kilby Smith's 2nd Brigade",
+          "commander": {
+            "name": "Col Thomas Kilby Smith",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-rm-s2",
+              "name": "55th Illinois"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "127th Illinois"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "83rd Indiana"
+            },
+            {
+              "unit": "uw-inf-rm-s2",
+              "name": "54th Ohio"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "57th Ohio"
+            },
+            {
+              "unit": "uw-art-3in",
+              "name": "Battery B, 1st Illinois Light Artillery"
+            }
+          ]
+        },
+        {
+          "type": "uw-infantry-brigade",
+          "name": "Ewing's 3rd Brigade",
+          "commander": {
+            "name": "Brig-Gen Hugh B. Ewing",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "30th Ohio"
+            },
+            {
+              "unit": "uw-inf-rm-s2",
+              "name": "37th Ohio"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "47th Ohio"
+            },
+            {
+              "unit": "uw-inf-sb-s3",
+              "name": "4th West Virginia"
+            },
+            {
+              "unit": "uw-art-6pdr",
+              "name": "Battery H, 1st Illinois Light Artillery"
+            },
+            {
+              "unit": "uw-art-12pdr",
+              "name": "8th Ohio Battery"
+            }
+          ]
+        }
+      ],
+      "period": "1863",
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/General_Francis_Preston_Blair.jpg/250px-General_Francis_Preston_Blair.jpg",
+        "title": "Francis P. Blair Jr",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:General_Francis_Preston_Blair.jpg",
+        "focus": "50% 25%",
+        "date": "1862"
+      }
+    },
+    {
+      "id": "vicksburg-steele",
+      "nationId": "union-west",
+      "name": "Steele's Division",
+      "formation": "1st Division, Sherman's XV Corps, Grant's Army of the Tennessee",
+      "side": "Union",
+      "summary": "On the far right of the line by the river, it attacked the Confederate works north of the Stockade Redan on the 22nd and was stopped in the ravines below them.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms. The 1863 list allows no more than two in three of the Union's western regiments as Rifled Musket Infantry at Stamina 3 and one in three at Stamina 2, so they're built in that proportion in the order listed, with any left over as Smoothbore Musket Infantry at Stamina 3.",
+        "The orders of battle don't give the batteries' guns, so they're a mix of 12 pdr Napoleons, 3\" Rifles and 6 pdrs within the list's limits; batteries listed with the division are shared out among its brigades.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "uw-commanding-general",
+          "name": "Maj-Gen Frederick Steele",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "uw-infantry-brigade",
+          "name": "Manter's 1st Brigade",
+          "commander": {
+            "name": "Col Francis H. Manter",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "13th Illinois"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "27th Missouri"
+            },
+            {
+              "unit": "uw-inf-rm-s2",
+              "name": "29th Missouri"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "30th Missouri"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "31st Missouri"
+            },
+            {
+              "unit": "uw-inf-rm-s2",
+              "name": "32nd Missouri"
+            },
+            {
+              "unit": "uw-art-12pdr",
+              "name": "1st Iowa Battery"
+            }
+          ]
+        },
+        {
+          "type": "uw-infantry-brigade",
+          "name": "Woods's 2nd Brigade",
+          "commander": {
+            "name": "Col Charles R. Woods",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "25th Iowa"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "31st Iowa"
+            },
+            {
+              "unit": "uw-inf-rm-s2",
+              "name": "3rd Missouri"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "12th Missouri"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "17th Missouri"
+            },
+            {
+              "unit": "uw-inf-rm-s2",
+              "name": "76th Ohio"
+            },
+            {
+              "unit": "uw-art-3in",
+              "name": "Battery F, 2nd Missouri Light Artillery"
+            }
+          ]
+        },
+        {
+          "type": "uw-infantry-brigade",
+          "name": "Thayer's 3rd Brigade",
+          "commander": {
+            "name": "Brig-Gen John M. Thayer",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "4th Iowa"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "9th Iowa"
+            },
+            {
+              "unit": "uw-inf-rm-s2",
+              "name": "26th Iowa"
+            },
+            {
+              "unit": "uw-inf-sb-s3",
+              "name": "30th Iowa"
+            },
+            {
+              "unit": "uw-art-6pdr",
+              "name": "4th Ohio Battery"
+            }
+          ]
+        }
+      ],
+      "period": "1863",
+      "missing": [
+        {
+          "name": "Kane County Independent Company and a company of the 3rd Illinois Cavalry",
+          "reason": "Single companies"
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Frederick_Steele_%28cropped%2C_retouched%29.jpg/250px-Frederick_Steele_%28cropped%2C_retouched%29.jpg",
+        "title": "Frederick Steele",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:Frederick_Steele_%28cropped%2C_retouched%29.jpg",
+        "focus": "50% 25%",
+        "date": "1860–1870"
+      }
+    },
+    {
+      "id": "vicksburg-tuttle",
+      "nationId": "union-west",
+      "name": "Tuttle's Division",
+      "formation": "3rd Division, Sherman's XV Corps, Grant's Army of the Tennessee",
+      "side": "Union",
+      "summary": "Sherman's reserve on the Graveyard road. On the 22nd Mower's brigade followed Blair's columns towards the Stockade Redan, and some of its men reached the ditch before being pinned there until dark.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms. The 1863 list allows no more than two in three of the Union's western regiments as Rifled Musket Infantry at Stamina 3 and one in three at Stamina 2, so they're built in that proportion in the order listed, with any left over as Smoothbore Musket Infantry at Stamina 3.",
+        "The orders of battle don't give the batteries' guns, so they're a mix of 12 pdr Napoleons, 3\" Rifles and 6 pdrs within the list's limits; batteries listed with the division are shared out among its brigades.",
+        "The 8th Wisconsin carried its eagle, Old Abe, into the assault.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "uw-commanding-general",
+          "name": "Brig-Gen James M. Tuttle",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "uw-infantry-brigade",
+          "name": "Buckland's 1st Brigade",
+          "commander": {
+            "name": "Brig-Gen Ralph P. Buckland",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "114th Illinois"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "93rd Indiana"
+            },
+            {
+              "unit": "uw-inf-rm-s2",
+              "name": "72nd Ohio"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "95th Ohio"
+            },
+            {
+              "unit": "uw-art-12pdr",
+              "name": "Battery E, 1st Illinois Light Artillery"
+            }
+          ]
+        },
+        {
+          "type": "uw-infantry-brigade",
+          "name": "Mower's 2nd Brigade",
+          "commander": {
+            "name": "Brig-Gen Joseph A. Mower",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "47th Illinois"
+            },
+            {
+              "unit": "uw-inf-rm-s2",
+              "name": "5th Minnesota"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "11th Missouri"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "8th Wisconsin"
+            },
+            {
+              "unit": "uw-art-3in",
+              "name": "2nd Iowa Battery"
+            }
+          ]
+        },
+        {
+          "type": "uw-infantry-brigade",
+          "name": "Matthies's 3rd Brigade",
+          "commander": {
+            "name": "Brig-Gen Charles L. Matthies",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-rm-s2",
+              "name": "8th Iowa"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "12th Iowa"
+            },
+            {
+              "unit": "uw-inf-sb-s3",
+              "name": "35th Iowa"
+            }
+          ]
+        }
+      ],
+      "period": "1863",
+      "missing": [
+        {
+          "name": "4th Iowa Cavalry",
+          "reason": "A single cavalry regiment: a cavalry brigade needs two"
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/James_M_Tuttle.jpg/250px-James_M_Tuttle.jpg",
+        "title": "James M. Tuttle",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:James_M_Tuttle.jpg",
+        "focus": "50% 25%",
+        "date": "1860–1870"
+      }
+    },
+    {
+      "id": "vicksburg-logan",
+      "nationId": "union-west",
+      "name": "Logan's Division",
+      "formation": "3rd Division, McPherson's XVII Corps, Grant's Army of the Tennessee",
+      "side": "Union",
+      "summary": "Faced the Great Redoubt and the 3rd Louisiana Redan on the Jackson road. Its assaults of the 22nd failed; on 25 June, after a month of digging, its mine blew a crater under the redan and the 45th Illinois fought in it for a day without breaking through.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms. The 1863 list allows no more than two in three of the Union's western regiments as Rifled Musket Infantry at Stamina 3 and one in three at Stamina 2, so they're built in that proportion in the order listed, with any left over as Smoothbore Musket Infantry at Stamina 3.",
+        "The orders of battle don't give the batteries' guns, so they're a mix of 12 pdr Napoleons, 3\" Rifles and 6 pdrs within the list's limits; batteries listed with the division are shared out among its brigades.",
+        "The division's five batteries are shared out among its brigades.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "uw-commanding-general",
+          "name": "Maj-Gen John A. Logan",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "uw-infantry-brigade",
+          "name": "Smith's 1st Brigade",
+          "commander": {
+            "name": "Brig-Gen John E. Smith",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "20th Illinois"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "31st Illinois"
+            },
+            {
+              "unit": "uw-inf-rm-s2",
+              "name": "45th Illinois"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "124th Illinois"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "23rd Indiana"
+            },
+            {
+              "unit": "uw-art-12pdr",
+              "name": "Battery D, 1st Illinois Light Artillery"
+            },
+            {
+              "unit": "uw-art-3in",
+              "name": "Battery G, 2nd Illinois Light Artillery"
+            }
+          ]
+        },
+        {
+          "type": "uw-infantry-brigade",
+          "name": "Leggett's 2nd Brigade",
+          "commander": {
+            "name": "Brig-Gen Mortimer D. Leggett",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-rm-s2",
+              "name": "30th Illinois"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "20th Ohio"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "68th Ohio"
+            },
+            {
+              "unit": "uw-inf-rm-s2",
+              "name": "78th Ohio"
+            },
+            {
+              "unit": "uw-art-6pdr",
+              "name": "Battery L, 2nd Illinois Light Artillery"
+            },
+            {
+              "unit": "uw-art-12pdr",
+              "name": "3rd Ohio Battery"
+            }
+          ]
+        },
+        {
+          "type": "uw-infantry-brigade",
+          "name": "Stevenson's 3rd Brigade",
+          "commander": {
+            "name": "Brig-Gen John D. Stevenson",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "8th Illinois"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "17th Illinois"
+            },
+            {
+              "unit": "uw-inf-rm-s2",
+              "name": "81st Illinois"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "7th Missouri"
+            },
+            {
+              "unit": "uw-inf-sb-s3",
+              "name": "32nd Ohio"
+            },
+            {
+              "unit": "uw-art-3in",
+              "name": "Battery H, 1st Michigan Light Artillery"
+            }
+          ]
+        }
+      ],
+      "period": "1863",
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/John_Alexander_Logan.jpg/250px-John_Alexander_Logan.jpg",
+        "title": "John A. Logan",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:John_Alexander_Logan.jpg",
+        "focus": "50% 25%"
+      }
+    },
+    {
+      "id": "vicksburg-quinby",
+      "nationId": "union-west",
+      "name": "Quinby's Division",
+      "formation": "7th Division, McPherson's XVII Corps, Grant's Army of the Tennessee",
+      "side": "Union",
+      "summary": "Attacked between the Great Redoubt and the 2nd Texas Lunette on the 22nd; Boomer was killed leading his brigade in a second attack sent in to support McClernand.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms. The 1863 list allows no more than two in three of the Union's western regiments as Rifled Musket Infantry at Stamina 3 and one in three at Stamina 2, so they're built in that proportion in the order listed, with any left over as Smoothbore Musket Infantry at Stamina 3.",
+        "The orders of battle don't give the batteries' guns, so they're a mix of 12 pdr Napoleons, 3\" Rifles and 6 pdrs within the list's limits; batteries listed with the division are shared out among its brigades.",
+        "John E. Smith took the division from Quinby on 3 June.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "uw-commanding-general",
+          "name": "Brig-Gen Isaac F. Quinby",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "uw-infantry-brigade",
+          "name": "Sanborn's 1st Brigade",
+          "commander": {
+            "name": "Col John B. Sanborn",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "48th Indiana"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "59th Indiana"
+            },
+            {
+              "unit": "uw-inf-rm-s2",
+              "name": "4th Minnesota"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "18th Wisconsin"
+            },
+            {
+              "unit": "uw-art-12pdr",
+              "name": "Battery M, 1st Missouri Light Artillery"
+            },
+            {
+              "unit": "uw-art-3in",
+              "name": "11th Ohio Battery"
+            }
+          ]
+        },
+        {
+          "type": "uw-infantry-brigade",
+          "name": "Holmes's 2nd Brigade",
+          "commander": {
+            "name": "Col Samuel A. Holmes",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "56th Illinois"
+            },
+            {
+              "unit": "uw-inf-rm-s2",
+              "name": "17th Iowa"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "10th Missouri"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "80th Ohio"
+            },
+            {
+              "unit": "uw-art-6pdr",
+              "name": "6th Wisconsin Battery"
+            }
+          ]
+        },
+        {
+          "type": "uw-infantry-brigade",
+          "name": "Boomer's 3rd Brigade",
+          "commander": {
+            "name": "Col George B. Boomer",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-rm-s2",
+              "name": "93rd Illinois"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "5th Iowa"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "10th Iowa"
+            },
+            {
+              "unit": "uw-inf-rm-s2",
+              "name": "26th Missouri"
+            },
+            {
+              "unit": "uw-art-12pdr",
+              "name": "12th Wisconsin Battery"
+            }
+          ]
+        }
+      ],
+      "period": "1863",
+      "missing": [
+        {
+          "name": "Company E, 24th Missouri",
+          "reason": "A single company"
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Isaac_Ferdinand_Quinby.jpg/250px-Isaac_Ferdinand_Quinby.jpg",
+        "title": "Isaac F. Quinby",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:Isaac_Ferdinand_Quinby.jpg",
+        "focus": "50% 25%"
+      }
+    },
+    {
+      "id": "vicksburg-mcarthur",
+      "nationId": "union-west",
+      "name": "McArthur's Division",
+      "formation": "6th Division, McPherson's XVII Corps, Grant's Army of the Tennessee",
+      "side": "Union",
+      "summary": "Its two brigades at Vicksburg went in on the 22nd, Ransom's against the works south of the Great Redoubt, where it held on below the parapet before withdrawing in the dark.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms. The 1863 list allows no more than two in three of the Union's western regiments as Rifled Musket Infantry at Stamina 3 and one in three at Stamina 2, so they're built in that proportion in the order listed, with any left over as Smoothbore Musket Infantry at Stamina 3.",
+        "The orders of battle don't give the batteries' guns, so they're a mix of 12 pdr Napoleons, 3\" Rifles and 6 pdrs within the list's limits; batteries listed with the division are shared out among its brigades.",
+        "Battery F, 2nd Illinois, was John Wesley Powell's, who had lost an arm at Shiloh.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "uw-commanding-general",
+          "name": "Brig-Gen John McArthur",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "uw-infantry-brigade",
+          "name": "Ransom's 2nd Brigade",
+          "commander": {
+            "name": "Brig-Gen Thomas E. G. Ransom",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "11th Illinois"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "72nd Illinois"
+            },
+            {
+              "unit": "uw-inf-rm-s2",
+              "name": "95th Illinois"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "14th Wisconsin"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "17th Wisconsin"
+            },
+            {
+              "unit": "uw-art-12pdr",
+              "name": "Battery F, 2nd Illinois Light Artillery"
+            },
+            {
+              "unit": "uw-art-3in",
+              "name": "1st Minnesota Battery"
+            }
+          ]
+        },
+        {
+          "type": "uw-infantry-brigade",
+          "name": "Hall's 3rd Brigade",
+          "commander": {
+            "name": "Col William Hall",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-rm-s2",
+              "name": "11th Iowa"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "13th Iowa"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "15th Iowa"
+            },
+            {
+              "unit": "uw-inf-rm-s2",
+              "name": "16th Iowa"
+            },
+            {
+              "unit": "uw-art-6pdr",
+              "name": "Battery C, 1st Missouri Light Artillery"
+            },
+            {
+              "unit": "uw-art-12pdr",
+              "name": "10th Ohio Battery"
+            }
+          ]
+        }
+      ],
+      "period": "1863",
+      "missing": [
+        {
+          "name": "Reid's 1st Brigade",
+          "reason": "Holding the post of Lake Providence"
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/5b/JMcArthur.jpg",
+        "title": "John McArthur",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:JMcArthur.jpg",
+        "focus": "50% 25%",
+        "date": "1861–1865"
+      }
+    },
+    {
+      "id": "vicksburg-osterhaus",
+      "nationId": "union-west",
+      "name": "Osterhaus's Division",
+      "formation": "9th Division, McClernand's XIII Corps, Grant's Army of the Tennessee",
+      "side": "Union",
+      "summary": "On McClernand's left, it attacked the 2nd Texas Lunette's flank works on the 22nd and was stopped in the broken ground below them.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms. The 1863 list allows no more than two in three of the Union's western regiments as Rifled Musket Infantry at Stamina 3 and one in three at Stamina 2, so they're built in that proportion in the order listed, with any left over as Smoothbore Musket Infantry at Stamina 3.",
+        "The orders of battle don't give the batteries' guns, so they're a mix of 12 pdr Napoleons, 3\" Rifles and 6 pdrs within the list's limits; batteries listed with the division are shared out among its brigades.",
+        "Lee was wounded on the 19th, and Keigwin took his brigade.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "uw-commanding-general",
+          "name": "Brig-Gen Peter J. Osterhaus",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "uw-infantry-brigade",
+          "name": "Lee's 1st Brigade",
+          "commander": {
+            "name": "Brig-Gen Albert L. Lee",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "118th Illinois"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "49th Indiana"
+            },
+            {
+              "unit": "uw-inf-rm-s2",
+              "name": "69th Indiana"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "7th Kentucky"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "120th Ohio"
+            },
+            {
+              "unit": "uw-art-12pdr",
+              "name": "Battery F, 1st Michigan Light Artillery"
+            }
+          ]
+        },
+        {
+          "type": "uw-infantry-brigade",
+          "name": "Lindsey's 2nd Brigade",
+          "commander": {
+            "name": "Col Daniel W. Lindsey",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-rm-s2",
+              "name": "54th Indiana"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "22nd Kentucky"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "16th Ohio"
+            },
+            {
+              "unit": "uw-inf-rm-s2",
+              "name": "42nd Ohio"
+            },
+            {
+              "unit": "uw-inf-sb-s3",
+              "name": "114th Ohio"
+            },
+            {
+              "unit": "uw-art-3in",
+              "name": "1st Wisconsin Battery"
+            }
+          ]
+        }
+      ],
+      "period": "1863",
+      "missing": [
+        {
+          "name": "Companies of the 2nd and 3rd Illinois and 6th Missouri Cavalry",
+          "reason": "Scouting the army's rear"
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Peter_J_Osterhaus.jpg/250px-Peter_J_Osterhaus.jpg",
+        "title": "Peter J. Osterhaus",
+        "artist": "Mathew Brady",
+        "page": "https://commons.wikimedia.org/wiki/File:Peter_J_Osterhaus.jpg",
+        "focus": "50% 25%",
+        "date": "1860–1865"
+      }
+    },
+    {
+      "id": "vicksburg-smith",
+      "nationId": "union-west",
+      "name": "A. J. Smith's Division",
+      "formation": "10th Division, McClernand's XIII Corps, Grant's Army of the Tennessee",
+      "side": "Union",
+      "summary": "Attacked the 2nd Texas Lunette on the 22nd; Burbridge's men planted their flags on its slope and clung there under fire for hours before falling back at dark.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms. The 1863 list allows no more than two in three of the Union's western regiments as Rifled Musket Infantry at Stamina 3 and one in three at Stamina 2, so they're built in that proportion in the order listed, with any left over as Smoothbore Musket Infantry at Stamina 3.",
+        "The orders of battle don't give the batteries' guns, so they're a mix of 12 pdr Napoleons, 3\" Rifles and 6 pdrs within the list's limits; batteries listed with the division are shared out among its brigades.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "uw-commanding-general",
+          "name": "Brig-Gen Andrew J. Smith",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "uw-infantry-brigade",
+          "name": "Burbridge's 1st Brigade",
+          "commander": {
+            "name": "Brig-Gen Stephen G. Burbridge",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "16th Indiana"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "60th Indiana"
+            },
+            {
+              "unit": "uw-inf-rm-s2",
+              "name": "67th Indiana"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "83rd Ohio"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "96th Ohio"
+            },
+            {
+              "unit": "uw-inf-rm-s2",
+              "name": "23rd Wisconsin"
+            },
+            {
+              "unit": "uw-art-12pdr",
+              "name": "Chicago Mercantile Battery"
+            }
+          ]
+        },
+        {
+          "type": "uw-infantry-brigade",
+          "name": "Landram's 2nd Brigade",
+          "commander": {
+            "name": "Col William J. Landram",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "77th Illinois"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "97th Illinois"
+            },
+            {
+              "unit": "uw-inf-rm-s2",
+              "name": "130th Illinois"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "19th Kentucky"
+            },
+            {
+              "unit": "uw-inf-sb-s3",
+              "name": "48th Ohio"
+            },
+            {
+              "unit": "uw-art-3in",
+              "name": "17th Ohio Battery"
+            }
+          ]
+        }
+      ],
+      "period": "1863",
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/76/AJSmith.jpg",
+        "title": "Andrew J. Smith",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:AJSmith.jpg",
+        "focus": "50% 25%",
+        "date": "1861–1865"
+      }
+    },
+    {
+      "id": "vicksburg-carr",
+      "nationId": "union-west",
+      "name": "Carr's Division",
+      "formation": "14th Division, McClernand's XIII Corps, Grant's Army of the Tennessee",
+      "side": "Union",
+      "summary": "On the 22nd Lawler's Iowans and Wisconsin men stormed the Railroad Redoubt and broke into it, the only Federal lodgement of the day; Waul's Texas Legion drove them out that evening. McClernand's claims of success led Grant to renew the attacks elsewhere at heavy cost.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms. The 1863 list allows no more than two in three of the Union's western regiments as Rifled Musket Infantry at Stamina 3 and one in three at Stamina 2, so they're built in that proportion in the order listed, with any left over as Smoothbore Musket Infantry at Stamina 3.",
+        "The orders of battle don't give the batteries' guns, so they're a mix of 12 pdr Napoleons, 3\" Rifles and 6 pdrs within the list's limits; batteries listed with the division are shared out among its brigades.",
+        "The siege guns served by the 1st US Infantry are a 3\" Rifle battery.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "uw-commanding-general",
+          "name": "Brig-Gen Eugene A. Carr",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "uw-infantry-brigade",
+          "name": "Benton's 1st Brigade",
+          "commander": {
+            "name": "Brig-Gen William P. Benton",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "33rd Illinois"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "99th Illinois"
+            },
+            {
+              "unit": "uw-inf-rm-s2",
+              "name": "8th Indiana"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "18th Indiana"
+            },
+            {
+              "unit": "uw-art-12pdr",
+              "name": "Battery A, 2nd Illinois Light Artillery"
+            },
+            {
+              "unit": "uw-art-3in",
+              "name": "1st US Infantry (siege guns)"
+            }
+          ]
+        },
+        {
+          "type": "uw-infantry-brigade",
+          "name": "Lawler's 2nd Brigade",
+          "commander": {
+            "name": "Brig-Gen Michael K. Lawler",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "21st Iowa"
+            },
+            {
+              "unit": "uw-inf-rm-s2",
+              "name": "22nd Iowa"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "23rd Iowa"
+            },
+            {
+              "unit": "uw-inf-sb-s3",
+              "name": "11th Wisconsin"
+            },
+            {
+              "unit": "uw-art-3in",
+              "name": "1st Indiana Battery"
+            }
+          ]
+        }
+      ],
+      "period": "1863",
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Eugene_A._Carr%2C_Brigadier_General_U.S.A.%2C_Brevet_Major_General_U.S.A_%28cropped%29.jpg/250px-Eugene_A._Carr%2C_Brigadier_General_U.S.A.%2C_Brevet_Major_General_U.S.A_%28cropped%29.jpg",
+        "title": "Eugene A. Carr",
+        "artist": "Wittick and Son",
+        "page": "https://commons.wikimedia.org/wiki/File:Eugene_A._Carr%2C_Brigadier_General_U.S.A.%2C_Brevet_Major_General_U.S.A_%28cropped%29.jpg",
+        "focus": "50% 25%",
+        "date": "1861–1865"
+      }
+    },
+    {
+      "id": "vicksburg-hovey",
+      "nationId": "union-west",
+      "name": "Hovey's Division",
+      "formation": "12th Division, McClernand's XIII Corps, Grant's Army of the Tennessee",
+      "side": "Union",
+      "summary": "Held McClernand's line south of the railroad, facing Lee's brigade, through the assaults and the siege.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms. The 1863 list allows no more than two in three of the Union's western regiments as Rifled Musket Infantry at Stamina 3 and one in three at Stamina 2, so they're built in that proportion in the order listed, with any left over as Smoothbore Musket Infantry at Stamina 3.",
+        "The orders of battle don't give the batteries' guns, so they're a mix of 12 pdr Napoleons, 3\" Rifles and 6 pdrs within the list's limits; batteries listed with the division are shared out among its brigades.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "uw-commanding-general",
+          "name": "Brig-Gen Alvin P. Hovey",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "uw-infantry-brigade",
+          "name": "McGinnis's 1st Brigade",
+          "commander": {
+            "name": "Brig-Gen George F. McGinnis",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "11th Indiana"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "24th Indiana"
+            },
+            {
+              "unit": "uw-inf-rm-s2",
+              "name": "34th Indiana"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "46th Indiana"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "29th Wisconsin"
+            },
+            {
+              "unit": "uw-art-12pdr",
+              "name": "2nd Ohio Battery"
+            },
+            {
+              "unit": "uw-art-3in",
+              "name": "16th Ohio Battery"
+            }
+          ]
+        },
+        {
+          "type": "uw-infantry-brigade",
+          "name": "Slack's 2nd Brigade",
+          "commander": {
+            "name": "Col James R. Slack",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-rm-s2",
+              "name": "87th Illinois"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "47th Indiana"
+            },
+            {
+              "unit": "uw-inf-rm-s3",
+              "name": "24th Iowa"
+            },
+            {
+              "unit": "uw-inf-rm-s2",
+              "name": "28th Iowa"
+            },
+            {
+              "unit": "uw-inf-sb-s3",
+              "name": "56th Ohio"
+            },
+            {
+              "unit": "uw-art-6pdr",
+              "name": "Battery A, 1st Missouri Light Artillery"
+            }
+          ]
+        }
+      ],
+      "period": "1863",
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Gen_Alvin_P_Hovey_06985r.jpg/250px-Gen_Alvin_P_Hovey_06985r.jpg",
+        "title": "Alvin P. Hovey",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:Gen_Alvin_P_Hovey_06985r.jpg",
+        "focus": "50% 25%"
+      }
+    },
+    {
+      "id": "vicksburg-stevenson",
+      "nationId": "confederate-west",
+      "name": "Stevenson's Division",
+      "formation": "Pemberton's Army of Mississippi",
+      "side": "Confederate",
+      "summary": "Held the southern half of the lines, from the railroad to the river. On the 22nd Lee's brigade lost the Railroad Redoubt to Lawler's men, and Waul's Texas Legion retook it that evening.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms. The 1863 list allows two in three Confederate regiments with rifled muskets, so they're built in that proportion in the order listed, the rest Smoothbore Musket Infantry, with the one regiment at Stamina 3 the list requires.",
+        "The orders of battle don't give the batteries' guns, so they're a mix of 12 pdr Napoleons, 3\" Rifles and 6 pdrs within the list's limits; batteries listed with the division are shared out among its brigades.",
+        "Waul's Legion, unattached, held the line behind the Railroad Redoubt and goes with the division. Garrott of the 20th Alabama was killed by a sharpshooter in June.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "cw-commanding-general",
+          "name": "Maj-Gen Carter L. Stevenson",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "cw-infantry-brigade",
+          "name": "Barton's Brigade",
+          "commander": {
+            "name": "Brig-Gen Seth M. Barton",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "cw-inf-rm-s2",
+              "name": "40th Georgia"
+            },
+            {
+              "unit": "cw-inf-rm-s2",
+              "name": "41st Georgia"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "42nd Georgia"
+            },
+            {
+              "unit": "cw-inf-rm-s2",
+              "name": "43rd Georgia"
+            },
+            {
+              "unit": "cw-inf-rm-s2",
+              "name": "52nd Georgia"
+            },
+            {
+              "unit": "cw-art-6pdr",
+              "name": "Pettus Flying Artillery"
+            },
+            {
+              "unit": "cw-art-12pdr",
+              "name": "Pointe Coupee Artillery (Companies A and C)"
+            }
+          ]
+        },
+        {
+          "type": "cw-infantry-brigade",
+          "name": "Cumming's Brigade",
+          "commander": {
+            "name": "Brig-Gen Alfred Cumming",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "34th Georgia"
+            },
+            {
+              "unit": "cw-inf-rm-s2",
+              "name": "36th Georgia"
+            },
+            {
+              "unit": "cw-inf-rm-s2",
+              "name": "39th Georgia"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "56th Georgia"
+            },
+            {
+              "unit": "cw-inf-rm-s2",
+              "name": "57th Georgia"
+            },
+            {
+              "unit": "cw-art-6pdr",
+              "name": "Cherokee Artillery"
+            }
+          ]
+        },
+        {
+          "type": "cw-infantry-brigade",
+          "name": "Lee's Brigade",
+          "commander": {
+            "name": "Brig-Gen Stephen D. Lee",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "cw-inf-sb-s3",
+              "name": "20th Alabama"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "23rd Alabama"
+            },
+            {
+              "unit": "cw-inf-rm-s2",
+              "name": "30th Alabama"
+            },
+            {
+              "unit": "cw-inf-rm-s2",
+              "name": "31st Alabama"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "46th Alabama"
+            },
+            {
+              "unit": "cw-art-3in",
+              "name": "Waddell's Alabama Battery"
+            }
+          ]
+        },
+        {
+          "type": "cw-infantry-brigade",
+          "name": "Reynolds's Brigade",
+          "commander": {
+            "name": "Col Alexander W. Reynolds",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "cw-inf-rm-s2",
+              "name": "3rd Tennessee"
+            },
+            {
+              "unit": "cw-inf-rm-s2",
+              "name": "39th Tennessee"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "43rd Tennessee"
+            },
+            {
+              "unit": "cw-inf-rm-s2",
+              "name": "59th Tennessee"
+            },
+            {
+              "unit": "cw-art-6pdr",
+              "name": "3rd Maryland Battery"
+            }
+          ]
+        },
+        {
+          "type": "cw-infantry-brigade",
+          "name": "Waul's Texas Legion",
+          "commander": {
+            "name": "Col Thomas N. Waul",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "cw-inf-rm-s2",
+              "name": "1st Battalion, Waul's Legion"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "2nd Battalion, Waul's Legion"
+            },
+            {
+              "unit": "cw-art-how",
+              "name": "Wall's Artillery Company"
+            }
+          ]
+        }
+      ],
+      "period": "1863",
+      "missing": [
+        {
+          "name": "Waul's cavalry battalion",
+          "reason": "A single battalion"
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b2/CLStevenson.jpg",
+        "title": "Carter L. Stevenson",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:CLStevenson.jpg",
+        "focus": "50% 25%",
+        "date": "1861–1865"
+      }
+    },
+    {
+      "id": "vicksburg-forney",
+      "nationId": "confederate-west",
+      "name": "Forney's Division",
+      "formation": "Pemberton's Army of Mississippi",
+      "side": "Confederate",
+      "summary": "Held the centre of the lines, from the Great Redoubt and the 3rd Louisiana Redan to the 2nd Texas Lunette, against the XVII Corps and McClernand's right; it threw back every attack of the 22nd, and Hébert's Louisianans held the crater after the mine of 25 June.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms. The 1863 list allows two in three Confederate regiments with rifled muskets, so they're built in that proportion in the order listed, the rest Smoothbore Musket Infantry, with the one regiment at Stamina 3 the list requires.",
+        "The orders of battle don't give the batteries' guns, so they're a mix of 12 pdr Napoleons, 3\" Rifles and 6 pdrs within the list's limits; batteries listed with the division are shared out among its brigades.",
+        "The 2nd Texas held the lunette that bears its name.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "cw-commanding-general",
+          "name": "Maj-Gen John H. Forney",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "cw-infantry-brigade",
+          "name": "Hébert's Brigade",
+          "commander": {
+            "name": "Brig-Gen Louis Hébert",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "cw-inf-rm-s2",
+              "name": "3rd Louisiana"
+            },
+            {
+              "unit": "cw-inf-rm-s2",
+              "name": "21st Louisiana"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "36th Mississippi"
+            },
+            {
+              "unit": "cw-inf-rm-s2",
+              "name": "37th Mississippi"
+            },
+            {
+              "unit": "cw-inf-rm-s2",
+              "name": "38th Mississippi"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "43rd Mississippi"
+            },
+            {
+              "unit": "cw-art-6pdr",
+              "name": "Company C, 2nd Alabama Artillery Battalion"
+            },
+            {
+              "unit": "cw-art-12pdr",
+              "name": "Appeal Battery"
+            }
+          ]
+        },
+        {
+          "type": "cw-infantry-brigade",
+          "name": "Moore's Brigade",
+          "commander": {
+            "name": "Brig-Gen John C. Moore",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "cw-inf-rm-s2",
+              "name": "37th Alabama"
+            },
+            {
+              "unit": "cw-inf-rm-s2",
+              "name": "40th Alabama"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "42nd Alabama"
+            },
+            {
+              "unit": "cw-inf-rm-s2",
+              "name": "35th Mississippi"
+            },
+            {
+              "unit": "cw-inf-rm-s2",
+              "name": "40th Mississippi"
+            },
+            {
+              "unit": "cw-inf-sb-s3",
+              "name": "2nd Texas"
+            },
+            {
+              "unit": "cw-art-6pdr",
+              "name": "Sengstak's Alabama Battery"
+            },
+            {
+              "unit": "cw-art-3in",
+              "name": "Pointe Coupee Artillery (Company B)"
+            }
+          ]
+        }
+      ],
+      "period": "1863",
+      "missing": [
+        {
+          "name": "7th Mississippi Battalion",
+          "reason": "A brigade takes at most six regiments"
+        },
+        {
+          "name": "1st Mississippi Light Artillery (six companies)",
+          "reason": "Serving heavy guns in the lines"
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c2/John_Horace_Forney.jpg",
+        "title": "John H. Forney",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:John_Horace_Forney.jpg",
+        "focus": "50% 25%",
+        "date": "1861–1865"
+      }
+    },
+    {
+      "id": "vicksburg-ml-smith",
+      "nationId": "confederate-west",
+      "name": "Smith's Division",
+      "formation": "Pemberton's Army of Mississippi",
+      "side": "Confederate",
+      "summary": "Held the northern end of the lines from the Stockade Redan to the river, where Baldwin's and Shoup's Louisianans and Mississippians stopped Sherman's assaults on 19 and 22 May.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms. The 1863 list allows two in three Confederate regiments with rifled muskets, so they're built in that proportion in the order listed, the rest Smoothbore Musket Infantry, with the one regiment at Stamina 3 the list requires.",
+        "The orders of battle don't give the batteries' guns, so they're a mix of 12 pdr Napoleons, 3\" Rifles and 6 pdrs within the list's limits; batteries listed with the division are shared out among its brigades.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "cw-commanding-general",
+          "name": "Maj-Gen Martin L. Smith",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "cw-infantry-brigade",
+          "name": "Baldwin's Brigade",
+          "commander": {
+            "name": "Brig-Gen William E. Baldwin",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "cw-inf-rm-s2",
+              "name": "17th Louisiana"
+            },
+            {
+              "unit": "cw-inf-rm-s2",
+              "name": "31st Louisiana"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "4th Mississippi"
+            },
+            {
+              "unit": "cw-inf-sb-s3",
+              "name": "46th Mississippi"
+            },
+            {
+              "unit": "cw-art-6pdr",
+              "name": "Memphis Light Artillery"
+            }
+          ]
+        },
+        {
+          "type": "cw-infantry-brigade",
+          "name": "Vaughn's Brigade",
+          "commander": {
+            "name": "Brig-Gen John C. Vaughn",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "cw-inf-rm-s2",
+              "name": "60th Tennessee"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "61st Tennessee"
+            },
+            {
+              "unit": "cw-inf-rm-s2",
+              "name": "62nd Tennessee"
+            }
+          ]
+        },
+        {
+          "type": "cw-infantry-brigade",
+          "name": "Shoup's Brigade",
+          "commander": {
+            "name": "Brig-Gen Francis A. Shoup",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "cw-inf-rm-s2",
+              "name": "26th Louisiana"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "27th Louisiana"
+            },
+            {
+              "unit": "cw-inf-rm-s2",
+              "name": "29th Louisiana"
+            },
+            {
+              "unit": "cw-art-12pdr",
+              "name": "McNally's Arkansas Battery"
+            }
+          ]
+        },
+        {
+          "type": "cw-infantry-brigade",
+          "name": "Mississippi State Troops",
+          "commander": {
+            "name": "Brig-Gen Jeptha V. Harris",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "cw-inf-rm-s2",
+              "name": "5th Mississippi State Troops"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "3rd Mississippi State Battalion"
+            }
+          ]
+        }
+      ],
+      "period": "1863",
+      "missing": [
+        {
+          "name": "14th Mississippi Light Artillery Battalion",
+          "reason": "Serving guns in the lines"
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Martin_Luther_Smith.jpg/250px-Martin_Luther_Smith.jpg",
+        "title": "Martin L. Smith",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:Martin_Luther_Smith.jpg",
+        "focus": "50% 25%"
+      }
+    },
+    {
+      "id": "vicksburg-bowen",
+      "nationId": "confederate-west",
+      "name": "Bowen's Division",
+      "formation": "Pemberton's Army of Mississippi",
+      "side": "Confederate",
+      "summary": "Pemberton's reserve behind the lines, its Missouri and Arkansas brigades were sent wherever the line was pressed, and counter-attacked at the Stockade Redan and the crater. Green was killed in June; Bowen, sick with dysentery, helped arrange the surrender and died a week later.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms. The 1863 list allows two in three Confederate regiments with rifled muskets, so they're built in that proportion in the order listed, the rest Smoothbore Musket Infantry, with the one regiment at Stamina 3 the list requires.",
+        "The orders of battle don't give the batteries' guns, so they're a mix of 12 pdr Napoleons, 3\" Rifles and 6 pdrs within the list's limits; batteries listed with the division are shared out among its brigades.",
+        "Dismounted cavalry fought as infantry, and are built as infantry regiments.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "cw-commanding-general",
+          "name": "Maj-Gen John S. Bowen",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "cw-infantry-brigade",
+          "name": "Cockrell's 1st Missouri Brigade",
+          "commander": {
+            "name": "Col Francis M. Cockrell",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "cw-inf-sb-s3",
+              "name": "1st and 4th Missouri"
+            },
+            {
+              "unit": "cw-inf-rm-s2",
+              "name": "2nd Missouri"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "3rd Missouri"
+            },
+            {
+              "unit": "cw-inf-rm-s2",
+              "name": "5th Missouri"
+            },
+            {
+              "unit": "cw-inf-rm-s2",
+              "name": "6th Missouri"
+            },
+            {
+              "unit": "cw-art-6pdr",
+              "name": "Guibor's Missouri Battery"
+            },
+            {
+              "unit": "cw-art-12pdr",
+              "name": "Landis's Missouri Battery"
+            }
+          ]
+        },
+        {
+          "type": "cw-infantry-brigade",
+          "name": "Green's Brigade",
+          "commander": {
+            "name": "Brig-Gen Martin E. Green",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "15th Arkansas"
+            },
+            {
+              "unit": "cw-inf-rm-s2",
+              "name": "19th Arkansas"
+            },
+            {
+              "unit": "cw-inf-rm-s2",
+              "name": "20th Arkansas"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "21st Arkansas"
+            },
+            {
+              "unit": "cw-inf-rm-s2",
+              "name": "1st Missouri Cavalry (dismounted)"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "3rd Missouri Cavalry (dismounted)"
+            },
+            {
+              "unit": "cw-art-6pdr",
+              "name": "Dawson's Missouri Battery"
+            },
+            {
+              "unit": "cw-art-3in",
+              "name": "Lowe's Missouri Battery"
+            }
+          ]
+        }
+      ],
+      "period": "1863",
+      "missing": [
+        {
+          "name": "Wade's Missouri Battery",
+          "reason": "A brigade takes at most two batteries"
+        },
+        {
+          "name": "12th Arkansas Sharpshooter Battalion and 1st Arkansas Cavalry Battalion",
+          "reason": "A brigade takes at most six regiments"
+        },
+        {
+          "name": "The river batteries",
+          "reason": "Heavy guns facing the river, not built"
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/18/GenJohnBowen.jpg",
+        "title": "John S. Bowen",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:GenJohnBowen.jpg",
+        "focus": "50% 25%",
+        "date": "1860–1870"
+      }
+    }
+  ],
+  "sides": {
+    "Union": {
+      "commander": "Maj-Gen Ulysses S. Grant",
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Ulysses_S._Grant_1870-1880_%28cropped%29.jpg/250px-Ulysses_S._Grant_1870-1880_%28cropped%29.jpg",
+        "title": "Ulysses S. Grant",
+        "artist": "Mathew Brady",
+        "page": "https://commons.wikimedia.org/wiki/File:Ulysses_S._Grant_1870-1880_%28cropped%29.jpg",
+        "focus": "50% 25%",
+        "date": "1870–1880"
+      }
+    },
+    "Confederate": {
+      "commander": "Lt-Gen John C. Pemberton",
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/John_C._Pemberton_%28cropped%29.jpg/250px-John_C._Pemberton_%28cropped%29.jpg",
+        "title": "John C. Pemberton",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:John_C._Pemberton_%28cropped%29.jpg",
+        "focus": "50% 25%"
+      }
+    }
+  },
+  "art": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Siege_of_Vicksburg-13%2C_15%2C_%26_17_Corps%2C_Commanded_by_Gen._U.S._Grant%2C_assisted_by_the_Navy_under_Admiral_Porter-Surrender%2C_July_4%2C_1863_LCCN91481552.jpg/960px-Siege_of_Vicksburg-13%2C_15%2C_%26_17_Corps%2C_Commanded_by_Gen._U.S._Grant%2C_assisted_by_the_Navy_under_Admiral_Porter-Surrender%2C_July_4%2C_1863_LCCN91481552.jpg",
+    "title": "The Siege of Vicksburg",
+    "artist": "Kurz & Allison",
+    "date": "1888",
+    "page": "https://commons.wikimedia.org/wiki/File:Siege_of_Vicksburg-13,_15,_%26_17_Corps,_Commanded_by_Gen._U.S._Grant,_assisted_by_the_Navy_under_Admiral_Porter-Surrender,_July_4,_1863_LCCN91481552.jpg",
+    "crop": [
+      6.5,
+      12,
+      7,
+      11
+    ]
+  }
+}

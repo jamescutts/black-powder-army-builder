@@ -947,6 +947,22 @@ PORTRAITS.update({
     "acw_newton": portrait("John Newton by the Studio of Mathew Brady.jpg", "John Newton", "Mathew Brady", focus="50% 25%"),
     "acw_wth_brooks": portrait("WTHBrooks.jpg", "William T. H. Brooks", "unknown photographer", "1861–1865", focus="50% 25%", small=True),
     "acw_howe": portrait("Albion P. Howe - Brady-Handy.jpg", "Albion P. Howe", "Mathew Brady", "1860–1865", focus="50% 25%"),
+    "acw_hovey": portrait("Gen Alvin P Hovey 06985r.jpg", "Alvin P. Hovey", "unknown photographer", focus="50% 25%"),
+    "acw_logan": portrait("John Alexander Logan.jpg", "John A. Logan", "unknown photographer", focus="50% 25%"),
+    "acw_crocker": portrait("Marcellus-M-Crocker.jpg", "Marcellus M. Crocker", "unknown photographer", focus="50% 25%"),
+    "acw_osterhaus": portrait("Peter J Osterhaus.jpg", "Peter J. Osterhaus", "Mathew Brady", "1860–1865", focus="50% 25%"),
+    "acw_aj_smith": portrait("AJSmith.jpg", "Andrew J. Smith", "unknown photographer", "1861–1865", focus="50% 25%", small=True),
+    "acw_blair": portrait("General Francis Preston Blair.jpg", "Francis P. Blair Jr", "unknown photographer", "1862", focus="50% 25%"),
+    "acw_cl_stevenson": portrait("CLStevenson.jpg", "Carter L. Stevenson", "unknown photographer", "1861–1865", focus="50% 25%", small=True),
+    "acw_bowen": portrait("GenJohnBowen.jpg", "John S. Bowen", "unknown photographer", "1860–1870", focus="50% 25%", small=True),
+    "acw_loring": portrait("Portrait of Brigadier General William Wing Loring.png", "William W. Loring", "unknown photographer", "1862", focus="50% 25%"),
+    "acw_pemberton": portrait("John C. Pemberton (cropped).jpg", "John C. Pemberton", "unknown photographer", focus="50% 25%"),
+    "acw_steele": portrait("Frederick Steele (cropped, retouched).jpg", "Frederick Steele", "unknown photographer", "1860–1870", focus="50% 25%"),
+    "acw_tuttle": portrait("James M Tuttle.jpg", "James M. Tuttle", "unknown photographer", "1860–1870", focus="50% 25%"),
+    "acw_quinby": portrait("Isaac Ferdinand Quinby.jpg", "Isaac F. Quinby", "unknown photographer", focus="50% 25%"),
+    "acw_mcarthur": portrait("JMcArthur.jpg", "John McArthur", "unknown photographer", "1861–1865", focus="50% 25%", small=True),
+    "acw_forney": portrait("John Horace Forney.jpg", "John H. Forney", "unknown photographer", "1861–1865", focus="50% 25%", small=True),
+    "acw_ml_smith": portrait("Martin Luther Smith.jpg", "Martin L. Smith", "unknown photographer", focus="50% 25%"),
 })
 
 U, C = "Union", "Confederate"
@@ -971,6 +987,8 @@ COMMANDERS.update({
     "fredericksburg": {U: ("Maj-Gen Ambrose E. Burnside", "acw_burnside"), C: ("Gen Robert E. Lee", "acw_lee")},
     "stones-river": {U: ("Maj-Gen William S. Rosecrans", "acw_rosecrans"), C: ("Gen Braxton Bragg", "acw_bragg")},
     "chancellorsville": {U: ("Maj-Gen Joseph Hooker", "acw_hooker"), C: ("Gen Robert E. Lee", "acw_lee")},
+    "champion-hill": {U: ("Maj-Gen Ulysses S. Grant", "acw_grant"), C: ("Lt-Gen John C. Pemberton", "acw_pemberton")},
+    "vicksburg": {U: ("Maj-Gen Ulysses S. Grant", "acw_grant"), C: ("Lt-Gen John C. Pemberton", "acw_pemberton")},
 })
 
 # Each force's commander, by the portrait's key without its "acw_"
@@ -1026,6 +1044,11 @@ for _battle, _forces in {
                          "newton": "newton", "howe": "howe", "brooks": "wth_brooks", "rodes": "rodes", "colston": "colston",
                          "ap-hill": "ap_hill", "mclaws": "mclaws", "rh-anderson": "rh_anderson", "early": "early",
                          "artillery": "ep_alexander", "stuart": "stuart"},
+    "champion-hill": {"hovey": "hovey", "logan": "logan", "crocker": "crocker", "osterhaus": "osterhaus", "carr": "carr",
+                      "smith": "aj_smith", "blair": "blair", "stevenson": "cl_stevenson", "bowen": "bowen", "loring": "loring"},
+    "vicksburg": {"blair": "blair", "steele": "steele", "tuttle": "tuttle", "logan": "logan", "quinby": "quinby",
+                  "mcarthur": "mcarthur", "osterhaus": "osterhaus", "smith": "aj_smith", "carr": "carr", "hovey": "hovey",
+                  "stevenson": "cl_stevenson", "forney": "forney", "bowen": "bowen", "ml-smith": "ml_smith"},
 }.items():
     for _force, _key in _forces.items():
         FORCE_PORTRAITS[f"{_battle}-{_force}"] = f"acw_{_key}"

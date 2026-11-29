@@ -320,10 +320,6 @@ lubeck.art = {
 // The American Civil War, in both theatres: still to come until the Glory Hallelujah! lists are written
 const ACW = "american-civil-war";
 
-export const championHill = planned("champion-hill", "Champion Hill", "16 May 1863", ACW,
-  "Having crossed the Mississippi below Vicksburg and marched inland, Grant beat Pemberton in the hardest fight of the campaign and drove him back into the city's defences.");
-export const vicksburg = planned("vicksburg", "Siege of Vicksburg", "18 May – 4 July 1863", ACW,
-  "Two assaults on the city's earthworks failed and Grant settled to a siege; after six weeks of shelling and hunger Pemberton surrendered his army on Independence Day, and the Union had the Mississippi.");
 export const brandyStation = planned("brandy-station", "Brandy Station", "9 June 1863", ACW,
   "Pleasonton's horsemen crossed the Rappahannock and surprised Stuart in the largest cavalry battle of the war; Stuart kept Fleetwood Hill, but the Federal cavalry had shown it could stand against him.");
 export const gettysburg = planned("gettysburg", "Gettysburg", "1–3 July 1863", ACW,
@@ -370,21 +366,6 @@ export const appomattox = planned("appomattox", "Appomattox Court House", "9 Apr
   "Lee's last attempt to break out westward found the road blocked by Federal infantry, and that afternoon he surrendered the Army of Northern Virginia to Grant.");
 
 // Paintings for the American Civil War's battles still to come
-championHill.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Battle_of_Champion-Hills._-_DPLA_-_d72cefd7f9b00e74c6c511eb46fec65d.jpg/960px-Battle_of_Champion-Hills._-_DPLA_-_d72cefd7f9b00e74c6c511eb46fec65d.jpg",
-  "title": "The Battle of Champion Hill",
-  "artist": "Kurz & Allison",
-  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Champion-Hills._-_DPLA_-_d72cefd7f9b00e74c6c511eb46fec65d.jpg",
-  "crop": [8, 11, 8, 24]
-};
-vicksburg.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Siege_of_Vicksburg-13%2C_15%2C_%26_17_Corps%2C_Commanded_by_Gen._U.S._Grant%2C_assisted_by_the_Navy_under_Admiral_Porter-Surrender%2C_July_4%2C_1863_LCCN91481552.jpg/960px-Siege_of_Vicksburg-13%2C_15%2C_%26_17_Corps%2C_Commanded_by_Gen._U.S._Grant%2C_assisted_by_the_Navy_under_Admiral_Porter-Surrender%2C_July_4%2C_1863_LCCN91481552.jpg",
-  "title": "The Siege of Vicksburg",
-  "artist": "Kurz & Allison",
-  "date": "1888",
-  "page": "https://commons.wikimedia.org/wiki/File:Siege_of_Vicksburg-13,_15,_%26_17_Corps,_Commanded_by_Gen._U.S._Grant,_assisted_by_the_Navy_under_Admiral_Porter-Surrender,_July_4,_1863_LCCN91481552.jpg",
-  "crop": [6.5, 12, 7, 11]
-};
 brandyStation.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Cavalry_Charge_Near_Brandy_Station.jpg/960px-Cavalry_Charge_Near_Brandy_Station.jpg",
   "title": "Cavalry Charge near Brandy Station",

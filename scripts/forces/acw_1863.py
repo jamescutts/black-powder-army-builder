@@ -390,6 +390,363 @@ CHANCELLORSVILLE = {
     ],
 }
 
+# ================================================================ The West in 1863: builders
+
+UW = "union-west"
+CW = "confederate-west"
+WEST_ARMS_US = ("No order of battle gives each regiment's arms. The 1863 list allows no more than two in three of the "
+                "Union's western regiments as Rifled Musket Infantry at Stamina 3 and one in three at Stamina 2, so "
+                "they're built in that proportion in the order listed, with any left over as Smoothbore Musket Infantry "
+                "at Stamina 3.")
+WEST_ARMS_CS = ("No order of battle gives each regiment's arms. The 1863 list allows two in three Confederate regiments "
+                "with rifled muskets, so they're built in that proportion in the order listed, the rest Smoothbore Musket "
+                "Infantry, with the one regiment at Stamina 3 the list requires.")
+WEST_GUNS = ("The orders of battle don't give the batteries' guns, so they're a mix of 12 pdr Napoleons, 3\" Rifles and "
+             "6 pdrs within the list's limits; batteries listed with the division are shared out among its brigades.")
+DISMOUNTED = "Dismounted cavalry fought as infantry, and are built as infantry regiments."
+SIX = "A brigade takes at most six regiments"
+TWO_BATTERIES = "A brigade takes at most two batteries"
+
+
+def W(name, commander, regiments, batteries=(), large=None):
+    return name, commander, regiments, batteries, large
+
+
+def _arms(side, n):
+    """The 1863 western lists' proportions of arms, in order down a force's regiments"""
+    if side == US:
+        kinds = ["uw-inf-rm-s3", "uw-inf-rm-s3", "uw-inf-rm-s2"] * (n // 3)
+        kinds += [[], ["uw-inf-sb-s3"], ["uw-inf-rm-s3", "uw-inf-sb-s3"]][n % 3]
+    else:
+        kinds = ["cw-inf-rm-s2", "cw-inf-rm-s2", "cw-inf-sb-s2"] * (n // 3)
+        kinds += [[], ["cw-inf-sb-s2"], ["cw-inf-rm-s2", "cw-inf-sb-s2"]][n % 3]
+    return kinds
+
+
+US_GUNS = ["uw-art-12pdr", "uw-art-3in", "uw-art-6pdr", "uw-art-12pdr", "uw-art-3in"]
+CS_WEST_GUNS = ["cw-art-6pdr", "cw-art-12pdr", "cw-art-6pdr", "cw-art-3in", "cw-art-6pdr", "cw-art-how"]
+
+
+def west_force(id_, nation, name, formation, side, commander, summary, specs, notes=(), missing=(), general=None):
+    """A western force of 1863 from W() specs (or built brigades), its arms and guns assigned across the force"""
+    regiments = [r for s in specs if isinstance(s, tuple) for r in s[2]]
+    kinds = iter(_arms(side, len(regiments)))
+    guns = iter((US_GUNS if side == US else CS_WEST_GUNS) + ["uw-art-6pdr" if side == US else "cw-art-6pdr"] * 20)
+    p = "uw" if side == US else "cw"
+    brigades = []
+    for s in specs:
+        if isinstance(s, dict):
+            brigades.append(s)
+            continue
+        bname, bcmd, regs, batteries, large = s
+        units = []
+        for r in regs:
+            kind = next(kinds)
+            units.append(u("cw-inf-sb-s3" if r == large else kind, r))
+        units += [b if isinstance(b, dict) else u(next(guns), b) for b in batteries]
+        brigades.append(bde(f"{p}-infantry-brigade", bname, bcmd, units))
+    arms = WEST_ARMS_US if side == US else WEST_ARMS_CS
+    return acw_force(id_, nation, name, formation, side, summary, brigades, commander,
+                     notes=[DIVISION, arms, WEST_GUNS] + list(notes), missing=missing, period=PERIOD, general=general)
+
+
+def us_west(id_, name, formation, commander, summary, specs, notes=(), missing=()):
+    return west_force(id_, UW, name, formation, US, commander, summary, specs, notes, missing)
+
+
+def cs_west(id_, name, formation, commander, summary, specs, notes=(), missing=()):
+    return west_force(id_, CW, name, formation, CS, commander, summary, specs, notes, missing)
+
+
+GRANT = "Grant's Army of the Tennessee"
+XIII = f"McClernand's XIII Corps, {GRANT}"
+XV = f"Sherman's XV Corps, {GRANT}"
+XVII = f"McPherson's XVII Corps, {GRANT}"
+PEMBERTON = "Pemberton's Army of Mississippi"
+
+# ================================================================ Champion Hill, 16 May 1863
+
+CHAMPION_HILL = {
+    "id": "champion-hill", "name": "Champion Hill", "date": "16 May 1863", "campaign": ACW,
+    "summary": "Having crossed the Mississippi below Vicksburg and taken Jackson, Grant turned west towards the "
+               "fortress, and Pemberton came out to meet him. They met on Champion Hill, a ridge across the roads east "
+               "of Edwards Station. In the late morning Hovey's division stormed the hill and took its crest and guns, "
+               "while Logan's swung round its northern end towards the Confederates' only road of retreat. Bowen's "
+               "division counter-attacked and drove Hovey off the hill, but ran out of ammunition against Crocker's "
+               "brigades and the massed Federal guns; the hill changed hands three times. Loring, on the right, never "
+               "came in, and when Pemberton's line broke his division was cut off and marched away. Pemberton fell back "
+               "into Vicksburg, and the siege began three days later.",
+    "sources": [wiki("Battle_of_Champion_Hill_order_of_battle:_Union", "Battle of Champion Hill order of battle: Union"),
+                wiki("Battle_of_Champion_Hill_order_of_battle:_Confederate", "Battle of Champion Hill order of battle: Confederate"),
+                wiki("Battle_of_Champion_Hill", "Battle of Champion Hill")],
+    "forces": [
+        us_west("champion-hill-hovey", "Hovey's 12th Division", XIII, "Brig-Gen Alvin P. Hovey",
+                "Hovey's men stormed up the wooded slopes at midday, took the crest by the crossroads and the batteries on "
+                "it, then were driven back down the hill by Bowen's counter-attack. They lost a third of their number, "
+                "and Hovey called the hill a hill of death.",
+                [W("McGinnis's 1st Brigade", "Brig-Gen George F. McGinnis",
+                   ["11th Indiana", "24th Indiana", "34th Indiana", "46th Indiana", "29th Wisconsin"], ["2nd Ohio Battery", "16th Ohio Battery"]),
+                 W("Slack's 2nd Brigade", "Col James R. Slack", ["47th Indiana", "24th Iowa", "28th Iowa", "56th Ohio"],
+                   ["Battery A, 1st Missouri Light Artillery"])],
+                missing=[("Company C, 1st Indiana Cavalry", "A single company")]),
+        us_west("champion-hill-logan", "Logan's 3rd Division", XVII, "Maj-Gen John A. Logan",
+                "On Hovey's right, it swung round the northern end of the hill, and Stevenson's brigade crossed the "
+                "Jackson road behind the Confederate flank, cutting the army's road of retreat until it was called back.",
+                [W("Smith's 1st Brigade", "Brig-Gen John E. Smith", ["20th Illinois", "31st Illinois", "45th Illinois", "124th Illinois", "23rd Indiana"],
+                   ["Battery D, 1st Illinois Light Artillery"]),
+                 W("Leggett's 2nd Brigade", "Brig-Gen Mortimer D. Leggett", ["30th Illinois", "20th Ohio", "68th Ohio", "78th Ohio"],
+                   ["Battery L, 2nd Illinois Light Artillery"]),
+                 W("Stevenson's 3rd Brigade", "Brig-Gen John D. Stevenson", ["8th Illinois", "81st Illinois", "7th Missouri", "32nd Ohio"],
+                   ["Battery H, 1st Michigan Light Artillery", "3rd Ohio Battery"])]),
+        us_west("champion-hill-crocker", "Crocker's 7th Division", XVII, "Brig-Gen Marcellus M. Crocker",
+                "Sent in to save Hovey's broken division, Boomer's and Holmes's brigades met Bowen's men near the crest "
+                "and stopped them; Sanborn's went in beside Logan's.",
+                [W("Sanborn's 1st Brigade", "Col John B. Sanborn", ["48th Indiana", "59th Indiana", "4th Minnesota", "18th Wisconsin"],
+                   ["Battery M, 1st Missouri Light Artillery", "11th Ohio Battery"]),
+                 W("Holmes's 2nd Brigade", "Col Samuel A. Holmes", ["17th Iowa", "10th Missouri"], ["6th Wisconsin Battery"]),
+                 W("Boomer's 3rd Brigade", "Col George B. Boomer", ["93rd Illinois", "5th Iowa", "10th Iowa", "26th Missouri"],
+                   ["12th Wisconsin Battery"])],
+                ["Quinby had returned to the division that morning, but left Crocker in command as he was already deploying it."],
+                [("Company E, 24th Missouri", "A single company")]),
+        us_west("champion-hill-osterhaus", "Osterhaus's 9th Division", XIII, "Brig-Gen Peter J. Osterhaus",
+                "On the middle road, it skirmished with Loring's division through the day and pushed on only as the "
+                "Confederates gave way.",
+                [W("Garrard's 1st Brigade", "Brig-Gen Theophilus T. Garrard", ["118th Illinois", "49th Indiana", "69th Indiana", "7th Kentucky"],
+                   ["Battery G, 1st Michigan Light Artillery"]),
+                 W("Lindsey's 2nd Brigade", "Col Daniel W. Lindsey", ["22nd Kentucky", "16th Ohio", "42nd Ohio", "114th Ohio"], ["1st Wisconsin Battery"])],
+                missing=[("3rd Illinois Cavalry (three companies)", "Too few for a cavalry brigade")]),
+        us_west("champion-hill-carr", "Carr's 14th Division", XIII, "Brig-Gen Eugene A. Carr",
+                "Behind Hovey on the Jackson road, it came up too late to fight for the hill and led the pursuit. The "
+                "next morning Lawler's brigade charged the Confederate bridgehead at the Big Black River and broke it in "
+                "minutes.",
+                [W("Benton's 1st Brigade", "Brig-Gen William P. Benton", ["33rd Illinois", "99th Illinois", "8th Indiana", "18th Indiana"],
+                   ["Battery A, 2nd Illinois Light Artillery"]),
+                 W("Lawler's 2nd Brigade", "Brig-Gen Michael K. Lawler", ["21st Iowa", "22nd Iowa", "23rd Iowa", "11th Wisconsin"], ["1st Indiana Battery"])],
+                missing=[("2nd Illinois and 6th Missouri Cavalry", "Unattached; scouting the roads")]),
+        us_west("champion-hill-smith", "A. J. Smith's 10th Division", XIII, "Brig-Gen Andrew J. Smith",
+                "On the Raymond road in the south, facing Loring, it held back under McClernand's cautious orders, then "
+                "pressed Loring's rearguard as the Confederates retreated; Tilghman was killed by one of its batteries.",
+                [W("Burbridge's 1st Brigade", "Brig-Gen Stephen G. Burbridge", ["16th Indiana", "67th Indiana", "83rd Ohio", "23rd Wisconsin"],
+                   ["Chicago Mercantile Battery"]),
+                 W("Landram's 2nd Brigade", "Col William J. Landram",
+                   ["77th Illinois", "97th Illinois", "108th Illinois", "130th Illinois", "19th Kentucky", "48th Ohio"], ["17th Ohio Battery"])],
+                missing=[("Company C, 4th Indiana Cavalry", "A single company")]),
+        us_west("champion-hill-blair", "Blair's 2nd Division", f"Sherman's XV Corps, attached to McClernand's XIII Corps, {GRANT}",
+                "Maj-Gen Francis P. Blair Jr",
+                "Following A. J. Smith's division on the Raymond road, it was hardly engaged.",
+                [W("Giles Smith's 1st Brigade", "Col Giles A. Smith",
+                   ["113th Illinois", "116th Illinois", "6th Missouri", "8th Missouri", "13th US Infantry (1st Battalion)"],
+                   ["Battery A, 1st Illinois Light Artillery"]),
+                 W("Kilby Smith's 2nd Brigade", "Col Thomas Kilby Smith", ["55th Illinois", "127th Illinois", "83rd Indiana", "54th Ohio", "57th Ohio"],
+                   ["Battery B, 1st Illinois Light Artillery"])]),
+
+        cs_west("champion-hill-stevenson", "Stevenson's Division", PEMBERTON, "Maj-Gen Carter L. Stevenson",
+                "Held the crest of Champion Hill and the road north of it against Hovey and Logan. Cumming's brigade at the "
+                "crossroads was overrun and Lee's and Barton's driven off the hill, losing guns and hundreds taken; "
+                "Reynolds's brigade guarded the wagon train.",
+                [W("Barton's Brigade", "Brig-Gen Seth M. Barton", ["40th Georgia", "41st Georgia", "42nd Georgia", "43rd Georgia", "52nd Georgia"],
+                   ["Cherokee Artillery"]),
+                 W("Lee's Brigade", "Brig-Gen Stephen D. Lee", ["20th Alabama", "23rd Alabama", "30th Alabama", "31st Alabama", "46th Alabama"],
+                   ["Waddell's Alabama Battery"], large="20th Alabama"),
+                 W("Cumming's Brigade", "Brig-Gen Alfred Cumming", ["34th Georgia", "36th Georgia", "39th Georgia", "56th Georgia", "57th Georgia"],
+                   ["Botetourt Artillery", "Company A, 1st Mississippi Light Artillery"]),
+                 W("Reynolds's Brigade", "Col Alexander W. Reynolds", ["3rd Tennessee", "31st Tennessee", "43rd Tennessee", "59th Tennessee"],
+                   ["3rd Maryland Battery"])],
+                ["The division's two batteries go with Cumming's brigade, which they served at the crossroads; their "
+                 "commander, Major Anderson, was killed."]),
+        cs_west("champion-hill-bowen", "Bowen's Division", PEMBERTON, "Brig-Gen John S. Bowen",
+                "In the early afternoon Cockrell's Missourians and Green's Arkansans counter-attacked up the hill, drove "
+                "Hovey's men off the crest and back nearly a mile and retook the guns, until, out of ammunition and "
+                "unsupported, they were driven back in turn.",
+                [W("Cockrell's 1st Missouri Brigade", "Brig-Gen Francis M. Cockrell",
+                   ["1st Missouri", "2nd Missouri", "3rd Missouri", "5th Missouri", "6th Missouri"],
+                   ["Guibor's Missouri Battery", "Landis's Missouri Battery"], large="1st Missouri"),
+                 W("Green's Brigade", "Brig-Gen Martin E. Green",
+                   ["15th Arkansas", "19th Arkansas", "20th Arkansas", "21st Arkansas", "1st Missouri Cavalry (dismounted)", "3rd Missouri Cavalry (dismounted)"],
+                   ["Dawson's Missouri Battery", "Lowe's Missouri Battery"])],
+                [DISMOUNTED],
+                [("Wade's Missouri Battery", TWO_BATTERIES),
+                 ("12th Arkansas Sharpshooter Battalion and 1st Arkansas Cavalry Battalion", SIX),
+                 ("Wirt Adams's Cavalry and the 20th Mississippi Mounted Infantry", "Scouting the army's flanks")]),
+        cs_west("champion-hill-loring", "Loring's Division", PEMBERTON, "Maj-Gen William W. Loring",
+                "On the Confederate right on the Raymond road, Loring was slow to answer Pemberton's calls for help and came "
+                "too late. Cut off when the line broke, it lost Tilghman, killed holding the rear, abandoned its guns and "
+                "marched away to join Johnston, never reaching Vicksburg.",
+                [W("Tilghman's Brigade", "Brig-Gen Lloyd Tilghman", ["1st Confederate Battalion", "6th Mississippi", "23rd Mississippi", "26th Mississippi"],
+                   ["Company C, 14th Mississippi Artillery Battalion", "Company D, 1st Mississippi Light Artillery"], large="6th Mississippi"),
+                 W("Buford's Brigade", "Brig-Gen Abraham Buford",
+                   ["27th Alabama", "35th Alabama", "54th Alabama", "55th Alabama", "9th Arkansas", "12th Louisiana"], ["Pointe Coupee Artillery"]),
+                 W("Featherston's Brigade", "Brig-Gen Winfield S. Featherston",
+                   ["3rd Mississippi", "22nd Mississippi", "31st Mississippi", "33rd Mississippi", "1st Mississippi Sharpshooter Battalion"],
+                   ["Company G, 1st Mississippi Light Artillery"])],
+                ["Company G, 1st Mississippi, listed with Tilghman's brigade, goes with Featherston's here."],
+                [("3rd and 7th Kentucky", SIX)]),
+    ],
+}
+
+# ================================================================ Vicksburg, 18 May – 4 July 1863
+
+VICKSBURG = {
+    "id": "vicksburg", "name": "Vicksburg", "date": "18 May – 4 July 1863", "campaign": ACW,
+    "summary": "After Champion Hill and the Big Black, Pemberton's army fell back into the ring of forts round "
+               "Vicksburg. Grant, hoping to take the city before its defenders recovered, assaulted on 19 May and again "
+               "along the whole front on the 22nd, against the Stockade Redan, the Great Redoubt, the 2nd Texas Lunette "
+               "and the Railroad Redoubt; each attack was thrown back, with more than three thousand Federal losses. Grant "
+               "settled down to a siege, his trenches creeping up to the Confederate works and his mines blowing a crater "
+               "under the 3rd Louisiana Redan, while the gunboats shelled the town and its people sheltered in caves. "
+               "Starving and with no hope of relief from Johnston, Pemberton surrendered on 4 July, the day after "
+               "Gettysburg, and the Mississippi was opened to the Union.",
+    "sources": [wiki("Siege_of_Vicksburg_order_of_battle:_Union", "Siege of Vicksburg order of battle: Union"),
+                wiki("Siege_of_Vicksburg_order_of_battle:_Confederate", "Siege of Vicksburg order of battle: Confederate"),
+                wiki("Siege_of_Vicksburg", "Siege of Vicksburg")],
+    "forces": [
+        us_west("vicksburg-blair", "Blair's 2nd Division", XV, "Maj-Gen Francis P. Blair Jr",
+                "Led the attacks on the Stockade Redan on 19 and 22 May. On the 22nd a forlorn hope of volunteers carrying "
+                "planks and ladders ran ahead of the column; few reached the ditch, and the brigades behind them were "
+                "stopped on the slope.",
+                [W("Giles Smith's 1st Brigade", "Col Giles A. Smith",
+                   ["113th Illinois", "116th Illinois", "6th Missouri", "8th Missouri", "13th US Infantry (1st Battalion)"],
+                   ["Battery A, 1st Illinois Light Artillery"]),
+                 W("Kilby Smith's 2nd Brigade", "Col Thomas Kilby Smith", ["55th Illinois", "127th Illinois", "83rd Indiana", "54th Ohio", "57th Ohio"],
+                   ["Battery B, 1st Illinois Light Artillery"]),
+                 W("Ewing's 3rd Brigade", "Brig-Gen Hugh B. Ewing", ["30th Ohio", "37th Ohio", "47th Ohio", "4th West Virginia"],
+                   ["Battery H, 1st Illinois Light Artillery", "8th Ohio Battery"])],
+                ["The 13th US Infantry planted its colours on the Stockade Redan on the 19th, the only regiment to reach it; "
+                 "its commander was killed."]),
+        us_west("vicksburg-steele", "Steele's 1st Division", XV, "Maj-Gen Frederick Steele",
+                "On the far right of the line by the river, it attacked the Confederate works north of the Stockade Redan "
+                "on the 22nd and was stopped in the ravines below them.",
+                [W("Manter's 1st Brigade", "Col Francis H. Manter",
+                   ["13th Illinois", "27th Missouri", "29th Missouri", "30th Missouri", "31st Missouri", "32nd Missouri"], ["1st Iowa Battery"]),
+                 W("Woods's 2nd Brigade", "Col Charles R. Woods",
+                   ["25th Iowa", "31st Iowa", "3rd Missouri", "12th Missouri", "17th Missouri", "76th Ohio"], ["Battery F, 2nd Missouri Light Artillery"]),
+                 W("Thayer's 3rd Brigade", "Brig-Gen John M. Thayer", ["4th Iowa", "9th Iowa", "26th Iowa", "30th Iowa"], ["4th Ohio Battery"])],
+                missing=[("Kane County Independent Company and a company of the 3rd Illinois Cavalry", "Single companies")]),
+        us_west("vicksburg-tuttle", "Tuttle's 3rd Division", XV, "Brig-Gen James M. Tuttle",
+                "Sherman's reserve on the Graveyard road. On the 22nd Mower's brigade followed Blair's columns towards the "
+                "Stockade Redan, and some of its men reached the ditch before being pinned there until dark.",
+                [W("Buckland's 1st Brigade", "Brig-Gen Ralph P. Buckland", ["114th Illinois", "93rd Indiana", "72nd Ohio", "95th Ohio"],
+                   ["Battery E, 1st Illinois Light Artillery"]),
+                 W("Mower's 2nd Brigade", "Brig-Gen Joseph A. Mower", ["47th Illinois", "5th Minnesota", "11th Missouri", "8th Wisconsin"],
+                   ["2nd Iowa Battery"]),
+                 W("Matthies's 3rd Brigade", "Brig-Gen Charles L. Matthies", ["8th Iowa", "12th Iowa", "35th Iowa"])],
+                ["The 8th Wisconsin carried its eagle, Old Abe, into the assault."],
+                [("4th Iowa Cavalry", "A single cavalry regiment: a cavalry brigade needs two")]),
+        us_west("vicksburg-logan", "Logan's 3rd Division", XVII, "Maj-Gen John A. Logan",
+                "Faced the Great Redoubt and the 3rd Louisiana Redan on the Jackson road. Its assaults of the 22nd failed; "
+                "on 25 June, after a month of digging, its mine blew a crater under the redan and the 45th Illinois fought "
+                "in it for a day without breaking through.",
+                [W("Smith's 1st Brigade", "Brig-Gen John E. Smith", ["20th Illinois", "31st Illinois", "45th Illinois", "124th Illinois", "23rd Indiana"],
+                   ["Battery D, 1st Illinois Light Artillery", "Battery G, 2nd Illinois Light Artillery"]),
+                 W("Leggett's 2nd Brigade", "Brig-Gen Mortimer D. Leggett", ["30th Illinois", "20th Ohio", "68th Ohio", "78th Ohio"],
+                   ["Battery L, 2nd Illinois Light Artillery", "3rd Ohio Battery"]),
+                 W("Stevenson's 3rd Brigade", "Brig-Gen John D. Stevenson", ["8th Illinois", "17th Illinois", "81st Illinois", "7th Missouri", "32nd Ohio"],
+                   ["Battery H, 1st Michigan Light Artillery"])],
+                ["The division's five batteries are shared out among its brigades."]),
+        us_west("vicksburg-quinby", "Quinby's 7th Division", XVII, "Brig-Gen Isaac F. Quinby",
+                "Attacked between the Great Redoubt and the 2nd Texas Lunette on the 22nd; Boomer was killed leading his "
+                "brigade in a second attack sent in to support McClernand.",
+                [W("Sanborn's 1st Brigade", "Col John B. Sanborn", ["48th Indiana", "59th Indiana", "4th Minnesota", "18th Wisconsin"],
+                   ["Battery M, 1st Missouri Light Artillery", "11th Ohio Battery"]),
+                 W("Holmes's 2nd Brigade", "Col Samuel A. Holmes", ["56th Illinois", "17th Iowa", "10th Missouri", "80th Ohio"], ["6th Wisconsin Battery"]),
+                 W("Boomer's 3rd Brigade", "Col George B. Boomer", ["93rd Illinois", "5th Iowa", "10th Iowa", "26th Missouri"], ["12th Wisconsin Battery"])],
+                ["John E. Smith took the division from Quinby on 3 June."],
+                [("Company E, 24th Missouri", "A single company")]),
+        us_west("vicksburg-mcarthur", "McArthur's 6th Division", XVII, "Brig-Gen John McArthur",
+                "Its two brigades at Vicksburg went in on the 22nd, Ransom's against the works south of the Great Redoubt, "
+                "where it held on below the parapet before withdrawing in the dark.",
+                [W("Ransom's 2nd Brigade", "Brig-Gen Thomas E. G. Ransom",
+                   ["11th Illinois", "72nd Illinois", "95th Illinois", "14th Wisconsin", "17th Wisconsin"],
+                   ["Battery F, 2nd Illinois Light Artillery", "1st Minnesota Battery"]),
+                 W("Hall's 3rd Brigade", "Col William Hall", ["11th Iowa", "13th Iowa", "15th Iowa", "16th Iowa"],
+                   ["Battery C, 1st Missouri Light Artillery", "10th Ohio Battery"])],
+                ["Battery F, 2nd Illinois, was John Wesley Powell's, who had lost an arm at Shiloh."],
+                [("Reid's 1st Brigade", "Holding the post of Lake Providence")]),
+        us_west("vicksburg-osterhaus", "Osterhaus's 9th Division", XIII, "Brig-Gen Peter J. Osterhaus",
+                "On McClernand's left, it attacked the 2nd Texas Lunette's flank works on the 22nd and was stopped in the "
+                "broken ground below them.",
+                [W("Lee's 1st Brigade", "Brig-Gen Albert L. Lee", ["118th Illinois", "49th Indiana", "69th Indiana", "7th Kentucky", "120th Ohio"],
+                   ["Battery F, 1st Michigan Light Artillery"]),
+                 W("Lindsey's 2nd Brigade", "Col Daniel W. Lindsey", ["54th Indiana", "22nd Kentucky", "16th Ohio", "42nd Ohio", "114th Ohio"],
+                   ["1st Wisconsin Battery"])],
+                ["Lee was wounded on the 19th, and Keigwin took his brigade."],
+                [("Companies of the 2nd and 3rd Illinois and 6th Missouri Cavalry", "Scouting the army's rear")]),
+        us_west("vicksburg-smith", "A. J. Smith's 10th Division", XIII, "Brig-Gen Andrew J. Smith",
+                "Attacked the 2nd Texas Lunette on the 22nd; Burbridge's men planted their flags on its slope and clung "
+                "there under fire for hours before falling back at dark.",
+                [W("Burbridge's 1st Brigade", "Brig-Gen Stephen G. Burbridge",
+                   ["16th Indiana", "60th Indiana", "67th Indiana", "83rd Ohio", "96th Ohio", "23rd Wisconsin"], ["Chicago Mercantile Battery"]),
+                 W("Landram's 2nd Brigade", "Col William J. Landram", ["77th Illinois", "97th Illinois", "130th Illinois", "19th Kentucky", "48th Ohio"],
+                   ["17th Ohio Battery"])]),
+        us_west("vicksburg-carr", "Carr's 14th Division", XIII, "Brig-Gen Eugene A. Carr",
+                "On the 22nd Lawler's Iowans and Wisconsin men stormed the Railroad Redoubt and broke into it, the only "
+                "Federal lodgement of the day; Waul's Texas Legion drove them out that evening. McClernand's claims of "
+                "success led Grant to renew the attacks elsewhere at heavy cost.",
+                [W("Benton's 1st Brigade", "Brig-Gen William P. Benton", ["33rd Illinois", "99th Illinois", "8th Indiana", "18th Indiana"],
+                   ["Battery A, 2nd Illinois Light Artillery", u("uw-art-3in", "1st US Infantry (siege guns)")]),
+                 W("Lawler's 2nd Brigade", "Brig-Gen Michael K. Lawler", ["21st Iowa", "22nd Iowa", "23rd Iowa", "11th Wisconsin"], ["1st Indiana Battery"])],
+                ["The siege guns served by the 1st US Infantry are a 3\" Rifle battery."]),
+        us_west("vicksburg-hovey", "Hovey's 12th Division", XIII, "Brig-Gen Alvin P. Hovey",
+                "Held McClernand's line south of the railroad, facing Lee's brigade, through the assaults and the siege.",
+                [W("McGinnis's 1st Brigade", "Brig-Gen George F. McGinnis",
+                   ["11th Indiana", "24th Indiana", "34th Indiana", "46th Indiana", "29th Wisconsin"], ["2nd Ohio Battery", "16th Ohio Battery"]),
+                 W("Slack's 2nd Brigade", "Col James R. Slack", ["87th Illinois", "47th Indiana", "24th Iowa", "28th Iowa", "56th Ohio"],
+                   ["Battery A, 1st Missouri Light Artillery"])]),
+
+        cs_west("vicksburg-stevenson", "Stevenson's Division", PEMBERTON, "Maj-Gen Carter L. Stevenson",
+                "Held the southern half of the lines, from the railroad to the river. On the 22nd Lee's brigade lost the "
+                "Railroad Redoubt to Lawler's men, and Waul's Texas Legion retook it that evening.",
+                [W("Barton's Brigade", "Brig-Gen Seth M. Barton", ["40th Georgia", "41st Georgia", "42nd Georgia", "43rd Georgia", "52nd Georgia"],
+                   ["Pettus Flying Artillery", "Pointe Coupee Artillery (Companies A and C)"]),
+                 W("Cumming's Brigade", "Brig-Gen Alfred Cumming", ["34th Georgia", "36th Georgia", "39th Georgia", "56th Georgia", "57th Georgia"],
+                   ["Cherokee Artillery"]),
+                 W("Lee's Brigade", "Brig-Gen Stephen D. Lee", ["20th Alabama", "23rd Alabama", "30th Alabama", "31st Alabama", "46th Alabama"],
+                   ["Waddell's Alabama Battery"], large="20th Alabama"),
+                 W("Reynolds's Brigade", "Col Alexander W. Reynolds", ["3rd Tennessee", "39th Tennessee", "43rd Tennessee", "59th Tennessee"],
+                   ["3rd Maryland Battery"]),
+                 W("Waul's Texas Legion", "Col Thomas N. Waul", ["1st Battalion, Waul's Legion", "2nd Battalion, Waul's Legion"],
+                   ["Wall's Artillery Company"])],
+                ["Waul's Legion, unattached, held the line behind the Railroad Redoubt and goes with the division. Garrott of "
+                 "the 20th Alabama was killed by a sharpshooter in June."],
+                [("Waul's cavalry battalion", "A single battalion")]),
+        cs_west("vicksburg-forney", "Forney's Division", PEMBERTON, "Maj-Gen John H. Forney",
+                "Held the centre of the lines, from the Great Redoubt and the 3rd Louisiana Redan to the 2nd Texas "
+                "Lunette, against the XVII Corps and McClernand's right; it threw back every attack of the 22nd, and Hébert's "
+                "Louisianans held the crater after the mine of 25 June.",
+                [W("Hébert's Brigade", "Brig-Gen Louis Hébert",
+                   ["3rd Louisiana", "21st Louisiana", "36th Mississippi", "37th Mississippi", "38th Mississippi", "43rd Mississippi"],
+                   ["Company C, 2nd Alabama Artillery Battalion", "Appeal Battery"]),
+                 W("Moore's Brigade", "Brig-Gen John C. Moore",
+                   ["37th Alabama", "40th Alabama", "42nd Alabama", "35th Mississippi", "40th Mississippi", "2nd Texas"],
+                   ["Sengstak's Alabama Battery", "Pointe Coupee Artillery (Company B)"], large="2nd Texas")],
+                ["The 2nd Texas held the lunette that bears its name."],
+                [("7th Mississippi Battalion", SIX), ("1st Mississippi Light Artillery (six companies)", "Serving heavy guns in the lines")]),
+        cs_west("vicksburg-ml-smith", "Smith's Division", PEMBERTON, "Maj-Gen Martin L. Smith",
+                "Held the northern end of the lines from the Stockade Redan to the river, where Baldwin's and Shoup's "
+                "Louisianans and Mississippians stopped Sherman's assaults on 19 and 22 May.",
+                [W("Baldwin's Brigade", "Brig-Gen William E. Baldwin", ["17th Louisiana", "31st Louisiana", "4th Mississippi", "46th Mississippi"],
+                   ["Memphis Light Artillery"], large="46th Mississippi"),
+                 W("Vaughn's Brigade", "Brig-Gen John C. Vaughn", ["60th Tennessee", "61st Tennessee", "62nd Tennessee"]),
+                 W("Shoup's Brigade", "Brig-Gen Francis A. Shoup", ["26th Louisiana", "27th Louisiana", "29th Louisiana"], ["McNally's Arkansas Battery"]),
+                 W("Mississippi State Troops", "Brig-Gen Jeptha V. Harris", ["5th Mississippi State Troops", "3rd Mississippi State Battalion"])],
+                [], [("14th Mississippi Light Artillery Battalion", "Serving guns in the lines")]),
+        cs_west("vicksburg-bowen", "Bowen's Division", PEMBERTON, "Maj-Gen John S. Bowen",
+                "Pemberton's reserve behind the lines, its Missouri and Arkansas brigades were sent wherever the line was "
+                "pressed, and counter-attacked at the Stockade Redan and the crater. Green was killed in June; Bowen, sick "
+                "with dysentery, helped arrange the surrender and died a week later.",
+                [W("Cockrell's 1st Missouri Brigade", "Col Francis M. Cockrell",
+                   ["1st and 4th Missouri", "2nd Missouri", "3rd Missouri", "5th Missouri", "6th Missouri"],
+                   ["Guibor's Missouri Battery", "Landis's Missouri Battery"], large="1st and 4th Missouri"),
+                 W("Green's Brigade", "Brig-Gen Martin E. Green",
+                   ["15th Arkansas", "19th Arkansas", "20th Arkansas", "21st Arkansas", "1st Missouri Cavalry (dismounted)", "3rd Missouri Cavalry (dismounted)"],
+                   ["Dawson's Missouri Battery", "Lowe's Missouri Battery"])],
+                [DISMOUNTED],
+                [("Wade's Missouri Battery", TWO_BATTERIES),
+                 ("12th Arkansas Sharpshooter Battalion and 1st Arkansas Cavalry Battalion", SIX),
+                 ("The river batteries", "Heavy guns facing the river, not built")]),
+    ],
+}
+
 GREEN = {
     "chancellorsville-devens": {"Col Leopold von Gilsa": 7}, "chancellorsville-steinwehr": {"Col Adolphus Buschbeck": 7},
     "chancellorsville-schurz": {"Col Wladimir Krzyzanowski": 7}, "chancellorsville-birney": {"Col Samuel B. Hayman": 7},
@@ -400,7 +757,7 @@ GREEN = {
     "chancellorsville-brooks": {"Col Henry W. Brown": 7},
 }
 
-BATTLES = (CHANCELLORSVILLE,)
+BATTLES = (CHANCELLORSVILLE, CHAMPION_HILL, VICKSBURG)
 
 if __name__ == "__main__":
     for b in BATTLES:
