@@ -1,0 +1,220 @@
+import type { AlliesRule, HistoricalArt, Nation, UnitEntry } from "@/data/types";
+import type { RosterState, RosterUnitLine } from "@/types/army";
+import { getNation, getSupplement } from "@/data";
+import { battleOf, getForce } from "@/data/battles";
+import named from "@/data/commander-portraits.json";
+import { commanderOf } from "@/lib/units";
+import { brigadeTotal, lineTotal, rosterTotal } from "@/lib/points";
+import { freeLines, resolveLine, type LineContext } from "@/lib/options";
+import { periodText, rosterPeriod } from "@/lib/periods";
+import { attachedText, brigadeDisplayName, brigadeIssueText, validateRoster } from "@/lib/validate";
+import { armyPortrait } from "@/lib/portraits";
+
+// The army lists' named commanders' portraits, by unit id
+const NAMED = named as Record<string, HistoricalArt>;
+
+/**
+ * The roster as a sheet to read, print or save as a PDF: everything worked out once, so the view in the builder
+ * and the PDF show the very same list.
+ */
+export interface RosterSheet {
+  title: string;
+  /** Nation, book and period, e.g. ["Union, Western Theatre", "Glory Hallelujah!", "1862"] */
+  subtitle: string[];
+  points: number;
+  flag?: string;
+  /** The army commander's portrait (a named general's, or the historical force's) */
+  portrait?: HistoricalArt;
+  /** The historical force the list was started from, and where it fought */
+  origin?: { battle: string; date: string; force: string; formation?: string; summary: string };
+  command: SheetCommander[];
+  commandPoints: number;
+  brigades: SheetBrigade[];
+  /** What's out of the ordinary, the whole army's */
+  issues: { errors: string[]; todos: string[]; historical: string[] };
+  specialRules: string[];
+  allies: string[];
+  notes: string[];
+}
+
+export interface SheetCommander {
+  /** His own name where he has one, e.g. "Maj-Gen John A. McClernand", else his post */
+  name: string;
+  /** His post, when the name above is his own: "Commanding General" */
+  post?: string;
+  staffRating?: number;
+  special: string[];
+  points: number;
+  portrait?: HistoricalArt;
+}
+
+export interface SheetUnit {
+  /** The player's name for it, e.g. "8th Illinois", else what it is */
+  name: string;
+  /** What it is, when the name above is the player's own: "Smoothbore Musket Infantry (Stamina 2)" */
+  kind?: string;
+  qty: number;
+  /** Infantry, Cavalry, Artillery… */
+  type: string;
+  stats: { handToHand?: string; shooting?: string; morale?: string; stamina?: string };
+  special: string[];
+  points: number | "free";
+  /** "attached to 2nd Infantry Brigade", for an army battery */
+  attached?: string;
+}
+
+export interface SheetBrigade {
+  key: string;
+  /** The player's name for it, else its type */
+  name: string;
+  /** Its type, when the name above is the player's own */
+  type?: string;
+  points: number;
+  commander?: SheetCommander;
+  /** Where it breaks the list's rules just as the historical force did ("As it fought") */
+  historical: string[];
+  /** Its regiments, each under its own label, then the units outside any regiment (no label) */
+  groups: { label?: string; units: SheetUnit[] }[];
+}
+
+function staffRating(unit: UnitEntry, variantLabel?: string): number | undefined {
+  if (unit.staffRating !== undefined) return unit.staffRating;
+  return unit.variants?.find((v) => v.label === variantLabel)?.staffRating;
+}
+
+function allyText(rule: AlliesRule): string {
+  const names = (rule.nationIds ?? [])
+    .map((id) => getNation(id)?.name)
+    .filter((name): name is string => name !== undefined);
+  const source = names.length > 0 ? names.join(" or ") : rule.note;
+  const extra = names.length > 0 && rule.note ? ` (${rule.note})` : "";
+  return `Up to ${rule.maxPercent}% of points from ${source}${extra}.`;
+}
+
+function commander(nation: Nation, line: RosterUnitLine): SheetCommander | undefined {
+  const unit = nation.units.find((u) => u.id === line.unitId);
+  if (!unit) return undefined;
+  const who = commanderOf(unit, line.variantLabel);
+  const own = line.name?.trim();
+  return {
+    // The player's (or the force's) name for him, else a famous general's own (Custer), with his post after it
+    name: own || who.name,
+    post: own ? who.name : who.named ? unit.name : undefined,
+    staffRating: staffRating(unit, line.variantLabel),
+    special: who.special,
+    points: lineTotal(nation, line),
+    portrait: NAMED[unit.id],
+  };
+}
+
+function unitOf(nation: Nation, roster: RosterState, line: RosterUnitLine, ctx: LineContext): SheetUnit | undefined {
+  const resolved = resolveLine(nation, line, ctx);
+  if (!resolved) return undefined;
+  const own = line.name?.trim();
+  const cost = lineTotal(nation, line, ctx);
+  return {
+    name: own || resolved.name,
+    kind: own ? resolved.name : undefined,
+    qty: line.qty,
+    type: resolved.unit.type,
+    // Stats as upgraded, e.g. a veteran Dragoon's Hand-to-Hand 9
+    stats: {
+      handToHand: resolved.handToHand,
+      shooting: resolved.shooting,
+      morale: resolved.morale,
+      stamina: resolved.stamina,
+    },
+    special: resolved.special,
+    points: ctx.free?.has(line.key) && cost === 0 ? "free" : cost,
+    attached: attachedText(nation, roster, line.attachedTo) ?? undefined,
+  };
+}
+
+export function rosterSheet(nation: Nation, roster: RosterState): RosterSheet {
+  const free = freeLines(nation, roster);
+  const period = rosterPeriod(nation, roster);
+  const supplement = getSupplement(nation.supplementId);
+  const force = roster.sourceForceId ? getForce(roster.sourceForceId) : undefined;
+  const battle = roster.sourceForceId ? battleOf(roster.sourceForceId) : undefined;
+
+  const command = roster.commandItems
+    .map((line) => commander(nation, line))
+    .filter((c): c is SheetCommander => !!c);
+
+  const issues = validateRoster(nation, roster);
+  const brigades: SheetBrigade[] = [];
+  for (const instance of roster.brigadeInstances) {
+    const bt = nation.brigades.find((b) => b.id === instance.brigadeTypeId);
+    if (!bt) continue;
+    const groups: SheetBrigade["groups"] = [];
+    bt.slots.forEach((slot, slotIdx) => {
+      if (!slot.regiment) return;
+      (instance.regimentSlots?.[slotIdx] ?? []).forEach((reg, regIdx) => {
+        const units = reg.slotLines
+          .flat()
+          .map((line) => unitOf(nation, roster, line, { bt, regimentOptions: reg.options, free }))
+          .filter((u): u is SheetUnit => !!u);
+        if (units.length === 0) return;
+        const label = `${slot.regiment!.label} #${regIdx + 1}`;
+        const tags = (bt.options ?? []).filter((o) => reg.options?.includes(o.id)).map((o) => o.label);
+        groups.push({
+          label: [reg.name?.trim() ? `${reg.name.trim()} · ${label}` : label, ...tags].join(" · "),
+          units,
+        });
+      });
+    });
+    const flat = instance.slotLines
+      .flat()
+      .map((line) => unitOf(nation, roster, line, { bt, free }))
+      .filter((u): u is SheetUnit => !!u);
+    if (flat.length > 0) groups.push({ units: flat });
+
+    const own = instance.name?.trim();
+    brigades.push({
+      key: instance.key,
+      name: own || bt.name,
+      type: own ? bt.name : undefined,
+      points: brigadeTotal(nation, instance, free),
+      commander: instance.commanderLine ? commander(nation, instance.commanderLine) : undefined,
+      historical: issues
+        .filter((i) => i.level === "historical" && i.brigadeKey === instance.key)
+        .map((i) => brigadeIssueText(i.message, bt.name)),
+      groups,
+    });
+  }
+
+  // A brigade's issue reads with its brigade's name in front, as it would away from its card. Its historical
+  // departures are on its own card too, as the builder's "As it fought".
+  const said = (level: "error" | "todo" | "historical") =>
+    issues
+      .filter((i) => i.level === level)
+      .map((i) => {
+        if (!i.brigadeKey) return i.message;
+        const type =
+          nation.brigades.find(
+            (b) => b.id === roster.brigadeInstances.find((bi) => bi.key === i.brigadeKey)?.brigadeTypeId
+          )?.name ?? "";
+        return `${brigadeDisplayName(nation, roster, i.brigadeKey)}: ${brigadeIssueText(i.message, type)}`;
+      });
+
+  return {
+    title: roster.armyName.trim() || nation.name,
+    subtitle: [nation.name, supplement?.name, period ? periodText(period) : undefined].filter(
+      (s): s is string => !!s
+    ),
+    points: rosterTotal(nation, roster),
+    flag: nation.flagFile ?? nation.flagFiles?.[0],
+    portrait: armyPortrait(roster),
+    origin:
+      force && battle
+        ? { battle: battle.name, date: battle.date, force: force.name, formation: force.formation, summary: force.summary }
+        : undefined,
+    command,
+    commandPoints: command.reduce((sum, c) => sum + c.points, 0),
+    brigades,
+    issues: { errors: said("error"), todos: said("todo"), historical: said("historical") },
+    specialRules: nation.specialRules ?? [],
+    allies: (nation.alliesRules ?? []).map(allyText),
+    notes: nation.notes,
+  };
+}

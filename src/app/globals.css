@@ -217,27 +217,48 @@ body {
     font-size: 11px !important;
   }
 
-  /* Ensure staff rating boxes print with backgrounds */
-  [data-staff-rating] {
-    -webkit-print-color-adjust: exact !important;
-    print-color-adjust: exact !important;
+  /* The roster sheet keeps its colours (the points badge, Staff Ratings, the cards' rules) on paper */
+  .sheet {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    font-size: 11px;
   }
 
-  /* Hide the flag overlay in print — it doesn't render well */
-  [data-flag-overlay] {
-    display: none !important;
+  /* A brigade stays on one page where it fits, its title never left at a page's foot, and a long one
+     breaks between units, never through one; its table's column heads repeat on the next page */
+  .sheet-command,
+  .sheet-brigade[data-short],
+  .sheet-units tbody,
+  .sheet-origin,
+  .sheet-status,
+  .sheet-rules-block section {
+    break-inside: avoid;
   }
 
-  /* Darken dimmed text for white background legibility */
-  .mantine-Text-root[data-c="dimmed"],
-  [style*="color: var(--mantine-color-dimmed)"] {
-    color: #555 !important;
+  /* Not on a card's last child, or the whole card would be tied to the next one */
+  .sheet-card-head:not(:last-child),
+  .sheet-commander:not(:last-child),
+  .sheet-regiment {
+    break-after: avoid;
   }
 
-  /* Ensure brown text stays visible */
-  .mantine-Text-root[data-c="brown.6"],
-  .mantine-Title-root[data-c="brown.7"] {
-    color: #5c3a1e !important;
+  .sheet-units tr {
+    break-inside: avoid;
+  }
+
+  .sheet-units thead {
+    display: table-header-group;
+  }
+
+  /* White paper, not the modal's cream */
+  .mantine-Modal-content,
+  .mantine-Modal-body,
+  .sheet .sheet-card {
+    background: #fff !important;
+  }
+
+  .mantine-Modal-body {
+    padding: 0 !important;
   }
 
   /* Hide the print/download buttons inside the modal when printing */
@@ -3045,5 +3066,530 @@ a.app-list-row:active {
   }
   .battle-plan .battle-plan-canvas {
     height: clamp(380px, 64dvh, 560px);
+  }
+}
+
+/* ------------------------------------------------------------------------
+   The roster sheet (RosterSheetView): the list to read at the table, print or save. The builder's cards
+   in miniature: a heavy brown rule on each, the army command's a shade darker, commanders in brown italic
+   with their portraits, and each unit's stats in columns as the book prints them.
+   ------------------------------------------------------------------------ */
+.sheet {
+  container-type: inline-size;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  color: var(--mantine-color-brown-9);
+  font-size: var(--mantine-font-size-sm);
+  line-height: 1.4;
+}
+
+.sheet-dim {
+  color: var(--mantine-color-dimmed);
+  font-weight: 400;
+}
+
+.sheet-head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.sheet-head-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.sheet-title {
+  margin: 0;
+  font-family: var(--font-heading), Georgia, serif;
+  font-weight: 600;
+  font-size: 1.6rem;
+  line-height: 1.2;
+  color: #33200f;
+}
+
+.sheet-subtitle {
+  color: var(--mantine-color-dimmed);
+}
+
+.sheet-total {
+  flex-shrink: 0;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: var(--mantine-color-brown-6);
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.05rem;
+  white-space: nowrap;
+}
+
+.sheet-portrait.sheet-portrait[data-size="lg"] {
+  width: 68px;
+  height: 68px;
+}
+
+.sheet-portrait.sheet-portrait[data-size="lg"] .force-portrait-flag {
+  width: 30px;
+  height: 20px;
+}
+
+.sheet-portrait.sheet-portrait[data-size="sm"] {
+  width: 36px;
+  height: 36px;
+  margin: 0;
+}
+
+.sheet-portrait.sheet-portrait[data-size="sm"] > img {
+  border-width: 1.5px;
+}
+
+.sheet-flag {
+  flex-shrink: 0;
+  width: 60px;
+  height: 40px;
+  border-radius: 3px;
+  overflow: hidden;
+  border: 1px solid var(--mantine-color-gray-3);
+}
+
+.sheet-flag img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* The historical force it was started from, in the builder's ink-blue note */
+.sheet-origin {
+  padding: 10px 14px;
+  border-left: 3px solid #4b5b7c;
+  border-radius: 0 var(--mantine-radius-sm) var(--mantine-radius-sm) 0;
+  background: color-mix(in srgb, #4b5b7c 6%, var(--mantine-color-white));
+}
+
+.sheet-origin-kicker {
+  font-size: var(--mantine-font-size-xs);
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: var(--mantine-color-dimmed);
+}
+
+.sheet-origin-name {
+  font-family: var(--font-heading), Georgia, serif;
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: var(--mantine-color-brown-8);
+}
+
+.sheet-origin-name .sheet-dim {
+  font-family: var(--font-body), Georgia, serif;
+  font-size: var(--mantine-font-size-sm);
+}
+
+.sheet-origin-summary {
+  margin: 2px 0 0;
+  line-height: 1.55;
+}
+
+.sheet-issues:empty {
+  display: none;
+}
+
+.sheet-issues .roster-status:first-child {
+  margin-top: 0;
+}
+
+.sheet-status ul {
+  margin: 4px 0 0;
+  padding-left: 22px;
+  font-size: var(--mantine-font-size-xs);
+}
+
+.sheet-status-title,
+.sheet-status[data-state="ok"] {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+}
+
+.sheet-status[data-state="ok"] {
+  font-weight: 400;
+}
+
+/* A brigade or the army command, as the builder's cards */
+.sheet-card {
+  padding: 10px 14px 12px;
+  border: 1px solid var(--mantine-color-default-border);
+  border-top: 4px solid var(--mantine-color-brown-6);
+  border-radius: var(--mantine-radius-md);
+  background: var(--mantine-color-white);
+}
+
+.sheet-command {
+  border-top-color: var(--mantine-color-brown-8);
+}
+
+.sheet-card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.sheet-card-title {
+  margin: 0;
+  min-width: 0;
+  font-family: var(--font-heading), Georgia, serif;
+  font-weight: 600;
+  font-size: 1.1rem;
+  line-height: 1.3;
+  color: #33200f;
+}
+
+.sheet-card-type {
+  font-family: var(--font-body), Georgia, serif;
+  font-size: var(--mantine-font-size-sm);
+}
+
+.sheet-card-pts {
+  flex-shrink: 0;
+  padding-right: 8px;
+  color: var(--mantine-color-dimmed);
+  white-space: nowrap;
+}
+
+.sheet-commander {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 0;
+}
+
+.sheet-card-head + .sheet-commander {
+  margin-top: 4px;
+  border-top: 1px solid rgba(107, 61, 23, 0.14);
+}
+
+.sheet-commander + .sheet-commander {
+  border-top: 1px solid rgba(107, 61, 23, 0.1);
+}
+
+.sheet-commander-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.sheet-commander-name {
+  font-style: italic;
+  font-weight: 600;
+  color: var(--mantine-color-brown-6);
+}
+
+.sheet-commander-name .sheet-dim {
+  font-style: italic;
+}
+
+.sheet-rules {
+  font-size: var(--mantine-font-size-xs);
+  color: var(--mantine-color-dimmed);
+  font-style: normal;
+}
+
+.sheet-sr {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: var(--mantine-color-brown-light);
+  color: var(--mantine-color-dark-7);
+}
+
+.sheet-sr-label {
+  font-size: 9px;
+  font-weight: 600;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.sheet-sr-value {
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.sheet-pts {
+  flex-shrink: 0;
+  min-width: 48px;
+  padding-right: 8px;
+  text-align: right;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.sheet-units {
+  width: 100%;
+  margin-top: 4px;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: var(--mantine-font-size-xs);
+}
+
+.sheet-col-type {
+  width: 5.5rem;
+}
+
+.sheet-col-stat {
+  width: 3.2rem;
+}
+
+.sheet-col-pts {
+  width: 3.2rem;
+}
+
+.sheet-units th {
+  padding: 4px 4px 3px;
+  font-weight: 600;
+  text-align: left;
+  color: var(--mantine-color-dimmed);
+  border-bottom: 1px solid rgba(107, 61, 23, 0.25);
+}
+
+.sheet-units td {
+  padding: 5px 4px;
+  vertical-align: top;
+  border-bottom: 1px solid rgba(107, 61, 23, 0.1);
+}
+
+.sheet-units tbody:last-child tr:last-child td {
+  border-bottom: 0;
+}
+
+.sheet-units th:first-child,
+.sheet-units td:first-child {
+  padding-left: 0;
+}
+
+/* Points stand in from the card's edge, in line with the commanders' and the brigade's */
+.sheet-units th:last-child,
+.sheet-units td:last-child {
+  padding-right: 8px;
+}
+
+.sheet-units .sheet-stat {
+  text-align: center;
+  white-space: nowrap;
+}
+
+.sheet-units .sheet-unit-pts {
+  text-align: right;
+}
+
+.sheet-unit-title {
+  font-weight: 700;
+  font-size: var(--mantine-font-size-sm);
+}
+
+.sheet-attached {
+  font-style: italic;
+}
+
+/* A regiment's own heading inside its brigade's table, with the builder's brown rule down its side */
+.sheet-units .sheet-regiment td {
+  font-weight: 600;
+  color: var(--mantine-color-brown-7);
+}
+
+/* A regiment's battalions sit under its heading, the rule carried down beside them, as the builder's
+   regiment blocks are */
+.sheet-units tr[data-regiment] td {
+  background: rgba(107, 61, 23, 0.04);
+}
+
+.sheet-units tr[data-regiment] td:first-child {
+  padding-left: 10px;
+  border-left: 3px solid var(--mantine-color-brown-6);
+}
+
+/* The regiment's name stands above its rule, clear of the regiment before it */
+.sheet-units .sheet-regiment td {
+  padding: 12px 0 4px;
+  border-left: 0;
+  border-bottom: 0;
+}
+
+.sheet-units tbody:first-of-type .sheet-regiment td {
+  padding-top: 6px;
+}
+
+.sheet-units tr[data-regiment] + tr:not([data-regiment]) td {
+  border-top: 6px solid transparent;
+}
+
+.sheet-empty {
+  margin: 6px 0 0;
+  font-style: italic;
+  color: var(--mantine-color-dimmed);
+}
+
+.sheet-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding-top: 8px;
+  border-top: 1px solid rgba(107, 61, 23, 0.2);
+  color: var(--mantine-color-dimmed);
+}
+
+.sheet-foot-total {
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: #33200f;
+}
+
+.sheet-rules-block {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 12px 24px;
+  font-size: var(--mantine-font-size-xs);
+}
+
+.sheet-rules-block h4 {
+  margin: 0 0 4px;
+  font-family: var(--font-heading), Georgia, serif;
+  font-weight: 600;
+  font-size: var(--mantine-font-size-sm);
+  color: var(--mantine-color-brown-7);
+}
+
+.sheet-rules-block ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.sheet-rules-block li + li {
+  margin-top: 3px;
+}
+
+/* On a phone each unit becomes a small card: its name and points, then its stats in a row of labelled boxes */
+@container (max-width: 540px) {
+  .sheet-head {
+    flex-wrap: wrap;
+  }
+
+  .sheet-head-text {
+    flex-basis: calc(100% - 90px);
+  }
+
+  .sheet-total {
+    margin-left: auto;
+  }
+
+  .sheet-card {
+    padding: 10px 12px;
+  }
+
+  .sheet-units,
+  .sheet-units tbody {
+    display: block;
+  }
+
+  .sheet-units thead,
+  .sheet-units colgroup {
+    display: none;
+  }
+
+  .sheet-units tr {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-areas:
+      "name name name pts"
+      "type type type type"
+      "s1 s2 s3 s4";
+    column-gap: 6px;
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(107, 61, 23, 0.1);
+  }
+
+  .sheet-units tr:last-child {
+    border-bottom: 0;
+  }
+
+  .sheet-units td {
+    display: block;
+    padding: 0;
+    border: 0;
+  }
+
+  .sheet-units .sheet-regiment {
+    display: block;
+    padding: 8px 0 0;
+    border: 0;
+  }
+
+  .sheet-units .sheet-regiment td {
+    padding: 4px 0 2px;
+  }
+
+  .sheet-units tr[data-regiment] {
+    padding-left: 10px;
+    border-left: 3px solid var(--mantine-color-brown-6);
+    background: rgba(107, 61, 23, 0.04);
+  }
+
+  .sheet-units tr[data-regiment] td,
+  .sheet-units tr[data-regiment] td:first-child {
+    padding-left: 0;
+    border-left: 0;
+    background: none;
+  }
+
+  .sheet-unit-name {
+    grid-area: name;
+  }
+
+  .sheet-unit-type {
+    grid-area: type;
+    margin-bottom: 4px;
+    color: var(--mantine-color-dimmed);
+  }
+
+  .sheet-units .sheet-unit-pts {
+    grid-area: pts;
+    justify-self: end;
+    font-weight: 600;
+  }
+
+  .sheet-units .sheet-stat {
+    padding: 3px 0;
+    border-radius: 4px;
+    background: rgba(107, 61, 23, 0.07);
+    font-weight: 600;
+  }
+
+  .sheet-units .sheet-stat::before {
+    content: attr(data-label) " ";
+    font-weight: 400;
+    color: var(--mantine-color-dimmed);
+  }
+
+  .sheet-units .sheet-stat:nth-child(3) {
+    grid-area: s1;
+  }
+
+  .sheet-units .sheet-stat:nth-child(4) {
+    grid-area: s2;
+  }
+
+  .sheet-units .sheet-stat:nth-child(5) {
+    grid-area: s3;
+  }
+
+  .sheet-units .sheet-stat:nth-child(6) {
+    grid-area: s4;
   }
 }
