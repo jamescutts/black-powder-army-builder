@@ -73,7 +73,8 @@ export interface SheetBrigade {
   commander?: SheetCommander;
   /** Where it breaks the list's rules just as the historical force did ("As it fought") */
   historical: string[];
-  /** Its regiments, each under its own label, then the units outside any regiment (no label) */
+  /** Its regiments, each under its own label, then the units outside them: under their slot's label beside
+   *  regiments, else in one unlabelled list */
   groups: { label?: string; units: SheetUnit[] }[];
 }
 
@@ -163,11 +164,21 @@ export function rosterSheet(nation: Nation, roster: RosterState): RosterSheet {
         });
       });
     });
-    const flat = instance.slotLines
-      .flat()
-      .map((line) => unitOf(nation, roster, line, { bt, free }))
-      .filter((u): u is SheetUnit => !!u);
-    if (flat.length > 0) groups.push({ units: flat });
+    // Units outside any regiment. Beside regiments they go in blocks of their own under their slot's name
+    // ("Attached Batteries"), so a lone battery isn't left trailing; in a brigade of plain slots, one list.
+    const unitsIn = (lines: RosterUnitLine[]) =>
+      lines.map((line) => unitOf(nation, roster, line, { bt, free })).filter((u): u is SheetUnit => !!u);
+    if (groups.length > 0) {
+      instance.slotLines.forEach((lines, slotIdx) => {
+        const units = unitsIn(lines ?? []);
+        // Its name without the builder's note on when it may be taken: "Foot Artillery Battery (optional, …)"
+        const label = bt.slots[slotIdx]?.label.replace(/\s*\(.*\)\s*$/, "");
+        if (units.length > 0) groups.push({ label, units });
+      });
+    } else {
+      const units = unitsIn(instance.slotLines.flat());
+      if (units.length > 0) groups.push({ units });
+    }
 
     const own = instance.name?.trim();
     brigades.push({
