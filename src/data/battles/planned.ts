@@ -320,8 +320,6 @@ lubeck.art = {
 // The American Civil War, in both theatres: still to come until the Glory Hallelujah! lists are written
 const ACW = "american-civil-war";
 
-export const malvernHill = planned("malvern-hill", "Malvern Hill", "1 July 1862", ACW,
-  "The last of the Seven Days: Lee's brigades went up the open slope against massed Federal guns and were cut down, but McClellan still withdrew to Harrison's Landing and Richmond was saved.");
 export const cedarMountain = planned("cedar-mountain", "Cedar Mountain", "9 August 1862", ACW,
   "Jackson met Banks's corps south of Culpeper; a Federal attack routed his left until A. P. Hill's division counter-attacked and drove Banks from the field.");
 export const secondManassas = planned("second-manassas", "Second Manassas (Second Bull Run)", "28–30 August 1862", ACW,
@@ -388,14 +386,6 @@ export const appomattox = planned("appomattox", "Appomattox Court House", "9 Apr
   "Lee's last attempt to break out westward found the road blocked by Federal infantry, and that afternoon he surrendered the Army of Northern Virginia to Grant.");
 
 // Paintings for the American Civil War's battles still to come
-malvernHill.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/The_battle_of_Malvern_Hill%2C_Va._July_1st_1862_LCCN90709064.jpg/960px-The_battle_of_Malvern_Hill%2C_Va._July_1st_1862_LCCN90709064.jpg",
-  "title": "The Battle of Malvern Hill",
-  "artist": "Currier & Ives",
-  "date": "1862",
-  "page": "https://commons.wikimedia.org/wiki/File:The_battle_of_Malvern_Hill,_Va._July_1st_1862_LCCN90709064.jpg",
-  "crop": [7, 9.5, 7.5, 14]
-};
 secondManassas.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/The_second_battle_of_Bull_Run%2C_fought_Augt._29th_1862._LCCN91721281.jpg/960px-The_second_battle_of_Bull_Run%2C_fought_Augt._29th_1862._LCCN91721281.jpg",
   "title": "The Second Battle of Bull Run",

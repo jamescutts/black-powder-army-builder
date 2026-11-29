@@ -871,6 +871,7 @@ PORTRAITS.update({
     "acw_holmes": portrait("THHolmes.jpg", "Theophilus H. Holmes", "unknown photographer", "1861–1865", focus="50% 25%"),
     "acw_mclaws": portrait("Lafayette McLaws, seated.jpg", "Lafayette McLaws", "unknown photographer", focus="50% 25%"),
     "acw_dr_jones": portrait("David R. Jones.jpg", "David R. Jones", "unknown photographer", focus="50% 25%"),
+    "acw_hunt": portrait("Henry Jackson Hunt - Brady-Handy.jpg", "Henry J. Hunt", "Mathew Brady", "1860–1865", focus="50% 25%"),
 })
 
 U, C = "Union", "Confederate"
@@ -886,6 +887,7 @@ COMMANDERS.update({
     "seven-pines": {U: ("Maj-Gen George B. McClellan", "acw_mcclellan"), C: ("Gen Joseph E. Johnston", "acw_je_johnston")},
     "cross-keys-port-republic": {U: ("Maj-Gen John C. Frémont, and Brig-Gen Erastus B. Tyler", "acw_fremont"), C: ("Maj-Gen Thomas J. Jackson", "acw_jackson")},
     "gaines-mill": {U: ("Brig-Gen Fitz John Porter", "acw_porter"), C: ("Gen Robert E. Lee", "acw_lee")},
+    "malvern-hill": {U: ("Brig-Gen Fitz John Porter, for McClellan", "acw_porter"), C: ("Gen Robert E. Lee", "acw_lee")},
 })
 
 # Each force's commander, by the portrait's key without its "acw_"
@@ -909,6 +911,8 @@ for _battle, _forces in {
     "gaines-mill": {"morell": "morell", "sykes": "sykes", "mccall": "mccall", "slocum": "slocum", "sumner": "french", "cooke": "cooke",
                     "ap-hill": "ap_hill", "longstreet": "longstreet", "jackson": "jackson", "ewell": "ewell", "whiting": "whiting",
                     "dh-hill": "dh_hill"},
+    "malvern-hill": {"morell": "morell", "sykes": "sykes", "couch": "couch", "richardson": "richardson", "hunt": "hunt",
+                     "dh-hill": "dh_hill", "magruder": "magruder", "huger": "huger"},
 }.items():
     for _force, _key in _forces.items():
         FORCE_PORTRAITS[f"{_battle}-{_force}"] = f"acw_{_key}"

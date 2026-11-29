@@ -1280,6 +1280,133 @@ GAINES_MILL = {
     ],
 }
 
+# ================================================================ Malvern Hill, 1 July 1862
+
+
+def again(battle, key, new_key, summary, **changes):
+    """A force that fought an earlier battle of the campaign, as it stood again here"""
+    import copy
+    f = copy.deepcopy(next(f for f in battle["forces"] if f["id"] == f"{battle['id']}-{key}"))
+    f["id"] = new_key
+    f["summary"] = summary
+    f.update(changes)
+    return f
+
+
+def artillery(name, commander, batteries, horse=False):
+    kinds = ["ue-art-3in6", "ue-art-12pdr6-37"]
+    return bde("ue-artillery-brigade", name, commander,
+               [u(kinds[i % 2], b, **({"options": ["horse-artillery"]} if horse else {})) for i, b in enumerate(batteries)])
+
+
+MALVERN_HILL = {
+    "id": "malvern-hill", "name": "Malvern Hill", "date": "1 July 1862", "campaign": ACW,
+    "summary": "The last of the Seven Days. McClellan's retreating army turned at bay on Malvern Hill, an open plateau above "
+               "the James with its flanks covered by creeks and swamps, and Hunt massed some 250 guns along its crest, "
+               "with the gunboats firing from the river. Lee's plan to silence them with a grand battery failed when only "
+               "a few Confederate batteries got into action and were smashed. A mistaken report of a Federal withdrawal "
+               "then set off a series of unsupported attacks by Armistead, Magruder and D. H. Hill up the bare slope, cut "
+               "down by canister. \"It was not war,\" D. H. Hill said, \"it was murder.\" McClellan still withdrew to "
+               "Harrison's Landing, and Richmond was saved.",
+    "sources": [wiki("Seven_Days_Battles_order_of_battle:_Union", "Seven Days Battles order of battle: Union"),
+                wiki("Seven_Days_Battles_order_of_battle:_Confederate", "Seven Days Battles order of battle: Confederate"),
+                wiki("Battle_of_Malvern_Hill", "Battle of Malvern Hill")],
+    "forces": [
+        again(GAINES_MILL, "morell", "malvern-hill-morell",
+              "Held the western face of Malvern Hill by the Crew house, the point Lee's attacks came against. Griffin's and "
+              "Martindale's brigades lay behind the crest while the guns fired over them, rising to meet each Confederate "
+              "wave that got close; Cass of the 9th Massachusetts and Woodbury of the 4th Michigan were killed."),
+        again(GAINES_MILL, "sykes", "malvern-hill-sykes",
+              "The Regulars held the left of Porter's line above the River Road, supporting the batteries that broke the "
+              "Confederate attacks across the West farm."),
+        east_us_force(
+            "malvern-hill-couch", "Couch's 1st Division", f"Keyes's IV Corps, {MCCLELLAN}", "Brig-Gen Darius N. Couch",
+            "Held the centre of the Federal line beside Morell, facing D. H. Hill's attack across the open fields at dusk; "
+            "its regiments lay down until the Confederates were close and then rose to fire into them.",
+            [("Howe's 1st Brigade", "Brig-Gen Albion P. Howe", ["55th New York", "62nd New York", "93rd Pennsylvania", "98th Pennsylvania", "102nd Pennsylvania"]),
+             ("Abercrombie's 2nd Brigade", "Brig-Gen John J. Abercrombie", ["65th New York", "67th New York", "23rd Pennsylvania", "31st Pennsylvania", "61st Pennsylvania"]),
+             ("Palmer's 3rd Brigade", "Brig-Gen Innis N. Palmer", ["7th Massachusetts", "10th Massachusetts", "36th New York", "2nd Rhode Island"])],
+            ["Battery C, 1st Pennsylvania Light Artillery", "Battery D, 1st Pennsylvania Light Artillery"]),
+        east_us_force(
+            "malvern-hill-richardson", "Richardson's 1st Division", f"Sumner's II Corps, {MCCLELLAN}", "Brig-Gen Israel B. Richardson",
+            "Sent forward in the evening to relieve Porter's worn regiments, Caldwell's and Meagher's brigades went in on "
+            "the crest as the last Confederate attacks came on, the Irish Brigade charging to clear the slope.",
+            [("Caldwell's 1st Brigade", "Brig-Gen John C. Caldwell", ["5th New Hampshire", "7th New York", "61st New York", "81st Pennsylvania"]),
+             bde("ue-irish-brigade", "Meagher's Irish Brigade", "Brig-Gen Thomas F. Meagher",
+                 [u("ue-irish-brigade-rm", "29th Massachusetts"), u("ue-irish-brigade-sb", "63rd New York"),
+                  u("ue-irish-brigade-sb", "69th New York"), u("ue-irish-brigade-sb", "88th New York")]),
+             ("French's 3rd Brigade", "Brig-Gen William H. French",
+              ["2nd Delaware", "52nd New York", "57th New York", "64th New York", "66th New York", "53rd Pennsylvania"])],
+            ["Battery B, 1st New York Light Artillery", None, "Battery A, 4th US Artillery"],
+            missing=[("Battery C, 4th US Artillery", "A brigade takes only one battery"),
+                     ("6th New York Cavalry (four companies)", "Too few for a regiment")]),
+        acw_force(
+            "malvern-hill-hunt", UE, "Hunt's Artillery Reserve", MCCLELLAN, US,
+            "The army's reserve artillery, which with the corps' batteries made the crest of Malvern Hill a wall of guns. "
+            "Hunt placed them himself, wheel to wheel, and they wrecked the Confederate batteries one by one as they came "
+            "into action, then cut down the infantry attacks with canister.",
+            [artillery("Hays's Horse Artillery", "Lt-Col William Hays",
+                       ["Battery A, 2nd US Artillery", "Batteries B and L, 2nd US Artillery", "Battery M, 2nd US Artillery",
+                        "Batteries C and G, 3rd US Artillery"], horse=True),
+             artillery("Getty's Brigade", "Lt-Col George W. Getty",
+                       ["Batteries E and G, 1st US Artillery", "Battery K, 1st US Artillery", "Battery G, 4th US Artillery", "Battery A, 5th US Artillery"]),
+             artillery("Arndt's 1st New York Battalion", "Maj Albert Arndt",
+                       ["Battery A, 1st New York Battalion", "Battery B, 1st New York Battalion", "Battery C, 1st New York Battalion",
+                        "Battery D, 1st New York Battalion"]),
+             artillery("Petherbridge's and Carlisle's Batteries", "Capt J. Howard Carlisle",
+                       ["Battery A, Maryland Light Artillery", "Battery B, Maryland Light Artillery", "Battery E, 2nd US Artillery",
+                        "Batteries F and K, 3rd US Artillery"])],
+            "Col Henry J. Hunt",
+            notes=["Hunt commanded the reserve, and on the day placed the army's guns; it's a force of artillery brigades "
+                   "under him. Hays's batteries are horse artillery. A force of guns alone is far over the list's share "
+                   "of batteries, which shows as a historical departure.",
+                   "The orders of battle don't give the guns; they're 3\" Rifle and 12 pdr batteries of six guns in turn. "
+                   "Petherbridge's two Maryland batteries and Carlisle's are one brigade here."],
+            period="1862",
+            missing=[("Batteries K, 5th US, and the unattached New York batteries", "An artillery brigade takes four batteries at most"),
+                     ("The siege train (1st Connecticut Heavy Artillery)", "Siege guns, which the list doesn't have")]),
+        again(GAINES_MILL, "dh-hill", "malvern-hill-dh-hill",
+              "Hill sent his five brigades up the slope at dusk, taking the shouting further down the line for the signal "
+              "to attack. They went forward without support across half a mile of open ground into the massed guns, and "
+              "were shot to pieces; G. B. Anderson was wounded, and Gordon led Rodes's brigade."),
+        east_cs_force(
+            "malvern-hill-magruder", "Magruder's Command", LEE, "Maj-Gen John B. Magruder",
+            "Late onto the field after taking the wrong road, Magruder threw in his brigades piecemeal as they arrived, "
+            "on Lee's order to press the attack: Wright's and Mahone's of Huger's division first, then Cobb's, "
+            "Barksdale's, Toombs's and Anderson's, and McLaws's Semmes and Kershaw at nightfall, all broken in turn "
+            "before the guns.",
+            [("Cobb's Brigade", "Brig-Gen Howell Cobb", ["16th Georgia", "24th Georgia", "Cobb's Legion (infantry)", "2nd Louisiana", "15th North Carolina"],
+              "Troup Artillery (Carlton)"),
+             ("Griffith's Brigade", "Col William Barksdale", ["13th Mississippi", "17th Mississippi", "18th Mississippi", "21st Mississippi"],
+              "1st Richmond Howitzers (McCarthy)"),
+             ("Toombs's Brigade", "Brig-Gen Robert Toombs", ["2nd Georgia", "15th Georgia", "17th Georgia", "20th Georgia"], "Wise Artillery (Brown)"),
+             ("G. T. Anderson's Brigade", "Col George T. Anderson", ["1st Georgia Regulars", "7th Georgia", "8th Georgia", "9th Georgia", "11th Georgia"],
+              "Hart's Washington Artillery"),
+             ("Semmes's Brigade", "Brig-Gen Paul J. Semmes",
+              ["10th Georgia", "53rd Georgia", "5th Louisiana", "10th Louisiana", "15th Virginia", "32nd Virginia"], "Manly's Battery"),
+             ("Kershaw's Brigade", "Brig-Gen Joseph B. Kershaw", ["2nd South Carolina", "3rd South Carolina", "7th South Carolina", "8th South Carolina"],
+              "Alexandria Artillery (Kemper)")],
+            notes=["Magruder commanded his own division and D. R. Jones's and McLaws's; their six brigades are one force "
+                   "under him. Griffith was mortally wounded at Savage's Station, and Barksdale led his Mississippians."],
+            missing=[("Magruder's and Jones's divisional batteries", "A brigade takes only one battery")]),
+        east_cs_force(
+            "malvern-hill-huger", "Huger's Division", LEE, "Maj-Gen Benjamin Huger",
+            "Armistead's brigade, posted to watch the effect of the grand battery, pushed forward after Federal skirmishers, "
+            "and its advance was taken for the signal for the general attack. Wright's and Mahone's brigades went in "
+            "beside it with Magruder, and Ransom's at dusk; none got near the guns.",
+            [("Mahone's Brigade", "Brig-Gen William Mahone", ["6th Virginia", "12th Virginia", "16th Virginia", "41st Virginia", "49th Virginia"],
+              "Grimes's Battery"),
+             ("Wright's Brigade", "Brig-Gen Ambrose R. Wright", ["44th Alabama", "3rd Georgia", "4th Georgia", "22nd Georgia", "1st Louisiana"],
+              "Huger's Battery"),
+             ("Armistead's Brigade", "Brig-Gen Lewis A. Armistead",
+              ["9th Virginia", "14th Virginia", "38th Virginia", "53rd Virginia", "57th Virginia", "5th Virginia Battalion"], "Stribling's Battery"),
+             ("Ransom's Brigade", "Brig-Gen Robert Ransom Jr",
+              ["24th North Carolina", "25th North Carolina", "26th North Carolina", "35th North Carolina", "48th North Carolina", "49th North Carolina"], None)],
+            notes=["Ransom's brigade, from the Department of North Carolina, was attached to Huger for the Seven Days."],
+            missing=[("Moorman's, Ross's and Turner's batteries", "A brigade takes only one battery")]),
+    ],
+}
+
 # Generals the book names, at their own ratings: the variant label for a brigade commander, by force
 NAMED = {
     "fort-donelson-floyd": {"Lt-Col Nathan Bedford Forrest": "Nathan Bedford Forrest (Staff rating 9)"},
@@ -1317,6 +1444,9 @@ GREEN = {
     "gaines-mill-morell": {"Brig-Gen John H. Martindale": 7}, "gaines-mill-sykes": {"Lt-Col William Chapman": 7},
     "gaines-mill-mccall": {"Brig-Gen Truman Seymour": 7}, "gaines-mill-slocum": {"Brig-Gen George W. Taylor": 7},
     "gaines-mill-sumner": {"Brig-Gen Thomas F. Meagher": 7}, "gaines-mill-cooke": {None: 7},
+    "malvern-hill-morell": {"Brig-Gen John H. Martindale": 7}, "malvern-hill-sykes": {"Lt-Col William Chapman": 7},
+    "malvern-hill-couch": {"Brig-Gen John J. Abercrombie": 7}, "malvern-hill-richardson": {"Brig-Gen John C. Caldwell": 7},
+    "malvern-hill-hunt": {"Maj Albert Arndt": 7},
     "seven-pines-sedgwick": {"Brig-Gen William W. Burns": 7}, "seven-pines-richardson": {"Brig-Gen William H. French": 7},
     **{f: {who: 6} for f, who in SHILOH_GREEN.items()},
     "mill-springs-thomas": {"Col Samuel P. Carter": 6},
@@ -1324,7 +1454,7 @@ GREEN = {
 }
 
 
-BATTLES = (MILL_SPRINGS, FORT_DONELSON, PEA_RIDGE, KERNSTOWN, SHILOH, FIRST_WINCHESTER, SEVEN_PINES, CROSS_KEYS_PORT_REPUBLIC, GAINES_MILL)
+BATTLES = (MILL_SPRINGS, FORT_DONELSON, PEA_RIDGE, KERNSTOWN, SHILOH, FIRST_WINCHESTER, SEVEN_PINES, CROSS_KEYS_PORT_REPUBLIC, GAINES_MILL, MALVERN_HILL)
 
 if __name__ == "__main__":
     for b in BATTLES:

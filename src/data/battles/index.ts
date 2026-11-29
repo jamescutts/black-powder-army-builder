@@ -7,6 +7,7 @@ import berezina from "./berezina.json";
 import borodino from "./borodino.json";
 import bussaco from "./bussaco.json";
 import corunna from "./corunna.json";
+import malvernHill from "./malvern-hill.json";
 import gainesMill from "./gaines-mill.json";
 import crossKeysPortRepublic from "./cross-keys-port-republic.json";
 import sevenPines from "./seven-pines.json";
@@ -148,7 +149,6 @@ import {
   raab,
   wagram,
   znaim,
-  malvernHill,
   cedarMountain,
   secondManassas,
   antietam,
@@ -567,7 +567,7 @@ const allBattles: HistoricalBattle[] = [
   sevenPines as HistoricalBattle,
   crossKeysPortRepublic as HistoricalBattle,
   gainesMill as HistoricalBattle,
-  malvernHill,
+  malvernHill as HistoricalBattle,
   cedarMountain,
   secondManassas,
   antietam,
