@@ -131,7 +131,7 @@ export function battleHref(battle: { id: string; campaign: string }): string {
   return `${campaignHref(battle.campaign)}/${battle.id}`;
 }
 
-/** Where a historical force is opened from: the army's page, which starts a new list from it */
-export function forceHref(supplementId: string, force: HistoricalForce): string {
-  return `/black-powder/${supplementId}/${force.nationId}?force=${encodeURIComponent(force.id)}`;
+/** A historical force's own page, under its battle: the builder, starting a new list from the force */
+export function forceHref(battle: { id: string; campaign: string }, force: { id: string }): string {
+  return `${battleHref(battle)}/${encodeURIComponent(force.id)}`;
 }

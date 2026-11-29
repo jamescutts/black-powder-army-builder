@@ -281,7 +281,7 @@ export function BattleForces({ campaignId, battleId }: { campaignId: string; bat
               {battle.forces
                 .filter((f) => f.side === side)
                 .map((force) => (
-                  <ForceCard key={force.id} force={force} />
+                  <ForceCard key={force.id} force={force} battle={battle} />
                 ))}
               {toCome
                 .filter((f) => f.side === side)
@@ -528,7 +528,7 @@ function ForceToCome({ force }: { force: NonNullable<HistoricalBattle["toCome"]>
   );
 }
 
-function ForceCard({ force }: { force: HistoricalForce }) {
+function ForceCard({ force, battle }: { force: HistoricalForce; battle: HistoricalBattle }) {
   const base = getNation(force.nationId)!;
   const supplement = getSupplement(base.supplementId);
   const nation = nationForPeriod(base, force.period);
@@ -564,7 +564,7 @@ function ForceCard({ force }: { force: HistoricalForce }) {
         )}
         <Stack gap={2} style={{ minWidth: 0 }}>
           {/* The card's link: it covers the whole card (see .saved-list-link) */}
-          <Link href={forceHref(base.supplementId, force)} className="saved-list-link">
+          <Link href={forceHref(battle, force)} className="saved-list-link">
             <Text ff="heading" fw={600} fz="lg" lh={1.25} c="brown.8">
               {force.name}
             </Text>
