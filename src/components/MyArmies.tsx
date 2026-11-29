@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { ActionIcon, Badge, Button, Card, Container, Group, Menu, Paper, SimpleGrid, Stack, Text, Title } from "@mantine/core";
+import { ActionIcon, Badge, Button, Card, CloseButton, Container, Group, Menu, Paper, SimpleGrid, Stack, Text, Title } from "@mantine/core";
 import { IconArrowRight, IconCopy, IconDeviceDesktop, IconDots, IconEye, IconPlus, IconTrash } from "@tabler/icons-react";
 import { allSupplements, getNation, getSupplement } from "@/data";
 import { lockPreview, useUnlockedPreviews } from "@/lib/preview";
@@ -13,6 +13,9 @@ import { edited } from "@/lib/edited";
 
 const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
 
+// Set once the "Saved in this browser only" note has been closed, so it stays closed in this browser
+const SAVED_HERE_DISMISSED = "bp-saved-here-dismissed-at";
+
 /**
  * Every army list saved in this browser, most recently changed first, to open, copy or delete. Lists live
  * only in this browser (lib/storage.ts), so the page says so first.
@@ -21,6 +24,25 @@ export function MyArmies() {
   // Null until read from the browser after mount, so the server's page and the first render agree
   const [lists, setLists] = useState<SavedList[] | null>(null);
   const [deleting, setDeleting] = useState<SavedList | null>(null);
+  // Null until read from the browser, so a note that's been closed doesn't flash up before it's hidden
+  const [savedHereClosed, setSavedHereClosed] = useState<boolean | null>(null);
+
+  useEffect(() => {
+    try {
+      setSavedHereClosed(!!localStorage.getItem(SAVED_HERE_DISMISSED));
+    } catch {
+      setSavedHereClosed(false);
+    }
+  }, []);
+
+  const closeSavedHere = () => {
+    setSavedHereClosed(true);
+    try {
+      localStorage.setItem(SAVED_HERE_DISMISSED, new Date().toISOString());
+    } catch {
+      // Storage unavailable: it stays closed until the page is next opened
+    }
+  };
 
   useEffect(() => {
     const refresh = () => setLists(listSaved());
@@ -72,14 +94,16 @@ export function MyArmies() {
           </Button>
         </Group>
 
-        <Note icon={IconDeviceDesktop} kicker="Saved in this browser only" tone="amber">
-          <Text size="sm" style={{ lineHeight: 1.55 }}>
-            Your armies are kept in this browser, on this device. They won&apos;t appear on your phone, another
-            computer or another browser, and clearing this browser&apos;s history and site data deletes them. An
-            installed copy of Army Builder keeps its own armies, separate from the browser&apos;s. To keep an army
-            safe, print it or download it as a PDF.
-          </Text>
-        </Note>
+        {savedHereClosed === false && (
+          <Note icon={IconDeviceDesktop} kicker="Saved in this browser only" tone="amber" onClose={closeSavedHere}>
+            <Text size="sm" style={{ lineHeight: 1.55 }}>
+              Your armies are kept in this browser, on this device. They won&apos;t appear on your phone, another
+              computer or another browser, and clearing this browser&apos;s history and site data deletes them. An
+              installed copy of Army Builder keeps its own armies, separate from the browser&apos;s. To keep an army
+              safe, print it or download it as a PDF.
+            </Text>
+          </Note>
+        )}
 
         <UnlockedPreviews />
 
@@ -206,6 +230,7 @@ function Note({
   icon: Icon,
   kicker,
   tone,
+  onClose,
   className,
   children,
 }: {
@@ -213,6 +238,8 @@ function Note({
   kicker: string;
   /** Amber for a caution (armies kept in this browser only), green for previews; slate blue when left out */
   tone?: "amber" | "green";
+  /** Makes the note closable, with a cross at its top right */
+  onClose?: () => void;
   className?: string;
   children: React.ReactNode;
 }) {
@@ -226,6 +253,7 @@ function Note({
           </Text>
           {children}
         </Stack>
+        {onClose && <CloseButton size="sm" onClick={onClose} aria-label={`Close: ${kicker}`} className="note-close" />}
       </Group>
     </Paper>
   );

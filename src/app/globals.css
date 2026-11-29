@@ -2422,6 +2422,13 @@ a.app-list-row:active {
   --note-accent: var(--mantine-color-green-6);
 }
 
+/* A closable note's cross, at its top right, in its accent */
+.note-close {
+  flex-shrink: 0;
+  margin: -4px -6px 0 0;
+  color: var(--note-accent, #4b5b7c);
+}
+
 .force-origin-icon {
   flex-shrink: 0;
   margin-top: 2px;

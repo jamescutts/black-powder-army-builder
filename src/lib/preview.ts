@@ -22,6 +22,8 @@ const CHECKING = "\u0000checking";
 
 const listeners = new Set<() => void>();
 let checking: "no" | "running" | "done" = "no";
+// The previews a code in this page's address has just unlocked, for the modal that says so (this page load only)
+let justUnlocked: string[] = [];
 
 function stored(): string {
   try {
@@ -60,7 +62,10 @@ function checkAddress() {
     .then((hash) => {
       const id = Object.keys(PREVIEWS).find((p) => PREVIEWS[p] === hash);
       const ids = parse(stored());
-      if (id && !ids.includes(id)) localStorage.setItem(KEY, JSON.stringify([...ids, id]));
+      if (id && !ids.includes(id)) {
+        localStorage.setItem(KEY, JSON.stringify([...ids, id]));
+        justUnlocked = [...justUnlocked, id];
+      }
     })
     .catch(() => {})
     .finally(() => {
@@ -83,6 +88,18 @@ function subscribe(listener: () => void) {
 function snapshot(): string {
   checkAddress();
   return checking === "running" ? CHECKING : stored();
+}
+
+/** The previews the address's code has just unlocked, until they're acknowledged (see `acknowledgeUnlocked`) */
+export function useJustUnlocked(): string[] {
+  const raw = useSyncExternalStore(subscribe, () => justUnlocked.join("\n"), () => "");
+  return useMemo(() => (raw ? raw.split("\n") : []), [raw]);
+}
+
+/** Done with the news of a newly unlocked preview: its modal closes */
+export function acknowledgeUnlocked() {
+  justUnlocked = [];
+  notify();
 }
 
 /** Locks a preview again in this browser: it's no longer listed, and its pages aren't available */
