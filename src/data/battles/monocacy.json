@@ -1,0 +1,674 @@
+{
+  "id": "monocacy",
+  "name": "Monocacy",
+  "date": "9 July 1864",
+  "campaign": "american-civil-war",
+  "summary": "With Grant's armies locked round Petersburg, Lee sent Early down the Shenandoah Valley and across the Potomac to threaten Washington, whose forts had been stripped of their gunners. Lew Wallace gathered the few troops he had, joined by Ricketts's veteran division just landed from the James, and stood across the Monocacy River south of Frederick. Ramseur's division was held at the bridges; McCausland's dismounted troopers forded the river and were twice thrown back by Ricketts's men, until Gordon's division crossed and broke the Federal line in a hard afternoon's fight. Wallace was beaten, but he had cost Early a day: when the Confederates reached the edge of Washington on the 11th, veterans of the VI Corps were filing into its forts.",
+  "sources": [
+    {
+      "label": "Battle of Monocacy order of battle: Union (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Monocacy_order_of_battle:_Union"
+    },
+    {
+      "label": "Battle of Monocacy order of battle: Confederate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Monocacy_order_of_battle:_Confederate"
+    },
+    {
+      "label": "Battle of Monocacy (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Monocacy"
+    }
+  ],
+  "forces": [
+    {
+      "id": "monocacy-ricketts",
+      "nationId": "union-east",
+      "name": "Ricketts's Division",
+      "formation": "3rd Division, Wright's VI Corps, detached to Wallace's VIII Corps",
+      "side": "Union",
+      "summary": "Its two brigades held the Federal left on the Thomas and Worthington farms, lying behind the fences and the rising ground, and threw back McCausland's two dismounted attacks. Gordon's division broke them in the afternoon, and they fell back towards Baltimore.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms; by 1864 they're Rifled Musket Infantry, at Stamina 2 unless noted as the larger regiments at Stamina 3.",
+        "The 9th New York Heavy Artillery, fighting as infantry, is at Stamina 3.",
+        "Truex was wounded. The division's batteries had been left behind at Baltimore.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "ue-commanding-general",
+          "name": "Brig-Gen James B. Ricketts",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Truex's 1st Brigade",
+          "commander": {
+            "name": "Col William S. Truex",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "14th New Jersey"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "106th New York"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "151st New York"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "87th Pennsylvania"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "10th Vermont"
+            }
+          ]
+        },
+        {
+          "type": "ue-infantry-brigade",
+          "name": "McClennan's 2nd Brigade",
+          "commander": {
+            "name": "Col Matthew R. McClennan",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-rm-s3",
+              "name": "9th New York Heavy Artillery"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "110th Ohio"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "122nd Ohio"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "126th Ohio"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "138th Pennsylvania"
+            }
+          ]
+        }
+      ],
+      "period": "1864",
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/James_B._Ricketts_-_Brady-Handy.jpg/250px-James_B._Ricketts_-_Brady-Handy.jpg",
+        "title": "James B. Ricketts",
+        "artist": "Mathew Brady",
+        "page": "https://commons.wikimedia.org/wiki/File:James_B._Ricketts_-_Brady-Handy.jpg",
+        "focus": "50% 25%",
+        "date": "1855–1865"
+      }
+    },
+    {
+      "id": "monocacy-wallace",
+      "nationId": "union-east",
+      "name": "Tyler's Brigade and Clendenin's Cavalry",
+      "formation": "Wallace's VIII Corps",
+      "side": "Union",
+      "summary": "Tyler's raw regiments held the stone bridge on the Baltimore pike and the fords upstream against Rodes's skirmishers, and covered the retreat at the end of the day. Clendenin's troopers watched the lower fords and were the first to meet McCausland.",
+      "notes": [
+        "No order of battle gives each regiment's arms; by 1864 they're Rifled Musket Infantry, at Stamina 2 unless noted as the larger regiments at Stamina 3.",
+        "The 11th Maryland and the 144th and 149th Ohio were hundred-days' men, raised that spring, and are Smoothbore Musket Infantry at Stamina 2.",
+        "The cavalry are Breech-loading Carbine Cavalry at Stamina 2; the 159th Ohio's mounted men are with the mixed detachment.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "ue-commanding-general",
+          "name": "Maj-Gen Lew Wallace",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Tyler's 1st Brigade",
+          "commander": {
+            "name": "Brig-Gen Erastus B. Tyler",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "1st Maryland, Potomac Home Brigade"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "3rd Maryland, Potomac Home Brigade"
+            },
+            {
+              "unit": "ue-inf-sb-s2",
+              "name": "11th Maryland"
+            },
+            {
+              "unit": "ue-inf-sb-s2",
+              "name": "144th Ohio"
+            },
+            {
+              "unit": "ue-inf-sb-s2",
+              "name": "149th Ohio"
+            },
+            {
+              "unit": "ue-art-3in6",
+              "name": "Baltimore Battery (Alexander)"
+            }
+          ]
+        },
+        {
+          "type": "ue-cavalry-brigade",
+          "name": "Clendenin's Cavalry",
+          "commander": {
+            "name": "Lt-Col David R. Clendenin",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "8th Illinois Cavalry"
+            },
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "Mixed cavalry detachment (Wells)"
+            }
+          ]
+        }
+      ],
+      "period": "1864",
+      "missing": [
+        {
+          "name": "Loudoun Rangers",
+          "reason": "Too few for a regiment"
+        },
+        {
+          "name": "The blockhouse howitzer",
+          "reason": "A single gun"
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Lewis_Wallace.jpg/250px-Lewis_Wallace.jpg",
+        "title": "Lew Wallace",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:Lewis_Wallace.jpg",
+        "focus": "50% 25%",
+        "date": "c. 1865"
+      }
+    },
+    {
+      "id": "monocacy-gordon",
+      "nationId": "confederate-east",
+      "name": "Gordon's Division",
+      "formation": "Breckinridge's command, Early's Army of the Valley",
+      "side": "Confederate",
+      "summary": "Crossed the Monocacy below McCausland's ford in the afternoon and attacked Ricketts's line across the Thomas farm, brigade after brigade, in some of the hardest fighting of Gordon's career; Evans was wounded. The third attack broke the Federal left.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms; by 1864 Lee's regiments were small and carried rifled muskets, so they're Rifled Musket Infantry at Stamina 2 unless noted as one of the larger ones.",
+        "By 1864 Gordon's brigades were the remnants of many, consolidated under one commander; each old brigade is a brigade here, as a brigade takes at most six regiments.",
+        "York led the two Louisiana brigades and Terry the three Virginian ones. Nelson's battalion, of the army's reserve artillery, supported the attack and goes with the division.",
+        "The orders of battle don't give the batteries' guns; they're built as a mix of Napoleons and 3\" Rifles within the 1864 list's limits.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "ce-commanding-general",
+          "name": "Maj-Gen John B. Gordon",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Evans's Brigade",
+          "commander": {
+            "name": "Brig-Gen Clement A. Evans",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "13th Georgia"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "26th Georgia"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "31st Georgia"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "38th Georgia"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "60th Georgia"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "61st Georgia"
+            }
+          ]
+        },
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Hays's Louisiana Brigade",
+          "commander": {
+            "name": "Col William R. Peck",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "5th Louisiana"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "6th Louisiana"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "7th Louisiana"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "8th Louisiana"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "9th Louisiana"
+            }
+          ]
+        },
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Stafford's Louisiana Brigade",
+          "commander": {
+            "name": "Col Eugene Waggaman",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "1st Louisiana"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "2nd Louisiana"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "10th Louisiana"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "14th Louisiana"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "15th Louisiana"
+            }
+          ]
+        },
+        {
+          "type": "ce-infantry-brigade",
+          "name": "The Stonewall Brigade",
+          "commander": {
+            "name": "Col John H. S. Funk",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "2nd Virginia"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "4th Virginia"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "5th Virginia"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "27th Virginia"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "33rd Virginia"
+            }
+          ]
+        },
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Jones's Old Brigade",
+          "commander": {
+            "name": "Col Robert H. Dungan",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "21st Virginia"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "25th Virginia"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "42nd Virginia"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "44th Virginia"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "48th Virginia"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "50th Virginia"
+            }
+          ]
+        },
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Taliaferro's Old Brigade",
+          "commander": {
+            "name": "Capt William B. Yancey",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "10th Virginia"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "23rd Virginia"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "37th Virginia"
+            }
+          ]
+        },
+        {
+          "type": "ce-artillery-brigade",
+          "name": "Nelson's Battalion",
+          "commander": {
+            "name": "Lt-Col William Nelson",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-art-12pdr",
+              "name": "Milledge's Georgia Battery"
+            },
+            {
+              "unit": "ce-art-3in-31",
+              "name": "Amherst Artillery"
+            },
+            {
+              "unit": "ce-art-12pdr",
+              "name": "Fluvanna Artillery"
+            }
+          ]
+        }
+      ],
+      "period": "1864",
+      "missing": [
+        {
+          "name": "12th Georgia Battalion",
+          "reason": "A brigade takes at most six regiments"
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Jbgordon.jpg/250px-Jbgordon.jpg",
+        "title": "John B. Gordon",
+        "artist": "Mathew Brady",
+        "page": "https://commons.wikimedia.org/wiki/File:Jbgordon.jpg",
+        "focus": "50% 25%",
+        "date": "1860–1865"
+      }
+    },
+    {
+      "id": "monocacy-ramseur",
+      "nationId": "confederate-east",
+      "name": "Ramseur's Division",
+      "formation": "Early's Army of the Valley",
+      "side": "Confederate",
+      "summary": "Came up the Georgetown pike to the river and was held at the railroad and road bridges through the morning by a few Federal companies and a blockhouse, its guns duelling with Ricketts's line across the river.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms; by 1864 Lee's regiments were small and carried rifled muskets, so they're Rifled Musket Infantry at Stamina 2 unless noted as one of the larger ones.",
+        "Braxton's battalion, of the army's reserve artillery, goes with the division.",
+        "The orders of battle don't give the batteries' guns; they're built as a mix of Napoleons and 3\" Rifles within the 1864 list's limits.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "ce-commanding-general",
+          "name": "Maj-Gen Stephen D. Ramseur",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Lilley's Brigade",
+          "commander": {
+            "name": "Brig-Gen Robert D. Lilley",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "13th Virginia"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "31st Virginia"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "49th Virginia"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "52nd Virginia"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "58th Virginia"
+            }
+          ]
+        },
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Johnston's Brigade",
+          "commander": {
+            "name": "Brig-Gen Robert D. Johnston",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "5th North Carolina"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "12th North Carolina"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "20th North Carolina"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "23rd North Carolina"
+            }
+          ]
+        },
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Lewis's Brigade",
+          "commander": {
+            "name": "Brig-Gen William G. Lewis",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "6th North Carolina"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "21st North Carolina"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "54th North Carolina"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "57th North Carolina"
+            }
+          ]
+        },
+        {
+          "type": "ce-artillery-brigade",
+          "name": "Braxton's Battalion",
+          "commander": {
+            "name": "Lt-Col Carter M. Braxton",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-art-12pdr",
+              "name": "Alleghany Artillery"
+            },
+            {
+              "unit": "ce-art-3in-31",
+              "name": "Stafford Artillery"
+            },
+            {
+              "unit": "ce-art-12pdr",
+              "name": "Lee Artillery"
+            }
+          ]
+        }
+      ],
+      "period": "1864",
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Dodson_Ramseur.jpg/250px-Dodson_Ramseur.jpg",
+        "title": "Stephen D. Ramseur",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:Dodson_Ramseur.jpg",
+        "focus": "50% 25%",
+        "date": "1861–1865"
+      }
+    },
+    {
+      "id": "monocacy-mccausland",
+      "nationId": "confederate-east",
+      "name": "McCausland's Cavalry Brigade",
+      "formation": "Ransom's Cavalry, Early's Army of the Valley",
+      "side": "Confederate",
+      "summary": "Found a ford below the Federal left and, dismounting, charged across the Worthington farm towards the Thomas house, expecting militia; Ricketts's veterans rose from behind a fence and cut the first line down. A second attack got further before it too was thrown back.",
+      "notes": [
+        "McCausland led his own brigade; the force's Commanding General is left unnamed. Its regiments are Rifled Musket Cavalry, the 1864 list's mounted infantry; one is at Stamina 2, the most the list allows.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "ce-commanding-general",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ce-cavalry-brigade",
+          "name": "McCausland's Brigade",
+          "commander": {
+            "name": "Brig-Gen John McCausland",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-cav-rm-s3",
+              "name": "14th Virginia Cavalry"
+            },
+            {
+              "unit": "ce-cav-rm-s2",
+              "name": "16th Virginia Cavalry"
+            },
+            {
+              "unit": "ce-cav-rm-s3",
+              "name": "17th Virginia Cavalry"
+            },
+            {
+              "unit": "ce-cav-rm-s3",
+              "name": "22nd Virginia Cavalry"
+            }
+          ]
+        }
+      ],
+      "period": "1864",
+      "missing": [
+        {
+          "name": "Johnson's and Imboden's brigades",
+          "reason": "Raiding towards Baltimore and guarding the army's flank"
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/JMcCausland.jpg/250px-JMcCausland.jpg",
+        "title": "John McCausland",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:JMcCausland.jpg",
+        "focus": "50% 25%",
+        "date": "1861–1865"
+      }
+    }
+  ],
+  "sides": {
+    "Union": {
+      "commander": "Maj-Gen Lew Wallace",
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Lewis_Wallace.jpg/250px-Lewis_Wallace.jpg",
+        "title": "Lew Wallace",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:Lewis_Wallace.jpg",
+        "focus": "50% 25%",
+        "date": "c. 1865"
+      }
+    },
+    "Confederate": {
+      "commander": "Lt-Gen Jubal A. Early",
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Jubal_Early.jpg/250px-Jubal_Early.jpg",
+        "title": "Jubal A. Early",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:Jubal_Early.jpg",
+        "focus": "50% 25%",
+        "date": "1861–1865"
+      }
+    }
+  }
+}

@@ -7,6 +7,8 @@ import berezina from "./berezina.json";
 import borodino from "./borodino.json";
 import bussaco from "./bussaco.json";
 import corunna from "./corunna.json";
+import monocacy from "./monocacy.json";
+import newMarket from "./new-market.json";
 import fortWagner from "./fort-wagner.json";
 import brandyStation from "./brandy-station.json";
 import vicksburg from "./vicksburg.json";
@@ -167,10 +169,8 @@ import {
   wilderness,
   spotsylvania,
   resaca,
-  newMarket,
   coldHarbor,
   kennesawMountain,
-  monocacy,
   peachtreeCreek,
   atlanta,
   crater,
@@ -892,10 +892,10 @@ const allBattles: HistoricalBattle[] = [
   wilderness,
   spotsylvania,
   resaca,
-  newMarket,
+  newMarket as HistoricalBattle,
   coldHarbor,
   kennesawMountain,
-  monocacy,
+  monocacy as HistoricalBattle,
   peachtreeCreek,
   atlanta,
   crater,

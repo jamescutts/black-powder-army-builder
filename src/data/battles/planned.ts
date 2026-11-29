@@ -330,16 +330,12 @@ export const wilderness = planned("wilderness", "The Wilderness", "5–7 May 186
   "Grant's spring campaign opened in the thickets west of Chancellorsville, where the armies fought blind among burning undergrowth; Longstreet's flank attack nearly broke Hancock, but Grant marched on south instead of retreating.");
 export const spotsylvania = planned("spotsylvania", "Spotsylvania Court House", "8–21 May 1864", ACW,
   "Two weeks of assaults on Lee's entrenchments, worst at the Mule Shoe salient, where the two sides fought hand to hand over the Bloody Angle for nearly a day.");
-export const newMarket = planned("new-market", "New Market", "15 May 1864", ACW,
-  "Breckinridge beat Sigel's advance up the Shenandoah, with the cadets of the Virginia Military Institute put into his line.");
 export const resaca = planned("resaca", "Resaca", "13–15 May 1864", ACW,
   "The first big battle of Sherman's drive on Atlanta: Johnston held his lines at Resaca until Federal troops crossed the Oostanaula behind him, and he fell back.");
 export const coldHarbor = planned("cold-harbor", "Cold Harbor", "31 May – 12 June 1864", ACW,
   "Grant's massed dawn assault of 3 June on Lee's entrenchments failed within the hour at terrible cost; after ten days in the trenches he slipped away to cross the James for Petersburg.");
 export const kennesawMountain = planned("kennesaw-mountain", "Kennesaw Mountain", "27 June 1864", ACW,
   "Sherman broke off his flanking marches to attack Johnston head-on at Kennesaw Mountain and was thrown back, then went back to manoeuvring him out of his lines.");
-export const monocacy = planned("monocacy", "Monocacy", "9 July 1864", ACW,
-  "Lew Wallace's scratch force stood for a day on the Monocacy against Early's march on Washington; it was beaten, but the day it bought let veterans reach the capital's forts first.");
 export const peachtreeCreek = planned("peachtree-creek", "Peachtree Creek", "20 July 1864", ACW,
   "Hood, newly given Johnston's army, attacked Thomas as he crossed Peachtree Creek north of Atlanta, and was beaten off.");
 export const atlanta = planned("atlanta", "Atlanta", "22 July 1864", ACW,

@@ -1018,6 +1018,8 @@ COMMANDERS.update({
     "vicksburg": {U: ("Maj-Gen Ulysses S. Grant", "acw_grant"), C: ("Lt-Gen John C. Pemberton", "acw_pemberton")},
     "brandy-station": {U: ("Brig-Gen Alfred Pleasonton", "acw_pleasonton"), C: ("Maj-Gen J. E. B. Stuart", "acw_stuart")},
     "fort-wagner": {U: ("Brig-Gen Quincy A. Gillmore, with Brig-Gen Seymour", "acw_gillmore"), C: ("Brig-Gen William B. Taliaferro", "acw_taliaferro")},
+    "new-market": {U: ("Maj-Gen Franz Sigel", "acw_sigel"), C: ("Maj-Gen John C. Breckinridge", "acw_breckinridge")},
+    "monocacy": {U: ("Maj-Gen Lew Wallace", "acw_lew_wallace"), C: ("Lt-Gen Jubal A. Early", "acw_early")},
 })
 
 # Each force's commander, by the portrait's key without its "acw_"
@@ -1080,6 +1082,8 @@ for _battle, _forces in {
                   "stevenson": "cl_stevenson", "forney": "forney", "bowen": "bowen", "ml-smith": "ml_smith"},
     "brandy-station": {"buford": "buford", "gregg": "dm_gregg", "duffie": "duffie", "stuart": "stuart", "lee": "whf_lee"},
     "fort-wagner": {"seymour": "seymour", "taliaferro": "taliaferro"},
+    "new-market": {"sigel": "sigel", "breckinridge": "breckinridge"},
+    "monocacy": {"ricketts": "ricketts", "wallace": "lew_wallace", "gordon": "jb_gordon", "ramseur": "ramseur", "mccausland": "mccausland"},
 }.items():
     for _force, _key in _forces.items():
         FORCE_PORTRAITS[f"{_battle}-{_force}"] = f"acw_{_key}"

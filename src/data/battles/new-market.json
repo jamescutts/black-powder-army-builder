@@ -1,0 +1,365 @@
+{
+  "id": "new-market",
+  "name": "New Market",
+  "date": "15 May 1864",
+  "campaign": "american-civil-war",
+  "summary": "While Grant fought Lee in the Wilderness, Sigel marched up the Shenandoah Valley to cut the railroad that fed Lee's army. Breckinridge gathered every man he could find, among them the cadets of the Virginia Military Institute, and met him at New Market. In a pouring rain the Confederates drove Sigel's forward line back to Bushong's Hill, where the Federal guns tore a gap in Breckinridge's line; he put the cadets into it, saying he would not have them hurt if it could be helped. Sigel's counter-attack failed, and the Confederate line, the cadets with it, charged across the muddy wheat field and took the guns. Sigel retreated down the Valley and was soon relieved of his command; ten cadets were killed or died of their wounds.",
+  "sources": [
+    {
+      "label": "Battle of New Market order of battle: Union (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_New_Market_order_of_battle:_Union"
+    },
+    {
+      "label": "Battle of New Market order of battle: Confederate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_New_Market_order_of_battle:_Confederate"
+    },
+    {
+      "label": "Battle of New Market (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_New_Market"
+    }
+  ],
+  "forces": [
+    {
+      "id": "new-market-sigel",
+      "nationId": "union-east",
+      "name": "Sigel's Army",
+      "formation": "Sigel's Department of West Virginia",
+      "side": "Union",
+      "summary": "Moor's brigade, pushed forward through New Market, was driven back to Bushong's Hill, where Sigel's guns and Thoburn's brigade made their stand. Thoburn's counter-attack was shot to pieces, Stahel's cavalry charge along the pike was broken by the Confederate guns, and the line gave way to Breckinridge's final charge; du Pont's battery covered the retreat.",
+      "notes": [
+        "Sigel's infantry division, under Sullivan, and his cavalry division, under Stahel, are one force here under Sigel.",
+        "No order of battle gives each regiment's arms; by 1864 they're Rifled Musket Infantry, at Stamina 2 unless noted as the larger regiments at Stamina 3.",
+        "The regiments over 550 strong are at Stamina 3.",
+        "The cavalry are Breech-loading Carbine Cavalry at Stamina 2.",
+        "The orders of battle don't give the batteries' guns; they're built as a mix of Napoleons and 3\" Rifles within the 1864 list's limits.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "ue-commanding-general",
+          "name": "Maj-Gen Franz Sigel",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Moor's 1st Brigade",
+          "commander": {
+            "name": "Col Augustus Moor",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-rm-s3",
+              "name": "18th Connecticut"
+            },
+            {
+              "unit": "ue-inf-rm-s3",
+              "name": "28th Ohio"
+            },
+            {
+              "unit": "ue-inf-rm-s3",
+              "name": "116th Ohio"
+            },
+            {
+              "unit": "ue-inf-rm-s3",
+              "name": "123rd Ohio"
+            },
+            {
+              "unit": "ue-art-3in",
+              "name": "Battery B, Maryland Light Artillery (Snow)"
+            }
+          ]
+        },
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Thoburn's 2nd Brigade",
+          "commander": {
+            "name": "Col Joseph Thoburn",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "34th Massachusetts"
+            },
+            {
+              "unit": "ue-inf-rm-s3",
+              "name": "54th Pennsylvania"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "1st West Virginia"
+            },
+            {
+              "unit": "ue-inf-rm-s3",
+              "name": "12th West Virginia"
+            },
+            {
+              "unit": "ue-art-3in",
+              "name": "Battery G, 1st West Virginia Light Artillery (Ewing)"
+            }
+          ]
+        },
+        {
+          "type": "ue-cavalry-brigade",
+          "name": "Tibbits's 1st Cavalry Brigade",
+          "commander": {
+            "name": "Col William B. Tibbits",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "1st New York (Veteran) Cavalry"
+            },
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "1st New York (Lincoln) Cavalry"
+            },
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "21st New York Cavalry"
+            },
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "1st Maryland Cavalry, Potomac Home Brigade"
+            },
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "14th Pennsylvania Cavalry"
+            }
+          ]
+        },
+        {
+          "type": "ue-cavalry-brigade",
+          "name": "Wynkoop's 2nd Cavalry Brigade",
+          "commander": {
+            "name": "Col John E. Wynkoop",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "15th New York Cavalry"
+            },
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "20th Pennsylvania Cavalry"
+            },
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "22nd Pennsylvania Cavalry"
+            }
+          ]
+        },
+        {
+          "type": "ue-artillery-brigade",
+          "name": "The Artillery",
+          "commander": {
+            "name": "Capt Henry A. du Pont",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-art-3in6",
+              "name": "Battery B, 5th US Artillery (du Pont)"
+            },
+            {
+              "unit": "ue-art-12pdr6-37",
+              "name": "30th New York Battery"
+            },
+            {
+              "unit": "ue-art-3in",
+              "name": "Battery D, 1st West Virginia Light Artillery (Carlin)"
+            }
+          ]
+        }
+      ],
+      "period": "1864",
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Franz_Sigel.jpg/250px-Franz_Sigel.jpg",
+        "title": "Franz Sigel",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:Franz_Sigel.jpg",
+        "focus": "50% 25%",
+        "date": "c. 1861"
+      }
+    },
+    {
+      "id": "new-market-breckinridge",
+      "nationId": "confederate-east",
+      "name": "Breckinridge's Army",
+      "formation": "Breckinridge's Department of Western Virginia",
+      "side": "Confederate",
+      "summary": "Drove Sigel's forward line out of New Market in the rain, then charged Bushong's Hill. When the Federal guns broke a gap in the line, the VMI cadets were sent into it; they held, and in the final charge across the Bushong wheat field, the Field of Lost Shoes, they took a Federal gun.",
+      "notes": [
+        "Breckinridge's two infantry brigades and the troops he gathered are one force here.",
+        "No order of battle gives each regiment's arms; by 1864 Lee's regiments were small and carried rifled muskets, so they're Rifled Musket Infantry at Stamina 2 unless noted as one of the larger ones.",
+        "The 22nd and 51st Virginia, each over 500 strong, are at Stamina 3. Echols was ill, and Patton of the 22nd led his brigade.",
+        "The VMI cadets and the Augusta and Rockingham reserves are a brigade here under Shipp, the cadets' commandant, who was wounded in the charge.",
+        "The orders of battle don't give the batteries' guns; they're built as a mix of Napoleons and 3\" Rifles within the 1864 list's limits.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "ce-commanding-general",
+          "name": "Maj-Gen John C. Breckinridge",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Echols's Brigade",
+          "commander": {
+            "name": "Col George S. Patton",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-rm-s3-36",
+              "name": "22nd Virginia"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "23rd Virginia Battalion"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "26th Virginia Battalion"
+            }
+          ]
+        },
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Wharton's Brigade",
+          "commander": {
+            "name": "Brig-Gen Gabriel C. Wharton",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-rm-s3-36",
+              "name": "51st Virginia"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "62nd Virginia Mounted Infantry (dismounted)"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "30th Virginia Sharpshooter Battalion"
+            }
+          ]
+        },
+        {
+          "type": "ce-infantry-brigade",
+          "name": "The Reserves",
+          "commander": {
+            "name": "Lt-Col Scott Shipp",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "Corps of Cadets, Virginia Military Institute"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "Augusta and Rockingham Reserves"
+            }
+          ]
+        },
+        {
+          "type": "ce-cavalry-brigade",
+          "name": "Imboden's Cavalry",
+          "commander": {
+            "name": "Brig-Gen John D. Imboden",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-cav-rm-s3",
+              "name": "18th Virginia Cavalry"
+            },
+            {
+              "unit": "ce-cav-rm-s2",
+              "name": "23rd Virginia Cavalry"
+            }
+          ]
+        },
+        {
+          "type": "ce-artillery-brigade",
+          "name": "McLaughlin's Artillery",
+          "commander": {
+            "name": "Maj William McLaughlin",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-art-12pdr6",
+              "name": "Chapman's Virginia Battery"
+            },
+            {
+              "unit": "ce-art-3in6",
+              "name": "McClanahan's Virginia Battery"
+            },
+            {
+              "unit": "ce-art-12pdr",
+              "name": "Jackson's Virginia Battery"
+            }
+          ]
+        }
+      ],
+      "period": "1864",
+      "missing": [
+        {
+          "name": "The VMI artillery section",
+          "reason": "Two guns, too few for a battery"
+        },
+        {
+          "name": "Hart's engineer company and Davis's Maryland cavalry company",
+          "reason": "Single companies, fighting as infantry"
+        },
+        {
+          "name": "Imboden's smaller battalions and partisan companies",
+          "reason": "Too few for regiments"
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/John_C._Breckinridge_1860_portrait_%283x4_cropped%29.jpg/250px-John_C._Breckinridge_1860_portrait_%283x4_cropped%29.jpg",
+        "title": "John C. Breckinridge",
+        "artist": "Mathew Brady",
+        "page": "https://commons.wikimedia.org/wiki/File:John_C._Breckinridge_1860_portrait_%283x4_cropped%29.jpg",
+        "focus": "50% 25%",
+        "date": "1865–1880"
+      }
+    }
+  ],
+  "sides": {
+    "Union": {
+      "commander": "Maj-Gen Franz Sigel",
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Franz_Sigel.jpg/250px-Franz_Sigel.jpg",
+        "title": "Franz Sigel",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:Franz_Sigel.jpg",
+        "focus": "50% 25%",
+        "date": "c. 1861"
+      }
+    },
+    "Confederate": {
+      "commander": "Maj-Gen John C. Breckinridge",
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/John_C._Breckinridge_1860_portrait_%283x4_cropped%29.jpg/250px-John_C._Breckinridge_1860_portrait_%283x4_cropped%29.jpg",
+        "title": "John C. Breckinridge",
+        "artist": "Mathew Brady",
+        "page": "https://commons.wikimedia.org/wiki/File:John_C._Breckinridge_1860_portrait_%283x4_cropped%29.jpg",
+        "focus": "50% 25%",
+        "date": "1865–1880"
+      }
+    }
+  }
+}
