@@ -739,7 +739,9 @@ bunkerHill.art = {
   "title": "The Death of General Warren at the Battle of Bunker's Hill",
   "artist": "John Trumbull",
   "date": "1786",
-  "page": "https://commons.wikimedia.org/wiki/File:The_Death_of_General_Warren_at_the_Battle_of_Bunker%27s_Hill.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:The_Death_of_General_Warren_at_the_Battle_of_Bunker%27s_Hill.jpg",
+  // Trim the gilt frame's edge
+  "crop": [1.5, 1.5, 1.5, 1.5]
 };
 princeton.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/The_Death_of_General_Mercer_at_the_Battle_of_Princeton_January_3_1777.jpeg/960px-The_Death_of_General_Mercer_at_the_Battle_of_Princeton_January_3_1777.jpeg",
@@ -818,4 +820,57 @@ eutawSprings.art = {
   "title": "The Battle of Eutaw Springs",
   "artist": "after Alonzo Chappel",
   "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Eutaw_Springs_(NYPL_Hades-254180-478749).jpg"
+};
+
+// The Crimean War: still to come, from Black Powder's Into the Valley of Death
+const CR = "crimean-war";
+
+export const alma = planned("alma", "The Alma", "20 September 1854", CR,
+  "Marching on Sevastopol from their landing at Kalamita Bay, the British and French stormed Menshikov's army on the heights above the Alma; the Guards and Highlanders went up through the Great Redoubt.");
+export const balaclava = planned("balaclava", "Balaclava", "25 October 1854", CR,
+  "Liprandi's Russians took the Turkish redoubts above Balaclava; the 93rd Highlanders' thin red line and the Heavy Brigade's charge saved the harbour, and the Light Brigade charged down the wrong valley into the Russian guns.");
+export const inkerman = planned("inkerman", "Inkerman", "5 November 1854", CR,
+  "Russian columns came up out of the fog onto the Inkerman ridge and fell on the British Second Division; a soldiers' battle of small parties round the Sandbag Battery, until Bosquet's French came up.");
+export const eupatoria = planned("eupatoria", "Eupatoria", "17 February 1855", CR,
+  "Khrulev's Russians attacked Omar Pasha's Ottoman army in its entrenchments at Eupatoria, and were driven off by its guns and the warships in the bay.");
+export const chernaya = planned("chernaya", "The Chernaya", "16 August 1855", CR,
+  "Gorchakov's last attempt to break the siege crossed the Chernaya at the Traktir bridge against the French and Sardinians on the Fedyukhin heights, and was thrown back across the river.");
+export const malakoff = planned("malakoff", "The Malakoff and the Redan", "8 September 1855", CR,
+  "After a year's siege the allies stormed Sevastopol's defences; MacMahon's French took and held the Malakoff while the British were driven out of the Redan, and that night the Russians abandoned the city.");
+
+// Paintings for the Crimean War's battles still to come
+alma.art = {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/The_battle_of_the_Alma_in_1854_%281856%29%2C_by_Horace_Vernet.png/960px-The_battle_of_the_Alma_in_1854_%281856%29%2C_by_Horace_Vernet.png",
+  "title": "The Battle of the Alma",
+  "artist": "Horace Vernet",
+  "date": "1856",
+  "page": "https://commons.wikimedia.org/wiki/File:The_battle_of_the_Alma_in_1854_(1856),_by_Horace_Vernet.png"
+};
+balaclava.art = {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/1/18/Charge_of_the_Light_Brigade.jpg",
+  "title": "The Charge of the Light Brigade",
+  "artist": "Richard Caton Woodville",
+  "page": "https://commons.wikimedia.org/wiki/File:Charge_of_the_Light_Brigade.jpg"
+};
+inkerman.art = {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Thomas_Rose_Miles_%281844-1916%29_-_Portrait_of_the_Battle_of_Inkerman%2C_Ukraine%2C_5_November_1854_-_PCF18_-_Defence_Academy_of_the_United_Kingdom.jpg",
+  "title": "The Battle of Inkerman",
+  "artist": "Thomas Rose Miles",
+  "page": "https://commons.wikimedia.org/wiki/File:Thomas_Rose_Miles_(1844-1916)_-_Portrait_of_the_Battle_of_Inkerman,_Ukraine,_5_November_1854_-_PCF18_-_Defence_Academy_of_the_United_Kingdom.jpg"
+};
+chernaya.art = {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/0/04/Battle_of_the_Tchernaya%2C_August_16th_1855.PNG",
+  "title": "The Battle of the Tchernaya",
+  "artist": "William Simpson",
+  "date": "1856",
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_the_Tchernaya,_August_16th_1855.PNG"
+};
+malakoff.art = {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/a/ac/AttackOnRedanByRobertHillingford1899.jpg",
+  "title": "The Attack on the Redan",
+  "artist": "Robert Alexander Hillingford",
+  "date": "c. 1899",
+  "page": "https://commons.wikimedia.org/wiki/File:AttackOnRedanByRobertHillingford1899.jpg",
+  // A tall painting: keep the stormers on the parapet in view
+  "focus": "50% 35%"
 };

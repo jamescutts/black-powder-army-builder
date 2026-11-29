@@ -197,6 +197,12 @@ import {
   abuKlea,
   khartoum,
   omdurman,
+  alma,
+  balaclava,
+  inkerman,
+  eupatoria,
+  chernaya,
+  malakoff,
   bunkerHill,
   chattertonsHill,
   princeton,
@@ -227,8 +233,8 @@ const FRANCE = { name: "France", src: "/flags/france.svg" };
  * it breaks of its list's rules.
  */
 const allCampaigns: HistoricalCampaign[] = [
-  // Still to come, from Black Powder's The Last Argument of Kings: army lists without points, so placeholders until
-  // the campaigns' battles are written
+  // Still to come, from Black Powder's The Last Argument of Kings (and, for the French and Indian War, A Dark and
+  // Bloody Ground): army lists without points, so placeholders until the campaigns' battles are written
   {
     id: "spanish-succession",
     name: "The War of the Spanish Succession",
@@ -524,6 +530,34 @@ const allCampaigns: HistoricalCampaign[] = [
     summary:
       "Napoleon's return from Elba ended in four days in Belgium. He struck between Wellington's Anglo-allied army and Blücher's Prussians, beating the Prussians at Ligny while Ney held Wellington at Quatre Bras; two days later the allies joined to defeat him at Waterloo, while Grouchy fought the Prussian rearguard at Wavre.",
   },
+  // Still to come, from Black Powder's Into the Valley of Death
+  {
+    id: "crimean-war",
+    name: "The Crimean War",
+    dates: "1854–1856",
+    art: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Robert_Gibb_-_The_Thin_Red_Line.jpg/960px-Robert_Gibb_-_The_Thin_Red_Line.jpg",
+      title: "The Thin Red Line",
+      artist: "Robert Gibb",
+      date: "1881",
+      page: "https://commons.wikimedia.org/wiki/File:Robert_Gibb_-_The_Thin_Red_Line.jpg",
+    },
+    sides: [
+      {
+        name: "Britain, France, the Ottoman Empire and Sardinia",
+        flags: [
+          { name: "Britain", src: "/flags/britain.svg" },
+          { name: "France", src: "/flags/france.svg" },
+          { name: "Ottoman Empire", src: "/flags/ottoman-empire.svg" },
+          // No Sardinian flag drawn yet, so its name stands in for one
+          { name: "Sardinia" },
+        ],
+      },
+      { name: "Russia", flags: [{ name: "Russia", src: "/flags/russia.svg" }] },
+    ],
+    summary:
+      "Britain and France went to war to stop Russia carving up the Ottoman Empire, and landed in the Crimea to take Sevastopol. They won at the Alma, held Balaclava, where the Light Brigade made its charge, and Inkerman, then sat down to a year's siege through a terrible winter, until the French stormed the Malakoff and the Russians gave up the city.",
+  },
   // Still to come, from Glory Hallelujah!: its points lists, for each side by theatre and year, aren't written yet
   {
     id: "american-civil-war",
@@ -535,6 +569,8 @@ const allCampaigns: HistoricalCampaign[] = [
       artist: "Thure de Thulstrup",
       date: "1887",
       page: "https://commons.wikimedia.org/wiki/File:Thure_de_Thulstrup_-_L._Prang_and_Co._-_Battle_of_Gettysburg_-_Restoration_by_Adam_Cuerden.jpg",
+      // Trim the print's margin and its caption
+      crop: [3.6, 5, 3.6, 10],
     },
     sides: [
       { name: "The Union", flags: [{ name: "United States", src: "/flags/usa-1861.svg" }] },
@@ -631,9 +667,9 @@ const allEras: HistoricalEra[] = [
   {
     id: "later-nineteenth-century",
     name: "The Later Nineteenth Century",
-    years: "1861–1898",
-    summary: "Rifled muskets, breech-loaders and the first machine guns: the Union and the Confederacy across America, and Britain's wars with the Zulu Kingdom, Egypt and the Mahdists.",
-    campaignIds: ["american-civil-war", "anglo-zulu-war", "egypt-sudan"],
+    years: "1854–1898",
+    summary: "Rifled muskets, breech-loaders and the first machine guns: the siege of Sevastopol, the Union and the Confederacy across America, and Britain's wars with the Zulu Kingdom, Egypt and the Mahdists.",
+    campaignIds: ["crimean-war", "american-civil-war", "anglo-zulu-war", "egypt-sudan"],
   },
 ];
 
@@ -853,6 +889,13 @@ const allBattles: HistoricalBattle[] = [
   fiveForks,
   sailorsCreek,
   appomattox,
+  // The Crimean War
+  alma,
+  balaclava,
+  inkerman,
+  eupatoria,
+  chernaya,
+  malakoff,
   // The Anglo-Zulu War
   nyezane,
   isandlwana,

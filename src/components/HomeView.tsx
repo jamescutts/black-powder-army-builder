@@ -5,6 +5,7 @@ import { useState } from "react";
 import { Anchor, Badge, Box, Button, Card, Container, Grid, Group, SimpleGrid, Stack, Text, Title } from "@mantine/core";
 import { IconArrowRight, IconDownload } from "@tabler/icons-react";
 import { ARTWORK } from "@/data/artwork";
+import { artStyle } from "./artStyle";
 import { useInstallApp } from "@/components/InstallApp";
 import { AppCallout } from "@/components/AppCallout";
 import { CampaignCard } from "@/components/CampaignCard";
@@ -213,7 +214,7 @@ function CardPhoto({ id }: { id: string }) {
   const art = ARTWORK[id];
   return (
     <div className="home-card-photo" data-empty={!art || undefined}>
-      {art && <img src={art.src} alt={`${art.title}, ${art.artist}`} loading="lazy" />}
+      {art && <img src={art.src} alt={`${art.title}, ${art.artist}`} loading="lazy" style={artStyle(art)} />}
     </div>
   );
 }

@@ -137,9 +137,19 @@ export const upcomingSupplements: Supplement[] = [
     blurb: "Black Powder supplement covering the wars of the 18th century, 1700-1775: Marlborough and Charles XII, Frederick the Great, the Forty-Five, and the struggle for America and India.",
   },
   {
+    id: "dark-and-bloody-ground",
+    name: "A Dark and Bloody Ground",
+    blurb: "Black Powder supplement covering the French and Indian War, 1754-1763: British regulars, provincials and rangers against the French, the Canadian militia and their Indian allies.",
+  },
+  {
     id: "rebellion",
     name: "Rebellion!",
     blurb: "Black Powder supplement covering the American War of Independence, 1775-1783: the British, Loyalists and Hessians against the Continentals, militia and their French allies.",
+  },
+  {
+    id: "into-the-valley-of-death",
+    name: "Into the Valley of Death",
+    blurb: "Black Powder supplement covering the Crimean War, 1854-1856: the British, French, Ottoman and Sardinian armies against Russia, from the Alma to Sevastopol.",
   },
   {
     id: "zulu",

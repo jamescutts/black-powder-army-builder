@@ -6,6 +6,10 @@ export interface Artwork {
   title: string;
   artist: string;
   page: string;
+  /** Where to keep in view when it's cropped to the card's band (CSS object-position) */
+  focus?: string;
+  /** How much to trim off each edge, as percentages, [left, top, right, bottom] (see HistoricalArt) */
+  crop?: number[];
 }
 
 export const ARTWORK: Record<string, Artwork> = {
@@ -38,6 +42,8 @@ export const ARTWORK: Record<string, Artwork> = {
     title: "Battle of Gettysburg",
     artist: "Thure de Thulstrup",
     page: "https://commons.wikimedia.org/wiki/File:Thure_de_Thulstrup_-_L._Prang_and_Co._-_Battle_of_Gettysburg_-_Restoration_by_Adam_Cuerden.jpg",
+    // Trim the print's margin and its caption
+    crop: [3.6, 5, 3.6, 10],
   },
   // Official supplements still to come
   "last-argument-of-kings": {
@@ -46,17 +52,33 @@ export const ARTWORK: Record<string, Artwork> = {
     artist: "Horace Vernet",
     page: "https://commons.wikimedia.org/wiki/File:The_Battle_of_Fontenoy,_11th_May_1745.png",
   },
+  "dark-and-bloody-ground": {
+    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Braddock%27s_Field%2C_July_9%2C_1755%2C_by_Paul_Weber%2C_1854.jpg/960px-Braddock%27s_Field%2C_July_9%2C_1755%2C_by_Paul_Weber%2C_1854.jpg",
+    title: "Braddock's Field, July 9, 1755",
+    artist: "Paul Weber",
+    page: "https://commons.wikimedia.org/wiki/File:Braddock%27s_Field,_July_9,_1755,_by_Paul_Weber,_1854.jpg",
+    // Trim the gilt frame and its name plate
+    crop: [8.5, 11.5, 8.5, 11],
+  },
   rebellion: {
     src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/The_Death_of_General_Warren_at_the_Battle_of_Bunker%27s_Hill.jpg/960px-The_Death_of_General_Warren_at_the_Battle_of_Bunker%27s_Hill.jpg",
     title: "The Death of General Warren at the Battle of Bunker's Hill",
     artist: "John Trumbull",
     page: "https://commons.wikimedia.org/wiki/File:The_Death_of_General_Warren_at_the_Battle_of_Bunker%27s_Hill.jpg",
+    // Trim the gilt frame's edge
+    crop: [1.5, 1.5, 1.5, 1.5],
   },
   zulu: {
     src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Charles_Edwin_Fripp_%281854-1906%29_-_The_Battle_of_Isandlwana%2C_22_January_1879_-_NAM._1960-11-182_-_National_Army_Museum.jpg/960px-Charles_Edwin_Fripp_%281854-1906%29_-_The_Battle_of_Isandlwana%2C_22_January_1879_-_NAM._1960-11-182_-_National_Army_Museum.jpg",
     title: "The Battle of Isandlwana",
     artist: "Charles Edwin Fripp",
     page: "https://commons.wikimedia.org/wiki/File:Charles_Edwin_Fripp_(1854-1906)_-_The_Battle_of_Isandlwana,_22_January_1879_-_NAM._1960-11-182_-_National_Army_Museum.jpg",
+  },
+  "into-the-valley-of-death": {
+    src: "https://upload.wikimedia.org/wikipedia/commons/1/18/Charge_of_the_Light_Brigade.jpg",
+    title: "The Charge of the Light Brigade",
+    artist: "Richard Caton Woodville",
+    page: "https://commons.wikimedia.org/wiki/File:Charge_of_the_Light_Brigade.jpg",
   },
   "blood-on-the-nile": {
     src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Battle_of_Abu_Klea%2C_William_Barnes_Wollen.jpg/960px-Battle_of_Abu_Klea%2C_William_Barnes_Wollen.jpg",
