@@ -918,6 +918,17 @@ PORTRAITS.update({
     "acw_patton_anderson": portrait("James Patton Anderson.jpg", "J. Patton Anderson", "Mathew Brady", "1861–1865", focus="50% 25%"),
     "acw_wheeler": portrait("JWheelerCSAGenseated.jpg", "Joseph Wheeler", "unknown photographer", focus="50% 25%"),
     "acw_mcpherson": portrait("Brady-GeneralMcPherson.jpg", "James B. McPherson", "Mathew Brady", "1862–1864", focus="50% 25%"),
+    "acw_gibbon": portrait("John Gibbon.jpg", "John Gibbon", "unknown photographer", "1860–1865", focus="50% 25%"),
+    "acw_hancock": portrait("Gen. Winfield S. Hancock - NARA - 529369 (cropped, retouched).jpg", "Winfield S. Hancock", "unknown photographer", "1860–1865", focus="50% 25%"),
+    "acw_oo_howard": portrait("Oliver Otis Howard.jpg", "Oliver O. Howard", "Mathew Brady", "1855–1865", focus="50% 25%"),
+    "acw_birney": portrait("David B. Birney - Brady-Handy.jpg", "David B. Birney", "Mathew Brady", "1855–1865", focus="50% 25%"),
+    "acw_getty": portrait("Gettygw1m.jpg", "George W. Getty", "unknown photographer", focus="50% 25%"),
+    "acw_humphreys": portrait("Andrew A. Humphreys - Brady-Handy.jpg", "Andrew A. Humphreys", "Mathew Brady", "1860–1875", focus="50% 25%"),
+    "acw_griffin": portrait("CharlesGriffin.jpg", "Charles Griffin", "Mathew Brady", "1860–1870", focus="50% 25%"),
+    "acw_early": portrait("Jubal Early.jpg", "Jubal A. Early", "unknown photographer", "1861–1865", focus="50% 25%"),
+    "acw_taliaferro": portrait("William B. Taliaferro, circa 1865.jpg", "William B. Taliaferro", "unknown photographer", "c. 1865", focus="50% 25%"),
+    "acw_ransom": portrait("Bust portrait of Major General Robert Ransom, Jr. in uniform.png", "Robert Ransom Jr", "unknown photographer", "1861–1865", focus="50% 25%"),
+    "acw_ep_alexander": portrait("EdwardPAlexander.jpg", "E. Porter Alexander", "unknown photographer", focus="50% 25%"),
 })
 
 U, C = "Union", "Confederate"
@@ -939,6 +950,7 @@ COMMANDERS.update({
     "antietam": {U: ("Maj-Gen George B. McClellan", "acw_mcclellan"), C: ("Gen Robert E. Lee", "acw_lee")},
     "corinth": {U: ("Maj-Gen William S. Rosecrans", "acw_rosecrans"), C: ("Maj-Gen Earl Van Dorn, with Maj-Gen Price", "acw_van_dorn")},
     "perryville": {U: ("Maj-Gen Don Carlos Buell", "acw_buell"), C: ("Gen Braxton Bragg", "acw_bragg")},
+    "fredericksburg": {U: ("Maj-Gen Ambrose E. Burnside", "acw_burnside"), C: ("Gen Robert E. Lee", "acw_lee")},
 })
 
 # Each force's commander, by the portrait's key without its "acw_"
@@ -980,6 +992,11 @@ for _battle, _forces in {
     "perryville": {"rousseau": "rousseau", "jackson": "js_jackson", "sheridan": "sheridan", "mitchell": "rb_mitchell",
                    "schoepf": "schoepf", "cheatham": "cheatham", "anderson": "patton_anderson", "buckner": "buckner",
                    "wheeler": "wheeler"},
+    "fredericksburg": {"meade": "meade", "gibbon": "gibbon", "doubleday": "doubleday", "birney": "birney", "french": "french",
+                       "hancock": "hancock", "howard": "oo_howard", "sturgis": "sturgis", "getty": "getty", "griffin": "griffin",
+                       "humphreys": "humphreys", "sykes": "sykes", "ap-hill": "ap_hill", "early": "early", "taliaferro": "taliaferro",
+                       "dh-hill": "dh_hill", "mclaws": "mclaws", "ransom": "ransom", "rh-anderson": "rh_anderson", "hood": "hood",
+                       "artillery": "ep_alexander", "stuart": "stuart"},
 }.items():
     for _force, _key in _forces.items():
         FORCE_PORTRAITS[f"{_battle}-{_force}"] = f"acw_{_key}"

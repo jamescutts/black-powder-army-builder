@@ -320,8 +320,6 @@ lubeck.art = {
 // The American Civil War, in both theatres: still to come until the Glory Hallelujah! lists are written
 const ACW = "american-civil-war";
 
-export const fredericksburg = planned("fredericksburg", "Fredericksburg", "13 December 1862", ACW,
-  "Burnside crossed the Rappahannock on pontoon bridges and sent division after division against the stone wall below Marye's Heights, while Meade's break into Jackson's line to the south went unsupported.");
 export const stonesRiver = planned("stones-river", "Stones River (Murfreesboro)", "31 December 1862 – 2 January 1863", ACW,
   "Bragg's dawn attack folded Rosecrans's right back onto the Nashville Pike, but the Federal line held; Breckinridge's charge on 2 January was broken by massed guns and Bragg fell back.");
 export const chancellorsville = planned("chancellorsville", "Chancellorsville", "30 April – 6 May 1863", ACW,
@@ -376,14 +374,6 @@ export const appomattox = planned("appomattox", "Appomattox Court House", "9 Apr
   "Lee's last attempt to break out westward found the road blocked by Federal infantry, and that afternoon he surrendered the Army of Northern Virginia to Grant.");
 
 // Paintings for the American Civil War's battles still to come
-fredericksburg.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Battle_of_Fredericksburg-the_Army_o.t._Potomac_crossing_the_Rappahannock_in_the_morning_of_Dec._13%27_1862%2C_under_t._comd._of_Gen%27s_Burnside%2C_Sumner%2C_Hooker_%26_Franklin_LCCN91482051.jpg/960px-thumbnail.jpg",
-  "title": "The Battle of Fredericksburg",
-  "artist": "Kurz & Allison",
-  "date": "1888",
-  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Fredericksburg-the_Army_o.t._Potomac_crossing_the_Rappahannock_in_the_morning_of_Dec._13%27_1862,_under_t._comd._of_Gen%27s_Burnside,_Sumner,_Hooker_%26_Franklin_LCCN91482051.jpg",
-  "crop": [7.5, 3, 8, 12.5]
-};
 stonesRiver.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Rosecrans_at_Stones_River.jpg/960px-Rosecrans_at_Stones_River.jpg",
   "title": "Rosecrans at Stones River",

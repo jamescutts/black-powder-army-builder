@@ -2484,6 +2484,325 @@ PERRYVILLE_GREEN = {
     "perryville-buckner": "Brig-Gen St. John R. Liddell", "perryville-wheeler": None,
 }
 
+# ================================================================ Fredericksburg, 13 December 1862
+
+BURNSIDE = "Burnside's Army of the Potomac"
+FIRST_CORPS = f"Longstreet's First Corps, {LEE}"
+SECOND_CORPS = f"Jackson's Second Corps, {LEE}"
+ONE_BATTERY = "A brigade takes only one battery"
+
+FREDERICKSBURG = {
+    "id": "fredericksburg", "name": "Fredericksburg", "date": "13 December 1862", "campaign": ACW,
+    "summary": "Burnside, given the Army of the Potomac after McClellan, meant to cross the Rappahannock at Fredericksburg "
+               "and race Lee to Richmond, but his pontoon bridges came weeks late, and by the time they were laid, under "
+               "the fire of Barksdale's Mississippians in the town, Lee's whole army held the heights behind it. On the "
+               "13th Franklin's grand division attacked Jackson's line on Prospect Hill to the south, and Meade's "
+               "Pennsylvanians broke through an unguarded marsh before Early's counter-attack threw them back. In the "
+               "town, Sumner's and Hooker's divisions marched out one after another across the open ground below Marye's "
+               "Heights, where Cobb's Georgians stood four deep behind a stone wall with the guns above them; fourteen "
+               "charges failed, none reaching the wall. Burnside lost some 12,600 men to Lee's 5,300, and withdrew across "
+               "the river two nights later.",
+    "sources": [wiki("Battle_of_Fredericksburg_order_of_battle:_Union", "Battle of Fredericksburg order of battle: Union"),
+                wiki("Battle_of_Fredericksburg_order_of_battle:_Confederate", "Battle of Fredericksburg order of battle: Confederate"),
+                wiki("Battle_of_Fredericksburg", "Battle of Fredericksburg")],
+    "forces": [
+        east_us_force(
+            "fredericksburg-meade", "Meade's 3rd Division", f"Pennsylvania Reserves, Reynolds's I Corps, {BURNSIDE}", "Maj-Gen George G. Meade",
+            "Held up for an hour by Pelham's guns on its flank, it charged across the railroad at midday into a marshy wood "
+            "left unguarded between Lane's and Archer's brigades and broke into Jackson's line on Prospect Hill. No support "
+            "came, and Early's counter-attack drove it back across the plain; Jackson was killed and Sinclair wounded.",
+            [("Sinclair's 1st Brigade", "Col William Sinclair",
+              ["1st Pennsylvania Reserves", "2nd Pennsylvania Reserves", "6th Pennsylvania Reserves", "13th Pennsylvania Reserves (Bucktails)", "121st Pennsylvania"]),
+             ("Magilton's 2nd Brigade", "Col Albert L. Magilton",
+              ["3rd Pennsylvania Reserves", "4th Pennsylvania Reserves", "7th Pennsylvania Reserves", "8th Pennsylvania Reserves", "142nd Pennsylvania"]),
+             ("Jackson's 3rd Brigade", "Brig-Gen C. Feger Jackson",
+              ["5th Pennsylvania Reserves", "9th Pennsylvania Reserves", "10th Pennsylvania Reserves", "11th Pennsylvania Reserves", "12th Pennsylvania Reserves"])],
+            ["Battery A, 1st Pennsylvania Light Artillery", "Battery B, 1st Pennsylvania Light Artillery", "Battery C, 5th US Artillery"],
+            missing=[("Battery G, 1st Pennsylvania Light Artillery", ONE_BATTERY)]),
+        east_us_force(
+            "fredericksburg-gibbon", "Gibbon's 2nd Division", f"Reynolds's I Corps, {BURNSIDE}", "Brig-Gen John Gibbon",
+            "Attacked on Meade's right into the woods held by Lane's North Carolinians, and broke in for a while beside "
+            "the Pennsylvanians before it too was driven back. Gibbon was wounded, and Taylor took the division.",
+            [("Root's 1st Brigade", "Col Adrian R. Root", ["16th Maine", "94th New York", "104th New York", "105th New York", "107th Pennsylvania"]),
+             ("Lyle's 2nd Brigade", "Col Peter Lyle", ["12th Massachusetts", "26th New York", "90th Pennsylvania", "136th Pennsylvania"]),
+             ("Taylor's 3rd Brigade", "Brig-Gen Nelson Taylor", ["13th Massachusetts", "83rd New York", "97th New York", "11th Pennsylvania", "88th Pennsylvania"])],
+            ["2nd Maine Battery", "5th Maine Battery", "Thompson's Pennsylvania Battery"],
+            missing=[("Battery F, 1st Pennsylvania Light Artillery", ONE_BATTERY)]),
+        east_us_force(
+            "fredericksburg-doubleday", "Doubleday's 1st Division", f"Reynolds's I Corps, {BURNSIDE}", "Brig-Gen Abner Doubleday",
+            "Faced south along the Richmond Stage Road to guard Franklin's open flank against Stuart's cavalry and horse "
+            "guns, it skirmished and duelled with Pelham's batteries all day but was never sent into the main attack. The "
+            "24th Michigan, new to the Iron Brigade, had its first fight here.",
+            [("Phelps's 1st Brigade", "Col Walter Phelps Jr",
+              ["22nd New York", "24th New York", "30th New York", "84th New York (14th Brooklyn)",
+               u("ue-inf-bl-s3", "2nd US Sharpshooters", options=["sharpshooter"])]),
+             ("Gavin's 2nd Brigade", "Col James Gavin", ["7th Indiana", "76th New York", "95th New York", "56th Pennsylvania"]),
+             ("Rogers's 3rd Brigade", "Col William F. Rogers", ["21st New York", "23rd New York", "35th New York", "80th New York"]),
+             bde("ue-iron-brigade", "Meredith's Iron Brigade", "Brig-Gen Solomon Meredith",
+                 [u("ue-iron-brigade-inf", r) for r in ["19th Indiana", "24th Michigan", "2nd Wisconsin", "6th Wisconsin", "7th Wisconsin"]]
+                 + [u("ue-iron-brigade-bty", "Battery B, 4th US Artillery")])],
+            ["1st New Hampshire Battery", "Battery L, 1st New York Light Artillery"],
+            notes=["Meredith's brigade is the list's Iron Brigade, with its own Battery B, 4th US. Meredith was relieved "
+                   "during the battle, and Col Lysander Cutler of the 6th Wisconsin took over.",
+                   "The 2nd US Sharpshooters are Breech-loading Rifle Infantry and Sharpshooters."]),
+        east_us_force(
+            "fredericksburg-birney", "Birney's 1st Division", f"Stoneman's III Corps, {BURNSIDE}", "Brig-Gen David B. Birney",
+            "Sent across to support Meade, it came up as the Pennsylvanians were driven out of the woods. Its guns and "
+            "Ward's brigade, charging into the woods by the railroad, stopped Early's counter-attack.",
+            [("Robinson's 1st Brigade", "Brig-Gen John C. Robinson",
+              ["20th Indiana", "63rd Pennsylvania", "68th Pennsylvania", "105th Pennsylvania", "114th Pennsylvania", "141st Pennsylvania"]),
+             ("Ward's 2nd Brigade", "Brig-Gen J. H. Hobart Ward",
+              ["3rd Maine", "4th Maine", "38th New York", "40th New York", "57th Pennsylvania", "99th Pennsylvania"]),
+             ("Berry's 3rd Brigade", "Brig-Gen Hiram G. Berry",
+              ["17th Maine", "3rd Michigan", "5th Michigan", "1st New York", "37th New York", "101st New York"])],
+            ["Battery E, 1st Rhode Island Light Artillery", "Batteries F and K, 3rd US Artillery"],
+            missing=[("55th New York", "A brigade takes at most six regiments")]),
+        east_us_force(
+            "fredericksburg-french", "French's 3rd Division", f"Couch's II Corps, {BURNSIDE}", "Brig-Gen William H. French",
+            "The first to attack Marye's Heights, at noon. Its brigades filed out of the town, crossed the millrace on "
+            "the bridges under fire and went up the open slope into the volleys of Cobb's brigade behind the stone wall; "
+            "none got within forty yards. Kimball was wounded leading the first line.",
+            [("Kimball's 1st Brigade", "Brig-Gen Nathan Kimball",
+              ["14th Indiana", "24th New Jersey", "28th New Jersey", "4th Ohio", "8th Ohio", "7th West Virginia"]),
+             ("Palmer's 2nd Brigade", "Col Oliver H. Palmer", ["14th Connecticut", "108th New York", "130th Pennsylvania"]),
+             ("Andrews's 3rd Brigade", "Col John W. Andrews", ["1st Delaware", "4th New York", "10th New York", "132nd Pennsylvania"])],
+            ["Battery G, 1st New York Light Artillery", "Battery G, 1st Rhode Island Light Artillery"]),
+        east_us_force(
+            "fredericksburg-hancock", "Hancock's 1st Division", f"Couch's II Corps, {BURNSIDE}", "Brig-Gen Winfield S. Hancock",
+            "Followed French up the slope. Zook's brigade, then the Irish Brigade with sprigs of green box in their caps, "
+            "then Caldwell's, each got a little nearer the wall before going to ground; the division lost over two "
+            "thousand men, two in every five.",
+            [("Zook's 3rd Brigade", "Col Samuel K. Zook",
+              ["27th Connecticut", "2nd Delaware", "52nd New York", "57th New York", "66th New York", "53rd Pennsylvania"]),
+             bde("ue-irish-brigade", "Meagher's Irish Brigade", "Brig-Gen Thomas F. Meagher",
+                 [u("ue-irish-brigade-rm", "28th Massachusetts"), u("ue-irish-brigade-sb", "63rd New York"),
+                  u("ue-irish-brigade-sb", "69th New York"), u("ue-irish-brigade-sb", "88th New York"),
+                  u("ue-irish-brigade-sb", "116th Pennsylvania")]),
+             ("Caldwell's 1st Brigade", "Brig-Gen John C. Caldwell",
+              ["5th New Hampshire", "7th New York", "61st New York", "64th New York", "81st Pennsylvania", "145th Pennsylvania"])],
+            ["Battery B, 1st New York Light Artillery", None, "Battery C, 4th US Artillery"],
+            notes=["Meagher's brigade is the list's Irish Brigade. Caldwell was wounded."]),
+        east_us_force(
+            "fredericksburg-howard", "Howard's 2nd Division", f"Couch's II Corps, {BURNSIDE}", "Brig-Gen Oliver O. Howard",
+            "Hall's brigade crossed the river in the pontoon boats on the 11th and cleared Barksdale's Mississippians out "
+            "of the town street by street. On the 13th the division followed Hancock towards Marye's Heights, and got no "
+            "further than the rest.",
+            [("Sully's 1st Brigade", "Brig-Gen Alfred Sully", ["19th Maine", "15th Massachusetts", "1st Minnesota", "34th New York", "82nd New York"]),
+             ("Owen's Philadelphia Brigade", "Col Joshua T. Owen", ["69th Pennsylvania", "71st Pennsylvania", "72nd Pennsylvania", "106th Pennsylvania"]),
+             ("Hall's 3rd Brigade", "Col Norman J. Hall",
+              ["19th Massachusetts", "20th Massachusetts", "7th Michigan", "42nd New York", "59th New York", "127th Pennsylvania"])],
+            ["Battery A, 1st Rhode Island Light Artillery", None, "Battery B, 1st Rhode Island Light Artillery"],
+            notes=["Hall was wounded, and Col William R. Lee took his brigade."],
+            missing=[("Massachusetts and Minnesota sharpshooter companies", "Single companies")]),
+        east_us_force(
+            "fredericksburg-sturgis", "Sturgis's 2nd Division", f"Willcox's IX Corps, {BURNSIDE}", "Brig-Gen Samuel D. Sturgis",
+            "Attacked on the left of French and Hancock towards the southern end of the stone wall, where Ferrero's "
+            "brigade lay pinned on the slope until dark.",
+            [("Nagle's 1st Brigade", "Brig-Gen James Nagle",
+              ["2nd Maryland", "6th New Hampshire", "9th New Hampshire", "48th Pennsylvania", "7th Rhode Island", "12th Rhode Island"]),
+             ("Ferrero's 2nd Brigade", "Brig-Gen Edward Ferrero",
+              ["21st Massachusetts", "35th Massachusetts", "11th New Hampshire", "51st New York", "51st Pennsylvania"])],
+            ["Battery L, 2nd New York Light Artillery", "Durell's Pennsylvania Battery"],
+            missing=[("Battery D, 1st Rhode Island, and Battery E, 4th US", ONE_BATTERY)]),
+        east_us_force(
+            "fredericksburg-getty", "Getty's 3rd Division", f"Willcox's IX Corps, {BURNSIDE}", "Brig-Gen George W. Getty",
+            "The last to go in on Sumner's front, it attacked in the dusk across the railroad cut towards the foot of "
+            "Marye's Heights, and was stopped short of the wall.",
+            [("Hawkins's 1st Brigade", "Col Rush C. Hawkins",
+              ["10th New Hampshire", "13th New Hampshire", "25th New Jersey", "9th New York (Hawkins's Zouaves)", "89th New York", "103rd New York"]),
+             ("Harland's 2nd Brigade", "Col Edward Harland",
+              ["8th Connecticut", "11th Connecticut", "15th Connecticut", "16th Connecticut", "21st Connecticut", "4th Rhode Island"])],
+            ["Battery E, 2nd US Artillery", "Battery A, 5th US Artillery"]),
+        east_us_force(
+            "fredericksburg-griffin", "Griffin's 1st Division", f"Butterfield's V Corps, {BURNSIDE}", "Brig-Gen Charles Griffin",
+            "Sent up the slope in the afternoon, its brigades went to ground short of the wall like those before them. "
+            "The 20th Maine, in its first battle, lay on the field among the dead through the night and the next day.",
+            [("Barnes's 1st Brigade", "Col James Barnes",
+              ["2nd Maine", "18th Massachusetts", "22nd Massachusetts", "1st Michigan", "13th New York", "118th Pennsylvania"]),
+             ("Sweitzer's 2nd Brigade", "Col Jacob B. Sweitzer",
+              ["9th Massachusetts", "32nd Massachusetts", "4th Michigan", "14th New York", "62nd Pennsylvania",
+               u("ue-inf-bl-s3", "1st US Sharpshooters", options=["sharpshooter"])]),
+             ("Stockton's 3rd Brigade", "Col T. B. W. Stockton",
+              ["20th Maine", "16th Michigan", "12th New York", "17th New York", "44th New York", "83rd Pennsylvania"])],
+            ["3rd Massachusetts Battery", "5th Massachusetts Battery", "Battery C, 1st Rhode Island Light Artillery"],
+            notes=["Berdan's 1st US Sharpshooters, attached to the division, go with Sweitzer's brigade as Breech-loading "
+                   "Rifle Infantry and Sharpshooters."],
+            missing=[("25th New York", "A brigade takes at most six regiments"),
+                     ("Battery D, 5th US Artillery", ONE_BATTERY),
+                     ("Massachusetts and Michigan sharpshooter companies", "Single companies")]),
+        east_us_force(
+            "fredericksburg-humphreys", "Humphreys's 3rd Division", f"Butterfield's V Corps, {BURNSIDE}", "Brig-Gen Andrew A. Humphreys",
+            "Its new Pennsylvania regiments made the last charge of the day at dusk with the bayonet, ordered not to stop "
+            "and fire, Humphreys riding at their head; they came within fifty yards of the wall.",
+            [("Tyler's 1st Brigade", "Brig-Gen Erastus B. Tyler", ["91st Pennsylvania", "126th Pennsylvania", "129th Pennsylvania", "134th Pennsylvania"]),
+             ("Allabach's 2nd Brigade", "Col Peter H. Allabach", ["123rd Pennsylvania", "131st Pennsylvania", "133rd Pennsylvania", "155th Pennsylvania"])],
+            ["Battery C, 1st New York Light Artillery", "Batteries E and G, 1st US Artillery"]),
+        east_us_force(
+            "fredericksburg-sykes", "Sykes's 2nd Division", f"Butterfield's V Corps, {BURNSIDE}", "Maj-Gen George Sykes",
+            "Crossed at dusk to relieve the broken attackers below Marye's Heights. The Regulars lay flat on the slope "
+            "through the 14th, pinned by Confederate marksmen, until withdrawn the next night.",
+            [bde("ue-union-regulars", "Buchanan's 1st Brigade", "Lt-Col Robert C. Buchanan",
+                 [u("ue-union-regulars-inf", r) for r in ["3rd US Infantry", "4th US Infantry", "12th US Infantry (two battalions)",
+                                                          "14th US Infantry (two battalions)"]]),
+             ("Andrews's 2nd Brigade", "Maj George L. Andrews",
+              [u("ue-inf-rm-s3", r) for r in ["1st and 2nd US Infantry", "6th US Infantry", "7th US Infantry", "10th US Infantry",
+                                              "11th US Infantry", "17th and 19th US Infantry"]]),
+             ("Warren's 3rd Brigade", "Brig-Gen Gouverneur K. Warren", ["5th New York (Duryée's Zouaves)", "140th New York", "146th New York"])],
+            [None, "Battery L, 1st Ohio Light Artillery", "Battery I, 5th US Artillery"],
+            notes=["Buchanan's brigade is the list's Union Regulars; its six battalions are four regiments here. Andrews's "
+                   "Regulars are Rifled Musket Infantry at Stamina 3."]),
+    ],
+}
+
+FREDERICKSBURG["forces"] += [
+    east_cs_force(
+        "fredericksburg-ap-hill", "A. P. Hill's Light Division", SECOND_CORPS, "Maj-Gen Ambrose P. Hill",
+        "Held Jackson's front line along the railroad below Prospect Hill. Six hundred yards of marshy wood between "
+        "Lane's and Archer's brigades were left unguarded, and Meade's men broke through it, overrunning Gregg's brigade, "
+        "resting behind with its arms stacked; Gregg was mortally wounded before Early's men sealed the break.",
+        [("Brockenbrough's Brigade", "Col John M. Brockenbrough", ["40th Virginia", "47th Virginia", "55th Virginia", "22nd Virginia Battalion"], "Branch Artillery"),
+         ("Gregg's Brigade", "Brig-Gen Maxcy Gregg",
+          ["1st South Carolina", "1st South Carolina Rifles (Orr's)", "12th South Carolina", "13th South Carolina", "14th South Carolina"], "Crenshaw Battery"),
+         ("Thomas's Brigade", "Brig-Gen Edward L. Thomas", ["14th Georgia", "35th Georgia", "45th Georgia", "49th Georgia"], "Fredericksburg Artillery"),
+         ("Lane's Brigade", "Brig-Gen James H. Lane",
+          ["7th North Carolina", "18th North Carolina", "28th North Carolina", "33rd North Carolina", "37th North Carolina"], "Letcher Artillery"),
+         ("Archer's Brigade", "Brig-Gen James J. Archer",
+          ["5th Alabama Battalion", "19th Georgia", "1st Tennessee (Provisional Army)", "7th Tennessee", "14th Tennessee"], "Pee Dee Artillery"),
+         ("Pender's Brigade", "Brig-Gen William D. Pender",
+          ["13th North Carolina", "16th North Carolina", "22nd North Carolina", "34th North Carolina", "38th North Carolina"], "Purcell Artillery (Pegram)")],
+        notes=["Pender was wounded."],
+        missing=[("Johnson's Virginia Battery", ONE_BATTERY)]),
+    east_cs_force(
+        "fredericksburg-early", "Ewell's Division", SECOND_CORPS, "Brig-Gen Jubal A. Early",
+        "In Jackson's second line, it charged into the gap Meade had made. Atkinson's Georgians drove the Pennsylvanians "
+        "out of the woods and on across the railroad into the open plain, until Birney's guns and infantry stopped them.",
+        [("Lawton's Brigade", "Col Edmund N. Atkinson",
+          ["13th Georgia", "26th Georgia", "31st Georgia", "38th Georgia", "60th Georgia", "61st Georgia"], "Charlottesville Artillery"),
+         ("Trimble's Brigade", "Col Robert F. Hoke",
+          ["15th Alabama", "12th Georgia", "21st Georgia", "21st North Carolina", "1st North Carolina Battalion"], "Chesapeake Artillery"),
+         ("Early's Brigade", "Col James A. Walker",
+          ["13th Virginia", "25th Virginia", "31st Virginia", "44th Virginia", "49th Virginia", "52nd Virginia"], "Courtney Artillery"),
+         ("Hays's Louisiana Brigade", "Brig-Gen Harry T. Hays",
+          ["5th Louisiana", "6th Louisiana", "7th Louisiana", "8th Louisiana", "9th Louisiana"], "1st Maryland Battery")],
+        notes=["Early led Ewell's division while Ewell recovered from the loss of his leg. Atkinson was wounded and taken "
+               "in the counter-attack."],
+        missing=[("58th Virginia", "A brigade takes at most six regiments"),
+                 ("Louisiana Guard and Staunton Artilleries", ONE_BATTERY)]),
+    east_cs_force(
+        "fredericksburg-taliaferro", "Jackson's Division", SECOND_CORPS, "Brig-Gen William B. Taliaferro",
+        "In Jackson's reserve line on Prospect Hill, its brigades moved up behind A. P. Hill's and Early's when Meade broke "
+        "through, and held the front through the 14th.",
+        [stonewall("Brig-Gen Elisha F. Paxton", ["2nd Virginia", "4th Virginia", "5th Virginia"], ["27th Virginia", "33rd Virginia"],
+                   "Alleghany Artillery (Carpenter's)"),
+         foot_cavalry("Jones's Brigade", "Brig-Gen John R. Jones", ["21st Virginia", "42nd Virginia", "48th Virginia"], ["1st Virginia Battalion"]),
+         ("Taliaferro's Brigade", "Col Edward T. H. Warren",
+          ["47th Alabama", "48th Alabama", "10th Virginia", "23rd Virginia", "37th Virginia"], "Danville Artillery"),
+         ("Starke's Brigade", "Col Edmund Pendleton",
+          ["1st Louisiana", "2nd Louisiana", "10th Louisiana", "14th Louisiana", "15th Louisiana", "Coppens's Louisiana Zouave Battalion"],
+          "Hampden Artillery")],
+        notes=["Paxton's is the list's Stonewall Brigade, and Jones's Virginians its Foot Cavalry."],
+        missing=[("Lee Artillery and 2nd Rockbridge Battery", ONE_BATTERY)]),
+    east_cs_force(
+        "fredericksburg-dh-hill", "D. H. Hill's Division", SECOND_CORPS, "Maj-Gen Daniel H. Hill",
+        "Jackson's last division to come in, it marched up from Port Royal through the night and stood in the third line "
+        "by Hamilton's Crossing on the 13th; only its guns, firing on Franklin's left, were much engaged.",
+        [("Rodes's Brigade", "Brig-Gen Robert E. Rodes", ["3rd Alabama", "5th Alabama", "6th Alabama", "12th Alabama", "26th Alabama"], "Hardaway's Alabama Battery"),
+         ("Doles's Brigade", "Brig-Gen George Doles", ["4th Georgia", "44th Georgia", "1st North Carolina", "3rd North Carolina"], "Jeff Davis Artillery"),
+         ("Colquitt's Brigade", "Brig-Gen Alfred H. Colquitt", ["13th Alabama", "6th Georgia", "23rd Georgia", "27th Georgia", "28th Georgia"], "King William Artillery"),
+         ("Iverson's Brigade", "Brig-Gen Alfred Iverson Jr", ["5th North Carolina", "12th North Carolina", "20th North Carolina", "23rd North Carolina"], "Morris Artillery"),
+         ("Ramseur's Brigade", "Col Bryan Grimes", ["2nd North Carolina", "4th North Carolina", "14th North Carolina", "30th North Carolina"], "Orange Artillery")],
+        missing=[("Goochland Artillery", ONE_BATTERY)]),
+    east_cs_force(
+        "fredericksburg-mclaws", "McLaws's Division", FIRST_CORPS, "Maj-Gen Lafayette McLaws",
+        "Barksdale's Mississippians fired on the engineers laying the pontoon bridges from the riverside houses through "
+        "most of the 11th. On the 13th Cobb's brigade, behind the stone wall of the sunken road below Marye's Heights, "
+        "threw back charge after charge; Cobb was mortally wounded, and Kershaw brought his brigade down to the wall.",
+        [("Barksdale's Brigade", "Brig-Gen William Barksdale", ["13th Mississippi", "17th Mississippi", "18th Mississippi", "21st Mississippi"],
+          "1st Richmond Howitzers (McCarthy)"),
+         ("Cobb's Brigade", "Brig-Gen Thomas R. R. Cobb", ["16th Georgia", "18th Georgia", "24th Georgia", "Cobb's Legion", "Phillips's Legion"],
+          "Troup Artillery"),
+         ("Kershaw's Brigade", "Brig-Gen Joseph B. Kershaw",
+          ["2nd South Carolina", "3rd South Carolina", "7th South Carolina", "8th South Carolina", "15th South Carolina", "3rd South Carolina Battalion"],
+          "Manly's North Carolina Battery"),
+         ("Semmes's Brigade", "Brig-Gen Paul J. Semmes", ["10th Georgia", "50th Georgia", "51st Georgia", "53rd Georgia"], "Read's Georgia Battery")]),
+    east_cs_force(
+        "fredericksburg-ransom", "Ransom's Division", FIRST_CORPS, "Brig-Gen Robert Ransom Jr",
+        "Its North Carolinians held the crest of Marye's Heights behind Cobb's men, and went down to the stone wall to "
+        "thicken the line, firing over the Georgians' heads; Cooke was wounded.",
+        [("Ransom's Brigade", "Brig-Gen Robert Ransom Jr", ["24th North Carolina", "25th North Carolina", "35th North Carolina", "49th North Carolina"],
+          "Branch's Virginia Battery"),
+         ("Cooke's Brigade", "Brig-Gen John R. Cooke", ["15th North Carolina", "27th North Carolina", "46th North Carolina", "48th North Carolina"],
+          "Cooper's Virginia Battery")],
+        notes=["Ransom led his own brigade as well as the division."]),
+    east_cs_force(
+        "fredericksburg-rh-anderson", "R. H. Anderson's Division", FIRST_CORPS, "Maj-Gen Richard H. Anderson",
+        "On the heights above the town north of Marye's Heights, on the Confederate left, it was hardly engaged on the "
+        "13th, though Perry's Floridians had fought the bridge-builders at the upper crossing on the 11th.",
+        [("Wilcox's Brigade", "Brig-Gen Cadmus M. Wilcox", ["8th Alabama", "9th Alabama", "10th Alabama", "11th Alabama", "14th Alabama"], "Donaldsonville Artillery"),
+         ("Mahone's Brigade", "Brig-Gen William Mahone", ["6th Virginia", "12th Virginia", "16th Virginia", "41st Virginia", "61st Virginia"], "Huger's Virginia Battery"),
+         ("Featherston's Brigade", "Brig-Gen Winfield S. Featherston", ["12th Mississippi", "16th Mississippi", "19th Mississippi", "48th Mississippi"], "Lewis's Virginia Battery"),
+         ("Wright's Brigade", "Brig-Gen Ambrose R. Wright", ["3rd Georgia", "22nd Georgia", "48th Georgia", "2nd Georgia Battalion"], "Norfolk Light Artillery Blues"),
+         ("Perry's Florida Brigade", "Brig-Gen Edward A. Perry", ["2nd Florida", "5th Florida", "8th Florida"], None)]),
+    east_cs_force(
+        "fredericksburg-hood", "Hood's Division", FIRST_CORPS, "Maj-Gen John B. Hood",
+        "Holding the centre by Deep Run between Longstreet's corps and Jackson's, it sent Law's brigade into the "
+        "counter-attack against Meade's broken division, driving the Federals back to the railroad.",
+        [("Law's Brigade", "Brig-Gen Evander M. Law",
+          ["4th Alabama", "44th Alabama", "6th North Carolina", "54th North Carolina", "57th North Carolina"], "Rowan Artillery"),
+         bde("ce-texas-brigade", "Robertson's Texas Brigade", "Brig-Gen Jerome B. Robertson",
+             [u("ce-texas-brigade-sb", "3rd Arkansas"), u("ce-texas-brigade-rm", "1st Texas"),
+              u("ce-texas-brigade-rm", "4th Texas"), u("ce-texas-brigade-rm", "5th Texas")]),
+         ("G. T. Anderson's Brigade", "Brig-Gen George T. Anderson",
+          ["1st Georgia Regulars", "7th Georgia", "8th Georgia", "9th Georgia", "11th Georgia"], "German Artillery"),
+         ("Toombs's Brigade", "Col Henry L. Benning", ["2nd Georgia", "15th Georgia", "17th Georgia", "20th Georgia"], "Palmetto Light Artillery")],
+        notes=["Robertson's brigade is the list's Texas Brigade."]),
+    acw_force(
+        "fredericksburg-artillery", CE, "Longstreet's Artillery", FIRST_CORPS, CS,
+        "The Washington Artillery's guns on Marye's Heights and Alexander's battalion beside them swept the open plain "
+        "below the town. Before the battle Alexander told Longstreet that once his guns opened not even a chicken could "
+        "cross that field alive.",
+        [cs_artillery("The Washington Artillery", "Col James B. Walton",
+                      ["Washington Artillery, 1st Company", "Washington Artillery, 2nd Company", "Washington Artillery, 3rd Company",
+                       "Washington Artillery, 4th Company"],
+                      ["ce-art-12pdr", "ce-art-how-32", "ce-art-how-32", "ce-art-6pdr"]),
+         cs_artillery("Alexander's Battalion", "Lt-Col E. Porter Alexander",
+                      ["Bedford Artillery", "Bath Battery (Eubank)", "Madison Light Artillery", "Parker's Battery", "Brooks Artillery", "Ashland Artillery"])],
+        None,
+        notes=["Longstreet's two reserve battalions are a force here, its Commanding General unnamed. A force of guns "
+               "alone is far over the list's share of batteries, which shows as a historical departure.",
+               "The orders of battle don't give the guns: Alexander's battalion is mostly 6 pdrs with two 3\" Rifle "
+               "batteries, and the Washington Artillery its Napoleons and howitzers."],
+        period="1862",
+        missing=[("Pendleton's Reserve Artillery", "Spread along the heights in batteries and sections")]),
+    acw_force(
+        "fredericksburg-stuart", CE, "Stuart's Cavalry", LEE, CS,
+        "Covered Jackson's right towards the Massaponax. Pelham, with two guns, held up the whole of Meade's advance for "
+        "nearly an hour from a crossroads on the Federal flank, until ordered back; Lee called him gallant.",
+        [stuart_bde("Fitzhugh Lee's Brigade", "Brig-Gen Fitzhugh Lee", ["3rd Virginia Cavalry"],
+                    ["1st Virginia Cavalry", "2nd Virginia Cavalry", "4th Virginia Cavalry", "5th Virginia Cavalry"]),
+         stuart_bde("W. H. F. Lee's Brigade", "Brig-Gen W. H. F. Lee", ["2nd North Carolina Cavalry", "15th Virginia Cavalry"],
+                    ["9th Virginia Cavalry", "10th Virginia Cavalry", "13th Virginia Cavalry"]),
+         bde("ce-artillery-brigade", "Pelham's Horse Artillery", "Maj John Pelham",
+             [u("ce-art-12pdr", "Henry's Virginia Battery", options=["horse-artillery"]),
+              u("ce-art-6pdr", "Breathed's Virginia Battery", options=["horse-artillery"])])],
+        "Maj-Gen J. E. B. Stuart",
+        notes=["Stuart's brigades are the list's Stuart's Elite Cavalry, which take no battery, so Pelham's batteries are "
+               "an artillery battalion beside them. The list allows two horse batteries; Henry's had the Napoleon Pelham "
+               "fought with."],
+        period="1862",
+        missing=[("Hampton's and W. E. Jones's brigades", "Hampton's was raiding towards Dumfries, Jones's in the Shenandoah"),
+                 ("Chew's, Hart's and Moorman's horse batteries", "The list allows only two horse batteries")]),
+]
+
+FREDERICKSBURG_GREEN = {
+    "fredericksburg-meade": {"Col Albert L. Magilton": 7}, "fredericksburg-gibbon": {"Col Peter Lyle": 7},
+    "fredericksburg-doubleday": {"Col William F. Rogers": 7}, "fredericksburg-birney": {"Brig-Gen John C. Robinson": 7},
+    "fredericksburg-french": {"Col Oliver H. Palmer": 7}, "fredericksburg-hancock": {"Brig-Gen John C. Caldwell": 7},
+    "fredericksburg-howard": {"Col Joshua T. Owen": 7}, "fredericksburg-sturgis": {"Brig-Gen James Nagle": 7},
+    "fredericksburg-getty": {"Col Rush C. Hawkins": 7}, "fredericksburg-griffin": {"Col Jacob B. Sweitzer": 7},
+    "fredericksburg-humphreys": {"Col Peter H. Allabach": 7}, "fredericksburg-sykes": {"Maj George L. Andrews": 7},
+}
+
 # Generals the book names, at their own ratings: the variant label for a brigade commander, by force
 NAMED = {
     "fort-donelson-floyd": {"Lt-Col Nathan Bedford Forrest": "Nathan Bedford Forrest (Staff rating 9)"},
@@ -2539,13 +2858,14 @@ GREEN = {
     "antietam-kanawha": {"Col Hugh B. Ewing": 7}, "antietam-williams": {"Brig-Gen Samuel W. Crawford": 7},
     "antietam-greene": {"Col William B. Goodrich": 7}, "antietam-pleasonton": {"Col Andrew T. McReynolds": 7},
     "seven-pines-sedgwick": {"Brig-Gen William W. Burns": 7}, "seven-pines-richardson": {"Brig-Gen William H. French": 7},
+    **FREDERICKSBURG_GREEN,
     **{f: {who: 6} for f, who in {**SHILOH_GREEN, **CORINTH_GREEN, **PERRYVILLE_GREEN}.items()},
     "mill-springs-thomas": {"Col Samuel P. Carter": 6},
     "mill-springs-crittenden": {"Brig-Gen William H. Carroll": 6},
 }
 
 
-BATTLES = (MILL_SPRINGS, FORT_DONELSON, PEA_RIDGE, KERNSTOWN, SHILOH, FIRST_WINCHESTER, SEVEN_PINES, CROSS_KEYS_PORT_REPUBLIC, GAINES_MILL, MALVERN_HILL, CEDAR_MOUNTAIN, SECOND_MANASSAS, ANTIETAM, CORINTH, PERRYVILLE)
+BATTLES = (MILL_SPRINGS, FORT_DONELSON, PEA_RIDGE, KERNSTOWN, SHILOH, FIRST_WINCHESTER, SEVEN_PINES, CROSS_KEYS_PORT_REPUBLIC, GAINES_MILL, MALVERN_HILL, CEDAR_MOUNTAIN, SECOND_MANASSAS, ANTIETAM, CORINTH, PERRYVILLE, FREDERICKSBURG)
 
 if __name__ == "__main__":
     for b in BATTLES:
