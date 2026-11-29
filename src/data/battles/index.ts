@@ -1,5 +1,5 @@
 import type { HistoricalBattle, HistoricalCampaign, HistoricalEra, HistoricalForce } from "../types";
-import { getNation } from "../index";
+import { getNation, getSupplement, upcomingSupplements } from "../index";
 import campaignCommanders from "./campaign-commanders.json";
 import albuera from "./albuera.json";
 import bailen from "./bailen.json";
@@ -237,6 +237,7 @@ const allCampaigns: HistoricalCampaign[] = [
   // Bloody Ground): army lists without points, so placeholders until the campaigns' battles are written
   {
     id: "spanish-succession",
+    supplements: ["last-argument-of-kings"],
     name: "The War of the Spanish Succession",
     dates: "1701–1714",
     art: {
@@ -257,6 +258,7 @@ const allCampaigns: HistoricalCampaign[] = [
   },
   {
     id: "great-northern-war",
+    supplements: ["last-argument-of-kings"],
     name: "The Great Northern War",
     dates: "1700–1721",
     art: {
@@ -275,6 +277,7 @@ const allCampaigns: HistoricalCampaign[] = [
   },
   {
     id: "austrian-succession",
+    supplements: ["last-argument-of-kings"],
     name: "The War of the Austrian Succession",
     dates: "1740–1748",
     art: {
@@ -293,6 +296,7 @@ const allCampaigns: HistoricalCampaign[] = [
   },
   {
     id: "jacobite-rising",
+    supplements: ["last-argument-of-kings"],
     name: "The Jacobite Rising",
     dates: "1745–1746",
     art: {
@@ -311,6 +315,7 @@ const allCampaigns: HistoricalCampaign[] = [
   },
   {
     id: "seven-years-war",
+    supplements: ["last-argument-of-kings"],
     name: "The Seven Years' War in Europe",
     dates: "1756–1763",
     art: {
@@ -329,6 +334,7 @@ const allCampaigns: HistoricalCampaign[] = [
   },
   {
     id: "french-indian-war",
+    supplements: ["dark-and-bloody-ground", "last-argument-of-kings"],
     name: "The French and Indian War",
     dates: "1754–1763",
     art: {
@@ -347,6 +353,7 @@ const allCampaigns: HistoricalCampaign[] = [
   },
   {
     id: "wars-in-india",
+    supplements: ["last-argument-of-kings"],
     name: "The Wars in India",
     dates: "1746–1763",
     art: {
@@ -367,6 +374,7 @@ const allCampaigns: HistoricalCampaign[] = [
   // scenarios with stats of their own
   {
     id: "american-revolution",
+    supplements: ["rebellion"],
     name: "The American War of Independence",
     dates: "1775–1783",
     art: {
@@ -535,6 +543,7 @@ const allCampaigns: HistoricalCampaign[] = [
   // Still to come, from Black Powder's Into the Valley of Death
   {
     id: "crimean-war",
+    supplements: ["into-the-valley-of-death"],
     name: "The Crimean War",
     dates: "1854–1856",
     art: {
@@ -585,6 +594,7 @@ const allCampaigns: HistoricalCampaign[] = [
   // points or army lists
   {
     id: "anglo-zulu-war",
+    supplements: ["zulu"],
     name: "The Anglo-Zulu War",
     dates: "January–July 1879",
     art: {
@@ -605,6 +615,7 @@ const allCampaigns: HistoricalCampaign[] = [
   // Still to come, from Black Powder's Blood on the Nile: scenarios with stats of their own and no points or army lists
   {
     id: "egypt-sudan",
+    supplements: ["blood-on-the-nile"],
     name: "Egypt and the Sudan",
     dates: "1882–1898",
     art: {
@@ -953,11 +964,26 @@ export function battlesIn(campaignId: string): HistoricalBattle[] {
 
 /** What a campaign's card shows, small enough for the home page to be sent without the battles */
 export type CampaignSummary = Pick<HistoricalCampaign, "id" | "art" | "name" | "dates" | "summary" | "sides"> & {
+  /** The supplements that cover it, by name */
+  books: string[];
   /** Its forces, across every battle written so far */
   forces: number;
   /** No battles listed yet, so the card has no link and says it's coming */
   soon: boolean;
 };
+
+/** The names of the supplements that cover a campaign: those it names, then those its forces' army lists are from */
+export function campaignBooks(c: HistoricalCampaign): string[] {
+  const ids = [
+    ...(c.supplements ?? []),
+    ...battlesIn(c.id).flatMap((b) => b.forces.map((f) => getNation(f.nationId)?.supplementId ?? "")),
+  ];
+  const names = [...new Set(ids)]
+    .map((id) => getSupplement(id) ?? upcomingSupplements.find((s) => s.id === id))
+    .filter((s) => s !== undefined)
+    .map((s) => s.name);
+  return names;
+}
 
 export function campaignSummary(c: HistoricalCampaign): CampaignSummary {
   const fought = battlesIn(c.id);
@@ -968,6 +994,7 @@ export function campaignSummary(c: HistoricalCampaign): CampaignSummary {
     dates: c.dates,
     summary: c.summary,
     sides: c.sides,
+    books: campaignBooks(c),
     forces: fought.reduce((n, b) => n + b.forces.length, 0),
     soon: fought.length === 0 && scheduleIn(c.id).length === 0,
   };

@@ -31,6 +31,7 @@ export function CampaignCard({ c }: { c: CampaignSummary }) {
           <Text size="sm" c="brown.9" style={{ lineHeight: 1.55 }}>
             {c.summary}
           </Text>
+          <CampaignBooks books={c.books} />
         </Stack>
         <Group justify={c.sides ? "space-between" : "flex-end"} align="flex-end" gap="sm" p="lg" style={{ marginTop: "auto" }}>
           {c.sides && <CampaignSides sides={c.sides} />}
@@ -58,6 +59,7 @@ export function CampaignCard({ c }: { c: CampaignSummary }) {
         <Text size="sm" c="brown.9" style={{ lineHeight: 1.55 }}>
           {c.summary}
         </Text>
+        <CampaignBooks books={c.books} />
       </Stack>
       {/* Its sides' flags at its foot, with "Forces to come" beside them while it has none, where a campaign
           still to come has its "Coming soon" */}
@@ -103,5 +105,21 @@ function CampaignSides({ sides }: { sides: NonNullable<HistoricalCampaign["sides
         </Group>
       ))}
     </div>
+  );
+}
+
+/** The supplements that cover a campaign, e.g. "From A Clash of Eagles and Albion Triumphant: The Hundred Days" */
+function CampaignBooks({ books }: { books: string[] }) {
+  if (books.length === 0) return null;
+  return (
+    <Text size="xs" c="dimmed" style={{ lineHeight: 1.5 }}>
+      From{" "}
+      {books.map((b, i) => (
+        <span key={b}>
+          {i > 0 && (i === books.length - 1 ? " and " : ", ")}
+          <em>{b}</em>
+        </span>
+      ))}
+    </Text>
   );
 }

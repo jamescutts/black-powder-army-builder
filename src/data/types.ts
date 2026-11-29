@@ -721,6 +721,11 @@ export interface HistoricalCampaign {
   sides?: { name: string; flags: { name: string; src?: string }[] }[];
   /** Its chief commanders, with their portraits, shown on its card (from campaign-commanders.json) */
   commanders?: { name: string; portrait?: HistoricalArt }[];
+  /**
+   * The supplements that cover it, by id, where its forces don't already say (a campaign still to come): its
+   * card names these with the books its forces' army lists come from
+   */
+  supplements?: string[];
 }
 
 /** A battle whose forces are grouped together under its heading, within its campaign */
