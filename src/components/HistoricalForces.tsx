@@ -613,7 +613,7 @@ function BorrowedListsNote({ books }: { books: { id: string; name: string; soon:
       {b.soon ? (
         <em>{b.name}</em>
       ) : (
-        <Anchor component={Link} href={`/black-powder/${b.id}`} c="brown.7" fs="italic" inherit>
+        <Anchor component={Link} href={`/black-powder/${b.id}`} c="brown.7" fs="italic" underline="always" inherit>
           {b.name}
         </Anchor>
       )}

@@ -2383,7 +2383,8 @@ a.app-list-row:active {
 
 .force-origin.force-origin {
   border-left: 3px solid #4b5b7c;
-  background: rgba(38, 52, 82, 0.035);
+  /* Near solid, so the page's paper texture doesn't show through */
+  background: color-mix(in srgb, #4b5b7c 6%, var(--mantine-color-white));
 }
 
 .force-origin-icon {
