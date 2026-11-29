@@ -205,6 +205,15 @@ export function RosterSheetView({ sheet }: { sheet: RosterSheet }) {
         <div className="sheet-head-text">
           <h2 className="sheet-title">{sheet.title}</h2>
           <div className="sheet-subtitle">{sheet.subtitle.join(" · ")}</div>
+          {sheet.community && (
+            <div className="sheet-community">
+              <span className="sheet-community-badge">Community</span>
+              <span>
+                {sheet.community.author ? `List by ${sheet.community.author}` : "A fan-made list"}, not an official Warlord
+                Games list
+              </span>
+            </div>
+          )}
         </div>
         <div className="sheet-total-wrap">
           <span className="sheet-total">{sheet.points} pts</span>

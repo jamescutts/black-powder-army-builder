@@ -34,6 +34,22 @@ const s = StyleSheet.create({
   flag: { width: 54, height: 36, marginRight: 14, borderRadius: 2 },
   title: { fontFamily: "Spectral", fontWeight: 600, fontSize: 20, lineHeight: 1.2 },
   dim: { color: DIM, fontWeight: 400 },
+  // A community list's credit: the builder's green Community badge, outlined
+  community: { flexDirection: "row", alignItems: "center", marginTop: 3 },
+  communityBadge: {
+    fontSize: 6.5,
+    fontWeight: 700,
+    letterSpacing: 0.4,
+    color: "#3f5a1e",
+    backgroundColor: "#eef3e2",
+    borderWidth: 0.75,
+    borderColor: "#96b858",
+    borderStyle: "solid",
+    borderRadius: 6,
+    paddingHorizontal: 4,
+    paddingTop: 1,
+    marginRight: 5,
+  },
   total: {
     backgroundColor: BROWN,
     color: "#fff",
@@ -336,6 +352,15 @@ function RosterDocument({ sheet, images }: { sheet: RosterSheet; images: SheetIm
           <View style={{ flex: 1 }}>
             <Text style={s.title}>{sheet.title}</Text>
             <Text style={s.dim}>{sheet.subtitle.join(" · ")}</Text>
+            {sheet.community && (
+              <View style={s.community}>
+                <Text style={s.communityBadge}>COMMUNITY</Text>
+                <Text style={[s.dim, { fontSize: 8 }]}>
+                  {sheet.community.author ? `List by ${sheet.community.author}` : "A fan-made list"}, not an official
+                  Warlord Games list
+                </Text>
+              </View>
+            )}
           </View>
           <View style={{ alignItems: "center" }}>
             <Text style={s.total}>{sheet.points} pts</Text>

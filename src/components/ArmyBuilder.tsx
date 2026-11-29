@@ -27,6 +27,7 @@ import {
   IconTrash,
 } from "@tabler/icons-react";
 import { supplements, getSupplement, getNation, getNationsForSupplement } from "@/data";
+import { CommunityBadge } from "./CommunityBadge";
 import type { RosterState } from "@/types/army";
 import { emptyRoster } from "@/types/army";
 import { startingRoster } from "@/lib/newRoster";
@@ -335,9 +336,12 @@ export function ArmyBuilder({ nationId, forceId }: { nationId: string; forceId?:
                 </span>
               )}
               <Stack gap={2} style={{ minWidth: 0 }}>
-                <Title order={1} className="army-title">
-                  {nation.name}
-                </Title>
+                <Group gap="xs" align="center" wrap="wrap">
+                  <Title order={1} className="army-title">
+                    {nation.name}
+                  </Title>
+                  {supplement.community && <CommunityBadge size="md" />}
+                </Group>
                 <Text size="sm" c="dimmed" className={nation.attribution ? undefined : "app-hidden"}>
                   <span className="app-hidden">{nation.blurb}</span>
                   {nation.attribution && (

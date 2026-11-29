@@ -3153,6 +3153,28 @@ a.app-list-row:active {
   color: var(--mantine-color-dimmed);
 }
 
+/* A community list's credit under the subtitle: the builder's green Community badge, outlined so it prints */
+.sheet-community {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px 6px;
+  margin-top: 3px;
+  font-size: 0.8rem;
+  color: var(--mantine-color-dimmed);
+}
+.sheet-community-badge {
+  padding: 0 6px;
+  border: 1px solid var(--mantine-color-green-3);
+  border-radius: 999px;
+  background: var(--mantine-color-green-0);
+  color: var(--mantine-color-green-7);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
 .sheet-total-wrap {
   display: flex;
   flex-direction: column;

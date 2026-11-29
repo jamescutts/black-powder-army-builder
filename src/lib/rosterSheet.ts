@@ -17,6 +17,8 @@ export interface RosterSheet {
   title: string;
   /** Nation, book and period, e.g. ["Union, Western Theatre", "Glory Hallelujah!", "1862"] */
   subtitle: string[];
+  /** Set for a list from a community (fan-made) supplement, credited to its author, so the sheet says it isn't official */
+  community?: { author?: string };
   points: number;
   flag?: string;
   /** The army commander's portrait (a named general's, or the historical force's) */
@@ -209,6 +211,7 @@ export function rosterSheet(nation: Nation, roster: RosterState): RosterSheet {
     subtitle: [nation.name, supplement?.name, period ? periodText(period) : undefined].filter(
       (s): s is string => !!s
     ),
+    community: supplement?.community ? { author: nation.attribution?.author ?? supplement.author } : undefined,
     points: rosterTotal(nation, roster),
     flag: nation.flagFile ?? nation.flagFiles?.[0],
     portrait: armyPortrait(roster),
