@@ -4,6 +4,9 @@ import campaignCommanders from "./campaign-commanders.json";
 import albuera from "./albuera.json";
 import pyramids from "./pyramids.json";
 import nile from "./nile.json";
+import hamptonRoads from "./hampton-roads.json";
+import fortsJacksonStPhilip from "./forts-jackson-st-philip.json";
+import mobileBay from "./mobile-bay.json";
 import mountTabor from "./mount-tabor.json";
 import abukir1799 from "./abukir-1799.json";
 import canopus from "./canopus.json";
@@ -922,8 +925,10 @@ const allBattles: HistoricalBattle[] = [
   millSprings as HistoricalBattle,
   fortDonelson as HistoricalBattle,
   peaRidge as HistoricalBattle,
+  hamptonRoads as HistoricalBattle,
   kernstown as HistoricalBattle,
   shiloh as HistoricalBattle,
+  fortsJacksonStPhilip as HistoricalBattle,
   firstWinchester as HistoricalBattle,
   sevenPines as HistoricalBattle,
   crossKeysPortRepublic as HistoricalBattle,
@@ -954,6 +959,7 @@ const allBattles: HistoricalBattle[] = [
   peachtreeCreek,
   atlanta,
   crater,
+  mobileBay as HistoricalBattle,
   cedarCreek,
   franklin,
   nashville,
