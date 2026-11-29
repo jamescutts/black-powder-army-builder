@@ -47,6 +47,14 @@ import communityListsSupplement from "./supplements/community-lists/supplement.j
 import clOttomanEmpire from "./supplements/community-lists/nations/ottoman-empire.json";
 import clPrussia1806 from "./supplements/community-lists/nations/prussia-1806.json";
 
+// --- Blood in the Sands (Tim Richardson's fan-made supplement, Napoleon in Egypt 1798-1801) ---
+// Written by scripts/lists/blood_in_the_sands.py: change the tables there and run it, rather than editing these
+import bloodInTheSandsSupplement from "./supplements/blood-in-the-sands/supplement.json";
+import bisArmyOfTheOrient from "./supplements/blood-in-the-sands/nations/army-of-the-orient.json";
+import bisArmyOfTheBeys from "./supplements/blood-in-the-sands/nations/army-of-the-beys.json";
+import bisArmyOfTheSublimePorte from "./supplements/blood-in-the-sands/nations/army-of-the-sublime-porte.json";
+import bisAbercrombyExpedition from "./supplements/blood-in-the-sands/nations/abercromby-expedition.json";
+
 type NationSource = Omit<Nation, "supplementId">;
 
 function withSupplement(supplementId: string, list: NationSource[]): Nation[] {
@@ -62,8 +70,8 @@ function withSupplement(supplementId: string, list: NationSource[]): Nation[] {
  *    block below and append its result to `nations`.
  */
 
-// Community Lists are unofficial/fan-made and off by default; set
-// NEXT_PUBLIC_SHOW_COMMUNITY_LISTS=true (e.g. in a preview/staging environment) to show them.
+// Community supplements (Community Lists, Blood in the Sands) are unofficial/fan-made and off by default;
+// set NEXT_PUBLIC_SHOW_COMMUNITY_LISTS=true (e.g. in a preview/staging environment) to show them.
 const showCommunityLists = process.env.NEXT_PUBLIC_SHOW_COMMUNITY_LISTS === "true";
 
 export const supplements: Supplement[] = [
@@ -71,7 +79,7 @@ export const supplements: Supplement[] = [
   albionTriumphant1Supplement as Supplement,
   albionTriumphant2Supplement as Supplement,
   gloryHallelujahSupplement as Supplement,
-  ...(showCommunityLists ? [communityListsSupplement as Supplement] : []),
+  ...(showCommunityLists ? [bloodInTheSandsSupplement as Supplement, communityListsSupplement as Supplement] : []),
 ];
 
 const clashOfEaglesNations = withSupplement("clash-of-eagles", [
@@ -118,12 +126,19 @@ const communityListsNations = withSupplement("community-lists", [
   clPrussia1806,
 ] as NationSource[]);
 
+const bloodInTheSandsNations = withSupplement("blood-in-the-sands", [
+  bisArmyOfTheOrient,
+  bisArmyOfTheBeys,
+  bisArmyOfTheSublimePorte,
+  bisAbercrombyExpedition,
+] as unknown as NationSource[]);
+
 export const nations: Nation[] = [
   ...clashOfEaglesNations,
   ...albionTriumphant1Nations,
   ...albionTriumphant2Nations,
   ...gloryHallelujahNations,
-  ...(showCommunityLists ? communityListsNations : []),
+  ...(showCommunityLists ? [...bloodInTheSandsNations, ...communityListsNations] : []),
 ];
 
 /**

@@ -45,6 +45,12 @@ export const ARTWORK: Record<string, Artwork> = {
     // Trim the print's margin and its caption
     crop: [3.6, 5, 3.6, 10],
   },
+  "blood-in-the-sands": {
+    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Battle_of_the_Pyramids_%28by_Louis-Fran%C3%A7ois_Lejeune%29.jpg/960px-Battle_of_the_Pyramids_%28by_Louis-Fran%C3%A7ois_Lejeune%29.jpg",
+    title: "The Battle of the Pyramids",
+    artist: "Louis-François Lejeune",
+    page: "https://commons.wikimedia.org/wiki/File:Battle_of_the_Pyramids_(by_Louis-Fran%C3%A7ois_Lejeune).jpg",
+  },
   // Official supplements still to come
   "last-argument-of-kings": {
     src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/The_Battle_of_Fontenoy%2C_11th_May_1745.png/960px-The_Battle_of_Fontenoy%2C_11th_May_1745.png",

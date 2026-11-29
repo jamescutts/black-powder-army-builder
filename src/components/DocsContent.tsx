@@ -918,7 +918,12 @@ src/data/supplements/
             units, brigades, army-wide rules — works exactly the same as an official list.
           </Text>
           <Text size="sm">
-            The whole Community Lists supplement is hidden unless the{" "}
+            A fan-made book with lists of its own, such as Blood in the Sands, gets a supplement of its own
+            marked <Code>&quot;community&quot;: true</Code> in its <Code>supplement.json</Code>, and is shown with a
+            Community badge in place of Official.
+          </Text>
+          <Text size="sm">
+            Community supplements (Community Lists and Blood in the Sands) are hidden unless the{" "}
             <Code>NEXT_PUBLIC_SHOW_COMMUNITY_LISTS</Code> environment variable is set to{" "}
             <Code>true</Code> (see <Code>.env.example</Code>) — set it in whichever environments
             should show fan-made lists (e.g. a preview/staging deployment), and leave it unset in

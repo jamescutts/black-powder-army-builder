@@ -20,6 +20,8 @@ export interface ResolvedUnit {
   unit: UnitEntry;
   /** Points for one of it, options included */
   cost: number;
+  /** Its size once its options apply, which some options' points depend on (see `sizeCost`) */
+  size: "large" | "standard" | "small" | "tiny";
   /** Labels of the options that don't swap the unit, e.g. ["Veteran", "Large"] */
   tags: string[];
   /** "Guard Musketeer (Veteran, Large)" */
@@ -81,8 +83,12 @@ export function resolveLine(nation: Nation, line: RosterUnitLine, ctx: LineConte
   }
 
   const modifiers = applied.filter((o) => !o.swapTo);
+  // A size option moves the unit from its own size to the new one, a step at a time
+  const resize = [...modifiers].reverse().find((o) => o.size);
+  const own = sizeOf(unit.special);
+  const size = resize?.size && own !== "tiny" ? resize.size : own;
   const cost =
-    unitCost(unit, unit === base ? line.variantLabel : undefined) + modifiers.reduce((s, o) => s + (o.cost ?? 0), 0);
+    unitCost(unit, unit === base ? line.variantLabel : undefined) + modifiers.reduce((s, o) => s + sizedCost(o, size), 0);
   const tags = unitOpts.filter((o) => !o.swapTo).map((o) => o.label);
   const removed = new Set(modifiers.flatMap((o) => o.removeSpecial ?? []));
   const special = [...new Set([...(unit.special ?? []), ...modifiers.flatMap((o) => o.addSpecial ?? [])])].filter(
@@ -90,9 +96,6 @@ export function resolveLine(nation: Nation, line: RosterUnitLine, ctx: LineConte
   );
   const bonus = (key: "handToHand" | "shooting" | "morale") => modifiers.reduce((s, o) => s + (o.statBonus?.[key] ?? 0), 0);
 
-  // A size option moves the unit from its own size to the new one, a step at a time
-  const resize = [...modifiers].reverse().find((o) => o.size);
-  const own = sizeOf(unit.special);
   const steps = resize?.size && own !== "tiny" ? SIZE_RANK[resize.size] - SIZE_RANK[own] : 0;
   if (steps !== 0) {
     const sized = special.filter((rule) => rule !== "Large" && rule !== "Small");
@@ -104,6 +107,7 @@ export function resolveLine(nation: Nation, line: RosterUnitLine, ctx: LineConte
     base,
     unit,
     cost,
+    size,
     tags,
     name: tags.length ? `${unit.name} (${tags.join(", ")})` : unit.name,
     special,
@@ -179,10 +183,19 @@ export function optionTakenInArmy(o: UnitOption, army: RosterBrigadeInstance[]):
   return army.length ? optionTaken({ ...o, limit: { ...o.limit, armyWide: true } }, army[0], army) : 0;
 }
 
-/** What an option adds to one of a unit's cost: its own cost, or the difference its swap makes */
-export function optionDelta(nation: Nation, o: UnitOption, base: UnitEntry): number {
+/** An option's points on a unit of this size: its Large or Small price where it has one */
+function sizedCost(o: UnitOption, size: ResolvedUnit["size"] = "standard"): number {
+  const sized = size === "large" || size === "small" ? o.sizeCost?.[size] : undefined;
+  return sized ?? o.cost ?? 0;
+}
+
+/**
+ * What an option adds to one of a unit's cost: its own cost (at the unit's size, for an option priced by
+ * size), or the difference its swap makes
+ */
+export function optionDelta(nation: Nation, o: UnitOption, base: UnitEntry, size?: ResolvedUnit["size"]): number {
   const to = o.swapTo?.[base.id] ? nation.units.find((u) => u.id === o.swapTo![base.id]) : undefined;
-  return to ? unitCost(to) - unitCost(base) : (o.cost ?? 0);
+  return to ? unitCost(to) - unitCost(base) : sizedCost(o, size);
 }
 
 /** "+8", "−8", or "" when it's free */

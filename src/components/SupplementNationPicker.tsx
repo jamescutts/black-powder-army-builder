@@ -270,8 +270,8 @@ function SupplementKind({ community, soon }: { community?: boolean; soon?: boole
   return (
     <Group gap={6} justify="center" mt={4}>
       {community ? (
-        <Badge color="orange" variant="outline" size="sm">
-          Fan-made
+        <Badge color="green" variant="light" size="sm">
+          Community
         </Badge>
       ) : (
         <Badge color="brown" variant="light" size="sm">

@@ -1,0 +1,1079 @@
+{
+  "id": "abercromby-expedition",
+  "name": "The Abercromby Expedition",
+  "blurb": "Sir Ralph Abercromby's army that landed at Abukir in 1801: redcoats and Highlanders, the Guards, Swiss, émigré and Corsican auxiliaries, light dragoons, sailors and marines, and sepoys from India.",
+  "flagFile": "/flags/britain.svg",
+  "attribution": {
+    "author": "Tim Richardson (The Napoleonic Wargamer)"
+  },
+  "units": [
+    {
+      "id": "bsb-div-cmd",
+      "name": "Divisional Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Staff rating 7",
+          "cost": 0,
+          "staffRating": 7
+        },
+        {
+          "label": "Staff rating 8",
+          "cost": 25,
+          "staffRating": 8
+        },
+        {
+          "label": "Staff rating 9",
+          "cost": 50,
+          "staffRating": 9
+        }
+      ],
+      "special": [
+        "The first Staff Rating 8 commander in the army is free (as Staff Rating 7)"
+      ]
+    },
+    {
+      "id": "bsb-cmd-abercromby",
+      "name": "Sir Ralph Abercromby",
+      "category": "Command",
+      "type": "Named Commander",
+      "armament": "-",
+      "special": [
+        "Adds 1 die to any combat he's in; Decisive",
+        "\"Follow Me, Lads!\": leading an assault, units within 12\" that can see him re-roll failed Break Tests from it, and +1 to the first combat result in it",
+        "The Old Soldier's Eye: once a turn, a commander within 24\" may move one die of an order up or down by 1 (not a blunder)",
+        "\"Steady, Men!\": if he hasn't used his re-roll that turn, he may give a Rally order to a unit within 12\", even one Disordered"
+      ],
+      "variants": [
+        {
+          "label": "Staff rating 9",
+          "cost": 85,
+          "staffRating": 9,
+          "famous": true
+        }
+      ]
+    },
+    {
+      "id": "bsb-cmd-moore",
+      "name": "Sir John Moore",
+      "category": "Command",
+      "type": "Named Commander",
+      "armament": "-",
+      "special": [
+        "Adds 2 dice to any combat he's in; Independent and Decisive",
+        "\"Those must be the Guards\": he ignores his first blunder of the game (the order still fails and can't be re-rolled)",
+        "A strict disciplinarian: every unit in his brigade is Steady"
+      ],
+      "variants": [
+        {
+          "label": "Staff rating 9",
+          "cost": 75,
+          "staffRating": 9,
+          "famous": true
+        }
+      ]
+    },
+    {
+      "id": "bsb-inf-cmd",
+      "name": "Infantry Brigade Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Staff rating 7",
+          "cost": 0,
+          "staffRating": 7
+        },
+        {
+          "label": "Staff rating 8",
+          "cost": 25,
+          "staffRating": 8
+        },
+        {
+          "label": "Staff rating 9",
+          "cost": 50,
+          "staffRating": 9
+        },
+        {
+          "label": "Sir John Moore (Staff rating 9)",
+          "cost": 75,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Sir John Moore",
+          "special": [
+            "Adds 2 dice to any combat he's in; Independent and Decisive",
+            "\"Those must be the Guards\": he ignores his first blunder of the game (the order still fails and can't be re-rolled)",
+            "A strict disciplinarian: every unit in his brigade is Steady"
+          ]
+        }
+      ],
+      "special": [
+        "The first Staff Rating 8 commander in the army is free (as Staff Rating 7)"
+      ]
+    },
+    {
+      "id": "bsb-guards-cmd",
+      "name": "Guards Brigade Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Staff rating 8",
+          "cost": 0,
+          "staffRating": 8
+        },
+        {
+          "label": "Staff rating 9",
+          "cost": 30,
+          "staffRating": 9
+        }
+      ],
+      "special": [
+        "Doesn't count as the army's free Staff Rating 8 commander"
+      ]
+    },
+    {
+      "id": "bsb-cav-cmd",
+      "name": "Light Cavalry Brigade Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Staff rating 7",
+          "cost": 0,
+          "staffRating": 7
+        },
+        {
+          "label": "Staff rating 8",
+          "cost": 25,
+          "staffRating": 8
+        },
+        {
+          "label": "Staff rating 9",
+          "cost": 50,
+          "staffRating": 9
+        }
+      ],
+      "special": [
+        "The first Staff Rating 8 commander in the army is free (as Staff Rating 7)"
+      ]
+    },
+    {
+      "id": "bsb-arty-cmd",
+      "name": "Artillery Brigade Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Staff rating 7",
+          "cost": 0,
+          "staffRating": 7
+        },
+        {
+          "label": "Staff rating 8",
+          "cost": 25,
+          "staffRating": 8
+        },
+        {
+          "label": "Staff rating 9",
+          "cost": 50,
+          "staffRating": 9
+        }
+      ],
+      "special": [
+        "The first Staff Rating 8 commander in the army is free (as Staff Rating 7)"
+      ]
+    },
+    {
+      "id": "bsb-sepoy-cmd",
+      "name": "Sepoy Brigade Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Staff rating 7",
+          "cost": 0,
+          "staffRating": 7
+        },
+        {
+          "label": "Staff rating 8",
+          "cost": 25,
+          "staffRating": 8
+        }
+      ],
+      "special": [
+        "The first Staff Rating 8 commander in the army is free (as Staff Rating 7)"
+      ]
+    },
+    {
+      "id": "bsb-naval-cmd",
+      "name": "Naval Landing Party Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Staff rating 7",
+          "cost": 0,
+          "staffRating": 7
+        },
+        {
+          "label": "Staff rating 8",
+          "cost": 25,
+          "staffRating": 8
+        }
+      ],
+      "special": [
+        "The first Staff Rating 8 commander in the army is free (as Staff Rating 7)"
+      ]
+    },
+    {
+      "id": "bsb-foot-guards",
+      "name": "Foot Guards",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "7",
+      "shooting": "3",
+      "morale": "3",
+      "stamina": "4",
+      "special": [
+        "Up Guards and at 'em!",
+        "Steady Line",
+        "Reliable",
+        "Elite 5+",
+        "First Fire",
+        "Must Form Square",
+        "Cannot Form Attack Column",
+        "Mixed Formation",
+        "Skirmish in terrain they couldn't otherwise enter"
+      ],
+      "cost": 52
+    },
+    {
+      "id": "bsb-line",
+      "name": "Line Infantry",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "First Fire",
+        "Must Form Square",
+        "Cannot Form Attack Column",
+        "Mixed Formation",
+        "Skirmish in terrain they couldn't otherwise enter"
+      ],
+      "cost": 38
+    },
+    {
+      "id": "bsb-light",
+      "name": "Light Infantry",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "May Skirmish",
+        "Sharpshooter",
+        "First Fire",
+        "Light Infantry Mixed Formation",
+        "Must Form Square",
+        "Cannot Form Attack Column",
+        "Mixed Formation",
+        "Skirmish in terrain they couldn't otherwise enter"
+      ],
+      "cost": 41
+    },
+    {
+      "id": "bsb-highlanders",
+      "name": "Highlanders",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Tough Fighter",
+        "First Fire",
+        "Must Form Square",
+        "Cannot Form Attack Column",
+        "Mixed Formation",
+        "Skirmish in terrain they couldn't otherwise enter"
+      ],
+      "cost": 42
+    },
+    {
+      "id": "bsb-sailors",
+      "name": "Sailors",
+      "category": "Infantry",
+      "type": "Warband Infantry",
+      "armament": "Cutlass and Pistols",
+      "handToHand": "6",
+      "shooting": "2",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Tough Fighter",
+        "Jack Tars"
+      ],
+      "cost": 38
+    },
+    {
+      "id": "bsb-marines",
+      "name": "Marines",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "5",
+      "shooting": "2",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Elite 5+",
+        "Tough Fighter",
+        "Small",
+        "Must Form Square",
+        "Cannot Form Attack Column",
+        "Skirmish in terrain they couldn't otherwise enter"
+      ],
+      "cost": 32
+    },
+    {
+      "id": "bsb-chasseurs-britanniques",
+      "name": "Chasseurs Britanniques",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "3",
+      "stamina": "3",
+      "special": [
+        "Must Form Square",
+        "Cannot Form Attack Column",
+        "Skirmish in terrain they couldn't otherwise enter"
+      ],
+      "cost": 38
+    },
+    {
+      "id": "bsb-swiss",
+      "name": "Swiss Regiment",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Elite 5+",
+        "Tough Fighter",
+        "Reliable",
+        "Must Form Square",
+        "Cannot Form Attack Column",
+        "Skirmish in terrain they couldn't otherwise enter"
+      ],
+      "cost": 44
+    },
+    {
+      "id": "bsb-corsican-rangers",
+      "name": "Corsican Rangers",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Rifled Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "May Skirmish",
+        "Sharpshooter",
+        "Must Form Square",
+        "Cannot Form Attack Column",
+        "Skirmish in terrain they couldn't otherwise enter"
+      ],
+      "cost": 41
+    },
+    {
+      "id": "bsb-dillon",
+      "name": "Dillon's Regiment",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Tough Fighter",
+        "Must Form Square",
+        "Cannot Form Attack Column",
+        "Skirmish in terrain they couldn't otherwise enter"
+      ],
+      "cost": 41
+    },
+    {
+      "id": "bsb-minorca",
+      "name": "Minorca (Stuart's) Regiment",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "5",
+      "shooting": "2",
+      "morale": "5",
+      "stamina": "3",
+      "special": [
+        "Freshly Raised",
+        "Bird Catchers",
+        "Must Form Square",
+        "Cannot Form Attack Column",
+        "Skirmish in terrain they couldn't otherwise enter"
+      ],
+      "cost": 33
+    },
+    {
+      "id": "bsb-sepoys",
+      "name": "Sepoys",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "3",
+      "stamina": "3",
+      "special": [
+        "Must Form Square",
+        "Cannot Form Attack Column",
+        "Skirmish in terrain they couldn't otherwise enter"
+      ],
+      "cost": 38
+    },
+    {
+      "id": "bsb-light-dragoons",
+      "name": "Light Dragoons",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Carbine and Sabre",
+      "handToHand": "6",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Marauder",
+        "Gallop at Everything",
+        "May Dismount"
+      ],
+      "cost": 41
+    },
+    {
+      "id": "bsb-light-dragoons-small",
+      "name": "Light Dragoons (Small)",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Carbine and Sabre",
+      "handToHand": "4",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Small",
+        "Marauder",
+        "Gallop at Everything",
+        "May Dismount"
+      ],
+      "cost": 30
+    },
+    {
+      "id": "bsb-hompesch",
+      "name": "Hompesch Hussars",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Carbines and Sabre",
+      "handToHand": "4",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Small",
+        "Marauder",
+        "May Dismount"
+      ],
+      "cost": 30
+    },
+    {
+      "id": "bsb-foot-arty",
+      "name": "Royal Artillery",
+      "category": "Artillery",
+      "type": "Smoothbore Artillery",
+      "armament": "Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "4",
+      "stamina": "1",
+      "special": [
+        "Reliable",
+        "Howitzers",
+        "No Shrapnel"
+      ],
+      "cost": 27
+    },
+    {
+      "id": "bsb-foot-arty-half",
+      "name": "Royal Artillery (half battery)",
+      "category": "Artillery",
+      "type": "Smoothbore Artillery",
+      "armament": "Cannon",
+      "handToHand": "1",
+      "shooting": "2-1-1",
+      "morale": "4",
+      "stamina": "1",
+      "special": [
+        "Reliable",
+        "Howitzers",
+        "No Shrapnel"
+      ],
+      "cost": 20
+    },
+    {
+      "id": "bsb-horse-arty",
+      "name": "Royal Horse Artillery",
+      "category": "Artillery",
+      "type": "Smoothbore Artillery",
+      "armament": "Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Marauder",
+        "Reliable",
+        "Howitzers",
+        "No Shrapnel"
+      ],
+      "cost": 30
+    }
+  ],
+  "brigades": [
+    {
+      "id": "bsb-infantry-brigade",
+      "name": "British Infantry Brigade",
+      "min": 0,
+      "max": 4,
+      "commanderUnitId": "bsb-inf-cmd",
+      "slots": [
+        {
+          "label": "Line Infantry (0-3)",
+          "unitIds": [
+            "bsb-line"
+          ],
+          "min": 0,
+          "max": 3
+        },
+        {
+          "label": "Light Infantry (0-1)",
+          "unitIds": [
+            "bsb-light"
+          ],
+          "min": 0,
+          "max": 1
+        },
+        {
+          "label": "Highlanders (0-1)",
+          "unitIds": [
+            "bsb-highlanders"
+          ],
+          "min": 0,
+          "max": 1
+        },
+        {
+          "label": "Foot Guards (Royal Scots; 1 brigade in the army)",
+          "unitIds": [
+            "bsb-foot-guards"
+          ],
+          "min": 0,
+          "max": 1,
+          "unitCaps": [
+            {
+              "unitId": "bsb-foot-guards",
+              "armyMax": 1
+            }
+          ]
+        }
+      ],
+      "maxBattalions": {
+        "min": 1,
+        "max": 4,
+        "countSlotIndices": [
+          0,
+          1,
+          2
+        ],
+        "noun": "regiments"
+      },
+      "options": [
+        {
+          "id": "veteran",
+          "label": "Veteran",
+          "cost": 8,
+          "appliesTo": [
+            "bsb-line",
+            "bsb-light",
+            "bsb-highlanders"
+          ],
+          "addSpecial": [
+            "Reliable",
+            "Elite 5+"
+          ]
+        },
+        {
+          "id": "large",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "bsb-line",
+            "bsb-light",
+            "bsb-highlanders"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "tough-fighters",
+          "label": "Tough Fighters",
+          "cost": 5,
+          "appliesTo": [
+            "bsb-line",
+            "bsb-light",
+            "bsb-highlanders"
+          ],
+          "addSpecial": [
+            "Tough Fighter"
+          ],
+          "sizeCost": {
+            "large": 8
+          }
+        },
+        {
+          "id": "small",
+          "label": "Small",
+          "cost": -8,
+          "appliesTo": [
+            "bsb-line",
+            "bsb-light",
+            "bsb-highlanders"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "wavering",
+          "label": "Wavering",
+          "cost": -6,
+          "appliesTo": [
+            "bsb-line",
+            "bsb-light",
+            "bsb-highlanders"
+          ],
+          "addSpecial": [
+            "Wavering"
+          ]
+        },
+        {
+          "id": "freshly-raised",
+          "label": "Freshly Raised",
+          "cost": -5,
+          "appliesTo": [
+            "bsb-line",
+            "bsb-light",
+            "bsb-highlanders"
+          ],
+          "addSpecial": [
+            "Freshly Raised"
+          ]
+        },
+        {
+          "id": "guards-large",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "bsb-foot-guards"
+          ],
+          "group": "size",
+          "size": "large"
+        }
+      ],
+      "note": "1 to 4 regiments of one battalion: up to 3 Line, 1 Light and 1 Highlander. One brigade in the army may add a Foot Guards regiment (the Royal Scots)."
+    },
+    {
+      "id": "bsb-guards-brigade",
+      "name": "Foot Guards Brigade",
+      "min": 0,
+      "max": 1,
+      "commanderUnitId": "bsb-guards-cmd",
+      "slots": [
+        {
+          "label": "Foot Guards regiments (1-2)",
+          "unitIds": [
+            "bsb-foot-guards"
+          ],
+          "min": 1,
+          "max": 2
+        }
+      ],
+      "requires": {
+        "brigadeTypeIds": [
+          "bsb-infantry-brigade",
+          "bsb-foreign-brigade",
+          "bsb-sepoy-brigade"
+        ],
+        "min": 3
+      },
+      "options": [
+        {
+          "id": "large",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "bsb-foot-guards"
+          ],
+          "group": "size",
+          "size": "large"
+        }
+      ],
+      "note": "Only with 3 or more infantry brigades."
+    },
+    {
+      "id": "bsb-foreign-brigade",
+      "name": "Foreign Infantry Brigade",
+      "min": 0,
+      "max": 1,
+      "commanderUnitId": "bsb-inf-cmd",
+      "slots": [
+        {
+          "label": "Swiss Regiments (0-2)",
+          "unitIds": [
+            "bsb-swiss"
+          ],
+          "min": 0,
+          "max": 2
+        },
+        {
+          "label": "Chasseurs Britanniques",
+          "unitIds": [
+            "bsb-chasseurs-britanniques"
+          ],
+          "min": 0,
+          "max": 1
+        },
+        {
+          "label": "Dillon's Regiment",
+          "unitIds": [
+            "bsb-dillon"
+          ],
+          "min": 0,
+          "max": 1
+        },
+        {
+          "label": "Minorca Regiment",
+          "unitIds": [
+            "bsb-minorca"
+          ],
+          "min": 0,
+          "max": 1
+        },
+        {
+          "label": "Corsican Rangers",
+          "unitIds": [
+            "bsb-corsican-rangers"
+          ],
+          "min": 0,
+          "max": 1
+        }
+      ],
+      "requires": {
+        "brigadeTypeIds": [
+          "bsb-infantry-brigade"
+        ],
+        "min": 2
+      },
+      "maxBattalions": {
+        "min": 1,
+        "max": 4,
+        "noun": "regiments"
+      },
+      "note": "Only with 2 or more British Infantry Brigades. 1 to 4 regiments of one battalion."
+    },
+    {
+      "id": "bsb-light-cavalry-brigade",
+      "name": "British Light Cavalry Brigade",
+      "min": 0,
+      "max": 1,
+      "commanderUnitId": "bsb-cav-cmd",
+      "slots": [
+        {
+          "label": "Light Dragoons (1-2)",
+          "unitIds": [
+            "bsb-light-dragoons"
+          ],
+          "min": 1,
+          "max": 2
+        },
+        {
+          "label": "Hompesch Hussars",
+          "unitIds": [
+            "bsb-hompesch"
+          ],
+          "min": 0,
+          "max": 1
+        },
+        {
+          "label": "Small unit of Light Dragoons",
+          "unitIds": [
+            "bsb-light-dragoons-small"
+          ],
+          "min": 0,
+          "max": 1
+        },
+        {
+          "label": "Royal Horse Artillery",
+          "unitIds": [
+            "bsb-horse-arty"
+          ],
+          "min": 0,
+          "max": 1
+        }
+      ],
+      "requires": {
+        "brigadeTypeIds": [
+          "bsb-infantry-brigade",
+          "bsb-foreign-brigade",
+          "bsb-sepoy-brigade",
+          "bsb-guards-brigade"
+        ],
+        "min": 3
+      },
+      "note": "Only with 3 or more infantry brigades."
+    },
+    {
+      "id": "bsb-sepoy-brigade",
+      "name": "Indian Sepoy Brigade",
+      "min": 0,
+      "max": 1,
+      "commanderUnitId": "bsb-sepoy-cmd",
+      "slots": [
+        {
+          "label": "Sepoy regiments (0-4)",
+          "unitIds": [
+            "bsb-sepoys"
+          ],
+          "min": 0,
+          "max": 4
+        },
+        {
+          "label": "British Line Infantry (if 3 Sepoy regiments or fewer)",
+          "unitIds": [
+            "bsb-line"
+          ],
+          "min": 0,
+          "max": 1
+        }
+      ],
+      "maxBattalions": {
+        "min": 1,
+        "max": 4,
+        "noun": "regiments"
+      },
+      "requires": {
+        "brigadeTypeIds": [
+          "bsb-infantry-brigade",
+          "bsb-guards-brigade",
+          "bsb-foreign-brigade",
+          "bsb-light-cavalry-brigade",
+          "bsb-artillery-brigade",
+          "bsb-naval-brigade"
+        ],
+        "min": 3
+      },
+      "options": [
+        {
+          "id": "large",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "bsb-sepoys"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "tough-fighters",
+          "label": "Tough Fighters",
+          "cost": 5,
+          "appliesTo": [
+            "bsb-sepoys"
+          ],
+          "addSpecial": [
+            "Tough Fighter"
+          ],
+          "sizeCost": {
+            "large": 8
+          }
+        },
+        {
+          "id": "small",
+          "label": "Small",
+          "cost": -8,
+          "appliesTo": [
+            "bsb-sepoys"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "wavering",
+          "label": "Wavering",
+          "cost": -8,
+          "appliesTo": [
+            "bsb-sepoys"
+          ],
+          "addSpecial": [
+            "Wavering"
+          ]
+        },
+        {
+          "id": "freshly-raised",
+          "label": "Freshly Raised",
+          "cost": -5,
+          "appliesTo": [
+            "bsb-sepoys"
+          ],
+          "addSpecial": [
+            "Freshly Raised"
+          ]
+        }
+      ],
+      "note": "Only with 3 or more other brigades. Up to 4 Sepoy regiments of one battalion; with 3 or fewer, a British Line regiment may join them."
+    },
+    {
+      "id": "bsb-artillery-brigade",
+      "name": "Foot Artillery Brigade",
+      "min": 0,
+      "max": 1,
+      "commanderUnitId": "bsb-arty-cmd",
+      "slots": [
+        {
+          "label": "Foot Artillery Batteries (1-2)",
+          "unitIds": [
+            "bsb-foot-arty"
+          ],
+          "min": 1,
+          "max": 2
+        },
+        {
+          "label": "Royal Horse Artillery (if none in the Light Cavalry Brigade)",
+          "unitIds": [
+            "bsb-horse-arty"
+          ],
+          "min": 0,
+          "max": 1
+        }
+      ],
+      "requires": {
+        "brigadeTypeIds": [
+          "bsb-infantry-brigade"
+        ],
+        "min": 2
+      },
+      "note": "Only with 2 or more British Infantry Brigades."
+    },
+    {
+      "id": "bsb-naval-brigade",
+      "name": "Naval Landing Party",
+      "min": 0,
+      "max": 1,
+      "commanderUnitId": "bsb-naval-cmd",
+      "slots": [
+        {
+          "label": "Sailors (1-2)",
+          "unitIds": [
+            "bsb-sailors"
+          ],
+          "min": 1,
+          "max": 2
+        },
+        {
+          "label": "Marines",
+          "unitIds": [
+            "bsb-marines"
+          ],
+          "min": 1,
+          "max": 1
+        },
+        {
+          "label": "Foot artillery: a half battery with 1 unit of Sailors, a battery with 2",
+          "unitIds": [
+            "bsb-foot-arty-half",
+            "bsb-foot-arty"
+          ],
+          "min": 0,
+          "max": 1
+        }
+      ],
+      "requires": {
+        "brigadeTypeIds": [
+          "bsb-infantry-brigade",
+          "bsb-guards-brigade",
+          "bsb-foreign-brigade",
+          "bsb-light-cavalry-brigade",
+          "bsb-artillery-brigade",
+          "bsb-sepoy-brigade"
+        ],
+        "min": 3
+      },
+      "note": "Only with 3 or more other brigades. 1 or 2 Sailors and a unit of Marines; a half battery of foot artillery with one unit of Sailors, a full battery with two."
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "bsb-horse-arty"
+      ],
+      "max": 1,
+      "label": "Royal Horse Artillery (one battery, in the Light Cavalry or Foot Artillery Brigade)"
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "Maximums and minimums are per every 1,000 points unless otherwise stated. The builder applies them as written, which is right for armies up to 1,000 points; scale them up yourself for larger armies.",
+    "The best man, and the best soldier: the first Staff Rating 8 commander in the army is free (as if Staff Rating 7). The builder charges him 25 points, so take 25 off.",
+    "Sepoy brigades may detach their grenadier companies at deployment (every regiment or none) to form Combined Indian Grenadiers (Reliable, Elite 5+), Tiny to Large by how many regiments; their parents lose Reliable. They're formed on the table, so aren't built here.",
+    "The Foreign Infantry Brigade gives no Staff Ratings of its own; the builder uses an Infantry Brigade Commander's (7 to 9).",
+    "A Light Infantry regiment's battalion is printed as 'Line infantry' in the box; the builder gives it Light Infantry.",
+    "The British Light Cavalry Brigade has no upgrades in the box, so none are offered.",
+    "Named generals cost what the book adds for them (Abercromby +85, Moore +75), since a Staff Rating 7 commander is free."
+  ],
+  "specialRules": [
+    "Cannot Form Attack Column: British infantry fight in Line or March Column, and may break into skirmish order occupying terrain.",
+    "Up Guards and at 'em!: Foot Guards have Steady Line and are Elite 5+ (only the Guards have Steady Line in this supplement).",
+    "Steady Line: a formed British unit that isn't Disordered or Shaken, charged so it can react, may stand and fire as usual, or fire and counter-charge, meeting the chargers halfway without the closing fire bonus.",
+    "First Fire: a unit in line firing its first shot of the game, having moved no more than once, adds a die (the move doesn't matter for closing fire).",
+    "Jack Tars: a casualty on friendly artillery within 12\" may be moved to a unit of Sailors that isn't Disordered or Shaken (and wouldn't be shaken by it). Sailors who destroy a battery in hand-to-hand may be replaced by one like it.",
+    "Bird Catchers: the Minorca Regiment re-rolls its first roll to Capture the Colour.",
+    "Gallop at Everything: Light Dragoons (not the Hompesch Hussars) get +1 to orders to charge, and when they win, must pursue and overrun.",
+    "May Dismount: an order turns British cavalry into a skirmishing unit of the same size: Regular Infantry, Carbines and Sabres, 4/2/4+/2, Small, Skirmishers, Sharpshooters, keeping casualties and effects.",
+    "British artillery is Reliable and includes howitzers (Black Powder pp. 92-93), but has no Shrapnel: it wasn't in service until 1803."
+  ]
+}

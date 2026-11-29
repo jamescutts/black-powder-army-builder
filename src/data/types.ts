@@ -240,6 +240,11 @@ export interface UnitOption {
    * what the unit it becomes costs, e.g. Guard Musketeer 47 in place of Musketeer 36.
    */
   cost?: number;
+  /**
+   * Points in place of `cost` when the unit is Large or Small once its options apply, e.g. Blood in the Sands'
+   * "Tough Fighters +5 points per unit (+8 if large)" → { cost: 5, sizeCost: { large: 8 } }
+   */
+  sizeCost?: { large?: number; small?: number };
   /** Unit ids (as picked in the slot, before any swap) this option can be taken on */
   appliesTo: string[];
   /**

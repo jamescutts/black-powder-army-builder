@@ -191,7 +191,7 @@ export function UnitLineEditor({
                     brigade.regimentOptions,
                     brigade.army
                   );
-                  const delta = signedPoints(optionDelta(brigade.nation, o, unit));
+                  const delta = signedPoints(optionDelta(brigade.nation, o, unit, resolved?.size));
                   const chip = (
                     <Chip
                       size="xs"

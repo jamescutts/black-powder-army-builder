@@ -1,0 +1,759 @@
+{
+  "id": "army-of-the-orient",
+  "name": "The Army of the Orient",
+  "blurb": "Bonaparte's veteran demi-brigades in Egypt and Syria, 1798-1801: Ligne and Légère infantry in their great squares, dragoons, hussars and the camel-mounted Dromedary Regiment.",
+  "flagFile": "/flags/france.svg",
+  "attribution": {
+    "author": "Tim Richardson (The Napoleonic Wargamer)"
+  },
+  "units": [
+    {
+      "id": "bsf-div-cmd",
+      "name": "Divisional Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Staff rating 7",
+          "cost": 0,
+          "staffRating": 7
+        },
+        {
+          "label": "Staff rating 8",
+          "cost": 25,
+          "staffRating": 8
+        },
+        {
+          "label": "Staff rating 9",
+          "cost": 50,
+          "staffRating": 9
+        },
+        {
+          "label": "Staff rating 7, Marshal's baton",
+          "cost": 10,
+          "staffRating": 7
+        },
+        {
+          "label": "Staff rating 8, Marshal's baton",
+          "cost": 35,
+          "staffRating": 8
+        },
+        {
+          "label": "Staff rating 9, Marshal's baton",
+          "cost": 60,
+          "staffRating": 9
+        }
+      ],
+      "special": [
+        "Can take 'A Marshal's baton in every knapsack' (+10 points): pick it with the Staff Rating"
+      ]
+    },
+    {
+      "id": "bsf-inf-cmd",
+      "name": "Infantry Brigade Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Staff rating 7",
+          "cost": 0,
+          "staffRating": 7
+        },
+        {
+          "label": "Staff rating 8",
+          "cost": 25,
+          "staffRating": 8
+        },
+        {
+          "label": "Staff rating 9",
+          "cost": 50,
+          "staffRating": 9
+        },
+        {
+          "label": "Staff rating 7, Marshal's baton",
+          "cost": 10,
+          "staffRating": 7
+        },
+        {
+          "label": "Staff rating 8, Marshal's baton",
+          "cost": 35,
+          "staffRating": 8
+        },
+        {
+          "label": "Staff rating 9, Marshal's baton",
+          "cost": 60,
+          "staffRating": 9
+        },
+        {
+          "label": "Jean-Baptiste Kléber (Staff rating 8)",
+          "cost": 75,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Jean-Baptiste Kléber",
+          "special": [
+            "Adds 2 dice to any combat he's in; Decisive",
+            "The Tower of Strength: +1 combat resolution in any combat he joins",
+            "Steady Under Fire: his infantry brigade may re-roll its first failed Break Test, if he's within 12\" of the unit testing (doesn't stack with Steady)"
+          ]
+        },
+        {
+          "label": "Louis Desaix (Staff rating 9)",
+          "cost": 85,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Louis Desaix",
+          "special": [
+            "Adds 2 dice to any combat he's in; Decisive and Aggressive",
+            "The Just Sultan: infantry within 18\" of him may be given a Rally order even when Disordered (they stay Disordered)",
+            "Calculated Counter-Stroke: if an enemy charges French infantry within 18\" of him and doesn't break them in the first round, the French in that combat re-roll failed hits in the next round (not in built-up areas)",
+            "Uncanny Arrival: +2 to the command roll to bring his brigade on from reserve"
+          ]
+        }
+      ],
+      "special": [
+        "Can take 'A Marshal's baton in every knapsack' (+10 points): pick it with the Staff Rating"
+      ]
+    },
+    {
+      "id": "bsf-cav-cmd",
+      "name": "Cavalry Brigade Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Staff rating 7",
+          "cost": 0,
+          "staffRating": 7
+        },
+        {
+          "label": "Staff rating 8",
+          "cost": 25,
+          "staffRating": 8
+        },
+        {
+          "label": "Staff rating 9",
+          "cost": 50,
+          "staffRating": 9
+        },
+        {
+          "label": "Staff rating 7, Marshal's baton",
+          "cost": 10,
+          "staffRating": 7
+        },
+        {
+          "label": "Staff rating 8, Marshal's baton",
+          "cost": 35,
+          "staffRating": 8
+        },
+        {
+          "label": "Staff rating 9, Marshal's baton",
+          "cost": 60,
+          "staffRating": 9
+        },
+        {
+          "label": "Thomas-Alexandre Dumas (Staff rating 8)",
+          "cost": 35,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Thomas-Alexandre Dumas",
+          "special": [
+            "Staff Rating 9 when ordering cavalry; adds 3 dice to any combat he's in; Aggressive and Decisive",
+            "Horsemanship and Heroism: a cavalry unit he joins in hand-to-hand is Tough Fighters",
+            "Outspoken Republican: on a blunder within 36\", he joins the nearest unit he was ordering, and it and the others ordered make three moves at the nearest visible enemy, charging if they can (if they can't, three moves back, Disordered)"
+          ]
+        }
+      ],
+      "special": [
+        "Can take 'A Marshal's baton in every knapsack' (+10 points): pick it with the Staff Rating"
+      ]
+    },
+    {
+      "id": "bsf-cmd-napoleon",
+      "name": "Napoleon Bonaparte",
+      "category": "Command",
+      "type": "Named Commander",
+      "armament": "-",
+      "special": [
+        "Adds 2 dice to any combat he's in; Aggressive and Decisive",
+        "\"Forty centuries look down upon you\": once a game, at the start of a French Command phase, French units within 12\" that can see him are Inspired until the next French turn: Elite 5+ (or +2 to their Elite roll), must re-roll failed Morale saves, and +2 combat resolution",
+        "Le Petit Caporal: if he's within 12\" of a battery and hasn't used his re-roll or his address that turn, he joins it and it gets +1 to hit (one battery a turn, not siege artillery)",
+        "Mirage of Glory: on his re-roll, a double 1 gives three free moves to those ordered and, if you like, another brigade of up to 4 units not yet ordered; a double 6 isn't a blunder, but each unit ordered takes a casualty with no save and is Disordered"
+      ],
+      "variants": [
+        {
+          "label": "Staff rating 9",
+          "cost": 100,
+          "staffRating": 9,
+          "famous": true
+        }
+      ]
+    },
+    {
+      "id": "bsf-cmd-kleber",
+      "name": "Jean-Baptiste Kléber",
+      "category": "Command",
+      "type": "Named Commander",
+      "armament": "-",
+      "special": [
+        "Adds 2 dice to any combat he's in; Decisive",
+        "The Tower of Strength: +1 combat resolution in any combat he joins",
+        "Steady Under Fire: his infantry brigade may re-roll its first failed Break Test, if he's within 12\" of the unit testing (doesn't stack with Steady)"
+      ],
+      "variants": [
+        {
+          "label": "Staff rating 8",
+          "cost": 75,
+          "staffRating": 8,
+          "famous": true
+        }
+      ]
+    },
+    {
+      "id": "bsf-cmd-desaix",
+      "name": "Louis Desaix",
+      "category": "Command",
+      "type": "Named Commander",
+      "armament": "-",
+      "special": [
+        "Adds 2 dice to any combat he's in; Decisive and Aggressive",
+        "The Just Sultan: infantry within 18\" of him may be given a Rally order even when Disordered (they stay Disordered)",
+        "Calculated Counter-Stroke: if an enemy charges French infantry within 18\" of him and doesn't break them in the first round, the French in that combat re-roll failed hits in the next round (not in built-up areas)",
+        "Uncanny Arrival: +2 to the command roll to bring his brigade on from reserve"
+      ],
+      "variants": [
+        {
+          "label": "Staff rating 9",
+          "cost": 85,
+          "staffRating": 9,
+          "famous": true
+        }
+      ]
+    },
+    {
+      "id": "bsf-cmd-dumas",
+      "name": "Thomas-Alexandre Dumas",
+      "category": "Command",
+      "type": "Named Commander",
+      "armament": "-",
+      "special": [
+        "Staff Rating 9 when ordering cavalry; adds 3 dice to any combat he's in; Aggressive and Decisive",
+        "Horsemanship and Heroism: a cavalry unit he joins in hand-to-hand is Tough Fighters",
+        "Outspoken Republican: on a blunder within 36\", he joins the nearest unit he was ordering, and it and the others ordered make three moves at the nearest visible enemy, charging if they can (if they can't, three moves back, Disordered)"
+      ],
+      "variants": [
+        {
+          "label": "Staff rating 8",
+          "cost": 35,
+          "staffRating": 8,
+          "famous": true
+        }
+      ]
+    },
+    {
+      "id": "bsf-ligne",
+      "name": "Ligne",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Pas de Charge",
+        "Must Form Square (1801 only)",
+        "Column of Companies",
+        "Closed Column",
+        "Mixed Formation"
+      ],
+      "cost": 38
+    },
+    {
+      "id": "bsf-legere",
+      "name": "Légère",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Pas de Charge",
+        "Sharpshooter",
+        "Skirmish",
+        "Must Form Square (1801 only)",
+        "Column of Companies",
+        "Closed Column",
+        "Light Infantry Mixed Formation"
+      ],
+      "cost": 41
+    },
+    {
+      "id": "bsf-maltese",
+      "name": "Maltese Legion",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Unreliable"
+      ],
+      "cost": 35
+    },
+    {
+      "id": "bsf-hussar",
+      "name": "Hussars",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Sabre",
+      "handToHand": "6",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Marauder"
+      ],
+      "cost": 41
+    },
+    {
+      "id": "bsf-chasseur",
+      "name": "Chasseurs à Cheval",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Sabre",
+      "handToHand": "6",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Marauder"
+      ],
+      "cost": 41
+    },
+    {
+      "id": "bsf-guides",
+      "name": "Guides",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Sabre",
+      "handToHand": "5",
+      "morale": "3",
+      "stamina": "3",
+      "special": [
+        "Small",
+        "Elite 5+"
+      ],
+      "cost": 40
+    },
+    {
+      "id": "bsf-dromedary",
+      "name": "Dromedary Regiment (Camels)",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Sabre",
+      "handToHand": "4",
+      "shooting": "1",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Small",
+        "Marauder",
+        "Mounted Infantry: dismounted they're Regular Infantry skirmishers with Smoothbore Muskets, 3/2/4+/2"
+      ],
+      "cost": 36
+    },
+    {
+      "id": "bsf-dragoon",
+      "name": "Dragoons",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Sabre",
+      "handToHand": "7",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Heavy Cavalry D1"
+      ],
+      "cost": 44
+    },
+    {
+      "id": "bsf-foot-arty",
+      "name": "Line Foot Artillery",
+      "category": "Artillery",
+      "type": "Smoothbore Artillery",
+      "armament": "Smoothbore Cannon",
+      "handToHand": "2",
+      "shooting": "3-2-1",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Howitzers"
+      ],
+      "cost": 30
+    },
+    {
+      "id": "bsf-horse-arty",
+      "name": "Line Horse Artillery",
+      "category": "Artillery",
+      "type": "Smoothbore Artillery",
+      "armament": "Smoothbore Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "4",
+      "stamina": "1",
+      "special": [
+        "Marauder",
+        "Howitzers"
+      ],
+      "cost": 30
+    }
+  ],
+  "brigades": [
+    {
+      "id": "bsf-infantry-brigade",
+      "name": "Infantry Brigade",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "bsf-inf-cmd",
+      "slots": [
+        {
+          "label": "Line Infantry Regiments (0-3)",
+          "unitIds": [],
+          "min": 0,
+          "max": 0,
+          "regiment": {
+            "label": "Line Infantry Regiment",
+            "min": 0,
+            "max": 3,
+            "slots": [
+              {
+                "label": "Ligne battalions (1-3)",
+                "unitIds": [
+                  "bsf-ligne"
+                ],
+                "min": 1,
+                "max": 3
+              }
+            ]
+          }
+        },
+        {
+          "label": "Légère Infantry Regiment (0-1)",
+          "unitIds": [],
+          "min": 0,
+          "max": 0,
+          "regiment": {
+            "label": "Légère Infantry Regiment",
+            "min": 0,
+            "max": 1,
+            "slots": [
+              {
+                "label": "Légère battalions (1-3)",
+                "unitIds": [
+                  "bsf-legere"
+                ],
+                "min": 1,
+                "max": 3
+              }
+            ]
+          }
+        },
+        {
+          "label": "Maltese Legion (0-1, 1 in the army)",
+          "unitIds": [],
+          "min": 0,
+          "max": 0,
+          "regiment": {
+            "label": "Maltese Legion",
+            "min": 0,
+            "max": 1,
+            "slots": [
+              {
+                "label": "Maltese battalions (1-2)",
+                "unitIds": [
+                  "bsf-maltese"
+                ],
+                "min": 1,
+                "max": 2
+              }
+            ],
+            "armyMax": 1
+          }
+        },
+        {
+          "label": "Foot Artillery Battery",
+          "unitIds": [
+            "bsf-foot-arty"
+          ],
+          "min": 0,
+          "max": 1
+        }
+      ],
+      "maxRegimentsTotal": {
+        "slotIndices": [
+          0,
+          1,
+          2
+        ],
+        "min": 1,
+        "max": 3
+      },
+      "options": [
+        {
+          "id": "veteran",
+          "label": "Veteran",
+          "cost": 8,
+          "appliesTo": [
+            "bsf-ligne",
+            "bsf-legere",
+            "bsf-maltese"
+          ],
+          "addSpecial": [
+            "Reliable",
+            "Elite 5+"
+          ]
+        },
+        {
+          "id": "tough-fighters",
+          "label": "Tough Fighters",
+          "cost": 5,
+          "appliesTo": [
+            "bsf-ligne",
+            "bsf-legere",
+            "bsf-maltese"
+          ],
+          "addSpecial": [
+            "Tough Fighter"
+          ]
+        },
+        {
+          "id": "small",
+          "label": "Small",
+          "cost": -8,
+          "appliesTo": [
+            "bsf-ligne",
+            "bsf-legere",
+            "bsf-maltese"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "wavering",
+          "label": "Wavering",
+          "cost": -6,
+          "appliesTo": [
+            "bsf-ligne",
+            "bsf-legere",
+            "bsf-maltese"
+          ],
+          "addSpecial": [
+            "Wavering"
+          ]
+        }
+      ],
+      "note": "1 to 3 infantry regiments: up to 3 Line, 1 Légère and 1 Maltese Legion (one in the army), each of 1 to 3 battalions (the Maltese 1 or 2)."
+    },
+    {
+      "id": "bsf-light-cavalry-brigade",
+      "name": "Light Cavalry Brigade",
+      "min": 0,
+      "max": 1,
+      "commanderUnitId": "bsf-cav-cmd",
+      "slots": [
+        {
+          "label": "Light cavalry regiments (1-2)",
+          "unitIds": [
+            "bsf-hussar",
+            "bsf-chasseur",
+            "bsf-guides",
+            "bsf-dromedary"
+          ],
+          "min": 1,
+          "max": 2,
+          "unitLimits": [
+            {
+              "unitId": "bsf-hussar",
+              "max": 1
+            },
+            {
+              "unitId": "bsf-chasseur",
+              "max": 1
+            },
+            {
+              "unitId": "bsf-guides",
+              "max": 1
+            },
+            {
+              "unitId": "bsf-dromedary",
+              "max": 1
+            }
+          ]
+        },
+        {
+          "label": "Horse Artillery Battery",
+          "unitIds": [
+            "bsf-horse-arty"
+          ],
+          "min": 0,
+          "max": 1
+        }
+      ],
+      "requires": {
+        "brigadeTypeIds": [
+          "bsf-infantry-brigade"
+        ],
+        "min": 3
+      },
+      "options": [
+        {
+          "id": "veteran",
+          "label": "Veteran",
+          "cost": 8,
+          "appliesTo": [
+            "bsf-hussar",
+            "bsf-chasseur",
+            "bsf-guides",
+            "bsf-dromedary"
+          ],
+          "addSpecial": [
+            "Reliable",
+            "Elite 5+"
+          ]
+        },
+        {
+          "id": "tough-fighters",
+          "label": "Tough Fighters",
+          "cost": 5,
+          "appliesTo": [
+            "bsf-hussar",
+            "bsf-chasseur",
+            "bsf-guides",
+            "bsf-dromedary"
+          ],
+          "addSpecial": [
+            "Tough Fighter"
+          ]
+        }
+      ],
+      "note": "Only with 3 or more infantry brigades. 1 or 2 regiments, no more than one of each: Hussars, Chasseurs à Cheval, Guides, the Dromedary Regiment."
+    },
+    {
+      "id": "bsf-medium-cavalry-brigade",
+      "name": "Medium Cavalry Brigade",
+      "min": 0,
+      "max": 1,
+      "commanderUnitId": "bsf-cav-cmd",
+      "slots": [
+        {
+          "label": "Dragoon regiments (1-2)",
+          "unitIds": [
+            "bsf-dragoon"
+          ],
+          "min": 1,
+          "max": 2
+        },
+        {
+          "label": "Hussar regiment (if none in the Light Cavalry Brigade)",
+          "unitIds": [
+            "bsf-hussar"
+          ],
+          "min": 0,
+          "max": 1
+        },
+        {
+          "label": "Horse Artillery Battery",
+          "unitIds": [
+            "bsf-horse-arty"
+          ],
+          "min": 0,
+          "max": 1
+        }
+      ],
+      "requires": {
+        "brigadeTypeIds": [
+          "bsf-infantry-brigade"
+        ],
+        "min": 3
+      },
+      "maxBattalions": {
+        "max": 2,
+        "countSlotIndices": [
+          0,
+          1
+        ],
+        "noun": "regiments"
+      },
+      "options": [
+        {
+          "id": "veteran",
+          "label": "Veteran",
+          "cost": 8,
+          "appliesTo": [
+            "bsf-dragoon",
+            "bsf-hussar"
+          ],
+          "addSpecial": [
+            "Reliable",
+            "Elite 5+"
+          ]
+        },
+        {
+          "id": "tough-fighters",
+          "label": "Tough Fighters",
+          "cost": 5,
+          "appliesTo": [
+            "bsf-dragoon",
+            "bsf-hussar"
+          ],
+          "addSpecial": [
+            "Tough Fighter"
+          ]
+        },
+        {
+          "id": "small",
+          "label": "Small",
+          "cost": -8,
+          "appliesTo": [
+            "bsf-dragoon",
+            "bsf-hussar"
+          ],
+          "group": "size",
+          "size": "small"
+        }
+      ],
+      "note": "Only with 3 or more infantry brigades. 1 or 2 regiments: 1 or 2 Dragoons, and a Hussar regiment if the Light Cavalry Brigade has none."
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "bsf-hussar"
+      ],
+      "max": 1,
+      "label": "Hussars (one regiment in the army)"
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "Maximums and minimums are per every 1,000 points unless otherwise stated. The builder applies them as written, which is right for armies up to 1,000 points; scale them up yourself for larger armies.",
+    "Combined Grenadiers: at deployment every battalion of a demi-brigade may detach its grenadier company, making a Tiny (1 battalion), Small (2) or standard (3+) unit of Grenadiers (Reliable, Elite 5+); the battalions lose a Hand-to-Hand die and become Unreliable. They're formed on the table, not bought, so aren't built here.",
+    "The stat table prices Foot Artillery at 27 points; the brigade box adds a battery for 30, which the builder uses.",
+    "Chasseurs à Cheval have no stat line; the builder gives them the Hussars' (they cost the same, 41 points).",
+    "The book has no limit on infantry brigades, so the builder allows any number; the cavalry brigades each need three of them.",
+    "Named generals cost what the book adds for them (Napoleon +100, Desaix +85, Kléber +75, Dumas +35), since a Staff Rating 7 commander is free."
+  ],
+  "specialRules": [
+    "A Marshal's baton in every knapsack: roll each of a commander's personal qualities (Black Powder 1st ed. p. 94): 1 Low, 2-4 Normal, 5-6 High. In 2nd edition, roll one die for him: 1 Low initiative (−1 Command Rating more than 36\" from the C-in-C), 5-6 High (re-roll one order once a game without the C-in-C; +1 Command Rating more if it's a Follow Me).",
+    "Pas de Charge: French infantry in Attack Column are Reliable, and a commander adds +1 to his Staff Rating ordering them in Attack Column (on top of the +1 for a column).",
+    "French infantry: Attack Column, Line, Closed Column and Column of Companies (Clash of Eagles pp. 98, 108), Mixed Formation; Légère also Skirmish and Light Infantry Mixed Formation. Must Form Square only applies in 1801.",
+    "May form Brigade Square (Black Powder p. 91), in place of l'ordre mixte.",
+    "Mounted Infantry (the Dromedary Regiment): mounting or dismounting is an order. A unit may fire the turn it dismounts at −1 to hit. Dismounted, they're infantry skirmishers (3/2/4+/2, Smoothbore Musket), may flee from a charge like horse artillery, and can't counter-charge.",
+    "Both artillery types include howitzers (Black Powder pp. 92-93)."
+  ]
+}

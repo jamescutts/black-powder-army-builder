@@ -1,0 +1,788 @@
+{
+  "id": "army-of-the-beys",
+  "name": "The Army of the Beys",
+  "blurb": "Murad and Ibrahim Bey's Mamelukes of Egypt, 1798-1799: a host of splendid horsemen with Cairo Janissaries, Albanian bashi-bazouks, derbents, fellaheen and entrenched guns.",
+  "flagFile": "/flags/ottoman-empire.svg",
+  "attribution": {
+    "author": "Tim Richardson (The Napoleonic Wargamer)"
+  },
+  "units": [
+    {
+      "id": "bsm-div-cmd",
+      "name": "Divisional Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Staff rating 6",
+          "cost": 0,
+          "staffRating": 6
+        },
+        {
+          "label": "Staff rating 7",
+          "cost": 25,
+          "staffRating": 7
+        },
+        {
+          "label": "Staff rating 8",
+          "cost": 50,
+          "staffRating": 8
+        }
+      ]
+    },
+    {
+      "id": "bsm-cmd-murad",
+      "name": "Murad Bey",
+      "category": "Command",
+      "type": "Named Commander",
+      "armament": "-",
+      "special": [
+        "Staff Rating 9 when ordering cavalry; adds 3 dice to any combat he's in; Aggressive and Decisive",
+        "Swift as the Desert Wind: one brigade of (unarmoured) Mamelukes may outflank, arriving from turn 2 on a hidden die's side, and may not charge the turn it arrives. As C-in-C, his command bands are doubled, so he re-rolls up to 48\" without penalty",
+        "Commander of the Hajj: as C-in-C, every Fellaheen unit may re-roll its Freshly Raised roll, keeping the second"
+      ],
+      "variants": [
+        {
+          "label": "Staff rating 8",
+          "cost": 65,
+          "staffRating": 8,
+          "famous": true
+        }
+      ]
+    },
+    {
+      "id": "bsm-cav-cmd",
+      "name": "Cavalry Commander (Bey)",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Staff rating 6",
+          "cost": 0,
+          "staffRating": 6
+        },
+        {
+          "label": "Staff rating 7",
+          "cost": 25,
+          "staffRating": 7
+        },
+        {
+          "label": "Staff rating 8 (max 1 in the army)",
+          "cost": 50,
+          "staffRating": 8
+        },
+        {
+          "label": "Murad Bey (Staff rating 8)",
+          "cost": 65,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Murad Bey",
+          "special": [
+            "Staff Rating 9 when ordering cavalry; adds 3 dice to any combat he's in; Aggressive and Decisive",
+            "Swift as the Desert Wind: one brigade of (unarmoured) Mamelukes may outflank, arriving from turn 2 on a hidden die's side, and may not charge the turn it arrives. As C-in-C, his command bands are doubled, so he re-rolls up to 48\" without penalty",
+            "Commander of the Hajj: as C-in-C, every Fellaheen unit may re-roll its Freshly Raised roll, keeping the second"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bsm-jan-cmd",
+      "name": "Cairo Janissary Commander (Bey)",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Staff rating 6",
+          "cost": 0,
+          "staffRating": 6
+        },
+        {
+          "label": "Staff rating 7",
+          "cost": 25,
+          "staffRating": 7
+        }
+      ]
+    },
+    {
+      "id": "bsm-irr-cmd",
+      "name": "Irregular Infantry Commander (Bey)",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Staff rating 6",
+          "cost": 0,
+          "staffRating": 6
+        }
+      ]
+    },
+    {
+      "id": "bsm-arty-cmd",
+      "name": "Field Artillery Commander (Bey)",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Staff rating 6",
+          "cost": 0,
+          "staffRating": 6
+        },
+        {
+          "label": "Staff rating 7 (1 in the army)",
+          "cost": 25,
+          "staffRating": 7
+        }
+      ]
+    },
+    {
+      "id": "bsm-cairo-janissary",
+      "name": "Cairo Janissaries",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Janissary",
+        "Cannot Form Square",
+        "Column of Companies",
+        "Fieldworks"
+      ],
+      "cost": 38
+    },
+    {
+      "id": "bsm-fellaheen",
+      "name": "Fellaheen",
+      "category": "Infantry",
+      "type": "Warband",
+      "armament": "Improvised Weapons",
+      "handToHand": "5",
+      "shooting": "1",
+      "morale": "5",
+      "stamina": "4",
+      "special": [
+        "Large",
+        "Freshly Raised",
+        "Fanatic",
+        "Improvised Weapons",
+        "Cannot Form Square",
+        "Fieldworks"
+      ],
+      "cost": 24
+    },
+    {
+      "id": "bsm-azab",
+      "name": "Azabs",
+      "category": "Infantry",
+      "type": "Warband Infantry",
+      "armament": "Swords and Shield",
+      "handToHand": "6",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Tough Fighter",
+        "Fanatic",
+        "May not form square"
+      ],
+      "cost": 32
+    },
+    {
+      "id": "bsm-bashi-bazouk",
+      "name": "Bashi-bazouks",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Festooned",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Skirmisher",
+        "Tough Fighter",
+        "Sharpshooter",
+        "Festooned",
+        "May not form square"
+      ],
+      "cost": 40
+    },
+    {
+      "id": "bsm-derbent",
+      "name": "Derbents",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Musket and Sword",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Mixed Skirmish Formation",
+        "May not form square"
+      ],
+      "cost": 28
+    },
+    {
+      "id": "bsm-mameluke",
+      "name": "Mamelukes",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Sword and Pistols",
+      "handToHand": "6",
+      "morale": "5",
+      "stamina": "3",
+      "special": [
+        "Marauder",
+        "Individual Fighters",
+        "Ferocious Charge",
+        "Fanatics"
+      ],
+      "cost": 36
+    },
+    {
+      "id": "bsm-armoured-mameluke",
+      "name": "Armoured Mamelukes",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Sword and Pistols",
+      "handToHand": "6",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Marauder",
+        "Heavy Cavalry D1",
+        "Individual Fighters",
+        "Ferocious Charge",
+        "Fanatics"
+      ],
+      "cost": 36
+    },
+    {
+      "id": "bsm-azab-horse",
+      "name": "Azab Cavalry",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Sword and Pistols",
+      "handToHand": "5",
+      "shooting": "1",
+      "morale": "5",
+      "stamina": "3",
+      "special": [
+        "Marauder",
+        "Individual Fighters",
+        "May not charge formed enemy"
+      ],
+      "cost": 32
+    },
+    {
+      "id": "bsm-light-guns",
+      "name": "Light Gun Battery",
+      "category": "Artillery",
+      "type": "Smoothbore Artillery",
+      "armament": "Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "4",
+      "stamina": "1",
+      "special": [
+        "Marauder",
+        "Horse Artillery",
+        "Poor Powder",
+        "Crossfire"
+      ],
+      "cost": 27
+    },
+    {
+      "id": "bsm-field-split",
+      "name": "Field Battery (split)",
+      "category": "Artillery",
+      "type": "Smoothbore Artillery",
+      "armament": "Heavy Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Poor Powder",
+        "Crossfire",
+        "Fieldworks"
+      ],
+      "cost": 30
+    },
+    {
+      "id": "bsm-field-full",
+      "name": "Field Battery (full)",
+      "category": "Artillery",
+      "type": "Smoothbore Artillery",
+      "armament": "Heavy Cannon",
+      "handToHand": "1",
+      "shooting": "4-3-2",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Large Battery",
+        "Poor Powder",
+        "Crossfire",
+        "Fieldworks"
+      ],
+      "cost": 38
+    }
+  ],
+  "brigades": [
+    {
+      "id": "bsm-light-cavalry-brigade",
+      "name": "Light Cavalry Brigade",
+      "min": 1,
+      "max": 4,
+      "commanderUnitId": "bsm-cav-cmd",
+      "slots": [
+        {
+          "label": "Mamelukes (1-6) or Azab cavalry (1-4)",
+          "unitIds": [
+            "bsm-mameluke",
+            "bsm-azab-horse"
+          ],
+          "min": 1,
+          "max": 6,
+          "singleUnitType": true,
+          "unitLimits": [
+            {
+              "unitId": "bsm-azab-horse",
+              "max": 4
+            }
+          ]
+        },
+        {
+          "label": "Light Gun Battery",
+          "unitIds": [
+            "bsm-light-guns"
+          ],
+          "min": 0,
+          "max": 1
+        }
+      ],
+      "options": [
+        {
+          "id": "tough-fighters",
+          "label": "Tough Fighters",
+          "cost": 5,
+          "appliesTo": [
+            "bsm-mameluke",
+            "bsm-azab-horse"
+          ],
+          "addSpecial": [
+            "Tough Fighter"
+          ],
+          "share": {
+            "fraction": 0.5
+          },
+          "sizeCost": {
+            "large": 8
+          }
+        },
+        {
+          "id": "large",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "bsm-mameluke",
+            "bsm-azab-horse"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "small",
+          "label": "Small",
+          "cost": -8,
+          "appliesTo": [
+            "bsm-mameluke",
+            "bsm-azab-horse"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "wavering",
+          "label": "Wavering",
+          "cost": -8,
+          "appliesTo": [
+            "bsm-mameluke",
+            "bsm-azab-horse"
+          ],
+          "addSpecial": [
+            "Wavering"
+          ]
+        },
+        {
+          "id": "camels",
+          "label": "Camels",
+          "cost": 4,
+          "appliesTo": [
+            "bsm-azab-horse"
+          ],
+          "sizeCost": {
+            "large": 7
+          },
+          "addSpecial": [
+            "Camels"
+          ],
+          "statBonus": {
+            "shooting": 1
+          },
+          "limit": {
+            "share": {
+              "fraction": 0.5
+            }
+          }
+        }
+      ],
+      "note": "1 to 6 Mamelukes, or 1 to 4 Azab cavalry. Brigades of Mamelukes must outnumber those without."
+    },
+    {
+      "id": "bsm-medium-cavalry-brigade",
+      "name": "Medium Cavalry Brigade",
+      "min": 0,
+      "max": 1,
+      "commanderUnitId": "bsm-cav-cmd",
+      "slots": [
+        {
+          "label": "Armoured Mamelukes (1-4)",
+          "unitIds": [
+            "bsm-armoured-mameluke"
+          ],
+          "min": 1,
+          "max": 4
+        }
+      ],
+      "options": [
+        {
+          "id": "veteran",
+          "label": "Veteran",
+          "cost": 8,
+          "appliesTo": [
+            "bsm-armoured-mameluke"
+          ],
+          "addSpecial": [
+            "Reliable",
+            "Elite 5+"
+          ],
+          "limit": {
+            "max": 1
+          },
+          "sizeCost": {
+            "large": 11
+          }
+        },
+        {
+          "id": "large",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "bsm-armoured-mameluke"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "small",
+          "label": "Small",
+          "cost": -8,
+          "appliesTo": [
+            "bsm-armoured-mameluke"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "wavering",
+          "label": "Wavering",
+          "cost": -8,
+          "appliesTo": [
+            "bsm-armoured-mameluke"
+          ],
+          "addSpecial": [
+            "Wavering"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bsm-janissary-brigade",
+      "name": "Cairo Janissary Brigade",
+      "min": 0,
+      "max": 2,
+      "commanderUnitId": "bsm-jan-cmd",
+      "slots": [
+        {
+          "label": "Ortas of Cairo Janissaries (1-2)",
+          "unitIds": [],
+          "min": 0,
+          "max": 0,
+          "regiment": {
+            "label": "Orta of Cairo Janissaries",
+            "min": 1,
+            "max": 2,
+            "slots": [
+              {
+                "label": "Cairo Janissaries (2 units)",
+                "unitIds": [
+                  "bsm-cairo-janissary"
+                ],
+                "min": 2,
+                "max": 2
+              }
+            ]
+          }
+        },
+        {
+          "label": "Bashi-bazouks",
+          "unitIds": [
+            "bsm-bashi-bazouk"
+          ],
+          "min": 0,
+          "max": 1
+        }
+      ],
+      "options": [
+        {
+          "id": "large",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "bsm-cairo-janissary"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "small",
+          "label": "Small",
+          "cost": -8,
+          "appliesTo": [
+            "bsm-cairo-janissary",
+            "bsm-bashi-bazouk"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "wavering",
+          "label": "Wavering",
+          "cost": -8,
+          "appliesTo": [
+            "bsm-cairo-janissary",
+            "bsm-bashi-bazouk"
+          ],
+          "addSpecial": [
+            "Wavering"
+          ]
+        },
+        {
+          "id": "freshly-raised",
+          "label": "Freshly Raised",
+          "cost": -5,
+          "appliesTo": [
+            "bsm-cairo-janissary",
+            "bsm-bashi-bazouk"
+          ],
+          "addSpecial": [
+            "Freshly Raised"
+          ]
+        }
+      ],
+      "note": "1 or 2 ortas, each of 2 units of Cairo Janissaries, and up to 1 unit of Bashi-bazouks."
+    },
+    {
+      "id": "bsm-irregular-brigade",
+      "name": "Irregular Infantry Brigade",
+      "min": 0,
+      "max": 2,
+      "commanderUnitId": "bsm-irr-cmd",
+      "slots": [
+        {
+          "label": "Derbents (0-4)",
+          "unitIds": [
+            "bsm-derbent"
+          ],
+          "min": 0,
+          "max": 4
+        },
+        {
+          "label": "Azabs (0-4)",
+          "unitIds": [
+            "bsm-azab"
+          ],
+          "min": 0,
+          "max": 4
+        }
+      ],
+      "maxBattalions": {
+        "min": 1,
+        "max": 8,
+        "noun": "units"
+      },
+      "options": [
+        {
+          "id": "veteran",
+          "label": "Veteran",
+          "cost": 8,
+          "appliesTo": [
+            "bsm-derbent",
+            "bsm-azab"
+          ],
+          "addSpecial": [
+            "Reliable",
+            "Elite 5+"
+          ],
+          "sizeCost": {
+            "large": 11
+          }
+        },
+        {
+          "id": "large",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "bsm-derbent",
+            "bsm-azab"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "tough-fighters",
+          "label": "Tough Fighters",
+          "cost": 5,
+          "appliesTo": [
+            "bsm-derbent"
+          ],
+          "addSpecial": [
+            "Tough Fighter"
+          ],
+          "sizeCost": {
+            "large": 8
+          }
+        },
+        {
+          "id": "small",
+          "label": "Small",
+          "cost": -8,
+          "appliesTo": [
+            "bsm-derbent",
+            "bsm-azab"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "wavering",
+          "label": "Wavering",
+          "cost": -8,
+          "appliesTo": [
+            "bsm-derbent",
+            "bsm-azab"
+          ],
+          "addSpecial": [
+            "Wavering"
+          ]
+        },
+        {
+          "id": "freshly-raised",
+          "label": "Freshly Raised",
+          "cost": -5,
+          "appliesTo": [
+            "bsm-derbent",
+            "bsm-azab"
+          ],
+          "addSpecial": [
+            "Freshly Raised"
+          ]
+        }
+      ],
+      "note": "Up to 4 Derbents and up to 4 Azabs. Greek sailors can be fielded as Veteran Derbents."
+    },
+    {
+      "id": "bsm-fellaheen-brigade",
+      "name": "Fellaheen Brigade",
+      "min": 0,
+      "max": 3,
+      "commanderUnitId": "bsm-irr-cmd",
+      "slots": [
+        {
+          "label": "Fellaheen (1-6)",
+          "unitIds": [
+            "bsm-fellaheen"
+          ],
+          "min": 1,
+          "max": 6
+        }
+      ]
+    },
+    {
+      "id": "bsm-artillery-brigade",
+      "name": "Field Artillery Brigade",
+      "min": 0,
+      "max": 2,
+      "commanderUnitId": "bsm-arty-cmd",
+      "slots": [
+        {
+          "label": "Field Battery (full)",
+          "unitIds": [
+            "bsm-field-full"
+          ],
+          "min": 0,
+          "max": 1
+        },
+        {
+          "label": "Field Batteries (split)",
+          "unitIds": [
+            "bsm-field-split"
+          ],
+          "min": 0,
+          "max": 2
+        }
+      ],
+      "maxBattalions": {
+        "min": 1,
+        "max": 2,
+        "noun": "batteries"
+      },
+      "maxRatio": {
+        "brigadeTypeIds": [
+          "bsm-light-cavalry-brigade",
+          "bsm-medium-cavalry-brigade"
+        ],
+        "ratio": 1
+      },
+      "note": "1 or 2 batteries: up to 1 full and up to 2 split. No more Field Artillery Brigades than Mameluke brigades; only one Field Artillery Commander may be Staff Rating 7."
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "Maximums and minimums are per every 1,000 points unless otherwise stated. The builder applies them as written, which is right for armies up to 1,000 points; scale them up yourself for larger armies.",
+    "At least half the army's units (rounding up) must be Mamelukes, and Light Cavalry Brigades of Mamelukes must outnumber those of Azabs. The builder doesn't check either.",
+    "Only one Bey in the army may be Staff Rating 8, and only one Field Artillery Commander Staff Rating 7. The builder doesn't check these.",
+    "The brigade boxes and the stat table disagree on some points; the builder uses the boxes: Derbents 28 (table 42), Azab cavalry 32 (table 38) and Camelry +4 (table 39), Armoured Mamelukes 36 (table 42).",
+    "Murad Bey costs what the book adds for him (+65 points), since a Staff Rating 6 commander is free."
+  ],
+  "specialRules": [
+    "Victory or martyrdom: Mameluke units with a commander attached never take Break Tests from closing or artillery fire, and can't be Disordered by closing fire.",
+    "Crazy Heads: on a blunder (double 6), the commander and his brigade's cavalry that haven't moved act as a 6 on the Blunder Table, and its infantry stay put, Disordered. A commander gets +1 Command Rating to order cavalry to charge.",
+    "Static commander: in a scenario that picks the defender at random, this army always defends. Once deployed, the C-in-C may not move, but he ignores distance penalties to 24\" (not 12\") for a commander who can see him.",
+    "Fieldworks: infantry may start the game in fieldworks, and artillery deployed in them is Immobile. They count as hard cover (+2 to saves against shots crossing their front), but a voluntary order to leave them is at −1. As defender, at least half the infantry must start entrenched.",
+    "Janissary: Elite 5+ (unless the unit has another Elite), Baktasi, Tough Fighter, but Unreliable.",
+    "Festooned: count as having muskets and rifles to shoot and pistols and swords in hand-to-hand, and are never unarmed.",
+    "Improvised Weapons: −1 to hit shooting and in hand-to-hand; shooting counts as smoothbore muskets.",
+    "Individual Fighters: they get no +1 for charging cavalry that charged or counter-charged them, but cavalry following up in a pursuit get no +1 against them either.",
+    "Camels: enemy cavalry not on camels get no charge bonus against them.",
+    "May not charge formed enemy: Azab cavalry may not charge formed, unshaken enemy in the front (see Clash of Eagles' Cossack rules).",
+    "Mameluke artillery: Poor Powder (−1 to hit, stacking with long range), Crossfire (fire from outside a target's 90° front arc counts as enfilading) and Fieldworks."
+  ]
+}

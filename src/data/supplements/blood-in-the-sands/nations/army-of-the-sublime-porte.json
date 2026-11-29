@@ -1,0 +1,1830 @@
+{
+  "id": "army-of-the-sublime-porte",
+  "name": "The Army of the Sublime Porte",
+  "blurb": "Sultan Selim III's armies at Mount Tabor, Acre and Abukir, 1799-1801: janissary ortas and the new Nizâm-ı Cedîd, sekban irregulars, Sipahi and Deli horse, and enormous guns.",
+  "flagFile": "/flags/ottoman-empire.svg",
+  "attribution": {
+    "author": "Tim Richardson (The Napoleonic Wargamer)"
+  },
+  "units": [
+    {
+      "id": "bso-div-cmd",
+      "name": "Divisional Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Staff rating 6",
+          "cost": 0,
+          "staffRating": 6
+        },
+        {
+          "label": "Staff rating 7",
+          "cost": 25,
+          "staffRating": 7
+        },
+        {
+          "label": "Staff rating 8",
+          "cost": 50,
+          "staffRating": 8
+        },
+        {
+          "label": "Staff rating 6, the Sultan",
+          "cost": 25,
+          "staffRating": 6
+        },
+        {
+          "label": "Staff rating 7, the Sultan",
+          "cost": 50,
+          "staffRating": 7
+        },
+        {
+          "label": "Staff rating 8, the Sultan",
+          "cost": 75,
+          "staffRating": 8
+        }
+      ],
+      "special": [
+        "The Sultan (+25 points): all commanders get +1 to their C-in-C re-rolls, and Solaks and Guard Cavalry may be taken"
+      ]
+    },
+    {
+      "id": "bso-cmd-seid-mustafa",
+      "name": "Seid Mustafa Bey",
+      "category": "Command",
+      "type": "Named Commander",
+      "armament": "-",
+      "special": [
+        "Adds 2 dice to any combat he's in; Defensive",
+        "Hold the Line: units within 12\" of him in fortifications or defended positions may re-roll either or both dice of their first Morale test; at least half the army (two thirds as defender) must start in fieldworks",
+        "Rigid Command: he may only use his re-roll on units in prepared defences",
+        "At the Bey's Pleasure: he may never give Follow Me orders and moves at most 24\" a turn, but commanders count as 12\" closer to him for his re-roll"
+      ],
+      "variants": [
+        {
+          "label": "Staff rating 8",
+          "cost": 75,
+          "staffRating": 8,
+          "famous": true
+        }
+      ]
+    },
+    {
+      "id": "bso-cmd-mehmet-ali",
+      "name": "Mohammed Ali Pasha",
+      "category": "Command",
+      "type": "Named Commander",
+      "armament": "-",
+      "special": [
+        "Adds 1 die to any combat he's in; Defensive and Decisive",
+        "The Pasha's Eye: he may use his re-roll on an order that passed, keeping the second roll",
+        "Men of Many Nations: if his re-roll orders two or more types of unit (not Mamelukes or Janissaries), they're Reliable for it",
+        "By the Pasha's Command: once a game, at the start of the Command phase, Derbents that can see him may make an initiative move, even when Disordered, and may still be ordered as usual"
+      ],
+      "variants": [
+        {
+          "label": "Staff rating 8",
+          "cost": 75,
+          "staffRating": 8,
+          "famous": true
+        }
+      ]
+    },
+    {
+      "id": "bso-aga",
+      "name": "Janissary Odjak Commander (Aga)",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Staff rating 6",
+          "cost": 0,
+          "staffRating": 6
+        },
+        {
+          "label": "Staff rating 7",
+          "cost": 25,
+          "staffRating": 7
+        },
+        {
+          "label": "Staff rating 8 (max 1 in the army)",
+          "cost": 50,
+          "staffRating": 8
+        }
+      ]
+    },
+    {
+      "id": "bso-binbasi",
+      "name": "Nizâm-ı Cedîd Commander (Binbaşı)",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Staff rating 6",
+          "cost": 0,
+          "staffRating": 6
+        },
+        {
+          "label": "Staff rating 7",
+          "cost": 25,
+          "staffRating": 7
+        }
+      ]
+    },
+    {
+      "id": "bso-sekbanbasi",
+      "name": "Sekban Commander (Sekbanbaşı)",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Staff rating 6",
+          "cost": 0,
+          "staffRating": 6
+        },
+        {
+          "label": "Staff rating 7",
+          "cost": 25,
+          "staffRating": 7
+        },
+        {
+          "label": "Staff rating 8 (max 1 in the army)",
+          "cost": 50,
+          "staffRating": 8
+        }
+      ]
+    },
+    {
+      "id": "bso-pasha",
+      "name": "Turkish Guard Commander (Pasha)",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Staff rating 6",
+          "cost": 0,
+          "staffRating": 6
+        },
+        {
+          "label": "Staff rating 7",
+          "cost": 25,
+          "staffRating": 7
+        },
+        {
+          "label": "Staff rating 8 (max 1 in the army)",
+          "cost": 50,
+          "staffRating": 8
+        }
+      ]
+    },
+    {
+      "id": "bso-bey",
+      "name": "Cavalry Commander (Bey)",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Staff rating 6",
+          "cost": 0,
+          "staffRating": 6
+        },
+        {
+          "label": "Staff rating 7",
+          "cost": 25,
+          "staffRating": 7
+        }
+      ]
+    },
+    {
+      "id": "bso-militia-bey",
+      "name": "Irregular Infantry Commander (Bey)",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Staff rating 6",
+          "cost": 0,
+          "staffRating": 6
+        }
+      ]
+    },
+    {
+      "id": "bso-arty-binbasi",
+      "name": "Artillery Commander (Binbaşı)",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Staff rating 6",
+          "cost": 0,
+          "staffRating": 6
+        },
+        {
+          "label": "Staff rating 7",
+          "cost": 25,
+          "staffRating": 7
+        }
+      ]
+    },
+    {
+      "id": "bso-kazan",
+      "name": "Kazan",
+      "category": "Support",
+      "type": "Brigade Upgrade",
+      "armament": "-",
+      "morale": "-",
+      "stamina": "-",
+      "special": [
+        "Placed with the brigade commander. Once, a unit of his that fails a Morale test (6 or less) may count it as 7+; on 4 or less it must"
+      ],
+      "cost": 25
+    },
+    {
+      "id": "bso-benluk",
+      "name": "Janissaries (Benluk)",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket and Sword",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Janissary",
+        "Cannot Form Square",
+        "Column of Companies",
+        "Fieldworks"
+      ],
+      "cost": 42
+    },
+    {
+      "id": "bso-solak",
+      "name": "Janissaries (Solak)",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket and Sword",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Janissary",
+        "Elite 4+",
+        "Cannot Form Square",
+        "Column of Companies",
+        "Fieldworks"
+      ],
+      "cost": 44
+    },
+    {
+      "id": "bso-djemaat",
+      "name": "Janissaries (Djemaat)",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket and Sword",
+      "handToHand": "5",
+      "shooting": "2",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Janissary",
+        "Cannot Form Square",
+        "Column of Companies",
+        "Fieldworks"
+      ],
+      "cost": 36
+    },
+    {
+      "id": "bso-coroudjis",
+      "name": "Janissaries (Coroudjis)",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket and Sword",
+      "handToHand": "5",
+      "shooting": "2",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Janissary",
+        "Skirmish",
+        "Cannot Form Square",
+        "Column of Companies",
+        "Fieldworks"
+      ],
+      "cost": 40
+    },
+    {
+      "id": "bso-oglan",
+      "name": "Janissaries (Oglans)",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket and Sword",
+      "handToHand": "5",
+      "shooting": "2",
+      "morale": "5",
+      "stamina": "3",
+      "special": [
+        "Baktasi",
+        "Elite 6+",
+        "Cannot Form Square",
+        "Column of Companies",
+        "Fieldworks"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "bso-nizam",
+      "name": "Nizâm-ı Cedîd",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "New Army",
+        "Must Form Square",
+        "Column of Companies",
+        "Lacking Initiative",
+        "Fieldworks"
+      ],
+      "cost": 36
+    },
+    {
+      "id": "bso-bashi-bazouk",
+      "name": "Bashi-bazouks",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Festooned",
+      "handToHand": "5",
+      "shooting": "2",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Mixed Rifle Formation",
+        "Tough Fighter",
+        "Sharpshooter",
+        "Festooned"
+      ],
+      "cost": 42
+    },
+    {
+      "id": "bso-reyas",
+      "name": "Reyas",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Jezail and Sword",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Small",
+        "Skirmisher",
+        "Sharpshooter",
+        "Mixed Rifle Formation",
+        "Jezails count as rifles"
+      ],
+      "cost": 22
+    },
+    {
+      "id": "bso-azab",
+      "name": "Azabs",
+      "category": "Infantry",
+      "type": "Warband Infantry",
+      "armament": "Sword and Shield",
+      "handToHand": "6",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Tough Fighter",
+        "Fanatic"
+      ],
+      "cost": 32
+    },
+    {
+      "id": "bso-derbent",
+      "name": "Derbents",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Muskets and Sword",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Mixed Skirmish Formation"
+      ],
+      "cost": 42
+    },
+    {
+      "id": "bso-fellaheen",
+      "name": "Fellaheen",
+      "category": "Infantry",
+      "type": "Warband Infantry",
+      "armament": "Improvised Weapons",
+      "handToHand": "5",
+      "shooting": "1",
+      "morale": "5",
+      "stamina": "4",
+      "special": [
+        "Large",
+        "Freshly Raised",
+        "Fanatic",
+        "Improvised Weapons"
+      ],
+      "cost": 24
+    },
+    {
+      "id": "bso-cairo-janissary",
+      "name": "Cairo Janissaries",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Janissary",
+        "Cannot Form Square",
+        "Column of Companies",
+        "Fieldworks"
+      ],
+      "cost": 38
+    },
+    {
+      "id": "bso-guard-cavalry",
+      "name": "Guard Cavalry",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Lance, Sword and Pistol or Bow",
+      "handToHand": "8",
+      "shooting": "1",
+      "morale": "3",
+      "stamina": "3",
+      "special": [
+        "Elite 4+",
+        "Individual Fighters",
+        "Ferocious Charge",
+        "Lance"
+      ],
+      "cost": 54
+    },
+    {
+      "id": "bso-sipahi",
+      "name": "Sipahi",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Lance, Sword, Pistols or Bow",
+      "handToHand": "5",
+      "shooting": "1",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Individual Fighters",
+        "Ferocious Charge",
+        "Lance"
+      ],
+      "cost": 38
+    },
+    {
+      "id": "bso-sipahi-large",
+      "name": "Sipahi (Large)",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Lance, Sword, Pistols or Bow",
+      "handToHand": "7",
+      "shooting": "1",
+      "morale": "4",
+      "stamina": "4",
+      "special": [
+        "Individual Fighters",
+        "Ferocious Charge",
+        "Lance",
+        "Large"
+      ],
+      "cost": 42
+    },
+    {
+      "id": "bso-istanbul-sipahi",
+      "name": "Istanbul Sipahi",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Lance, Sword, Pistols or Bow",
+      "handToHand": "6",
+      "shooting": "1",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Ferocious Charge",
+        "Lance"
+      ],
+      "cost": 44
+    },
+    {
+      "id": "bso-istanbul-sipahi-large",
+      "name": "Istanbul Sipahi (Large)",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Lance, Sword, Pistols or Bow",
+      "handToHand": "8",
+      "shooting": "1",
+      "morale": "4",
+      "stamina": "4",
+      "special": [
+        "Ferocious Charge",
+        "Lance",
+        "Large"
+      ],
+      "cost": 48
+    },
+    {
+      "id": "bso-deli",
+      "name": "Deli",
+      "category": "Cavalry",
+      "type": "Irregular Cavalry",
+      "armament": "Lance, Sword, Pistols or Bow",
+      "handToHand": "6",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Individual Fighters",
+        "Ferocious Charge",
+        "Marauder",
+        "Lance"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "bso-arab-horse",
+      "name": "Arab Cavalry",
+      "category": "Cavalry",
+      "type": "Irregular Cavalry",
+      "armament": "Sword, Pistols",
+      "handToHand": "5",
+      "shooting": "1",
+      "morale": "5",
+      "stamina": "3",
+      "special": [
+        "Marauder",
+        "Individual Fighters",
+        "May not charge formed enemy"
+      ],
+      "cost": 30
+    },
+    {
+      "id": "bso-arab-camel",
+      "name": "Arab Camelry",
+      "category": "Cavalry",
+      "type": "Irregular Cavalry",
+      "armament": "Muskets and Sword",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Marauder",
+        "Individual Fighters",
+        "Camels",
+        "May not charge formed enemy"
+      ],
+      "cost": 36
+    },
+    {
+      "id": "bso-yorouk",
+      "name": "Yorouks",
+      "category": "Cavalry",
+      "type": "Irregular Cavalry",
+      "armament": "Sword, Pistols",
+      "handToHand": "5",
+      "shooting": "1",
+      "morale": "5",
+      "stamina": "3",
+      "special": [
+        "Marauder",
+        "Individual Fighters",
+        "May not charge formed enemy"
+      ],
+      "cost": 28
+    },
+    {
+      "id": "bso-mounted-bashi-bazouk",
+      "name": "Mounted Bashi-bazouks (as Yorouks)",
+      "category": "Cavalry",
+      "type": "Irregular Cavalry",
+      "armament": "Sword, Pistols",
+      "handToHand": "5",
+      "shooting": "1",
+      "morale": "5",
+      "stamina": "3",
+      "special": [
+        "Marauder",
+        "Individual Fighters",
+        "May not charge formed enemy"
+      ],
+      "cost": 28
+    },
+    {
+      "id": "bso-mameluke",
+      "name": "Mamelukes",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Sword and Pistols",
+      "handToHand": "6",
+      "morale": "5",
+      "stamina": "3",
+      "special": [
+        "Individual Fighters",
+        "Marauder"
+      ],
+      "cost": 36
+    },
+    {
+      "id": "bso-armoured-mameluke",
+      "name": "Armoured Mamelukes",
+      "category": "Cavalry",
+      "type": "Irregular Cavalry",
+      "armament": "Sword and Pistol",
+      "handToHand": "5",
+      "shooting": "1",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Individual Fighters",
+        "Ferocious Charge",
+        "Heavy Cavalry D1"
+      ],
+      "cost": 40
+    },
+    {
+      "id": "bso-light-guns",
+      "name": "Light Gun Battery",
+      "category": "Artillery",
+      "type": "Smoothbore Artillery",
+      "armament": "Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "4",
+      "stamina": "1",
+      "special": [
+        "Marauder",
+        "Horse Artillery"
+      ],
+      "cost": 27
+    },
+    {
+      "id": "bso-div-light-guns",
+      "name": "Light Gun Battery",
+      "category": "Artillery",
+      "type": "Smoothbore Artillery",
+      "armament": "Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "4",
+      "stamina": "1",
+      "special": [
+        "Marauder",
+        "Horse Artillery"
+      ],
+      "cost": 20
+    },
+    {
+      "id": "bso-light-mortar",
+      "name": "Light Mortar Battery",
+      "category": "Artillery",
+      "type": "Smoothbore Mortar",
+      "armament": "Field Mortar",
+      "handToHand": "1",
+      "shooting": "3-3-3",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Curtain Barrage",
+        "Large Battery",
+        "Immobile",
+        "Poor Powder",
+        "Crossfire",
+        "Fieldworks"
+      ],
+      "cost": 20
+    },
+    {
+      "id": "bso-field-full",
+      "name": "Field Battery (full)",
+      "category": "Artillery",
+      "type": "Smoothbore Artillery",
+      "armament": "Heavy Cannon",
+      "handToHand": "1",
+      "shooting": "4-3-2",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Large Battery",
+        "Poor Powder",
+        "Crossfire",
+        "Fieldworks"
+      ],
+      "cost": 42
+    },
+    {
+      "id": "bso-medium-mortar",
+      "name": "Medium Mortar Battery",
+      "category": "Artillery",
+      "type": "Smoothbore Mortar",
+      "armament": "Field Mortar",
+      "handToHand": "1",
+      "shooting": "4-4-4",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Curtain Barrage",
+        "Large Battery",
+        "Immobile",
+        "Poor Powder",
+        "Crossfire",
+        "Fieldworks"
+      ],
+      "cost": 42
+    },
+    {
+      "id": "bso-position",
+      "name": "Position Battery",
+      "category": "Artillery",
+      "type": "Smoothbore Artillery",
+      "armament": "Enormous Cannon",
+      "handToHand": "2",
+      "shooting": "6-3-2",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Enormous Gun",
+        "Poor Powder",
+        "Crossfire",
+        "Fieldworks"
+      ],
+      "cost": 52
+    },
+    {
+      "id": "bso-heavy-mortar",
+      "name": "Heavy Mortar Battery",
+      "category": "Artillery",
+      "type": "Smoothbore Mortar",
+      "armament": "Siege Mortar",
+      "handToHand": "1",
+      "shooting": "5-5-5",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Curtain Barrage",
+        "Large Battery",
+        "Siege Mortar",
+        "Immobile",
+        "Poor Powder",
+        "Crossfire",
+        "Fieldworks"
+      ],
+      "cost": 52
+    }
+  ],
+  "brigades": [
+    {
+      "id": "bso-guard-janissary-brigade",
+      "name": "Guard Janissary Brigade",
+      "min": 0,
+      "max": 1,
+      "commanderUnitId": "bso-aga",
+      "slots": [
+        {
+          "label": "Kazan",
+          "unitIds": [
+            "bso-kazan"
+          ],
+          "min": 0,
+          "max": 1
+        },
+        {
+          "label": "Orta of Benluk Janissaries (0-4)",
+          "unitIds": [],
+          "min": 0,
+          "max": 0,
+          "regiment": {
+            "label": "Orta of Benluk Janissaries",
+            "min": 0,
+            "max": 4,
+            "slots": [
+              {
+                "label": "Oda (battalions, 1-2)",
+                "unitIds": [
+                  "bso-benluk"
+                ],
+                "min": 1,
+                "max": 2
+              }
+            ]
+          }
+        },
+        {
+          "label": "Orta of Solak Janissaries (0-4)",
+          "unitIds": [],
+          "min": 0,
+          "max": 0,
+          "regiment": {
+            "label": "Orta of Solak Janissaries",
+            "min": 0,
+            "max": 4,
+            "slots": [
+              {
+                "label": "Oda (battalions, 1-2)",
+                "unitIds": [
+                  "bso-solak"
+                ],
+                "min": 1,
+                "max": 2
+              }
+            ]
+          }
+        }
+      ],
+      "maxRegimentsTotal": {
+        "slotIndices": [
+          1,
+          2
+        ],
+        "min": 1,
+        "max": 4
+      },
+      "maxChoices": {
+        "max": 1,
+        "choices": [
+          {
+            "slotIndex": 1
+          },
+          {
+            "slotIndex": 2
+          }
+        ],
+        "label": "Benluks or Solaks"
+      },
+      "options": [
+        {
+          "id": "large",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "bso-benluk",
+            "bso-solak"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "baktasi",
+          "label": "Baktasi",
+          "cost": 6,
+          "appliesTo": [
+            "bso-benluk",
+            "bso-solak"
+          ],
+          "sizeCost": {
+            "large": 9
+          },
+          "addSpecial": [
+            "Baktasi"
+          ]
+        }
+      ],
+      "note": "1 to 4 ortas, of Benluks or of Solaks, each of 1 or 2 oda. Solaks only in an army led by the Sultan."
+    },
+    {
+      "id": "bso-janissary-brigade",
+      "name": "Janissary Brigade",
+      "min": 0,
+      "max": 4,
+      "commanderUnitId": "bso-aga",
+      "slots": [
+        {
+          "label": "Kazan",
+          "unitIds": [
+            "bso-kazan"
+          ],
+          "min": 0,
+          "max": 1
+        },
+        {
+          "label": "Orta of Djemaat Janissaries (0-4)",
+          "unitIds": [],
+          "min": 0,
+          "max": 0,
+          "regiment": {
+            "label": "Orta of Djemaat Janissaries",
+            "min": 0,
+            "max": 4,
+            "slots": [
+              {
+                "label": "Oda (battalions, 1-2)",
+                "unitIds": [
+                  "bso-djemaat"
+                ],
+                "min": 1,
+                "max": 2
+              }
+            ]
+          }
+        },
+        {
+          "label": "Orta of Coroudjis Janissaries (0-3)",
+          "unitIds": [],
+          "min": 0,
+          "max": 0,
+          "regiment": {
+            "label": "Orta of Coroudjis Janissaries",
+            "min": 0,
+            "max": 3,
+            "slots": [
+              {
+                "label": "Oda (battalions, 1-2)",
+                "unitIds": [
+                  "bso-coroudjis"
+                ],
+                "min": 1,
+                "max": 2
+              }
+            ]
+          }
+        },
+        {
+          "label": "Orta of Oglan Janissaries (0-3)",
+          "unitIds": [],
+          "min": 0,
+          "max": 0,
+          "regiment": {
+            "label": "Orta of Oglan Janissaries",
+            "min": 0,
+            "max": 3,
+            "slots": [
+              {
+                "label": "Oda (battalions, 1-2)",
+                "unitIds": [
+                  "bso-oglan"
+                ],
+                "min": 1,
+                "max": 2
+              }
+            ]
+          }
+        },
+        {
+          "label": "Reyas or Bashi-bazouks",
+          "unitIds": [
+            "bso-reyas",
+            "bso-bashi-bazouk"
+          ],
+          "min": 0,
+          "max": 2,
+          "unitLimits": [
+            {
+              "unitId": "bso-reyas",
+              "max": 1
+            }
+          ],
+          "singleUnitType": true
+        },
+        {
+          "label": "Light Gun Battery",
+          "unitIds": [
+            "bso-light-guns"
+          ],
+          "min": 0,
+          "max": 1
+        }
+      ],
+      "maxRegimentsTotal": {
+        "slotIndices": [
+          1,
+          2,
+          3
+        ],
+        "min": 1,
+        "max": 4
+      },
+      "maxChoices": {
+        "max": 1,
+        "choices": [
+          {
+            "slotIndex": 1
+          },
+          {
+            "slotIndex": 2
+          },
+          {
+            "slotIndex": 3
+          }
+        ],
+        "label": "one type of orta"
+      },
+      "options": [
+        {
+          "id": "large",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "bso-djemaat",
+            "bso-coroudjis",
+            "bso-oglan"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "small",
+          "label": "Small",
+          "cost": -8,
+          "appliesTo": [
+            "bso-djemaat",
+            "bso-coroudjis",
+            "bso-oglan"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "tough-fighters",
+          "label": "Tough Fighters",
+          "cost": 5,
+          "appliesTo": [
+            "bso-djemaat",
+            "bso-coroudjis"
+          ],
+          "addSpecial": [
+            "Tough Fighter"
+          ]
+        },
+        {
+          "id": "baktasi",
+          "label": "Baktasi",
+          "cost": 6,
+          "appliesTo": [
+            "bso-djemaat",
+            "bso-coroudjis",
+            "bso-oglan"
+          ],
+          "sizeCost": {
+            "large": 9
+          },
+          "addSpecial": [
+            "Baktasi"
+          ]
+        },
+        {
+          "id": "99th-orta",
+          "label": "99th Orta",
+          "cost": 12,
+          "appliesTo": [
+            "bso-djemaat"
+          ],
+          "sizeCost": {
+            "large": 16
+          },
+          "scope": "regiment",
+          "addSpecial": [
+            "Baktasi (permanent: never lost, and no Morale test if its re-roll is a 1)"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          }
+        },
+        {
+          "id": "wavering",
+          "label": "Wavering",
+          "cost": -8,
+          "appliesTo": [
+            "bso-djemaat",
+            "bso-coroudjis",
+            "bso-oglan"
+          ],
+          "scope": "regiment",
+          "addSpecial": [
+            "Wavering"
+          ]
+        }
+      ],
+      "note": "1 to 4 ortas of Djemaat, or 1 to 3 of Coroudjis, or 1 to 3 of Oglans, each of 1 or 2 oda. Up to 1 unit of Reyas or 2 of Bashi-bazouks, and a Light Gun Battery. One Djemaat orta in the army may be the 99th."
+    },
+    {
+      "id": "bso-nizam-brigade",
+      "name": "Nizâm-ı Cedîd Brigade",
+      "min": 0,
+      "max": 4,
+      "commanderUnitId": "bso-binbasi",
+      "slots": [
+        {
+          "label": "Ortas of Nizâm-ı Cedîd (1-3)",
+          "unitIds": [],
+          "min": 0,
+          "max": 0,
+          "regiment": {
+            "label": "Orta of Nizâm-ı Cedîd",
+            "min": 1,
+            "max": 3,
+            "slots": [
+              {
+                "label": "Tabur (battalions, 1-2)",
+                "unitIds": [
+                  "bso-nizam"
+                ],
+                "min": 1,
+                "max": 2
+              }
+            ]
+          }
+        },
+        {
+          "label": "Light Gun Battery",
+          "unitIds": [
+            "bso-light-guns"
+          ],
+          "min": 0,
+          "max": 1
+        },
+        {
+          "label": "Reyas",
+          "unitIds": [
+            "bso-reyas"
+          ],
+          "min": 0,
+          "max": 1
+        }
+      ],
+      "options": [
+        {
+          "id": "large",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "bso-nizam"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "small",
+          "label": "Small",
+          "cost": -8,
+          "appliesTo": [
+            "bso-nizam"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "wavering",
+          "label": "Wavering",
+          "cost": -8,
+          "appliesTo": [
+            "bso-nizam"
+          ],
+          "addSpecial": [
+            "Wavering"
+          ],
+          "sizeCost": {
+            "small": -4,
+            "large": -12
+          }
+        },
+        {
+          "id": "freshly-raised",
+          "label": "Freshly Raised",
+          "cost": -2,
+          "appliesTo": [
+            "bso-nizam"
+          ],
+          "addSpecial": [
+            "Freshly Raised"
+          ],
+          "sizeCost": {
+            "small": -1,
+            "large": -4
+          }
+        }
+      ]
+    },
+    {
+      "id": "bso-sekban-brigade",
+      "name": "Sekban Brigade",
+      "min": 0,
+      "max": 3,
+      "commanderUnitId": "bso-sekbanbasi",
+      "slots": [
+        {
+          "label": "Bashi-bazouks (1-4)",
+          "unitIds": [
+            "bso-bashi-bazouk"
+          ],
+          "min": 1,
+          "max": 4
+        },
+        {
+          "label": "Mounted Bashi-bazouks (0-2) or Azabs (0-4)",
+          "unitIds": [
+            "bso-mounted-bashi-bazouk",
+            "bso-azab"
+          ],
+          "min": 0,
+          "max": 4,
+          "singleUnitType": true,
+          "unitLimits": [
+            {
+              "unitId": "bso-mounted-bashi-bazouk",
+              "max": 2
+            }
+          ]
+        },
+        {
+          "label": "Derbents",
+          "unitIds": [
+            "bso-derbent"
+          ],
+          "min": 0,
+          "max": 2
+        },
+        {
+          "label": "Reyas",
+          "unitIds": [
+            "bso-reyas"
+          ],
+          "min": 0,
+          "max": 1
+        },
+        {
+          "label": "Fellaheen",
+          "unitIds": [
+            "bso-fellaheen"
+          ],
+          "min": 0,
+          "max": 4
+        },
+        {
+          "label": "Cairo Janissaries (not with the Sultan; 1 brigade in the army)",
+          "unitIds": [],
+          "min": 0,
+          "max": 0,
+          "regiment": {
+            "label": "Pair of Cairo Janissaries",
+            "min": 0,
+            "max": 2,
+            "slots": [
+              {
+                "label": "Cairo Janissaries (2 units)",
+                "unitIds": [
+                  "bso-cairo-janissary"
+                ],
+                "min": 2,
+                "max": 2
+              }
+            ],
+            "limitBrigadesAbove": {
+              "count": 0,
+              "maxBrigades": 1
+            }
+          }
+        }
+      ],
+      "options": [
+        {
+          "id": "large",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "bso-bashi-bazouk",
+            "bso-azab"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "small",
+          "label": "Small",
+          "cost": -8,
+          "appliesTo": [
+            "bso-bashi-bazouk",
+            "bso-azab",
+            "bso-derbent",
+            "bso-cairo-janissary"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "baktasi",
+          "label": "Baktasi",
+          "cost": 6,
+          "appliesTo": [
+            "bso-cairo-janissary"
+          ],
+          "sizeCost": {
+            "large": 9
+          },
+          "addSpecial": [
+            "Baktasi"
+          ]
+        }
+      ],
+      "note": "1 to 4 Bashi-bazouks, with up to 2 mounted Bashi-bazouks (Yorouks) or up to 4 Azabs; up to 2 Derbents, 1 Reyas and 4 Fellaheen. If the Sultan doesn't lead the army, one Sekban brigade may add 2 or 4 Cairo Janissaries."
+    },
+    {
+      "id": "bso-guard-cavalry-brigade",
+      "name": "Kapıkulu Guard Cavalry Brigade",
+      "min": 0,
+      "max": 2,
+      "commanderUnitId": "bso-pasha",
+      "slots": [
+        {
+          "label": "Guard Cavalry (2 or 4)",
+          "unitIds": [],
+          "min": 0,
+          "max": 0,
+          "regiment": {
+            "label": "Pair of Guard Cavalry",
+            "min": 1,
+            "max": 2,
+            "slots": [
+              {
+                "label": "Guard Cavalry (2 units)",
+                "unitIds": [
+                  "bso-guard-cavalry"
+                ],
+                "min": 2,
+                "max": 2
+              }
+            ]
+          }
+        }
+      ],
+      "options": [
+        {
+          "id": "large",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "bso-guard-cavalry"
+          ],
+          "group": "size",
+          "size": "large"
+        }
+      ],
+      "note": "Only in an army led by the Sultan. 2 or 4 units of Guard Cavalry."
+    },
+    {
+      "id": "bso-sipahi-brigade",
+      "name": "Sipahi Brigade",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "bso-bey",
+      "slots": [
+        {
+          "label": "Sipahi (2 or 4)",
+          "unitIds": [],
+          "min": 0,
+          "max": 0,
+          "regiment": {
+            "label": "Pair of Sipahi",
+            "min": 1,
+            "max": 2,
+            "slots": [
+              {
+                "label": "Sipahi (2 units)",
+                "unitIds": [
+                  "bso-sipahi"
+                ],
+                "min": 2,
+                "max": 2
+              }
+            ]
+          }
+        },
+        {
+          "label": "Istanbul Sipahi (0 or 2)",
+          "unitIds": [],
+          "min": 0,
+          "max": 0,
+          "regiment": {
+            "label": "Pair of Istanbul Sipahi",
+            "min": 0,
+            "max": 1,
+            "slots": [
+              {
+                "label": "Istanbul Sipahi (2 units)",
+                "unitIds": [
+                  "bso-istanbul-sipahi"
+                ],
+                "min": 2,
+                "max": 2
+              }
+            ]
+          }
+        }
+      ],
+      "options": [
+        {
+          "id": "large",
+          "label": "Large",
+          "appliesTo": [
+            "bso-sipahi",
+            "bso-istanbul-sipahi"
+          ],
+          "swapTo": {
+            "bso-sipahi": "bso-sipahi-large",
+            "bso-istanbul-sipahi": "bso-istanbul-sipahi-large"
+          }
+        },
+        {
+          "id": "wavering",
+          "label": "Wavering",
+          "cost": -8,
+          "appliesTo": [
+            "bso-sipahi",
+            "bso-istanbul-sipahi"
+          ],
+          "addSpecial": [
+            "Wavering"
+          ]
+        },
+        {
+          "id": "freshly-raised",
+          "label": "Freshly Raised",
+          "cost": -5,
+          "appliesTo": [
+            "bso-sipahi",
+            "bso-istanbul-sipahi"
+          ],
+          "addSpecial": [
+            "Freshly Raised"
+          ]
+        }
+      ],
+      "note": "2 or 4 Sipahi, and 0 or 2 Istanbul Sipahi; any may be Large (42 and 48 points)."
+    },
+    {
+      "id": "bso-deli-brigade",
+      "name": "Deli Brigade",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "bso-bey",
+      "slots": [
+        {
+          "label": "Deli, Arab cavalry and Yorouks (0-4 of each), or Mamelukes (1-6) and Armoured Mamelukes (0-2)",
+          "unitIds": [
+            "bso-deli",
+            "bso-arab-horse",
+            "bso-yorouk",
+            "bso-mameluke",
+            "bso-armoured-mameluke"
+          ],
+          "min": 1,
+          "max": 12,
+          "unitLimits": [
+            {
+              "unitId": "bso-deli",
+              "max": 4
+            },
+            {
+              "unitId": "bso-arab-horse",
+              "max": 4
+            },
+            {
+              "unitId": "bso-yorouk",
+              "max": 4
+            },
+            {
+              "unitId": "bso-mameluke",
+              "max": 6
+            },
+            {
+              "unitId": "bso-armoured-mameluke",
+              "max": 2
+            }
+          ],
+          "mutuallyExclusiveGroups": [
+            {
+              "unitIds": [
+                "bso-deli",
+                "bso-arab-horse",
+                "bso-yorouk"
+              ],
+              "label": "Deli, Arab cavalry and Yorouks"
+            },
+            {
+              "unitIds": [
+                "bso-mameluke",
+                "bso-armoured-mameluke"
+              ],
+              "label": "Mamelukes"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "large",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "bso-deli",
+            "bso-arab-horse",
+            "bso-yorouk",
+            "bso-mameluke",
+            "bso-armoured-mameluke"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "small",
+          "label": "Small",
+          "cost": -8,
+          "appliesTo": [
+            "bso-deli",
+            "bso-arab-horse",
+            "bso-yorouk",
+            "bso-mameluke",
+            "bso-armoured-mameluke"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "wavering",
+          "label": "Wavering",
+          "cost": -5,
+          "appliesTo": [
+            "bso-deli",
+            "bso-arab-horse",
+            "bso-yorouk",
+            "bso-mameluke",
+            "bso-armoured-mameluke"
+          ],
+          "addSpecial": [
+            "Wavering"
+          ]
+        },
+        {
+          "id": "camels",
+          "label": "Camels",
+          "appliesTo": [
+            "bso-arab-horse"
+          ],
+          "swapTo": {
+            "bso-arab-horse": "bso-arab-camel"
+          },
+          "limit": {
+            "share": {
+              "fraction": 0.5
+            }
+          }
+        }
+      ],
+      "note": "Up to 4 each of Deli, Arab cavalry and Yorouks, or a brigade of Mamelukes alone: 1 to 6 Mamelukes and up to 2 Armoured Mamelukes. Only one Mameluke brigade if the Sultan leads the army."
+    },
+    {
+      "id": "bso-militia-brigade",
+      "name": "Militia Brigade",
+      "min": 0,
+      "max": 2,
+      "commanderUnitId": "bso-militia-bey",
+      "slots": [
+        {
+          "label": "Derbents (0-4) and Azabs (0-4), or Fellaheen (1-6)",
+          "unitIds": [
+            "bso-derbent",
+            "bso-azab",
+            "bso-fellaheen"
+          ],
+          "min": 1,
+          "max": 8,
+          "unitLimits": [
+            {
+              "unitId": "bso-derbent",
+              "max": 4
+            },
+            {
+              "unitId": "bso-azab",
+              "max": 4
+            },
+            {
+              "unitId": "bso-fellaheen",
+              "max": 6
+            }
+          ],
+          "mutuallyExclusiveGroups": [
+            {
+              "unitIds": [
+                "bso-derbent",
+                "bso-azab"
+              ],
+              "label": "Derbents and Azabs"
+            },
+            {
+              "unitIds": [
+                "bso-fellaheen"
+              ],
+              "label": "Fellaheen"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "veteran",
+          "label": "Veteran",
+          "cost": 8,
+          "appliesTo": [
+            "bso-derbent"
+          ],
+          "addSpecial": [
+            "Reliable",
+            "Elite 5+"
+          ],
+          "sizeCost": {
+            "large": 11
+          }
+        },
+        {
+          "id": "large",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "bso-derbent",
+            "bso-azab"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "tough-fighters",
+          "label": "Tough Fighters",
+          "cost": 5,
+          "appliesTo": [
+            "bso-derbent"
+          ],
+          "addSpecial": [
+            "Tough Fighter"
+          ],
+          "sizeCost": {
+            "large": 8
+          }
+        },
+        {
+          "id": "small",
+          "label": "Small",
+          "cost": -8,
+          "appliesTo": [
+            "bso-derbent"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "wavering",
+          "label": "Wavering",
+          "cost": -8,
+          "appliesTo": [
+            "bso-derbent",
+            "bso-azab",
+            "bso-fellaheen"
+          ],
+          "addSpecial": [
+            "Wavering"
+          ]
+        },
+        {
+          "id": "freshly-raised",
+          "label": "Freshly Raised",
+          "cost": -5,
+          "appliesTo": [
+            "bso-derbent",
+            "bso-azab"
+          ],
+          "addSpecial": [
+            "Freshly Raised"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bso-artillery-brigade",
+      "name": "Divisional Artillery Brigade (Tabur Cengi)",
+      "min": 0,
+      "max": 2,
+      "commanderUnitId": "bso-arty-binbasi",
+      "slots": [
+        {
+          "label": "Light Gun or Mortar Batteries (0-2), Medium Gun or Mortar Batteries (0-2), or a Position Battery or Heavy Mortars (0-1)",
+          "unitIds": [
+            "bso-div-light-guns",
+            "bso-light-mortar",
+            "bso-field-full",
+            "bso-medium-mortar",
+            "bso-position",
+            "bso-heavy-mortar"
+          ],
+          "min": 1,
+          "max": 2,
+          "mutuallyExclusiveGroups": [
+            {
+              "unitIds": [
+                "bso-div-light-guns",
+                "bso-light-mortar"
+              ],
+              "label": "Light"
+            },
+            {
+              "unitIds": [
+                "bso-field-full",
+                "bso-medium-mortar"
+              ],
+              "label": "Medium"
+            },
+            {
+              "unitIds": [
+                "bso-position",
+                "bso-heavy-mortar"
+              ],
+              "label": "Position or Heavy"
+            }
+          ],
+          "unitGroupLimits": [
+            {
+              "unitIds": [
+                "bso-position",
+                "bso-heavy-mortar"
+              ],
+              "max": 1,
+              "label": "Position or Heavy Mortar"
+            }
+          ]
+        }
+      ],
+      "maxRatio": {
+        "brigadeTypeIds": [
+          "bso-guard-janissary-brigade",
+          "bso-janissary-brigade",
+          "bso-nizam-brigade",
+          "bso-sekban-brigade",
+          "bso-guard-cavalry-brigade",
+          "bso-sipahi-brigade",
+          "bso-deli-brigade",
+          "bso-militia-brigade"
+        ],
+        "ratio": 3
+      },
+      "note": "One per 3 other brigades. Up to 2 Light gun or mortar batteries, or up to 2 Medium, or 1 Position battery or Heavy Mortars."
+    }
+  ],
+  "commanderRatingLimits": [
+    {
+      "rating": 8,
+      "max": 1
+    }
+  ],
+  "brigadeCommanderRating": {
+    "maxRating": 6,
+    "maxShareAbove": 0.5,
+    "label": "By the Sultan's Command: at least half the commanders must be Staff Rating 6"
+  },
+  "upgradesModelled": true,
+  "notes": [
+    "Maximums and minimums are per every 1,000 points unless otherwise stated. The builder applies them as written, which is right for armies up to 1,000 points; scale them up yourself for larger armies.",
+    "The Sultan is an upgrade to the Divisional Commander (+25 points), picked with his Staff Rating; once a game regardless of points. With him, Solaks and Guard Cavalry may be taken, Cairo Janissaries may not, and only one Mameluke brigade; without him, Benluks are limited to one brigade per three other Janissary brigades. The builder doesn't check these.",
+    "The army needs at least one Janissary or Nizâm-ı Cedîd brigade (each list's minimum drops to 0 when the other is taken); the builder doesn't check it.",
+    "Light Guns cost 27 points in a brigade and 20 in the Divisional Artillery (table 20), Reyas 22 points (18 in a Sekban brigade and the table). The brigade boxes and the table also disagree on Djemaat 36 (table 32), Coroudjis 40 (34), Oglans 34 (30), Bashi-bazouks 42-44 (44) and Armoured Mamelukes 40 (32); the builder uses the boxes, and Reyas at 22 everywhere.",
+    "Arab Camelry cost +6 points in the Deli box; the builder uses the table's 36 (Arab cavalry 30), the same.",
+    "A Kazan may be bought by a brigade with at least one Janissary unit; the builder offers it to the Janissary brigades.",
+    "Named generals cost what the book adds for them (+75 points each), since a Staff Rating 6 commander is free."
+  ],
+  "specialRules": [
+    "By the Sultan's Command: at least half the commanders must be Staff Rating 6 and at most one Staff Rating 8; none may be 9 or 10. When the Sultan is on the field, every order is measured from his base, in 24\" bands (Marauders as usual).",
+    "Janissary: Elite 5+ (unless it has another Elite), Baktasi, Tough Fighter, but Unreliable.",
+    "Baktasi: must re-roll the first failed save of a turn; if the re-roll is a 1, the unit loses the rule at the end of the phase and takes a Morale test as if shot. The 99th Orta never loses it and takes no test.",
+    "Kazan: placed with the brigade commander; once, a unit of his brigade that rolls 6 or less on a Morale test may count it as 7+ (on 4 or less, it must).",
+    "New Army: Nizâm-ı Cedîd have bayonets: Must Form Square, Column of Companies, Lacking Initiative. They may never support, or be supported by, Janissary units (Oglans aren't Janissary, so may).",
+    "Fieldworks: infantry may start in fieldworks, Position batteries must, and artillery in them is Immobile. +2 to saves against shots crossing their front; a voluntary order to leave them is at −1. As defender, at least half the infantry starts entrenched.",
+    "Festooned: count as having muskets and rifles to shoot and pistols and swords in hand-to-hand, and are never unarmed. Jezails count as rifles.",
+    "Improvised Weapons: −1 to hit in hand-to-hand and shooting.",
+    "Individual Fighters: they get no +1 for charging cavalry that charged or counter-charged, but cavalry following up in a pursuit get no +1 against them either.",
+    "May not charge formed enemy: Arab cavalry and Yorouks may not charge formed, unshaken enemy in the front (see Clash of Eagles' Cossack rules). Camels: enemy cavalry not on camels get no charge bonus against them.",
+    "Ottoman artillery: Poor Powder (−1 to hit, stacking with long range), Crossfire (fire from outside a target's front arc counts as enfilading) and Fieldworks; mortars are Immobile.",
+    "Enormous Gun: −3 to Morale saves at long range, −4 medium, −5 close, and a unit that takes a casualty tests as if shaken by closing fire. After firing it must reload: at the end of the next Shooting phase roll a die, +1 per Reloading token and per crew Stamina left, −1 if Shaken or Disordered; 7+ and it fires next turn.",
+    "Curtain Barrage: mortars may fire at an enemy an Ottoman unit charged this turn, Disordering it even in combat; a 1 to hit falls on the Ottomans instead, who test as if shaken by closing fire and are Disordered. Siege Mortars give −3 to Morale saves at any range."
+  ]
+}
