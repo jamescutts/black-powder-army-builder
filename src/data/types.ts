@@ -722,8 +722,8 @@ export interface HistoricalCampaign {
   /** Its chief commanders, with their portraits, shown on its card (from campaign-commanders.json) */
   commanders?: { name: string; portrait?: HistoricalArt }[];
   /**
-   * The supplements that cover it, by id, where its forces don't already say (a campaign still to come): its
-   * card names these with the books its forces' army lists come from
+   * The supplements written for it, by id: its card names these with the books its forces' army lists come from.
+   * A campaign with none is built from other books' lists, and its page says so
    */
   supplements?: string[];
 }

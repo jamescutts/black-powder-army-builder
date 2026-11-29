@@ -453,6 +453,7 @@ const allCampaigns: HistoricalCampaign[] = [
   // Still to come: shown as a card of its own, with no page until it has battles
   {
     id: "peninsular-war",
+    supplements: ["albion-triumphant-1"],
     name: "The Peninsular War",
     dates: "1808–1814",
     art: {
@@ -471,6 +472,7 @@ const allCampaigns: HistoricalCampaign[] = [
   },
   {
     id: "russia-1812",
+    supplements: ["clash-of-eagles"],
     name: "The Russian Campaign",
     dates: "June–December 1812",
     art: {
@@ -525,6 +527,7 @@ const allCampaigns: HistoricalCampaign[] = [
   },
   {
     id: "hundred-days",
+    supplements: ["albion-triumphant-2"],
     name: "The Hundred Days",
     dates: "June 1815",
     art: {
@@ -572,6 +575,7 @@ const allCampaigns: HistoricalCampaign[] = [
   // Still to come, from Glory Hallelujah!: its points lists, for each side by theatre and year, aren't written yet
   {
     id: "american-civil-war",
+    supplements: ["glory-hallelujah"],
     name: "The American Civil War",
     dates: "1861–1865",
     art: {

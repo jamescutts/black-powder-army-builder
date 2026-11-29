@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { Anchor, Badge, Breadcrumbs, Card, Container, Group, SimpleGrid, Stack, Text, Title } from "@mantine/core";
+import { Alert, Anchor, Badge, Breadcrumbs, Card, Container, Group, SimpleGrid, Stack, Text, Title } from "@mantine/core";
 import { IconBook2, IconChevronLeft } from "@tabler/icons-react";
 import { getNation, getSupplement } from "@/data";
 import { artStyle } from "./artStyle";
@@ -95,6 +95,8 @@ export function CampaignBattles({ campaignId }: { campaignId: string }) {
       />
     <Container size="xl" py="xl">
       <Stack gap="lg">
+        {/* No supplement is written for this campaign, so say where its forces' lists come from */}
+        {!campaign.supplements?.length && <BorrowedListsNote books={campaignBooks(campaign)} />}
         {hasCampaignMap(campaign.id) && (
           <Stack gap="xs" component="section" id="map">
             <Title order={2} className="builder-heading">
@@ -599,5 +601,25 @@ function ForceCard({ force }: { force: HistoricalForce }) {
         </Badge>
       </Group>
     </Card>
+  );
+}
+
+/** A campaign without a supplement of its own: its forces are built from the nearest lists in other books */
+function BorrowedListsNote({ books }: { books: string[] }) {
+  const named = books.map((b, i) => (
+    <span key={b}>
+      {i > 0 && (i === books.length - 1 ? " and " : ", ")}
+      <em>{b}</em>
+    </span>
+  ));
+  return (
+    <Alert color="yellow" variant="light" icon={<IconBook2 size={20} />} title="Built from more than one supplement">
+      <Text size="sm" style={{ lineHeight: 1.55 }}>
+        No Black Powder supplement covers this campaign on its own, so its forces are built from the army lists
+        {books.length > 0 ? <> of {named}</> : " of other supplements"}, each from the list nearest its army and
+        year. Where a force has to break its list&apos;s rules to match the historical order of battle, its notes
+        say so.
+      </Text>
+    </Alert>
   );
 }
