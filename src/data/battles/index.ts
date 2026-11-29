@@ -240,11 +240,13 @@ const allCampaigns: HistoricalCampaign[] = [
     name: "The War of the Spanish Succession",
     dates: "1701–1714",
     art: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Louis_Laguerre_%281663-1721%29_and_assistants_-_The_Battle_of_Blenheim%2C_13_August_1704%2C_John_Churchill%2C_1st_Duke_of_Marlborough_%281650-1722%29_and_his_-_RCIN_408442_-_Royal_Collection.jpg/960px-thumbnail.jpg",
-      title: "The Battle of Blenheim",
-      artist: "Louis Laguerre and assistants",
-      date: "c. 1713",
-      page: "https://commons.wikimedia.org/wiki/File:Louis_Laguerre_(1663-1721)_and_assistants_-_The_Battle_of_Blenheim,_13_August_1704,_John_Churchill,_1st_Duke_of_Marlborough_(1650-1722)_and_his_-_RCIN_408442_-_Royal_Collection.jpg",
+      src: "https://upload.wikimedia.org/wikipedia/commons/e/ec/John_Churchill%2C_1st_Duke_of_Marlborough_%281650%E2%80%931722%29_and_Prince_Eugene_of_Savoy_%281663%E2%80%931736%29%2C_on_horseback_at_the_Battle_of_Blenheim_%28Hochstedt%29.jpg",
+      title: "Marlborough and Prince Eugene at the Battle of Blenheim",
+      artist: "Jan van Huchtenburgh",
+      date: "c. 1704–1733",
+      page: "https://commons.wikimedia.org/wiki/File:John_Churchill,_1st_Duke_of_Marlborough_(1650%E2%80%931722)_and_Prince_Eugene_of_Savoy_(1663%E2%80%931736),_on_horseback_at_the_Battle_of_Blenheim_(Hochstedt).jpg",
+      // Keep the two commanders in view
+      focus: "45% 55%",
     },
     sides: [
       { name: "The Grand Alliance", flags: [{ name: "Great Britain", src: "/flags/britain-1707.svg" }, { name: "Austria", src: "/flags/austria.svg" }, { name: "Dutch Republic", src: "/flags/netherlands.svg" }] },
