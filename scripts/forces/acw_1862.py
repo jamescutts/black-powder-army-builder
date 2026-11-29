@@ -473,9 +473,274 @@ KERNSTOWN = {
     ],
 }
 
+# ================================================================ Shiloh, 6–7 April 1862
+
+
+def B(name, commander, regiments, batteries=(), large=None, rifled=()):
+    """A Shiloh brigade as data: regiments by name, batteries as 6 pdrs unless given as units, its large regiment
+    (Stamina 3) and rifled ones by name"""
+    return name, commander, regiments, batteries, large, rifled
+
+
+def west_bde(side, spec):
+    name, commander, regiments, batteries, large, rifled = spec
+    p = "uw" if side == US else "cw"
+    units = []
+    for r in regiments:
+        kind = "rm" if r in rifled else "sb"
+        units.append(u(f"{p}-inf-{kind}-{'s3' if r == large else 's2'}", r))
+    for bty in batteries:
+        units.append(bty if isinstance(bty, dict) else u(f"{p}-art-6pdr", bty))
+    return bde(f"{p}-infantry-brigade", name, commander, units)
+
+
+SHILOH_ARMS = ARMS + " One regiment in each Confederate force is at Stamina 3, as the 1862 list needs one large regiment."
+SHILOH_GUNS = "The orders of battle don't give the batteries' guns, so they're 6 pdr smoothbores unless noted; batteries listed with the division rather than a brigade are shared out among its brigades."
+UNION_DIV = (UW, "Grant's Army of the Tennessee")
+BUELL_DIV = (UW, "Buell's Army of the Ohio")
+
+# id, (nation, army), name, commander, summary, brigades, notes, missing
+SHILOH_UNION = [
+    ("mcclernand", UNION_DIV, "McClernand's 1st Division", "Maj-Gen John A. McClernand",
+     "Camped behind Sherman's and Prentiss's divisions, it was fed forward piecemeal to hold the line beside Sherman and "
+     "was driven back camp by camp through the morning of the 6th, then joined the counter-attack on the 7th.",
+     [B("Hare's 1st Brigade", "Col Abraham M. Hare", ["8th Illinois", "18th Illinois", "11th Iowa", "13th Iowa"],
+        ["Battery D, 2nd Illinois Light Artillery"]),
+      B("Marsh's 2nd Brigade", "Col C. Carroll Marsh", ["11th Illinois", "20th Illinois", "45th Illinois", "48th Illinois"],
+        [u("uw-art-how", "Battery D, 1st Illinois Light Artillery (McAllister)")]),
+      B("Raith's 3rd Brigade", "Col Julius Raith", ["17th Illinois", "29th Illinois", "43rd Illinois", "49th Illinois"],
+        ["Battery E, 2nd Illinois Light Artillery", "14th Ohio Battery"])],
+     ["McAllister's 24 pdr howitzers are a 12 pdr Howitzer battery."],
+     [("Carmichael's and Stewart's Illinois cavalry companies", "Single companies, too few for a regiment")]),
+    ("wallace", UNION_DIV, "W. H. L. Wallace's 2nd Division", "Brig-Gen William H. L. Wallace",
+     "Its Iowa regiments held the sunken road through the Hornet's Nest beside Prentiss for most of the 6th, beating "
+     "back attack after attack. Wallace was mortally wounded as the line was surrounded in the afternoon; much of the "
+     "division was captured with Prentiss.",
+     [B("Tuttle's 1st Brigade", "Col James M. Tuttle", ["2nd Iowa", "7th Iowa", "12th Iowa", "14th Iowa"],
+        ["Battery A, 1st Illinois Light Artillery"]),
+      B("McArthur's 2nd Brigade", "Brig-Gen John McArthur",
+        ["9th Illinois", "12th Illinois", "81st Ohio", "13th Missouri", "Birge's Western Sharpshooters"],
+        ["Battery D, 1st Missouri Light Artillery", "Battery H, 1st Missouri Light Artillery"],
+        rifled=("Birge's Western Sharpshooters",)),
+      B("Sweeny's 3rd Brigade", "Col Thomas W. Sweeny",
+        ["8th Iowa", "7th Illinois", "50th Illinois", "52nd Illinois", "57th Illinois", "58th Illinois"],
+        ["Battery K, 1st Missouri Light Artillery"])],
+     ["Birge's Western Sharpshooters, with their target rifles, are Rifled Musket Infantry."],
+     [("Regular and Illinois cavalry companies", "Single companies, too few for a regiment")]),
+    ("lew-wallace", UNION_DIV, "Lew Wallace's 3rd Division", "Maj-Gen Lew Wallace",
+     "Camped at Crump's Landing five miles downriver, it took the wrong road on the 6th and reached the field only "
+     "after dark. Fresh on the 7th, it opened the Federal counter-attack on the right, driving the Confederates back "
+     "past Shiloh church.",
+     [B("M. L. Smith's 1st Brigade", "Col Morgan L. Smith", ["8th Missouri", "11th Indiana", "24th Indiana"],
+        ["Battery L, 1st Missouri Light Artillery"]),
+      B("Thayer's 2nd Brigade", "Col John M. Thayer", ["1st Nebraska", "23rd Indiana", "58th Ohio"], ["9th Indiana Battery"]),
+      B("Whittlesey's 3rd Brigade", "Col Charles Whittlesey", ["20th Ohio", "76th Ohio", "78th Ohio"]),
+      ("cavalry", "Wallace's Cavalry", None,
+       [u("uw-cav-sbc-s2", "5th Ohio Cavalry (3rd Battalion)"), u("uw-cav-rc-s2", "11th Illinois Cavalry (3rd Battalion)")])],
+     ["The two cavalry battalions weren't brigaded; they're put together here. The list allows one Smoothbore Carbine "
+      "regiment, so the Illinois battalion is Rifled Carbine Cavalry."],
+     [("68th Ohio and 56th Ohio", "Not engaged")]),
+    ("hurlbut", UNION_DIV, "Hurlbut's 4th Division", "Brig-Gen Stephen A. Hurlbut",
+     "Came up from its camps near the landing to hold the peach orchard and the left of the Hornet's Nest, where it "
+     "stood through the middle of the day before falling back to Grant's last line by the landing.",
+     [B("Williams's 1st Brigade", "Col Nelson G. Williams", ["3rd Iowa", "28th Illinois", "32nd Illinois", "41st Illinois"],
+        ["Battery C, 1st Missouri Light Artillery (Mann)"]),
+      B("Veatch's 2nd Brigade", "Col James C. Veatch", ["25th Indiana", "14th Illinois", "15th Illinois", "46th Illinois"],
+        ["Battery B, 1st Michigan Light Artillery"]),
+      B("Lauman's 3rd Brigade", "Brig-Gen Jacob G. Lauman", ["31st Indiana", "44th Indiana", "17th Kentucky", "25th Kentucky"])],
+     [], [("5th Ohio Cavalry (1st and 2nd Battalions)", "A single cavalry regiment: a cavalry brigade needs two"),
+          ("13th Ohio Battery", "Only a section, which fled early")]),
+    ("sherman", UNION_DIV, "Sherman's 5th Division", "Brig-Gen William T. Sherman",
+     "Camped round Shiloh church on the army's right front, it took the first great attack at dawn. Hildebrand's "
+     "brigade broke, but Sherman, wounded and with horses shot under him, held the rest together and fell back fighting "
+     "towards the river road; on the 7th it joined the advance that retook its camps.",
+     [B("McDowell's 1st Brigade", "Col John A. McDowell", ["6th Iowa", "46th Ohio", "40th Illinois"], ["6th Indiana Battery"]),
+      B("Stuart's 2nd Brigade", "Col David Stuart", ["55th Illinois", "54th Ohio", "71st Ohio"],
+        ["Battery B, 1st Illinois Light Artillery (Taylor)"]),
+      B("Hildebrand's 3rd Brigade", "Col Jesse Hildebrand", ["53rd Ohio", "57th Ohio", "77th Ohio"],
+        ["Battery E, 1st Illinois Light Artillery (Waterhouse)"]),
+      B("Buckland's 4th Brigade", "Col Ralph P. Buckland", ["48th Ohio", "70th Ohio", "72nd Ohio"])],
+     ["Stuart's brigade fought apart from the rest of the division, on the far left by the river."],
+     [("4th Illinois Cavalry", "A single cavalry regiment: a cavalry brigade needs two")]),
+    ("prentiss", UNION_DIV, "Prentiss's 6th Division", "Brig-Gen Benjamin M. Prentiss",
+     "Peabody's patrol found the Confederate army at dawn and brought on the battle. Overrun in its camps, the division "
+     "rallied in the sunken road and, with W. H. L. Wallace's men, held the Hornet's Nest for six hours under Grant's "
+     "order to hold at all costs, until it was surrounded and Prentiss surrendered with some two thousand men.",
+     [B("Peabody's 1st Brigade", "Col Everett Peabody", ["21st Missouri", "25th Missouri", "16th Wisconsin", "12th Michigan", "15th Iowa"],
+        ["5th Ohio Battery", "3rd Ohio Battery"]),
+      B("Miller's 2nd Brigade", "Col Madison Miller", ["18th Missouri", "61st Illinois", "16th Iowa", "23rd Missouri", "18th Wisconsin"],
+        ["1st Minnesota Battery"])],
+     ["The 15th Iowa, 23rd Missouri and 18th Wisconsin were unbrigaded, joining the division the morning of the battle; "
+      "they're shared between its brigades here."],
+     [("11th Illinois Cavalry", "A single cavalry regiment: a cavalry brigade needs two"),
+      ("15th Michigan, 14th Wisconsin and the unassigned batteries", "Reached the army without a division")]),
+    ("mccook", BUELL_DIV, "McCook's 2nd Division", "Brig-Gen Alexander McD. McCook",
+     "Marched up overnight from Savannah and crossed on the morning of the 7th to take the centre of Buell's line, "
+     "where Rousseau's brigade, with its battalions of Regulars, retook McClernand's camps.",
+     [B("Rousseau's 4th Brigade", "Brig-Gen Lovell H. Rousseau",
+        ["15th US Infantry (1st Battalion)", "16th US Infantry (1st Battalion)", "19th US Infantry (1st Battalion)",
+         "1st Ohio", "6th Indiana", "5th Kentucky"],
+        [u("uw-art-12pdr", "Battery H, 5th US Artillery (Terrill)")],
+        rifled=("15th US Infantry (1st Battalion)", "16th US Infantry (1st Battalion)", "19th US Infantry (1st Battalion)")),
+      B("Kirk's 5th Brigade", "Col Edward N. Kirk", ["77th Pennsylvania", "29th Indiana", "30th Indiana", "34th Illinois"]),
+      B("Gibson's 6th Brigade", "Col William H. Gibson", ["15th Ohio", "49th Ohio", "32nd Indiana", "39th Indiana"])],
+     ["The Regular battalions are Rifled Musket Infantry; Terrill's Regular battery is a 12 pdr battery."], []),
+    ("nelson", BUELL_DIV, "Nelson's 4th Division", "Brig-Gen William Nelson",
+     "The first of Buell's divisions to arrive, Ammen's brigade crossed in time to steady Grant's last line by the "
+     "landing on the evening of the 6th. On the 7th it led Buell's advance on the left, through the peach orchard.",
+     [B("Ammen's 10th Brigade", "Col Jacob Ammen", ["6th Ohio", "24th Ohio", "36th Indiana"]),
+      B("Hazen's 19th Brigade", "Col William B. Hazen", ["6th Kentucky", "9th Indiana", "41st Ohio"]),
+      B("Bruce's 22nd Brigade", "Col Sanders D. Bruce", ["1st Kentucky", "2nd Kentucky", "20th Kentucky"])],
+     ["Nelson's division marched ahead of its artillery and fought without it, borrowing guns from Grant's army."],
+     [("2nd Indiana Cavalry", "A single cavalry regiment: a cavalry brigade needs two")]),
+    ("crittenden", BUELL_DIV, "Crittenden's 5th Division", "Brig-Gen Thomas L. Crittenden",
+     "Crossed overnight and fought between Nelson and McCook on the 7th, pushing the Confederates back across the "
+     "ground lost the day before.",
+     [B("Boyle's 11th Brigade", "Brig-Gen Jeremiah T. Boyle", ["19th Ohio", "59th Ohio", "9th Kentucky", "13th Kentucky"],
+        ["Battery G, 1st Ohio Light Artillery"]),
+      B("Smith's 14th Brigade", "Col William S. Smith", ["13th Ohio", "11th Kentucky", "26th Kentucky"],
+        ["Batteries H and M, 4th US Artillery"])], [],
+     [("3rd Kentucky Cavalry", "A single cavalry regiment: a cavalry brigade needs two")]),
+    ("wood", BUELL_DIV, "Wood's 6th Division", "Brig-Gen Thomas J. Wood",
+     "The last of Buell's divisions, it reached the field only in the afternoon of the 7th, as the Confederates were "
+     "withdrawing, and was hardly engaged.",
+     [B("Garfield's 20th Brigade", "Brig-Gen James A. Garfield", ["64th Ohio", "65th Ohio", "13th Michigan", "51st Indiana"]),
+      B("Wagner's 21st Brigade", "Col George D. Wagner", ["15th Indiana", "10th Indiana", "57th Indiana", "24th Kentucky"])], [], []),
+]
+
+SHILOH_CONF = [
+    ("clark", "Clark's 1st Division", "Polk's I Corps", "Brig-Gen Charles Clark",
+     "Went in behind Bragg's and Hardee's lines in the morning of the 6th, its brigades sent wherever the attack stalled: "
+     "Stewart's against the Hornet's Nest, Russell's against McClernand.",
+     [B("Russell's 1st Brigade", "Col Robert M. Russell", ["11th Louisiana", "12th Tennessee", "13th Tennessee", "22nd Tennessee"],
+        ["Bankhead's Tennessee Battery"], large="11th Louisiana"),
+      B("Stewart's 2nd Brigade", "Brig-Gen Alexander P. Stewart", ["13th Arkansas", "4th Tennessee", "5th Tennessee", "33rd Tennessee"],
+        ["Stanford's Mississippi Battery"])], [], []),
+    ("cheatham", "Cheatham's 2nd Division", "Polk's I Corps", "Maj-Gen Benjamin F. Cheatham",
+     "Its brigades attacked the Hornet's Nest again and again across Duncan's field through the afternoon of the 6th, "
+     "and held the Confederate left against the Federal counter-attack on the 7th.",
+     [B("Johnson's 1st Brigade", "Brig-Gen Bushrod R. Johnson", ["Blythe's Mississippi", "2nd Tennessee (Walker's)", "15th Tennessee", "154th Tennessee"],
+        ["Polk's Tennessee Battery"], large="154th Tennessee"),
+      B("Stephens's 2nd Brigade", "Col William H. Stephens", ["7th Kentucky", "1st Tennessee Battalion", "6th Tennessee", "9th Tennessee"],
+        ["Smith's Mississippi Battery"]),
+      ("cavalry", "Cheatham's Cavalry", "Col Andrew J. Lindsay",
+       [u("cw-cav-sbc-s2", "1st Mississippi Cavalry"), u("cw-cav-sp-s2", "Mississippi and Alabama Battalion (Brewer)")])],
+     ["The division's two cavalry units are a brigade here, under Lindsay of the 1st Mississippi."],
+     [("47th Tennessee", "Arrived only on the 7th")]),
+    ("ruggles", "Ruggles's 1st Division", "Bragg's II Corps", "Brig-Gen Daniel Ruggles",
+     "Gibson's brigade was thrown four times against the Hornet's Nest without support, until Ruggles gathered some "
+     "sixty guns into a great battery that pounded the position into surrender.",
+     [B("Gibson's 1st Brigade", "Col Randall L. Gibson", ["1st Arkansas", "4th Louisiana", "13th Louisiana", "19th Louisiana"]),
+      B("Anderson's 2nd Brigade", "Brig-Gen Patton Anderson",
+        ["1st Florida Battalion", "17th Louisiana", "20th Louisiana", "9th Texas", "Confederate Guards Response Battalion"],
+        ["Washington Artillery, 5th Company"]),
+      B("Pond's 3rd Brigade", "Col Preston Pond Jr", ["16th Louisiana", "18th Louisiana", "Crescent Regiment", "Orleans Guard Battalion", "38th Tennessee"],
+        ["Ketchum's Alabama Battery"], large="Crescent Regiment")],
+     ["Ruggles's great battery was gathered from batteries across the army, not his own."],
+     [("Jenkins's Alabama Cavalry Battalion", "A single cavalry unit: a cavalry brigade needs two")]),
+    ("withers", "Withers's 2nd Division", "Bragg's II Corps", "Brig-Gen Jones M. Withers",
+     "On the Confederate right, it overran Prentiss's camps and Stuart's brigade by the river, then pressed on towards "
+     "the landing in the evening until stopped by the guns and gunboats of Grant's last line.",
+     [B("Gladden's 1st Brigade", "Brig-Gen Adley H. Gladden", ["21st Alabama", "22nd Alabama", "25th Alabama", "26th Alabama", "1st Louisiana Regulars"],
+        ["Robertson's Alabama Battery"], large="22nd Alabama"),
+      B("Chalmers's 2nd Brigade", "Brig-Gen James R. Chalmers", ["5th Mississippi", "7th Mississippi", "9th Mississippi", "10th Mississippi", "52nd Tennessee"],
+        ["Gage's Alabama Battery"]),
+      B("Jackson's 3rd Brigade", "Brig-Gen John K. Jackson", ["17th Alabama", "18th Alabama", "19th Alabama", "2nd Texas"],
+        ["Girardey's Georgia Battery"])],
+     ["Gladden was mortally wounded early in the attack; Adams and then Deas led his brigade."], []),
+    ("hardee", "Hardee's III Corps", "Johnston's Army of Mississippi", "Maj-Gen William J. Hardee",
+     "The first line of the Confederate attack, it fell on Sherman's and Prentiss's camps at dawn. Cleburne's brigade "
+     "lost a third of its men in the swamps before Shiloh church; Hindman's and Wood's swept through Prentiss's camps.",
+     [B("Hindman's Brigade", "Brig-Gen Thomas C. Hindman", ["2nd Arkansas", "6th Arkansas", "7th Arkansas", "3rd Confederate"],
+        ["Swett's Mississippi Battery"]),
+      B("Cleburne's Brigade", "Brig-Gen Patrick R. Cleburne",
+        ["15th Arkansas", "6th Mississippi", "2nd Tennessee (Bate's)", "35th Tennessee", "23rd Tennessee", "24th Tennessee"],
+        ["Trigg's Arkansas Battery", "Helena Artillery (Calvert)"], large="6th Mississippi"),
+      B("Wood's Brigade", "Brig-Gen Sterling A. M. Wood",
+        ["16th Alabama", "8th Arkansas", "9th Arkansas and 3rd Mississippi Battalions", "27th Tennessee", "44th Tennessee", "55th Tennessee"],
+        ["Harper's Mississippi Battery"])],
+     ["Hardee's corps was three brigades without divisions, Hindman commanding his own and Wood's; it's built as a "
+      "force under Hardee. Wood's brigade had seven regiments and battalions; its two battalions are one regiment here."],
+     [("Georgia Dragoons", "A single cavalry company")]),
+    ("breckinridge", "Breckinridge's Reserve Corps", "Johnston's Army of Mississippi", "Brig-Gen John C. Breckinridge",
+     "Brought in on the Confederate right in the late morning, it broke the Federal left by the peach orchard, where "
+     "Johnston was killed leading Statham's men forward. It covered the army's retreat on the 7th.",
+     [B("Trabue's 1st Brigade", "Col Robert P. Trabue",
+        ["4th Alabama and Crews's Tennessee Battalions", "31st Alabama", "3rd Kentucky", "4th Kentucky", "5th Kentucky", "6th Kentucky"],
+        ["Byrne's Kentucky Battery", "Cobb's Kentucky Battery"], large="4th Kentucky"),
+      B("Bowen's 2nd Brigade", "Brig-Gen John S. Bowen", ["9th Arkansas", "10th Arkansas", "2nd Confederate", "1st Missouri"],
+        ["Hudson's Mississippi Battery"]),
+      B("Statham's 3rd Brigade", "Col Walter S. Statham",
+        ["15th Mississippi", "22nd Mississippi", "19th Tennessee", "20th Tennessee", "28th Tennessee", "45th Tennessee"],
+        ["Rutledge's Tennessee Battery"])],
+     ["Trabue's brigade had seven regiments and battalions; its two battalions are one regiment here."],
+     [("Morgan's Kentucky cavalry squadron", "Too few for a regiment")]),
+]
+
+SHILOH = {
+    "id": "shiloh", "name": "Shiloh", "date": "6–7 April 1862", "campaign": ACW,
+    "summary": "Albert Sidney Johnston gathered every man he could at Corinth and marched to strike Grant's army in its "
+               "camps by Pittsburg Landing before Buell's could join it. At dawn on the 6th his army fell on the "
+               "unentrenched Federal camps by surprise and drove them back towards the river, but a knot of Federal "
+               "divisions held the sunken road of the Hornet's Nest for most of the day, and Johnston was killed in the "
+               "afternoon. By nightfall Grant's army was pinned against the Tennessee; overnight Buell's divisions and Lew "
+               "Wallace's crossed, and on the 7th the Federals took back all they had lost. With some 23,000 casualties, "
+               "Shiloh was the bloodiest battle in American history so far.",
+    "sources": [wiki("Battle_of_Shiloh_order_of_battle:_Union", "Battle of Shiloh order of battle: Union"),
+                wiki("Battle_of_Shiloh_order_of_battle:_Confederate", "Battle of Shiloh order of battle: Confederate"),
+                wiki("Battle_of_Shiloh", "Battle of Shiloh")],
+    "forces": [],
+}
+
+
+def _shiloh_brigades(side, specs):
+    out = []
+    for spec in specs:
+        if spec[0] == "cavalry":
+            _, name, commander, units = spec
+            out.append(bde("uw-cavalry-brigade" if side == US else "cw-cavalry-brigade", name, commander, units))
+        else:
+            out.append(west_bde(side, spec))
+    return out
+
+
+for key, (nation, army), name, commander, summary, specs, notes, missing in SHILOH_UNION:
+    SHILOH["forces"].append(acw_force(f"shiloh-{key}", nation, name, army, US, summary, _shiloh_brigades(US, specs), commander,
+                                      notes=[DIVISION, ARMS, SHILOH_GUNS] + notes, missing=missing, period="1862"))
+for key, name, formation, commander, summary, specs, notes, missing in SHILOH_CONF:
+    SHILOH["forces"].append(acw_force(f"shiloh-{key}", CW, name, formation, CS, summary, _shiloh_brigades(CS, specs), commander,
+                                      notes=[DIVISION, SHILOH_ARMS, SHILOH_GUNS] + notes, missing=missing, period="1862"))
+SHILOH["forces"].append(acw_force(
+    "shiloh-cavalry", CW, "The Army's Cavalry", "Johnston's Army of Mississippi", CS,
+    "Unattached to the corps, the cavalry regiments guarded the army's flanks on the 6th. On the 8th Forrest's "
+    "troopers turned on Sherman's pursuit at Fallen Timbers and drove it off; Forrest was badly wounded.",
+    [bde("cw-cavalry-brigade", "Forrest's Brigade", "Col Nathan Bedford Forrest",
+         [u("cw-cav-sbc-s3", "Forrest's Tennessee Cavalry"), u("cw-cav-sp-s2", "1st Alabama Cavalry (Clanton)"),
+          u("cw-cav-rc-s2", "8th Texas Cavalry (Wharton, Terry's Rangers)"),
+          u("cw-art-6pdr", "Jackson Light Artillery (Hubbard)", options=["horse-artillery"])])],
+    None,
+    notes=["The army's three unattached cavalry regiments weren't a brigade; they're put together here under Forrest, "
+           "the list's own Nathan Bedford Forrest, at Staff Rating 9. Its Commanding General is left unnamed.",
+           "The list allows one Shotguns and Pistols regiment: Clanton's. The Texas Rangers carried their own revolvers "
+           "and rifles, so they're Rifled Carbine Cavalry.",
+           "A force of cavalry alone can't field the large infantry regiment the 1862 list needs, which shows as a "
+           "historical departure."],
+    period="1862", missing=[("McClung's Tennessee Battery", "Unattached; the cavalry brigade takes Hubbard's")]))
+
+SHILOH_GREEN = {
+    "shiloh-mcclernand": "Col Abraham M. Hare", "shiloh-wallace": "Col Thomas W. Sweeny",
+    "shiloh-lew-wallace": "Col Charles Whittlesey", "shiloh-hurlbut": "Col Nelson G. Williams",
+    "shiloh-sherman": "Col Jesse Hildebrand", "shiloh-prentiss": "Col Madison Miller", "shiloh-mccook": "Col Edward N. Kirk",
+    "shiloh-nelson": "Col Sanders D. Bruce", "shiloh-crittenden": "Col William S. Smith", "shiloh-wood": "Col George D. Wagner",
+    "shiloh-clark": "Col Robert M. Russell", "shiloh-cheatham": "Col William H. Stephens", "shiloh-ruggles": "Col Preston Pond Jr",
+    "shiloh-withers": "Brig-Gen Adley H. Gladden", "shiloh-hardee": "Brig-Gen Sterling A. M. Wood",
+    "shiloh-breckinridge": "Col Walter S. Statham", "shiloh-cavalry": None,
+}
+
 # Generals the book names, at their own ratings: the variant label for a brigade commander, by force
 NAMED = {
     "fort-donelson-floyd": {"Lt-Col Nathan Bedford Forrest": "Nathan Bedford Forrest (Staff rating 9)"},
+    "shiloh-cavalry": {"Col Nathan Bedford Forrest": "Nathan Bedford Forrest (Staff rating 9)"},
 }
 
 
@@ -501,12 +766,13 @@ GREEN = {
     "pea-ridge-pike": {None: 6},
     "pea-ridge-price": {"Col John B. Clark Jr": 6},
     "kernstown-shields": {"Col Jeremiah C. Sullivan": 7},
+    **{f: {who: 6} for f, who in SHILOH_GREEN.items()},
     "mill-springs-thomas": {"Col Samuel P. Carter": 6},
     "mill-springs-crittenden": {"Brig-Gen William H. Carroll": 6},
 }
 
 
-BATTLES = (MILL_SPRINGS, FORT_DONELSON, PEA_RIDGE, KERNSTOWN)
+BATTLES = (MILL_SPRINGS, FORT_DONELSON, PEA_RIDGE, KERNSTOWN, SHILOH)
 
 if __name__ == "__main__":
     for b in BATTLES:

@@ -320,8 +320,6 @@ lubeck.art = {
 // The American Civil War, in both theatres: still to come until the Glory Hallelujah! lists are written
 const ACW = "american-civil-war";
 
-export const shiloh = planned("shiloh", "Shiloh", "6–7 April 1862", ACW,
-  "Albert Sidney Johnston fell on Grant's camps by Pittsburg Landing at dawn and drove them back to the river past the Hornet's Nest before he was killed; Buell's army came up overnight and the Federals retook the field next day.");
 export const firstWinchester = planned("first-winchester", "First Winchester", "25 May 1862", ACW,
   "Two days after taking Front Royal, Jackson's army drove Banks out of Winchester and chased him back over the Potomac, alarming Washington.");
 export const sevenPines = planned("seven-pines", "Seven Pines (Fair Oaks)", "31 May – 1 June 1862", ACW,
@@ -398,14 +396,6 @@ export const appomattox = planned("appomattox", "Appomattox Court House", "9 Apr
   "Lee's last attempt to break out westward found the road blocked by Federal infantry, and that afternoon he surrendered the Army of Northern Virginia to Grant.");
 
 // Paintings for the American Civil War's battles still to come
-shiloh.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Thure_de_Thulstrup_-_Battle_of_Shiloh.jpg/960px-Thure_de_Thulstrup_-_Battle_of_Shiloh.jpg",
-  "title": "The Battle of Shiloh",
-  "artist": "Thure de Thulstrup",
-  "date": "1888",
-  "page": "https://commons.wikimedia.org/wiki/File:Thure_de_Thulstrup_-_Battle_of_Shiloh.jpg",
-  "crop": [4.5, 7, 4.5, 6]
-};
 sevenPines.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Battle_of_Fair_Oaks%2C_Va._May_31st_1862_LCCN90709054.jpg/960px-Battle_of_Fair_Oaks%2C_Va._May_31st_1862_LCCN90709054.jpg",
   "title": "The Battle of Fair Oaks",
