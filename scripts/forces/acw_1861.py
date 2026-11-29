@@ -9,6 +9,7 @@ words; ratings.py sets Staff Ratings.
 """
 
 import json
+import re
 from pathlib import Path
 
 import commanders
@@ -52,9 +53,23 @@ def ce_bde(name, commander, regiments, battery=None):
     return bde("ce-infantry-brigade", name, commander, units)
 
 
+ORDINALS = {"First": "1st", "Second": "2nd", "Third": "3rd", "Fourth": "4th", "Fifth": "5th", "Sixth": "6th"}
+
+
+def numbered(name, formation):
+    """A division's number, as "Casey's 3rd Division", moved from its name to its formation: divisions were numbered
+    within their corps or army, so two at one battle can share a number"""
+    m = re.match(r"^(.+'s) (\d+(?:st|nd|rd|th)|First|Second|Third|Fourth|Fifth|Sixth) Division$", name)
+    if not m:
+        return name, formation
+    n = ORDINALS.get(m.group(2), m.group(2))
+    return f"{m.group(1)} Division", f"{n} Division, {formation}" if formation else f"{n} Division"
+
+
 def acw_force(id_, nation, name, formation, side, summary, brigades, commander=None, notes=(), missing=(), period="1861",
               general=None):
     """A force; `general` is a named commander's unit (the book's Jackson), in place of a plain Commanding General"""
+    name, formation = numbered(name, formation)
     prefix = {"union-east": "ue", "confederate-east": "ce", "union-west": "uw", "confederate-west": "cw"}[nation]
     general = general or f"{prefix}-commanding-general"
     f = force(id_, nation, name, formation, side, summary, brigades, command=[cmd(general, commander)], notes=list(notes))

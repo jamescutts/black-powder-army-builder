@@ -1157,7 +1157,7 @@ GAINES_MILL = {
             ["Battery A, 1st Pennsylvania Light Artillery", "Battery B, 1st Pennsylvania Light Artillery", "Battery G, 1st Pennsylvania Light Artillery"],
             missing=[("Battery C, 5th US Artillery", "A brigade takes only one battery"),
                      ("4th Pennsylvania and 8th Illinois Cavalry", "With the division, but not in the battle"),
-                     ("6th Pennsylvania Reserves", "Detached")]),
+                     ("6th Pennsylvania Reserves", "Detached with Casey's command at White House Landing")]),
         east_us_force(
             "gaines-mill-slocum", "Slocum's 1st Division", f"Franklin's VI Corps, {MCCLELLAN}", "Brig-Gen Henry W. Slocum",
             "Sent across the Chickahominy in the afternoon to reinforce Porter, its brigades were split up along the line "
