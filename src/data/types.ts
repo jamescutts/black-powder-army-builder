@@ -433,6 +433,8 @@ export interface Supplement {
   id: string;
   name: string;
   blurb: string;
+  /** Fan-made lists rather than an official Warlord Games book, marked as such where supplements are chosen */
+  community?: boolean;
 }
 
 /** Attribution for a fan/community-created army list, as opposed to an official Warlord Games book. */

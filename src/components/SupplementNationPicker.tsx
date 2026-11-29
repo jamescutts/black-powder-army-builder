@@ -113,6 +113,7 @@ export function SupplementNationPicker({ initialSupplementId }: { initialSupplem
                       <Text size="xs" c="dimmed" ta="center" style={{ lineHeight: 1.5 }}>
                         {supplement.blurb}
                       </Text>
+                      <SupplementKind community={supplement.community} />
                     </Stack>
                   </Card>
                 );
@@ -127,9 +128,7 @@ export function SupplementNationPicker({ initialSupplementId }: { initialSupplem
                     <Text size="xs" c="dimmed" ta="center" style={{ lineHeight: 1.5 }}>
                       {supplement.blurb}
                     </Text>
-                    <Badge color="gray" variant="light" size="sm" mt={4}>
-                      Coming soon
-                    </Badge>
+                    <SupplementKind soon />
                   </Stack>
                 </Card>
               ))}
@@ -264,4 +263,26 @@ function revealSection(el: HTMLElement | null) {
   if (el.getBoundingClientRect().top + 160 <= window.innerHeight) return;
   const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   el.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+}
+
+/** Whether a supplement is an official Warlord Games book or fan-made, and whether it's still to come */
+function SupplementKind({ community, soon }: { community?: boolean; soon?: boolean }) {
+  return (
+    <Group gap={6} justify="center" mt={4}>
+      {community ? (
+        <Badge color="orange" variant="outline" size="sm">
+          Fan-made
+        </Badge>
+      ) : (
+        <Badge color="brown" variant="light" size="sm">
+          Official
+        </Badge>
+      )}
+      {soon && (
+        <Badge color="gray" variant="light" size="sm">
+          Coming soon
+        </Badge>
+      )}
+    </Group>
+  );
 }
