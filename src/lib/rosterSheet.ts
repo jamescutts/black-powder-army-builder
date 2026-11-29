@@ -2,16 +2,12 @@ import type { AlliesRule, HistoricalArt, Nation, UnitEntry } from "@/data/types"
 import type { RosterState, RosterUnitLine } from "@/types/army";
 import { getNation, getSupplement } from "@/data";
 import { battleOf, getForce } from "@/data/battles";
-import named from "@/data/commander-portraits.json";
 import { commanderOf } from "@/lib/units";
 import { brigadeTotal, lineTotal, rosterTotal } from "@/lib/points";
 import { freeLines, resolveLine, type LineContext } from "@/lib/options";
 import { periodText, rosterPeriod } from "@/lib/periods";
 import { attachedText, brigadeDisplayName, brigadeIssueText, validateRoster } from "@/lib/validate";
-import { armyPortrait, portraitByName } from "@/lib/portraits";
-
-// The army lists' named commanders' portraits, by unit id
-const NAMED = named as Record<string, HistoricalArt>;
+import { armyPortrait, commanderPortrait } from "@/lib/portraits";
 
 /**
  * The roster as a sheet to read, print or save as a PDF: everything worked out once, so the view in the builder
@@ -104,8 +100,7 @@ function commander(nation: Nation, line: RosterUnitLine): SheetCommander | undef
     staffRating: staffRating(unit, line.variantLabel),
     special: who.special,
     points: lineTotal(nation, line),
-    // A named general's own, else that of the general he's named after (McClernand as a Commanding General)
-    portrait: NAMED[unit.id] ?? portraitByName(own || (who.named ? who.name : undefined), nation.id),
+    portrait: commanderPortrait(line, unit, nation.id),
   };
 }
 

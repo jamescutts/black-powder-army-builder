@@ -1,5 +1,6 @@
-import type { HistoricalArt } from "@/data/types";
-import type { RosterState } from "@/types/army";
+import type { HistoricalArt, UnitEntry } from "@/data/types";
+import type { RosterState, RosterUnitLine } from "@/types/army";
+import { commanderOf } from "@/lib/units";
 import { battles, campaigns, getForce } from "@/data/battles";
 import named from "@/data/commander-portraits.json";
 
@@ -15,7 +16,23 @@ export function armyPortrait(roster: RosterState): HistoricalArt | undefined {
     const p = NAMED[line.unitId];
     if (p) return p;
   }
-  return roster.sourceForceId ? getForce(roster.sourceForceId)?.portrait : undefined;
+  const force = roster.sourceForceId ? getForce(roster.sourceForceId)?.portrait : undefined;
+  // Else the general the army commander is named after
+  return force ?? roster.commandItems.map((l) => portraitByName(l.name, roster.nationId)).find(Boolean);
+}
+
+/**
+ * A commander's portrait: a named general's own (Wellington), else that of the general he's named after, by the
+ * player or a historical force (McClernand as a Commanding General), or picked as (Custer as a Staff Rating)
+ */
+export function commanderPortrait(
+  line: RosterUnitLine,
+  unit: UnitEntry | undefined,
+  nationId: string
+): HistoricalArt | undefined {
+  if (unit && NAMED[unit.id]) return NAMED[unit.id];
+  const who = unit ? commanderOf(unit, line.variantLabel) : undefined;
+  return portraitByName(line.name?.trim() || (who?.named ? who.name : undefined), nationId);
 }
 
 // ---------------------------------------------------------------------------------------------------------------

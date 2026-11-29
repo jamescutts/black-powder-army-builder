@@ -49,6 +49,8 @@ interface Props {
   grouped?: boolean;
   /** Anything more to show under a unit's name, e.g. which brigade an army battery is attached to */
   extraInfo?: (line: RosterUnitLine) => ReactNode;
+  /** Shown before a highlighted line (the army commander's portrait) */
+  leading?: (line: RosterUnitLine) => ReactNode;
   /**
    * Why one more of a unit can't be added here right now (a per-unit, army-wide or ratio limit), or
    * null if it can. Units it names stay in the picker, greyed out with the reason.
@@ -71,6 +73,7 @@ export function UnitLineEditor({
   brigade,
   grouped,
   extraInfo,
+  leading,
   unitBlocked,
   lockedReason,
 }: Props) {
@@ -315,7 +318,10 @@ export function UnitLineEditor({
                 <Text size="sm" fw={600}>
                   {highlightLabel}
                 </Text>
-                {row}
+                <Group gap="sm" wrap="nowrap" align="center">
+                  {leading?.(line)}
+                  <div style={{ flex: 1, minWidth: 0 }}>{row}</div>
+                </Group>
               </Stack>
             );
           })}

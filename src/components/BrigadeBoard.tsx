@@ -25,6 +25,8 @@ import type { RosterBrigadeInstance, RosterRegimentInstance, RosterState, Roster
 import { UnitLineEditor } from "./UnitLineEditor";
 import { InlineName } from "./InlineName";
 import { PeriodPicker } from "./PeriodPicker";
+import { CommanderPortrait } from "./CommanderPortrait";
+import { commanderPortrait } from "@/lib/portraits";
 import { unitPeriodBlocked } from "@/lib/periods";
 import { commanderOf, commanderPeriodBlocked, defaultVariantLabel, unitCost } from "@/lib/units";
 import { brigadeTotal, lineTotal, rosterTotal } from "@/lib/points";
@@ -494,6 +496,9 @@ export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false,
               onChange={(lines) => onChange({ ...roster, commandItems: lines })}
               maxTotal={1}
               highlightLabel="Army Commander"
+              leading={(line) => (
+                <CommanderPortrait art={commanderPortrait(line, nation.units.find((u) => u.id === line.unitId), nation.id)} />
+              )}
               // A famous general from other years only (Lee before 1862) can't be picked
               unitBlocked={(id) => {
                 const unit = commandUnits.find((u) => u.id === id);
@@ -685,19 +690,22 @@ export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false,
                 // A plain row between rules, rather than a box within the card
                 <div className="commander-row">
                   <Group justify="space-between" wrap="nowrap">
-                    {/* The commander's own name, typed in place, e.g. "Generalmajor v. Horn" */}
-                    <Text size="sm" style={{ minWidth: 0 }}>
-                      <Text span size="sm" fw={600}>
-                        Brigade Commander
-                      </Text>{" "}
-                      <InlineName
-                        value={instance.commanderLine.name}
-                        placeholder="Add a name"
-                        tone="hint"
-                        onChange={(name) => handleCommanderName(instance.key, name)}
-                        label={`Name of the ${brigadeLabel(instance, bt.name)} commander`}
-                      />
-                    </Text>
+                    <Group gap="sm" wrap="nowrap" style={{ minWidth: 0 }}>
+                      <CommanderPortrait art={commanderPortrait(instance.commanderLine, commanderUnit, nation.id)} />
+                      {/* The commander's own name, typed in place, e.g. "Generalmajor v. Horn" */}
+                      <Text size="sm" style={{ minWidth: 0 }}>
+                        <Text span size="sm" fw={600}>
+                          Brigade Commander
+                        </Text>{" "}
+                        <InlineName
+                          value={instance.commanderLine.name}
+                          placeholder="Add a name"
+                          tone="hint"
+                          onChange={(name) => handleCommanderName(instance.key, name)}
+                          label={`Name of the ${brigadeLabel(instance, bt.name)} commander`}
+                        />
+                      </Text>
+                    </Group>
                     <Group gap={6} wrap="nowrap">
                       {(commanderUnit.variants?.length ?? 0) > 0 ? (
                         <Select
