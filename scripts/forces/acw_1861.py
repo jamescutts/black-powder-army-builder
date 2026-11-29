@@ -11,6 +11,7 @@ words; ratings.py sets Staff Ratings.
 import json
 from pathlib import Path
 
+import commanders
 import ratings
 from hundred_days import bde, cmd, force, u
 
@@ -387,6 +388,7 @@ def green(battle, table=None):
 if __name__ == "__main__":
     for b in (FIRST_BULL_RUN, WILSONS_CREEK):
         ratings.apply(b)
+        commanders.apply(b)
         green(b)
         if b["id"] in ART:
             b["art"] = ART[b["id"]]

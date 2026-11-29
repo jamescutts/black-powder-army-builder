@@ -11,6 +11,7 @@ are our own words; ratings.py sets Staff Ratings.
 
 import json
 
+import commanders
 import ratings
 from acw_1861 import ACW, ART, CS, US, OUT, acw_force, cw_bde, green, uw_bde, wiki
 from hundred_days import bde, u
@@ -1043,6 +1044,7 @@ BATTLES = (MILL_SPRINGS, FORT_DONELSON, PEA_RIDGE, KERNSTOWN, SHILOH, FIRST_WINC
 if __name__ == "__main__":
     for b in BATTLES:
         ratings.apply(b)
+        commanders.apply(b)
         green(b, GREEN)
         named(b)
         if b["id"] in ART:

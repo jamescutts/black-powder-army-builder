@@ -787,6 +787,120 @@ for _k, _v in list(FORCE_PORTRAITS.items()):
                 FORCE_PORTRAITS.setdefault(_t + _k[len(_from):], _v)
 
 
+
+# ================================================================ The American Civil War
+# Portraits of the war's generals: wartime photographs, most from Mathew Brady's studio, in the Library of Congress and
+# the National Archives; each the lead image of the general's Wikipedia article, checked public domain on Commons.
+PORTRAITS.update({
+    "acw_mcdowell": portrait("Portrait of Maj. Gen. Irvin McDowell, officer of the Federal Army.jpg", "Irvin McDowell", "Mathew Brady", "1860–1865", focus="50% 25%"),
+    "acw_je_johnston": portrait("Joseph Johnston (4x5 cropped).jpg", "Joseph E. Johnston", "unknown photographer", focus="50% 25%"),
+    "acw_beauregard": portrait("Gen. Pierre Gustave Toutant de Beauregard, C.S.A - NARA - 528596.jpg", "P. G. T. Beauregard", "Mathew Brady", "1860–1865", focus="50% 25%"),
+    "acw_lyon": portrait("Brigadier General Nathaniel Lyon, commander of the Federal forces at Wilson's Creek.jpg", "Nathaniel Lyon", "unknown photographer", "c. 1861", focus="50% 25%"),
+    "acw_mcculloch": portrait("B McCulloch civ ACW.jpg", "Ben McCulloch", "unknown photographer", focus="50% 25%"),
+    "acw_price": portrait("Sterling Price.jpg", "Sterling Price", "unknown photographer", "1860–1870", focus="50% 25%"),
+    "acw_thomas": portrait("George Henry Thomas - Brady-Handy.jpg", "George H. Thomas", "Mathew Brady", "1855–1865", focus="50% 25%"),
+    "acw_gb_crittenden": portrait("George Bibb Crittenden published by E. & H.T. Anthony.jpg", "George B. Crittenden", "E. & H. T. Anthony", "c. 1862", focus="50% 25%"),
+    "acw_grant": portrait("Ulysses S. Grant 1870-1880 (cropped).jpg", "Ulysses S. Grant", "Mathew Brady", "1870–1880", focus="50% 25%"),
+    "acw_floyd": portrait("John Buchanan Floyd.jpg", "John B. Floyd", "Mathew Brady", "1855–1865", focus="50% 25%"),
+    "acw_buckner": portrait("Simon Bolivar Buckner Sr.jpg", "Simon B. Buckner", "unknown photographer", "1860–1870", focus="50% 25%"),
+    "acw_pillow": portrait("General Gideon Johnson Pillow.jpg", "Gideon J. Pillow", "unknown photographer", "c. 1870", focus="50% 25%"),
+    "acw_curtis": portrait("SamuelCurtis01.jpg", "Samuel R. Curtis", "unknown photographer", "c. 1864", focus="50% 25%"),
+    "acw_van_dorn": portrait("Gen. Earl Van Dorn.jpg", "Earl Van Dorn", "unknown photographer", "c. 1862", focus="50% 25%"),
+    "acw_shields": portrait("James Shields - Brady-Handy.jpg", "James Shields", "Mathew Brady", "1865–1880", focus="50% 25%"),
+    "acw_kimball": portrait("NKimball.jpg", "Nathan Kimball", "unknown photographer", focus="50% 25%", small=True),
+    "acw_jackson": portrait("Jackson-Stonewall-LOC.jpg", "Thomas J. \"Stonewall\" Jackson", "unknown photographer", "1863", focus="50% 25%"),
+    "acw_as_johnston": portrait("ASJohnston.jpg", "Albert Sidney Johnston", "unknown photographer", focus="50% 25%"),
+    "acw_buell": portrait("Don Carlos Buell.jpg", "Don Carlos Buell", "unknown photographer", "1855–1865", focus="50% 25%"),
+    "acw_banks": portrait("Nathaniel Prentice Banks - Brady-Handy (cropped).jpg", "Nathaniel P. Banks", "Mathew Brady", "1865–1880", focus="50% 25%"),
+    "acw_mcclellan": portrait("George B McClellan - retouched, cropped.jpg", "George B. McClellan", "Mathew Brady", "1861", focus="50% 25%"),
+    "acw_lee": portrait("Robert Edward Lee (3x4 cropped).jpg", "Robert E. Lee", "Julian Vannerson", focus="50% 25%"),
+    "acw_sherman": portrait("Gen. William T. Sherman - NARA - 525970.jpg", "William T. Sherman", "Mathew Brady", "1860–1865", focus="50% 25%"),
+    "acw_tyler": portrait("General Daniel Tyler USA.jpg", "Daniel Tyler", "unknown photographer", "1862–1864", focus="50% 25%"),
+    "acw_hunter": portrait("David Hunter.jpg", "David Hunter", "unknown photographer", focus="50% 25%"),
+    "acw_heintzelman": portrait("Samuel P. Heintzelman, Major General (cropped).jpg", "Samuel P. Heintzelman", "unknown photographer", "1860–1865", focus="50% 25%"),
+    "acw_miles": portrait("Dixon S. Miles.jpg", "Dixon S. Miles", "unknown photographer", "1860–1862", focus="50% 25%"),
+    "acw_sigel": portrait("Franz Sigel.jpg", "Franz Sigel", "unknown photographer", "c. 1861", focus="50% 25%"),
+    "acw_mcclernand": portrait("John A. McClernand(01085v).jpg", "John A. McClernand", "Mathew Brady", "1861–1865", focus="50% 25%"),
+    "acw_cf_smith": portrait("Gen. Charles F. Smith - NARA - 528469 cropped.jpg", "Charles F. Smith", "unknown photographer", focus="50% 25%"),
+    "acw_lew_wallace": portrait("Lewis Wallace.jpg", "Lew Wallace", "unknown photographer", "c. 1865", focus="50% 25%"),
+    "acw_jc_davis": portrait("Maj. Gen. Jefferson C. Davis LOC cwpb.06880 (cropped).jpg", "Jefferson C. Davis", "unknown photographer", "1860–1870", focus="50% 25%"),
+    "acw_carr": portrait("Eugene A. Carr, Brigadier General U.S.A., Brevet Major General U.S.A (cropped).jpg", "Eugene A. Carr", "Wittick and Son", "1861–1865", focus="50% 25%"),
+    "acw_pike": portrait("Albert Pike - Brady-Handy.jpg", "Albert Pike", "Mathew Brady", "1865–1880", focus="50% 25%"),
+    "acw_whl_wallace": portrait("WHL Wallace.jpg", "W. H. L. Wallace", "unknown photographer", focus="50% 25%"),
+    "acw_hurlbut": portrait("Stephen A. Hurlbut - Brady-Handy.jpg", "Stephen A. Hurlbut", "Mathew Brady", "1870–1880", focus="50% 25%"),
+    "acw_prentiss": portrait("General Benjamin Prentiss.jpg", "Benjamin M. Prentiss", "unknown photographer", focus="50% 25%"),
+    "acw_amd_mccook": portrait("Alexander McDowell McCook.jpg", "Alexander McD. McCook", "Mathew Brady", "1860–1865", focus="50% 25%"),
+    "acw_nelson": portrait("William Nelson.jpg", "William Nelson", "unknown photographer", "1860–1862", focus="50% 25%"),
+    "acw_tl_crittenden": portrait("Thomas Leonidas Crittenden - Brady-Handy.jpg", "Thomas L. Crittenden", "Mathew Brady", "1855–1865", focus="50% 25%"),
+    "acw_tj_wood": portrait("Thomas J Wood.jpg", "Thomas J. Wood", "unknown photographer", "1860–1870", focus="50% 25%"),
+    "acw_clark": portrait("Charles Clark.jpg", "Charles Clark", "unknown photographer", focus="50% 25%"),
+    "acw_cheatham": portrait("Benjamin F. Cheatham 05989v.jpg", "Benjamin F. Cheatham", "unknown photographer", "1860–1865", focus="50% 25%"),
+    "acw_ruggles": portrait("DRuggles.jpg", "Daniel Ruggles", "Mathew Brady", focus="50% 25%"),
+    "acw_withers": portrait("JMWithersCIV.jpg", "Jones M. Withers", "unknown photographer", "1814–1890", focus="50% 25%"),
+    "acw_hardee": portrait("William J. Hardee.jpg", "William J. Hardee", "unknown photographer", focus="50% 25%"),
+    "acw_breckinridge": portrait("John C. Breckinridge 1860 portrait (3x4 cropped).jpg", "John C. Breckinridge", "Mathew Brady", "1865–1880", focus="50% 25%"),
+    "acw_forrest": portrait("Nathan B. Forrest - LOCc.jpg", "Nathan Bedford Forrest", "T. J. Selby", "1862–1865", focus="50% 25%"),
+    "acw_ewell": portrait("Richard S Ewell.png", "Richard S. Ewell", "unknown photographer", "1860–1870", focus="50% 25%"),
+    "acw_casey": portrait("Silas Casey.jpg", "Silas Casey", "unknown photographer", focus="50% 25%"),
+    "acw_couch": portrait("Darius N. Couch - Brady-Handy.jpg", "Darius N. Couch", "Mathew Brady", "1860–1865", focus="50% 25%"),
+    "acw_kearny": portrait("Philip Kearny,jr.jpg", "Philip Kearny", "unknown photographer", focus="50% 25%", small=True),
+    "acw_hooker": portrait("Joseph Hooker - Brady-Handy--restored.jpg", "Joseph Hooker", "unknown photographer", "1861–1865", focus="50% 25%"),
+    "acw_sedgwick": portrait("John Sedgwick.png", "John Sedgwick", "Mathew Brady", focus="50% 25%"),
+    "acw_richardson": portrait("IBRichardson.jpg", "Israel B. Richardson", "unknown photographer", "1860–1862", focus="50% 25%"),
+    "acw_longstreet": portrait("James Longstreet.jpg", "James Longstreet", "unknown photographer", "1914", focus="50% 25%"),
+    "acw_dh_hill": portrait("Hill Daniel Harvey.jpg", "D. H. Hill", "George S. Cook", "1861–1865", focus="50% 25%"),
+    "acw_huger": portrait("Benjamin Huger.jpg", "Benjamin Huger", "unknown photographer", "1860–1870", focus="50% 25%"),
+    "acw_whiting": portrait("William H.C. Whiting.jpg", "W. H. C. Whiting", "unknown photographer", "1861–1865", focus="50% 25%"),
+    "acw_bragg": portrait("Braxton Bragg.jpg", "Braxton Bragg", "unknown photographer", "1861–1865", focus="50% 25%"),
+    "acw_hood": portrait("Lt. Gen. John B. Hood.jpg", "John Bell Hood", "unknown photographer", focus="50% 25%"),
+    "acw_polk": portrait("Portrait of General Leonidas Polk, C.S.A.jpg", "Leonidas Polk", "Theodore Lilienthal", focus="50% 25%"),
+    "acw_sumner": portrait("Edwin Vose Sumner 1.png", "Edwin V. Sumner", "Mathew Brady", "1860–1863", focus="50% 25%"),
+    "acw_keyes": portrait("Erasmus D. Keyes - Brady-Handy.jpg", "Erasmus D. Keyes", "Mathew Brady", "1860–1865", focus="50% 25%"),
+})
+
+U, C = "Union", "Confederate"
+COMMANDERS.update({
+    "first-bull-run": {U: ("Brig-Gen Irvin McDowell", "acw_mcdowell"), C: ("Gen Joseph E. Johnston, with Brig-Gen Beauregard", "acw_je_johnston")},
+    "wilsons-creek": {U: ("Brig-Gen Nathaniel Lyon", "acw_lyon"), C: ("Brig-Gen Ben McCulloch, with Maj-Gen Price", "acw_mcculloch")},
+    "mill-springs": {U: ("Brig-Gen George H. Thomas", "acw_thomas"), C: ("Maj-Gen George B. Crittenden", "acw_gb_crittenden")},
+    "fort-donelson": {U: ("Brig-Gen Ulysses S. Grant", "acw_grant"), C: ("Brig-Gen John B. Floyd", "acw_floyd")},
+    "pea-ridge": {U: ("Brig-Gen Samuel R. Curtis", "acw_curtis"), C: ("Maj-Gen Earl Van Dorn", "acw_van_dorn")},
+    "kernstown": {U: ("Brig-Gen James Shields", "acw_shields"), C: ("Maj-Gen Thomas J. Jackson", "acw_jackson")},
+    "shiloh": {U: ("Maj-Gen Ulysses S. Grant, with Maj-Gen Buell", "acw_grant"), C: ("Gen Albert Sidney Johnston, then Gen Beauregard", "acw_as_johnston")},
+    "first-winchester": {U: ("Maj-Gen Nathaniel P. Banks", "acw_banks"), C: ("Maj-Gen Thomas J. Jackson", "acw_jackson")},
+    "seven-pines": {U: ("Maj-Gen George B. McClellan", "acw_mcclellan"), C: ("Gen Joseph E. Johnston", "acw_je_johnston")},
+})
+
+# Each force's commander, by the portrait's key without its "acw_"
+for _battle, _forces in {
+    "first-bull-run": {"tyler": "tyler", "hunter": "hunter", "heintzelman": "heintzelman", "miles": "miles",
+                       "shenandoah": "je_johnston", "left": "beauregard"},
+    "wilsons-creek": {"lyon": "lyon", "sigel": "sigel", "mcculloch": "mcculloch", "price": "price"},
+    "mill-springs": {"thomas": "thomas", "crittenden": "gb_crittenden"},
+    "fort-donelson": {"mcclernand": "mcclernand", "smith": "cf_smith", "lew-wallace": "lew_wallace", "buckner": "buckner",
+                      "pillow": "pillow", "floyd": "floyd"},
+    "pea-ridge": {"sigel": "sigel", "davis": "jc_davis", "carr": "carr", "mcculloch": "mcculloch", "pike": "pike", "price": "price"},
+    "kernstown": {"shields": "kimball", "jackson": "jackson"},
+    "shiloh": {"mcclernand": "mcclernand", "wallace": "whl_wallace", "lew-wallace": "lew_wallace", "hurlbut": "hurlbut",
+               "sherman": "sherman", "prentiss": "prentiss", "mccook": "amd_mccook", "nelson": "nelson",
+               "crittenden": "tl_crittenden", "wood": "tj_wood", "clark": "clark", "cheatham": "cheatham", "ruggles": "ruggles",
+               "withers": "withers", "hardee": "hardee", "breckinridge": "breckinridge", "cavalry": "forrest"},
+    "first-winchester": {"banks": "banks", "jackson": "jackson", "ewell": "ewell"},
+    "seven-pines": {"casey": "casey", "couch": "couch", "kearny": "kearny", "hooker": "hooker", "sedgwick": "sedgwick",
+                    "richardson": "richardson", "longstreet": "longstreet", "dh-hill": "dh_hill", "huger": "huger", "whiting": "whiting"},
+}.items():
+    for _force, _key in _forces.items():
+        FORCE_PORTRAITS[f"{_battle}-{_force}"] = f"acw_{_key}"
+
+CAMPAIGN_COMMANDERS["american-civil-war"] = [("Grant", "acw_grant"), ("Lee", "acw_lee"), ("Sherman", "acw_sherman"), ("Jackson", "acw_jackson")]
+
+NAMED_COMMANDERS.update({
+    "ue-cmd-mcclellan": "acw_mcclellan", "ue-cmd-grant": "acw_grant", "uw-cmd-grant": "acw_grant", "uw-cmd-sherman": "acw_sherman",
+    "ce-cmd-lee": "acw_lee", "ce-cmd-jackson": "acw_jackson", "ce-cmd-longstreet": "acw_longstreet", "ce-cmd-hood": "acw_hood",
+    "cw-cmd-hood": "acw_hood", "cw-cmd-bragg": "acw_bragg",
+})
+
+
 if __name__ == "__main__":
     write_named()
     write_campaigns()
