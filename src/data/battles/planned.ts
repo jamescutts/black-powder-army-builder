@@ -657,5 +657,32 @@ ulundi.art = {
   "title": "The Battle of Ulundi",
   "artist": "Adolphe Yvon",
   "date": "1880",
-  "page": "https://commons.wikimedia.org/wiki/File:Adolphe_Yvon_(1817-1893)_-_The_Battle_of_Ulundi,_Zulu_War,_4_July_1879_-_NAM._1965-09-46_-_National_Army_Museum.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Adolphe_Yvon_(1817-1893)_-_The_Battle_of_Ulundi,_Zulu_War,_4_July_1879_-_NAM._1965-09-46_-_National_Army_Museum.jpg",
+  // The scan stacks the panorama's three panels, and a wide frame centred on it shows the middle one, the
+  // square under fire; trimming the sides zooms in just past the white gutters above and below it
+  "crop": [6, 0, 6, 0]
+};
+nyezane.art = {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/3/39/The_Zulu_War%2C_the_Naval_Brigade_landed_from_HMS_%27Active%27%2C_a_Sketch_at_the_Lower_Tugela_Drift_-_The_Graphic_1879.jpg",
+  "title": "The Naval Brigade from HMS Active at the Lower Tugela Drift, before it marched with Pearson's column",
+  "artist": "The Graphic",
+  "date": "1879",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Zulu_War,_the_Naval_Brigade_landed_from_HMS_%27Active%27,_a_Sketch_at_the_Lower_Tugela_Drift_-_The_Graphic_1879.jpg",
+  "crop": [2, 3, 2, 10]
+};
+hlobane.art = {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Battle_of_Hlobane01.jpg",
+  "title": "Captain Campbell's Rush on the Cave at Hlobane",
+  "artist": "unknown artist",
+  "date": "c. 1879",
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Hlobane01.jpg",
+  "crop": [1, 1, 1, 4.5],
+  "focus": "50% 12%"
+};
+khambula.art = {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Kambula_1.jpg/960px-Kambula_1.jpg",
+  "title": "The Battle of Khambula",
+  "artist": "Charles Robinson, after Melton Prior",
+  "date": "1879",
+  "page": "https://commons.wikimedia.org/wiki/File:Kambula_1.jpg"
 };
