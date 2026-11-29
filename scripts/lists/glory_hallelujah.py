@@ -303,11 +303,7 @@ NATIONS = [
         blurb="The Army of the Potomac and the Union forces in Virginia, Maryland and Pennsylvania, from First Bull Run to Appomattox.",
         artillery_name="Artillery Brigade",
         org=[
-            "1861: batteries are attached to brigades, one at most to each, and there are no artillery brigades.",
-            "1862: batteries are attached to brigades, one at most to each, or grouped into artillery brigades of up to four.",
-            "1863: batteries are attached to brigades, one at most to each, or grouped into artillery brigades for the corps; up to six more batteries may come from the artillery reserve, attached to brigades or as one artillery brigade. The book gives no size for the corps' artillery brigades, so up to six are allowed here.",
-            "1864: batteries are attached to brigades, one at most to each, or grouped into artillery brigades of up to five.",
-            "1865: batteries are attached to brigades, two at most to each, or grouped into artillery brigades of up to five.",
+            "1863: artillery brigades are the corps' artillery, plus up to six batteries from the artillery reserve, attached to brigades or as one more artillery brigade. The book gives no size for the corps' artillery brigades, so the builder allows up to six.",
             "1861: if US Regulars are fielded (the Steady regiments), they may also be made Brave (+5 points). Not built here, as each regiment takes only one special rule.",
         ],
         misprints=[
@@ -320,10 +316,8 @@ NATIONS = [
         blurb="The Army of Northern Virginia and the Confederate forces in the East, from First Manassas to Appomattox.",
         artillery_name="Artillery Battalion",
         org=[
-            "1861: batteries are attached to brigades, one at most to each, and there are no artillery battalions.",
-            "1862: batteries are attached to brigades, one at most to each (as in Jackson's Valley campaign), or grouped into a division's artillery battalion of four to six.",
-            "1863-1865: batteries are attached to brigades, one at most to each, or grouped into artillery battalions of two to four. A corps' artillery, usually up to two more battalions, may be fielded if at least a division is.",
-            "1861-1862: a Confederate army may have one Legion, a brigade of a regiment each of infantry and cavalry and a battery.",
+            "1862: a division's artillery battalion should have four to six batteries; the builder only checks two to six.",
+            "1863-1865: a corps' artillery, usually up to two more battalions, may only be fielded with at least a division.",
         ],
         misprints=[
             "1861: the 12 pdr Howitzer battery costs 28, against 32 in the later lists.",
@@ -339,11 +333,7 @@ NATIONS = [
         blurb="The Union armies of the West, from Missouri and Kentucky through Shiloh, Vicksburg and Chattanooga to Sherman's march through Georgia and the Carolinas.",
         artillery_name="Artillery Brigade",
         org=[
-            "1861: batteries are attached to brigades, two at most to each, and there are no artillery brigades.",
-            "1862: batteries are attached to brigades, two at most to each, or grouped into artillery brigades of up to five.",
-            "1863: batteries are attached to brigades, two at most to each, or grouped into a division's artillery brigade, typically of three or four (up to four here).",
-            "1864: batteries are attached to brigades, one at most to each, or grouped into an artillery brigade of up to six.",
-            "1865: batteries are attached to brigades, one at most to each, or grouped into artillery brigades of up to five.",
+            "1863: a division's artillery brigade is typically three or four batteries; the builder allows up to four.",
             "1861: if US Regulars are fielded (the Steady regiments), they may also be made Brave (+5 points). Not built here, as each regiment takes only one special rule.",
         ],
         misprints=[
@@ -356,11 +346,7 @@ NATIONS = [
         blurb="The Confederate armies of the West, from Missouri and Kentucky through Shiloh, Vicksburg and Chickamauga to Atlanta, Franklin and Nashville.",
         artillery_name="Artillery Battalion",
         org=[
-            "1861-1862: batteries are attached to brigades, two at most to each, and there are no artillery battalions.",
-            "1863: batteries are grouped into artillery battalions of two to five, or detached to brigades (two at most to each here, as the book gives no limit).",
-            "1864: batteries are attached to brigades, one at most to each, or grouped into artillery battalions of up to five.",
-            "1865: batteries are attached to brigades, one at most to each, and the rest grouped into battalions of up to four.",
-            "1861-1862: a Confederate army may have one Legion, a brigade of a regiment each of infantry and cavalry and a battery.",
+            "1863: the book allows batteries to be detached to brigades but gives no limit, so the builder allows two to a brigade.",
         ],
         misprints=[
             "1863: the Stamina 2 Rifled Carbine cavalry costs 41 and the Stamina 3 Shotgun and Pistol cavalry 41, against 38 and 36 elsewhere.",
@@ -369,21 +355,15 @@ NATIONS = [
 ]
 
 COMMON_NOTES = [
-    "Pick the year at the top of the builder: each year is the book's list for that year, with its own units, costs, limits and generals.",
-    "Units are standard sized regiments and batteries, all of Stamina 2 for artillery. Unit limits such as \"Up to ½\" are a share of that arm (infantry, cavalry or artillery), rounding up.",
-    "Brigades are typically four or five regiments, with perhaps one or two of three, and very occasionally one of two or six. The builder allows two to six in any brigade.",
-    "Artillery batteries should never be more than a third of the army's units.",
-    "Horse artillery may be attached to infantry or cavalry brigades; foot artillery only supports infantry brigades. The builder doesn't check which.",
-    "Each unit may take only one of its list's special rules.",
-    "Divisional generals (an optional rule when two or more divisions are fielded) aren't built here, so famous generals who served as divisional commanders are offered only as the army's commander or a brigade's. Nor are the guerrilla, ranger and partisan forces.",
-    "Famous generals are offered in the years the book allows, at their own cost and outside the year's limits on Staff Ratings: those who command the army as commanders of their own, those who lead a brigade as a choice on its general.",
-    "Marauders cost double their points.",
+    "Most brigades should be four or five regiments: perhaps one or two of three, and very occasionally one of two or six. The builder only checks that each has two to six.",
+    "Horse artillery may be attached to infantry or cavalry brigades; foot artillery only to infantry brigades.",
+    "Divisional generals (an optional rule when two or more divisions are fielded) and the guerrilla, ranger and partisan forces aren't built here.",
 ]
 
 SPECIAL_RULES = [
     "Brigade morale: an attached battery counts towards its brigade's size but not its losses, so a brigade of four regiments and a battery breaks only when three of its regiments are broken.",
     "In large games, a division breaks when half its brigades are broken, and the army when half its divisions are.",
-    "Marauders: artillery can't be marauders.",
+    "Marauders cost double their points, and artillery can't be marauders.",
 ]
 
 # ─── Building them ───────────────────────────────────────────────────────────────────────────────────
@@ -806,11 +786,6 @@ def build(nation):
             cap["share"]["of"] += [u["id"] for u in famous_units]
 
     notes = [*COMMON_NOTES, *nation["org"], *NAMED_NOTES.get(nation["id"], [])]
-    if FAMOUS.get(nation["id"]):
-        notes.append(
-            "Famous units and formations are brigades of their own, offered in the years the book gives for them: "
-            + ", ".join(f["name"] for f in FAMOUS[nation["id"]]) + ". Each brigade's card says what it was and any rule the builder doesn't check."
-        )
     if any(f["per_regiment"] != "one" for f in FAMOUS.get(nation["id"], [])):
         notes.append("Where a famous formation's regiments may take up to two special rules, the builder keeps apart only those that can't be combined (two Elite ratings, or Rebel Yell with Tough Fighters where the book says or); check you've taken no more than two.")
     if nation["misprints"]:
