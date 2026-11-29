@@ -976,17 +976,23 @@ export type CampaignSummary = Pick<HistoricalCampaign, "id" | "art" | "name" | "
   soon: boolean;
 };
 
-/** The names of the supplements that cover a campaign: those it names, then those its forces' army lists are from */
-export function campaignBooks(c: HistoricalCampaign): string[] {
+/** The supplements that cover a campaign: those written for it, then those its forces' army lists are from */
+export function campaignSupplements(c: HistoricalCampaign): { id: string; name: string; soon: boolean }[] {
   const ids = [
     ...(c.supplements ?? []),
     ...battlesIn(c.id).flatMap((b) => b.forces.map((f) => getNation(f.nationId)?.supplementId ?? "")),
   ];
-  const names = [...new Set(ids)]
-    .map((id) => getSupplement(id) ?? upcomingSupplements.find((s) => s.id === id))
-    .filter((s) => s !== undefined)
-    .map((s) => s.name);
-  return names;
+  return [...new Set(ids)].flatMap((id): { id: string; name: string; soon: boolean }[] => {
+    const s = getSupplement(id);
+    if (s) return [{ id, name: s.name, soon: false }];
+    const upcoming = upcomingSupplements.find((u) => u.id === id);
+    return upcoming ? [{ id, name: upcoming.name, soon: true }] : [];
+  });
+}
+
+/** The names of the supplements that cover a campaign */
+export function campaignBooks(c: HistoricalCampaign): string[] {
+  return campaignSupplements(c).map((s) => s.name);
 }
 
 export function campaignSummary(c: HistoricalCampaign): CampaignSummary {

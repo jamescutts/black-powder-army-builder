@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { Alert, Anchor, Badge, Breadcrumbs, Card, Container, Group, SimpleGrid, Stack, Text, Title } from "@mantine/core";
+import { Anchor, Badge, Breadcrumbs, Card, Container, Group, Paper, SimpleGrid, Stack, Text, Title } from "@mantine/core";
 import { IconBook2, IconChevronLeft } from "@tabler/icons-react";
 import { getNation, getSupplement } from "@/data";
 import { artStyle } from "./artStyle";
@@ -12,7 +12,7 @@ import { CampaignMap, hasCampaignMap, routesAt } from "./CampaignMap";
 import { OrderOfBattle } from "./OrderOfBattle";
 import { battlePlaces, campaignMaps } from "@/data/battles/geo";
 import { battleStrengths } from "@/data/battles/strengths";
-import { battlesIn, campaignBooks, campaignSummary, eras, getCampaign, isPlanned, scheduleIn } from "@/data/battles";
+import { battlesIn, campaignBooks, campaignSummary, campaignSupplements, eras, getCampaign, isPlanned, scheduleIn } from "@/data/battles";
 import type { HistoricalArt, HistoricalBattle, HistoricalForce } from "@/data/types";
 import { battleHref, campaignHref, forceHref, HISTORICAL_FORCES_PATH, rosterFromForce } from "@/lib/forces";
 import { nationForPeriod } from "@/lib/periods";
@@ -96,7 +96,7 @@ export function CampaignBattles({ campaignId }: { campaignId: string }) {
     <Container size="xl" py="xl">
       <Stack gap="lg">
         {/* No supplement is written for this campaign, so say where its forces' lists come from */}
-        {!campaign.supplements?.length && <BorrowedListsNote books={campaignBooks(campaign)} />}
+        {!campaign.supplements?.length && <BorrowedListsNote books={campaignSupplements(campaign)} />}
         {hasCampaignMap(campaign.id) && (
           <Stack gap="xs" component="section" id="map">
             <Title order={2} className="builder-heading">
@@ -605,21 +605,37 @@ function ForceCard({ force }: { force: HistoricalForce }) {
 }
 
 /** A campaign without a supplement of its own: its forces are built from the nearest lists in other books */
-function BorrowedListsNote({ books }: { books: string[] }) {
+function BorrowedListsNote({ books }: { books: { id: string; name: string; soon: boolean }[] }) {
+  // Each book opens its army lists, where it has them yet
   const named = books.map((b, i) => (
-    <span key={b}>
+    <span key={b.id}>
       {i > 0 && (i === books.length - 1 ? " and " : ", ")}
-      <em>{b}</em>
+      {b.soon ? (
+        <em>{b.name}</em>
+      ) : (
+        <Anchor component={Link} href={`/black-powder/${b.id}`} c="brown.7" fs="italic" inherit>
+          {b.name}
+        </Anchor>
+      )}
     </span>
   ));
+  // Styled as the note above a list started from a historical force (ForceOrigin)
   return (
-    <Alert color="yellow" variant="light" icon={<IconBook2 size={20} />} title="Built from more than one supplement">
-      <Text size="sm" style={{ lineHeight: 1.55 }}>
-        No Black Powder supplement covers this campaign on its own, so its forces are built from the army lists
-        {books.length > 0 ? <> of {named}</> : " of other supplements"}, each from the list nearest its army and
-        year. Where a force has to break its list&apos;s rules to match the historical order of battle, its notes
-        say so.
-      </Text>
-    </Alert>
+    <Paper withBorder radius="md" p="md" className="force-origin">
+      <Group gap="sm" align="flex-start" wrap="nowrap">
+        <IconBook2 size={20} aria-hidden className="force-origin-icon" />
+        <Stack gap={2} style={{ minWidth: 0 }}>
+          <Text size="xs" tt="uppercase" fw={600} c="dimmed" lts={0.5}>
+            Built from more than one supplement
+          </Text>
+          <Text size="sm" style={{ lineHeight: 1.55 }}>
+            No Black Powder supplement covers this campaign on its own, so its forces are built from the army lists
+            {books.length > 0 ? <> of {named}</> : " of other supplements"}, each from the list nearest its army and
+            year. Where a force has to break its list&apos;s rules to match the historical order of battle, its
+            notes say so.
+          </Text>
+        </Stack>
+      </Group>
+    </Paper>
   );
 }
