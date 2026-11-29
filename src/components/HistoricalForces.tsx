@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import { Anchor, Badge, Breadcrumbs, Button, Card, Container, Group, Paper, SimpleGrid, Stack, Text, Title, Tooltip, VisuallyHidden } from "@mantine/core";
-import { IconAnchor, IconBook2, IconChevronLeft, IconExternalLink } from "@tabler/icons-react";
+import { IconAnchor, IconArrowRight, IconBook2, IconChevronLeft, IconExternalLink } from "@tabler/icons-react";
 import { getNation, getSupplement } from "@/data";
 import { artStyle } from "./artStyle";
 import { CampaignCard } from "./CampaignCard";
@@ -220,9 +220,45 @@ export function CampaignBattles({ campaignId }: { campaignId: string }) {
             );
           })}
         </SimpleGrid>
+        <BuildYourOwn books={campaignSupplements(campaign).filter((b) => !b.soon)} />
       </Stack>
     </Container>
     </>
+  );
+}
+
+/**
+ * The foot of a campaign's page: the supplements its forces' lists come from, each a button to its army lists, to build
+ * an army of one's own after looking through the history
+ */
+function BuildYourOwn({ books }: { books: { id: string; name: string }[] }) {
+  if (books.length === 0) return null;
+  const named = books.map((b, i) => (
+    <span key={b.id}>
+      {i > 0 && (i === books.length - 1 ? " and " : ", ")}
+      <em>{b.name}</em>
+    </span>
+  ));
+  return (
+    <Paper withBorder radius="md" p="lg" mt="md" component="section" aria-labelledby="build-your-own" className="build-your-own">
+      <Group justify="space-between" align="center" gap="md">
+        <Stack gap={4} style={{ flex: "1 1 320px", minWidth: 0 }}>
+          <Title order={2} id="build-your-own" className="builder-heading">
+            Build your own
+          </Title>
+          <Text size="sm" c="brown.9" style={{ lineHeight: 1.55 }}>
+            Open a force above to start a list from it, or build an army of your own from the lists in {named}.
+          </Text>
+        </Stack>
+        <Group gap="sm">
+          {books.map((b) => (
+            <Button key={b.id} component={Link} href={`/black-powder/${b.id}`} color="brown.7" rightSection={<IconArrowRight size={16} aria-hidden />}>
+              {b.name}
+            </Button>
+          ))}
+        </Group>
+      </Group>
+    </Paper>
   );
 }
 
