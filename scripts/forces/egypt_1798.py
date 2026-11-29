@@ -299,7 +299,7 @@ def mount_tabor():
               "was taken and burned.",
               [cmd("bso-div-cmd", "Ozan Bey", 7)],
               [bde("bso-janissary-brigade", "Ozan Bey's Janissaries", "Ozan Bey", 7,
-                   units=[u("bso-kazan", "Kazan"), *many(2, "bso-bashi-bazouk", "Albanians")],
+                   units=[u("bso-kazan", "Kazan"), *many(2, "bso-bashi-bazouk-jan", "Albanians")],
                    regiments=[reg("Orta of Djemaats", many(2, "bso-djemaat", "Djemaats")),
                               reg("Orta of Djemaats", many(2, "bso-djemaat", "Djemaats")),
                               reg("Orta of Coroudjis", many(2, "bso-coroudjis", "Coroudjis"))]),

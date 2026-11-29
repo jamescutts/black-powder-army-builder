@@ -378,6 +378,24 @@
       "cost": 42
     },
     {
+      "id": "bso-bashi-bazouk-jan",
+      "name": "Bashi-bazouks",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Festooned",
+      "handToHand": "5",
+      "shooting": "2",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Mixed Rifle Formation",
+        "Tough Fighter",
+        "Sharpshooter",
+        "Festooned"
+      ],
+      "cost": 44
+    },
+    {
       "id": "bso-reyas",
       "name": "Reyas",
       "category": "Infantry",
@@ -395,6 +413,25 @@
         "Jezails count as rifles"
       ],
       "cost": 22
+    },
+    {
+      "id": "bso-reyas-sekban",
+      "name": "Reyas",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Jezail and Sword",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Small",
+        "Skirmisher",
+        "Sharpshooter",
+        "Mixed Rifle Formation",
+        "Jezails count as rifles"
+      ],
+      "cost": 18
     },
     {
       "id": "bso-azab",
@@ -499,7 +536,7 @@
     },
     {
       "id": "bso-sipahi-large",
-      "name": "Sipahi (Large)",
+      "name": "Large Sipahi",
       "category": "Cavalry",
       "type": "Regular Cavalry",
       "armament": "Lance, Sword, Pistols or Bow",
@@ -533,7 +570,7 @@
     },
     {
       "id": "bso-istanbul-sipahi-large",
-      "name": "Istanbul Sipahi (Large)",
+      "name": "Large Istanbul Sipahi",
       "category": "Cavalry",
       "type": "Regular Cavalry",
       "armament": "Lance, Sword, Pistols or Bow",
@@ -987,7 +1024,7 @@
           "label": "Reyas or Bashi-bazouks",
           "unitIds": [
             "bso-reyas",
-            "bso-bashi-bazouk"
+            "bso-bashi-bazouk-jan"
           ],
           "min": 0,
           "max": 2,
@@ -1261,7 +1298,7 @@
         {
           "label": "Reyas",
           "unitIds": [
-            "bso-reyas"
+            "bso-reyas-sekban"
           ],
           "min": 0,
           "max": 1
@@ -1807,7 +1844,7 @@
     "Maximums and minimums are per every 1,000 points unless otherwise stated. The builder applies them as written, which is right for armies up to 1,000 points; scale them up yourself for larger armies.",
     "The Sultan is an upgrade to the Divisional Commander (+25 points), picked with his Staff Rating; once a game regardless of points. With him, Solaks and Guard Cavalry may be taken, Cairo Janissaries may not, and only one Mameluke brigade; without him, Benluks are limited to one brigade per three other Janissary brigades. The builder doesn't check these.",
     "The army needs at least one Janissary or Nizâm-ı Cedîd brigade (each list's minimum drops to 0 when the other is taken); the builder doesn't check it.",
-    "Light Guns cost 27 points in a brigade and 20 in the Divisional Artillery (table 20), Reyas 22 points (18 in a Sekban brigade and the table). The brigade boxes and the table also disagree on Djemaat 36 (table 32), Coroudjis 40 (34), Oglans 34 (30), Bashi-bazouks 42-44 (44) and Armoured Mamelukes 40 (32); the builder uses the boxes, and Reyas at 22 everywhere.",
+    "The brigade boxes price some units differently from each other and from the table; the builder uses each box's own price. Light Guns cost 27 points in a Janissary or Nizâm-ı Cedîd brigade and 20 in the Divisional Artillery (table 20); Reyas 22 in a Janissary or Nizâm-ı Cedîd brigade and 18 in a Sekban brigade (table 18); Bashi-bazouks 44 in a Janissary brigade and 42 in a Sekban brigade (table 44). The boxes and the table also disagree on Djemaat 36 (table 32), Coroudjis 40 (34), Oglans 34 (30) and Armoured Mamelukes 40 (32).",
     "Arab Camelry cost +6 points in the Deli box; the builder uses the table's 36 (Arab cavalry 30), the same.",
     "A Kazan may be bought by a brigade with at least one Janissary unit; the builder offers it to the Janissary brigades.",
     "Named generals cost what the book adds for them (+75 points each), since a Staff Rating 6 commander is free."

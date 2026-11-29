@@ -292,6 +292,8 @@ MURAD = ("Murad Bey", 8, 65, [
 ])
 MAMELUKE_CAV_RULES = ["Individual Fighters", "Ferocious Charge", "Fanatics"]
 AZAB_CAV_RULES = ["Marauder", "Individual Fighters", "May not charge formed enemy"]
+# The Beys' auxiliary infantry: Azabs, Bashi-bazouks and Derbents
+AUXILIARIES = ["May not form square", "Skirmish in terrain they couldn't otherwise enter"]
 
 
 def army_of_the_beys():
@@ -307,20 +309,20 @@ def army_of_the_beys():
         unit(p + "cairo-janissary", "Cairo Janissaries", "Infantry", "Regular Infantry", "Smoothbore Musket", 6, 3, 4, 3,
              ["Janissary", "Cannot Form Square", "Column of Companies", "Fieldworks"], 38),
         unit(p + "fellaheen", "Fellaheen", "Infantry", "Warband", "Improvised Weapons", 5, 1, 5, 4,
-             ["Large", "Freshly Raised", "Fanatic", "Improvised Weapons", "Cannot Form Square", "Fieldworks"], 24),
+             ["Large", "Freshly Raised", "Fanatic", "Improvised Weapons", "Cannot Form Square", "Column of Companies", "Fieldworks"], 24),
         unit(p + "azab", "Azabs", "Infantry", "Warband Infantry", "Swords and Shield", 6, None, 4, 3,
-             ["Tough Fighter", "Fanatic", "May not form square"], 32),
+             ["Tough Fighter", "Fanatic", *AUXILIARIES], 32),
         unit(p + "bashi-bazouk", "Bashi-bazouks", "Infantry", "Regular Infantry", "Festooned", 6, 3, 4, 3,
-             ["Skirmisher", "Tough Fighter", "Sharpshooter", "Festooned", "May not form square"], 40),
+             ["Skirmisher", "Tough Fighter", "Sharpshooter", "Festooned", *AUXILIARIES], 40),
         unit(p + "derbent", "Derbents", "Infantry", "Regular Infantry", "Musket and Sword", 6, 3, 4, 3,
-             ["Mixed Skirmish Formation", "May not form square"], 28),
+             ["Mixed Skirmish Formation", *AUXILIARIES], 28),
         unit(p + "mameluke", "Mamelukes", "Cavalry", "Regular Cavalry", "Sword and Pistols", 6, None, 5, 3,
              ["Marauder", *MAMELUKE_CAV_RULES], 36),
         unit(p + "armoured-mameluke", "Armoured Mamelukes", "Cavalry", "Regular Cavalry", "Sword and Pistols", 6, None, 4, 3,
              ["Marauder", "Heavy Cavalry D1", *MAMELUKE_CAV_RULES], 36),
         unit(p + "azab-horse", "Azab Cavalry", "Cavalry", "Regular Cavalry", "Sword and Pistols", 5, 1, 5, 3, AZAB_CAV_RULES, 32),
         unit(p + "light-guns", "Light Gun Battery", "Artillery", "Smoothbore Artillery", "Cannon", 1, "3-2-1", 4, 1,
-             ["Marauder", "Horse Artillery", "Poor Powder", "Crossfire"], 27),
+             ["Marauder", "Horse Artillery", "Poor Powder", "Crossfire", "Fieldworks"], 27),
         unit(p + "field-split", "Field Battery (split)", "Artillery", "Smoothbore Artillery", "Heavy Cannon", 1, "3-2-1", 4, 2,
              ["Poor Powder", "Crossfire", "Fieldworks"], 30),
         unit(p + "field-full", "Field Battery (full)", "Artillery", "Smoothbore Artillery", "Heavy Cannon", 1, "4-3-2", 4, 3,
@@ -427,6 +429,8 @@ MEHMET_ALI = ("Mohammed Ali Pasha", 8, 75, [
     "By the Pasha's Command: once a game, at the start of the Command phase, Derbents that can see him may make an initiative move, even when Disordered, and may still be ordered as usual",
 ])
 JANISSARY_RULES = ["Janissary", "Cannot Form Square", "Column of Companies", "Fieldworks"]
+BASHI_RULES = ["Mixed Rifle Formation", "Tough Fighter", "Sharpshooter", "Festooned"]
+REYAS_RULES = ["Small", "Skirmisher", "Sharpshooter", "Mixed Rifle Formation", "Jezails count as rifles"]
 SIPAHI_RULES = ["Individual Fighters", "Ferocious Charge", "Lance"]
 
 
@@ -464,9 +468,11 @@ def army_of_the_sublime_porte():
         unit(p + "nizam", "Nizâm-ı Cedîd", "Infantry", "Regular Infantry", "Smoothbore Musket", 6, 3, 4, 3,
              ["New Army", "Must Form Square", "Column of Companies", "Lacking Initiative", "Fieldworks"], 36),
         unit(p + "bashi-bazouk", "Bashi-bazouks", "Infantry", "Regular Infantry", "Festooned", 5, 2, 4, 3,
-             ["Mixed Rifle Formation", "Tough Fighter", "Sharpshooter", "Festooned"], 42),
-        unit(p + "reyas", "Reyas", "Infantry", "Regular Infantry", "Jezail and Sword", 4, 2, 4, 3,
-             ["Small", "Skirmisher", "Sharpshooter", "Mixed Rifle Formation", "Jezails count as rifles"], 22),
+             BASHI_RULES, 42),
+        unit(p + "bashi-bazouk-jan", "Bashi-bazouks", "Infantry", "Regular Infantry", "Festooned", 5, 2, 4, 3,
+             BASHI_RULES, 44),
+        unit(p + "reyas", "Reyas", "Infantry", "Regular Infantry", "Jezail and Sword", 4, 2, 4, 3, REYAS_RULES, 22),
+        unit(p + "reyas-sekban", "Reyas", "Infantry", "Regular Infantry", "Jezail and Sword", 4, 2, 4, 3, REYAS_RULES, 18),
         unit(p + "azab", "Azabs", "Infantry", "Warband Infantry", "Sword and Shield", 6, None, 4, 3, ["Tough Fighter", "Fanatic"], 32),
         unit(p + "derbent", "Derbents", "Infantry", "Regular Infantry", "Muskets and Sword", 6, 3, 4, 3, ["Mixed Skirmish Formation"], 42),
         unit(p + "fellaheen", "Fellaheen", "Infantry", "Warband Infantry", "Improvised Weapons", 5, 1, 5, 4,
@@ -476,11 +482,11 @@ def army_of_the_sublime_porte():
         unit(p + "guard-cavalry", "Guard Cavalry", "Cavalry", "Regular Cavalry", "Lance, Sword and Pistol or Bow", 8, 1, 3, 3,
              ["Elite 4+", *SIPAHI_RULES], 54),
         unit(p + "sipahi", "Sipahi", "Cavalry", "Regular Cavalry", "Lance, Sword, Pistols or Bow", 5, 1, 4, 3, SIPAHI_RULES, 38),
-        unit(p + "sipahi-large", "Sipahi (Large)", "Cavalry", "Regular Cavalry", "Lance, Sword, Pistols or Bow", 7, 1, 4, 4,
+        unit(p + "sipahi-large", "Large Sipahi", "Cavalry", "Regular Cavalry", "Lance, Sword, Pistols or Bow", 7, 1, 4, 4,
              [*SIPAHI_RULES, "Large"], 42),
         unit(p + "istanbul-sipahi", "Istanbul Sipahi", "Cavalry", "Regular Cavalry", "Lance, Sword, Pistols or Bow", 6, 1, 4, 3,
              ["Ferocious Charge", "Lance"], 44),
-        unit(p + "istanbul-sipahi-large", "Istanbul Sipahi (Large)", "Cavalry", "Regular Cavalry", "Lance, Sword, Pistols or Bow", 8, 1, 4, 4,
+        unit(p + "istanbul-sipahi-large", "Large Istanbul Sipahi", "Cavalry", "Regular Cavalry", "Lance, Sword, Pistols or Bow", 8, 1, 4, 4,
              ["Ferocious Charge", "Lance", "Large"], 48),
         unit(p + "deli", "Deli", "Cavalry", "Irregular Cavalry", "Lance, Sword, Pistols or Bow", 6, None, 4, 3,
              ["Individual Fighters", "Ferocious Charge", "Marauder", "Lance"], 34),
@@ -534,7 +540,7 @@ def army_of_the_sublime_porte():
             orta("Djemaat orta", p + "djemaat", 0, 4),
             orta("Coroudjis orta", p + "coroudjis", 0, 3),
             orta("Oglan orta", p + "oglan", 0, 3),
-            slot("Reyas or Bashi-bazouks", [p + "reyas", p + "bashi-bazouk"], 0, 2,
+            slot("Reyas or Bashi-bazouks", [p + "reyas", p + "bashi-bazouk-jan"], 0, 2,
                  unitLimits=[{"unitId": p + "reyas", "max": 1}], singleUnitType=True),
             slot("Light Gun Battery", [p + "light-guns"], 0, 1),
         ], maxRegimentsTotal={"slotIndices": [1, 2, 3], "min": 1, "max": 4},
@@ -566,7 +572,7 @@ def army_of_the_sublime_porte():
             slot("Mounted Bashi-bazouks (0-2) or Azabs (0-4)", [p + "mounted-bashi-bazouk", p + "azab"], 0, 4,
                  singleUnitType=True, unitLimits=[{"unitId": p + "mounted-bashi-bazouk", "max": 2}]),
             slot("Derbents", [p + "derbent"], 0, 2),
-            slot("Reyas", [p + "reyas"], 0, 1),
+            slot("Reyas", [p + "reyas-sekban"], 0, 1),
             slot("Fellaheen", [p + "fellaheen"], 0, 4),
             regiments("Cairo Janissaries (not with the Sultan; 1 brigade in the army)", "Cairo Janissary pair", 0, 2,
                       [slot("Cairo Janissaries (2 units)", [p + "cairo-janissary"], 2, 2)],
@@ -650,7 +656,7 @@ def army_of_the_sublime_porte():
             PER_1000,
             "The Sultan is an upgrade to the Divisional Commander (+25 points), picked with his Staff Rating; once a game regardless of points. With him, Solaks and Guard Cavalry may be taken, Cairo Janissaries may not, and only one Mameluke brigade; without him, Benluks are limited to one brigade per three other Janissary brigades. The builder doesn't check these.",
             "The army needs at least one Janissary or Nizâm-ı Cedîd brigade (each list's minimum drops to 0 when the other is taken); the builder doesn't check it.",
-            "Light Guns cost 27 points in a brigade and 20 in the Divisional Artillery (table 20), Reyas 22 points (18 in a Sekban brigade and the table). The brigade boxes and the table also disagree on Djemaat 36 (table 32), Coroudjis 40 (34), Oglans 34 (30), Bashi-bazouks 42-44 (44) and Armoured Mamelukes 40 (32); the builder uses the boxes, and Reyas at 22 everywhere.",
+            "The brigade boxes price some units differently from each other and from the table; the builder uses each box's own price. Light Guns cost 27 points in a Janissary or Nizâm-ı Cedîd brigade and 20 in the Divisional Artillery (table 20); Reyas 22 in a Janissary or Nizâm-ı Cedîd brigade and 18 in a Sekban brigade (table 18); Bashi-bazouks 44 in a Janissary brigade and 42 in a Sekban brigade (table 44). The boxes and the table also disagree on Djemaat 36 (table 32), Coroudjis 40 (34), Oglans 34 (30) and Armoured Mamelukes 40 (32).",
             "Arab Camelry cost +6 points in the Deli box; the builder uses the table's 36 (Arab cavalry 30), the same.",
             "A Kazan may be bought by a brigade with at least one Janissary unit; the builder offers it to the Janissary brigades.",
             "Named generals cost what the book adds for them (+75 points each), since a Staff Rating 6 commander is free.",
@@ -819,7 +825,6 @@ def abercromby_expedition():
             PER_1000,
             "The best man, and the best soldier: the first Staff Rating 8 commander in the army is free (as if Staff Rating 7). The builder charges him 25 points, so take 25 off.",
             "Sepoy brigades may detach their grenadier companies at deployment (every regiment or none) to form Combined Indian Grenadiers (Reliable, Elite 5+), Tiny to Large by how many regiments; their parents lose Reliable. They're formed on the table, so aren't built here.",
-            "The Foreign Infantry Brigade gives no Staff Ratings of its own; the builder uses an Infantry Brigade Commander's (7 to 9).",
             "A Light Infantry regiment's battalion is printed as 'Line infantry' in the box; the builder gives it Light Infantry.",
             "The British Light Cavalry Brigade has no upgrades in the box, so none are offered.",
             "Named generals cost what the book adds for them (Abercromby +85, Moore +75), since a Staff Rating 7 commander is free.",
