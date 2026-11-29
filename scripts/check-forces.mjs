@@ -36,7 +36,7 @@ registerHooks({
   },
 });
 
-const { battles } = await import("@/data/battles");
+const { battles, campaigns, eras } = await import("@/data/battles");
 const { getNation } = await import("@/data");
 const { rosterFromForce } = await import("@/lib/forces");
 const { validateRoster } = await import("@/lib/validate");
@@ -91,6 +91,13 @@ for (const battle of battles) {
     );
     for (const p of problems) console.log(`      problem: ${p}`);
     for (const d of departures) console.log(`      departure${d.level === "todo" ? " (lacks)" : ""}: ${d.message}`);
+  }
+}
+// Every campaign shown must be in an era, or the Historical forces page leaves it out
+for (const c of campaigns) {
+  if (!eras.some((e) => e.campaignIds.includes(c.id))) {
+    console.log(`\n✗ ${c.name}: in no era (add "${c.id}" to an era in src/data/battles/index.ts)`);
+    failed++;
   }
 }
 console.log(failed ? `\n${failed} force(s) need fixing` : "\nEvery force builds");

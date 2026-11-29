@@ -1,4 +1,4 @@
-import type { HistoricalBattle, HistoricalCampaign, HistoricalForce } from "../types";
+import type { HistoricalBattle, HistoricalCampaign, HistoricalEra, HistoricalForce } from "../types";
 import { getNation } from "../index";
 import campaignCommanders from "./campaign-commanders.json";
 import albuera from "./albuera.json";
@@ -421,6 +421,39 @@ export const campaigns: HistoricalCampaign[] = allCampaigns.filter((c) => !HIDDE
   ...c,
   commanders: (campaignCommanders as Record<string, HistoricalCampaign["commanders"]>)[c.id],
 }));
+
+/**
+ * The eras the Historical forces page groups its campaigns into, in order, each with the campaigns it shows (a
+ * hidden campaign is left out until it's shown). Every shown campaign must be in one.
+ */
+const allEras: HistoricalEra[] = [
+  {
+    id: "age-of-revolution",
+    name: "The Age of Revolution",
+    years: "1775–1783",
+    summary: "Redcoats, Hessians and Loyalists against Continentals, militia and their French allies in the war that made the United States.",
+    campaignIds: ["american-revolution"],
+  },
+  {
+    id: "napoleonic-wars",
+    name: "The Napoleonic Wars",
+    years: "1805–1815",
+    summary: "Napoleon's Grande Armée and the coalitions raised against it, from Spain and Russia to Leipzig, the defence of France and Waterloo.",
+    campaignIds: ["ulm-austerlitz-1805", "jena-1806", "poland-1807", "danube-1809", "peninsular-war", "russia-1812", "liberation-1813", "france-1814", "hundred-days"],
+  },
+  {
+    id: "later-nineteenth-century",
+    name: "The Later Nineteenth Century",
+    years: "1861–1879",
+    summary: "Rifled muskets and breech-loaders: the Union and the Confederacy across America, and Britain's war with the Zulu Kingdom.",
+    campaignIds: ["american-civil-war", "anglo-zulu-war"],
+  },
+];
+
+/** The eras with campaigns to show, each with them in order */
+export const eras: (HistoricalEra & { campaigns: HistoricalCampaign[] })[] = allEras
+  .map((e) => ({ ...e, campaigns: campaigns.filter((c) => e.campaignIds.includes(c.id)) }))
+  .filter((e) => e.campaigns.length > 0);
 
 // Every battle, in the order fought: those with forces written, and those still to come (planned.ts)
 const allBattles: HistoricalBattle[] = [

@@ -691,6 +691,19 @@ export interface HistoricalArt {
   crop?: number[];
 }
 
+/** An era the campaigns are grouped into on the Historical forces page, e.g. The Napoleonic Wars */
+export interface HistoricalEra {
+  id: string;
+  /** e.g. "The Napoleonic Wars" */
+  name: string;
+  /** e.g. "1805–1815" */
+  years: string;
+  /** A sentence on what it covers, in our own words */
+  summary: string;
+  /** Its campaigns' ids, in the order fought */
+  campaignIds: string[];
+}
+
 /** A campaign, whose battles are listed under its heading, e.g. The Hundred Days */
 export interface HistoricalCampaign {
   id: string;

@@ -12,7 +12,7 @@ import { CampaignMap, hasCampaignMap, routesAt } from "./CampaignMap";
 import { OrderOfBattle } from "./OrderOfBattle";
 import { battlePlaces, campaignMaps } from "@/data/battles/geo";
 import { battleStrengths } from "@/data/battles/strengths";
-import { battlesIn, campaignSummary, campaigns, getCampaign, isPlanned, scheduleIn } from "@/data/battles";
+import { battlesIn, campaignSummary, eras, getCampaign, isPlanned, scheduleIn } from "@/data/battles";
 import type { HistoricalArt, HistoricalBattle, HistoricalForce } from "@/data/types";
 import { battleHref, campaignHref, forceHref, HISTORICAL_FORCES_PATH, rosterFromForce } from "@/lib/forces";
 import { nationForPeriod } from "@/lib/periods";
@@ -40,11 +40,30 @@ export function HistoricalCampaigns() {
           </Text>
         </Stack>
 
-        <SimpleGrid cols={{ base: 1, sm: 2, lg: 3 }} spacing="md">
-          {campaigns.map((campaign) => (
-            <CampaignCard key={campaign.id} c={campaignSummary(campaign)} />
-          ))}
-        </SimpleGrid>
+        {/* A section for each era, as Fleet Ledger groups its wars: its name, years and a line on it, then its
+            campaigns' cards */}
+        {eras.map((era) => (
+          <Stack key={era.id} gap="sm" component="section" aria-labelledby={`era-${era.id}`}>
+            <Stack gap={4}>
+              <Group gap="sm" align="baseline">
+                <Title order={2} className="builder-heading" id={`era-${era.id}`}>
+                  {era.name}
+                </Title>
+                <Text size="sm" fw={600} c="brown.7">
+                  {era.years}
+                </Text>
+              </Group>
+              <Text size="sm" c="brown.9" maw={720} style={{ lineHeight: 1.55 }}>
+                {era.summary}
+              </Text>
+            </Stack>
+            <SimpleGrid cols={{ base: 1, sm: 2, lg: 3 }} spacing="md">
+              {era.campaigns.map((campaign) => (
+                <CampaignCard key={campaign.id} c={campaignSummary(campaign)} />
+              ))}
+            </SimpleGrid>
+          </Stack>
+        ))}
       </Stack>
     </Container>
   );
