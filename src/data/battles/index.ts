@@ -190,6 +190,32 @@ import {
   khambula,
   gingindlovu,
   ulundi,
+  telElKebir,
+  shaikan,
+  firstElTeb,
+  secondElTeb,
+  abuKlea,
+  khartoum,
+  omdurman,
+  bunkerHill,
+  chattertonsHill,
+  princeton,
+  hubbardton,
+  bennington,
+  brandywine,
+  germantown,
+  bemisHeights,
+  monmouth,
+  newport,
+  briarCreek,
+  hangingRock,
+  camden,
+  cowpens,
+  weitzelsMill,
+  guilfordCourthouse,
+  spencersOrdinary,
+  eutawSprings,
+  gloucesterPoint,
 } from "./planned";
 
 const FRANCE = { name: "France", src: "/flags/france.svg" };
@@ -410,6 +436,32 @@ const allCampaigns: HistoricalCampaign[] = [
     summary:
       "Lord Chelmsford's columns crossed into Zululand to break King Cetshwayo's kingdom. The impis destroyed the camp at Isandlwana and attacked the mission station at Rorke's Drift through the night; Wood's column was routed at Hlobane but held its laager at Khambula the next day, and after Gingindlovu the British came back and burned the royal kraal at Ulundi.",
   },
+  // Still to come, from Black Powder's Blood on the Nile: scenarios with stats of their own and no points or army lists
+  {
+    id: "egypt-sudan",
+    name: "Egypt and the Sudan",
+    dates: "1882–1898",
+    art: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/J%C3%B3zef_Che%C5%82mo%C5%84ski_Bitwa_pod_El_Teb_1884.jpg/960px-J%C3%B3zef_Che%C5%82mo%C5%84ski_Bitwa_pod_El_Teb_1884.jpg",
+      title: "The Battle of El Teb",
+      artist: "Józef Chełmoński",
+      date: "1884",
+      page: "https://commons.wikimedia.org/wiki/File:J%C3%B3zef_Che%C5%82mo%C5%84ski_Bitwa_pod_El_Teb_1884.jpg",
+    },
+    sides: [
+      {
+        name: "Britain and the Khedive's Egypt",
+        flags: [
+          { name: "Britain", src: "/flags/britain.svg" },
+          { name: "Khedivate of Egypt", src: "/flags/egypt-khedivate.svg" },
+        ],
+      },
+      // Urabi's rebels and the Mahdists fought under banners, not a national flag, so names stand in for them
+      { name: "Urabi's army and the Mahdist State", flags: [{ name: "Urabi's army" }, { name: "Mahdist State" }] },
+    ],
+    summary:
+      "Wolseley crushed Urabi Pasha's revolt at Tel-el-Kebir and Britain took Egypt in hand, only to inherit the Sudan's rising under the Mahdi. Hicks Pasha's army was lost at Shaikan and Baker's at El Teb; the Desert Column fought through at Abu Klea too late to save Gordon at Khartoum, and Kitchener came back to destroy the Khalifa's army at Omdurman.",
+  },
 ];
 
 // Each campaign with its chief commanders' portraits, written by scripts/forces/commanders.py
@@ -444,9 +496,9 @@ const allEras: HistoricalEra[] = [
   {
     id: "later-nineteenth-century",
     name: "The Later Nineteenth Century",
-    years: "1861–1879",
-    summary: "Rifled muskets and breech-loaders: the Union and the Confederacy across America, and Britain's war with the Zulu Kingdom.",
-    campaignIds: ["american-civil-war", "anglo-zulu-war"],
+    years: "1861–1898",
+    summary: "Rifled muskets, breech-loaders and the first machine guns: the Union and the Confederacy across America, and Britain's wars with the Zulu Kingdom, Egypt and the Mahdists.",
+    campaignIds: ["american-civil-war", "anglo-zulu-war", "egypt-sudan"],
   },
 ];
 
@@ -457,6 +509,26 @@ export const eras: (HistoricalEra & { campaigns: HistoricalCampaign[] })[] = all
 
 // Every battle, in the order fought: those with forces written, and those still to come (planned.ts)
 const allBattles: HistoricalBattle[] = [
+  // The American War of Independence
+  bunkerHill,
+  chattertonsHill,
+  princeton,
+  hubbardton,
+  bennington,
+  brandywine,
+  germantown,
+  bemisHeights,
+  monmouth,
+  newport,
+  briarCreek,
+  hangingRock,
+  camden,
+  cowpens,
+  weitzelsMill,
+  guilfordCourthouse,
+  spencersOrdinary,
+  eutawSprings,
+  gloucesterPoint,
   // The Ulm and Austerlitz Campaign
   wertingen,
   haslach,
@@ -656,6 +728,14 @@ const allBattles: HistoricalBattle[] = [
   khambula,
   gingindlovu,
   ulundi,
+  // Egypt and the Sudan
+  telElKebir,
+  shaikan,
+  firstElTeb,
+  secondElTeb,
+  abuKlea,
+  khartoum,
+  omdurman,
 ];
 
 const schedule = allBattles.filter((b) => !HIDDEN_CAMPAIGNS.has(b.campaign));
