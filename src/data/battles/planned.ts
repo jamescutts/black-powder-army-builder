@@ -320,8 +320,6 @@ lubeck.art = {
 // The American Civil War, in both theatres: still to come until the Glory Hallelujah! lists are written
 const ACW = "american-civil-war";
 
-export const firstWinchester = planned("first-winchester", "First Winchester", "25 May 1862", ACW,
-  "Two days after taking Front Royal, Jackson's army drove Banks out of Winchester and chased him back over the Potomac, alarming Washington.");
 export const sevenPines = planned("seven-pines", "Seven Pines (Fair Oaks)", "31 May – 1 June 1862", ACW,
   "Johnston struck the two Federal corps cut off south of the flooded Chickahominy before Richmond; the attacks went in piecemeal, Johnston was badly wounded, and Lee took command of the army.");
 export const crossKeysPortRepublic = planned("cross-keys-port-republic", "Cross Keys and Port Republic", "8–9 June 1862", ACW,

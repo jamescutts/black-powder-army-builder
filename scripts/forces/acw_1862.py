@@ -737,6 +737,107 @@ SHILOH_GREEN = {
     "shiloh-breckinridge": "Col Walter S. Statham", "shiloh-cavalry": None,
 }
 
+# ================================================================ First Winchester, 25 May 1862
+
+EAST_GUNS_US = ("The orders of battle don't give the batteries' guns; the 1862 list has no 6 pdrs, so they're 3\" Rifle and "
+                "12 pdr batteries, one to a brigade.")
+EAST_GUNS_CS = "The orders of battle don't give the batteries' guns; they're 6 pdr smoothbores, one to a brigade."
+
+
+def foot_cavalry(name, commander, smoothbore, rifled):
+    return bde("ce-foot-cavalry", name, commander,
+               [u("ce-foot-cavalry-sb", r) for r in smoothbore] + [u("ce-foot-cavalry-rm", r) for r in rifled])
+
+
+def stonewall(commander, smoothbore, rifled, battery):
+    return bde("ce-stonewall-brigade", "The Stonewall Brigade", commander,
+               [u("ce-stonewall-brigade-sb", r) for r in smoothbore] + [u("ce-stonewall-brigade-rm", r) for r in rifled]
+               + [u("ce-stonewall-brigade-bty", battery)])
+
+
+FIRST_WINCHESTER = {
+    "id": "first-winchester", "name": "First Winchester", "date": "25 May 1862", "campaign": ACW,
+    "summary": "Two days after Jackson fell on the Federal post at Front Royal, Banks raced his outflanked army north down "
+               "the Valley Pike to Winchester, with Jackson's men marching through the night behind him. At dawn Ewell "
+               "attacked from the Front Royal road while Jackson's brigades went for Bower's Hill south of the town; "
+               "Taylor's Louisiana brigade swept over the hill's crest, Gordon's line gave way, and Banks's army streamed "
+               "through Winchester and on to the Potomac, thirty-five miles away, losing a third of its men and a great "
+               "store of supplies.",
+    "sources": [wiki("First_Battle_of_Winchester_order_of_battle:_Union", "First Battle of Winchester order of battle: Union"),
+                wiki("First_Battle_of_Winchester_order_of_battle:_Confederate", "First Battle of Winchester order of battle: Confederate"),
+                wiki("First_Battle_of_Winchester", "First Battle of Winchester")],
+    "forces": [
+        acw_force(
+            "first-winchester-banks", UE, "Banks's Army", "Williams's division and Hatch's cavalry, Department of the Shenandoah", US,
+            "Outflanked at Front Royal, Banks fell back to Winchester and turned to fight on the hills south of the town. "
+            "Gordon's brigade held Bower's Hill and Donnelly's the Front Royal road through the early morning, until Taylor's "
+            "Louisianans charged over the hill and the whole line broke; the cavalry covered the flight to the Potomac.",
+            [ue_bde("Donnelly's 1st Brigade", "Col Dudley Donnelly", ["5th Connecticut", "28th New York", "46th Pennsylvania"],
+                    u("ue-art-3in6", "Battery M, 1st New York Light Artillery")),
+             ue_bde("Gordon's 3rd Brigade", "Col George H. Gordon", ["27th Indiana", "2nd Massachusetts", "29th Pennsylvania", "3rd Wisconsin"],
+                    u("ue-art-12pdr6-37", "Battery F, 4th US Artillery")),
+             bde("ue-cavalry-brigade", "Hatch's Cavalry Brigade", "Brig-Gen John P. Hatch",
+                 [u("ue-cav-rc-s2", "1st Maine Cavalry (2nd Battalion)"), u("ue-cav-sbc-s2", "1st Maryland Cavalry (five companies)"),
+                  u("ue-cav-rc-s2", "5th New York Cavalry"), u("ue-cav-rc-s2", "1st Vermont Cavalry"),
+                  u("ue-cav-rc-s2", "1st Michigan Cavalry (five companies)")])],
+            "Maj-Gen Nathaniel P. Banks",
+            notes=["Banks commanded his small army himself; Williams's division and the cavalry are a force under him.",
+                   EAST_ARMS_US, EAST_GUNS_US,
+                   "The five companies of the 1st Michigan, attached to Williams's division, are with Hatch here. The list "
+                   "allows one Smoothbore Carbine regiment, so the rest are Rifled Carbine Cavalry."],
+            period="1862",
+            missing=[("Battery F, Pennsylvania Light Artillery", "A brigade takes only one battery, and foot artillery can't go to the cavalry"),
+                     ("Geary's command", "Guarding the Manassas Gap Railroad, away from the battle")],
+        ),
+        acw_force(
+            "first-winchester-jackson", CE, "Jackson's Division", "Jackson's Army of the Valley", CS,
+            "After the night march up the Valley Pike, Winder's Stonewall Brigade took the ridge facing Bower's Hill at "
+            "dawn and was held there under the Federal guns. Jackson brought up Campbell's and Fulkerson's brigades on its "
+            "left, and when Taylor's Louisianans had cleared the hill they all went forward together into Winchester.",
+            [stonewall("Brig-Gen Charles S. Winder", ["2nd Virginia", "4th Virginia", "5th Virginia"], ["27th Virginia", "33rd Virginia"],
+                       "Rockbridge Artillery (Poague)"),
+             foot_cavalry("Campbell's 2nd Brigade", "Col John A. Campbell", ["21st Virginia", "42nd Virginia", "48th Virginia"], ["1st Virginia Battalion"]),
+             foot_cavalry("Fulkerson's 3rd Brigade", "Col Samuel V. Fulkerson", ["10th Virginia", "23rd Virginia"], ["37th Virginia"])],
+            "Maj-Gen Thomas J. Jackson",
+            notes=["Jackson is the list's own Thomas J. \"Stonewall\" Jackson, at Staff Rating 9.",
+                   "Campbell's and Fulkerson's Virginians, who had marched with Jackson since the Valley campaign began, are "
+                   "the list's Jackson's Foot Cavalry, which it offers in 1862.",
+                   "The Stonewall Brigade and the Foot Cavalry take at most three smoothbore regiments each; the rest are "
+                   "their Rifled ones."],
+            period="1862", general="ce-cmd-jackson",
+            missing=[("Wooding's, Carpenter's, Caskie's, Carrington's and Cutshaw's batteries", "The Foot Cavalry brigades take no batteries, and the Stonewall Brigade only its own")],
+        ),
+        acw_force(
+            "first-winchester-ewell", CE, "Ewell's Division", "Jackson's Army of the Valley", CS,
+            "Ewell opened the battle on the Front Royal road with Trimble's brigade and the 1st Maryland. Jackson sent "
+            "Taylor's Louisiana brigade, with Scott's and Elzey's behind it, round to the left, where Taylor dressed his "
+            "line under fire and charged over Bower's Hill to break the Federal right; the cavalry was too scattered to "
+            "follow up the rout.",
+            [ce_bde("Scott's 2nd Brigade", "Col William C. Scott", ["44th Virginia", "52nd Virginia", "58th Virginia"],
+                    u("ce-art-6pdr", "Lusk's Battery")),
+             ce_bde("Elzey's 4th Brigade", "Brig-Gen Arnold Elzey", ["12th Georgia", "13th Virginia", "25th Virginia", "31st Virginia"],
+                    u("ce-art-6pdr", "Brockenbrough's Battery")),
+             ce_bde("Trimble's 7th Brigade", "Brig-Gen Isaac R. Trimble",
+                    ["15th Alabama", "21st Georgia", "16th Mississippi", "21st North Carolina", u("ce-inf-sb-s3", "1st Maryland")],
+                    u("ce-art-6pdr", "Courtney's Battery")),
+             ce_bde("Taylor's 8th Brigade", "Brig-Gen Richard Taylor",
+                    ["6th Louisiana", "7th Louisiana", "8th Louisiana", "9th Louisiana", "1st Louisiana Special Battalion (Wheat's Tigers)"],
+                    u("ce-art-6pdr", "Raine's Battery")),
+             bde("ce-cavalry-brigade", "Steuart's Cavalry", "Brig-Gen George H. Steuart",
+                 [u("ce-cav-rc-s2", "2nd Virginia Cavalry"), u("ce-cav-sp-s2", "6th Virginia Cavalry"),
+                  u("ce-cav-rc-s3", "7th Virginia Cavalry (Ashby)"), u("ce-art-6pdr", "Chew's Battery", options=["horse-artillery"])])],
+            "Maj-Gen Richard S. Ewell",
+            notes=[DIVISION, EAST_ARMS_CS, EAST_GUNS_CS,
+                   "Johnson's 1st Maryland, independent in the order of battle, fought with Trimble on the Front Royal road; "
+                   "it's in his brigade here, a large regiment at Stamina 3.",
+                   "The cavalry is the order of battle's brigade under Steuart; Ashby's huge 7th Virginia is at Stamina 3. "
+                   "The list allows one Shotguns and Pistols regiment: Flournoy's 6th Virginia."],
+            period="1862",
+            missing=[("Rice's Battery", "A brigade takes only one battery")],
+        ),
+    ],
+}
+
 # Generals the book names, at their own ratings: the variant label for a brigade commander, by force
 NAMED = {
     "fort-donelson-floyd": {"Lt-Col Nathan Bedford Forrest": "Nathan Bedford Forrest (Staff rating 9)"},
@@ -766,13 +867,14 @@ GREEN = {
     "pea-ridge-pike": {None: 6},
     "pea-ridge-price": {"Col John B. Clark Jr": 6},
     "kernstown-shields": {"Col Jeremiah C. Sullivan": 7},
+    "first-winchester-banks": {None: 7},
     **{f: {who: 6} for f, who in SHILOH_GREEN.items()},
     "mill-springs-thomas": {"Col Samuel P. Carter": 6},
     "mill-springs-crittenden": {"Brig-Gen William H. Carroll": 6},
 }
 
 
-BATTLES = (MILL_SPRINGS, FORT_DONELSON, PEA_RIDGE, KERNSTOWN, SHILOH)
+BATTLES = (MILL_SPRINGS, FORT_DONELSON, PEA_RIDGE, KERNSTOWN, SHILOH, FIRST_WINCHESTER)
 
 if __name__ == "__main__":
     for b in BATTLES:

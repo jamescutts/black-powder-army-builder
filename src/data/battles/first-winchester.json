@@ -1,0 +1,441 @@
+{
+  "id": "first-winchester",
+  "name": "First Winchester",
+  "date": "25 May 1862",
+  "campaign": "american-civil-war",
+  "summary": "Two days after Jackson fell on the Federal post at Front Royal, Banks raced his outflanked army north down the Valley Pike to Winchester, with Jackson's men marching through the night behind him. At dawn Ewell attacked from the Front Royal road while Jackson's brigades went for Bower's Hill south of the town; Taylor's Louisiana brigade swept over the hill's crest, Gordon's line gave way, and Banks's army streamed through Winchester and on to the Potomac, thirty-five miles away, losing a third of its men and a great store of supplies.",
+  "sources": [
+    {
+      "label": "First Battle of Winchester order of battle: Union (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Battle_of_Winchester_order_of_battle:_Union"
+    },
+    {
+      "label": "First Battle of Winchester order of battle: Confederate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Battle_of_Winchester_order_of_battle:_Confederate"
+    },
+    {
+      "label": "First Battle of Winchester (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Battle_of_Winchester"
+    }
+  ],
+  "forces": [
+    {
+      "id": "first-winchester-banks",
+      "nationId": "union-east",
+      "name": "Banks's Army",
+      "formation": "Williams's division and Hatch's cavalry, Department of the Shenandoah",
+      "side": "Union",
+      "summary": "Outflanked at Front Royal, Banks fell back to Winchester and turned to fight on the hills south of the town. Gordon's brigade held Bower's Hill and Donnelly's the Front Royal road through the early morning, until Taylor's Louisianans charged over the hill and the whole line broke; the cavalry covered the flight to the Potomac.",
+      "notes": [
+        "Banks commanded his small army himself; Williams's division and the cavalry are a force under him.",
+        "No order of battle gives each regiment's arms. By 1862 most of the Union's Eastern regiments had rifled muskets, and the list allows few smoothbores, so they're shown as Rifled Musket Infantry at Stamina 2.",
+        "The orders of battle don't give the batteries' guns; the 1862 list has no 6 pdrs, so they're 3\" Rifle and 12 pdr batteries, one to a brigade.",
+        "The five companies of the 1st Michigan, attached to Williams's division, are with Hatch here. The list allows one Smoothbore Carbine regiment, so the rest are Rifled Carbine Cavalry.",
+        "Commanders are at Staff Rating 8, the default for historical forces, except as the 1862 list requires its green generals: Maj-Gen Nathaniel P. Banks at 7."
+      ],
+      "command": [
+        {
+          "unit": "ue-commanding-general",
+          "name": "Maj-Gen Nathaniel P. Banks",
+          "variant": "Staff rating 7"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Donnelly's 1st Brigade",
+          "commander": {
+            "name": "Col Dudley Donnelly",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "5th Connecticut"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "28th New York"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "46th Pennsylvania"
+            },
+            {
+              "unit": "ue-art-3in6",
+              "name": "Battery M, 1st New York Light Artillery"
+            }
+          ]
+        },
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Gordon's 3rd Brigade",
+          "commander": {
+            "name": "Col George H. Gordon",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "27th Indiana"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "2nd Massachusetts"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "29th Pennsylvania"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "3rd Wisconsin"
+            },
+            {
+              "unit": "ue-art-12pdr6-37",
+              "name": "Battery F, 4th US Artillery"
+            }
+          ]
+        },
+        {
+          "type": "ue-cavalry-brigade",
+          "name": "Hatch's Cavalry Brigade",
+          "commander": {
+            "name": "Brig-Gen John P. Hatch",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-cav-rc-s2",
+              "name": "1st Maine Cavalry (2nd Battalion)"
+            },
+            {
+              "unit": "ue-cav-sbc-s2",
+              "name": "1st Maryland Cavalry (five companies)"
+            },
+            {
+              "unit": "ue-cav-rc-s2",
+              "name": "5th New York Cavalry"
+            },
+            {
+              "unit": "ue-cav-rc-s2",
+              "name": "1st Vermont Cavalry"
+            },
+            {
+              "unit": "ue-cav-rc-s2",
+              "name": "1st Michigan Cavalry (five companies)"
+            }
+          ]
+        }
+      ],
+      "period": "1862",
+      "missing": [
+        {
+          "name": "Battery F, Pennsylvania Light Artillery",
+          "reason": "A brigade takes only one battery, and foot artillery can't go to the cavalry"
+        },
+        {
+          "name": "Geary's command",
+          "reason": "Guarding the Manassas Gap Railroad, away from the battle"
+        }
+      ]
+    },
+    {
+      "id": "first-winchester-jackson",
+      "nationId": "confederate-east",
+      "name": "Jackson's Division",
+      "formation": "Jackson's Army of the Valley",
+      "side": "Confederate",
+      "summary": "After the night march up the Valley Pike, Winder's Stonewall Brigade took the ridge facing Bower's Hill at dawn and was held there under the Federal guns. Jackson brought up Campbell's and Fulkerson's brigades on its left, and when Taylor's Louisianans had cleared the hill they all went forward together into Winchester.",
+      "notes": [
+        "Jackson is the list's own Thomas J.",
+        "Campbell's and Fulkerson's Virginians, who had marched with Jackson since the Valley campaign began, are the list's Jackson's Foot Cavalry, which it offers in 1862.",
+        "The Stonewall Brigade and the Foot Cavalry take at most three smoothbore regiments each; the rest are their Rifled ones.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "ce-cmd-jackson",
+          "name": "Maj-Gen Thomas J. Jackson",
+          "variant": "Staff rating 9"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ce-stonewall-brigade",
+          "name": "The Stonewall Brigade",
+          "commander": {
+            "name": "Brig-Gen Charles S. Winder",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-stonewall-brigade-sb",
+              "name": "2nd Virginia"
+            },
+            {
+              "unit": "ce-stonewall-brigade-sb",
+              "name": "4th Virginia"
+            },
+            {
+              "unit": "ce-stonewall-brigade-sb",
+              "name": "5th Virginia"
+            },
+            {
+              "unit": "ce-stonewall-brigade-rm",
+              "name": "27th Virginia"
+            },
+            {
+              "unit": "ce-stonewall-brigade-rm",
+              "name": "33rd Virginia"
+            },
+            {
+              "unit": "ce-stonewall-brigade-bty",
+              "name": "Rockbridge Artillery (Poague)"
+            }
+          ]
+        },
+        {
+          "type": "ce-foot-cavalry",
+          "name": "Campbell's 2nd Brigade",
+          "commander": {
+            "name": "Col John A. Campbell",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-foot-cavalry-sb",
+              "name": "21st Virginia"
+            },
+            {
+              "unit": "ce-foot-cavalry-sb",
+              "name": "42nd Virginia"
+            },
+            {
+              "unit": "ce-foot-cavalry-sb",
+              "name": "48th Virginia"
+            },
+            {
+              "unit": "ce-foot-cavalry-rm",
+              "name": "1st Virginia Battalion"
+            }
+          ]
+        },
+        {
+          "type": "ce-foot-cavalry",
+          "name": "Fulkerson's 3rd Brigade",
+          "commander": {
+            "name": "Col Samuel V. Fulkerson",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-foot-cavalry-sb",
+              "name": "10th Virginia"
+            },
+            {
+              "unit": "ce-foot-cavalry-sb",
+              "name": "23rd Virginia"
+            },
+            {
+              "unit": "ce-foot-cavalry-rm",
+              "name": "37th Virginia"
+            }
+          ]
+        }
+      ],
+      "period": "1862",
+      "missing": [
+        {
+          "name": "Wooding's, Carpenter's, Caskie's, Carrington's and Cutshaw's batteries",
+          "reason": "The Foot Cavalry brigades take no batteries, and the Stonewall Brigade only its own"
+        }
+      ]
+    },
+    {
+      "id": "first-winchester-ewell",
+      "nationId": "confederate-east",
+      "name": "Ewell's Division",
+      "formation": "Jackson's Army of the Valley",
+      "side": "Confederate",
+      "summary": "Ewell opened the battle on the Front Royal road with Trimble's brigade and the 1st Maryland. Jackson sent Taylor's Louisiana brigade, with Scott's and Elzey's behind it, round to the left, where Taylor dressed his line under fire and charged over Bower's Hill to break the Federal right; the cavalry was too scattered to follow up the rout.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms. Many of the Confederates still carried smoothbores in early 1862, so they're shown as Smoothbore Musket Infantry at Stamina 2 unless noted.",
+        "The orders of battle don't give the batteries' guns; they're 6 pdr smoothbores, one to a brigade.",
+        "Johnson's 1st Maryland, independent in the order of battle, fought with Trimble on the Front Royal road; it's in his brigade here, a large regiment at Stamina 3.",
+        "The cavalry is the order of battle's brigade under Steuart; Ashby's huge 7th Virginia is at Stamina 3. The list allows one Shotguns and Pistols regiment: Flournoy's 6th Virginia.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "ce-commanding-general",
+          "name": "Maj-Gen Richard S. Ewell",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Scott's 2nd Brigade",
+          "commander": {
+            "name": "Col William C. Scott",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "44th Virginia"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "52nd Virginia"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "58th Virginia"
+            },
+            {
+              "unit": "ce-art-6pdr",
+              "name": "Lusk's Battery"
+            }
+          ]
+        },
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Elzey's 4th Brigade",
+          "commander": {
+            "name": "Brig-Gen Arnold Elzey",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "12th Georgia"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "13th Virginia"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "25th Virginia"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "31st Virginia"
+            },
+            {
+              "unit": "ce-art-6pdr",
+              "name": "Brockenbrough's Battery"
+            }
+          ]
+        },
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Trimble's 7th Brigade",
+          "commander": {
+            "name": "Brig-Gen Isaac R. Trimble",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "15th Alabama"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "21st Georgia"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "16th Mississippi"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "21st North Carolina"
+            },
+            {
+              "unit": "ce-inf-sb-s3",
+              "name": "1st Maryland"
+            },
+            {
+              "unit": "ce-art-6pdr",
+              "name": "Courtney's Battery"
+            }
+          ]
+        },
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Taylor's 8th Brigade",
+          "commander": {
+            "name": "Brig-Gen Richard Taylor",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "6th Louisiana"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "7th Louisiana"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "8th Louisiana"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "9th Louisiana"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "1st Louisiana Special Battalion (Wheat's Tigers)"
+            },
+            {
+              "unit": "ce-art-6pdr",
+              "name": "Raine's Battery"
+            }
+          ]
+        },
+        {
+          "type": "ce-cavalry-brigade",
+          "name": "Steuart's Cavalry",
+          "commander": {
+            "name": "Brig-Gen George H. Steuart",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-cav-rc-s2",
+              "name": "2nd Virginia Cavalry"
+            },
+            {
+              "unit": "ce-cav-sp-s2",
+              "name": "6th Virginia Cavalry"
+            },
+            {
+              "unit": "ce-cav-rc-s3",
+              "name": "7th Virginia Cavalry (Ashby)"
+            },
+            {
+              "unit": "ce-art-6pdr",
+              "name": "Chew's Battery",
+              "options": [
+                "horse-artillery"
+              ]
+            }
+          ]
+        }
+      ],
+      "period": "1862",
+      "missing": [
+        {
+          "name": "Rice's Battery",
+          "reason": "A brigade takes only one battery"
+        }
+      ]
+    }
+  ]
+}
