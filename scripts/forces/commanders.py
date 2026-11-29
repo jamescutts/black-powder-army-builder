@@ -936,6 +936,17 @@ PORTRAITS.update({
     "acw_st_clair_morton": portrait("James St. Clair Morton.jpg", "James St. Clair Morton", "unknown photographer", "1863", focus="50% 25%", small=True),
     "acw_mccown": portrait("JPMcCown.jpg", "John P. McCown", "unknown photographer", "1861–1865", focus="50% 25%"),
     "acw_cleburne": portrait("Maj. Gen. Patrick Cleburne.jpg", "Patrick R. Cleburne", "unknown photographer", focus="50% 25%"),
+    "acw_rodes": portrait("Robert E. Rodes2.jpg", "Robert E. Rodes", "unknown photographer", focus="50% 25%"),
+    "acw_colston": portrait("Raleigh Edward Colston, C.S.A.jpg", "Raleigh E. Colston", "unknown photographer", "1860–1870", focus="50% 25%"),
+    "acw_devens": portrait("Hon. Charles Devens of Mass. Atty Gen. Hayes Cabinet.png", "Charles Devens", "unknown photographer", focus="50% 25%"),
+    "acw_steinwehr": portrait("Adolph von Steinwehr.JPG", "Adolph von Steinwehr", "unknown photographer", focus="50% 25%"),
+    "acw_schurz": portrait("Schurz, Hon. Carl of Missouri Crop.jpg", "Carl Schurz", "Mathew Brady", "1865–1880", focus="50% 25%"),
+    "acw_berry": portrait("HGBerry.jpg", "Hiram G. Berry", "Mathew Brady", "1860–1865", focus="50% 25%"),
+    "acw_whipple": portrait("Amiel Weeks Whipple.jpg", "Amiel W. Whipple", "unknown photographer", focus="50% 25%"),
+    "acw_geary": portrait("Gen. J.W. Geary Crop.jpg", "John W. Geary", "Mathew Brady", "1855–1865", focus="50% 25%"),
+    "acw_newton": portrait("John Newton by the Studio of Mathew Brady.jpg", "John Newton", "Mathew Brady", focus="50% 25%"),
+    "acw_wth_brooks": portrait("WTHBrooks.jpg", "William T. H. Brooks", "unknown photographer", "1861–1865", focus="50% 25%", small=True),
+    "acw_howe": portrait("Albion P. Howe - Brady-Handy.jpg", "Albion P. Howe", "Mathew Brady", "1860–1865", focus="50% 25%"),
 })
 
 U, C = "Union", "Confederate"
@@ -959,6 +970,7 @@ COMMANDERS.update({
     "perryville": {U: ("Maj-Gen Don Carlos Buell", "acw_buell"), C: ("Gen Braxton Bragg", "acw_bragg")},
     "fredericksburg": {U: ("Maj-Gen Ambrose E. Burnside", "acw_burnside"), C: ("Gen Robert E. Lee", "acw_lee")},
     "stones-river": {U: ("Maj-Gen William S. Rosecrans", "acw_rosecrans"), C: ("Gen Braxton Bragg", "acw_bragg")},
+    "chancellorsville": {U: ("Maj-Gen Joseph Hooker", "acw_hooker"), C: ("Gen Robert E. Lee", "acw_lee")},
 })
 
 # Each force's commander, by the portrait's key without its "acw_"
@@ -1009,6 +1021,11 @@ for _battle, _forces in {
                      "wood": "tj_wood", "palmer": "jm_palmer", "van-cleve": "van_cleve", "stanley": "stanley",
                      "pioneers": "st_clair_morton", "cheatham": "cheatham", "withers": "withers", "breckinridge": "breckinridge",
                      "cleburne": "cleburne", "mccown": "mccown", "wheeler": "wheeler"},
+    "chancellorsville": {"devens": "devens", "steinwehr": "steinwehr", "schurz": "schurz", "birney": "birney", "berry": "berry",
+                         "whipple": "whipple", "williams": "williams", "geary": "geary", "hancock": "hancock", "sykes": "sykes",
+                         "newton": "newton", "howe": "howe", "brooks": "wth_brooks", "rodes": "rodes", "colston": "colston",
+                         "ap-hill": "ap_hill", "mclaws": "mclaws", "rh-anderson": "rh_anderson", "early": "early",
+                         "artillery": "ep_alexander", "stuart": "stuart"},
 }.items():
     for _force, _key in _forces.items():
         FORCE_PORTRAITS[f"{_battle}-{_force}"] = f"acw_{_key}"

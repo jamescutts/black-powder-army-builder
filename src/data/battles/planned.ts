@@ -320,8 +320,6 @@ lubeck.art = {
 // The American Civil War, in both theatres: still to come until the Glory Hallelujah! lists are written
 const ACW = "american-civil-war";
 
-export const chancellorsville = planned("chancellorsville", "Chancellorsville", "30 April – 6 May 1863", ACW,
-  "Hooker's march round Lee's flank caught him from behind, but Lee split his army again and sent Jackson round the Federal right to rout Howard's corps; the victory cost him Jackson, shot by his own men in the dark.");
 export const championHill = planned("champion-hill", "Champion Hill", "16 May 1863", ACW,
   "Having crossed the Mississippi below Vicksburg and marched inland, Grant beat Pemberton in the hardest fight of the campaign and drove him back into the city's defences.");
 export const vicksburg = planned("vicksburg", "Siege of Vicksburg", "18 May – 4 July 1863", ACW,
@@ -372,14 +370,6 @@ export const appomattox = planned("appomattox", "Appomattox Court House", "9 Apr
   "Lee's last attempt to break out westward found the road blocked by Federal infantry, and that afternoon he surrendered the Army of Northern Virginia to Grant.");
 
 // Paintings for the American Civil War's battles still to come
-chancellorsville.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Battle_of_Chancellorsville_LCCN91482103.jpg/960px-Battle_of_Chancellorsville_LCCN91482103.jpg",
-  "title": "The Battle of Chancellorsville",
-  "artist": "Kurz & Allison",
-  "date": "1889",
-  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Chancellorsville_LCCN91482103.jpg",
-  "crop": [7, 11, 8, 12.5]
-};
 championHill.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Battle_of_Champion-Hills._-_DPLA_-_d72cefd7f9b00e74c6c511eb46fec65d.jpg/960px-Battle_of_Champion-Hills._-_DPLA_-_d72cefd7f9b00e74c6c511eb46fec65d.jpg",
   "title": "The Battle of Champion Hill",
