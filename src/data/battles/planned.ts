@@ -320,12 +320,8 @@ lubeck.art = {
 // The American Civil War, in both theatres: still to come until the Glory Hallelujah! lists are written
 const ACW = "american-civil-war";
 
-export const brandyStation = planned("brandy-station", "Brandy Station", "9 June 1863", ACW,
-  "Pleasonton's horsemen crossed the Rappahannock and surprised Stuart in the largest cavalry battle of the war; Stuart kept Fleetwood Hill, but the Federal cavalry had shown it could stand against him.");
 export const gettysburg = planned("gettysburg", "Gettysburg", "1–3 July 1863", ACW,
   "Lee's invasion of the North met Meade's army at a Pennsylvania crossroads town; the Federals were driven through it onto Cemetery Hill, held Little Round Top and Culp's Hill on the second day, and broke Pickett's Charge on the third.");
-export const fortWagner = planned("fort-wagner", "Second Fort Wagner", "18 July 1863", ACW,
-  "The 54th Massachusetts, a Black regiment, led the evening assault across the sands of Morris Island on the fort guarding Charleston harbour; Shaw was killed on the parapet and the attack failed with heavy loss.");
 export const chickamauga = planned("chickamauga", "Chickamauga", "18–20 September 1863", ACW,
   "Bragg, reinforced by Longstreet's corps from Virginia, attacked Rosecrans in the north Georgia woods; Longstreet's column went through a gap opened by a mistaken order, but Thomas held Snodgrass Hill until dark and the army got away to Chattanooga.");
 export const chattanooga = planned("chattanooga", "Chattanooga", "23–25 November 1863", ACW,
@@ -366,27 +362,12 @@ export const appomattox = planned("appomattox", "Appomattox Court House", "9 Apr
   "Lee's last attempt to break out westward found the road blocked by Federal infantry, and that afternoon he surrendered the Army of Northern Virginia to Grant.");
 
 // Paintings for the American Civil War's battles still to come
-brandyStation.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Cavalry_Charge_Near_Brandy_Station.jpg/960px-Cavalry_Charge_Near_Brandy_Station.jpg",
-  "title": "Cavalry Charge near Brandy Station",
-  "artist": "Edwin Forbes",
-  "date": "1864",
-  "page": "https://commons.wikimedia.org/wiki/File:Cavalry_Charge_Near_Brandy_Station.jpg",
-  "crop": [2, 2, 2, 3]
-};
 gettysburg.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Thure_de_Thulstrup_-_L._Prang_and_Co._-_Battle_of_Gettysburg_-_Restoration_by_Adam_Cuerden_%28cropped%29.jpg/960px-Thure_de_Thulstrup_-_L._Prang_and_Co._-_Battle_of_Gettysburg_-_Restoration_by_Adam_Cuerden_%28cropped%29.jpg",
   "title": "Hancock at Gettysburg",
   "artist": "Thure de Thulstrup",
   "date": "1887",
   "page": "https://commons.wikimedia.org/wiki/File:Thure_de_Thulstrup_-_L._Prang_and_Co._-_Battle_of_Gettysburg_-_Restoration_by_Adam_Cuerden_(cropped).jpg"
-};
-fortWagner.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/The_Storming_of_Ft_Wagner-lithograph_by_Kurz_and_Allison_1890_%28cropped%29.jpg/960px-The_Storming_of_Ft_Wagner-lithograph_by_Kurz_and_Allison_1890_%28cropped%29.jpg",
-  "title": "Storming Fort Wagner",
-  "artist": "Kurz & Allison",
-  "date": "1890",
-  "page": "https://commons.wikimedia.org/wiki/File:The_Storming_of_Ft_Wagner-lithograph_by_Kurz_and_Allison_1890_(cropped).jpg"
 };
 chickamauga.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Battle_of_Chickamauga-Sept._19%27_%26_20%27_1863-Federal_..._%28Gen._Rosecrans_com.%29_Confederate_..._%28Gen._Bragg_com.%29_LCCN91482113.jpg/960px-Battle_of_Chickamauga-Sept._19%27_%26_20%27_1863-Federal_..._%28Gen._Rosecrans_com.%29_Confederate_..._%28Gen._Bragg_com.%29_LCCN91482113.jpg",

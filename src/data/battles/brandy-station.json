@@ -1,0 +1,689 @@
+{
+  "id": "brandy-station",
+  "name": "Brandy Station",
+  "date": "9 June 1863",
+  "campaign": "american-civil-war",
+  "summary": "As Lee's army gathered round Culpeper to march north, Pleasonton led the Federal cavalry corps, with two picked brigades of infantry, across the Rappahannock at dawn to break up Stuart's cavalry. Buford's column surprised Stuart's camps at Beverly's Ford and fought all morning round St. James Church, while Gregg's crossed lower down and swung round to Fleetwood Hill, Stuart's headquarters, behind the Confederate line. The hill changed hands again and again in charge and countercharge until the Confederates held it, and Pleasonton withdrew across the river in the evening. It was the largest cavalry battle of the war; Stuart kept the field, but the Federal troopers had shown they could now fight his men on equal terms.",
+  "sources": [
+    {
+      "label": "Battle of Brandy Station order of battle: Union (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Brandy_Station_order_of_battle:_Union"
+    },
+    {
+      "label": "Battle of Brandy Station order of battle: Confederate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Brandy_Station_order_of_battle:_Confederate"
+    },
+    {
+      "label": "Battle of Brandy Station (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Brandy_Station"
+    }
+  ],
+  "forces": [
+    {
+      "id": "brandy-station-buford",
+      "nationId": "union-east",
+      "name": "Buford's Wing",
+      "formation": "Pleasonton's Cavalry Corps, Hooker's Army of the Potomac",
+      "side": "Union",
+      "summary": "Crossed at Beverly's Ford in the dawn mist and surprised Jones's camps; Davis was killed leading the first charge. Buford's troopers and Ames's infantry fought W. H. F. Lee's and Jones's brigades round St. James Church and Yew Ridge until the afternoon, the 6th Pennsylvania charging the Confederate guns.",
+      "notes": [
+        "No order of battle gives each regiment's arms. By 1863 nearly all the Army of the Potomac carried rifled muskets, and the 1863 list allows only a third of its regiments at Stamina 2, so they're Rifled Musket Infantry at Stamina 3.",
+        "The Union cavalry carried breech-loading carbines by 1863, so its regiments are Breech-loading Carbine Cavalry at Stamina 2; the horse batteries ride with the cavalry brigades.",
+        "The orders of battle don't give the batteries' guns; they're six-gun 3\" Rifle and 12 pdr batteries in equal numbers, as the 1863 list requires, one to a brigade, with a four-gun 3\" Rifle battery where there's one over.",
+        "Ames's brigade was made up of picked regiments from three corps.",
+        "Commanders are at Staff Rating 8, the default for historical forces, except as the 1863 list requires its green generals: Col Thomas C. Devin at 7."
+      ],
+      "command": [
+        {
+          "unit": "ue-commanding-general",
+          "name": "Brig-Gen John Buford",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ue-cavalry-brigade",
+          "name": "Davis's 1st Brigade",
+          "commander": {
+            "name": "Col Benjamin F. Davis",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "8th New York Cavalry"
+            },
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "8th Illinois Cavalry"
+            },
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "3rd Indiana Cavalry"
+            },
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "9th New York Cavalry"
+            },
+            {
+              "unit": "ue-art-3in6",
+              "name": "Battery K, 1st US Artillery",
+              "options": [
+                "horse-artillery"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ue-cavalry-brigade",
+          "name": "Devin's 2nd Brigade",
+          "commander": {
+            "name": "Col Thomas C. Devin",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "6th New York Cavalry"
+            },
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "17th Pennsylvania Cavalry"
+            },
+            {
+              "unit": "ue-art-12pdr6-37",
+              "name": "Batteries B and L, 2nd US Artillery",
+              "options": [
+                "horse-artillery"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ue-cavalry-brigade",
+          "name": "Whiting's Reserve Brigade",
+          "commander": {
+            "name": "Maj Charles J. Whiting",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "1st US Cavalry"
+            },
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "2nd US Cavalry"
+            },
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "5th US Cavalry"
+            },
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "6th US Cavalry"
+            },
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "6th Pennsylvania Cavalry"
+            },
+            {
+              "unit": "ue-art-3in",
+              "name": "Battery E, 4th US Artillery",
+              "options": [
+                "horse-artillery"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Ames's Infantry Brigade",
+          "commander": {
+            "name": "Brig-Gen Adelbert Ames",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-rm-s3",
+              "name": "86th New York"
+            },
+            {
+              "unit": "ue-inf-rm-s3",
+              "name": "124th New York"
+            },
+            {
+              "unit": "ue-inf-rm-s3",
+              "name": "2nd Massachusetts"
+            },
+            {
+              "unit": "ue-inf-rm-s3",
+              "name": "33rd Massachusetts"
+            },
+            {
+              "unit": "ue-inf-rm-s3",
+              "name": "3rd Wisconsin"
+            }
+          ]
+        }
+      ],
+      "period": "1863",
+      "missing": [
+        {
+          "name": "Two companies of the 3rd West Virginia Cavalry",
+          "reason": "Too few for a regiment"
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/John_Buford.jpg/250px-John_Buford.jpg",
+        "title": "John Buford",
+        "artist": "Mathew Brady",
+        "page": "https://commons.wikimedia.org/wiki/File:John_Buford.jpg",
+        "focus": "50% 25%"
+      }
+    },
+    {
+      "id": "brandy-station-gregg",
+      "nationId": "union-east",
+      "name": "Gregg's Division",
+      "formation": "Pleasonton's Cavalry Corps, Hooker's Army of the Potomac",
+      "side": "Union",
+      "summary": "Crossed at Kelly's Ford and rode round to Fleetwood Hill, finding it held only by a single gun. Wyndham's and Kilpatrick's brigades charged up it again and again against Jones's and Hampton's regiments, hurrying back from St. James Church, until they were driven off; Wyndham was wounded.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms. By 1863 nearly all the Army of the Potomac carried rifled muskets, and the 1863 list allows only a third of its regiments at Stamina 2, so they're Rifled Musket Infantry at Stamina 3.",
+        "The Union cavalry carried breech-loading carbines by 1863, so its regiments are Breech-loading Carbine Cavalry at Stamina 2; the horse batteries ride with the cavalry brigades.",
+        "The orders of battle don't give the batteries' guns; they're six-gun 3\" Rifle and 12 pdr batteries in equal numbers, as the 1863 list requires, one to a brigade, with a four-gun 3\" Rifle battery where there's one over.",
+        "Russell's brigade, of picked regiments, crossed with Gregg but stayed by the ford; two companies of the 2nd Wisconsin and the 81st Pennsylvania served with the 7th Wisconsin and the 5th New Hampshire.",
+        "Commanders are at Staff Rating 8, the default for historical forces, except as the 1863 list requires its green generals: Col Percy Wyndham at 7."
+      ],
+      "command": [
+        {
+          "unit": "ue-commanding-general",
+          "name": "Brig-Gen David McM. Gregg",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ue-cavalry-brigade",
+          "name": "Kilpatrick's 1st Brigade",
+          "commander": {
+            "name": "Col H. Judson Kilpatrick",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "2nd New York Cavalry"
+            },
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "10th New York Cavalry"
+            },
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "1st Maine Cavalry"
+            }
+          ]
+        },
+        {
+          "type": "ue-cavalry-brigade",
+          "name": "Wyndham's 2nd Brigade",
+          "commander": {
+            "name": "Col Percy Wyndham",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "1st New Jersey Cavalry"
+            },
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "1st Pennsylvania Cavalry"
+            },
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "1st Maryland Cavalry"
+            },
+            {
+              "unit": "ue-art-3in6",
+              "name": "6th New York Battery",
+              "options": [
+                "horse-artillery"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Russell's Infantry Brigade",
+          "commander": {
+            "name": "Brig-Gen David A. Russell",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-rm-s3",
+              "name": "7th Wisconsin"
+            },
+            {
+              "unit": "ue-inf-rm-s3",
+              "name": "56th Pennsylvania"
+            },
+            {
+              "unit": "ue-inf-rm-s3",
+              "name": "119th Pennsylvania"
+            },
+            {
+              "unit": "ue-inf-rm-s3",
+              "name": "5th New Hampshire"
+            },
+            {
+              "unit": "ue-inf-rm-s3",
+              "name": "6th Maine"
+            },
+            {
+              "unit": "ue-art-12pdr6-37",
+              "name": "Battery C, 3rd US Artillery"
+            }
+          ]
+        }
+      ],
+      "period": "1863",
+      "missing": [
+        {
+          "name": "Orton's District of Columbia company",
+          "reason": "A single company"
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/David_McMurtrie_Gregg.jpg/250px-David_McMurtrie_Gregg.jpg",
+        "title": "David McM. Gregg",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:David_McMurtrie_Gregg.jpg",
+        "focus": "50% 25%",
+        "date": "1860–1865"
+      }
+    },
+    {
+      "id": "brandy-station-duffie",
+      "nationId": "union-east",
+      "name": "Duffié's Division",
+      "formation": "Pleasonton's Cavalry Corps, Hooker's Army of the Potomac",
+      "side": "Union",
+      "summary": "Sent on through Stevensburg to cover Gregg's left, it was held up there by Butler's and Wickham's regiments, and reached Fleetwood Hill too late to tip the fight.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "The Union cavalry carried breech-loading carbines by 1863, so its regiments are Breech-loading Carbine Cavalry at Stamina 2; the horse batteries ride with the cavalry brigades.",
+        "The orders of battle don't give the batteries' guns; they're six-gun 3\" Rifle and 12 pdr batteries in equal numbers, as the 1863 list requires, one to a brigade, with a four-gun 3\" Rifle battery where there's one over.",
+        "Commanders are at Staff Rating 8, the default for historical forces, except as the 1863 list requires its green generals: Col Luigi P. di Cesnola at 7."
+      ],
+      "command": [
+        {
+          "unit": "ue-commanding-general",
+          "name": "Col Alfred N. Duffié",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ue-cavalry-brigade",
+          "name": "Di Cesnola's 1st Brigade",
+          "commander": {
+            "name": "Col Luigi P. di Cesnola",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "1st Massachusetts Cavalry"
+            },
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "6th Ohio Cavalry"
+            },
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "1st Rhode Island Cavalry"
+            }
+          ]
+        },
+        {
+          "type": "ue-cavalry-brigade",
+          "name": "J. I. Gregg's 2nd Brigade",
+          "commander": {
+            "name": "Col J. Irvin Gregg",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "3rd Pennsylvania Cavalry"
+            },
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "4th Pennsylvania Cavalry"
+            },
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "16th Pennsylvania Cavalry"
+            },
+            {
+              "unit": "ue-art-3in",
+              "name": "Battery M, 2nd US Artillery",
+              "options": [
+                "horse-artillery"
+              ]
+            }
+          ]
+        }
+      ],
+      "period": "1863",
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Portrait_of_Brig._Gen._Alfred_N._Duffie%2C_officer_of_the_Federal_Army_%28cropped%29.jpg/250px-Portrait_of_Brig._Gen._Alfred_N._Duffie%2C_officer_of_the_Federal_Army_%28cropped%29.jpg",
+        "title": "Alfred N. Duffié",
+        "artist": "Mathew Brady",
+        "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Brig._Gen._Alfred_N._Duffie%2C_officer_of_the_Federal_Army_%28cropped%29.jpg",
+        "focus": "50% 25%",
+        "date": "c. 1860"
+      }
+    },
+    {
+      "id": "brandy-station-stuart",
+      "nationId": "confederate-east",
+      "name": "Jones's and Hampton's Brigades",
+      "formation": "Stuart's Cavalry Division, Lee's Army of Northern Virginia",
+      "side": "Confederate",
+      "summary": "Jones's brigade, surprised in its camps at Beverly's Ford, held Buford at St. James Church with Hampton's. When Gregg appeared behind them on Fleetwood Hill, Jones and Hampton turned their regiments about and fought for the hill in charge after charge until it was theirs.",
+      "notes": [
+        "Stuart's own brigades are the list's Stuart's Elite Cavalry; the rest are Rifled Carbine Cavalry. The list allows two horse batteries in a force, so the others are built as field batteries.",
+        "Over the winter Lee's batteries were gathered into battalions of four, one to each division. The orders of battle don't give their guns, so they're mostly 12 pdr Napoleons, with 3\" Rifles up to the third the list allows.",
+        "Butler's 2nd South Carolina was detached to Stevensburg, where it held Duffié's division; Butler lost a foot there and Frank Hampton was killed.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "ce-commanding-general",
+          "name": "Maj-Gen J. E. B. Stuart",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ce-cavalry-brigade",
+          "name": "Jones's Brigade",
+          "commander": {
+            "name": "Brig-Gen William E. Jones",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-cav-rc-s2-41",
+              "name": "6th Virginia Cavalry"
+            },
+            {
+              "unit": "ce-cav-rc-s2-41",
+              "name": "7th Virginia Cavalry"
+            },
+            {
+              "unit": "ce-cav-rc-s2-41",
+              "name": "11th Virginia Cavalry"
+            },
+            {
+              "unit": "ce-cav-rc-s2-41",
+              "name": "12th Virginia Cavalry"
+            },
+            {
+              "unit": "ce-cav-rc-s2-41",
+              "name": "35th Virginia Cavalry Battalion"
+            }
+          ]
+        },
+        {
+          "type": "ce-stuart-cavalry",
+          "name": "Hampton's Brigade",
+          "commander": {
+            "name": "Brig-Gen Wade Hampton",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-stuart-cavalry-sbc",
+              "name": "Cobb's Legion (cavalry)"
+            },
+            {
+              "unit": "ce-stuart-cavalry-sbc",
+              "name": "Jeff Davis Legion"
+            },
+            {
+              "unit": "ce-stuart-cavalry-rc",
+              "name": "1st North Carolina Cavalry"
+            },
+            {
+              "unit": "ce-stuart-cavalry-rc",
+              "name": "1st South Carolina Cavalry"
+            },
+            {
+              "unit": "ce-stuart-cavalry-rc",
+              "name": "2nd South Carolina Cavalry"
+            }
+          ]
+        },
+        {
+          "type": "ce-artillery-brigade",
+          "name": "Beckham's Horse Artillery",
+          "commander": {
+            "name": "Maj Robert F. Beckham",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-art-12pdr",
+              "name": "Hart's South Carolina Battery",
+              "options": [
+                "horse-artillery"
+              ]
+            },
+            {
+              "unit": "ce-art-3in-31",
+              "name": "Breathed's Virginia Battery",
+              "options": [
+                "horse-artillery"
+              ]
+            },
+            {
+              "unit": "ce-art-12pdr",
+              "name": "Chew's Virginia Battery"
+            }
+          ]
+        }
+      ],
+      "period": "1863",
+      "missing": [
+        {
+          "name": "Phillips's Legion",
+          "reason": "On picket"
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/General_Jeb_Stuart%29_-_Gurney_%26_Son%2C_photo%2C_N.Y_LCCN2014646250.jpg/250px-General_Jeb_Stuart%29_-_Gurney_%26_Son%2C_photo%2C_N.Y_LCCN2014646250.jpg",
+        "title": "J. E. B. Stuart",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:General_Jeb_Stuart%29_-_Gurney_%26_Son%2C_photo%2C_N.Y_LCCN2014646250.jpg",
+        "focus": "50% 25%",
+        "date": "1861–1864"
+      }
+    },
+    {
+      "id": "brandy-station-lee",
+      "nationId": "confederate-east",
+      "name": "W. H. F. Lee's and Munford's Brigades",
+      "formation": "Stuart's Cavalry Division, Lee's Army of Northern Virginia",
+      "side": "Confederate",
+      "summary": "W. H. F. Lee's brigade held Yew Ridge on Buford's flank through the morning; Lee was badly wounded. Munford, with Fitz Lee's brigade, came up late from the north, and Robertson's North Carolinians, watching Kelly's Ford, let Gregg's column pass.",
+      "notes": [
+        "Stuart's own brigades are the list's Stuart's Elite Cavalry; the rest are Rifled Carbine Cavalry. The list allows two horse batteries in a force, so the others are built as field batteries.",
+        "Over the winter Lee's batteries were gathered into battalions of four, one to each division. The orders of battle don't give their guns, so they're mostly 12 pdr Napoleons, with 3\" Rifles up to the third the list allows.",
+        "Fitz Lee was ill, and Munford led his brigade. Wickham's 4th Virginia was detached to Stevensburg. Two of Beckham's batteries go with this force, under Moorman.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "ce-commanding-general",
+          "name": "Brig-Gen W. H. F. Lee",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ce-stuart-cavalry",
+          "name": "W. H. F. Lee's Brigade",
+          "commander": {
+            "name": "Brig-Gen W. H. F. Lee",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-stuart-cavalry-sbc",
+              "name": "2nd North Carolina Cavalry"
+            },
+            {
+              "unit": "ce-stuart-cavalry-rc",
+              "name": "9th Virginia Cavalry"
+            },
+            {
+              "unit": "ce-stuart-cavalry-rc",
+              "name": "10th Virginia Cavalry"
+            },
+            {
+              "unit": "ce-stuart-cavalry-rc",
+              "name": "13th Virginia Cavalry"
+            }
+          ]
+        },
+        {
+          "type": "ce-stuart-cavalry",
+          "name": "Fitzhugh Lee's Brigade",
+          "commander": {
+            "name": "Col Thomas T. Munford",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-stuart-cavalry-sbc",
+              "name": "3rd Virginia Cavalry"
+            },
+            {
+              "unit": "ce-stuart-cavalry-rc",
+              "name": "1st Virginia Cavalry"
+            },
+            {
+              "unit": "ce-stuart-cavalry-rc",
+              "name": "2nd Virginia Cavalry"
+            },
+            {
+              "unit": "ce-stuart-cavalry-rc",
+              "name": "4th Virginia Cavalry"
+            }
+          ]
+        },
+        {
+          "type": "ce-cavalry-brigade",
+          "name": "Robertson's Brigade",
+          "commander": {
+            "name": "Brig-Gen Beverly H. Robertson",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-cav-rc-s2-41",
+              "name": "4th North Carolina Cavalry"
+            },
+            {
+              "unit": "ce-cav-rc-s2-41",
+              "name": "5th North Carolina Cavalry"
+            }
+          ]
+        },
+        {
+          "type": "ce-artillery-brigade",
+          "name": "Beckham's Horse Artillery",
+          "commander": {
+            "name": "Capt Marcellus N. Moorman",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-art-12pdr",
+              "name": "Moorman's Virginia Battery",
+              "options": [
+                "horse-artillery"
+              ]
+            },
+            {
+              "unit": "ce-art-3in-31",
+              "name": "McGregor's Virginia Battery",
+              "options": [
+                "horse-artillery"
+              ]
+            }
+          ]
+        }
+      ],
+      "period": "1863",
+      "missing": [
+        {
+          "name": "15th and 5th Virginia Cavalry",
+          "reason": "On picket"
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/WHF_Lee_LOC.jpg/250px-WHF_Lee_LOC.jpg",
+        "title": "W. H. F. Lee",
+        "artist": "Mathew Brady",
+        "page": "https://commons.wikimedia.org/wiki/File:WHF_Lee_LOC.jpg",
+        "focus": "50% 25%",
+        "date": "1860–1875"
+      }
+    }
+  ],
+  "sides": {
+    "Union": {
+      "commander": "Brig-Gen Alfred Pleasonton",
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Alfred_Pleasonton.jpg/250px-Alfred_Pleasonton.jpg",
+        "title": "Alfred Pleasonton",
+        "artist": "Mathew Brady",
+        "page": "https://commons.wikimedia.org/wiki/File:Alfred_Pleasonton.jpg",
+        "focus": "50% 25%",
+        "date": "1860–1865"
+      }
+    },
+    "Confederate": {
+      "commander": "Maj-Gen J. E. B. Stuart",
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/General_Jeb_Stuart%29_-_Gurney_%26_Son%2C_photo%2C_N.Y_LCCN2014646250.jpg/250px-General_Jeb_Stuart%29_-_Gurney_%26_Son%2C_photo%2C_N.Y_LCCN2014646250.jpg",
+        "title": "J. E. B. Stuart",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:General_Jeb_Stuart%29_-_Gurney_%26_Son%2C_photo%2C_N.Y_LCCN2014646250.jpg",
+        "focus": "50% 25%",
+        "date": "1861–1864"
+      }
+    }
+  },
+  "art": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Cavalry_Charge_Near_Brandy_Station.jpg/960px-Cavalry_Charge_Near_Brandy_Station.jpg",
+    "title": "Cavalry Charge near Brandy Station",
+    "artist": "Edwin Forbes",
+    "date": "1864",
+    "page": "https://commons.wikimedia.org/wiki/File:Cavalry_Charge_Near_Brandy_Station.jpg",
+    "crop": [
+      2,
+      2,
+      2,
+      3
+    ]
+  }
+}

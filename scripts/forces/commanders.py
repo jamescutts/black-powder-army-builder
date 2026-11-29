@@ -963,6 +963,33 @@ PORTRAITS.update({
     "acw_mcarthur": portrait("JMcArthur.jpg", "John McArthur", "unknown photographer", "1861–1865", focus="50% 25%", small=True),
     "acw_forney": portrait("John Horace Forney.jpg", "John H. Forney", "unknown photographer", "1861–1865", focus="50% 25%", small=True),
     "acw_ml_smith": portrait("Martin Luther Smith.jpg", "Martin L. Smith", "unknown photographer", focus="50% 25%"),
+    "acw_dm_gregg": portrait("David McMurtrie Gregg.jpg", "David McM. Gregg", "unknown photographer", "1860–1865", focus="50% 25%"),
+    "acw_duffie": portrait("Portrait of Brig. Gen. Alfred N. Duffie, officer of the Federal Army (cropped).jpg", "Alfred N. Duffié", "Mathew Brady", "c. 1860", focus="50% 25%"),
+    "acw_seymour": portrait("TSeymour.jpg", "Truman Seymour", "unknown photographer", "1861–1865", focus="50% 25%", small=True),
+    "acw_whf_lee": portrait("WHF Lee LOC.jpg", "W. H. F. Lee", "Mathew Brady", "1860–1875", focus="50% 25%"),
+    "acw_gillmore": portrait("Quincy Adams Gillmore.jpg", "Quincy A. Gillmore", "Mathew Brady", "1860–1865", focus="50% 25%"),
+    "acw_shaw": portrait("Robert Gould Shaw.jpg", "Robert Gould Shaw", "unknown photographer", focus="50% 25%"),
+    "acw_imboden": portrait("John D. Imboden.jpg", "John D. Imboden", "Mathew Brady", "1860–1865", focus="50% 25%"),
+    "acw_jb_gordon": portrait("Jbgordon.jpg", "John B. Gordon", "Mathew Brady", "1860–1865", focus="50% 25%"),
+    "acw_ramseur": portrait("Dodson Ramseur.jpg", "Stephen D. Ramseur", "unknown photographer", "1861–1865", focus="50% 25%"),
+    "acw_mccausland": portrait("JMcCausland.jpg", "John McCausland", "unknown photographer", "1861–1865", focus="50% 25%"),
+    "acw_warren": portrait("Portrait of Maj. Gen. Gouverneur K. Warren, officer of the Federal Army LOC cwpb.05646 (cropped).jpg", "Gouverneur K. Warren", "unknown photographer", "1860–1865", focus="50% 25%"),
+    "acw_custer": portrait("Custer Bvt MG Geo A 1865 LC-BH831-365-crop.jpg", "George A. Custer", "Mathew Brady", focus="50% 25%"),
+    "acw_crook": portrait("George Crook - Brady-Handy.jpg", "George Crook", "Mathew Brady", "1870–1880", focus="50% 25%"),
+    "acw_pickett": portrait("GeorgePickett.jpeg", "George E. Pickett", "unknown photographer", focus="50% 25%"),
+    "acw_fitz_lee": portrait("Fitzhugh Lee 1885 (cropped).jpg", "Fitzhugh Lee", "unknown photographer", "1885", focus="50% 25%"),
+    "acw_hg_wright": portrait("HGWright.jpg", "Horatio G. Wright", "unknown photographer", focus="50% 25%"),
+    "acw_kershaw": portrait("Kershaw.jpg", "Joseph B. Kershaw", "unknown photographer", "1860–1865", focus="50% 25%"),
+    "acw_gwc_lee": portrait("George Washington Custis Lee.jpg", "G. W. C. Lee", "unknown photographer", focus="50% 25%"),
+    "acw_ord": portrait("Eord.jpg", "Edward O. C. Ord", "unknown photographer", focus="50% 25%"),
+    "acw_devin": portrait("Thomas C. Devin (cropped).jpg", "Thomas C. Devin", "unknown photographer", "1860–1870", focus="50% 25%"),
+    "acw_bushrod_johnson": portrait("BJohnson.jpg", "Bushrod R. Johnson", "unknown photographer", focus="50% 25%"),
+    "acw_grimes": portrait("General Bryan Grimes, CSA.jpg", "Bryan Grimes", "unknown photographer", focus="50% 25%"),
+    "acw_ce_evans": portrait("Clement A Evans, Confederate General.jpg", "Clement A. Evans", "unknown photographer", "1861–1865", focus="50% 25%", small=True),
+    "acw_ja_walker": portrait("JAWalker.jpg", "James A. Walker", "unknown photographer", "1901", focus="50% 25%", small=True),
+    "acw_wheaton": portrait("FrankWheaton.jpg", "Frank Wheaton", "unknown photographer", "1861–1865", focus="50% 25%"),
+    "acw_mackenzie": portrait("RSMackenzie.jpg", "Ranald S. Mackenzie", "unknown photographer", focus="50% 25%", small=True),
+    "acw_rosser": portrait("TLRosser.jpg", "Thomas L. Rosser", "unknown photographer", focus="50% 25%"),
 })
 
 U, C = "Union", "Confederate"
@@ -989,6 +1016,8 @@ COMMANDERS.update({
     "chancellorsville": {U: ("Maj-Gen Joseph Hooker", "acw_hooker"), C: ("Gen Robert E. Lee", "acw_lee")},
     "champion-hill": {U: ("Maj-Gen Ulysses S. Grant", "acw_grant"), C: ("Lt-Gen John C. Pemberton", "acw_pemberton")},
     "vicksburg": {U: ("Maj-Gen Ulysses S. Grant", "acw_grant"), C: ("Lt-Gen John C. Pemberton", "acw_pemberton")},
+    "brandy-station": {U: ("Brig-Gen Alfred Pleasonton", "acw_pleasonton"), C: ("Maj-Gen J. E. B. Stuart", "acw_stuart")},
+    "fort-wagner": {U: ("Brig-Gen Quincy A. Gillmore, with Brig-Gen Seymour", "acw_gillmore"), C: ("Brig-Gen William B. Taliaferro", "acw_taliaferro")},
 })
 
 # Each force's commander, by the portrait's key without its "acw_"
@@ -1049,6 +1078,8 @@ for _battle, _forces in {
     "vicksburg": {"blair": "blair", "steele": "steele", "tuttle": "tuttle", "logan": "logan", "quinby": "quinby",
                   "mcarthur": "mcarthur", "osterhaus": "osterhaus", "smith": "aj_smith", "carr": "carr", "hovey": "hovey",
                   "stevenson": "cl_stevenson", "forney": "forney", "bowen": "bowen", "ml-smith": "ml_smith"},
+    "brandy-station": {"buford": "buford", "gregg": "dm_gregg", "duffie": "duffie", "stuart": "stuart", "lee": "whf_lee"},
+    "fort-wagner": {"seymour": "seymour", "taliaferro": "taliaferro"},
 }.items():
     for _force, _key in _forces.items():
         FORCE_PORTRAITS[f"{_battle}-{_force}"] = f"acw_{_key}"

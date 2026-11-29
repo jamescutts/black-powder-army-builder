@@ -757,7 +757,186 @@ GREEN = {
     "chancellorsville-brooks": {"Col Henry W. Brown": 7},
 }
 
-BATTLES = (CHANCELLORSVILLE, CHAMPION_HILL, VICKSBURG)
+# ================================================================ Brandy Station, 9 June 1863
+
+def horse(unit):
+    unit["options"] = ["horse-artillery"]
+    return unit
+
+
+def us_cav(name, commander, regiments, battery=None):
+    return bde("ue-cavalry-brigade", name, commander,
+               [u("ue-cav-blc-s2", r) for r in regiments] + ([horse(battery)] if battery else []))
+
+
+def cs_cav(name, commander, regiments):
+    return bde("ce-cavalry-brigade", name, commander, [u("ce-cav-rc-s2-41", r) for r in regiments])
+
+
+PLEASONTON = "Pleasonton's Cavalry Corps, Hooker's Army of the Potomac"
+STUART = f"Stuart's Cavalry Division, {LEE}"
+CAV_US = ("The Union cavalry carried breech-loading carbines by 1863, so its regiments are Breech-loading Carbine "
+          "Cavalry at Stamina 2; the horse batteries ride with the cavalry brigades.")
+CAV_CS = ("Stuart's own brigades are the list's Stuart's Elite Cavalry; the rest are Rifled Carbine Cavalry. The list "
+          "allows two horse batteries in a force, so the others are built as field batteries.")
+_hb = guns_us(["Battery K, 1st US Artillery", "Batteries B and L, 2nd US Artillery", "Battery E, 4th US Artillery"])
+_gb = guns_us(["6th New York Battery", "Battery C, 3rd US Artillery"])
+
+BRANDY_STATION = {
+    "id": "brandy-station", "name": "Brandy Station", "date": "9 June 1863", "campaign": ACW,
+    "summary": "As Lee's army gathered round Culpeper to march north, Pleasonton led the Federal cavalry corps, with two "
+               "picked brigades of infantry, across the Rappahannock at dawn to break up Stuart's cavalry. Buford's "
+               "column surprised Stuart's camps at Beverly's Ford and fought all morning round St. James Church, while "
+               "Gregg's crossed lower down and swung round to Fleetwood Hill, Stuart's headquarters, behind the "
+               "Confederate line. The hill changed hands again and again in charge and countercharge until the "
+               "Confederates held it, and Pleasonton withdrew across the river in the evening. It was the largest "
+               "cavalry battle of the war; Stuart kept the field, but the Federal troopers had shown they could now "
+               "fight his men on equal terms.",
+    "sources": [wiki("Battle_of_Brandy_Station_order_of_battle:_Union", "Battle of Brandy Station order of battle: Union"),
+                wiki("Battle_of_Brandy_Station_order_of_battle:_Confederate", "Battle of Brandy Station order of battle: Confederate"),
+                wiki("Battle_of_Brandy_Station", "Battle of Brandy Station")],
+    "forces": [
+        acw_force(
+            "brandy-station-buford", UE, "Buford's Wing", PLEASONTON, US,
+            "Crossed at Beverly's Ford in the dawn mist and surprised Jones's camps; Davis was killed leading the first "
+            "charge. Buford's troopers and Ames's infantry fought W. H. F. Lee's and Jones's brigades round St. James "
+            "Church and Yew Ridge until the afternoon, the 6th Pennsylvania charging the Confederate guns.",
+            [us_cav("Davis's 1st Brigade", "Col Benjamin F. Davis", ["8th New York Cavalry", "8th Illinois Cavalry", "3rd Indiana Cavalry", "9th New York Cavalry"], _hb[0]),
+             us_cav("Devin's 2nd Brigade", "Col Thomas C. Devin", ["6th New York Cavalry", "17th Pennsylvania Cavalry"], _hb[1]),
+             us_cav("Whiting's Reserve Brigade", "Maj Charles J. Whiting",
+                    ["1st US Cavalry", "2nd US Cavalry", "5th US Cavalry", "6th US Cavalry", "6th Pennsylvania Cavalry"], _hb[2]),
+             us_bde("Ames's Infantry Brigade", "Brig-Gen Adelbert Ames",
+                    ["86th New York", "124th New York", "2nd Massachusetts", "33rd Massachusetts", "3rd Wisconsin"])],
+            "Brig-Gen John Buford",
+            notes=[ARMS_US, CAV_US, GUNS_US,
+                   "Ames's brigade was made up of picked regiments from three corps."],
+            period=PERIOD, missing=[("Two companies of the 3rd West Virginia Cavalry", "Too few for a regiment")]),
+        acw_force(
+            "brandy-station-gregg", UE, "Gregg's Division", PLEASONTON, US,
+            "Crossed at Kelly's Ford and rode round to Fleetwood Hill, finding it held only by a single gun. Wyndham's and "
+            "Kilpatrick's brigades charged up it again and again against Jones's and Hampton's regiments, hurrying back "
+            "from St. James Church, until they were driven off; Wyndham was wounded.",
+            [us_cav("Kilpatrick's 1st Brigade", "Col H. Judson Kilpatrick", ["2nd New York Cavalry", "10th New York Cavalry", "1st Maine Cavalry"]),
+             us_cav("Wyndham's 2nd Brigade", "Col Percy Wyndham", ["1st New Jersey Cavalry", "1st Pennsylvania Cavalry", "1st Maryland Cavalry"], _gb[0]),
+             us_bde("Russell's Infantry Brigade", "Brig-Gen David A. Russell",
+                    ["7th Wisconsin", "56th Pennsylvania", "119th Pennsylvania", "5th New Hampshire", "6th Maine"], _gb[1])],
+            "Brig-Gen David McM. Gregg",
+            notes=[DIVISION, ARMS_US, CAV_US, GUNS_US,
+                   "Russell's brigade, of picked regiments, crossed with Gregg but stayed by the ford; two companies of the "
+                   "2nd Wisconsin and the 81st Pennsylvania served with the 7th Wisconsin and the 5th New Hampshire."],
+            period=PERIOD, missing=[("Orton's District of Columbia company", "A single company")]),
+        acw_force(
+            "brandy-station-duffie", UE, "Duffié's Division", PLEASONTON, US,
+            "Sent on through Stevensburg to cover Gregg's left, it was held up there by Butler's and Wickham's regiments, "
+            "and reached Fleetwood Hill too late to tip the fight.",
+            [us_cav("Di Cesnola's 1st Brigade", "Col Luigi P. di Cesnola", ["1st Massachusetts Cavalry", "6th Ohio Cavalry", "1st Rhode Island Cavalry"]),
+             us_cav("J. I. Gregg's 2nd Brigade", "Col J. Irvin Gregg", ["3rd Pennsylvania Cavalry", "4th Pennsylvania Cavalry", "16th Pennsylvania Cavalry"],
+                    guns_us(["Battery M, 2nd US Artillery"])[0])],
+            "Col Alfred N. Duffié",
+            notes=[DIVISION, CAV_US, GUNS_US], period=PERIOD),
+        acw_force(
+            "brandy-station-stuart", CE, "Jones's and Hampton's Brigades", STUART, CS,
+            "Jones's brigade, surprised in its camps at Beverly's Ford, held Buford at St. James Church with Hampton's. When "
+            "Gregg appeared behind them on Fleetwood Hill, Jones and Hampton turned their regiments about and fought for "
+            "the hill in charge after charge until it was theirs.",
+            [cs_cav("Jones's Brigade", "Brig-Gen William E. Jones",
+                    ["6th Virginia Cavalry", "7th Virginia Cavalry", "11th Virginia Cavalry", "12th Virginia Cavalry", "35th Virginia Cavalry Battalion"]),
+             stuart_bde("Hampton's Brigade", "Brig-Gen Wade Hampton", ["Cobb's Legion (cavalry)", "Jeff Davis Legion"],
+                        ["1st North Carolina Cavalry", "1st South Carolina Cavalry", "2nd South Carolina Cavalry"]),
+             bde("ce-artillery-brigade", "Beckham's Horse Artillery", "Maj Robert F. Beckham",
+                 [horse(u("ce-art-12pdr", "Hart's South Carolina Battery")), horse(u("ce-art-3in-31", "Breathed's Virginia Battery")),
+                  u("ce-art-12pdr", "Chew's Virginia Battery")])],
+            "Maj-Gen J. E. B. Stuart",
+            notes=[CAV_CS, GUNS_CS,
+                   "Butler's 2nd South Carolina was detached to Stevensburg, where it held Duffié's division; Butler lost a "
+                   "foot there and Frank Hampton was killed."],
+            period=PERIOD, missing=[("Phillips's Legion", "On picket")]),
+        acw_force(
+            "brandy-station-lee", CE, "W. H. F. Lee's and Munford's Brigades", STUART, CS,
+            "W. H. F. Lee's brigade held Yew Ridge on Buford's flank through the morning; Lee was badly wounded. Munford, "
+            "with Fitz Lee's brigade, came up late from the north, and Robertson's North Carolinians, watching Kelly's "
+            "Ford, let Gregg's column pass.",
+            [stuart_bde("W. H. F. Lee's Brigade", "Brig-Gen W. H. F. Lee", ["2nd North Carolina Cavalry"],
+                        ["9th Virginia Cavalry", "10th Virginia Cavalry", "13th Virginia Cavalry"]),
+             stuart_bde("Fitzhugh Lee's Brigade", "Col Thomas T. Munford", ["3rd Virginia Cavalry"],
+                        ["1st Virginia Cavalry", "2nd Virginia Cavalry", "4th Virginia Cavalry"]),
+             cs_cav("Robertson's Brigade", "Brig-Gen Beverly H. Robertson", ["4th North Carolina Cavalry", "5th North Carolina Cavalry"]),
+             bde("ce-artillery-brigade", "Beckham's Horse Artillery", "Capt Marcellus N. Moorman",
+                 [horse(u("ce-art-12pdr", "Moorman's Virginia Battery")), horse(u("ce-art-3in-31", "McGregor's Virginia Battery"))])],
+            "Brig-Gen W. H. F. Lee",
+            notes=[CAV_CS, GUNS_CS,
+                   "Fitz Lee was ill, and Munford led his brigade. Wickham's 4th Virginia was detached to Stevensburg. Two of "
+                   "Beckham's batteries go with this force, under Moorman."],
+            period=PERIOD, missing=[("15th and 5th Virginia Cavalry", "On picket")]),
+    ],
+}
+
+# ================================================================ Second Fort Wagner, 18 July 1863
+
+GILLMORE = "Gillmore's Department of the South"
+
+FORT_WAGNER = {
+    "id": "fort-wagner", "name": "Second Fort Wagner", "date": "18 July 1863", "campaign": ACW,
+    "summary": "Battery Wagner, a great sand fort across the neck of Morris Island, guarded the southern approach to "
+               "Charleston harbour. After a failed attack on the 11th, Gillmore's guns and the monitors offshore shelled "
+               "it through the day of the 18th, while its garrison sheltered in a bombproof. At dusk Seymour sent his "
+               "column up the narrow beach, the 54th Massachusetts, a regiment of Black soldiers under Colonel Robert Gould "
+               "Shaw, in the lead. The garrison came out to its parapets and shot the column down at close range; the "
+               "54th and the regiments behind it fought their way into the fort's south-east bastion and held it for an "
+               "hour before being driven out. Shaw, Strong and Putnam were killed, and the Federals lost some 1,500 men to "
+               "the defenders' 174. Wagner fell to a siege in September; the 54th's charge did much to win the case for "
+               "Black soldiers in the Union army.",
+    "sources": [wiki("Second_Battle_of_Charleston_Harbor_order_of_battle:_Union", "Second Battle of Charleston Harbor order of battle: Union"),
+                wiki("Second_Battle_of_Charleston_Harbor_order_of_battle:_Confederate", "Second Battle of Charleston Harbor order of battle: Confederate"),
+                wiki("Second_Battle_of_Fort_Wagner", "Second Battle of Fort Wagner")],
+    "forces": [
+        acw_force(
+            "fort-wagner-seymour", UE, "Seymour's Assault Column", GILLMORE, US,
+            "Strong's brigade, the 54th Massachusetts in front, charged up the beach at dusk into the fire of the whole "
+            "garrison and broke into the south-east bastion. Putnam's brigade followed and held it for an hour; Stevenson's "
+            "was never sent in, and the survivors fell back in the dark.",
+            [bde("ue-usct", "The 54th Massachusetts", "Col Robert Gould Shaw", [u("ue-usct-inf", "54th Massachusetts")]),
+             us_bde("Strong's Brigade", "Brig-Gen George C. Strong",
+                    ["3rd New Hampshire", "6th Connecticut", "9th Maine", "48th New York", "76th Pennsylvania"]),
+             us_bde("Putnam's Brigade", "Col Haldimand S. Putnam", ["7th New Hampshire", "62nd Ohio", "67th Ohio", "100th New York"]),
+             us_bde("Stevenson's Brigade", "Brig-Gen Thomas G. Stevenson", ["10th Connecticut", "24th Massachusetts", "97th Pennsylvania"])],
+            "Brig-Gen Truman Seymour",
+            notes=["The column's commander, Seymour, leads it as the force's Commanding General.", ARMS_US,
+                   "The 54th Massachusetts, led by Shaw, is built as a brigade of the list's US Coloured Troops. It had "
+                   "already been in action on James Island two days before, so it isn't Untested. The list's USCT brigade "
+                   "needs two regiments; the 54th fought alone, which shows as a historical departure.",
+                   "Gillmore's guns were the siege batteries and the monitors offshore, which aren't built; the "
+                   "column had no field artillery.",
+                   "Seymour was wounded; Shaw and Putnam were killed, and Strong mortally wounded."],
+            period=PERIOD, missing=[("2nd South Carolina Volunteers", "In reserve with Stevenson's brigade; not engaged")]),
+        acw_force(
+            "fort-wagner-taliaferro", CE, "The Garrison of Battery Wagner", "Beauregard's Department of South Carolina, Georgia and Florida", CS,
+            "Sheltered in the fort's great bombproof through the day's bombardment, the garrison manned the parapets as the "
+            "column came up the beach and cut it down. When the attackers broke into the south-east bastion, Taliaferro "
+            "gathered men to hem them in, and the 32nd Georgia, landed that evening, helped drive them out.",
+            [cs_bde("Graham's Command", "Col Robert F. Graham",
+                    ["21st South Carolina", "1st South Carolina (two companies)", "31st North Carolina", "63rd Georgia (detachment)"]),
+             cs_bde("Gaillard's Command", "Lt-Col Peter C. Gaillard", ["Charleston Battalion", "51st North Carolina", "22nd Georgia Battalion", "32nd Georgia"]),
+             battalion("The Fort's Gunners", "Capt Charles E. Chichester",
+                       ["Gist Guard Artillery", "Mathewes's Artillery", "Company A, 1st South Carolina Artillery"],
+                       ["ce-art-how-32", "ce-art-12pdr", "ce-art-how-32"])],
+            "Brig-Gen William B. Taliaferro",
+            notes=["The garrison's two commands are built as brigades; the orders of battle don't name their commanders, "
+                   "so they're led by the 21st South Carolina's Graham and the Charleston Battalion's Gaillard.", ARMS_CS,
+                   "The fort's heavy guns, its columbiad, 32 pdrs and howitzers, are built as the list's field batteries: "
+                   "howitzer and 12 pdr batteries.",
+                   "The 31st North Carolina stayed in the bombproof when the attack came and didn't take its place on the "
+                   "parapet."],
+            period=PERIOD),
+    ],
+}
+
+GREEN.update({
+    "brandy-station-buford": {"Col Thomas C. Devin": 7}, "brandy-station-gregg": {"Col Percy Wyndham": 7},
+    "brandy-station-duffie": {"Col Luigi P. di Cesnola": 7}, "fort-wagner-seymour": {"Col Haldimand S. Putnam": 7},
+})
+
+BATTLES = (CHANCELLORSVILLE, CHAMPION_HILL, VICKSBURG, BRANDY_STATION, FORT_WAGNER)
 
 if __name__ == "__main__":
     for b in BATTLES:

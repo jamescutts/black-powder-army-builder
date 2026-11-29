@@ -1,0 +1,293 @@
+{
+  "id": "fort-wagner",
+  "name": "Second Fort Wagner",
+  "date": "18 July 1863",
+  "campaign": "american-civil-war",
+  "summary": "Battery Wagner, a great sand fort across the neck of Morris Island, guarded the southern approach to Charleston harbour. After a failed attack on the 11th, Gillmore's guns and the monitors offshore shelled it through the day of the 18th, while its garrison sheltered in a bombproof. At dusk Seymour sent his column up the narrow beach, the 54th Massachusetts, a regiment of Black soldiers under Colonel Robert Gould Shaw, in the lead. The garrison came out to its parapets and shot the column down at close range; the 54th and the regiments behind it fought their way into the fort's south-east bastion and held it for an hour before being driven out. Shaw, Strong and Putnam were killed, and the Federals lost some 1,500 men to the defenders' 174. Wagner fell to a siege in September; the 54th's charge did much to win the case for Black soldiers in the Union army.",
+  "sources": [
+    {
+      "label": "Second Battle of Charleston Harbor order of battle: Union (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Second_Battle_of_Charleston_Harbor_order_of_battle:_Union"
+    },
+    {
+      "label": "Second Battle of Charleston Harbor order of battle: Confederate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Second_Battle_of_Charleston_Harbor_order_of_battle:_Confederate"
+    },
+    {
+      "label": "Second Battle of Fort Wagner (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Second_Battle_of_Fort_Wagner"
+    }
+  ],
+  "forces": [
+    {
+      "id": "fort-wagner-seymour",
+      "nationId": "union-east",
+      "name": "Seymour's Assault Column",
+      "formation": "Gillmore's Department of the South",
+      "side": "Union",
+      "summary": "Strong's brigade, the 54th Massachusetts in front, charged up the beach at dusk into the fire of the whole garrison and broke into the south-east bastion. Putnam's brigade followed and held it for an hour; Stevenson's was never sent in, and the survivors fell back in the dark.",
+      "notes": [
+        "The column's commander, Seymour, leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms. By 1863 nearly all the Army of the Potomac carried rifled muskets, and the 1863 list allows only a third of its regiments at Stamina 2, so they're Rifled Musket Infantry at Stamina 3.",
+        "The 54th Massachusetts, led by Shaw, is built as a brigade of the list's US Coloured Troops. It had already been in action on James Island two days before, so it isn't Untested. The list's USCT brigade needs two regiments; the 54th fought alone, which shows as a historical departure.",
+        "Gillmore's guns were the siege batteries and the monitors offshore, which aren't built; the column had no field artillery.",
+        "Seymour was wounded; Shaw and Putnam were killed, and Strong mortally wounded.",
+        "Commanders are at Staff Rating 8, the default for historical forces, except as the 1863 list requires its green generals: Col Haldimand S. Putnam at 7."
+      ],
+      "command": [
+        {
+          "unit": "ue-commanding-general",
+          "name": "Brig-Gen Truman Seymour",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ue-usct",
+          "name": "The 54th Massachusetts",
+          "commander": {
+            "name": "Col Robert Gould Shaw",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-usct-inf",
+              "name": "54th Massachusetts"
+            }
+          ]
+        },
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Strong's Brigade",
+          "commander": {
+            "name": "Brig-Gen George C. Strong",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-rm-s3",
+              "name": "3rd New Hampshire"
+            },
+            {
+              "unit": "ue-inf-rm-s3",
+              "name": "6th Connecticut"
+            },
+            {
+              "unit": "ue-inf-rm-s3",
+              "name": "9th Maine"
+            },
+            {
+              "unit": "ue-inf-rm-s3",
+              "name": "48th New York"
+            },
+            {
+              "unit": "ue-inf-rm-s3",
+              "name": "76th Pennsylvania"
+            }
+          ]
+        },
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Putnam's Brigade",
+          "commander": {
+            "name": "Col Haldimand S. Putnam",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-rm-s3",
+              "name": "7th New Hampshire"
+            },
+            {
+              "unit": "ue-inf-rm-s3",
+              "name": "62nd Ohio"
+            },
+            {
+              "unit": "ue-inf-rm-s3",
+              "name": "67th Ohio"
+            },
+            {
+              "unit": "ue-inf-rm-s3",
+              "name": "100th New York"
+            }
+          ]
+        },
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Stevenson's Brigade",
+          "commander": {
+            "name": "Brig-Gen Thomas G. Stevenson",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-rm-s3",
+              "name": "10th Connecticut"
+            },
+            {
+              "unit": "ue-inf-rm-s3",
+              "name": "24th Massachusetts"
+            },
+            {
+              "unit": "ue-inf-rm-s3",
+              "name": "97th Pennsylvania"
+            }
+          ]
+        }
+      ],
+      "period": "1863",
+      "missing": [
+        {
+          "name": "2nd South Carolina Volunteers",
+          "reason": "In reserve with Stevenson's brigade; not engaged"
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f6/TSeymour.jpg",
+        "title": "Truman Seymour",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:TSeymour.jpg",
+        "focus": "50% 25%",
+        "date": "1861–1865"
+      }
+    },
+    {
+      "id": "fort-wagner-taliaferro",
+      "nationId": "confederate-east",
+      "name": "The Garrison of Battery Wagner",
+      "formation": "Beauregard's Department of South Carolina, Georgia and Florida",
+      "side": "Confederate",
+      "summary": "Sheltered in the fort's great bombproof through the day's bombardment, the garrison manned the parapets as the column came up the beach and cut it down. When the attackers broke into the south-east bastion, Taliaferro gathered men to hem them in, and the 32nd Georgia, landed that evening, helped drive them out.",
+      "notes": [
+        "The garrison's two commands are built as brigades; the orders of battle don't name their commanders, so they're led by the 21st South Carolina's Graham and the Charleston Battalion's Gaillard.",
+        "No order of battle gives each regiment's arms. By 1863 most of Lee's infantry carried rifled muskets, many picked up on the battlefields of 1862, so they're Rifled Musket Infantry at Stamina 2.",
+        "The fort's heavy guns, its columbiad, 32 pdrs and howitzers, are built as the list's field batteries: howitzer and 12 pdr batteries.",
+        "The 31st North Carolina stayed in the bombproof when the attack came and didn't take its place on the parapet.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "ce-commanding-general",
+          "name": "Brig-Gen William B. Taliaferro",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Graham's Command",
+          "commander": {
+            "name": "Col Robert F. Graham",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "21st South Carolina"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "1st South Carolina (two companies)"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "31st North Carolina"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "63rd Georgia (detachment)"
+            }
+          ]
+        },
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Gaillard's Command",
+          "commander": {
+            "name": "Lt-Col Peter C. Gaillard",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "Charleston Battalion"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "51st North Carolina"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "22nd Georgia Battalion"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "32nd Georgia"
+            }
+          ]
+        },
+        {
+          "type": "ce-artillery-brigade",
+          "name": "The Fort's Gunners",
+          "commander": {
+            "name": "Capt Charles E. Chichester",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-art-how-32",
+              "name": "Gist Guard Artillery"
+            },
+            {
+              "unit": "ce-art-12pdr",
+              "name": "Mathewes's Artillery"
+            },
+            {
+              "unit": "ce-art-how-32",
+              "name": "Company A, 1st South Carolina Artillery"
+            }
+          ]
+        }
+      ],
+      "period": "1863",
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/William_B._Taliaferro%2C_circa_1865.jpg/250px-William_B._Taliaferro%2C_circa_1865.jpg",
+        "title": "William B. Taliaferro",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:William_B._Taliaferro%2C_circa_1865.jpg",
+        "focus": "50% 25%",
+        "date": "c. 1865"
+      }
+    }
+  ],
+  "sides": {
+    "Union": {
+      "commander": "Brig-Gen Quincy A. Gillmore, with Brig-Gen Seymour",
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Quincy_Adams_Gillmore.jpg/250px-Quincy_Adams_Gillmore.jpg",
+        "title": "Quincy A. Gillmore",
+        "artist": "Mathew Brady",
+        "page": "https://commons.wikimedia.org/wiki/File:Quincy_Adams_Gillmore.jpg",
+        "focus": "50% 25%",
+        "date": "1860–1865"
+      }
+    },
+    "Confederate": {
+      "commander": "Brig-Gen William B. Taliaferro",
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/William_B._Taliaferro%2C_circa_1865.jpg/250px-William_B._Taliaferro%2C_circa_1865.jpg",
+        "title": "William B. Taliaferro",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:William_B._Taliaferro%2C_circa_1865.jpg",
+        "focus": "50% 25%",
+        "date": "c. 1865"
+      }
+    }
+  },
+  "art": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/The_Storming_of_Ft_Wagner-lithograph_by_Kurz_and_Allison_1890_%28cropped%29.jpg/960px-The_Storming_of_Ft_Wagner-lithograph_by_Kurz_and_Allison_1890_%28cropped%29.jpg",
+    "title": "Storming Fort Wagner",
+    "artist": "Kurz & Allison",
+    "date": "1890",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Storming_of_Ft_Wagner-lithograph_by_Kurz_and_Allison_1890_(cropped).jpg"
+  }
+}
