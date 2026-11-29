@@ -350,12 +350,6 @@ export const nashville = planned("nashville", "Nashville", "15–16 December 186
   "Thomas, in his own time, came out of the city's defences and in two days all but destroyed Hood's army.");
 export const bentonville = planned("bentonville", "Bentonville", "19–21 March 1865", ACW,
   "Johnston struck Slocum's wing of Sherman's army in North Carolina in the last great Confederate attack of the war, but Sherman's other wing came up and Johnston withdrew.");
-export const fiveForks = planned("five-forks", "Five Forks", "1 April 1865", ACW,
-  "Sheridan's cavalry and Warren's corps overwhelmed Pickett at the crossroads guarding Lee's last railroad, and Lee abandoned Petersburg and Richmond the next day.");
-export const sailorsCreek = planned("sailors-creek", "Sailor's Creek", "6 April 1865", ACW,
-  "Federal cavalry and infantry cut off the rear of Lee's retreating army and took Ewell and thousands of his men, close to a quarter of what Lee had left.");
-export const appomattox = planned("appomattox", "Appomattox Court House", "9 April 1865", ACW,
-  "Lee's last attempt to break out westward found the road blocked by Federal infantry, and that afternoon he surrendered the Army of Northern Virginia to Grant.");
 
 // Paintings for the American Civil War's battles still to come
 gettysburg.art = {
@@ -448,29 +442,6 @@ nashville.art = {
   "artist": "Kurz & Allison",
   "date": "c. 1888",
   "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Nashville_Kurz_%26_Allison.jpg"
-};
-fiveForks.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Battle_of_Five_Forks%2C_VA._-_DPLA_-_0abf06af147ceddd89561f07baa1b29f.jpg/960px-Battle_of_Five_Forks%2C_VA._-_DPLA_-_0abf06af147ceddd89561f07baa1b29f.jpg",
-  "title": "The Battle of Five Forks",
-  "artist": "Kurz & Allison",
-  "date": "1886",
-  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Five_Forks,_VA._-_DPLA_-_0abf06af147ceddd89561f07baa1b29f.jpg",
-  "crop": [9.5, 11, 8, 23.5]
-};
-sailorsCreek.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/The_capture_of_Ewell%27s_Corps.jpg/960px-The_capture_of_Ewell%27s_Corps.jpg",
-  "title": "The Capture of Ewell's Corps",
-  "artist": "after Alfred Waud",
-  "date": "1887",
-  "page": "https://commons.wikimedia.org/wiki/File:The_capture_of_Ewell%27s_Corps.jpg",
-  "crop": [0, 0, 0, 9]
-};
-appomattox.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Lee_Surrendering_to_Grant_at_Appomattox_SAAM-1981.139_1.jpg/960px-Lee_Surrendering_to_Grant_at_Appomattox_SAAM-1981.139_1.jpg",
-  "title": "Lee Surrendering to Grant at Appomattox",
-  "artist": "Alonzo Chappel",
-  "date": "c. 1870",
-  "page": "https://commons.wikimedia.org/wiki/File:Lee_Surrendering_to_Grant_at_Appomattox_SAAM-1981.139_1.jpg"
 };
 
 // The Anglo-Zulu War: still to come, as Black Powder's Zulu supplement has scenarios but no points lists

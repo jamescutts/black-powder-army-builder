@@ -990,6 +990,12 @@ PORTRAITS.update({
     "acw_wheaton": portrait("FrankWheaton.jpg", "Frank Wheaton", "unknown photographer", "1861–1865", focus="50% 25%"),
     "acw_mackenzie": portrait("RSMackenzie.jpg", "Ranald S. Mackenzie", "unknown photographer", focus="50% 25%", small=True),
     "acw_rosser": portrait("TLRosser.jpg", "Thomas L. Rosser", "unknown photographer", focus="50% 25%"),
+    "acw_ayres": portrait("Romeyn B. Ayres - Brady-Handy.jpg", "Romeyn B. Ayres", "Mathew Brady", "1855–1865", focus="50% 25%"),
+    "acw_sw_crawford": portrait("Samuel W. Crawford - Brady-Handy.jpg", "Samuel W. Crawford", "Mathew Brady", "1860–1865", focus="50% 25%"),
+    "acw_de_trobriand": portrait("General Régis de Trobriand.jpg", "Régis de Trobriand", "unknown photographer", "1860–1870", focus="50% 25%"),
+    "acw_rs_foster": portrait("Robert S Foster.jpg", "Robert S. Foster", "unknown photographer", "1860–1870", focus="50% 25%"),
+    "acw_jw_turner": portrait("Gen. John W. Turner - NARA - 529217 (cropped).jpg", "John W. Turner", "Mathew Brady", "1860–1865", focus="50% 25%"),
+    "acw_miles": portrait("Portrait of Maj. Gen. (as of Oct. 21, 1865) Nelson A. Miles, officer of the Federal Army LOC cwpb.06148.jpg", "Nelson A. Miles", "Mathew Brady", "1860–1865", focus="50% 25%"),
 })
 
 U, C = "Union", "Confederate"
@@ -1020,6 +1026,9 @@ COMMANDERS.update({
     "fort-wagner": {U: ("Brig-Gen Quincy A. Gillmore, with Brig-Gen Seymour", "acw_gillmore"), C: ("Brig-Gen William B. Taliaferro", "acw_taliaferro")},
     "new-market": {U: ("Maj-Gen Franz Sigel", "acw_sigel"), C: ("Maj-Gen John C. Breckinridge", "acw_breckinridge")},
     "monocacy": {U: ("Maj-Gen Lew Wallace", "acw_lew_wallace"), C: ("Lt-Gen Jubal A. Early", "acw_early")},
+    "five-forks": {U: ("Maj-Gen Philip H. Sheridan", "acw_sheridan"), C: ("Maj-Gen George E. Pickett", "acw_pickett")},
+    "sailors-creek": {U: ("Maj-Gen Philip H. Sheridan, with Maj-Gen Wright and Maj-Gen Humphreys", "acw_sheridan"), C: ("Lt-Gen Richard S. Ewell, with Lt-Gen Anderson and Maj-Gen Gordon", "acw_ewell")},
+    "appomattox": {U: ("Lt-Gen Ulysses S. Grant", "acw_grant"), C: ("Gen Robert E. Lee", "acw_lee")},
 })
 
 # Each force's commander, by the portrait's key without its "acw_"
@@ -1084,6 +1093,14 @@ for _battle, _forces in {
     "fort-wagner": {"seymour": "seymour", "taliaferro": "taliaferro"},
     "new-market": {"sigel": "sigel", "breckinridge": "breckinridge"},
     "monocacy": {"ricketts": "ricketts", "wallace": "lew_wallace", "gordon": "jb_gordon", "ramseur": "ramseur", "mccausland": "mccausland"},
+    "five-forks": {"devin": "devin", "custer": "custer", "ayres": "ayres", "griffin": "griffin", "crawford": "sw_crawford",
+                   "pickett": "pickett", "fitz-lee": "fitz_lee", "whf-lee": "whf_lee"},
+    "sailors-creek": {"wheaton": "wheaton", "seymour": "seymour", "custer": "custer", "crook": "crook", "devin": "devin",
+                      "miles": "miles", "de-trobriand": "de_trobriand", "kershaw": "kershaw", "gwc-lee": "gwc_lee",
+                      "pickett": "pickett", "johnson": "bushrod_johnson", "grimes": "grimes", "walker": "ja_walker"},
+    "appomattox": {"crook": "crook", "custer": "custer", "devin": "devin", "foster": "rs_foster", "turner": "jw_turner",
+                   "griffin": "griffin", "ayres": "ayres", "crawford": "sw_crawford", "grimes": "grimes", "walker": "ja_walker",
+                   "evans": "ce_evans", "fitz-lee": "fitz_lee"},
 }.items():
     for _force, _key in _forces.items():
         FORCE_PORTRAITS[f"{_battle}-{_force}"] = f"acw_{_key}"

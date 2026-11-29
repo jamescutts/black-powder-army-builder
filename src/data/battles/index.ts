@@ -7,6 +7,9 @@ import berezina from "./berezina.json";
 import borodino from "./borodino.json";
 import bussaco from "./bussaco.json";
 import corunna from "./corunna.json";
+import appomattox from "./appomattox.json";
+import sailorsCreek from "./sailors-creek.json";
+import fiveForks from "./five-forks.json";
 import monocacy from "./monocacy.json";
 import newMarket from "./new-market.json";
 import fortWagner from "./fort-wagner.json";
@@ -178,9 +181,6 @@ import {
   franklin,
   nashville,
   bentonville,
-  fiveForks,
-  sailorsCreek,
-  appomattox,
   nyezane,
   isandlwana,
   rorkesDrift,
@@ -903,9 +903,9 @@ const allBattles: HistoricalBattle[] = [
   franklin,
   nashville,
   bentonville,
-  fiveForks,
-  sailorsCreek,
-  appomattox,
+  fiveForks as HistoricalBattle,
+  sailorsCreek as HistoricalBattle,
+  appomattox as HistoricalBattle,
   // The Crimean War
   alma,
   balaclava,

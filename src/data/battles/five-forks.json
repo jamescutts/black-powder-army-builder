@@ -1,0 +1,1125 @@
+{
+  "id": "five-forks",
+  "name": "Five Forks",
+  "date": "1 April 1865",
+  "campaign": "american-civil-war",
+  "summary": "After nine months of siege at Petersburg, Grant sent Sheridan's cavalry and Warren's V Corps round Lee's right to cut the South Side Railroad, the last line feeding his army. Lee sent Pickett with five brigades and the cavalry to hold the crossroads at Five Forks. While Pickett and Fitz Lee were at a shad bake behind the lines, out of earshot, Sheridan's dismounted troopers pinned the front of the Confederate line and the V Corps fell on its left flank; the line was rolled up from the end and half Pickett's men were captured. Sheridan, furious at the V Corps' slow march, relieved Warren on the field. The next day Grant broke through at Petersburg, and Lee abandoned Petersburg and Richmond.",
+  "sources": [
+    {
+      "label": "Battle of Five Forks order of battle: Union (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Five_Forks_order_of_battle:_Union"
+    },
+    {
+      "label": "Battle of Five Forks order of battle: Confederate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Five_Forks_order_of_battle:_Confederate"
+    },
+    {
+      "label": "Battle of Five Forks (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Five_Forks"
+    }
+  ],
+  "forces": [
+    {
+      "id": "five-forks-devin",
+      "nationId": "union-east",
+      "name": "Devin's Division",
+      "formation": "1st Division, Merritt's Cavalry, Sheridan's Cavalry Corps",
+      "side": "Union",
+      "summary": "Dismounted, its brigades pinned the front of Pickett's line along the White Oak Road while the V Corps marched round its flank, then charged the works when Ayres's and Griffin's men struck.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "Sheridan's troopers carried Spencer and other breech-loading carbines; they're Breech-loading Carbine Cavalry at Stamina 2.",
+        "Stagg's brigade is the list's Custer's Wolverines; two of its regiments carry Spencer repeating rifles, the most the list allows.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "ue-commanding-general",
+          "name": "Brig-Gen Thomas C. Devin",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ue-wolverines",
+          "name": "Stagg's Michigan Brigade",
+          "commander": {
+            "name": "Col Peter Stagg",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-wolverines-rep",
+              "name": "5th Michigan Cavalry"
+            },
+            {
+              "unit": "ue-wolverines-rep",
+              "name": "6th Michigan Cavalry"
+            },
+            {
+              "unit": "ue-wolverines-blc",
+              "name": "1st Michigan Cavalry"
+            },
+            {
+              "unit": "ue-wolverines-blc",
+              "name": "7th Michigan Cavalry"
+            }
+          ]
+        },
+        {
+          "type": "ue-cavalry-brigade",
+          "name": "Fitzhugh's 2nd Brigade",
+          "commander": {
+            "name": "Col Charles L. Fitzhugh",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "6th New York Cavalry"
+            },
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "9th New York Cavalry"
+            },
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "19th New York Cavalry"
+            },
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "17th Pennsylvania Cavalry"
+            },
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "20th Pennsylvania Cavalry"
+            }
+          ]
+        },
+        {
+          "type": "ue-cavalry-brigade",
+          "name": "Gibbs's Reserve Brigade",
+          "commander": {
+            "name": "Brig-Gen Alfred Gibbs",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "2nd Massachusetts Cavalry"
+            },
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "6th Pennsylvania Cavalry"
+            },
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "1st US Cavalry"
+            },
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "5th US Cavalry"
+            },
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "6th US Cavalry"
+            }
+          ]
+        }
+      ],
+      "period": "1865",
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Thomas_C._Devin_%28cropped%29.jpg/250px-Thomas_C._Devin_%28cropped%29.jpg",
+        "title": "Thomas C. Devin",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:Thomas_C._Devin_%28cropped%29.jpg",
+        "focus": "50% 25%",
+        "date": "1860–1870"
+      }
+    },
+    {
+      "id": "five-forks-custer",
+      "nationId": "union-east",
+      "name": "Custer's Division",
+      "formation": "3rd Division, Merritt's Cavalry, Sheridan's Cavalry Corps",
+      "side": "Union",
+      "summary": "On Sheridan's left, its troopers attacked the Confederate right towards Hatcher's Run, and in the evening rode down the fugitives as Pickett's line collapsed, though Rosser's and W. H. F. Lee's cavalry held them off for a while.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "Sheridan's troopers carried Spencer and other breech-loading carbines; they're Breech-loading Carbine Cavalry at Stamina 2.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "ue-commanding-general",
+          "name": "Brig-Gen George A. Custer",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ue-cavalry-brigade",
+          "name": "Pennington's 1st Brigade",
+          "commander": {
+            "name": "Col Alexander C. M. Pennington Jr",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "1st Connecticut Cavalry"
+            },
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "3rd New Jersey Cavalry"
+            },
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "2nd New York Cavalry"
+            },
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "2nd Ohio Cavalry"
+            }
+          ]
+        },
+        {
+          "type": "ue-cavalry-brigade",
+          "name": "Wells's 2nd Brigade",
+          "commander": {
+            "name": "Col William Wells",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "3rd Indiana Cavalry"
+            },
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "8th New York Cavalry"
+            },
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "15th New York Cavalry"
+            },
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "1st Vermont Cavalry"
+            }
+          ]
+        },
+        {
+          "type": "ue-cavalry-brigade",
+          "name": "Capehart's 3rd Brigade",
+          "commander": {
+            "name": "Col Henry Capehart",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "1st New York Cavalry"
+            },
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "1st West Virginia Cavalry"
+            },
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "2nd West Virginia Cavalry"
+            },
+            {
+              "unit": "ue-cav-blc-s2",
+              "name": "3rd West Virginia Cavalry"
+            }
+          ]
+        }
+      ],
+      "period": "1865",
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Custer_Bvt_MG_Geo_A_1865_LC-BH831-365-crop.jpg/250px-Custer_Bvt_MG_Geo_A_1865_LC-BH831-365-crop.jpg",
+        "title": "George A. Custer",
+        "artist": "Mathew Brady",
+        "page": "https://commons.wikimedia.org/wiki/File:Custer_Bvt_MG_Geo_A_1865_LC-BH831-365-crop.jpg",
+        "focus": "50% 25%"
+      }
+    },
+    {
+      "id": "five-forks-ayres",
+      "nationId": "union-east",
+      "name": "Ayres's Division",
+      "formation": "2nd Division, Warren's V Corps, Army of the Potomac",
+      "side": "Union",
+      "summary": "The first of the V Corps to reach the Confederate line, it found the angle of Pickett's works by the White Oak Road and stormed it, Ayres leading, wheeling to take Ransom's and Wallace's brigades in flank; Winthrop was mortally wounded.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms. By 1865 the Army of the Potomac's veteran regiments were small, so they're Rifled Musket Infantry at Stamina 2; the big heavy artillery regiments serving as infantry are at Stamina 3.",
+        "The V Corps' batteries aren't given in the orders of battle and aren't built.",
+        "Bowerman was wounded.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "ue-commanding-general",
+          "name": "Brig-Gen Romeyn B. Ayres",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Winthrop's 1st Brigade",
+          "commander": {
+            "name": "Brig-Gen Frederick Winthrop",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "5th New York"
+            },
+            {
+              "unit": "ue-inf-rm-s3",
+              "name": "15th New York Heavy Artillery"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "140th New York"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "146th New York"
+            }
+          ]
+        },
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Bowerman's Maryland Brigade",
+          "commander": {
+            "name": "Col Richard N. Bowerman",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "1st Maryland"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "4th Maryland"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "7th Maryland"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "8th Maryland"
+            }
+          ]
+        },
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Gwyn's 3rd Brigade",
+          "commander": {
+            "name": "Brig-Gen James Gwyn",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "3rd Delaware"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "4th Delaware"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "157th Pennsylvania"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "190th Pennsylvania"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "191st Pennsylvania"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "210th Pennsylvania"
+            }
+          ]
+        }
+      ],
+      "period": "1865",
+      "missing": [
+        {
+          "name": "8th Delaware",
+          "reason": "A brigade takes at most six regiments"
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Romeyn_B._Ayres_-_Brady-Handy.jpg/250px-Romeyn_B._Ayres_-_Brady-Handy.jpg",
+        "title": "Romeyn B. Ayres",
+        "artist": "Mathew Brady",
+        "page": "https://commons.wikimedia.org/wiki/File:Romeyn_B._Ayres_-_Brady-Handy.jpg",
+        "focus": "50% 25%",
+        "date": "1855–1865"
+      }
+    },
+    {
+      "id": "five-forks-griffin",
+      "nationId": "union-east",
+      "name": "Griffin's Division",
+      "formation": "1st Division, Warren's V Corps, Army of the Potomac",
+      "side": "Union",
+      "summary": "Following Ayres in the attack on the Confederate left, it swung too far north, then came in behind the angle of Pickett's works, Chamberlain's and Bartlett's brigades rolling up the line from the rear.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms. By 1865 the Army of the Potomac's veteran regiments were small, so they're Rifled Musket Infantry at Stamina 2; the big heavy artillery regiments serving as infantry are at Stamina 3.",
+        "The V Corps' batteries aren't given in the orders of battle and aren't built.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "ue-commanding-general",
+          "name": "Brig-Gen Charles Griffin",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Chamberlain's 1st Brigade",
+          "commander": {
+            "name": "Brig-Gen Joshua L. Chamberlain",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "185th New York"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "198th Pennsylvania"
+            }
+          ]
+        },
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Gregory's 2nd Brigade",
+          "commander": {
+            "name": "Brig-Gen Edgar M. Gregory",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "187th New York"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "188th New York"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "189th New York"
+            }
+          ]
+        },
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Bartlett's 3rd Brigade",
+          "commander": {
+            "name": "Brig-Gen Joseph J. Bartlett",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "20th Maine"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "32nd Massachusetts"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "1st Michigan"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "16th Michigan"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "83rd Pennsylvania"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "118th Pennsylvania"
+            }
+          ]
+        }
+      ],
+      "period": "1865",
+      "missing": [
+        {
+          "name": "1st Maine Sharpshooters and the 91st and 155th Pennsylvania",
+          "reason": "A brigade takes at most six regiments"
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/CharlesGriffin.jpg/250px-CharlesGriffin.jpg",
+        "title": "Charles Griffin",
+        "artist": "Mathew Brady",
+        "page": "https://commons.wikimedia.org/wiki/File:CharlesGriffin.jpg",
+        "focus": "50% 25%",
+        "date": "1860–1870"
+      }
+    },
+    {
+      "id": "five-forks-crawford",
+      "nationId": "union-east",
+      "name": "Crawford's Division",
+      "formation": "3rd Division, Warren's V Corps, Army of the Potomac",
+      "side": "Union",
+      "summary": "Missed the angle of the works and marched on north, until Warren himself brought it round behind the Confederates; it cut the Ford road, Pickett's line of retreat, and Kellogg's brigade, all that was left of the Iron Brigade, closed in from the rear.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms. By 1865 the Army of the Potomac's veteran regiments were small, so they're Rifled Musket Infantry at Stamina 2; the big heavy artillery regiments serving as infantry are at Stamina 3.",
+        "The V Corps' batteries aren't given in the orders of battle and aren't built.",
+        "The 6th and 7th Wisconsin were what was left of the Iron Brigade; the list's Iron Brigade ends in 1863, so they're built from the main list. The 91st New York, a big heavy artillery regiment serving as infantry, is at Stamina 3.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "ue-commanding-general",
+          "name": "Brig-Gen Samuel W. Crawford",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Kellogg's 1st Brigade",
+          "commander": {
+            "name": "Col John A. Kellogg",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-rm-s3",
+              "name": "91st New York"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "6th Wisconsin"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "7th Wisconsin"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "1st New York Sharpshooter Battalion"
+            }
+          ]
+        },
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Baxter's 2nd Brigade",
+          "commander": {
+            "name": "Brig-Gen Henry Baxter",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "16th Maine"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "39th Massachusetts"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "97th New York"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "11th Pennsylvania"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "107th Pennsylvania"
+            }
+          ]
+        },
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Coulter's 3rd Brigade",
+          "commander": {
+            "name": "Brig-Gen Richard Coulter",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "94th New York"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "95th New York"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "147th New York"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "56th Pennsylvania"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "88th Pennsylvania"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "121st Pennsylvania"
+            }
+          ]
+        }
+      ],
+      "period": "1865",
+      "missing": [
+        {
+          "name": "142nd Pennsylvania",
+          "reason": "A brigade takes at most six regiments"
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Samuel_W._Crawford_-_Brady-Handy.jpg/250px-Samuel_W._Crawford_-_Brady-Handy.jpg",
+        "title": "Samuel W. Crawford",
+        "artist": "Mathew Brady",
+        "page": "https://commons.wikimedia.org/wiki/File:Samuel_W._Crawford_-_Brady-Handy.jpg",
+        "focus": "50% 25%",
+        "date": "1860–1865"
+      }
+    },
+    {
+      "id": "five-forks-pickett",
+      "nationId": "confederate-east",
+      "name": "Pickett's Command",
+      "formation": "Lee's Army of Northern Virginia",
+      "side": "Confederate",
+      "summary": "Sent to hold Five Forks \"at all hazards\", Pickett entrenched a line along the White Oak Road and rode off to a shad bake behind Hatcher's Run, out of hearing of the fight. Ayres's division struck the angle at the left of the line, the V Corps rolled it up from the flank and rear, and Pegram was mortally wounded at his guns; half the command was taken.",
+      "notes": [
+        "Pickett's division and two brigades of Johnson's, sent to him for the march, are one force here under Pickett.",
+        "No order of battle gives each regiment's arms. The 1865 list allows no more than half of Lee's regiments at Stamina 2, so each brigade's are built alternately at Stamina 3 and 2, in the order listed.",
+        "The list's special Pickett's Division brigades end in 1863, so they're built from the main list. The batteries' guns aren't given; they're built as Napoleons and a 3\" Rifle battery.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "ce-commanding-general",
+          "name": "Maj-Gen George E. Pickett",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Ransom's Brigade",
+          "commander": {
+            "name": "Brig-Gen Matt W. Ransom",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-rm-s3",
+              "name": "24th North Carolina"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "25th North Carolina"
+            },
+            {
+              "unit": "ce-inf-rm-s3",
+              "name": "35th North Carolina"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "49th North Carolina"
+            },
+            {
+              "unit": "ce-inf-rm-s3",
+              "name": "56th North Carolina"
+            }
+          ]
+        },
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Wallace's Brigade",
+          "commander": {
+            "name": "Brig-Gen William H. Wallace",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-rm-s3",
+              "name": "17th South Carolina"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "18th South Carolina"
+            },
+            {
+              "unit": "ce-inf-rm-s3",
+              "name": "22nd South Carolina"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "23rd South Carolina"
+            },
+            {
+              "unit": "ce-inf-rm-s3",
+              "name": "26th South Carolina"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "Holcombe Legion"
+            }
+          ]
+        },
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Steuart's Brigade",
+          "commander": {
+            "name": "Brig-Gen George H. Steuart",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-rm-s3",
+              "name": "9th Virginia"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "14th Virginia"
+            },
+            {
+              "unit": "ce-inf-rm-s3",
+              "name": "38th Virginia"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "53rd Virginia"
+            },
+            {
+              "unit": "ce-inf-rm-s3",
+              "name": "57th Virginia"
+            }
+          ]
+        },
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Terry's Brigade",
+          "commander": {
+            "name": "Col Joseph Mayo Jr",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-rm-s3",
+              "name": "1st Virginia"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "3rd Virginia"
+            },
+            {
+              "unit": "ce-inf-rm-s3",
+              "name": "7th Virginia"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "11th Virginia"
+            },
+            {
+              "unit": "ce-inf-rm-s3",
+              "name": "24th Virginia"
+            }
+          ]
+        },
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Corse's Brigade",
+          "commander": {
+            "name": "Brig-Gen Montgomery D. Corse",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-rm-s3",
+              "name": "15th Virginia"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "17th Virginia"
+            },
+            {
+              "unit": "ce-inf-rm-s3",
+              "name": "29th Virginia"
+            },
+            {
+              "unit": "ce-inf-rm-s2",
+              "name": "30th Virginia"
+            },
+            {
+              "unit": "ce-inf-rm-s3",
+              "name": "32nd Virginia"
+            }
+          ]
+        },
+        {
+          "type": "ce-artillery-brigade",
+          "name": "Pegram's Battalion",
+          "commander": {
+            "name": "Col William J. Pegram",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-art-12pdr",
+              "name": "Braxton's Battery"
+            },
+            {
+              "unit": "ce-art-3in-31",
+              "name": "Crenshaw Battery"
+            },
+            {
+              "unit": "ce-art-12pdr",
+              "name": "Carpenter's Battery"
+            }
+          ]
+        }
+      ],
+      "period": "1865",
+      "missing": [
+        {
+          "name": "Hunton's Brigade",
+          "reason": "Left on the White Oak Road line after the fight of 31 March"
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/GeorgePickett.jpeg/250px-GeorgePickett.jpeg",
+        "title": "George E. Pickett",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:GeorgePickett.jpeg",
+        "focus": "50% 25%"
+      }
+    },
+    {
+      "id": "five-forks-fitz-lee",
+      "nationId": "confederate-east",
+      "name": "Fitz Lee's Cavalry",
+      "formation": "Fitzhugh Lee's Cavalry Corps, Lee's Army of Northern Virginia",
+      "side": "Confederate",
+      "summary": "Munford's division held the gap between Pickett's left and the rest of Lee's army, and was brushed aside when the V Corps came on; Rosser's division guarded the wagons behind Hatcher's Run, where its commander hosted the shad bake.",
+      "notes": [
+        "Fitz Lee's own division, under Munford, and Rosser's are one force here.",
+        "Lee's cavalry of 1865 fought mostly dismounted with rifles; the list allows no more than half its regiments at Stamina 2, so each brigade's are built alternately at Stamina 3 and 2.",
+        "Payne had been wounded on 31 March. Johnston's battery, of the corps' horse artillery, is added beside McGregor's, as an artillery battalion needs two batteries.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "ce-commanding-general",
+          "name": "Maj-Gen Fitzhugh Lee",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ce-cavalry-brigade",
+          "name": "Munford's Brigade",
+          "commander": {
+            "name": "Col Thomas T. Munford",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-cav-rm-s3-41",
+              "name": "1st Virginia Cavalry"
+            },
+            {
+              "unit": "ce-cav-rm-s2-35",
+              "name": "2nd Virginia Cavalry"
+            },
+            {
+              "unit": "ce-cav-rm-s3-41",
+              "name": "3rd Virginia Cavalry"
+            },
+            {
+              "unit": "ce-cav-rm-s2-35",
+              "name": "4th Virginia Cavalry"
+            }
+          ]
+        },
+        {
+          "type": "ce-cavalry-brigade",
+          "name": "Payne's Brigade",
+          "commander": {
+            "name": "Brig-Gen William H. F. Payne",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-cav-rm-s3-41",
+              "name": "5th Virginia Cavalry"
+            },
+            {
+              "unit": "ce-cav-rm-s2-35",
+              "name": "6th Virginia Cavalry"
+            },
+            {
+              "unit": "ce-cav-rm-s3-41",
+              "name": "8th Virginia Cavalry"
+            },
+            {
+              "unit": "ce-cav-rm-s2-35",
+              "name": "36th Virginia Cavalry Battalion"
+            }
+          ]
+        },
+        {
+          "type": "ce-cavalry-brigade",
+          "name": "Dearing's Brigade",
+          "commander": {
+            "name": "Brig-Gen James Dearing",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-cav-rm-s3-41",
+              "name": "7th Virginia Cavalry"
+            },
+            {
+              "unit": "ce-cav-rm-s2-35",
+              "name": "11th Virginia Cavalry"
+            },
+            {
+              "unit": "ce-cav-rm-s3-41",
+              "name": "12th Virginia Cavalry"
+            },
+            {
+              "unit": "ce-cav-rm-s2-35",
+              "name": "35th Virginia Cavalry Battalion"
+            }
+          ]
+        },
+        {
+          "type": "ce-cavalry-brigade",
+          "name": "McCausland's Brigade",
+          "commander": {
+            "name": "Brig-Gen John McCausland",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-cav-rm-s3-41",
+              "name": "16th Virginia Cavalry"
+            },
+            {
+              "unit": "ce-cav-rm-s2-35",
+              "name": "17th Virginia Cavalry"
+            },
+            {
+              "unit": "ce-cav-rm-s3-41",
+              "name": "21st Virginia Cavalry"
+            },
+            {
+              "unit": "ce-cav-rm-s2-35",
+              "name": "22nd Virginia Cavalry"
+            }
+          ]
+        },
+        {
+          "type": "ce-artillery-brigade",
+          "name": "Horse Artillery",
+          "commander": {
+            "name": "Maj William M. McGregor",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-art-12pdr",
+              "name": "McGregor's Virginia Battery",
+              "options": [
+                "horse-artillery"
+              ]
+            },
+            {
+              "unit": "ce-art-3in-31",
+              "name": "Johnston's Virginia Battery",
+              "options": [
+                "horse-artillery"
+              ]
+            }
+          ]
+        }
+      ],
+      "period": "1865",
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Fitzhugh_Lee_1885_%28cropped%29.jpg/250px-Fitzhugh_Lee_1885_%28cropped%29.jpg",
+        "title": "Fitzhugh Lee",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:Fitzhugh_Lee_1885_%28cropped%29.jpg",
+        "focus": "50% 25%",
+        "date": "1885"
+      }
+    },
+    {
+      "id": "five-forks-whf-lee",
+      "nationId": "confederate-east",
+      "name": "W. H. F. Lee's Cavalry Division",
+      "formation": "Fitzhugh Lee's Cavalry Corps, Lee's Army of Northern Virginia",
+      "side": "Confederate",
+      "summary": "On Pickett's right, it held off Custer's division along the Gilliam field and the road to Hatcher's Run, and kept the escape route open for the survivors as the line collapsed.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "Lee's cavalry of 1865 fought mostly dismounted with rifles; the list allows no more than half its regiments at Stamina 2, so each brigade's are built alternately at Stamina 3 and 2.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "ce-commanding-general",
+          "name": "Maj-Gen W. H. F. Lee",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ce-cavalry-brigade",
+          "name": "Barringer's Brigade",
+          "commander": {
+            "name": "Brig-Gen Rufus Barringer",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-cav-rm-s3-41",
+              "name": "1st North Carolina Cavalry"
+            },
+            {
+              "unit": "ce-cav-rm-s2-35",
+              "name": "2nd North Carolina Cavalry"
+            },
+            {
+              "unit": "ce-cav-rm-s3-41",
+              "name": "3rd North Carolina Cavalry"
+            },
+            {
+              "unit": "ce-cav-rm-s2-35",
+              "name": "5th North Carolina Cavalry"
+            }
+          ]
+        },
+        {
+          "type": "ce-cavalry-brigade",
+          "name": "Beale's Brigade",
+          "commander": {
+            "name": "Brig-Gen Richard L. T. Beale",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-cav-rm-s3-41",
+              "name": "9th Virginia Cavalry"
+            },
+            {
+              "unit": "ce-cav-rm-s2-35",
+              "name": "10th Virginia Cavalry"
+            },
+            {
+              "unit": "ce-cav-rm-s3-41",
+              "name": "13th Virginia Cavalry"
+            },
+            {
+              "unit": "ce-cav-rm-s2-35",
+              "name": "14th Virginia Cavalry"
+            }
+          ]
+        },
+        {
+          "type": "ce-cavalry-brigade",
+          "name": "Roberts's Brigade",
+          "commander": {
+            "name": "Brig-Gen William P. Roberts",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-cav-rm-s3-41",
+              "name": "4th North Carolina Cavalry"
+            },
+            {
+              "unit": "ce-cav-rm-s2-35",
+              "name": "16th North Carolina Cavalry Battalion"
+            }
+          ]
+        }
+      ],
+      "period": "1865",
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/WHF_Lee_LOC.jpg/250px-WHF_Lee_LOC.jpg",
+        "title": "W. H. F. Lee",
+        "artist": "Mathew Brady",
+        "page": "https://commons.wikimedia.org/wiki/File:WHF_Lee_LOC.jpg",
+        "focus": "50% 25%",
+        "date": "1860–1875"
+      }
+    }
+  ],
+  "sides": {
+    "Union": {
+      "commander": "Maj-Gen Philip H. Sheridan",
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Philip_Sheridan_1-restored.jpg/250px-Philip_Sheridan_1-restored.jpg",
+        "title": "Philip H. Sheridan",
+        "artist": "Mathew Brady",
+        "page": "https://commons.wikimedia.org/wiki/File:Philip_Sheridan_1-restored.jpg",
+        "focus": "50% 25%",
+        "date": "1860–1865"
+      }
+    },
+    "Confederate": {
+      "commander": "Maj-Gen George E. Pickett",
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/GeorgePickett.jpeg/250px-GeorgePickett.jpeg",
+        "title": "George E. Pickett",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:GeorgePickett.jpeg",
+        "focus": "50% 25%"
+      }
+    }
+  },
+  "art": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Battle_of_Five_Forks%2C_VA._-_DPLA_-_0abf06af147ceddd89561f07baa1b29f.jpg/960px-Battle_of_Five_Forks%2C_VA._-_DPLA_-_0abf06af147ceddd89561f07baa1b29f.jpg",
+    "title": "The Battle of Five Forks",
+    "artist": "Kurz & Allison",
+    "date": "1886",
+    "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Five_Forks,_VA._-_DPLA_-_0abf06af147ceddd89561f07baa1b29f.jpg",
+    "crop": [
+      9.5,
+      11,
+      8,
+      23.5
+    ]
+  }
+}
