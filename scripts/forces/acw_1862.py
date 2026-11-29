@@ -2158,6 +2158,332 @@ ANTIETAM = {
     ],
 }
 
+# ================================================================ Second Corinth, 3–4 October 1862 and Perryville, 8 October 1862
+
+WEST_ARMS = SHILOH_ARMS
+CAV = "cavalry"
+
+
+def west_battle(battle, side, nation, specs, base_notes):
+    """Adds a western battle's forces from data: key, formation, name, commander, summary, brigades, notes, missing"""
+    for key, formation, name, commander, summary, specs_, notes, missing in specs:
+        battle["forces"].append(acw_force(f"{battle['id']}-{key}", nation, name, formation, side, summary,
+                                          _shiloh_brigades(side, specs_), commander, notes=base_notes + notes,
+                                          missing=missing, period="1862"))
+
+
+ROSECRANS = "Rosecrans's Army of the Mississippi"
+ARMY_TN = "Army of the Tennessee, under Rosecrans"
+PRICE = "Price's Corps, Van Dorn's Army of West Tennessee"
+LOVELL = "District of the Mississippi, Van Dorn's Army of West Tennessee"
+DISMOUNTED = "Dismounted cavalry regiments fought as infantry, and are built as infantry regiments."
+
+CORINTH = {
+    "id": "corinth", "name": "Second Corinth", "date": "3–4 October 1862", "campaign": ACW,
+    "summary": "After Iuka, Van Dorn joined Price's army to his own and marched on Corinth, the railroad junction the "
+               "Federals had held since the spring, hoping to break Grant's hold on northern Mississippi. On the 3rd, in "
+               "brutal heat, his three divisions drove Rosecrans's men out of the old Confederate earthworks north of the "
+               "town and back to an inner line of batteries. On the morning of the 4th Price's divisions stormed that "
+               "line: Hébert's men took Battery Powell and broke into the streets of Corinth, and Maury's charged Battery "
+               "Robinett again and again, but Rosecrans's reserves threw both back, while Lovell's division on the right "
+               "hardly went in. Van Dorn retreated, losing nearly twice as many men as the defenders, and had to fight his "
+               "way past a Federal column at the Hatchie bridge on the 5th.",
+    "sources": [wiki("Second_Battle_of_Corinth_order_of_battle:_Union", "Second Battle of Corinth order of battle: Union"),
+                wiki("Second_Battle_of_Corinth_order_of_battle:_Confederate", "Second Battle of Corinth order of battle: Confederate"),
+                wiki("Second_Battle_of_Corinth", "Second Battle of Corinth")],
+    "forces": [],
+}
+
+CORINTH_UNION = [
+    ("stanley", ROSECRANS, "Stanley's 2nd Division", "Brig-Gen David S. Stanley",
+     "In reserve on the 3rd, it held the line round Battery Robinett on the 4th, where Fuller's Ohio Brigade and the 11th "
+     "Missouri threw back Maury's charges at bayonet point and then counter-attacked down the slope.",
+     [B("Fuller's Ohio Brigade", "Col John W. Fuller", ["27th Ohio", "39th Ohio", "43rd Ohio", "63rd Ohio", "64th Illinois (Yates Sharpshooters)"],
+        ["3rd Michigan Battery", u("uw-art-3in", "Battery Robinett (1st US Infantry, siege guns)")], rifled=["64th Illinois (Yates Sharpshooters)"]),
+      B("Mower's 2nd Brigade", "Col Joseph A. Mower", ["26th Illinois", "47th Illinois", "5th Minnesota", "11th Missouri", "8th Wisconsin"],
+        ["2nd Iowa Battery", "8th Wisconsin Battery"])],
+     ["The 64th Illinois, unattached, fought beside Fuller's brigade and is built in it. The 20 pdr Parrotts of Battery "
+      "Robinett, served by men of the 1st US Infantry, are a 3\" Rifle battery."],
+     [("Battery F, 2nd US Artillery", "A brigade takes at most two batteries"),
+      ("Jenks's company, Illinois Cavalry", "A single company")]),
+    ("hamilton", ROSECRANS, "Hamilton's 3rd Division", "Brig-Gen Charles S. Hamilton",
+     "On the Federal right, it was slow to come into the fight on the 3rd. On the 4th it held the northern approaches by "
+     "Battery Powell, and Sullivan's brigade helped retake the battery after Hébert's men had stormed it.",
+     [B("Buford's 1st Brigade", "Brig-Gen Napoleon B. Buford", ["48th Indiana", "59th Indiana", "5th Iowa", "4th Minnesota", "26th Missouri"],
+        ["Battery M, 1st Missouri Light Artillery", "11th Ohio Battery"]),
+      B("Sullivan's 2nd Brigade", "Brig-Gen Jeremiah C. Sullivan", ["56th Illinois", "10th Iowa", "17th Iowa", "10th Missouri", "80th Ohio"],
+        ["6th Wisconsin Battery", "12th Wisconsin Battery"])],
+     ["Sullivan was wounded on the 4th; Col Samuel A. Holmes took his brigade."],
+     [("Company E, 24th Missouri", "A single company"), ("Company C, 5th Missouri Cavalry", "The division's escort")]),
+    ("davies", ARMY_TN, "Davies's 2nd Division", "Brig-Gen Thomas A. Davies",
+     "It bore the worst of the fighting on the 3rd, driven back from the outer works with Hackleman mortally wounded and "
+     "Oglesby shot down. On the 4th it held the line by Battery Powell, where the Confederate assault broke through "
+     "into the town before it was thrown back.",
+     [B("Hackleman's 1st Brigade", "Brig-Gen Pleasant A. Hackleman", ["52nd Illinois", "2nd Iowa", "7th Iowa", "Union Brigade (Coulter)"],
+        ["Battery D, 1st Missouri Light Artillery"]),
+      B("Oglesby's 2nd Brigade", "Brig-Gen Richard J. Oglesby", ["9th Illinois", "12th Illinois", "22nd Ohio", "81st Ohio"],
+        ["Battery H, 1st Missouri Light Artillery"]),
+      B("Baldwin's 3rd Brigade", "Col Silas D. Baldwin", ["7th Illinois", "50th Illinois", "57th Illinois", "Western Sharpshooters (14th Missouri)"],
+        ["Battery I, 1st Missouri Light Artillery", "Battery K, 1st Missouri Light Artillery"], rifled=["Western Sharpshooters (14th Missouri)"])],
+     ["The division's four batteries are shared out among its brigades, and the Western Sharpshooters, unattached, go "
+      "with Baldwin's. The Union Brigade was made up of detachments of the regiments captured at Shiloh, and is one "
+      "regiment here.",
+      "Hackleman was mortally wounded and Oglesby badly wounded on the 3rd; Col Thomas W. Sweeny and Col August Mersy "
+      "took their brigades. Baldwin was wounded too."], []),
+    ("mckean", ARMY_TN, "McKean's 6th Division", "Brig-Gen Thomas J. McKean",
+     "On the Federal left, it was pushed back from the outer works on the 3rd, McArthur's brigade fighting hard to cover "
+     "the withdrawal. On the 4th it held the southern end of the line facing Lovell, who never pressed his attack.",
+     [B("McArthur's 1st Brigade", "Brig-Gen John McArthur", ["21st Missouri", "16th Wisconsin", "17th Wisconsin"],
+        ["1st Minnesota Battery"]),
+      B("Oliver's 2nd Brigade", "Col John M. Oliver", ["15th Michigan", "18th Missouri", "14th Wisconsin", "18th Wisconsin"],
+        ["5th Ohio Battery", "Battery F, 2nd Illinois Light Artillery, and 3rd Ohio Battery"]),
+      B("Crocker's 3rd Brigade", "Col Marcellus M. Crocker", ["11th Iowa", "13th Iowa", "15th Iowa", "16th Iowa"],
+        ["10th Ohio Battery"])],
+     ["McArthur led the division until McKean, his senior, took it over on the morning of the 3rd; McArthur then took "
+      "the 1st Brigade from Col Benjamin Allen.",
+      "Hickenlooper's five batteries are shared out among the brigades; two of them had only two guns each, and are one "
+      "battery here."],
+     [("Ford's company, Illinois Cavalry", "A single company")]),
+    ("mizner", ROSECRANS, "Mizner's Cavalry Division", "Col John K. Mizner",
+     "Rosecrans's cavalry watched the roads into Corinth and the army's flanks during the battle, then led the pursuit of "
+     "Van Dorn's beaten army towards the Hatchie.",
+     [(CAV, "Hatch's 1st Brigade", "Col Edward Hatch",
+       [u("uw-cav-sbc-s2", "7th Illinois Cavalry"), u("uw-cav-rc-s2", "11th Illinois Cavalry"), u("uw-cav-rc-s2", "5th Ohio Cavalry")]),
+      (CAV, "Lee's 2nd Brigade", "Col Albert L. Lee",
+       [u("uw-cav-rc-s2", "2nd Iowa Cavalry"), u("uw-cav-rc-s2", "7th Kansas Cavalry"), u("uw-cav-rc-s2", "3rd Michigan Cavalry")])],
+     ["The 1862 list allows one Smoothbore Carbine regiment; the rest are Rifled Carbine Cavalry."], []),
+]
+
+CORINTH_CONF = [
+    ("hebert", PRICE, "Hébert's 1st Division", "Brig-Gen Louis Hébert",
+     "Price's left on the 3rd, it drove Davies's division out of the outer works. On the 4th it stormed Battery Powell "
+     "and its Missourians fought their way into the streets of Corinth before Rosecrans's reserves drove them out.",
+     [B("Gates's 1st Missouri Brigade", "Col Elijah Gates",
+        ["16th Arkansas", "2nd Missouri", "3rd Missouri", "5th Missouri", "1st Missouri Cavalry (dismounted)"],
+        ["Wade's Missouri Battery"], large="2nd Missouri"),
+      B("Colbert's 2nd Brigade", "Col W. Bruce Colbert",
+        ["14th Arkansas", "17th Arkansas", "3rd Louisiana", "40th Mississippi", "27th Texas Cavalry (dismounted)", "3rd Texas Cavalry (dismounted)"],
+        ["Dawson's St. Louis Battery", "Clark's Missouri Battery"]),
+      B("Green's 3rd Brigade", "Brig-Gen Martin E. Green",
+        ["43rd Mississippi", "7th Mississippi Battalion", "4th Missouri", "6th Missouri", "3rd Missouri Cavalry (dismounted)", "2nd Missouri Cavalry (dismounted)"],
+        ["Guibor's Missouri Battery", "Landis's Missouri Battery"]),
+      B("Martin's 4th Brigade", "Col John D. Martin", ["37th Alabama", "36th Mississippi", "37th Mississippi", "38th Mississippi"],
+        ["Lucas's Missouri Battery"])],
+     [DISMOUNTED, "Hébert reported sick on the morning of the 4th, and Green led the division in the assault; Col William "
+      "H. Moore, who took Green's brigade, and Martin were mortally wounded. The 2nd Missouri Cavalry, of Armstrong's "
+      "brigade, fought dismounted with Green's."], []),
+    ("maury", PRICE, "Maury's Division", "Brig-Gen Dabney H. Maury",
+     "Price's right, it broke through the outer works on the 3rd. On the 4th Moore's brigade charged Battery Robinett, "
+     "the 2nd Texas's Colonel Rogers falling on its parapet, and was cut to pieces by the Ohio Brigade's volleys.",
+     [B("Moore's Brigade", "Brig-Gen John C. Moore", ["42nd Alabama", "15th Arkansas", "23rd Arkansas", "35th Mississippi", "2nd Texas"],
+        ["Bledsoe's Missouri Battery", "Sengstak's Alabama Battery"], large="2nd Texas"),
+      B("Cabell's Brigade", "Brig-Gen William L. Cabell",
+        ["18th Arkansas", "19th Arkansas", "20th Arkansas", "21st Arkansas", "8th Arkansas Battalion", "12th Arkansas Battalion"],
+        ["Appeal Battery"]),
+      B("Phifer's Brigade", "Brig-Gen Charles W. Phifer",
+        ["3rd Arkansas Cavalry (dismounted)", "6th Texas Cavalry (dismounted)", "9th Texas Cavalry (dismounted)", "Stirman's Arkansas Sharpshooters"],
+        ["McNally's Arkansas Battery", "Hoxton's Tennessee Battery"]),
+      (CAV, "Armstrong's Cavalry Brigade", "Brig-Gen Frank C. Armstrong",
+       [u("cw-cav-sbc-s2", "2nd Arkansas Cavalry"), u("cw-cav-rc-s2", "Wirt Adams's Mississippi Cavalry")])],
+     [DISMOUNTED, "The corps' two reserve batteries are shared out among Maury's brigades, and Armstrong's cavalry, "
+      "under Price, goes with the division.", "Rogers of the 2nd Texas was killed at Battery Robinett, and Cabell wounded."], []),
+    ("lovell", LOVELL, "Lovell's 1st Division", "Maj-Gen Mansfield Lovell",
+     "On the Confederate right, it drove McKean's division back on the 3rd, but on the 4th Lovell held his brigades back "
+     "and never pressed the attack Van Dorn had ordered. It covered the army's retreat, and Bowen's brigade held the "
+     "rear at the Hatchie.",
+     [B("Rust's 1st Brigade", "Brig-Gen Albert Rust",
+        ["31st Alabama", "35th Alabama", "4th Alabama Battalion", "9th Arkansas", "3rd Kentucky", "7th Kentucky"],
+        ["Hudson's Mississippi Battery", "Company B, Pointe Coupee Artillery"]),
+      B("Villepigue's 2nd Brigade", "Brig-Gen John B. Villepigue",
+        ["1st Confederate Battalion", "12th Louisiana", "Louisiana Zouave Battalion", "33rd Mississippi", "39th Mississippi"],
+        ["Company A, Pointe Coupee Artillery", "McClung's Tennessee Battery"]),
+      B("Bowen's 3rd Brigade", "Brig-Gen John S. Bowen",
+        ["6th Mississippi", "15th Mississippi", "22nd Mississippi", "Caruthers's Mississippi Sharpshooters", "1st Missouri"],
+        ["Watson's Louisiana Battery"], large="6th Mississippi"),
+      (CAV, "Jackson's Cavalry Brigade", "Col William H. Jackson",
+       [u("cw-cav-sbc-s2", "1st Mississippi Cavalry"), u("cw-cav-rc-s2", "7th Tennessee Cavalry")])],
+     [], []),
+]
+
+west_battle(CORINTH, US, UW, CORINTH_UNION, [DIVISION, ARMS, GUNS])
+west_battle(CORINTH, CS, CW, CORINTH_CONF, [DIVISION, WEST_ARMS, GUNS])
+
+CORINTH_GREEN = {
+    "corinth-stanley": "Col Joseph A. Mower", "corinth-hamilton": "Brig-Gen Jeremiah C. Sullivan",
+    "corinth-davies": "Col Silas D. Baldwin", "corinth-mckean": "Col John M. Oliver", "corinth-mizner": "Col Albert L. Lee",
+    "corinth-hebert": "Col John D. Martin", "corinth-maury": "Brig-Gen Charles W. Phifer", "corinth-lovell": "Brig-Gen Albert Rust",
+}
+
+# ---------------------------------------------------------------- Perryville
+
+MCCOOK = "McCook's I Corps, Buell's Army of the Ohio"
+GILBERT = "Gilbert's III Corps, Buell's Army of the Ohio"
+POLK_WING = "Polk's Right Wing, Bragg's Army of Mississippi"
+HARDEE_WING = "Hardee's Left Wing, Bragg's Army of Mississippi"
+PV_GUNS = ("The Confederate batteries are built from the guns the order of battle gives them; a battery of mixed guns "
+           "takes its heavier pieces, or its 6 pdrs where the list's limit of one howitzer, one 12 pdr and one rifled "
+           "battery is already used. The Union batteries' guns aren't given, so they're 6 pdr smoothbores.")
+
+PERRYVILLE = {
+    "id": "perryville", "name": "Perryville", "date": "8 October 1862", "campaign": ACW,
+    "summary": "Bragg had marched into Kentucky hoping to bring the state over to the Confederacy, and Buell's army "
+               "followed him from Louisville in three columns. In a drought, both armies were desperate for water, and "
+               "the fighting began at dawn over the pools of Doctor's Creek west of Perryville. Thinking he faced only part "
+               "of Buell's army, Bragg sent Polk's and Hardee's three divisions against McCook's corps on the Federal left, "
+               "which had not expected a battle; they drove it back a mile in the afternoon in some of the war's fiercest "
+               "fighting. A trick of the hills kept the sound from Buell's headquarters two miles away, and Gilbert's corps "
+               "joined in only in part while Crittenden's hardly fired a shot. That night Bragg learned he faced the whole "
+               "Federal army and withdrew, and soon left Kentucky for good.",
+    "sources": [wiki("Battle_of_Perryville_order_of_battle:_Union", "Battle of Perryville order of battle: Union"),
+                wiki("Battle_of_Perryville_order_of_battle:_Confederate", "Battle of Perryville order of battle: Confederate"),
+                wiki("Battle_of_Perryville", "Battle of Perryville")],
+    "forces": [],
+}
+
+PERRYVILLE_UNION = [
+    ("rousseau", MCCOOK, "Rousseau's 3rd Division", "Brig-Gen Lovell H. Rousseau",
+     "The main body of McCook's corps, it took the weight of Cheatham's and Buckner's attacks through the afternoon. "
+     "Starkweather's brigade and its guns held the high ground on the far left after Jackson's division broke, and Lytle's "
+     "and Harris's brigades were driven back past the Russell house, Lytle wounded and taken.",
+     [B("Harris's 9th Brigade", "Col Leonard A. Harris", ["38th Indiana", "2nd Ohio", "33rd Ohio", "94th Ohio", "10th Wisconsin"],
+        ["5th Indiana Battery"]),
+      B("Lytle's 17th Brigade", "Col William H. Lytle", ["42nd Indiana", "88th Indiana", "15th Kentucky", "3rd Ohio", "10th Ohio"],
+        ["Battery A, 1st Michigan Light Artillery (Loomis)"]),
+      B("Starkweather's 28th Brigade", "Col John C. Starkweather", ["24th Illinois", "79th Pennsylvania", "1st Wisconsin", "21st Wisconsin"],
+        ["4th Indiana Battery", "Battery A, 1st Kentucky Light Artillery"])],
+     ["Lytle was wounded and captured; Col Curran Pope of the 15th Kentucky, who took over, was wounded too."],
+     [("2nd Kentucky Cavalry", "A single cavalry regiment: a cavalry brigade needs two"),
+      ("1st Michigan Engineers and Mechanics (three companies)", "Engineers, not built")]),
+    ("jackson", MCCOOK, "Jackson's 10th Division", "Brig-Gen James S. Jackson",
+     "A division of new regiments, it was posted on the far Federal left on the Open Knob when Cheatham's brigades struck it "
+     "in the early afternoon. Jackson was killed in the first minutes, Terrill mortally wounded and Webster killed, and the "
+     "green regiments broke.",
+     [B("Terrill's 33rd Brigade", "Brig-Gen William R. Terrill", ["80th Illinois", "123rd Illinois", "105th Ohio"],
+        ["Parsons's Battery (with a section of Battery D, 1st Ohio)"]),
+      B("Webster's 34th Brigade", "Col George P. Webster", ["80th Indiana", "50th Ohio", "98th Ohio", "121st Ohio"],
+        ["19th Indiana Battery"])],
+     ["The division's commander and both its brigade commanders were killed or mortally wounded; Col Albert S. Hall "
+      "took the division."],
+     [("101st Indiana", "Guarding the supply train"),
+      ("Garrard's detachment", "Single companies of three regiments")]),
+    ("sheridan", GILBERT, "Sheridan's 11th Division", "Brig-Gen Philip H. Sheridan",
+     "Its brigades took Peters Hill and the water of Doctor's Creek at dawn. Ordered to bring on no general battle, Sheridan "
+     "held the hill through the afternoon while McCook was driven back, then threw back Powel's attack and sent his men "
+     "on towards Perryville in the evening.",
+     [B("Laiboldt's 35th Brigade", "Lt-Col Bernard Laiboldt", ["44th Illinois", "73rd Illinois", "2nd Missouri", "15th Missouri"],
+        ["Battery I, 2nd Illinois Light Artillery"]),
+      B("McCook's 36th Brigade", "Col Daniel McCook Jr", ["85th Illinois", "86th Illinois", "125th Illinois", "52nd Ohio"]),
+      B("Greusel's 37th Brigade", "Col Nicholas Greusel", ["36th Illinois", "88th Illinois", "21st Michigan", "24th Wisconsin"],
+        ["Battery G, 1st Missouri Light Artillery"]),
+      (CAV, "Gay's Cavalry Brigade", "Capt Ebenezer Gay",
+       [u("uw-cav-sbc-s2", "9th Kentucky Cavalry"), u("uw-cav-rc-s2", "2nd Michigan Cavalry"), u("uw-cav-rc-s2", "9th Pennsylvania Cavalry")])],
+     ["The division's two batteries are shared out among its brigades. Gay's brigade, the corps' cavalry, fought "
+      "beside Sheridan's division and goes with it here.",
+      "The 2nd Michigan Cavalry carried revolving rifles; it's built as Rifled Carbine Cavalry."],
+     [("Section of the 2nd Minnesota Battery", "Two guns with Gay's cavalry, too few for a battery")]),
+    ("mitchell", GILBERT, "Mitchell's 9th Division", "Brig-Gen Robert B. Mitchell",
+     "Beside Sheridan on the Springfield road, it sent Gooding's brigade north to shore up McCook's broken line, where it "
+     "lost a third of its men by the Russell house. In the evening Carlin's brigade charged through the Confederate left "
+     "into the edge of Perryville.",
+     [B("Gooding's 30th Brigade", "Col Michael Gooding", ["59th Illinois", "75th Illinois", "22nd Indiana"],
+        ["5th Wisconsin Battery"]),
+      B("Carlin's 31st Brigade", "Col William P. Carlin", ["21st Illinois", "38th Illinois", "101st Ohio", "15th Wisconsin"],
+        ["2nd Minnesota Battery"]),
+      B("Caldwell's 32nd Brigade", "Col William W. Caldwell", ["25th Illinois", "35th Illinois", "81st Indiana", "8th Kansas"],
+        ["8th Wisconsin Battery"])],
+     ["Gooding was wounded and captured."],
+     [("74th Illinois", "Guarding the supply train"),
+      ("Sherer's company and a detachment of the 2nd Kansas Cavalry", "The division's escort")]),
+    ("schoepf", GILBERT, "Schoepf's 1st Division", "Brig-Gen Albin F. Schoepf",
+     "Thomas's old division, the victors of Mill Springs, it stood in reserve behind Gilbert's line most of the day. At "
+     "dusk Steedman's and Fry's brigades were sent to McCook and came up in time only for the last exchanges.",
+     [B("Walker's 1st Brigade", "Col Moses B. Walker", ["82nd Indiana", "12th Kentucky", "17th Ohio", "31st Ohio", "38th Ohio"],
+        ["Battery D, 1st Michigan Light Artillery"]),
+      B("Fry's 2nd Brigade", "Brig-Gen Speed S. Fry", ["10th Indiana", "74th Indiana", "4th Kentucky", "10th Kentucky", "14th Ohio"],
+        ["Battery C, 1st Ohio Light Artillery"]),
+      B("Steedman's 3rd Brigade", "Brig-Gen James B. Steedman", ["87th Indiana", "2nd Minnesota", "9th Ohio", "35th Ohio", "18th US Infantry"],
+        ["Battery I, 4th US Artillery"], large="18th US Infantry")],
+     ["The 18th US Infantry, regulars, are at Stamina 3."],
+     [("1st Ohio Cavalry (six companies)", "The division's escort: a single cavalry regiment")]),
+]
+
+PERRYVILLE_CONF = [
+    ("cheatham", POLK_WING, "Cheatham's 1st Division", "Maj-Gen Benjamin F. Cheatham",
+     "Marched north behind the hills to the Federal left, it struck Jackson's division on the Open Knob in the early "
+     "afternoon and broke it, Maney's brigade taking Parsons's guns, then drove on against Starkweather's brigade on the "
+     "heights beyond.",
+     [B("Donelson's 1st Brigade", "Brig-Gen Daniel S. Donelson", ["8th Tennessee", "15th Tennessee", "16th Tennessee", "38th Tennessee", "51st Tennessee"],
+        ["Carnes's Tennessee Battery"]),
+      B("Stewart's 2nd Brigade", "Brig-Gen Alexander P. Stewart", ["4th Tennessee", "5th Tennessee", "24th Tennessee", "31st Tennessee", "33rd Tennessee"],
+        [u("cw-art-3in", "Stanford's Mississippi Battery")]),
+      B("Maney's 3rd Brigade", "Brig-Gen George E. Maney", ["41st Georgia", "1st Tennessee", "6th Tennessee", "9th Tennessee", "27th Tennessee"],
+        [u("cw-art-how", "Turner's Mississippi Battery")], large="1st Tennessee"),
+      B("Smith's 4th Brigade", "Brig-Gen Preston Smith", ["12th Tennessee", "13th Tennessee", "47th Tennessee", "154th Tennessee", "9th Texas"],
+        ["Scott's Tennessee Battery"]),
+      (CAV, "Wharton's Cavalry Brigade", "Col John A. Wharton",
+       [u("cw-cav-rc-s2", "8th Texas Cavalry (Terry's Rangers)"), u("cw-cav-sp-s2", "2nd Georgia Cavalry"),
+        u("cw-cav-sbc-s2", "1st Kentucky Cavalry"), u("cw-cav-sbc-s2", "4th Tennessee Cavalry"),
+        u("cw-cav-sbc-s2", "Davis's Tennessee Cavalry Battalion")])],
+     ["Smith's brigade was held in reserve and barely engaged. Wharton's cavalry, attached to Polk's wing, opened the "
+      "attack on the far right and goes with Cheatham's division here.",
+      "The list allows one Shotguns and Pistols regiment; the Texas Rangers, with their revolvers and rifles, are "
+      "Rifled Carbine Cavalry."], []),
+    ("anderson", HARDEE_WING, "Anderson's 2nd Division", "Brig-Gen J. Patton Anderson",
+     "Its brigades were parcelled out along Hardee's line: Jones's and Brown's went in against Rousseau's centre beside "
+     "Buckner, Adams's struck the flank of Lytle's brigade, and Powel's attacked Sheridan's men on the Springfield road at "
+     "dusk and was thrown back.",
+     [B("Brown's 1st Brigade", "Brig-Gen John C. Brown", ["1st Florida", "3rd Florida", "41st Mississippi"],
+        [u("cw-art-how", "Palmer's Georgia Battery")]),
+      B("Adams's 2nd Brigade", "Brig-Gen Daniel W. Adams", ["13th Louisiana", "Austin's Sharpshooter Battalion", "16th Louisiana", "20th Louisiana", "25th Louisiana"],
+        ["5th Company, Washington Artillery"], large="13th Louisiana"),
+      B("Powel's 3rd Brigade", "Col Samuel Powel", ["45th Alabama", "1st Arkansas", "24th Mississippi", "29th Tennessee"],
+        ["Barret's Missouri Battery"]),
+      B("Jones's 4th Brigade", "Col Thomas M. Jones", ["27th Mississippi", "30th Mississippi", "34th Mississippi"],
+        [u("cw-art-12pdr", "Lumsden's Alabama Battery")])],
+     ["Brown was wounded."], []),
+    ("buckner", HARDEE_WING, "Buckner's 3rd Division", "Maj-Gen Simon B. Buckner",
+     "It crossed Doctor's Creek in the afternoon and threw Johnson's, Cleburne's and Wood's brigades against Rousseau's "
+     "line around the Bottom house, driving it back a mile. Liddell's brigade came up at dusk, when Polk, riding forward "
+     "in the dark, found himself among a Federal regiment and bluffed his way out.",
+     [B("Liddell's 1st Brigade", "Brig-Gen St. John R. Liddell", ["2nd Arkansas", "5th Arkansas", "6th Arkansas", "7th Arkansas", "8th Arkansas"],
+        ["Swett's Mississippi Battery"]),
+      B("Cleburne's 2nd Brigade", "Brig-Gen Patrick R. Cleburne", ["13th and 15th Arkansas", "2nd Tennessee", "35th Tennessee", "48th Tennessee"],
+        [u("cw-art-how", "Calvert's Arkansas Battery (Helena Artillery)")], large="2nd Tennessee"),
+      B("Johnson's 3rd Brigade", "Brig-Gen Bushrod R. Johnson",
+        ["5th Confederate", "17th Tennessee", "23rd Tennessee", "25th Tennessee", "37th Tennessee", "44th Tennessee"],
+        ["Darden's Mississippi Battery"]),
+      B("Wood's 4th Brigade", "Brig-Gen Sterling A. M. Wood",
+        ["16th Alabama", "33rd Alabama", "3rd Confederate", "15th Mississippi Sharpshooter Battalion", "32nd Mississippi", "33rd Mississippi"],
+        [u("cw-art-12pdr", "Semple's Alabama Battery")])],
+     ["Wood was wounded, and Cleburne was hit again, as he had been at Richmond in August, but stayed with his men."],
+     [("Two companies of the 3rd Georgia Cavalry", "Wood's escort")]),
+    ("wheeler", HARDEE_WING, "Wheeler's Cavalry Brigade", None,
+     "Covering the army's left on the Lebanon road, Wheeler's troopers held off the head of Crittenden's corps all day, "
+     "keeping a third of Buell's army out of the battle.",
+     [(CAV, "Wheeler's Brigade", "Col Joseph Wheeler",
+       [u("cw-cav-rc-s2", "1st Confederate Cavalry"), u("cw-cav-rc-s2", "6th Confederate Cavalry"), u("cw-cav-rc-s2", "8th Confederate Cavalry"),
+        u("cw-cav-sbc-s2", "9th Tennessee Cavalry"), u("cw-cav-sbc-s2", "12th Tennessee Cavalry"),
+        u("cw-art-how", "Section of Calvert's Arkansas Battery (Hanley)", options=["horse-artillery"])]),
+      (CAV, "Allen's Regiments", "Col William Wirt Allen",
+       [u("cw-cav-sbc-s2", "1st Alabama Cavalry"), u("cw-cav-sp-s2", "3rd Alabama Cavalry"), u("cw-cav-sbc-s2", "2nd Georgia Cavalry"),
+        u("cw-cav-sbc-s2", "Smith's Georgia Cavalry Battalion"), u("cw-cav-rc-s2", "1st Kentucky Cavalry"), u("cw-cav-rc-s2", "6th Kentucky Cavalry")])],
+     ["Wheeler's brigade had eleven regiments and battalions, more than a brigade can take, so it's built in two, the "
+      "second under Col William Wirt Allen of the 1st Alabama, who was wounded. Its Commanding General is left unnamed.",
+      "A force of cavalry alone can't field the large infantry regiment the 1862 list needs, which shows as a historical "
+      "departure."], []),
+]
+
+west_battle(PERRYVILLE, US, UW, PERRYVILLE_UNION, [DIVISION, ARMS, PV_GUNS])
+west_battle(PERRYVILLE, CS, CW, PERRYVILLE_CONF, [DIVISION, WEST_ARMS, PV_GUNS])
+
+PERRYVILLE_GREEN = {
+    "perryville-rousseau": "Col Leonard A. Harris", "perryville-jackson": "Col George P. Webster",
+    "perryville-sheridan": "Lt-Col Bernard Laiboldt", "perryville-mitchell": "Col William W. Caldwell",
+    "perryville-schoepf": "Col Moses B. Walker",
+    "perryville-cheatham": "Brig-Gen Preston Smith", "perryville-anderson": "Col Samuel Powel",
+    "perryville-buckner": "Brig-Gen St. John R. Liddell", "perryville-wheeler": None,
+}
+
 # Generals the book names, at their own ratings: the variant label for a brigade commander, by force
 NAMED = {
     "fort-donelson-floyd": {"Lt-Col Nathan Bedford Forrest": "Nathan Bedford Forrest (Staff rating 9)"},
@@ -2213,13 +2539,13 @@ GREEN = {
     "antietam-kanawha": {"Col Hugh B. Ewing": 7}, "antietam-williams": {"Brig-Gen Samuel W. Crawford": 7},
     "antietam-greene": {"Col William B. Goodrich": 7}, "antietam-pleasonton": {"Col Andrew T. McReynolds": 7},
     "seven-pines-sedgwick": {"Brig-Gen William W. Burns": 7}, "seven-pines-richardson": {"Brig-Gen William H. French": 7},
-    **{f: {who: 6} for f, who in SHILOH_GREEN.items()},
+    **{f: {who: 6} for f, who in {**SHILOH_GREEN, **CORINTH_GREEN, **PERRYVILLE_GREEN}.items()},
     "mill-springs-thomas": {"Col Samuel P. Carter": 6},
     "mill-springs-crittenden": {"Brig-Gen William H. Carroll": 6},
 }
 
 
-BATTLES = (MILL_SPRINGS, FORT_DONELSON, PEA_RIDGE, KERNSTOWN, SHILOH, FIRST_WINCHESTER, SEVEN_PINES, CROSS_KEYS_PORT_REPUBLIC, GAINES_MILL, MALVERN_HILL, CEDAR_MOUNTAIN, SECOND_MANASSAS, ANTIETAM)
+BATTLES = (MILL_SPRINGS, FORT_DONELSON, PEA_RIDGE, KERNSTOWN, SHILOH, FIRST_WINCHESTER, SEVEN_PINES, CROSS_KEYS_PORT_REPUBLIC, GAINES_MILL, MALVERN_HILL, CEDAR_MOUNTAIN, SECOND_MANASSAS, ANTIETAM, CORINTH, PERRYVILLE)
 
 if __name__ == "__main__":
     for b in BATTLES:

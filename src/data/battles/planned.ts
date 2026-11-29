@@ -320,10 +320,6 @@ lubeck.art = {
 // The American Civil War, in both theatres: still to come until the Glory Hallelujah! lists are written
 const ACW = "american-civil-war";
 
-export const corinth = planned("corinth", "Second Corinth", "3–4 October 1862", ACW,
-  "Van Dorn and Price attacked Rosecrans in the earthworks round the Mississippi railroad junction and were thrown back with heavy loss at Battery Robinett.");
-export const perryville = planned("perryville", "Perryville", "8 October 1862", ACW,
-  "Bragg's invasion of Kentucky met Buell's army in a drought, in a fight that began over water; Polk and Hardee drove back McCook's corps while much of Buell's army never knew a battle was being fought, but Bragg withdrew to Tennessee.");
 export const fredericksburg = planned("fredericksburg", "Fredericksburg", "13 December 1862", ACW,
   "Burnside crossed the Rappahannock on pontoon bridges and sent division after division against the stone wall below Marye's Heights, while Meade's break into Jackson's line to the south went unsupported.");
 export const stonesRiver = planned("stones-river", "Stones River (Murfreesboro)", "31 December 1862 – 2 January 1863", ACW,
@@ -380,19 +376,6 @@ export const appomattox = planned("appomattox", "Appomattox Court House", "9 Apr
   "Lee's last attempt to break out westward found the road blocked by Federal infantry, and that afternoon he surrendered the Army of Northern Virginia to Grant.");
 
 // Paintings for the American Civil War's battles still to come
-corinth.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Second_Battle_of_Corinth.jpg/960px-Second_Battle_of_Corinth.jpg",
-  "title": "The Battle of Corinth",
-  "artist": "Kurz & Allison",
-  "date": "c. 1891",
-  "page": "https://commons.wikimedia.org/wiki/File:Second_Battle_of_Corinth.jpg"
-};
-perryville.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Harpers-perryville-battle.jpg/960px-Harpers-perryville-battle.jpg",
-  "title": "The Battle of Perryville",
-  "artist": "Harper's Weekly",
-  "page": "https://commons.wikimedia.org/wiki/File:Harpers-perryville-battle.jpg"
-};
 fredericksburg.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Battle_of_Fredericksburg-the_Army_o.t._Potomac_crossing_the_Rappahannock_in_the_morning_of_Dec._13%27_1862%2C_under_t._comd._of_Gen%27s_Burnside%2C_Sumner%2C_Hooker_%26_Franklin_LCCN91482051.jpg/960px-thumbnail.jpg",
   "title": "The Battle of Fredericksburg",

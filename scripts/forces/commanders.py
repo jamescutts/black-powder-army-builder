@@ -900,6 +900,24 @@ PORTRAITS.update({
     "acw_lawton": portrait("Alexander Robert Lawton.jpg", "Alexander R. Lawton", "unknown photographer", "1860–1870", focus="50% 25%"),
     "acw_burnside": portrait("Ambrose Burnside - retouched.jpg", "Ambrose E. Burnside", "Mathew Brady", "1865–1880", focus="50% 25%"),
     "acw_cox": portrait("Jacob Dolson Cox Brady-Handy.jpg", "Jacob D. Cox", "Mathew Brady", "1870–1880", focus="50% 25%"),
+    "acw_rosecrans": portrait("GenWmSRosecrans.jpg", "William S. Rosecrans", "Mathew Brady", "1860–1865", focus="50% 25%"),
+    "acw_stanley": portrait("David Sloane Stanley head.jpg", "David S. Stanley", "unknown photographer", focus="50% 25%"),
+    "acw_cs_hamilton": portrait("Charles Smith Hamilton.png", "Charles S. Hamilton", "unknown photographer", focus="50% 25%"),
+    "acw_ta_davies": portrait("T A Davies UA ACW.JPG", "Thomas A. Davies", "unknown photographer", focus="50% 25%", small=True),
+    "acw_mckean": portrait("T J McKean BGen ACW.JPG", "Thomas J. McKean", "unknown photographer", "1861–1865", focus="50% 25%", small=True),
+    "acw_mizner": portrait("John K. Mizner, Lieutenant Colonel, 8th Cavalry, Colonel Brevet Brigadier General, U.S. Volunteers.jpg", "John K. Mizner", "unknown photographer", "c. 1880", focus="50% 25%"),
+    "acw_hebert": portrait("Louis Hebert.jpg", "Louis Hébert", "unknown photographer", focus="50% 25%"),
+    "acw_maury": portrait("Dabney Herndon Maury 2.jpg", "Dabney H. Maury", "unknown photographer", "1861–1865", focus="50% 25%"),
+    "acw_lovell": portrait("Maj. Gen. Mansfield Lovell LOC cwpb.06073 (cropped).jpg", "Mansfield Lovell", "unknown photographer", "1860–1870", focus="50% 25%"),
+    "acw_rousseau": portrait("Maj. Gen. Lovell Harrison Rousseau LOC cwpb.07108 (1).jpg", "Lovell H. Rousseau", "unknown photographer", "1860–1870", focus="50% 25%"),
+    "acw_js_jackson": portrait("JasSJackson.jpg", "James S. Jackson", "unknown photographer", "1862", focus="50% 25%"),
+    "acw_sheridan": portrait("Philip Sheridan 1-restored.jpg", "Philip H. Sheridan", "Mathew Brady", "1860–1865", focus="50% 25%"),
+    "acw_rb_mitchell": portrait("Robert Byington Mitchell.jpg", "Robert B. Mitchell", "unknown photographer", focus="50% 25%"),
+    "acw_schoepf": portrait("AlbinFSchoepf.jpg", "Albin F. Schoepf", "unknown photographer", "1861–1865", focus="50% 25%"),
+    "acw_gilbert": portrait("CCGilbert.jpg", "Charles C. Gilbert", "unknown photographer", focus="50% 25%", small=True),
+    "acw_patton_anderson": portrait("James Patton Anderson.jpg", "J. Patton Anderson", "Mathew Brady", "1861–1865", focus="50% 25%"),
+    "acw_wheeler": portrait("JWheelerCSAGenseated.jpg", "Joseph Wheeler", "unknown photographer", focus="50% 25%"),
+    "acw_mcpherson": portrait("Brady-GeneralMcPherson.jpg", "James B. McPherson", "Mathew Brady", "1862–1864", focus="50% 25%"),
 })
 
 U, C = "Union", "Confederate"
@@ -919,6 +937,8 @@ COMMANDERS.update({
     "cedar-mountain": {U: ("Maj-Gen Nathaniel P. Banks", "acw_banks"), C: ("Maj-Gen Thomas J. Jackson", "acw_jackson")},
     "second-manassas": {U: ("Maj-Gen John Pope", "acw_pope"), C: ("Gen Robert E. Lee", "acw_lee")},
     "antietam": {U: ("Maj-Gen George B. McClellan", "acw_mcclellan"), C: ("Gen Robert E. Lee", "acw_lee")},
+    "corinth": {U: ("Maj-Gen William S. Rosecrans", "acw_rosecrans"), C: ("Maj-Gen Earl Van Dorn, with Maj-Gen Price", "acw_van_dorn")},
+    "perryville": {U: ("Maj-Gen Don Carlos Buell", "acw_buell"), C: ("Gen Braxton Bragg", "acw_bragg")},
 })
 
 # Each force's commander, by the portrait's key without its "acw_"
@@ -955,6 +975,11 @@ for _battle, _forces in {
                  "kanawha": "scammon", "williams": "williams", "greene": "gs_greene", "pleasonton": "pleasonton",
                  "mclaws": "mclaws", "rh-anderson": "rh_anderson", "dr-jones": "dr_jones", "walker": "jg_walker", "hood": "hood",
                  "artillery": "sd_lee", "lawton": "lawton", "ap-hill": "ap_hill", "jackson": "jackson", "dh-hill": "dh_hill", "stuart": "stuart"},
+    "corinth": {"stanley": "stanley", "hamilton": "cs_hamilton", "davies": "ta_davies", "mckean": "mckean", "mizner": "mizner",
+                "hebert": "hebert", "maury": "maury", "lovell": "lovell"},
+    "perryville": {"rousseau": "rousseau", "jackson": "js_jackson", "sheridan": "sheridan", "mitchell": "rb_mitchell",
+                   "schoepf": "schoepf", "cheatham": "cheatham", "anderson": "patton_anderson", "buckner": "buckner",
+                   "wheeler": "wheeler"},
 }.items():
     for _force, _key in _forces.items():
         FORCE_PORTRAITS[f"{_battle}-{_force}"] = f"acw_{_key}"

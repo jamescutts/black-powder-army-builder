@@ -7,6 +7,8 @@ import berezina from "./berezina.json";
 import borodino from "./borodino.json";
 import bussaco from "./bussaco.json";
 import corunna from "./corunna.json";
+import perryville from "./perryville.json";
+import corinth from "./corinth.json";
 import antietam from "./antietam.json";
 import secondManassas from "./second-manassas.json";
 import cedarMountain from "./cedar-mountain.json";
@@ -152,8 +154,6 @@ import {
   raab,
   wagram,
   znaim,
-  corinth,
-  perryville,
   fredericksburg,
   stonesRiver,
   chancellorsville,
@@ -689,8 +689,8 @@ const allBattles: HistoricalBattle[] = [
   cedarMountain as HistoricalBattle,
   secondManassas as HistoricalBattle,
   antietam as HistoricalBattle,
-  corinth,
-  perryville,
+  corinth as HistoricalBattle,
+  perryville as HistoricalBattle,
   fredericksburg,
   stonesRiver,
   chancellorsville,

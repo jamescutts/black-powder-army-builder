@@ -1,0 +1,1132 @@
+{
+  "id": "corinth",
+  "name": "Second Corinth",
+  "date": "3–4 October 1862",
+  "campaign": "american-civil-war",
+  "summary": "After Iuka, Van Dorn joined Price's army to his own and marched on Corinth, the railroad junction the Federals had held since the spring, hoping to break Grant's hold on northern Mississippi. On the 3rd, in brutal heat, his three divisions drove Rosecrans's men out of the old Confederate earthworks north of the town and back to an inner line of batteries. On the morning of the 4th Price's divisions stormed that line: Hébert's men took Battery Powell and broke into the streets of Corinth, and Maury's charged Battery Robinett again and again, but Rosecrans's reserves threw both back, while Lovell's division on the right hardly went in. Van Dorn retreated, losing nearly twice as many men as the defenders, and had to fight his way past a Federal column at the Hatchie bridge on the 5th.",
+  "sources": [
+    {
+      "label": "Second Battle of Corinth order of battle: Union (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Second_Battle_of_Corinth_order_of_battle:_Union"
+    },
+    {
+      "label": "Second Battle of Corinth order of battle: Confederate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Second_Battle_of_Corinth_order_of_battle:_Confederate"
+    },
+    {
+      "label": "Second Battle of Corinth (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Second_Battle_of_Corinth"
+    }
+  ],
+  "forces": [
+    {
+      "id": "corinth-stanley",
+      "nationId": "union-west",
+      "name": "Stanley's Division",
+      "formation": "2nd Division, Rosecrans's Army of the Mississippi",
+      "side": "Union",
+      "summary": "In reserve on the 3rd, it held the line round Battery Robinett on the 4th, where Fuller's Ohio Brigade and the 11th Missouri threw back Maury's charges at bayonet point and then counter-attacked down the slope.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms, so they're shown as Smoothbore Musket Infantry at Stamina 2 unless noted.",
+        "The orders of battle don't give the batteries' guns, so they're shown as 6 pdr smoothbores.",
+        "The 64th Illinois, unattached, fought beside Fuller's brigade and is built in it. The 20 pdr Parrotts of Battery Robinett, served by men of the 1st US Infantry, are a 3\" Rifle battery.",
+        "Commanders are at Staff Rating 8, the default for historical forces, except as the 1862 list requires its green generals: Col Joseph A. Mower at 6."
+      ],
+      "command": [
+        {
+          "unit": "uw-commanding-general",
+          "name": "Brig-Gen David S. Stanley",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "uw-infantry-brigade",
+          "name": "Fuller's Ohio Brigade",
+          "commander": {
+            "name": "Col John W. Fuller",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "27th Ohio"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "39th Ohio"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "43rd Ohio"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "63rd Ohio"
+            },
+            {
+              "unit": "uw-inf-rm-s2",
+              "name": "64th Illinois (Yates Sharpshooters)"
+            },
+            {
+              "unit": "uw-art-6pdr",
+              "name": "3rd Michigan Battery"
+            },
+            {
+              "unit": "uw-art-3in",
+              "name": "Battery Robinett (1st US Infantry, siege guns)"
+            }
+          ]
+        },
+        {
+          "type": "uw-infantry-brigade",
+          "name": "Mower's 2nd Brigade",
+          "commander": {
+            "name": "Col Joseph A. Mower",
+            "variant": "Staff rating 6"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "26th Illinois"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "47th Illinois"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "5th Minnesota"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "11th Missouri"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "8th Wisconsin"
+            },
+            {
+              "unit": "uw-art-6pdr",
+              "name": "2nd Iowa Battery"
+            },
+            {
+              "unit": "uw-art-6pdr",
+              "name": "8th Wisconsin Battery"
+            }
+          ]
+        }
+      ],
+      "period": "1862",
+      "missing": [
+        {
+          "name": "Battery F, 2nd US Artillery",
+          "reason": "A brigade takes at most two batteries"
+        },
+        {
+          "name": "Jenks's company, Illinois Cavalry",
+          "reason": "A single company"
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/David_Sloane_Stanley_head.jpg/250px-David_Sloane_Stanley_head.jpg",
+        "title": "David S. Stanley",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:David_Sloane_Stanley_head.jpg",
+        "focus": "50% 25%"
+      }
+    },
+    {
+      "id": "corinth-hamilton",
+      "nationId": "union-west",
+      "name": "Hamilton's Division",
+      "formation": "3rd Division, Rosecrans's Army of the Mississippi",
+      "side": "Union",
+      "summary": "On the Federal right, it was slow to come into the fight on the 3rd. On the 4th it held the northern approaches by Battery Powell, and Sullivan's brigade helped retake the battery after Hébert's men had stormed it.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms, so they're shown as Smoothbore Musket Infantry at Stamina 2 unless noted.",
+        "The orders of battle don't give the batteries' guns, so they're shown as 6 pdr smoothbores.",
+        "Sullivan was wounded on the 4th; Col Samuel A. Holmes took his brigade.",
+        "Commanders are at Staff Rating 8, the default for historical forces, except as the 1862 list requires its green generals: Brig-Gen Jeremiah C. Sullivan at 6."
+      ],
+      "command": [
+        {
+          "unit": "uw-commanding-general",
+          "name": "Brig-Gen Charles S. Hamilton",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "uw-infantry-brigade",
+          "name": "Buford's 1st Brigade",
+          "commander": {
+            "name": "Brig-Gen Napoleon B. Buford",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "48th Indiana"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "59th Indiana"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "5th Iowa"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "4th Minnesota"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "26th Missouri"
+            },
+            {
+              "unit": "uw-art-6pdr",
+              "name": "Battery M, 1st Missouri Light Artillery"
+            },
+            {
+              "unit": "uw-art-6pdr",
+              "name": "11th Ohio Battery"
+            }
+          ]
+        },
+        {
+          "type": "uw-infantry-brigade",
+          "name": "Sullivan's 2nd Brigade",
+          "commander": {
+            "name": "Brig-Gen Jeremiah C. Sullivan",
+            "variant": "Staff rating 6"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "56th Illinois"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "10th Iowa"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "17th Iowa"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "10th Missouri"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "80th Ohio"
+            },
+            {
+              "unit": "uw-art-6pdr",
+              "name": "6th Wisconsin Battery"
+            },
+            {
+              "unit": "uw-art-6pdr",
+              "name": "12th Wisconsin Battery"
+            }
+          ]
+        }
+      ],
+      "period": "1862",
+      "missing": [
+        {
+          "name": "Company E, 24th Missouri",
+          "reason": "A single company"
+        },
+        {
+          "name": "Company C, 5th Missouri Cavalry",
+          "reason": "The division's escort"
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Charles_Smith_Hamilton.png/250px-Charles_Smith_Hamilton.png",
+        "title": "Charles S. Hamilton",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:Charles_Smith_Hamilton.png",
+        "focus": "50% 25%"
+      }
+    },
+    {
+      "id": "corinth-davies",
+      "nationId": "union-west",
+      "name": "Davies's Division",
+      "formation": "2nd Division, Army of the Tennessee, under Rosecrans",
+      "side": "Union",
+      "summary": "It bore the worst of the fighting on the 3rd, driven back from the outer works with Hackleman mortally wounded and Oglesby shot down. On the 4th it held the line by Battery Powell, where the Confederate assault broke through into the town before it was thrown back.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms, so they're shown as Smoothbore Musket Infantry at Stamina 2 unless noted.",
+        "The orders of battle don't give the batteries' guns, so they're shown as 6 pdr smoothbores.",
+        "The division's four batteries are shared out among its brigades, and the Western Sharpshooters, unattached, go with Baldwin's. The Union Brigade was made up of detachments of the regiments captured at Shiloh, and is one regiment here.",
+        "Hackleman was mortally wounded and Oglesby badly wounded on the 3rd; Col Thomas W. Sweeny and Col August Mersy took their brigades. Baldwin was wounded too.",
+        "Commanders are at Staff Rating 8, the default for historical forces, except as the 1862 list requires its green generals: Col Silas D. Baldwin at 6."
+      ],
+      "command": [
+        {
+          "unit": "uw-commanding-general",
+          "name": "Brig-Gen Thomas A. Davies",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "uw-infantry-brigade",
+          "name": "Hackleman's 1st Brigade",
+          "commander": {
+            "name": "Brig-Gen Pleasant A. Hackleman",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "52nd Illinois"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "2nd Iowa"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "7th Iowa"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "Union Brigade (Coulter)"
+            },
+            {
+              "unit": "uw-art-6pdr",
+              "name": "Battery D, 1st Missouri Light Artillery"
+            }
+          ]
+        },
+        {
+          "type": "uw-infantry-brigade",
+          "name": "Oglesby's 2nd Brigade",
+          "commander": {
+            "name": "Brig-Gen Richard J. Oglesby",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "9th Illinois"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "12th Illinois"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "22nd Ohio"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "81st Ohio"
+            },
+            {
+              "unit": "uw-art-6pdr",
+              "name": "Battery H, 1st Missouri Light Artillery"
+            }
+          ]
+        },
+        {
+          "type": "uw-infantry-brigade",
+          "name": "Baldwin's 3rd Brigade",
+          "commander": {
+            "name": "Col Silas D. Baldwin",
+            "variant": "Staff rating 6"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "7th Illinois"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "50th Illinois"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "57th Illinois"
+            },
+            {
+              "unit": "uw-inf-rm-s2",
+              "name": "Western Sharpshooters (14th Missouri)"
+            },
+            {
+              "unit": "uw-art-6pdr",
+              "name": "Battery I, 1st Missouri Light Artillery"
+            },
+            {
+              "unit": "uw-art-6pdr",
+              "name": "Battery K, 1st Missouri Light Artillery"
+            }
+          ]
+        }
+      ],
+      "period": "1862",
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d1/T_A_Davies_UA_ACW.JPG",
+        "title": "Thomas A. Davies",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:T_A_Davies_UA_ACW.JPG",
+        "focus": "50% 25%"
+      }
+    },
+    {
+      "id": "corinth-mckean",
+      "nationId": "union-west",
+      "name": "McKean's Division",
+      "formation": "6th Division, Army of the Tennessee, under Rosecrans",
+      "side": "Union",
+      "summary": "On the Federal left, it was pushed back from the outer works on the 3rd, McArthur's brigade fighting hard to cover the withdrawal. On the 4th it held the southern end of the line facing Lovell, who never pressed his attack.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms, so they're shown as Smoothbore Musket Infantry at Stamina 2 unless noted.",
+        "The orders of battle don't give the batteries' guns, so they're shown as 6 pdr smoothbores.",
+        "McArthur led the division until McKean, his senior, took it over on the morning of the 3rd; McArthur then took the 1st Brigade from Col Benjamin Allen.",
+        "Hickenlooper's five batteries are shared out among the brigades; two of them had only two guns each, and are one battery here.",
+        "Commanders are at Staff Rating 8, the default for historical forces, except as the 1862 list requires its green generals: Col John M. Oliver at 6."
+      ],
+      "command": [
+        {
+          "unit": "uw-commanding-general",
+          "name": "Brig-Gen Thomas J. McKean",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "uw-infantry-brigade",
+          "name": "McArthur's 1st Brigade",
+          "commander": {
+            "name": "Brig-Gen John McArthur",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "21st Missouri"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "16th Wisconsin"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "17th Wisconsin"
+            },
+            {
+              "unit": "uw-art-6pdr",
+              "name": "1st Minnesota Battery"
+            }
+          ]
+        },
+        {
+          "type": "uw-infantry-brigade",
+          "name": "Oliver's 2nd Brigade",
+          "commander": {
+            "name": "Col John M. Oliver",
+            "variant": "Staff rating 6"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "15th Michigan"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "18th Missouri"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "14th Wisconsin"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "18th Wisconsin"
+            },
+            {
+              "unit": "uw-art-6pdr",
+              "name": "5th Ohio Battery"
+            },
+            {
+              "unit": "uw-art-6pdr",
+              "name": "Battery F, 2nd Illinois Light Artillery, and 3rd Ohio Battery"
+            }
+          ]
+        },
+        {
+          "type": "uw-infantry-brigade",
+          "name": "Crocker's 3rd Brigade",
+          "commander": {
+            "name": "Col Marcellus M. Crocker",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "11th Iowa"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "13th Iowa"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "15th Iowa"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "16th Iowa"
+            },
+            {
+              "unit": "uw-art-6pdr",
+              "name": "10th Ohio Battery"
+            }
+          ]
+        }
+      ],
+      "period": "1862",
+      "missing": [
+        {
+          "name": "Ford's company, Illinois Cavalry",
+          "reason": "A single company"
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/ac/T_J_McKean_BGen_ACW.JPG",
+        "title": "Thomas J. McKean",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:T_J_McKean_BGen_ACW.JPG",
+        "focus": "50% 25%",
+        "date": "1861–1865"
+      }
+    },
+    {
+      "id": "corinth-mizner",
+      "nationId": "union-west",
+      "name": "Mizner's Cavalry Division",
+      "formation": "Rosecrans's Army of the Mississippi",
+      "side": "Union",
+      "summary": "Rosecrans's cavalry watched the roads into Corinth and the army's flanks during the battle, then led the pursuit of Van Dorn's beaten army towards the Hatchie.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms, so they're shown as Smoothbore Musket Infantry at Stamina 2 unless noted.",
+        "The orders of battle don't give the batteries' guns, so they're shown as 6 pdr smoothbores.",
+        "The 1862 list allows one Smoothbore Carbine regiment; the rest are Rifled Carbine Cavalry.",
+        "Commanders are at Staff Rating 8, the default for historical forces, except as the 1862 list requires its green generals: Col Albert L. Lee at 6."
+      ],
+      "command": [
+        {
+          "unit": "uw-commanding-general",
+          "name": "Col John K. Mizner",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "uw-cavalry-brigade",
+          "name": "Hatch's 1st Brigade",
+          "commander": {
+            "name": "Col Edward Hatch",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "uw-cav-sbc-s2",
+              "name": "7th Illinois Cavalry"
+            },
+            {
+              "unit": "uw-cav-rc-s2",
+              "name": "11th Illinois Cavalry"
+            },
+            {
+              "unit": "uw-cav-rc-s2",
+              "name": "5th Ohio Cavalry"
+            }
+          ]
+        },
+        {
+          "type": "uw-cavalry-brigade",
+          "name": "Lee's 2nd Brigade",
+          "commander": {
+            "name": "Col Albert L. Lee",
+            "variant": "Staff rating 6"
+          },
+          "units": [
+            {
+              "unit": "uw-cav-rc-s2",
+              "name": "2nd Iowa Cavalry"
+            },
+            {
+              "unit": "uw-cav-rc-s2",
+              "name": "7th Kansas Cavalry"
+            },
+            {
+              "unit": "uw-cav-rc-s2",
+              "name": "3rd Michigan Cavalry"
+            }
+          ]
+        }
+      ],
+      "period": "1862",
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/John_K._Mizner%2C_Lieutenant_Colonel%2C_8th_Cavalry%2C_Colonel_Brevet_Brigadier_General%2C_U.S._Volunteers.jpg/250px-John_K._Mizner%2C_Lieutenant_Colonel%2C_8th_Cavalry%2C_Colonel_Brevet_Brigadier_General%2C_U.S._Volunteers.jpg",
+        "title": "John K. Mizner",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:John_K._Mizner%2C_Lieutenant_Colonel%2C_8th_Cavalry%2C_Colonel_Brevet_Brigadier_General%2C_U.S._Volunteers.jpg",
+        "focus": "50% 25%",
+        "date": "c. 1880"
+      }
+    },
+    {
+      "id": "corinth-hebert",
+      "nationId": "confederate-west",
+      "name": "Hébert's Division",
+      "formation": "1st Division, Price's Corps, Van Dorn's Army of West Tennessee",
+      "side": "Confederate",
+      "summary": "Price's left on the 3rd, it drove Davies's division out of the outer works. On the 4th it stormed Battery Powell and its Missourians fought their way into the streets of Corinth before Rosecrans's reserves drove them out.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms, so they're shown as Smoothbore Musket Infantry at Stamina 2 unless noted. One regiment in each Confederate force is at Stamina 3, as the 1862 list needs one large regiment.",
+        "The orders of battle don't give the batteries' guns, so they're shown as 6 pdr smoothbores.",
+        "Dismounted cavalry regiments fought as infantry, and are built as infantry regiments.",
+        "Hébert reported sick on the morning of the 4th, and Green led the division in the assault; Col William H. Moore, who took Green's brigade, and Martin were mortally wounded. The 2nd Missouri Cavalry, of Armstrong's brigade, fought dismounted with Green's.",
+        "Commanders are at Staff Rating 8, the default for historical forces, except as the 1862 list requires its green generals: Col John D. Martin at 6."
+      ],
+      "command": [
+        {
+          "unit": "cw-commanding-general",
+          "name": "Brig-Gen Louis Hébert",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "cw-infantry-brigade",
+          "name": "Gates's 1st Missouri Brigade",
+          "commander": {
+            "name": "Col Elijah Gates",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "16th Arkansas"
+            },
+            {
+              "unit": "cw-inf-sb-s3",
+              "name": "2nd Missouri"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "3rd Missouri"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "5th Missouri"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "1st Missouri Cavalry (dismounted)"
+            },
+            {
+              "unit": "cw-art-6pdr",
+              "name": "Wade's Missouri Battery"
+            }
+          ]
+        },
+        {
+          "type": "cw-infantry-brigade",
+          "name": "Colbert's 2nd Brigade",
+          "commander": {
+            "name": "Col W. Bruce Colbert",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "14th Arkansas"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "17th Arkansas"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "3rd Louisiana"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "40th Mississippi"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "27th Texas Cavalry (dismounted)"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "3rd Texas Cavalry (dismounted)"
+            },
+            {
+              "unit": "cw-art-6pdr",
+              "name": "Dawson's St. Louis Battery"
+            },
+            {
+              "unit": "cw-art-6pdr",
+              "name": "Clark's Missouri Battery"
+            }
+          ]
+        },
+        {
+          "type": "cw-infantry-brigade",
+          "name": "Green's 3rd Brigade",
+          "commander": {
+            "name": "Brig-Gen Martin E. Green",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "43rd Mississippi"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "7th Mississippi Battalion"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "4th Missouri"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "6th Missouri"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "3rd Missouri Cavalry (dismounted)"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "2nd Missouri Cavalry (dismounted)"
+            },
+            {
+              "unit": "cw-art-6pdr",
+              "name": "Guibor's Missouri Battery"
+            },
+            {
+              "unit": "cw-art-6pdr",
+              "name": "Landis's Missouri Battery"
+            }
+          ]
+        },
+        {
+          "type": "cw-infantry-brigade",
+          "name": "Martin's 4th Brigade",
+          "commander": {
+            "name": "Col John D. Martin",
+            "variant": "Staff rating 6"
+          },
+          "units": [
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "37th Alabama"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "36th Mississippi"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "37th Mississippi"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "38th Mississippi"
+            },
+            {
+              "unit": "cw-art-6pdr",
+              "name": "Lucas's Missouri Battery"
+            }
+          ]
+        }
+      ],
+      "period": "1862",
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Louis_Hebert.jpg/250px-Louis_Hebert.jpg",
+        "title": "Louis Hébert",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:Louis_Hebert.jpg",
+        "focus": "50% 25%"
+      }
+    },
+    {
+      "id": "corinth-maury",
+      "nationId": "confederate-west",
+      "name": "Maury's Division",
+      "formation": "Price's Corps, Van Dorn's Army of West Tennessee",
+      "side": "Confederate",
+      "summary": "Price's right, it broke through the outer works on the 3rd. On the 4th Moore's brigade charged Battery Robinett, the 2nd Texas's Colonel Rogers falling on its parapet, and was cut to pieces by the Ohio Brigade's volleys.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms, so they're shown as Smoothbore Musket Infantry at Stamina 2 unless noted. One regiment in each Confederate force is at Stamina 3, as the 1862 list needs one large regiment.",
+        "The orders of battle don't give the batteries' guns, so they're shown as 6 pdr smoothbores.",
+        "Dismounted cavalry regiments fought as infantry, and are built as infantry regiments.",
+        "The corps' two reserve batteries are shared out among Maury's brigades, and Armstrong's cavalry, under Price, goes with the division.",
+        "Rogers of the 2nd Texas was killed at Battery Robinett, and Cabell wounded.",
+        "Commanders are at Staff Rating 8, the default for historical forces, except as the 1862 list requires its green generals: Brig-Gen Charles W. Phifer at 6."
+      ],
+      "command": [
+        {
+          "unit": "cw-commanding-general",
+          "name": "Brig-Gen Dabney H. Maury",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "cw-infantry-brigade",
+          "name": "Moore's Brigade",
+          "commander": {
+            "name": "Brig-Gen John C. Moore",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "42nd Alabama"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "15th Arkansas"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "23rd Arkansas"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "35th Mississippi"
+            },
+            {
+              "unit": "cw-inf-sb-s3",
+              "name": "2nd Texas"
+            },
+            {
+              "unit": "cw-art-6pdr",
+              "name": "Bledsoe's Missouri Battery"
+            },
+            {
+              "unit": "cw-art-6pdr",
+              "name": "Sengstak's Alabama Battery"
+            }
+          ]
+        },
+        {
+          "type": "cw-infantry-brigade",
+          "name": "Cabell's Brigade",
+          "commander": {
+            "name": "Brig-Gen William L. Cabell",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "18th Arkansas"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "19th Arkansas"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "20th Arkansas"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "21st Arkansas"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "8th Arkansas Battalion"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "12th Arkansas Battalion"
+            },
+            {
+              "unit": "cw-art-6pdr",
+              "name": "Appeal Battery"
+            }
+          ]
+        },
+        {
+          "type": "cw-infantry-brigade",
+          "name": "Phifer's Brigade",
+          "commander": {
+            "name": "Brig-Gen Charles W. Phifer",
+            "variant": "Staff rating 6"
+          },
+          "units": [
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "3rd Arkansas Cavalry (dismounted)"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "6th Texas Cavalry (dismounted)"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "9th Texas Cavalry (dismounted)"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "Stirman's Arkansas Sharpshooters"
+            },
+            {
+              "unit": "cw-art-6pdr",
+              "name": "McNally's Arkansas Battery"
+            },
+            {
+              "unit": "cw-art-6pdr",
+              "name": "Hoxton's Tennessee Battery"
+            }
+          ]
+        },
+        {
+          "type": "cw-cavalry-brigade",
+          "name": "Armstrong's Cavalry Brigade",
+          "commander": {
+            "name": "Brig-Gen Frank C. Armstrong",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "cw-cav-sbc-s2",
+              "name": "2nd Arkansas Cavalry"
+            },
+            {
+              "unit": "cw-cav-rc-s2",
+              "name": "Wirt Adams's Mississippi Cavalry"
+            }
+          ]
+        }
+      ],
+      "period": "1862",
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Dabney_Herndon_Maury_2.jpg/250px-Dabney_Herndon_Maury_2.jpg",
+        "title": "Dabney H. Maury",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:Dabney_Herndon_Maury_2.jpg",
+        "focus": "50% 25%",
+        "date": "1861–1865"
+      }
+    },
+    {
+      "id": "corinth-lovell",
+      "nationId": "confederate-west",
+      "name": "Lovell's Division",
+      "formation": "1st Division, District of the Mississippi, Van Dorn's Army of West Tennessee",
+      "side": "Confederate",
+      "summary": "On the Confederate right, it drove McKean's division back on the 3rd, but on the 4th Lovell held his brigades back and never pressed the attack Van Dorn had ordered. It covered the army's retreat, and Bowen's brigade held the rear at the Hatchie.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms, so they're shown as Smoothbore Musket Infantry at Stamina 2 unless noted. One regiment in each Confederate force is at Stamina 3, as the 1862 list needs one large regiment.",
+        "The orders of battle don't give the batteries' guns, so they're shown as 6 pdr smoothbores.",
+        "Commanders are at Staff Rating 8, the default for historical forces, except as the 1862 list requires its green generals: Brig-Gen Albert Rust at 6."
+      ],
+      "command": [
+        {
+          "unit": "cw-commanding-general",
+          "name": "Maj-Gen Mansfield Lovell",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "cw-infantry-brigade",
+          "name": "Rust's 1st Brigade",
+          "commander": {
+            "name": "Brig-Gen Albert Rust",
+            "variant": "Staff rating 6"
+          },
+          "units": [
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "31st Alabama"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "35th Alabama"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "4th Alabama Battalion"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "9th Arkansas"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "3rd Kentucky"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "7th Kentucky"
+            },
+            {
+              "unit": "cw-art-6pdr",
+              "name": "Hudson's Mississippi Battery"
+            },
+            {
+              "unit": "cw-art-6pdr",
+              "name": "Company B, Pointe Coupee Artillery"
+            }
+          ]
+        },
+        {
+          "type": "cw-infantry-brigade",
+          "name": "Villepigue's 2nd Brigade",
+          "commander": {
+            "name": "Brig-Gen John B. Villepigue",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "1st Confederate Battalion"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "12th Louisiana"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "Louisiana Zouave Battalion"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "33rd Mississippi"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "39th Mississippi"
+            },
+            {
+              "unit": "cw-art-6pdr",
+              "name": "Company A, Pointe Coupee Artillery"
+            },
+            {
+              "unit": "cw-art-6pdr",
+              "name": "McClung's Tennessee Battery"
+            }
+          ]
+        },
+        {
+          "type": "cw-infantry-brigade",
+          "name": "Bowen's 3rd Brigade",
+          "commander": {
+            "name": "Brig-Gen John S. Bowen",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "cw-inf-sb-s3",
+              "name": "6th Mississippi"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "15th Mississippi"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "22nd Mississippi"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "Caruthers's Mississippi Sharpshooters"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "1st Missouri"
+            },
+            {
+              "unit": "cw-art-6pdr",
+              "name": "Watson's Louisiana Battery"
+            }
+          ]
+        },
+        {
+          "type": "cw-cavalry-brigade",
+          "name": "Jackson's Cavalry Brigade",
+          "commander": {
+            "name": "Col William H. Jackson",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "cw-cav-sbc-s2",
+              "name": "1st Mississippi Cavalry"
+            },
+            {
+              "unit": "cw-cav-rc-s2",
+              "name": "7th Tennessee Cavalry"
+            }
+          ]
+        }
+      ],
+      "period": "1862",
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Maj._Gen._Mansfield_Lovell_LOC_cwpb.06073_%28cropped%29.jpg/250px-Maj._Gen._Mansfield_Lovell_LOC_cwpb.06073_%28cropped%29.jpg",
+        "title": "Mansfield Lovell",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:Maj._Gen._Mansfield_Lovell_LOC_cwpb.06073_%28cropped%29.jpg",
+        "focus": "50% 25%",
+        "date": "1860–1870"
+      }
+    }
+  ],
+  "sides": {
+    "Union": {
+      "commander": "Maj-Gen William S. Rosecrans",
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/GenWmSRosecrans.jpg/250px-GenWmSRosecrans.jpg",
+        "title": "William S. Rosecrans",
+        "artist": "Mathew Brady",
+        "page": "https://commons.wikimedia.org/wiki/File:GenWmSRosecrans.jpg",
+        "focus": "50% 25%",
+        "date": "1860–1865"
+      }
+    },
+    "Confederate": {
+      "commander": "Maj-Gen Earl Van Dorn, with Maj-Gen Price",
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Gen._Earl_Van_Dorn.jpg/250px-Gen._Earl_Van_Dorn.jpg",
+        "title": "Earl Van Dorn",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:Gen._Earl_Van_Dorn.jpg",
+        "focus": "50% 25%",
+        "date": "c. 1862"
+      }
+    }
+  },
+  "art": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Second_Battle_of_Corinth.jpg/960px-Second_Battle_of_Corinth.jpg",
+    "title": "The Battle of Corinth",
+    "artist": "Kurz & Allison",
+    "date": "c. 1891",
+    "page": "https://commons.wikimedia.org/wiki/File:Second_Battle_of_Corinth.jpg"
+  }
+}
