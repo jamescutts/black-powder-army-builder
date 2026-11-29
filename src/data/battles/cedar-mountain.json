@@ -1,0 +1,1010 @@
+{
+  "id": "cedar-mountain",
+  "name": "Cedar Mountain",
+  "date": "9 August 1862",
+  "campaign": "american-civil-war",
+  "summary": "Sent north to stop Pope's new Army of Virginia, Jackson ran into Banks's corps south of Culpeper on a blazing hot afternoon. After an artillery duel Banks attacked first: Crawford's brigade came out of the wheatfield and smashed into the Confederate left, routing Garnett's brigade, and Winder was killed by a shell. Jackson rode into the rout waving his sword still in its scabbard to rally his men, and A. P. Hill's division came up to counter-attack, driving Banks back two miles in the dusk until Ricketts's fresh division stopped the pursuit.",
+  "sources": [
+    {
+      "label": "Battle of Cedar Mountain order of battle: Union (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Cedar_Mountain_order_of_battle:_Union"
+    },
+    {
+      "label": "Battle of Cedar Mountain order of battle: Confederate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Cedar_Mountain_order_of_battle:_Confederate"
+    },
+    {
+      "label": "Battle of Cedar Mountain (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Cedar_Mountain"
+    }
+  ],
+  "forces": [
+    {
+      "id": "cedar-mountain-williams",
+      "nationId": "union-east",
+      "name": "Williams's Division",
+      "formation": "1st Division, Banks's II Corps, Pope's Army of Virginia",
+      "side": "Union",
+      "summary": "Held Banks's right in the woods north of the Culpeper road. In the late afternoon Crawford's brigade charged across the wheatfield into the Confederate flank and broke it, but with no supports it was cut to pieces when Hill's brigades counter-attacked; Gordon's brigade came up too late to save it.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms. By 1862 most of the Union's Eastern regiments had rifled muskets, and the list allows few smoothbores, so they're shown as Rifled Musket Infantry at Stamina 2.",
+        "The orders of battle don't give the batteries' guns; the 1862 list has no 6 pdrs, so they're 3\" Rifle and 12 pdr batteries, one to a brigade.",
+        "The corps' artillery was massed under Best; a battery is attached to each brigade here.",
+        "Commanders are at Staff Rating 8, the default for historical forces, except as the 1862 list requires its green generals: Brig-Gen Samuel W. Crawford at 7."
+      ],
+      "command": [
+        {
+          "unit": "ue-commanding-general",
+          "name": "Brig-Gen Alpheus S. Williams",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Crawford's 1st Brigade",
+          "commander": {
+            "name": "Brig-Gen Samuel W. Crawford",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "5th Connecticut"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "10th Maine"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "28th New York"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "46th Pennsylvania"
+            },
+            {
+              "unit": "ue-art-3in6",
+              "name": "Battery F, 4th US Artillery (Muhlenberg)"
+            }
+          ]
+        },
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Gordon's 3rd Brigade",
+          "commander": {
+            "name": "Brig-Gen George H. Gordon",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "27th Indiana"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "2nd Massachusetts"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "3rd Wisconsin"
+            },
+            {
+              "unit": "ue-art-12pdr6-37",
+              "name": "Battery M, 1st New York Light Artillery (Cothran)"
+            }
+          ]
+        }
+      ],
+      "period": "1862",
+      "missing": [
+        {
+          "name": "Collis's Zouaves d'Afrique",
+          "reason": "A single company"
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Alpheus_S._Williams.jpg/250px-Alpheus_S._Williams.jpg",
+        "title": "Alpheus S. Williams",
+        "artist": "Mathew Brady",
+        "page": "https://commons.wikimedia.org/wiki/File:Alpheus_S._Williams.jpg",
+        "focus": "50% 25%",
+        "date": "1860–1865"
+      }
+    },
+    {
+      "id": "cedar-mountain-augur",
+      "nationId": "union-east",
+      "name": "Augur's Division",
+      "formation": "2nd Division, Banks's II Corps, Pope's Army of Virginia",
+      "side": "Union",
+      "summary": "Attacked on the Federal left across the open fields towards Cedar Mountain, Geary's Ohioans and Prince's brigade pressing Early's line hard until Hill's counter-attack drove them back. Augur and Geary were wounded and Prince captured.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms. By 1862 most of the Union's Eastern regiments had rifled muskets, and the list allows few smoothbores, so they're shown as Rifled Musket Infantry at Stamina 2.",
+        "The orders of battle don't give the batteries' guns; the 1862 list has no 6 pdrs, so they're 3\" Rifle and 12 pdr batteries, one to a brigade.",
+        "The Regular battalion is Rifled Musket Infantry at Stamina 3.",
+        "Commanders are at Staff Rating 8, the default for historical forces, except as the 1862 list requires its green generals: Brig-Gen Henry Prince at 7."
+      ],
+      "command": [
+        {
+          "unit": "ue-commanding-general",
+          "name": "Brig-Gen Christopher C. Augur",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Geary's 1st Brigade",
+          "commander": {
+            "name": "Brig-Gen John W. Geary",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "5th Ohio"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "7th Ohio"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "29th Ohio"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "66th Ohio"
+            },
+            {
+              "unit": "ue-art-3in6",
+              "name": "4th Maine Battery (Robinson)"
+            }
+          ]
+        },
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Prince's 2nd Brigade",
+          "commander": {
+            "name": "Brig-Gen Henry Prince",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "3rd Maryland"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "102nd New York"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "109th Pennsylvania"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "111th Pennsylvania"
+            },
+            {
+              "unit": "ue-inf-rm-s3",
+              "name": "8th and 12th US Infantry (battalion)"
+            },
+            {
+              "unit": "ue-art-12pdr6-37",
+              "name": "Battery K, 1st New York Light Artillery (Crounse)"
+            }
+          ]
+        },
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Greene's 3rd Brigade",
+          "commander": {
+            "name": "Brig-Gen George S. Greene",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "1st District of Columbia"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "78th New York"
+            },
+            {
+              "unit": "ue-art-3in6",
+              "name": "Knap's Pennsylvania Battery"
+            }
+          ]
+        }
+      ],
+      "period": "1862",
+      "missing": [
+        {
+          "name": "The corps' other batteries",
+          "reason": "A brigade takes only one battery"
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Christopher_C._Augur_-_Brady-Handy.jpg/250px-Christopher_C._Augur_-_Brady-Handy.jpg",
+        "title": "Christopher C. Augur",
+        "artist": "Mathew Brady",
+        "page": "https://commons.wikimedia.org/wiki/File:Christopher_C._Augur_-_Brady-Handy.jpg",
+        "focus": "50% 25%",
+        "date": "1860–1865"
+      }
+    },
+    {
+      "id": "cedar-mountain-ricketts",
+      "nationId": "union-east",
+      "name": "Ricketts's Division",
+      "formation": "2nd Division, McDowell's III Corps, Pope's Army of Virginia",
+      "side": "Union",
+      "summary": "Marched up from Culpeper as Banks's line broke, it formed across the road at dusk and its guns stopped the Confederate pursuit; Bayard's cavalry covered the retreat.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms. By 1862 most of the Union's Eastern regiments had rifled muskets, and the list allows few smoothbores, so they're shown as Rifled Musket Infantry at Stamina 2.",
+        "The orders of battle don't give the batteries' guns; the 1862 list has no 6 pdrs, so they're 3\" Rifle and 12 pdr batteries, one to a brigade.",
+        "Ricketts's division was little engaged, arriving as the fighting ended. The list allows one Smoothbore Carbine regiment, so the rest of Bayard's are Rifled Carbine Cavalry.",
+        "Commanders are at Staff Rating 8, the default for historical forces, except as the 1862 list requires its green generals: Brig-Gen Zealous B. Tower at 7."
+      ],
+      "command": [
+        {
+          "unit": "ue-commanding-general",
+          "name": "Brig-Gen James B. Ricketts",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Duryée's 1st Brigade",
+          "commander": {
+            "name": "Brig-Gen Abram Duryée",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "97th New York"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "104th New York"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "105th New York"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "107th Pennsylvania"
+            },
+            {
+              "unit": "ue-art-3in6",
+              "name": "2nd Maine Battery (Hall)"
+            }
+          ]
+        },
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Tower's 2nd Brigade",
+          "commander": {
+            "name": "Brig-Gen Zealous B. Tower",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "26th New York"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "94th New York"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "88th Pennsylvania"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "90th Pennsylvania"
+            },
+            {
+              "unit": "ue-art-12pdr6-37",
+              "name": "5th Maine Battery (Leppien)"
+            }
+          ]
+        },
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Hartsuff's 3rd Brigade",
+          "commander": {
+            "name": "Brig-Gen George L. Hartsuff",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "12th Massachusetts"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "13th Massachusetts"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "83rd New York"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "11th Pennsylvania"
+            },
+            {
+              "unit": "ue-art-3in6",
+              "name": "Battery F, 1st Pennsylvania Light Artillery"
+            }
+          ]
+        },
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Carroll's 4th Brigade",
+          "commander": {
+            "name": "Col Samuel S. Carroll",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "7th Indiana"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "84th Pennsylvania"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "110th Pennsylvania"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "1st West Virginia"
+            },
+            {
+              "unit": "ue-art-12pdr6-37",
+              "name": "Thompson's Pennsylvania Battery"
+            }
+          ]
+        },
+        {
+          "type": "ue-cavalry-brigade",
+          "name": "Bayard's Cavalry Brigade",
+          "commander": {
+            "name": "Brig-Gen George D. Bayard",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-cav-rc-s2",
+              "name": "1st Maine Cavalry"
+            },
+            {
+              "unit": "ue-cav-rc-s2",
+              "name": "1st New Jersey Cavalry"
+            },
+            {
+              "unit": "ue-cav-rc-s2",
+              "name": "1st Pennsylvania Cavalry"
+            },
+            {
+              "unit": "ue-cav-sbc-s2",
+              "name": "1st Rhode Island Cavalry"
+            }
+          ]
+        }
+      ],
+      "period": "1862",
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/James_B._Ricketts_-_Brady-Handy.jpg/250px-James_B._Ricketts_-_Brady-Handy.jpg",
+        "title": "James B. Ricketts",
+        "artist": "Mathew Brady",
+        "page": "https://commons.wikimedia.org/wiki/File:James_B._Ricketts_-_Brady-Handy.jpg",
+        "focus": "50% 25%",
+        "date": "1855–1865"
+      }
+    },
+    {
+      "id": "cedar-mountain-winder",
+      "nationId": "confederate-east",
+      "name": "Winder's Division",
+      "formation": "Jackson's command, Lee's Army of Northern Virginia",
+      "side": "Confederate",
+      "summary": "Jackson's old division held the Confederate left. Winder was killed by a shell early in the afternoon, and when Crawford's brigade burst out of the woods it routed Garnett's brigade and the Stonewall Brigade fell back, until Jackson himself rallied them and Hill's men arrived.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms. Many of the Confederates still carried smoothbores in early 1862, so they're shown as Smoothbore Musket Infantry at Stamina 2 unless noted.",
+        "The orders of battle don't give the batteries' guns; they're 6 pdr smoothbores, one to a brigade.",
+        "Garnett's Virginians are the list's Jackson's Foot Cavalry. Taliaferro's brigade, with its two new Alabama regiments, is an ordinary one; the 47th Alabama is at Stamina 3.",
+        "Robertson's cavalry brigade, the old Ashby cavalry, is with Jackson's division here.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "ce-commanding-general",
+          "name": "Brig-Gen Charles S. Winder",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ce-stonewall-brigade",
+          "name": "The Stonewall Brigade",
+          "commander": {
+            "name": "Col Charles A. Ronald",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-stonewall-brigade-sb",
+              "name": "2nd Virginia"
+            },
+            {
+              "unit": "ce-stonewall-brigade-sb",
+              "name": "4th Virginia"
+            },
+            {
+              "unit": "ce-stonewall-brigade-sb",
+              "name": "5th Virginia"
+            },
+            {
+              "unit": "ce-stonewall-brigade-rm",
+              "name": "27th Virginia"
+            },
+            {
+              "unit": "ce-stonewall-brigade-rm",
+              "name": "33rd Virginia"
+            },
+            {
+              "unit": "ce-stonewall-brigade-bty",
+              "name": "Rockbridge Artillery"
+            }
+          ]
+        },
+        {
+          "type": "ce-foot-cavalry",
+          "name": "Garnett's 2nd Brigade",
+          "commander": {
+            "name": "Col Thomas S. Garnett",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-foot-cavalry-sb",
+              "name": "21st Virginia"
+            },
+            {
+              "unit": "ce-foot-cavalry-sb",
+              "name": "42nd Virginia"
+            },
+            {
+              "unit": "ce-foot-cavalry-sb",
+              "name": "48th Virginia"
+            },
+            {
+              "unit": "ce-foot-cavalry-rm",
+              "name": "1st Virginia Battalion"
+            }
+          ]
+        },
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Taliaferro's 3rd Brigade",
+          "commander": {
+            "name": "Col Alexander G. Taliaferro",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-sb-s3",
+              "name": "47th Alabama"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "48th Alabama"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "10th Virginia"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "23rd Virginia"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "37th Virginia"
+            },
+            {
+              "unit": "ce-art-6pdr",
+              "name": "Alleghany Artillery (Carpenter)"
+            }
+          ]
+        },
+        {
+          "type": "ce-cavalry-brigade",
+          "name": "Robertson's Cavalry",
+          "commander": {
+            "name": "Brig-Gen Beverly H. Robertson",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-cav-rc-s2",
+              "name": "6th Virginia Cavalry"
+            },
+            {
+              "unit": "ce-cav-rc-s3",
+              "name": "7th Virginia Cavalry"
+            },
+            {
+              "unit": "ce-cav-rc-s2",
+              "name": "12th Virginia Cavalry"
+            },
+            {
+              "unit": "ce-cav-sp-s2",
+              "name": "17th Virginia Cavalry Battalion"
+            },
+            {
+              "unit": "ce-art-6pdr",
+              "name": "Chew's Battery",
+              "options": [
+                "horse-artillery"
+              ]
+            }
+          ]
+        }
+      ],
+      "period": "1862",
+      "missing": [
+        {
+          "name": "Lawton's 4th Brigade",
+          "reason": "Guarding the trains; not engaged"
+        },
+        {
+          "name": "Hampden Artillery",
+          "reason": "A brigade takes only one battery"
+        },
+        {
+          "name": "2nd and 4th Virginia Cavalry detachments",
+          "reason": "Too few for regiments"
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Charles_Sidney_Winder.jpg/250px-Charles_Sidney_Winder.jpg",
+        "title": "Charles S. Winder",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:Charles_Sidney_Winder.jpg",
+        "focus": "50% 25%"
+      }
+    },
+    {
+      "id": "cedar-mountain-ewell",
+      "nationId": "confederate-east",
+      "name": "Ewell's Division",
+      "formation": "Jackson's command, Lee's Army of Northern Virginia",
+      "side": "Confederate",
+      "summary": "Held the Confederate right on the slopes of Cedar Mountain, its guns firing down on the Federal batteries. Early's brigade took the brunt of Augur's attack in the fields below and held it; Trimble's and Forno's came down the mountain to join the counter-attack.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms. Many of the Confederates still carried smoothbores in early 1862, so they're shown as Smoothbore Musket Infantry at Stamina 2 unless noted.",
+        "The orders of battle don't give the batteries' guns; they're 6 pdr smoothbores, one to a brigade.",
+        "Hays was recovering from a wound, and Forno led his brigade.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "ce-commanding-general",
+          "name": "Maj-Gen Richard S. Ewell",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Early's Brigade",
+          "commander": {
+            "name": "Brig-Gen Jubal A. Early",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "13th Virginia"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "25th Virginia"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "31st Virginia"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "52nd Virginia"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "58th Virginia"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "12th Georgia"
+            },
+            {
+              "unit": "ce-art-6pdr",
+              "name": "Courtney Artillery (Latimer)"
+            }
+          ]
+        },
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Hays's Brigade",
+          "commander": {
+            "name": "Col Henry Forno",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "5th Louisiana"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "6th Louisiana"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "7th Louisiana"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "8th Louisiana"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "14th Louisiana"
+            },
+            {
+              "unit": "ce-art-6pdr",
+              "name": "Louisiana Guard Battery (D'Aquin)"
+            }
+          ]
+        },
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Trimble's Brigade",
+          "commander": {
+            "name": "Brig-Gen Isaac R. Trimble",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "15th Alabama"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "21st Georgia"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "21st North Carolina"
+            },
+            {
+              "unit": "ce-art-6pdr",
+              "name": "Dement's 1st Maryland Battery"
+            }
+          ]
+        }
+      ],
+      "period": "1862",
+      "missing": [
+        {
+          "name": "Brown's Chesapeake and the Bedford Artillery",
+          "reason": "A brigade takes only one battery"
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Richard_S_Ewell.png/250px-Richard_S_Ewell.png",
+        "title": "Richard S. Ewell",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:Richard_S_Ewell.png",
+        "focus": "50% 25%",
+        "date": "1860–1870"
+      }
+    },
+    {
+      "id": "cedar-mountain-ap-hill",
+      "nationId": "confederate-east",
+      "name": "A. P. Hill's Light Division",
+      "formation": "Jackson's command, Lee's Army of Northern Virginia",
+      "side": "Confederate",
+      "summary": "Came up from Orange as Jackson's left gave way. Branch's North Carolinians, then Archer's and Pender's brigades, struck Crawford's broken regiments and swept the Federals back across the wheatfield and down the Culpeper road into the night.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms. Many of the Confederates still carried smoothbores in early 1862, so they're shown as Smoothbore Musket Infantry at Stamina 2 unless noted.",
+        "The orders of battle don't give the batteries' guns; they're 6 pdr smoothbores, one to a brigade.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "ce-commanding-general",
+          "name": "Maj-Gen Ambrose P. Hill",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Branch's Brigade",
+          "commander": {
+            "name": "Brig-Gen Lawrence O'B. Branch",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "7th North Carolina"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "18th North Carolina"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "28th North Carolina"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "33rd North Carolina"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "37th North Carolina"
+            },
+            {
+              "unit": "ce-art-6pdr",
+              "name": "Latham's Battery"
+            }
+          ]
+        },
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Archer's Brigade",
+          "commander": {
+            "name": "Brig-Gen James J. Archer",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "19th Georgia"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "1st Tennessee"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "7th Tennessee"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "14th Tennessee"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "5th Alabama Battalion"
+            },
+            {
+              "unit": "ce-art-6pdr",
+              "name": "Pee Dee Artillery"
+            }
+          ]
+        },
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Thomas's Brigade",
+          "commander": {
+            "name": "Brig-Gen Edward L. Thomas",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "14th Georgia"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "35th Georgia"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "45th Georgia"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "49th Georgia"
+            },
+            {
+              "unit": "ce-art-6pdr",
+              "name": "Fredericksburg Artillery"
+            }
+          ]
+        },
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Gregg's Brigade",
+          "commander": {
+            "name": "Brig-Gen Maxcy Gregg",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "1st South Carolina"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "1st South Carolina Rifles"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "12th South Carolina"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "13th South Carolina"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "14th South Carolina"
+            },
+            {
+              "unit": "ce-art-6pdr",
+              "name": "Letcher Artillery"
+            }
+          ]
+        },
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Starke's Brigade",
+          "commander": {
+            "name": "Brig-Gen William E. Starke",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "1st Louisiana"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "2nd Louisiana"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "9th Louisiana"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "10th Louisiana"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "15th Louisiana"
+            }
+          ]
+        },
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Field's Brigade",
+          "commander": {
+            "name": "Brig-Gen Charles W. Field",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "40th Virginia"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "47th Virginia"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "55th Virginia"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "22nd Virginia Battalion"
+            },
+            {
+              "unit": "ce-art-6pdr",
+              "name": "Middlesex Artillery"
+            }
+          ]
+        },
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Pender's Brigade",
+          "commander": {
+            "name": "Brig-Gen William D. Pender",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "16th North Carolina"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "22nd North Carolina"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "34th North Carolina"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "38th North Carolina"
+            },
+            {
+              "unit": "ce-art-6pdr",
+              "name": "Purcell Artillery"
+            }
+          ]
+        }
+      ],
+      "period": "1862",
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Image_of_Lieutenant_General_A.P._Hill.jpg/250px-Image_of_Lieutenant_General_A.P._Hill.jpg",
+        "title": "A. P. Hill",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:Image_of_Lieutenant_General_A.P._Hill.jpg",
+        "focus": "50% 25%"
+      }
+    }
+  ],
+  "sides": {
+    "Union": {
+      "commander": "Maj-Gen Nathaniel P. Banks",
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Nathaniel_Prentice_Banks_-_Brady-Handy_%28cropped%29.jpg/250px-Nathaniel_Prentice_Banks_-_Brady-Handy_%28cropped%29.jpg",
+        "title": "Nathaniel P. Banks",
+        "artist": "Mathew Brady",
+        "page": "https://commons.wikimedia.org/wiki/File:Nathaniel_Prentice_Banks_-_Brady-Handy_%28cropped%29.jpg",
+        "focus": "50% 25%",
+        "date": "1865–1880"
+      }
+    },
+    "Confederate": {
+      "commander": "Maj-Gen Thomas J. Jackson",
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Jackson-Stonewall-LOC.jpg/250px-Jackson-Stonewall-LOC.jpg",
+        "title": "Thomas J. \"Stonewall\" Jackson",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:Jackson-Stonewall-LOC.jpg",
+        "focus": "50% 25%",
+        "date": "1863"
+      }
+    }
+  }
+}

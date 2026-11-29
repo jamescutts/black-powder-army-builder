@@ -320,10 +320,6 @@ lubeck.art = {
 // The American Civil War, in both theatres: still to come until the Glory Hallelujah! lists are written
 const ACW = "american-civil-war";
 
-export const cedarMountain = planned("cedar-mountain", "Cedar Mountain", "9 August 1862", ACW,
-  "Jackson met Banks's corps south of Culpeper; a Federal attack routed his left until A. P. Hill's division counter-attacked and drove Banks from the field.");
-export const secondManassas = planned("second-manassas", "Second Manassas (Second Bull Run)", "28–30 August 1862", ACW,
-  "Jackson held the unfinished railroad embankment against Pope's assaults until Longstreet's wing came in on the Federal left in one huge attack and drove Pope back to Washington.");
 export const antietam = planned("antietam", "Antietam (Sharpsburg)", "17 September 1862", ACW,
   "The bloodiest single day in American history: McClellan's attacks went in one after another, through the Cornfield, the Sunken Road and Burnside's Bridge, until A. P. Hill came up from Harpers Ferry to save Lee's army.");
 export const corinth = planned("corinth", "Second Corinth", "3–4 October 1862", ACW,
@@ -386,14 +382,6 @@ export const appomattox = planned("appomattox", "Appomattox Court House", "9 Apr
   "Lee's last attempt to break out westward found the road blocked by Federal infantry, and that afternoon he surrendered the Army of Northern Virginia to Grant.");
 
 // Paintings for the American Civil War's battles still to come
-secondManassas.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/The_second_battle_of_Bull_Run%2C_fought_Augt._29th_1862._LCCN91721281.jpg/960px-The_second_battle_of_Bull_Run%2C_fought_Augt._29th_1862._LCCN91721281.jpg",
-  "title": "The Second Battle of Bull Run",
-  "artist": "Currier & Ives",
-  "date": "1862",
-  "page": "https://commons.wikimedia.org/wiki/File:The_second_battle_of_Bull_Run,_fought_Augt._29th_1862._LCCN91721281.jpg",
-  "crop": [7, 7.5, 5.5, 16.5]
-};
 antietam.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Thure_de_Thulstrup_-_Battle_of_Antietam.jpg/960px-Thure_de_Thulstrup_-_Battle_of_Antietam.jpg",
   "title": "The Battle of Antietam",

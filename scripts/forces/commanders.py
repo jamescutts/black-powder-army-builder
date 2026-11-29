@@ -872,6 +872,21 @@ PORTRAITS.update({
     "acw_mclaws": portrait("Lafayette McLaws, seated.jpg", "Lafayette McLaws", "unknown photographer", focus="50% 25%"),
     "acw_dr_jones": portrait("David R. Jones.jpg", "David R. Jones", "unknown photographer", focus="50% 25%"),
     "acw_hunt": portrait("Henry Jackson Hunt - Brady-Handy.jpg", "Henry J. Hunt", "Mathew Brady", "1860–1865", focus="50% 25%"),
+    "acw_williams": portrait("Alpheus S. Williams.jpg", "Alpheus S. Williams", "Mathew Brady", "1860–1865", focus="50% 25%"),
+    "acw_augur": portrait("Christopher C. Augur - Brady-Handy.jpg", "Christopher C. Augur", "Mathew Brady", "1860–1865", focus="50% 25%"),
+    "acw_ricketts": portrait("James B. Ricketts - Brady-Handy.jpg", "James B. Ricketts", "Mathew Brady", "1855–1865", focus="50% 25%"),
+    "acw_winder": portrait("Charles Sidney Winder.jpg", "Charles S. Winder", "unknown photographer", focus="50% 25%"),
+    "acw_pope": portrait("GenJohnPope.jpeg", "John Pope", "unknown photographer", "1861–1865", focus="50% 25%"),
+    "acw_king": portrait("Rufus King Civil War General - Brady-Handy.jpg", "Rufus King", "Mathew Brady", "1855–1865", focus="50% 25%"),
+    "acw_reynolds": portrait("GenJFRenyolds.jpg", "John F. Reynolds", "unknown photographer", "1847–1861", focus="50% 25%"),
+    "acw_butterfield": portrait("Daniel Butterfield.jpg", "Daniel Butterfield", "unknown photographer", focus="50% 25%"),
+    "acw_reno": portrait("Reno, Jesse Lee, 1823-1862 LCCN2002707168.jpg", "Jesse L. Reno", "unknown photographer", focus="50% 25%"),
+    "acw_stuart": portrait("General Jeb Stuart) - Gurney & Son, photo, N.Y LCCN2014646250.jpg", "J. E. B. Stuart", "unknown photographer", "1861–1864", focus="50% 25%"),
+    "acw_kemper": portrait("James L Kemper.jpg", "James L. Kemper", "unknown photographer", "1861–1865", focus="50% 25%"),
+    "acw_wilcox": portrait("CMWilcoxCSAright.jpg", "Cadmus M. Wilcox", "unknown photographer", "1861–1865", focus="50% 25%"),
+    "acw_rh_anderson": portrait("Lieutenant General Richard H. Anderson.png", "Richard H. Anderson", "unknown photographer", "1917", focus="50% 25%"),
+    "acw_sd_lee": portrait("SDLee.jpg", "Stephen D. Lee", "unknown photographer", "1861–1865", focus="50% 25%"),
+    "acw_buford": portrait("John Buford.jpg", "John Buford", "Mathew Brady", focus="50% 25%"),
 })
 
 U, C = "Union", "Confederate"
@@ -888,6 +903,8 @@ COMMANDERS.update({
     "cross-keys-port-republic": {U: ("Maj-Gen John C. Frémont, and Brig-Gen Erastus B. Tyler", "acw_fremont"), C: ("Maj-Gen Thomas J. Jackson", "acw_jackson")},
     "gaines-mill": {U: ("Brig-Gen Fitz John Porter", "acw_porter"), C: ("Gen Robert E. Lee", "acw_lee")},
     "malvern-hill": {U: ("Brig-Gen Fitz John Porter, for McClellan", "acw_porter"), C: ("Gen Robert E. Lee", "acw_lee")},
+    "cedar-mountain": {U: ("Maj-Gen Nathaniel P. Banks", "acw_banks"), C: ("Maj-Gen Thomas J. Jackson", "acw_jackson")},
+    "second-manassas": {U: ("Maj-Gen John Pope", "acw_pope"), C: ("Gen Robert E. Lee", "acw_lee")},
 })
 
 # Each force's commander, by the portrait's key without its "acw_"
@@ -913,6 +930,12 @@ for _battle, _forces in {
                     "dh-hill": "dh_hill"},
     "malvern-hill": {"morell": "morell", "sykes": "sykes", "couch": "couch", "richardson": "richardson", "hunt": "hunt",
                      "dh-hill": "dh_hill", "magruder": "magruder", "huger": "huger"},
+    "cedar-mountain": {"williams": "williams", "augur": "augur", "ricketts": "ricketts", "winder": "winder", "ewell": "ewell",
+                       "ap-hill": "ap_hill"},
+    "second-manassas": {"sigel": "sigel", "king": "king", "ricketts": "ricketts", "reynolds": "reynolds", "kearny": "kearny",
+                        "hooker": "hooker", "morell": "butterfield", "sykes": "sykes", "reno": "reno", "cavalry": "buford",
+                        "jackson": "jackson", "ap-hill": "ap_hill", "ewell": "ewell", "hood": "hood", "kemper": "kemper",
+                        "dr-jones": "dr_jones", "wilcox": "wilcox", "rh-anderson": "rh_anderson", "artillery": "sd_lee", "stuart": "stuart"},
 }.items():
     for _force, _key in _forces.items():
         FORCE_PORTRAITS[f"{_battle}-{_force}"] = f"acw_{_key}"
