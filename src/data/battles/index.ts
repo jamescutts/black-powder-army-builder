@@ -181,6 +181,15 @@ import {
   fiveForks,
   sailorsCreek,
   appomattox,
+  nyezane,
+  isandlwana,
+  rorkesDrift,
+  eshowe,
+  intombe,
+  hlobane,
+  khambula,
+  gingindlovu,
+  ulundi,
 } from "./planned";
 
 const FRANCE = { name: "France", src: "/flags/france.svg" };
@@ -591,6 +600,16 @@ const allBattles: HistoricalBattle[] = [
   fiveForks,
   sailorsCreek,
   appomattox,
+  // The Anglo-Zulu War
+  nyezane,
+  isandlwana,
+  rorkesDrift,
+  eshowe,
+  intombe,
+  hlobane,
+  khambula,
+  gingindlovu,
+  ulundi,
 ];
 
 const schedule = allBattles.filter((b) => !HIDDEN_CAMPAIGNS.has(b.campaign));
