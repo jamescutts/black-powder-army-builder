@@ -442,6 +442,8 @@ export interface Supplement {
   community?: boolean;
   /** Who wrote a community supplement, credited in the header of a campaign written from it */
   author?: string;
+  /** Where to get the book (its author's Kickstarter), a button in the header of a campaign written from it */
+  link?: { label: string; url: string };
 }
 
 /** Attribution for a fan/community-created army list, as opposed to an official Warlord Games book. */

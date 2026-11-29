@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { Anchor, Badge, Breadcrumbs, Card, Container, Group, Paper, SimpleGrid, Stack, Text, Title, Tooltip, VisuallyHidden } from "@mantine/core";
+import { Anchor, Badge, Breadcrumbs, Button, Card, Container, Group, Paper, SimpleGrid, Stack, Text, Title, Tooltip, VisuallyHidden } from "@mantine/core";
 import { IconAnchor, IconBook2, IconChevronLeft, IconExternalLink } from "@tabler/icons-react";
 import { getNation, getSupplement } from "@/data";
 import { artStyle } from "./artStyle";
@@ -82,6 +82,8 @@ export function CampaignBattles({ campaignId }: { campaignId: string }) {
   const forces = fought.reduce((n, b) => n + b.forces.length, 0);
   // Who wrote the community supplements the campaign was written from (Tim Richardson's Blood in the Sands)
   const authors = [...new Set((campaign.supplements ?? []).flatMap((id) => getSupplement(id)?.author ?? []))];
+  // Where to get the book it was written from, when its author has a page for it
+  const link = (campaign.supplements ?? []).map((id) => getSupplement(id)?.link).find(Boolean);
   return (
     <>
       <HistoryHero
@@ -96,6 +98,7 @@ export function CampaignBattles({ campaignId }: { campaignId: string }) {
           { value: forces, label: forces === 1 ? "force" : "forces" },
           ...authors.map((a) => ({ value: a, label: "author" })),
         ]}
+        link={link}
       />
     <Container size="xl" py="xl">
       <Stack gap="lg">
@@ -417,6 +420,7 @@ function HistoryHero({
   books = [],
   summary,
   stats,
+  link,
 }: {
   art?: HistoricalArt;
   trail: { href: string; label: string }[];
@@ -427,6 +431,8 @@ function HistoryHero({
   summary: string;
   /** Figures across the foot: a side's strength in men, with its guns and cavalry beneath, or counts of what's here */
   stats: { value: number | string; label: string; detail?: string }[];
+  /** A page outside the site to send readers to, a button at the right of the figures (the book's Kickstarter) */
+  link?: { label: string; url: string };
 }) {
   const [open, setOpen] = useState(false);
   const up = trail[trail.length - 1];
@@ -479,7 +485,8 @@ function HistoryHero({
             )}
           </div>
         </Stack>
-        <Group className="home-hero-stats history-hero-stats" gap="xl" wrap="wrap">
+        {/* Top-aligned, so each side's figure sits level even when one has more detail beneath it than another */}
+        <Group className="home-hero-stats history-hero-stats" gap="xl" wrap="wrap" align="flex-start">
           {stats.map((s) => (
             <div key={s.label}>
               <Text className="home-hero-stat" ff="heading" fw={600} lh={1}>
@@ -495,6 +502,21 @@ function HistoryHero({
               )}
             </div>
           ))}
+          {link && (
+            <Button
+              component="a"
+              variant="outline"
+              href={link.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              color="white"
+              ml="auto"
+              style={{ alignSelf: "center" }}
+              rightSection={<IconExternalLink size={16} aria-hidden />}
+            >
+              {link.label}
+            </Button>
+          )}
         </Group>
 
       </Container>

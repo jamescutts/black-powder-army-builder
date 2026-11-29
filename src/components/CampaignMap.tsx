@@ -113,6 +113,23 @@ export function swords(soon: boolean, size?: number): string {
   return `<svg viewBox="0 0 24 24"${dims} aria-hidden="true">${pair("#fbf6e9", 2.2)}${pair(ink, 0)}</svg>`;
 }
 
+/** A battle at sea's mark: a two-masted ship under sail, in Fleet Ledger's ink blue, haloed like the sabres */
+export function ship(size?: number): string {
+  const ink = "#2b5075";
+  const dims = size ? ` width="${size}" height="${size}"` : "";
+  const hull = "M2.5 15.2 L21.5 15.2 L18.6 19.6 L5.6 19.6 Z";
+  const sails = "M5.6 4.6 Q8.8 3.9 12 4.6 L11.5 13.4 Q8.8 12.8 6.1 13.4 Z M12.9 6 Q15.4 5.4 18 6 L17.6 13.4 Q15.4 12.9 13.3 13.4 Z";
+  const masts = "M8.8 2.2 L8.8 15.2 M15.4 3.6 L15.4 15.2";
+  const shape = (colour: string, halo: number) =>
+    `<path d="${hull} ${sails}" fill="${colour}" stroke="${colour}" stroke-width="${halo || 0.3}" stroke-linejoin="round"/>` +
+    `<path d="${masts}" stroke="${colour}" stroke-width="${1 + halo}" stroke-linecap="round"/>`;
+  // The sails a shade paler than the hull, so they read as canvas
+  return (
+    `<svg viewBox="0 0 24 24"${dims} aria-hidden="true">${shape("#fbf6e9", 2.2)}${shape(ink, 0)}` +
+    `<path d="${sails}" fill="#6789ab"/></svg>`
+  );
+}
+
 /** A siege's mark, as on an old atlas: a star fort, inked and haloed like the sabres */
 export function fort(soon: boolean, size?: number): string {
   const ink = soon ? "#5e4d36" : "#5a101e";
@@ -488,7 +505,7 @@ export function CampaignMap({ campaignId, focus }: { campaignId: string; focus?:
       const ordered = [...placed.filter(isPlanned), ...placed.filter((b) => !isPlanned(b))];
       const most = Math.max(...placed.map((b) => battlePlaces[b.id].engaged));
       for (const battle of ordered) {
-        const { at, engaged, label = "right", nudge = [0, 0] } = battlePlaces[battle.id];
+        const { at, engaged, label = "right", nudge = [0, 0], naval } = battlePlaces[battle.id];
         const soon = isPlanned(battle);
         // A battle's own map shows it larger than any other
         // A star fort is a solid shape, so a little smaller than sabres for the same size of fight
@@ -505,7 +522,7 @@ export function CampaignMap({ campaignId, focus }: { campaignId: string; focus?:
             iconAnchor: [size / 2, size / 2],
             tooltipAnchor: [0, 0],
             popupAnchor: [0, -size / 2],
-            html: battlePlaces[battle.id].siege ? fort(soon) : swords(soon),
+            html: naval ? ship() : battlePlaces[battle.id].siege ? fort(soon) : swords(soon),
           }),
         });
         // Its name, and beneath it when it was fought
@@ -523,7 +540,16 @@ export function CampaignMap({ campaignId, focus }: { campaignId: string; focus?:
         const pop = document.createElement("div");
         pop.className = "map-pop";
         pop.innerHTML = `<strong>${escape(battle.name)}</strong><div class="map-pop-date">${escape(battle.date)}</div><div class="map-pop-engaged">About ${engaged.toLocaleString("en-GB")} men engaged</div><p>${escape(battle.summary)}</p>`;
-        if (battle.id === focus) {
+        if (battle.fleet) {
+          // A battle at sea has no page here: its fleets are on Fleet Ledger, opened in a new tab
+          const link = document.createElement("a");
+          link.href = battle.fleet.url;
+          link.target = "_blank";
+          link.rel = "noopener noreferrer";
+          link.className = "map-pop-link";
+          link.textContent = "See the fleets on Fleet Ledger ↗";
+          pop.appendChild(link);
+        } else if (battle.id === focus) {
           // Already on its page
         } else if (soon) {
           pop.insertAdjacentHTML("beforeend", `<span class="map-pop-soon">Coming soon</span>`);
@@ -577,6 +603,7 @@ export function CampaignMap({ campaignId, focus }: { campaignId: string; focus?:
   const shown = focus ? new Set(routesAt(campaignId, focus).map((r) => r.side)) : undefined;
   const keySides = shown ? data.sides.filter((side) => shown.has(side.id)) : data.sides;
   const hasSieges = scheduleIn(campaignId).some((b) => battlePlaces[b.id]?.siege);
+  const hasNaval = scheduleIn(campaignId).some((b) => battlePlaces[b.id]?.naval);
   const toggle = (id: string) =>
     setHidden((h) => {
       const next = new Set(h);
@@ -630,6 +657,12 @@ export function CampaignMap({ campaignId, focus }: { campaignId: string; focus?:
           <span className="map-key map-key-static">
             <span className="map-key-icon" dangerouslySetInnerHTML={{ __html: fort(false, 15) }} />
             <span>Siege</span>
+          </span>
+        )}
+        {hasNaval && (
+          <span className="map-key map-key-static">
+            <span className="map-key-icon" dangerouslySetInnerHTML={{ __html: ship(16) }} />
+            <span>Battle at sea (on Fleet Ledger)</span>
           </span>
         )}
         <span className="map-key map-key-static" title="Each battle's mark is sized by the men engaged">

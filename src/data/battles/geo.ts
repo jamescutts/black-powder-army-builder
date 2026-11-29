@@ -15,6 +15,8 @@ export interface BattlePlace {
   label?: LabelSide;
   /** A siege, marked with a star fort rather than sabres */
   siege?: boolean;
+  /** A battle at sea (linked to on Fleet Ledger), marked with a ship rather than sabres */
+  naval?: boolean;
   /** Pixels to move the label by, beyond its side, where battles are close together */
   nudge?: [number, number];
 }
@@ -76,6 +78,12 @@ export interface CampaignMap {
 
 /** Every battle's position on its campaign's map */
 export const battlePlaces: Record<string, BattlePlace> = {
+  // The Campaign in Egypt and Syria
+  pyramids: { at: [30.08, 31.2], engaged: 60000, label: "left" },
+  nile: { at: [31.38, 30.16], engaged: 19000, label: "right", naval: true },
+  "mount-tabor": { at: [32.63, 35.37], engaged: 39000, label: "right" },
+  "abukir-1799": { at: [31.32, 30.06], engaged: 25000, label: "top" },
+  canopus: { at: [31.26, 29.97], engaged: 26000, label: "bottom" },
   // The Russian Campaign
   mir: { at: [53.45, 26.47], engaged: 7000, label: "right" },
   romanov: { at: [53.06, 27.23], engaged: 7000, label: "bottom" },
@@ -331,6 +339,157 @@ const RUSSIAN_1812: MapSide = { id: "russian", label: "Russian armies", colour: 
 
 /** Each campaign's map */
 export const campaignMaps: Record<string, CampaignMap> = {
+  "egypt-1798": {
+    theatre: "Egypt and Syria, 1798–1801",
+    sides: [
+      { id: "french", label: "The Army of the Orient", colour: "#2b4a7e" },
+      { id: "ottoman", label: "Mamelukes and Ottomans", colour: "#2f6b3a", dash: "8 6", lane: 8 },
+      { id: "british", label: "Abercromby's British", colour: "#a3322a", dash: "4 4", lane: 6 },
+    ],
+    places: [
+      { name: "Alexandria", at: [31.2, 29.92], label: "left", city: true },
+      { name: "Cairo", at: [30.04, 31.24], label: "right", city: true },
+      { name: "Rosetta", at: [31.4, 30.42], label: "top" },
+      { name: "Damietta", at: [31.42, 31.81], label: "top" },
+      { name: "Damanhur", at: [31.03, 30.47], label: "left" },
+      { name: "Rahmaniya", at: [31.1, 30.64], label: "right" },
+      { name: "Salahieh", at: [30.75, 31.95], label: "bottom" },
+      { name: "El Arish", at: [31.13, 33.8], label: "bottom" },
+      { name: "Gaza", at: [31.5, 34.47], label: "left" },
+      { name: "Jaffa", at: [32.05, 34.75], label: "left" },
+      { name: "Acre", at: [32.92, 35.08], label: "left" },
+      { name: "Damascus", at: [33.51, 36.29], label: "right", city: true },
+    ],
+    // The edge of the Ottoman province of Egypt, across the Sinai from the coast by Rafah, approximate
+    borders: [
+      [
+        [31.28, 34.22],
+        [29.55, 34.95],
+      ],
+    ],
+    regions: [
+      { name: "Egypt", at: [29.6, 30.4], kind: "state" },
+      { name: "Syria", at: [32.4, 36.2], kind: "state" },
+      { name: "Sinai", at: [30.1, 33.6], kind: "province" },
+      { name: "Mediterranean Sea", at: [32.3, 31.6], kind: "sea" },
+    ],
+    routes: [
+      {
+        side: "french",
+        name: "Bonaparte's march on Cairo",
+        dates: "July 1798",
+        note: "Bonaparte landed by Alexandria and stormed it, marched across the desert to the Nile at Rahmaniya, and followed the river south to Embabeh, where he beat Murad Bey before Cairo.",
+        main: true,
+        path: [
+          [31.2, 29.92],
+          [31.03, 30.47],
+          [31.1, 30.64],
+          [31.03, 30.71],
+          [30.6, 30.88],
+          [30.3, 31.05],
+          [30.08, 31.2],
+        ],
+      },
+      {
+        side: "french",
+        name: "The expedition into Syria",
+        dates: "February–March 1799",
+        note: "Bonaparte crossed the Sinai, took El Arish, stormed Jaffa and laid siege to Acre, which held out for two months behind Djezzar Pasha's walls and Sidney Smith's ships.",
+        main: true,
+        path: [
+          [30.04, 31.24],
+          [30.42, 31.56],
+          [30.75, 31.95],
+          [30.98, 32.67],
+          [31.13, 33.8],
+          [31.5, 34.47],
+          [32.05, 34.75],
+          [32.92, 35.08],
+        ],
+      },
+      {
+        side: "french",
+        name: "Kléber, then Bonaparte, to Mount Tabor",
+        dates: "April 1799",
+        note: "Kléber marched inland from the siege to meet the army coming from Damascus; Bonaparte followed with Bon's division and Murat's horse and caught it in flank.",
+        path: [
+          [32.92, 35.08],
+          [32.79, 35.2],
+          [32.7, 35.3],
+          [32.63, 35.37],
+        ],
+      },
+      {
+        side: "french",
+        name: "Back to Egypt, and on to Abukir",
+        dates: "May–July 1799",
+        note: "Bonaparte raised the siege of Acre and marched his army back across the Sinai to Cairo, then hurried north to throw the Turkish landing at Abukir into the sea.",
+        path: [
+          [32.92, 35.08],
+          [32.05, 34.75],
+          [31.5, 34.47],
+          [31.13, 33.8],
+          [30.75, 31.95],
+          [30.04, 31.24],
+          [30.6, 30.88],
+          [31.1, 30.64],
+          [31.03, 30.47],
+          [31.32, 30.06],
+        ],
+      },
+      {
+        side: "french",
+        name: "Menou to Canopus",
+        dates: "March 1801",
+        note: "Menou brought the army down from Cairo to Alexandria and attacked Abercromby's lines on the isthmus before dawn.",
+        main: true,
+        path: [
+          [30.04, 31.24],
+          [30.6, 30.88],
+          [31.1, 30.64],
+          [31.03, 30.47],
+          [31.2, 29.92],
+          [31.26, 29.97],
+        ],
+      },
+      {
+        side: "ottoman",
+        name: "The army of Damascus",
+        dates: "April 1799",
+        note: "The Pasha of Damascus's army crossed the Jordan to relieve Acre, and met Kléber on the plain below Mount Tabor.",
+        main: true,
+        path: [
+          [33.51, 36.29],
+          [33.25, 35.95],
+          [33.0, 35.63],
+          [32.63, 35.37],
+        ],
+      },
+      {
+        side: "ottoman",
+        name: "Mustafa Pasha's landing",
+        dates: "July 1799",
+        note: "An Ottoman army came from Rhodes in Sidney Smith's ships and landed on the Abukir peninsula.",
+        path: [
+          [31.75, 30.3],
+          [31.32, 30.06],
+        ],
+      },
+      {
+        side: "british",
+        name: "Abercromby's landing",
+        dates: "March 1801",
+        note: "Abercromby's army came ashore under fire in Aboukir Bay, fought its way past Mandara and dug in across the isthmus towards Alexandria.",
+        main: true,
+        path: [
+          [31.6, 30.25],
+          [31.32, 30.08],
+          [31.29, 30.03],
+          [31.27, 29.99],
+        ],
+      },
+    ],
+  },
   "ulm-austerlitz-1805": {
     theatre: "Bavaria, Austria and Moravia, 1805",
     sides: [

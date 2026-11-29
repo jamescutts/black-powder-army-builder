@@ -12,6 +12,8 @@ Summaries are our own words. The lists are community lists, so these forces only
 import json
 from pathlib import Path
 
+import commanders
+
 OUT = Path(__file__).resolve().parents[2] / "src" / "data" / "battles"
 BOOK = "Tim Richardson, Blood in the Sands: Napoleon's Campaign in Egypt (unofficial Black Powder supplement)"
 RATINGS = "Staff Ratings are the scenario's."
@@ -81,6 +83,7 @@ def art(src, title, artist, date, page, **kw):
 
 
 def write(battle):
+    commanders.apply(battle)
     path = OUT / f"{battle['id']}.json"
     path.write_text(json.dumps(battle, indent=2, ensure_ascii=False) + "\n")
     print(f"wrote {path.relative_to(OUT.parents[2])}")

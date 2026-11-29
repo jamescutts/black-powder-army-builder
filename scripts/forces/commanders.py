@@ -1114,6 +1114,46 @@ NAMED_COMMANDERS.update({
 })
 
 
+# The Campaign in Egypt and Syria (Blood in the Sands): Bonaparte as he was then, the Army of the Orient's generals
+# (Lanusse drawn in Egypt by André Dutertre), Murad Bey from the Description de l'Égypte, and the British of 1801
+PORTRAITS.update({
+    "bonaparte": portrait("Antoine-Jean Gros - Bonaparte au pont d'Arcole.jpg", "Napoleon Bonaparte at the Bridge of Arcole", "Antoine-Jean Gros", "1796", "50% 14%"),
+    "desaix": portrait("Andrea Appiani - General Desaix - WGA00782.jpg", "Louis Desaix", "Andrea Appiani", "1800", "50% 16%"),
+    "kleber": portrait("Louis Léopold Boilly - Portrait du général Jean-Baptiste Kléber (1753-1800) - P720 - Musée Carnavalet.jpg", "Jean-Baptiste Kléber", "Louis-Léopold Boilly", "1800", "50% 16%"),
+    "dumas": portrait("Thomas Alexandre Dumas - Olivier Pichat.jpg", "Thomas-Alexandre Dumas", "Olivier Pichat", None, "50% 16%"),
+    "menou": portrait("Jacques-François Menou General.jpg", "Jacques-François Menou", "unknown artist", None, "50% 18%"),
+    "bon": portrait("Louis André Bon.jpg", "Louis André Bon", "unknown artist", None, "50% 18%", small=True),
+    "lannes": portrait("Lannes par Gerard.jpg", "Jean Lannes", "François Gérard", "1810", "50% 16%", small=True),
+    "lanusse": portrait("Portrait du général Lanusse, G.20828-62.jpg", "François Lanusse", "André Dutertre", "1798–1801", "50% 18%"),
+    "rampon": portrait("Antoine-Guillaume Rampon.jpg", "Antoine-Guillaume Rampon", "after Ambroise Tardieu", None, "50% 18%"),
+    "leclerc": portrait("Général CHARLES-EMMANUEL LECLERC (1772-1802).jpg", "Charles Leclerc", "François Kinson", "1804", "50% 14%"),
+    "murad": portrait("Murad Bey by Dutertre in Description de l Egypte 1809.jpg", "Murad Bey", "André Dutertre", "1809", "50% 18%"),
+    "mehmet_ali": portrait("ModernEgypt, Muhammad Ali by Auguste Couder, BAP 17996.jpg", "Muhammad Ali Pasha", "Auguste Couder", "1841", "50% 14%"),
+    "abercromby": portrait("Sir Ralph Abercromby by John Hoppner.jpg", "Sir Ralph Abercromby", "after John Hoppner", "c. 1798", "50% 18%"),
+    "hutchinson": portrait("General Sir John Hely-Hutchinson, 2nd Earl of Donoughmore, 1827.webp", "Sir John Hely-Hutchinson", "William Robinson", "1827", "50% 18%"),
+    "stuart_maida": portrait("Portrait of Major General Sir John Stuart K.B. & K.C (4673031) (cropped).jpg", "Sir John Stuart", "Anthony Cardon", None, "50% 18%"),
+})
+FORCE_PORTRAITS.update({
+    "pyramids-desaix": "desaix", "pyramids-reynier": "reynier", "pyramids-kleber": "kleber", "pyramids-menou": "menou",
+    "pyramids-bon": "bon", "pyramids-dumas": "dumas", "pyramids-murad": "murad",
+    "mount-tabor-kleber": "kleber", "mount-tabor-bonaparte": "bonaparte",
+    "abukir-1799-infantry": "bonaparte", "abukir-1799-murat": "murat",
+    "canopus-friant": "friant", "canopus-menou": "menou", "canopus-moore": "abercromby", "canopus-hutchinson": "hutchinson",
+})
+# Sides with no portrait known (the Ottoman commanders) are named without one
+COMMANDERS.update({
+    "pyramids": {"French": ("Napoleon Bonaparte", "bonaparte"), "Mameluke": ("Murad Bey", "murad")},
+    "mount-tabor": {"French": ("Napoleon Bonaparte", "bonaparte"), "Ottoman": ("Abdullah Pasha al-Azm", None)},
+    "abukir-1799": {"French": ("Napoleon Bonaparte", "bonaparte"), "Ottoman": ("Mustafa Pasha", None)},
+    "canopus": {"French": ("Jacques-François Menou", "menou"), "British": ("Sir Ralph Abercromby", "abercromby")},
+})
+CAMPAIGN_COMMANDERS["egypt-1798"] = [("Bonaparte", "bonaparte"), ("Kléber", "kleber"), ("Murad Bey", "murad"), ("Abercromby", "abercromby")]
+NAMED_COMMANDERS.update({
+    "bsf-cmd-napoleon": "bonaparte", "bsf-cmd-kleber": "kleber", "bsf-cmd-desaix": "desaix", "bsf-cmd-dumas": "dumas",
+    "bsm-cmd-murad": "murad", "bso-cmd-mehmet-ali": "mehmet_ali", "bsb-cmd-abercromby": "abercromby", "bsb-cmd-moore": "moore",
+})
+
+
 if __name__ == "__main__":
     write_named()
     write_campaigns()
