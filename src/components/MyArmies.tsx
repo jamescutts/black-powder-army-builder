@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { ActionIcon, Alert, Badge, Button, Card, Container, Group, Menu, SimpleGrid, Stack, Text, Title } from "@mantine/core";
+import { ActionIcon, Badge, Button, Card, Container, Group, Menu, Paper, SimpleGrid, Stack, Text, Title } from "@mantine/core";
 import { IconArrowRight, IconCopy, IconDeviceDesktop, IconDots, IconEye, IconPlus, IconTrash } from "@tabler/icons-react";
 import { allSupplements, getNation, getSupplement } from "@/data";
 import { lockPreview, useUnlockedPreviews } from "@/lib/preview";
@@ -72,20 +72,14 @@ export function MyArmies() {
           </Button>
         </Group>
 
-        <Alert
-          color="yellow"
-          variant="light"
-          icon={<IconDeviceDesktop size={20} />}
-          title="Saved in this browser only"
-          className="saved-here-note"
-        >
+        <Note icon={IconDeviceDesktop} kicker="Saved in this browser only">
           <Text size="sm" style={{ lineHeight: 1.55 }}>
             Your armies are kept in this browser, on this device. They won&apos;t appear on your phone, another
             computer or another browser, and clearing this browser&apos;s history and site data deletes them. An
             installed copy of Army Builder keeps its own armies, separate from the browser&apos;s. To keep an army
             safe, print it or download it as a PDF.
           </Text>
-        </Alert>
+        </Note>
 
         <UnlockedPreviews />
 
@@ -180,7 +174,7 @@ function UnlockedPreviews() {
   const books = allSupplements.filter((s) => s.preview && unlocked?.has(s.preview));
   if (books.length === 0) return null;
   return (
-    <Alert color="green" variant="light" icon={<IconEye size={20} />} title="Private previews" className="preview-note">
+    <Note icon={IconEye} kicker="Private previews" className="preview-note">
       <Stack gap="xs">
         <Text size="sm" style={{ lineHeight: 1.55 }}>
           You&apos;ve been given an early look at {books.length === 1 ? "this book" : "these books"}, which aren&apos;t
@@ -200,6 +194,36 @@ function UnlockedPreviews() {
           </Group>
         ))}
       </Stack>
-    </Alert>
+    </Note>
+  );
+}
+
+/**
+ * A note on the page, styled as the builder's others (a historical force's origin, a campaign built from several
+ * books): a rule down its left side, an icon, a small capitalised heading, then what it says
+ */
+function Note({
+  icon: Icon,
+  kicker,
+  className,
+  children,
+}: {
+  icon: typeof IconEye;
+  kicker: string;
+  className?: string;
+  children: React.ReactNode;
+}) {
+  return (
+    <Paper withBorder radius="md" p="md" className={`force-origin${className ? ` ${className}` : ""}`}>
+      <Group gap="sm" align="flex-start" wrap="nowrap">
+        <Icon size={20} aria-hidden className="force-origin-icon" />
+        <Stack gap={4} style={{ minWidth: 0, flex: 1 }}>
+          <Text size="xs" tt="uppercase" fw={600} c="dimmed" lts={0.5}>
+            {kicker}
+          </Text>
+          {children}
+        </Stack>
+      </Group>
+    </Paper>
   );
 }
