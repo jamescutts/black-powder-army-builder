@@ -7,6 +7,7 @@ import berezina from "./berezina.json";
 import borodino from "./borodino.json";
 import bussaco from "./bussaco.json";
 import corunna from "./corunna.json";
+import peaRidge from "./pea-ridge.json";
 import fortDonelson from "./fort-donelson.json";
 import millSprings from "./mill-springs.json";
 import firstBullRun from "./first-bull-run.json";
@@ -141,7 +142,6 @@ import {
   raab,
   wagram,
   znaim,
-  peaRidge,
   kernstown,
   shiloh,
   firstWinchester,
@@ -551,7 +551,7 @@ const allBattles: HistoricalBattle[] = [
   wilsonsCreek as HistoricalBattle,
   millSprings as HistoricalBattle,
   fortDonelson as HistoricalBattle,
-  peaRidge,
+  peaRidge as HistoricalBattle,
   kernstown,
   shiloh,
   firstWinchester,

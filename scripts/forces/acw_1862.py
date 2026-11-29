@@ -234,6 +234,157 @@ FORT_DONELSON = {
     ],
 }
 
+# ================================================================ Pea Ridge, 7–8 March 1862
+
+PR_GUNS = ("The batteries are built from the guns the order of battle gives them: mostly 6 pdrs, with a howitzer "
+           "section, are 6 pdr batteries; those mostly of howitzers or 12 pdrs take those.")
+
+PEA_RIDGE = {
+    "id": "pea-ridge", "name": "Pea Ridge", "date": "7–8 March 1862", "campaign": ACW,
+    "summary": "Van Dorn marched his army through a freezing night round the Federal entrenchments on Little Sugar Creek "
+               "to attack Curtis from behind. The march fell behind, and the army came on in two halves either side of "
+               "Big Mountain: at Leetown McCulloch and McIntosh were shot dead within minutes of each other and their "
+               "division fell apart, while round Elkhorn Tavern Price's Missourians drove Carr's division back all day. "
+               "Next morning Curtis turned his whole army about, Sigel's massed guns pounded the Confederate line, and "
+               "the Federal infantry swept it from the field. Missouri was safe for the Union.",
+    "sources": [wiki("Battle_of_Pea_Ridge_order_of_battle:_Union", "Battle of Pea Ridge order of battle: Union"),
+                wiki("Battle_of_Pea_Ridge_order_of_battle:_Confederate", "Battle of Pea Ridge order of battle: Confederate"),
+                wiki("Battle_of_Pea_Ridge", "Battle of Pea Ridge")],
+    "forces": [
+        acw_force(
+            "pea-ridge-sigel", UW, "Sigel's Divisions", "Osterhaus's 1st and Asboth's 2nd Divisions, Curtis's Army of the Southwest", US,
+            "Mostly German regiments from St. Louis. On the 7th Osterhaus took a scratch force north to Leetown and held "
+            "off McCulloch's division until it broke on the death of its generals. On the 8th Sigel brought both "
+            "divisions round to the Federal left and opened the morning with the great cannonade that drove the "
+            "Confederate gunners from their pieces before the infantry advance.",
+            [uw_bde("Osterhaus's 1st Brigade", "Col Peter J. Osterhaus", ["25th Illinois", "44th Illinois", "17th Missouri"],
+                    [u("uw-art-6pdr", "4th Ohio Battery (Hoffman)")]),
+             uw_bde("Greusel's 2nd Brigade", "Col Nicholas Greusel", ["36th Illinois", "12th Missouri"],
+                    [u("uw-art-12pdr", "Welfley's Missouri Battery")]),
+             uw_bde("Schaefer's Brigade (Asboth's)", "Col Frederick Schaefer", ["2nd Missouri", "15th Missouri", "3rd Missouri (three companies)"],
+                    [u("uw-art-6pdr", "1st Missouri Flying Battery (Elbert)", options=["horse-artillery"]),
+                     u("uw-art-6pdr", "2nd Ohio Battery (Chapman)")]),
+             bde("uw-cavalry-brigade", "Asboth's Cavalry", "Brig-Gen Alexander Asboth",
+                 [u("uw-cav-sbc-s2", "4th Missouri Cavalry"), u("uw-cav-rc-s2", "5th Missouri Cavalry")])],
+            "Brig-Gen Franz Sigel",
+            notes=[DIVISION.replace("the division's commander leads it", "Sigel, who led both divisions as a wing, leads them"),
+                   ARMS, PR_GUNS, "Elbert's battery, the 'flying artillery', is Horse Artillery.",
+                   "The two Missouri cavalry regiments were unbrigaded in Asboth's division; Asboth leads them here. The list allows one Smoothbore Carbine regiment, so the 5th is Rifled Carbine Cavalry."],
+            period="1862",
+        ),
+        acw_force(
+            "pea-ridge-davis", UW, "Davis's 3rd Division", "Curtis's Army of the Southwest", US,
+            "Marched to Leetown on the 7th to join Osterhaus, and met Hébert's Confederate infantry in the woods and "
+            "fields round Oberson's farm, where the Indiana and Illinois regiments were driven back and then drove the "
+            "Confederates in turn, capturing Hébert. On the 8th it held the centre of the line that swept the field.",
+            [uw_bde("Pattison's 1st Brigade", "Col Thomas Pattison", ["8th Indiana", "18th Indiana", "22nd Indiana"],
+                    [u("uw-art-3in", "1st Indiana Battery (Klauss)")]),
+             uw_bde("White's 2nd Brigade", "Col Julius White", ["37th Illinois", "59th Illinois"],
+                    [u("uw-art-6pdr", "Battery A, 2nd Illinois Light Artillery (Davidson)")]),
+             bde("uw-cavalry-brigade", "Bussey's Cavalry", "Col Cyrus Bussey",
+                 [u("uw-cav-rc-s2", "3rd Iowa Cavalry"), u("uw-cav-rc-s2", "1st Missouri Cavalry (Ellis)"),
+                  u("uw-cav-sbc-s2", "Bowen's Missouri Cavalry Battalion")])],
+            "Col Jefferson C. Davis",
+            notes=[DIVISION, ARMS, PR_GUNS + " Klauss's, with four rifled guns, is a 3\" Rifle battery.",
+                   "Bussey led the army's cavalry at Leetown, where the Texans' charge overran it; the 3rd Iowa, the 1st "
+                   "Missouri Cavalry from Davis's division and Bowen's battalion are put together under him here. The list allows one "
+                   "Smoothbore Carbine regiment, so the two larger are Rifled Carbine Cavalry."],
+            period="1862",
+            missing=[("Bowen's mountain howitzers", "Four guns with the cavalry battalion, which the list can't attach to it as a battery")],
+        ),
+        acw_force(
+            "pea-ridge-carr", UW, "Carr's 4th Division", "Curtis's Army of the Southwest", US,
+            "Sent north to Elkhorn Tavern on the morning of the 7th, it met the whole of Price's command coming down the "
+            "Telegraph Road from behind the Federal army. Dodge's and Vandever's brigades, outnumbered three to one, held "
+            "on all day and were pushed back only slowly; Carr was wounded three times and stayed in the saddle.",
+            [uw_bde("Dodge's 1st Brigade", "Col Grenville M. Dodge", ["4th Iowa", "35th Illinois"],
+                    [u("uw-art-6pdr", "1st Iowa Battery (Jones)")]),
+             uw_bde("Vandever's 2nd Brigade", "Col William Vandever", ["9th Iowa", "Phelps's Missouri Regiment"],
+                    [u("uw-art-6pdr", "3rd Iowa Battery (Hayden)")])],
+            "Col Eugene A. Carr",
+            notes=[DIVISION, ARMS, PR_GUNS],
+            period="1862",
+            missing=[("3rd Illinois Cavalry", "A single cavalry regiment: a cavalry brigade needs two"),
+                     ("24th Missouri (five companies)", "With army headquarters; too few for a regiment")],
+        ),
+        acw_force(
+            "pea-ridge-mcculloch", CW, "McCulloch's Division", "Van Dorn's Army of the West", CS,
+            "Came round the west side of Big Mountain to Leetown. McIntosh's Texans charged and took a Federal battery, "
+            "but McCulloch, riding forward to see, was shot dead, and McIntosh was killed leading the infantry minutes "
+            "later; Hébert was captured in the woods. With no one to command it, the division drifted away, and only part "
+            "of it found its way round to Price for the second day.",
+            [cw_bde("Hébert's Brigade", "Col Louis Hébert",
+                    [u("cw-inf-sb-s3", "3rd Louisiana"), "4th Arkansas", "14th Arkansas", "15th Arkansas", "16th Arkansas", "17th Arkansas"],
+                    [u("cw-art-12pdr", "Good's Texas Battery"), u("cw-art-6pdr", "Provence's Arkansas Battery")]),
+             cw_bde("Churchill's Dismounted Regiments", "Col Thomas J. Churchill",
+                    ["1st Arkansas Mounted Rifles (dismounted)", "2nd Arkansas Mounted Rifles (dismounted)", "4th Texas Cavalry Battalion (dismounted)"],
+                    [u("cw-art-how", "Gaines's Arkansas Battery")]),
+             bde("cw-cavalry-brigade", "McIntosh's Cavalry Brigade", "Brig-Gen James M. McIntosh",
+                 [u("cw-cav-sbc-s3", "3rd Texas Cavalry"), u("cw-cav-sbc-s2", "6th Texas Cavalry"), u("cw-cav-sbc-s2", "9th Texas Cavalry"),
+                  u("cw-cav-sbc-s2", "11th Texas Cavalry"), u("cw-cav-sp-s2", "1st Arkansas Cavalry Battalion"),
+                  u("cw-cav-sbc-s2", "1st Texas Cavalry Battalion"), u("cw-art-6pdr", "Hart's Arkansas Battery", options=["horse-artillery"])])],
+            "Brig-Gen Benjamin McCulloch",
+            notes=[DIVISION, ARMS + " The 3rd Louisiana is at Stamina 3, as the list needs one large regiment, and the "
+                   "3rd Texas Cavalry, the largest of the Texans, likewise.",
+                   PR_GUNS + " Gaines's, of rifled 12 pdrs and howitzers, is a 12 pdr Howitzer battery, as the list allows one "
+                   "12 pdr battery and Good's takes it.",
+                   "The mounted rifles and the Texas battalion fought on foot in Hébert's brigade, which had nine regiments; "
+                   "they're a brigade of their own under Churchill here. Hart's battery is horse artillery with the cavalry.",
+                   "The list allows one Shotguns and Pistols regiment: the 1st Arkansas Cavalry Battalion."],
+            period="1862",
+            missing=[("19th and 20th Arkansas", "Not engaged")],
+        ),
+        acw_force(
+            "pea-ridge-pike", CW, "Pike's Indian Brigade", "Van Dorn's Army of the West", CS,
+            "Cherokee regiments from the Indian Territory under Albert Pike. At Leetown they joined the charge of the Texas "
+            "cavalry that overran a Federal battery, but scattered under the fire of Union guns and took no further real "
+            "part; Stand Watie's regiment covered the retreat.",
+            [bde("cw-cavalry-brigade", "Pike's Brigade", None,
+                 [u("cw-cav-sp-s2", "1st Cherokee Mounted Rifles (Drew)"), u("cw-cav-sbc-s2", "2nd Cherokee Mounted Rifles (Watie)")])],
+            "Brig-Gen Albert Pike",
+            notes=["Pike led his brigade himself; it's a force of one brigade, its commander unnamed.",
+                   "The Cherokees carried shotguns and rifles of their own; the list allows one Shotguns and Pistols "
+                   "regiment, so Watie's is Smoothbore Carbine Cavalry. They fought mostly on foot.",
+                   "A force of cavalry alone can't field the large infantry regiment the 1862 list needs, which shows as a "
+                   "historical departure."],
+            period="1862",
+            missing=[("1st Choctaw and Chickasaw, 1st Creek Mounted Rifles and Welch's Texas squadron", "Not engaged")],
+        ),
+        acw_force(
+            "pea-ridge-price", CW, "Price's Missourians", "Van Dorn's Army of the West", CS,
+            "Led round the east of Big Mountain by Van Dorn himself, the Missouri brigades and the State Guard came down "
+            "on Elkhorn Tavern from the north and pushed Carr's division back step by step all day, taking the tavern at "
+            "dusk. Next morning, short of ammunition, whose train had been sent away, they were driven from the field by "
+            "Sigel's guns and Curtis's whole army.",
+            [cw_bde("Little's 1st Missouri Brigade", "Col Lewis Henry Little",
+                    [u("cw-inf-sb-s3", "2nd Missouri"), "3rd Missouri", "1st Missouri Cavalry (Gates, dismounted)"],
+                    [u("cw-art-6pdr", "Wade's Missouri Battery"), u("cw-art-6pdr", "Clark's Missouri Battery")]),
+             cw_bde("Slack's 2nd Missouri Brigade", "Col William Y. Slack",
+                    ["Hughes's Missouri Battalion", "Bevier's Missouri Battalion", "Rosser's Missouri Battalion"],
+                    [u("cw-art-how", "Landis's Missouri Battery"), u("cw-art-6pdr", "Jackson's Missouri Battery (Lucas)")]),
+             cw_bde("Rains's 8th Division, Missouri State Guard", "Brig-Gen James S. Rains",
+                    ["1st Infantry (Rains's)", "2nd Infantry (Rains's)", "3rd Infantry (Rains's)", "4th Infantry (Rains's)"],
+                    [u("cw-art-12pdr", "Bledsoe's Missouri Battery")]),
+             cw_bde("Clark's 3rd Division, Missouri State Guard", "Col John B. Clark Jr",
+                    ["1st Infantry (Clark's)", "2nd Infantry (Clark's)", "3rd Infantry (Clark's)", "4th and 5th Infantry (Clark's)", "6th Infantry (Clark's)"],
+                    [u("cw-art-6pdr", "Tull's Missouri Battery")]),
+             bde("cw-cavalry-brigade", "Price's Missouri Cavalry", "Lt-Col James T. Cearnal",
+                 [u("cw-cav-sp-s2", "Cearnal's Missouri Cavalry Battalion"), u("cw-cav-sbc-s2", "Riggins's Missouri Cavalry Battalion")])],
+            "Maj-Gen Sterling Price",
+            notes=[DIVISION.replace("the division's commander leads it", "Price leads his wing"),
+                   ARMS + " The 2nd Missouri is at Stamina 3, as the list needs one large regiment.", PR_GUNS,
+                   "Van Dorn commanded the army and rode with this wing; Price, wounded, led it in the fighting.",
+                   "Price's Missouri brigades had joined the Confederate army; the State Guard's divisions hadn't. Gates's "
+                   "1st Missouri Cavalry fought dismounted beside the infantry. Cearnal's and Riggins's battalions weren't "
+                   "brigaded; they're put together here."],
+            period="1862",
+            missing=[("Greene's 3rd Missouri Brigade", "Partly organised; the order of battle doesn't name its units"),
+                     ("The other State Guard divisions", "The order of battle names only their batteries: Kneisley's, Kelly's, Gorham's, Guibor's and MacDonald's"),
+                     ("Shelby's Cavalry Company", "A single company, too few for a regiment")],
+        ),
+    ],
+}
+
 # Generals the book names, at their own ratings: the variant label for a brigade commander, by force
 NAMED = {
     "fort-donelson-floyd": {"Lt-Col Nathan Bedford Forrest": "Nathan Bedford Forrest (Staff rating 9)"},
@@ -255,12 +406,18 @@ GREEN = {
     "fort-donelson-buckner": {"Col Roger W. Hanson": 6},
     "fort-donelson-pillow": {None: 6},
     "fort-donelson-floyd": {None: 6},
+    "pea-ridge-sigel": {"Col Frederick Schaefer": 6},
+    "pea-ridge-davis": {"Col Thomas Pattison": 6},
+    "pea-ridge-carr": {"Col William Vandever": 6},
+    "pea-ridge-mcculloch": {"Brig-Gen James M. McIntosh": 6},
+    "pea-ridge-pike": {None: 6},
+    "pea-ridge-price": {"Col John B. Clark Jr": 6},
     "mill-springs-thomas": {"Col Samuel P. Carter": 6},
     "mill-springs-crittenden": {"Brig-Gen William H. Carroll": 6},
 }
 
 
-BATTLES = (MILL_SPRINGS, FORT_DONELSON)
+BATTLES = (MILL_SPRINGS, FORT_DONELSON, PEA_RIDGE)
 
 if __name__ == "__main__":
     for b in BATTLES:

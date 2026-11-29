@@ -1,0 +1,710 @@
+{
+  "id": "pea-ridge",
+  "name": "Pea Ridge",
+  "date": "7–8 March 1862",
+  "campaign": "american-civil-war",
+  "summary": "Van Dorn marched his army through a freezing night round the Federal entrenchments on Little Sugar Creek to attack Curtis from behind. The march fell behind, and the army came on in two halves either side of Big Mountain: at Leetown McCulloch and McIntosh were shot dead within minutes of each other and their division fell apart, while round Elkhorn Tavern Price's Missourians drove Carr's division back all day. Next morning Curtis turned his whole army about, Sigel's massed guns pounded the Confederate line, and the Federal infantry swept it from the field. Missouri was safe for the Union.",
+  "sources": [
+    {
+      "label": "Battle of Pea Ridge order of battle: Union (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Pea_Ridge_order_of_battle:_Union"
+    },
+    {
+      "label": "Battle of Pea Ridge order of battle: Confederate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Pea_Ridge_order_of_battle:_Confederate"
+    },
+    {
+      "label": "Battle of Pea Ridge (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Pea_Ridge"
+    }
+  ],
+  "forces": [
+    {
+      "id": "pea-ridge-sigel",
+      "nationId": "union-west",
+      "name": "Sigel's Divisions",
+      "formation": "Osterhaus's 1st and Asboth's 2nd Divisions, Curtis's Army of the Southwest",
+      "side": "Union",
+      "summary": "Mostly German regiments from St. Louis. On the 7th Osterhaus took a scratch force north to Leetown and held off McCulloch's division until it broke on the death of its generals. On the 8th Sigel brought both divisions round to the Federal left and opened the morning with the great cannonade that drove the Confederate gunners from their pieces before the infantry advance.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so Sigel, who led both divisions as a wing, leads them as the force's Commanding General.",
+        "No order of battle gives each regiment's arms, so they're shown as Smoothbore Musket Infantry at Stamina 2 unless noted.",
+        "The batteries are built from the guns the order of battle gives them: mostly 6 pdrs, with a howitzer section, are 6 pdr batteries; those mostly of howitzers or 12 pdrs take those.",
+        "Elbert's battery, the 'flying artillery', is Horse Artillery.",
+        "The two Missouri cavalry regiments were unbrigaded in Asboth's division; Asboth leads them here. The list allows one Smoothbore Carbine regiment, so the 5th is Rifled Carbine Cavalry.",
+        "Commanders are at Staff Rating 8, the default for historical forces, except as the 1862 list requires its green generals: Col Frederick Schaefer at 6."
+      ],
+      "command": [
+        {
+          "unit": "uw-commanding-general",
+          "name": "Brig-Gen Franz Sigel",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "uw-infantry-brigade",
+          "name": "Osterhaus's 1st Brigade",
+          "commander": {
+            "name": "Col Peter J. Osterhaus",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "25th Illinois"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "44th Illinois"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "17th Missouri"
+            },
+            {
+              "unit": "uw-art-6pdr",
+              "name": "4th Ohio Battery (Hoffman)"
+            }
+          ]
+        },
+        {
+          "type": "uw-infantry-brigade",
+          "name": "Greusel's 2nd Brigade",
+          "commander": {
+            "name": "Col Nicholas Greusel",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "36th Illinois"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "12th Missouri"
+            },
+            {
+              "unit": "uw-art-12pdr",
+              "name": "Welfley's Missouri Battery"
+            }
+          ]
+        },
+        {
+          "type": "uw-infantry-brigade",
+          "name": "Schaefer's Brigade (Asboth's)",
+          "commander": {
+            "name": "Col Frederick Schaefer",
+            "variant": "Staff rating 6"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "2nd Missouri"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "15th Missouri"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "3rd Missouri (three companies)"
+            },
+            {
+              "unit": "uw-art-6pdr",
+              "name": "1st Missouri Flying Battery (Elbert)",
+              "options": [
+                "horse-artillery"
+              ]
+            },
+            {
+              "unit": "uw-art-6pdr",
+              "name": "2nd Ohio Battery (Chapman)"
+            }
+          ]
+        },
+        {
+          "type": "uw-cavalry-brigade",
+          "name": "Asboth's Cavalry",
+          "commander": {
+            "name": "Brig-Gen Alexander Asboth",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "uw-cav-sbc-s2",
+              "name": "4th Missouri Cavalry"
+            },
+            {
+              "unit": "uw-cav-rc-s2",
+              "name": "5th Missouri Cavalry"
+            }
+          ]
+        }
+      ],
+      "period": "1862"
+    },
+    {
+      "id": "pea-ridge-davis",
+      "nationId": "union-west",
+      "name": "Davis's 3rd Division",
+      "formation": "Curtis's Army of the Southwest",
+      "side": "Union",
+      "summary": "Marched to Leetown on the 7th to join Osterhaus, and met Hébert's Confederate infantry in the woods and fields round Oberson's farm, where the Indiana and Illinois regiments were driven back and then drove the Confederates in turn, capturing Hébert. On the 8th it held the centre of the line that swept the field.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms, so they're shown as Smoothbore Musket Infantry at Stamina 2 unless noted.",
+        "The batteries are built from the guns the order of battle gives them: mostly 6 pdrs, with a howitzer section, are 6 pdr batteries; those mostly of howitzers or 12 pdrs take those. Klauss's, with four rifled guns, is a 3\" Rifle battery.",
+        "Bussey led the army's cavalry at Leetown, where the Texans' charge overran it; the 3rd Iowa, the 1st Missouri Cavalry from Davis's division and Bowen's battalion are put together under him here. The list allows one Smoothbore Carbine regiment, so the two larger are Rifled Carbine Cavalry.",
+        "Commanders are at Staff Rating 8, the default for historical forces, except as the 1862 list requires its green generals: Col Thomas Pattison at 6."
+      ],
+      "command": [
+        {
+          "unit": "uw-commanding-general",
+          "name": "Col Jefferson C. Davis",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "uw-infantry-brigade",
+          "name": "Pattison's 1st Brigade",
+          "commander": {
+            "name": "Col Thomas Pattison",
+            "variant": "Staff rating 6"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "8th Indiana"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "18th Indiana"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "22nd Indiana"
+            },
+            {
+              "unit": "uw-art-3in",
+              "name": "1st Indiana Battery (Klauss)"
+            }
+          ]
+        },
+        {
+          "type": "uw-infantry-brigade",
+          "name": "White's 2nd Brigade",
+          "commander": {
+            "name": "Col Julius White",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "37th Illinois"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "59th Illinois"
+            },
+            {
+              "unit": "uw-art-6pdr",
+              "name": "Battery A, 2nd Illinois Light Artillery (Davidson)"
+            }
+          ]
+        },
+        {
+          "type": "uw-cavalry-brigade",
+          "name": "Bussey's Cavalry",
+          "commander": {
+            "name": "Col Cyrus Bussey",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "uw-cav-rc-s2",
+              "name": "3rd Iowa Cavalry"
+            },
+            {
+              "unit": "uw-cav-rc-s2",
+              "name": "1st Missouri Cavalry (Ellis)"
+            },
+            {
+              "unit": "uw-cav-sbc-s2",
+              "name": "Bowen's Missouri Cavalry Battalion"
+            }
+          ]
+        }
+      ],
+      "period": "1862",
+      "missing": [
+        {
+          "name": "Bowen's mountain howitzers",
+          "reason": "Four guns with the cavalry battalion, which the list can't attach to it as a battery"
+        }
+      ]
+    },
+    {
+      "id": "pea-ridge-carr",
+      "nationId": "union-west",
+      "name": "Carr's 4th Division",
+      "formation": "Curtis's Army of the Southwest",
+      "side": "Union",
+      "summary": "Sent north to Elkhorn Tavern on the morning of the 7th, it met the whole of Price's command coming down the Telegraph Road from behind the Federal army. Dodge's and Vandever's brigades, outnumbered three to one, held on all day and were pushed back only slowly; Carr was wounded three times and stayed in the saddle.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms, so they're shown as Smoothbore Musket Infantry at Stamina 2 unless noted.",
+        "The batteries are built from the guns the order of battle gives them: mostly 6 pdrs, with a howitzer section, are 6 pdr batteries; those mostly of howitzers or 12 pdrs take those.",
+        "Commanders are at Staff Rating 8, the default for historical forces, except as the 1862 list requires its green generals: Col William Vandever at 6."
+      ],
+      "command": [
+        {
+          "unit": "uw-commanding-general",
+          "name": "Col Eugene A. Carr",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "uw-infantry-brigade",
+          "name": "Dodge's 1st Brigade",
+          "commander": {
+            "name": "Col Grenville M. Dodge",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "4th Iowa"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "35th Illinois"
+            },
+            {
+              "unit": "uw-art-6pdr",
+              "name": "1st Iowa Battery (Jones)"
+            }
+          ]
+        },
+        {
+          "type": "uw-infantry-brigade",
+          "name": "Vandever's 2nd Brigade",
+          "commander": {
+            "name": "Col William Vandever",
+            "variant": "Staff rating 6"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "9th Iowa"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "Phelps's Missouri Regiment"
+            },
+            {
+              "unit": "uw-art-6pdr",
+              "name": "3rd Iowa Battery (Hayden)"
+            }
+          ]
+        }
+      ],
+      "period": "1862",
+      "missing": [
+        {
+          "name": "3rd Illinois Cavalry",
+          "reason": "A single cavalry regiment: a cavalry brigade needs two"
+        },
+        {
+          "name": "24th Missouri (five companies)",
+          "reason": "With army headquarters; too few for a regiment"
+        }
+      ]
+    },
+    {
+      "id": "pea-ridge-mcculloch",
+      "nationId": "confederate-west",
+      "name": "McCulloch's Division",
+      "formation": "Van Dorn's Army of the West",
+      "side": "Confederate",
+      "summary": "Came round the west side of Big Mountain to Leetown. McIntosh's Texans charged and took a Federal battery, but McCulloch, riding forward to see, was shot dead, and McIntosh was killed leading the infantry minutes later; Hébert was captured in the woods. With no one to command it, the division drifted away, and only part of it found its way round to Price for the second day.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms, so they're shown as Smoothbore Musket Infantry at Stamina 2 unless noted. The 3rd Louisiana is at Stamina 3, as the list needs one large regiment, and the 3rd Texas Cavalry, the largest of the Texans, likewise.",
+        "The batteries are built from the guns the order of battle gives them: mostly 6 pdrs, with a howitzer section, are 6 pdr batteries; those mostly of howitzers or 12 pdrs take those. Gaines's, of rifled 12 pdrs and howitzers, is a 12 pdr Howitzer battery, as the list allows one 12 pdr battery and Good's takes it.",
+        "The mounted rifles and the Texas battalion fought on foot in Hébert's brigade, which had nine regiments; they're a brigade of their own under Churchill here. Hart's battery is horse artillery with the cavalry.",
+        "The list allows one Shotguns and Pistols regiment: the 1st Arkansas Cavalry Battalion.",
+        "Commanders are at Staff Rating 8, the default for historical forces, except as the 1862 list requires its green generals: Brig-Gen James M. McIntosh at 6."
+      ],
+      "command": [
+        {
+          "unit": "cw-commanding-general",
+          "name": "Brig-Gen Benjamin McCulloch",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "cw-infantry-brigade",
+          "name": "Hébert's Brigade",
+          "commander": {
+            "name": "Col Louis Hébert",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "cw-inf-sb-s3",
+              "name": "3rd Louisiana"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "4th Arkansas"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "14th Arkansas"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "15th Arkansas"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "16th Arkansas"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "17th Arkansas"
+            },
+            {
+              "unit": "cw-art-12pdr",
+              "name": "Good's Texas Battery"
+            },
+            {
+              "unit": "cw-art-6pdr",
+              "name": "Provence's Arkansas Battery"
+            }
+          ]
+        },
+        {
+          "type": "cw-infantry-brigade",
+          "name": "Churchill's Dismounted Regiments",
+          "commander": {
+            "name": "Col Thomas J. Churchill",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "1st Arkansas Mounted Rifles (dismounted)"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "2nd Arkansas Mounted Rifles (dismounted)"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "4th Texas Cavalry Battalion (dismounted)"
+            },
+            {
+              "unit": "cw-art-how",
+              "name": "Gaines's Arkansas Battery"
+            }
+          ]
+        },
+        {
+          "type": "cw-cavalry-brigade",
+          "name": "McIntosh's Cavalry Brigade",
+          "commander": {
+            "name": "Brig-Gen James M. McIntosh",
+            "variant": "Staff rating 6"
+          },
+          "units": [
+            {
+              "unit": "cw-cav-sbc-s3",
+              "name": "3rd Texas Cavalry"
+            },
+            {
+              "unit": "cw-cav-sbc-s2",
+              "name": "6th Texas Cavalry"
+            },
+            {
+              "unit": "cw-cav-sbc-s2",
+              "name": "9th Texas Cavalry"
+            },
+            {
+              "unit": "cw-cav-sbc-s2",
+              "name": "11th Texas Cavalry"
+            },
+            {
+              "unit": "cw-cav-sp-s2",
+              "name": "1st Arkansas Cavalry Battalion"
+            },
+            {
+              "unit": "cw-cav-sbc-s2",
+              "name": "1st Texas Cavalry Battalion"
+            },
+            {
+              "unit": "cw-art-6pdr",
+              "name": "Hart's Arkansas Battery",
+              "options": [
+                "horse-artillery"
+              ]
+            }
+          ]
+        }
+      ],
+      "period": "1862",
+      "missing": [
+        {
+          "name": "19th and 20th Arkansas",
+          "reason": "Not engaged"
+        }
+      ]
+    },
+    {
+      "id": "pea-ridge-pike",
+      "nationId": "confederate-west",
+      "name": "Pike's Indian Brigade",
+      "formation": "Van Dorn's Army of the West",
+      "side": "Confederate",
+      "summary": "Cherokee regiments from the Indian Territory under Albert Pike. At Leetown they joined the charge of the Texas cavalry that overran a Federal battery, but scattered under the fire of Union guns and took no further real part; Stand Watie's regiment covered the retreat.",
+      "notes": [
+        "Pike led his brigade himself; it's a force of one brigade, its commander unnamed.",
+        "The Cherokees carried shotguns and rifles of their own; the list allows one Shotguns and Pistols regiment, so Watie's is Smoothbore Carbine Cavalry. They fought mostly on foot.",
+        "A force of cavalry alone can't field the large infantry regiment the 1862 list needs, which shows as a historical departure.",
+        "Commanders are at Staff Rating 8, the default for historical forces, except as the 1862 list requires its green generals: Brig-Gen Albert Pike at 6."
+      ],
+      "command": [
+        {
+          "unit": "cw-commanding-general",
+          "name": "Brig-Gen Albert Pike",
+          "variant": "Staff rating 6"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "cw-cavalry-brigade",
+          "name": "Pike's Brigade",
+          "units": [
+            {
+              "unit": "cw-cav-sp-s2",
+              "name": "1st Cherokee Mounted Rifles (Drew)"
+            },
+            {
+              "unit": "cw-cav-sbc-s2",
+              "name": "2nd Cherokee Mounted Rifles (Watie)"
+            }
+          ],
+          "commander": {
+            "variant": "Staff rating 8"
+          }
+        }
+      ],
+      "period": "1862",
+      "missing": [
+        {
+          "name": "1st Choctaw and Chickasaw, 1st Creek Mounted Rifles and Welch's Texas squadron",
+          "reason": "Not engaged"
+        }
+      ]
+    },
+    {
+      "id": "pea-ridge-price",
+      "nationId": "confederate-west",
+      "name": "Price's Missourians",
+      "formation": "Van Dorn's Army of the West",
+      "side": "Confederate",
+      "summary": "Led round the east of Big Mountain by Van Dorn himself, the Missouri brigades and the State Guard came down on Elkhorn Tavern from the north and pushed Carr's division back step by step all day, taking the tavern at dusk. Next morning, short of ammunition, whose train had been sent away, they were driven from the field by Sigel's guns and Curtis's whole army.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so Price leads his wing as the force's Commanding General.",
+        "No order of battle gives each regiment's arms, so they're shown as Smoothbore Musket Infantry at Stamina 2 unless noted. The 2nd Missouri is at Stamina 3, as the list needs one large regiment.",
+        "The batteries are built from the guns the order of battle gives them: mostly 6 pdrs, with a howitzer section, are 6 pdr batteries; those mostly of howitzers or 12 pdrs take those.",
+        "Van Dorn commanded the army and rode with this wing; Price, wounded, led it in the fighting.",
+        "Price's Missouri brigades had joined the Confederate army; the State Guard's divisions hadn't. Gates's 1st Missouri Cavalry fought dismounted beside the infantry. Cearnal's and Riggins's battalions weren't brigaded; they're put together here.",
+        "Commanders are at Staff Rating 8, the default for historical forces, except as the 1862 list requires its green generals: Col John B. Clark Jr at 6."
+      ],
+      "command": [
+        {
+          "unit": "cw-commanding-general",
+          "name": "Maj-Gen Sterling Price",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "cw-infantry-brigade",
+          "name": "Little's 1st Missouri Brigade",
+          "commander": {
+            "name": "Col Lewis Henry Little",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "cw-inf-sb-s3",
+              "name": "2nd Missouri"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "3rd Missouri"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "1st Missouri Cavalry (Gates, dismounted)"
+            },
+            {
+              "unit": "cw-art-6pdr",
+              "name": "Wade's Missouri Battery"
+            },
+            {
+              "unit": "cw-art-6pdr",
+              "name": "Clark's Missouri Battery"
+            }
+          ]
+        },
+        {
+          "type": "cw-infantry-brigade",
+          "name": "Slack's 2nd Missouri Brigade",
+          "commander": {
+            "name": "Col William Y. Slack",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "Hughes's Missouri Battalion"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "Bevier's Missouri Battalion"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "Rosser's Missouri Battalion"
+            },
+            {
+              "unit": "cw-art-how",
+              "name": "Landis's Missouri Battery"
+            },
+            {
+              "unit": "cw-art-6pdr",
+              "name": "Jackson's Missouri Battery (Lucas)"
+            }
+          ]
+        },
+        {
+          "type": "cw-infantry-brigade",
+          "name": "Rains's 8th Division, Missouri State Guard",
+          "commander": {
+            "name": "Brig-Gen James S. Rains",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "1st Infantry (Rains's)"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "2nd Infantry (Rains's)"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "3rd Infantry (Rains's)"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "4th Infantry (Rains's)"
+            },
+            {
+              "unit": "cw-art-12pdr",
+              "name": "Bledsoe's Missouri Battery"
+            }
+          ]
+        },
+        {
+          "type": "cw-infantry-brigade",
+          "name": "Clark's 3rd Division, Missouri State Guard",
+          "commander": {
+            "name": "Col John B. Clark Jr",
+            "variant": "Staff rating 6"
+          },
+          "units": [
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "1st Infantry (Clark's)"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "2nd Infantry (Clark's)"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "3rd Infantry (Clark's)"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "4th and 5th Infantry (Clark's)"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "6th Infantry (Clark's)"
+            },
+            {
+              "unit": "cw-art-6pdr",
+              "name": "Tull's Missouri Battery"
+            }
+          ]
+        },
+        {
+          "type": "cw-cavalry-brigade",
+          "name": "Price's Missouri Cavalry",
+          "commander": {
+            "name": "Lt-Col James T. Cearnal",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "cw-cav-sp-s2",
+              "name": "Cearnal's Missouri Cavalry Battalion"
+            },
+            {
+              "unit": "cw-cav-sbc-s2",
+              "name": "Riggins's Missouri Cavalry Battalion"
+            }
+          ]
+        }
+      ],
+      "period": "1862",
+      "missing": [
+        {
+          "name": "Greene's 3rd Missouri Brigade",
+          "reason": "Partly organised; the order of battle doesn't name its units"
+        },
+        {
+          "name": "The other State Guard divisions",
+          "reason": "The order of battle names only their batteries: Kneisley's, Kelly's, Gorham's, Guibor's and MacDonald's"
+        },
+        {
+          "name": "Shelby's Cavalry Company",
+          "reason": "A single company, too few for a regiment"
+        }
+      ]
+    }
+  ],
+  "art": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Battle_of_Pea_Ridge%2C_Ark._LCCN2013645343.jpg/960px-Battle_of_Pea_Ridge%2C_Ark._LCCN2013645343.jpg",
+    "title": "The Battle of Pea Ridge",
+    "artist": "Kurz & Allison",
+    "date": "1889",
+    "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Pea_Ridge,_Ark._LCCN2013645343.jpg",
+    "crop": [
+      8,
+      13,
+      9,
+      13
+    ]
+  }
+}

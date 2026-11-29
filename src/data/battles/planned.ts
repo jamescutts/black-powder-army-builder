@@ -320,8 +320,6 @@ lubeck.art = {
 // The American Civil War, in both theatres: still to come until the Glory Hallelujah! lists are written
 const ACW = "american-civil-war";
 
-export const peaRidge = planned("pea-ridge", "Pea Ridge", "7–8 March 1862", ACW,
-  "Van Dorn marched round Curtis's army in northwest Arkansas to strike it from behind, but McCulloch was killed at Leetown and the Federals turned about to drive the Confederates from Elkhorn Tavern, keeping Missouri in the Union.");
 export const kernstown = planned("kernstown", "First Kernstown", "23 March 1862", ACW,
   "Jackson attacked what he took for a rearguard south of Winchester and was beaten by Shields's division, yet the blow kept Federal troops in the Shenandoah and away from McClellan.");
 export const shiloh = planned("shiloh", "Shiloh", "6–7 April 1862", ACW,
@@ -402,14 +400,6 @@ export const appomattox = planned("appomattox", "Appomattox Court House", "9 Apr
   "Lee's last attempt to break out westward found the road blocked by Federal infantry, and that afternoon he surrendered the Army of Northern Virginia to Grant.");
 
 // Paintings for the American Civil War's battles still to come
-peaRidge.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Battle_of_Pea_Ridge%2C_Ark._LCCN2013645343.jpg/960px-Battle_of_Pea_Ridge%2C_Ark._LCCN2013645343.jpg",
-  "title": "The Battle of Pea Ridge",
-  "artist": "Kurz & Allison",
-  "date": "1889",
-  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Pea_Ridge,_Ark._LCCN2013645343.jpg",
-  "crop": [8, 13, 9, 13]
-};
 shiloh.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Thure_de_Thulstrup_-_Battle_of_Shiloh.jpg/960px-Thure_de_Thulstrup_-_Battle_of_Shiloh.jpg",
   "title": "The Battle of Shiloh",
