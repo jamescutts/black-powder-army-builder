@@ -887,6 +887,19 @@ PORTRAITS.update({
     "acw_rh_anderson": portrait("Lieutenant General Richard H. Anderson.png", "Richard H. Anderson", "unknown photographer", "1917", focus="50% 25%"),
     "acw_sd_lee": portrait("SDLee.jpg", "Stephen D. Lee", "unknown photographer", "1861–1865", focus="50% 25%"),
     "acw_buford": portrait("John Buford.jpg", "John Buford", "Mathew Brady", focus="50% 25%"),
+    "acw_doubleday": portrait("Doubledayo.jpg", "Abner Doubleday", "Mathew Brady", "1855–1865", focus="50% 25%"),
+    "acw_meade": portrait("George Meade - Brady-Handy.jpg", "George G. Meade", "Mathew Brady", "1855–1865", focus="50% 25%"),
+    "acw_wf_smith": portrait("GenWFSmith.jpg", "William F. Smith", "unknown photographer", focus="50% 25%"),
+    "acw_willcox": portrait("Orlando B. Willcox - Brady-Handy.jpg", "Orlando B. Willcox", "Mathew Brady", "1855–1865", focus="50% 25%"),
+    "acw_sturgis": portrait("Samuel D. Sturgis - Brady-Handy (cropped).jpg", "Samuel D. Sturgis", "Mathew Brady", "1855–1865", focus="50% 25%"),
+    "acw_rodman": portrait("IPRodman.jpg", "Isaac P. Rodman", "unknown photographer", "1861–1865", focus="50% 25%", small=True),
+    "acw_scammon": portrait("EPScammon.jpg", "Eliakim P. Scammon", "unknown photographer", "1861–1865", focus="50% 25%", small=True),
+    "acw_gs_greene": portrait("George S. Greene.jpg", "George S. Greene", "Mathew Brady", focus="50% 25%"),
+    "acw_pleasonton": portrait("Alfred Pleasonton.jpg", "Alfred Pleasonton", "Mathew Brady", "1860–1865", focus="50% 25%"),
+    "acw_jg_walker": portrait("John George Walker.png", "John G. Walker", "unknown photographer", "c. 1862", focus="50% 25%"),
+    "acw_lawton": portrait("Alexander Robert Lawton.jpg", "Alexander R. Lawton", "unknown photographer", "1860–1870", focus="50% 25%"),
+    "acw_burnside": portrait("Ambrose Burnside - retouched.jpg", "Ambrose E. Burnside", "Mathew Brady", "1865–1880", focus="50% 25%"),
+    "acw_cox": portrait("Jacob Dolson Cox Brady-Handy.jpg", "Jacob D. Cox", "Mathew Brady", "1870–1880", focus="50% 25%"),
 })
 
 U, C = "Union", "Confederate"
@@ -905,6 +918,7 @@ COMMANDERS.update({
     "malvern-hill": {U: ("Brig-Gen Fitz John Porter, for McClellan", "acw_porter"), C: ("Gen Robert E. Lee", "acw_lee")},
     "cedar-mountain": {U: ("Maj-Gen Nathaniel P. Banks", "acw_banks"), C: ("Maj-Gen Thomas J. Jackson", "acw_jackson")},
     "second-manassas": {U: ("Maj-Gen John Pope", "acw_pope"), C: ("Gen Robert E. Lee", "acw_lee")},
+    "antietam": {U: ("Maj-Gen George B. McClellan", "acw_mcclellan"), C: ("Gen Robert E. Lee", "acw_lee")},
 })
 
 # Each force's commander, by the portrait's key without its "acw_"
@@ -936,6 +950,11 @@ for _battle, _forces in {
                         "hooker": "hooker", "morell": "butterfield", "sykes": "sykes", "reno": "reno", "cavalry": "buford",
                         "jackson": "jackson", "ap-hill": "ap_hill", "ewell": "ewell", "hood": "hood", "kemper": "kemper",
                         "dr-jones": "dr_jones", "wilcox": "wilcox", "rh-anderson": "rh_anderson", "artillery": "sd_lee", "stuart": "stuart"},
+    "antietam": {"doubleday": "doubleday", "ricketts": "ricketts", "meade": "meade", "richardson": "richardson", "sedgwick": "sedgwick",
+                 "french": "french", "sykes": "sykes", "smith": "wf_smith", "willcox": "willcox", "sturgis": "sturgis", "rodman": "rodman",
+                 "kanawha": "scammon", "williams": "williams", "greene": "gs_greene", "pleasonton": "pleasonton",
+                 "mclaws": "mclaws", "rh-anderson": "rh_anderson", "dr-jones": "dr_jones", "walker": "jg_walker", "hood": "hood",
+                 "artillery": "sd_lee", "lawton": "lawton", "ap-hill": "ap_hill", "jackson": "jackson", "dh-hill": "dh_hill", "stuart": "stuart"},
 }.items():
     for _force, _key in _forces.items():
         FORCE_PORTRAITS[f"{_battle}-{_force}"] = f"acw_{_key}"

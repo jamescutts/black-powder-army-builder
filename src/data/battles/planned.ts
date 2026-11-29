@@ -320,8 +320,6 @@ lubeck.art = {
 // The American Civil War, in both theatres: still to come until the Glory Hallelujah! lists are written
 const ACW = "american-civil-war";
 
-export const antietam = planned("antietam", "Antietam (Sharpsburg)", "17 September 1862", ACW,
-  "The bloodiest single day in American history: McClellan's attacks went in one after another, through the Cornfield, the Sunken Road and Burnside's Bridge, until A. P. Hill came up from Harpers Ferry to save Lee's army.");
 export const corinth = planned("corinth", "Second Corinth", "3–4 October 1862", ACW,
   "Van Dorn and Price attacked Rosecrans in the earthworks round the Mississippi railroad junction and were thrown back with heavy loss at Battery Robinett.");
 export const perryville = planned("perryville", "Perryville", "8 October 1862", ACW,
@@ -382,14 +380,6 @@ export const appomattox = planned("appomattox", "Appomattox Court House", "9 Apr
   "Lee's last attempt to break out westward found the road blocked by Federal infantry, and that afternoon he surrendered the Army of Northern Virginia to Grant.");
 
 // Paintings for the American Civil War's battles still to come
-antietam.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Thure_de_Thulstrup_-_Battle_of_Antietam.jpg/960px-Thure_de_Thulstrup_-_Battle_of_Antietam.jpg",
-  "title": "The Battle of Antietam",
-  "artist": "Thure de Thulstrup",
-  "date": "1887",
-  "page": "https://commons.wikimedia.org/wiki/File:Thure_de_Thulstrup_-_Battle_of_Antietam.jpg",
-  "crop": [4.5, 6.5, 4.5, 6]
-};
 corinth.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Second_Battle_of_Corinth.jpg/960px-Second_Battle_of_Corinth.jpg",
   "title": "The Battle of Corinth",
