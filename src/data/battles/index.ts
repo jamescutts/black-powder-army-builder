@@ -214,6 +214,10 @@ const allCampaigns: HistoricalCampaign[] = [
       date: "1820",
       page: "https://commons.wikimedia.org/wiki/File:Surrender_of_Lord_Cornwallis.jpg",
     },
+    sides: [
+      { name: "Great Britain", flags: [{ name: "Great Britain", src: "/flags/britain-1707.svg" }] },
+      { name: "The United States and their allies", flags: [{ name: "United States", src: "/flags/usa-1777.svg" }, { name: "France", src: "/flags/france-bourbon.svg" }, { name: "Spain", src: "/flags/spain-burgundy.svg" }] },
+    ],
     summary:
       "Britain's American colonies rose against the Crown, and for eight years redcoats, Hessians and Loyalists fought Washington's Continentals and the militia, from Bunker Hill and Saratoga to the war in the South at Camden, Cowpens and Guilford Courthouse, until the French helped trap Cornwallis at Yorktown.",
   },
@@ -378,6 +382,10 @@ const allCampaigns: HistoricalCampaign[] = [
       date: "1887",
       page: "https://commons.wikimedia.org/wiki/File:Thure_de_Thulstrup_-_L._Prang_and_Co._-_Battle_of_Gettysburg_-_Restoration_by_Adam_Cuerden.jpg",
     },
+    sides: [
+      { name: "The Union", flags: [{ name: "United States", src: "/flags/usa-1861.svg" }] },
+      { name: "The Confederacy", flags: [{ name: "Confederate States", src: "/flags/csa-1861.svg" }] },
+    ],
     summary:
       "The Southern states left the Union and for four years the Federal and Confederate armies fought across the continent: in the East between Washington and Richmond, from First Manassas through Antietam and Gettysburg to Appomattox, and in the West along the great rivers, from Shiloh and Vicksburg to Chattanooga and Sherman's march through Georgia.",
   },
@@ -394,6 +402,11 @@ const allCampaigns: HistoricalCampaign[] = [
       date: "1880",
       page: "https://commons.wikimedia.org/wiki/File:Alphonse_de_Neuville_-_The_defence_of_Rorke%27s_Drift_1879_-_Google_Art_Project.jpg",
     },
+    sides: [
+      { name: "Britain", flags: [{ name: "Britain", src: "/flags/britain.svg" }] },
+      // The Zulu Kingdom flew no flag, so its name stands in for one
+      { name: "The Zulu Kingdom", flags: [{ name: "Zulu Kingdom" }] },
+    ],
     summary:
       "Lord Chelmsford's columns crossed into Zululand to break King Cetshwayo's kingdom. The impis destroyed the camp at Isandlwana and attacked the mission station at Rorke's Drift through the night; Wood's column was routed at Hlobane but held its laager at Khambula the next day, and after Gingindlovu the British came back and burned the royal kraal at Ulundi.",
   },

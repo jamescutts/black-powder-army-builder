@@ -32,8 +32,9 @@ export function CampaignCard({ c }: { c: CampaignSummary }) {
             {c.summary}
           </Text>
         </Stack>
-        <Group justify="flex-end" p="lg" style={{ marginTop: "auto" }}>
-          <Badge color="gray" variant="light" size="lg">
+        <Group justify={c.sides ? "space-between" : "flex-end"} align="flex-end" gap="sm" p="lg" style={{ marginTop: "auto" }}>
+          {c.sides && <CampaignSides sides={c.sides} />}
+          <Badge color="gray" variant="light" size="lg" style={{ marginLeft: "auto" }}>
             Coming soon
           </Badge>
         </Group>
@@ -51,24 +52,24 @@ export function CampaignCard({ c }: { c: CampaignSummary }) {
             {c.name}
           </Text>
         </Link>
-        <Group gap="xs" justify="space-between" wrap="nowrap">
-          <Text size="sm" fw={600} c="brown.8">
-            {c.dates}
-          </Text>
-          {c.forces === 0 && (
-            <Badge color="gray" variant="light" size="sm">
-              Forces to come
-            </Badge>
-          )}
-        </Group>
+        <Text size="sm" fw={600} c="brown.8">
+          {c.dates}
+        </Text>
         <Text size="sm" c="brown.9" style={{ lineHeight: 1.55 }}>
           {c.summary}
         </Text>
       </Stack>
-      {c.sides && (
-        <div style={{ marginTop: "auto", padding: "var(--mantine-spacing-lg)" }}>
-          <CampaignSides sides={c.sides} />
-        </div>
+      {/* Its sides' flags at its foot, with "Forces to come" beside them while it has none, where a campaign
+          still to come has its "Coming soon" */}
+      {(c.sides || c.forces === 0) && (
+        <Group justify={c.sides ? "space-between" : "flex-end"} align="flex-end" gap="sm" p="lg" style={{ marginTop: "auto" }}>
+          {c.sides && <CampaignSides sides={c.sides} />}
+          {c.forces === 0 && (
+            <Badge color="gray" variant="light" size="lg" style={{ marginLeft: "auto" }}>
+              Forces to come
+            </Badge>
+          )}
+        </Group>
       )}
     </Card>
   );
@@ -86,11 +87,18 @@ function CampaignSides({ sides }: { sides: NonNullable<HistoricalCampaign["sides
             </Text>
           )}
           <Group gap={5} wrap="wrap" role="img" aria-label={`${side.name}: ${side.flags.map((f) => f.name).join(", ")}`}>
-            {side.flags.map((flag) => (
-              <span key={flag.name} className="campaign-flag" title={flag.name}>
-                <img src={flag.src} alt="" />
-              </span>
-            ))}
+            {side.flags.map((flag) =>
+              flag.src ? (
+                <span key={flag.name} className="campaign-flag" title={flag.name}>
+                  <img src={flag.src} alt="" />
+                </span>
+              ) : (
+                // A side that flew no flag, by name
+                <span key={flag.name} className="campaign-flag-name">
+                  {flag.name}
+                </span>
+              )
+            )}
           </Group>
         </Group>
       ))}

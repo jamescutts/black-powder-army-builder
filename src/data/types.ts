@@ -702,7 +702,8 @@ export interface HistoricalCampaign {
   dates: string;
   summary: string;
   /** The two sides, each with its nations' flags, shown on the campaign's card: Napoleon's side first */
-  sides?: { name: string; flags: { name: string; src: string }[] }[];
+  /** A side with no flag (the Zulu Kingdom) gives one with no `src`, and its name is shown in its place */
+  sides?: { name: string; flags: { name: string; src?: string }[] }[];
   /** Its chief commanders, with their portraits, shown on its card (from campaign-commanders.json) */
   commanders?: { name: string; portrait?: HistoricalArt }[];
 }
