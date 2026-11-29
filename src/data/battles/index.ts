@@ -227,6 +227,134 @@ const FRANCE = { name: "France", src: "/flags/france.svg" };
  * it breaks of its list's rules.
  */
 const allCampaigns: HistoricalCampaign[] = [
+  // Still to come, from Black Powder's The Last Argument of Kings: army lists without points, so placeholders until
+  // the campaigns' battles are written
+  {
+    id: "spanish-succession",
+    name: "The War of the Spanish Succession",
+    dates: "1701–1714",
+    art: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Louis_Laguerre_%281663-1721%29_and_assistants_-_The_Battle_of_Blenheim%2C_13_August_1704%2C_John_Churchill%2C_1st_Duke_of_Marlborough_%281650-1722%29_and_his_-_RCIN_408442_-_Royal_Collection.jpg/960px-thumbnail.jpg",
+      title: "The Battle of Blenheim",
+      artist: "Louis Laguerre and assistants",
+      date: "c. 1713",
+      page: "https://commons.wikimedia.org/wiki/File:Louis_Laguerre_(1663-1721)_and_assistants_-_The_Battle_of_Blenheim,_13_August_1704,_John_Churchill,_1st_Duke_of_Marlborough_(1650-1722)_and_his_-_RCIN_408442_-_Royal_Collection.jpg",
+    },
+    sides: [
+      { name: "The Grand Alliance", flags: [{ name: "Great Britain", src: "/flags/britain-1707.svg" }, { name: "Austria", src: "/flags/austria.svg" }, { name: "Dutch Republic", src: "/flags/netherlands.svg" }] },
+      { name: "France and its allies", flags: [{ name: "France", src: "/flags/france-bourbon.svg" }, { name: "Spain", src: "/flags/spain-burgundy.svg" }, { name: "Bavaria", src: "/flags/bavaria.svg" }] },
+    ],
+    summary:
+      "When the last Habsburg king of Spain left his crown to a grandson of Louis XIV, Britain, Austria and the Dutch went to war to keep France and Spain apart. Marlborough and Prince Eugene beat the French at Blenheim, Ramillies, Oudenarde and Malplaquet, while the war in Spain swung back and forth until the peace of Utrecht.",
+  },
+  {
+    id: "great-northern-war",
+    name: "The Great Northern War",
+    dates: "1700–1721",
+    art: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Marten%27s_Poltava.jpg/960px-Marten%27s_Poltava.jpg",
+      title: "The Battle of Poltava",
+      artist: "Pierre-Denis Martin",
+      date: "1726",
+      page: "https://commons.wikimedia.org/wiki/File:Marten%27s_Poltava.jpg",
+    },
+    sides: [
+      { name: "Sweden", flags: [{ name: "Sweden", src: "/flags/sweden.svg" }] },
+      { name: "Russia and its allies", flags: [{ name: "Russia", src: "/flags/russia.svg" }, { name: "Saxony", src: "/flags/saxony.svg" }] },
+    ],
+    summary:
+      "Russia, Saxony-Poland and Denmark fell on Sweden and its young king, Charles XII, who beat them one by one, from the snowstorm at Narva to Poland, before marching on Moscow. Peter the Great's new army destroyed his at Poltava, and Russia took Sweden's place as the great power of the north.",
+  },
+  {
+    id: "austrian-succession",
+    name: "The War of the Austrian Succession",
+    dates: "1740–1748",
+    art: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/The_Battle_of_Fontenoy%2C_11th_May_1745.png/960px-The_Battle_of_Fontenoy%2C_11th_May_1745.png",
+      title: "The Battle of Fontenoy",
+      artist: "Horace Vernet",
+      date: "1828",
+      page: "https://commons.wikimedia.org/wiki/File:The_Battle_of_Fontenoy,_11th_May_1745.png",
+    },
+    sides: [
+      { name: "Austria and its allies", flags: [{ name: "Austria", src: "/flags/austria.svg" }, { name: "Great Britain", src: "/flags/britain-1707.svg" }, { name: "Dutch Republic", src: "/flags/netherlands.svg" }] },
+      { name: "Prussia, France and Bavaria", flags: [{ name: "Prussia", src: "/flags/prussia.png" }, { name: "France", src: "/flags/france-bourbon.svg" }, { name: "Bavaria", src: "/flags/bavaria.svg" }] },
+    ],
+    summary:
+      "Frederick the Great seized Silesia from the young Maria Theresa, and France and Bavaria joined in to carve up her inheritance. Frederick's army won at Mollwitz, Hohenfriedberg and Kesselsdorf; in Flanders, Saxe's French beat the British, Hanoverians and Dutch at Fontenoy and took the Austrian Netherlands.",
+  },
+  {
+    id: "jacobite-rising",
+    name: "The Jacobite Rising",
+    dates: "1745–1746",
+    art: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Attributed_to_David_Morier_%281705%5E-70%29_-_An_Incident_in_the_Rebellion_of_1745_-_RCIN_401243_-_Royal_Collection.jpg/960px-Attributed_to_David_Morier_%281705%5E-70%29_-_An_Incident_in_the_Rebellion_of_1745_-_RCIN_401243_-_Royal_Collection.jpg",
+      title: "An Incident in the Rebellion of 1745",
+      artist: "attributed to David Morier",
+      date: "c. 1745–1785",
+      page: "https://commons.wikimedia.org/wiki/File:Attributed_to_David_Morier_(1705%5E-70)_-_An_Incident_in_the_Rebellion_of_1745_-_RCIN_401243_-_Royal_Collection.jpg",
+    },
+    sides: [
+      { name: "Great Britain", flags: [{ name: "Great Britain", src: "/flags/britain-1707.svg" }] },
+      { name: "The Jacobites", flags: [{ name: "Jacobites" }] },
+    ],
+    summary:
+      "Charles Edward Stuart landed in the Highlands to win back his grandfather's throne. His clans routed Cope at Prestonpans and marched as far as Derby before turning back; they beat Hawley at Falkirk, but were destroyed by Cumberland's army on Culloden Moor.",
+  },
+  {
+    id: "seven-years-war",
+    name: "The Seven Years' War in Europe",
+    dates: "1756–1763",
+    art: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Prussian_infantry_advance_at_Leuthen.jpg/960px-Prussian_infantry_advance_at_Leuthen.jpg",
+      title: "Prussian infantry advance at Leuthen",
+      artist: "Carl Röchling",
+      date: "c. 1890",
+      page: "https://commons.wikimedia.org/wiki/File:Prussian_infantry_advance_at_Leuthen.jpg",
+    },
+    sides: [
+      { name: "Prussia and Britain", flags: [{ name: "Prussia", src: "/flags/prussia.png" }, { name: "Great Britain", src: "/flags/britain-1707.svg" }] },
+      { name: "Austria, France, Russia and Sweden", flags: [{ name: "Austria", src: "/flags/austria.svg" }, { name: "France", src: "/flags/france-bourbon.svg" }, { name: "Russia", src: "/flags/russia.svg" }, { name: "Sweden", src: "/flags/sweden.svg" }] },
+    ],
+    summary:
+      "Austria, France and Russia combined to cut Prussia down. Frederick fought them on every side, beating the French at Rossbach and the Austrians at Leuthen within a month and bleeding at Zorndorf and Kunersdorf, while Ferdinand of Brunswick's British and Hanoverians held the French off at Minden, until Russia changed sides and Prussia survived.",
+  },
+  {
+    id: "french-indian-war",
+    name: "The French and Indian War",
+    dates: "1754–1763",
+    art: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Benjamin_West_005.jpg/960px-Benjamin_West_005.jpg",
+      title: "The Death of General Wolfe",
+      artist: "Benjamin West",
+      date: "1770",
+      page: "https://commons.wikimedia.org/wiki/File:Benjamin_West_005.jpg",
+    },
+    sides: [
+      { name: "Britain and its colonies", flags: [{ name: "Great Britain", src: "/flags/britain-1707.svg" }] },
+      { name: "New France", flags: [{ name: "France", src: "/flags/france-bourbon.svg" }] },
+    ],
+    summary:
+      "Britain and France fought for North America through the forests of the Ohio and the lakes, with colonial rangers and Indian allies on both sides. Braddock's column was destroyed on the Monongahela and Abercromby's army at Ticonderoga, before Louisbourg fell and Wolfe beat Montcalm on the Plains of Abraham above Quebec.",
+  },
+  {
+    id: "wars-in-india",
+    name: "The Wars in India",
+    dates: "1746–1763",
+    art: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Robert_Clive_and_Mir_Jafar_after_the_Battle_of_Plassey%2C_1757_by_Francis_Hayman.jpg/960px-Robert_Clive_and_Mir_Jafar_after_the_Battle_of_Plassey%2C_1757_by_Francis_Hayman.jpg",
+      title: "Robert Clive and Mir Jafar after the Battle of Plassey",
+      artist: "Francis Hayman",
+      date: "c. 1760",
+      page: "https://commons.wikimedia.org/wiki/File:Robert_Clive_and_Mir_Jafar_after_the_Battle_of_Plassey,_1757_by_Francis_Hayman.jpg",
+    },
+    sides: [
+      { name: "The British East India Company", flags: [{ name: "Great Britain", src: "/flags/britain-1707.svg" }] },
+      { name: "The French and the Nawab of Bengal", flags: [{ name: "France", src: "/flags/france-bourbon.svg" }, { name: "Nawab of Bengal" }] },
+    ],
+    summary:
+      "The British and French East India companies fought for the Carnatic through rival princes, with sepoys trained in the European way. Clive held Arcot and beat the Nawab of Bengal at Plassey, and Eyre Coote's victory at Wandiwash ended French hopes in India.",
+  },
   // Still to come, from Rebellion!: the book has no points or army lists for its forces to be built from, only
   // scenarios with stats of their own
   {
@@ -479,6 +607,13 @@ export const campaigns: HistoricalCampaign[] = allCampaigns.filter((c) => !HIDDE
  * hidden campaign is left out until it's shown). Every shown campaign must be in one.
  */
 const allEras: HistoricalEra[] = [
+  {
+    id: "age-of-kings",
+    name: "The Age of Kings",
+    years: "1700–1763",
+    summary: "Linear armies of kings and empresses: Marlborough and Charles XII, Frederick the Great and Saxe, the Forty-Five, and the struggle for America and India.",
+    campaignIds: ["spanish-succession", "great-northern-war", "austrian-succession", "jacobite-rising", "seven-years-war", "french-indian-war", "wars-in-india"],
+  },
   {
     id: "age-of-revolution",
     name: "The Age of Revolution",
