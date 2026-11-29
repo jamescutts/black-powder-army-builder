@@ -32,6 +32,8 @@ function StaffRating({ value }: { value: number }) {
 }
 
 function CommanderRow({ c }: { c: SheetCommander }) {
+  // Beside a portrait with no rules under it, his post takes the second line, level with the picture
+  const postBelow = !!c.portrait && c.special.length === 0 && !!c.post;
   return (
     <div className="sheet-commander">
       {c.portrait && <Portrait art={c.portrait} size="sm" />}
@@ -39,8 +41,9 @@ function CommanderRow({ c }: { c: SheetCommander }) {
         <div className="sheet-commander-name">
           <span aria-hidden>★ </span>
           {c.name}
-          {c.post && <span className="sheet-dim"> · {c.post}</span>}
+          {c.post && !postBelow && <span className="sheet-dim"> · {c.post}</span>}
         </div>
+        {postBelow && <div className="sheet-commander-post">{c.post}</div>}
         {c.special.length > 0 && <div className="sheet-rules">{c.special.join(", ")}</div>}
       </div>
       {c.staffRating !== undefined && <StaffRating value={c.staffRating} />}

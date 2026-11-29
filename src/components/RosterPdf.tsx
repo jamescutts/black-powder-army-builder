@@ -174,6 +174,8 @@ function Bullets({ items }: { items: string[] }) {
 }
 
 function Commander({ c, img }: { c: SheetCommander; img?: string }) {
+  // Beside a portrait with no rules under it, his post takes the second line, level with the picture
+  const postBelow = !!img && c.special.length === 0 && !!c.post;
   return (
     <View style={s.cmd} wrap={false}>
       {img && <Image src={img} style={s.cmdPortrait} />}
@@ -182,9 +184,10 @@ function Commander({ c, img }: { c: SheetCommander; img?: string }) {
           <Star />
           <Text style={s.cmdName}>
             {c.name}
-            {c.post && <Text style={[s.dim, { fontSize: 9 }]}> · {c.post}</Text>}
+            {c.post && !postBelow && <Text style={[s.dim, { fontSize: 9 }]}> · {c.post}</Text>}
           </Text>
         </View>
+        {postBelow && <Text style={[s.rules, { marginLeft: 11, fontStyle: "italic" }]}>{c.post}</Text>}
         {c.special.length > 0 && <Text style={[s.rules, { marginLeft: 11 }]}>{c.special.join(", ")}</Text>}
       </View>
       {c.staffRating !== undefined && (
