@@ -439,7 +439,7 @@ function VariantSelect({
 }) {
   if (data.length === 1) {
     return (
-      <Text size="xs" w={rest.w} className="variant-fixed">
+      <Text size="xs" className="variant-fixed">
         {data[0].value}
       </Text>
     );

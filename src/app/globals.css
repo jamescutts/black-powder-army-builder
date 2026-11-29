@@ -788,6 +788,18 @@ body {
 
 .unit-row-plain {
   padding: 0;
+  /* The army commander's rating, points and remove line up with his name box, not the middle of his rules */
+  align-items: start;
+}
+
+.unit-row-plain .unit-row-meta {
+  min-height: 30px;
+  align-items: center;
+}
+
+/* A single Staff Rating shown as text rather than a one-item dropdown (Lee after 1863) */
+.variant-fixed {
+  white-space: nowrap;
 }
 
 .unit-row-info {
