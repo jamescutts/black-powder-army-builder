@@ -150,31 +150,37 @@ export const upcomingSupplements: Supplement[] = [
     id: "last-argument-of-kings",
     name: "The Last Argument of Kings",
     blurb: "Black Powder supplement covering the wars of the 18th century, 1700-1775: Marlborough and Charles XII, Frederick the Great, the Forty-Five, and the struggle for America and India.",
+    link: { label: "The Last Argument of Kings at Warlord Games", url: "https://store.warlordgames.com/products/black-powder-supplement-the-last-argument-of-kings" },
   },
   {
     id: "dark-and-bloody-ground",
     name: "A Dark and Bloody Ground",
     blurb: "Black Powder supplement covering the French and Indian War, 1754-1763: British regulars, provincials and rangers against the French, the Canadian militia and their Indian allies.",
+    link: { label: "A Dark and Bloody Ground at Warlord Games", url: "https://store.warlordgames.com/products/dark-and-bloody-ground-black-powder-supplement" },
   },
   {
     id: "rebellion",
     name: "Rebellion!",
     blurb: "Black Powder supplement covering the American War of Independence, 1775-1783: the British, Loyalists and Hessians against the Continentals, militia and their French allies.",
+    link: { label: "Rebellion! at Warlord Games", url: "https://store.warlordgames.com/products/digital-rebellion-black-powder-supplement-pdf" },
   },
   {
     id: "into-the-valley-of-death",
     name: "Into the Valley of Death",
     blurb: "Black Powder supplement covering the Crimean War, 1854-1856: the British, French, Ottoman and Sardinian armies against Russia, from the Alma to Sevastopol.",
+    link: { label: "Into the Valley of Death at Warlord Games", url: "https://store.warlordgames.com/products/into-the-valley-of-death-the-crimean-war-black-powder-supplement-with-the-trooper-special-miniature" },
   },
   {
     id: "zulu",
     name: "Zulu!",
     blurb: "Black Powder supplement covering the Anglo-Zulu War of 1879, from Isandlwana and Rorke's Drift to Ulundi.",
+    link: { label: "Zulu! at Warlord Games", url: "https://store.warlordgames.com/products/zulu-black-powder-supplement" },
   },
   {
     id: "blood-on-the-nile",
     name: "Blood on the Nile",
     blurb: "Black Powder supplement covering Britain's wars in Egypt and the Sudan, 1882-1898, from Tel-el-Kebir to Omdurman.",
+    link: { label: "Blood on the Nile at Warlord Games", url: "https://store.warlordgames.com/products/blood-on-the-nile-sudan-black-powder-supplement" },
   },
 ];
 

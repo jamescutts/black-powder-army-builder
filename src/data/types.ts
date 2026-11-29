@@ -442,7 +442,10 @@ export interface Supplement {
   community?: boolean;
   /** Who wrote a community supplement, credited in the header of a campaign written from it */
   author?: string;
-  /** Where to get the book (its author's Kickstarter), a button in the header of a campaign written from it */
+  /**
+   * Where to get the book (its Warlord Games store page, or a community book's Kickstarter), a button in the header
+   * of a campaign written from it
+   */
   link?: { label: string; url: string };
   /**
    * In private preview: listed, and its pages, lists and historical forces shown, only for a visitor who has unlocked

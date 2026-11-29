@@ -217,7 +217,8 @@ src/data/supplements/
                 <Table.Td><Code>author</Code>, <Code>link</Code></Table.Td>
                 <Table.Td>
                   A community book&apos;s author, credited in the header of a campaign written from it, and a page to
-                  get the book from (its Kickstarter), shown there as a button.
+                  get the book from, shown there as a button: an official book&apos;s Warlord Games store page, or a
+                  community book&apos;s Kickstarter.
                 </Table.Td>
               </Table.Tr>
               <Table.Tr>

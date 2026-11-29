@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { Anchor, Badge, Breadcrumbs, Button, Card, Container, Group, Paper, SimpleGrid, Stack, Text, Title, Tooltip, VisuallyHidden } from "@mantine/core";
 import { IconAnchor, IconArrowRight, IconBook2, IconChevronLeft, IconExternalLink } from "@tabler/icons-react";
-import { getNation, getSupplement } from "@/data";
+import { getNation, getSupplement, upcomingSupplements } from "@/data";
 import { artStyle } from "./artStyle";
 import { CampaignCard } from "./CampaignCard";
 import { CommunityBadge } from "./CommunityBadge";
@@ -91,8 +91,10 @@ export function CampaignBattles({ campaignId }: { campaignId: string }) {
   const forces = fought.reduce((n, b) => n + b.forces.length, 0);
   // Who wrote the community supplements the campaign was written from (Tim Richardson's Blood in the Sands)
   const authors = [...new Set((campaign.supplements ?? []).flatMap((id) => getSupplement(id)?.author ?? []))];
-  // Where to get the book it was written from, when its author has a page for it
-  const link = (campaign.supplements ?? []).map((id) => getSupplement(id)?.link).find(Boolean);
+  // Where to get the book it was written from (still to come here or not), when it has a page to buy it from
+  const link = (campaign.supplements ?? [])
+    .map((id) => (getSupplement(id) ?? upcomingSupplements.find((u) => u.id === id))?.link)
+    .find(Boolean);
   return (
     <>
       <HistoryHero
@@ -476,7 +478,7 @@ function HistoryHero({
   summary: string;
   /** Figures across the foot: a side's strength in men, with its guns and cavalry beneath, or counts of what's here */
   stats: { value: number | string; label: string; detail?: string }[];
-  /** A page outside the site to send readers to, a button at the right of the figures (the book's Kickstarter) */
+  /** A page outside the site to send readers to, a button at the right of the figures (where to get the book) */
   link?: { label: string; url: string };
 }) {
   const [open, setOpen] = useState(false);
