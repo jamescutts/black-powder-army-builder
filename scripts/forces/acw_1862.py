@@ -838,6 +838,167 @@ FIRST_WINCHESTER = {
     ],
 }
 
+# ================================================================ Seven Pines, 31 May – 1 June 1862
+
+
+def guns_us(names):
+    """Union batteries of 1862, one to a brigade: the list caps the four-gun 3" Rifle and 12 pdr batteries at one
+    each, so they alternate between the six-gun ones"""
+    kinds = ["ue-art-3in6", "ue-art-12pdr6-37"]
+    return [u(kinds[i % 2], n) if n else None for i, n in enumerate(names)]
+
+
+def east_us_force(id_, name, formation, commander, summary, brigades, batteries, notes=(), missing=()):
+    """A Union Eastern force of 1862: brigades as (name, commander, regiments) or built brigades, with a battery each"""
+    built = []
+    for spec, bty in zip(brigades, guns_us(batteries) + [None] * (len(brigades) - len(batteries))):
+        built.append(ue_bde(*spec, bty) if isinstance(spec, tuple) else spec)
+    return acw_force(id_, UE, name, formation, US, summary, built, commander,
+                     notes=[DIVISION, EAST_ARMS_US, EAST_GUNS_US] + list(notes), missing=missing, period="1862")
+
+
+def east_cs_force(id_, name, formation, commander, summary, brigades, notes=(), missing=(), general=None):
+    """A Confederate Eastern force of 1862: brigades as (name, commander, regiments, battery or None) or built brigades"""
+    built = [ce_bde(s[0], s[1], s[2], u("ce-art-6pdr", s[3]) if s[3] else None) if isinstance(s, tuple) else s for s in brigades]
+    return acw_force(id_, CE, name, formation, CS, summary, built, commander,
+                     notes=[DIVISION, EAST_ARMS_CS, EAST_GUNS_CS] + list(notes), missing=missing, period="1862", general=general)
+
+
+MCCLELLAN = "McClellan's Army of the Potomac"
+JOHNSTON = "Johnston's Army of Northern Virginia"
+
+SEVEN_PINES = {
+    "id": "seven-pines", "name": "Seven Pines (Fair Oaks)", "date": "31 May – 1 June 1862", "campaign": ACW,
+    "summary": "With McClellan's army astride the Chickahominy and the river flooded by heavy rain, Johnston struck at the "
+               "two Federal corps south of it, six miles from Richmond. His plan went wrong from the start: Longstreet "
+               "took the wrong road and the attack began hours late. D. H. Hill's division overran Casey's raw division "
+               "at Seven Pines, but Sumner brought Sedgwick's division over the swaying Grapevine Bridge to stop Whiting "
+               "at Fair Oaks, and Johnston was badly wounded at dusk. Renewed attacks on 1 June gained nothing, and the "
+               "next day Robert E. Lee took command of the army.",
+    "sources": [wiki("Battle_of_Seven_Pines_order_of_battle:_Union", "Battle of Seven Pines order of battle: Union"),
+                wiki("Battle_of_Seven_Pines_order_of_battle:_Confederate", "Battle of Seven Pines order of battle: Confederate"),
+                wiki("Battle_of_Seven_Pines", "Battle of Seven Pines")],
+    "forces": [
+        east_us_force(
+            "seven-pines-casey", "Casey's 3rd Division", f"Keyes's IV Corps, {MCCLELLAN}", "Brig-Gen Silas Casey",
+            "The rawest division in the army, holding the most exposed position in its half-built redoubt west of Seven "
+            "Pines. It took the full weight of D. H. Hill's attack, fought for some hours, and was driven back through "
+            "Couch's line, losing its guns and camps.",
+            [("Naglee's 1st Brigade", "Brig-Gen Henry M. Naglee", ["11th Maine", "56th New York", "100th New York", "52nd Pennsylvania", "104th Pennsylvania"]),
+             ("Wessells's 2nd Brigade", "Brig-Gen Henry W. Wessells", ["96th New York", "85th Pennsylvania", "101st Pennsylvania", "103rd Pennsylvania"]),
+             ("Palmer's 3rd Brigade", "Brig-Gen Innis N. Palmer", ["81st New York", "85th New York", "92nd New York", "98th New York"])],
+            ["Battery A, 1st New York Light Artillery", "Battery H, 1st New York Light Artillery", "7th New York Battery"],
+            missing=[("8th New York Battery", "A brigade takes only one battery"),
+                     ("8th Pennsylvania Cavalry", "A single cavalry regiment: a cavalry brigade needs two")]),
+        east_us_force(
+            "seven-pines-couch", "Couch's 1st Division", f"Keyes's IV Corps, {MCCLELLAN}", "Brig-Gen Darius N. Couch",
+            "Held the second line at Seven Pines and was driven back in turn as Hill's men came on; Couch, cut off with "
+            "Abercrombie's brigade, fell back to Fair Oaks station and fought beside Sedgwick into the evening.",
+            [("Peck's 1st Brigade", "Brig-Gen John J. Peck", ["55th New York", "62nd New York", "93rd Pennsylvania", "102nd Pennsylvania"]),
+             ("Abercrombie's 2nd Brigade", "Brig-Gen John J. Abercrombie", ["65th New York", "67th New York", "23rd Pennsylvania", "61st Pennsylvania", "82nd Pennsylvania"]),
+             ("Devens's 3rd Brigade", "Brig-Gen Charles Devens", ["7th Massachusetts", "10th Massachusetts", "36th New York"])],
+            ["Battery C, 1st Pennsylvania Light Artillery", "Battery D, 1st Pennsylvania Light Artillery", "Battery E, 1st Pennsylvania Light Artillery"],
+            missing=[("Battery H, 1st Pennsylvania Light Artillery", "A brigade takes only one battery")]),
+        east_us_force(
+            "seven-pines-kearny", "Kearny's 3rd Division", f"Heintzelman's III Corps, {MCCLELLAN}", "Brig-Gen Philip Kearny",
+            "Hurried forward from the rear in the afternoon of the 31st to shore up Keyes's broken line, Berry's and "
+            "Jameson's brigades fought through the woods south of the Williamsburg road and held there until dark.",
+            [("Jameson's 1st Brigade", "Brig-Gen Charles D. Jameson", ["87th New York", "57th Pennsylvania", "63rd Pennsylvania", "105th Pennsylvania"]),
+             ("Birney's 2nd Brigade", "Col J. H. Hobart Ward", ["3rd Maine", "4th Maine", "38th New York", "40th New York"]),
+             ("Berry's 3rd Brigade", "Brig-Gen Hiram G. Berry", ["2nd Michigan", "3rd Michigan", "5th Michigan", "37th New York"])],
+            [],
+            notes=["Birney, under arrest for his handling of the brigade on the 31st, gave it up to Ward."],
+            missing=[("Kearny's batteries and the 3rd Pennsylvania Cavalry", "Left guarding the White Oak Swamp bridges; not engaged")]),
+        east_us_force(
+            "seven-pines-hooker", "Hooker's 2nd Division", f"Heintzelman's III Corps, {MCCLELLAN}", "Brig-Gen Joseph Hooker",
+            "Came up on the morning of 1 June and drove the Confederates back through the woods south of the railroad, "
+            "the Excelsior Brigade and Grover's brigade leading.",
+            [("Grover's 1st Brigade", "Brig-Gen Cuvier Grover", ["1st Massachusetts", "11th Massachusetts", "2nd New Hampshire", "26th Pennsylvania"]),
+             ("The Excelsior Brigade", "Brig-Gen Daniel E. Sickles", ["70th New York", "71st New York", "72nd New York", "73rd New York", "74th New York"]),
+             ("Patterson's 3rd Brigade", "Brig-Gen Francis E. Patterson", ["5th New Jersey", "8th New Jersey"])],
+            ["Battery D, 1st New York Light Artillery", "4th New York Battery", "6th New York Battery"],
+            missing=[("6th and 7th New Jersey", "Guarding the White Oak Swamp bridges; not engaged"),
+                     ("Battery H, 1st US Artillery", "A brigade takes only one battery")]),
+        east_us_force(
+            "seven-pines-sedgwick", "Sedgwick's 2nd Division", f"Sumner's II Corps, {MCCLELLAN}", "Brig-Gen John Sedgwick",
+            "Sumner marched it over the Grapevine Bridge as the flood rose round it, and it came up at Fair Oaks station "
+            "late on the 31st to stop Whiting's attack on the Federal right; Kirby's Napoleons, dragged through the mud, "
+            "did much of the work.",
+            [("Gorman's 1st Brigade", "Brig-Gen Willis A. Gorman", ["15th Massachusetts", "1st Minnesota", "34th New York", "82nd New York"]),
+             ("Burns's 2nd Brigade", "Brig-Gen William W. Burns", ["69th Pennsylvania", "71st Pennsylvania", "72nd Pennsylvania", "106th Pennsylvania"]),
+             ("Dana's 3rd Brigade", "Brig-Gen Napoleon J. T. Dana", ["19th Massachusetts", "20th Massachusetts", "7th Michigan", "42nd New York"])],
+            ["Battery A, 1st Rhode Island Light Artillery", "Battery I, 1st US Artillery (Kirby)", "Battery B, 1st Rhode Island Light Artillery"],
+            missing=[("Battery G, 1st Rhode Island Light Artillery", "A brigade takes only one battery"),
+                     ("Massachusetts and Minnesota sharpshooter companies", "Single companies, attached to regiments")]),
+        east_us_force(
+            "seven-pines-richardson", "Richardson's 1st Division", f"Sumner's II Corps, {MCCLELLAN}", "Brig-Gen Israel B. Richardson",
+            "Crossed the Chickahominy behind Sedgwick and on the morning of 1 June met Pickett's and Mahone's attacks "
+            "along the railroad, French's and Howard's brigades bearing the brunt; Howard lost his right arm.",
+            [("Howard's 1st Brigade", "Brig-Gen Oliver O. Howard", ["5th New Hampshire", "61st New York", "64th New York", "81st Pennsylvania"]),
+             bde("ue-irish-brigade", "Meagher's Irish Brigade", "Brig-Gen Thomas F. Meagher",
+                 [u("ue-irish-brigade-sb", "63rd New York"), u("ue-irish-brigade-sb", "69th New York"), u("ue-irish-brigade-sb", "88th New York")]),
+             ("French's 3rd Brigade", "Brig-Gen William H. French", ["52nd New York", "57th New York", "66th New York", "53rd Pennsylvania"])],
+            ["Battery B, 1st New York Light Artillery", None, "Batteries A and C, 4th US Artillery"],
+            notes=["Meagher's brigade is the list's Irish Brigade, with the smoothbores its New Yorkers carried."],
+            missing=[("Battery G, 1st New York Light Artillery", "The Irish Brigade takes no battery")]),
+        east_cs_force(
+            "seven-pines-longstreet", "Longstreet's Division", f"Longstreet's right wing, {JOHNSTON}", "Maj-Gen James Longstreet",
+            "Longstreet marched his division down the wrong road, jamming Huger's and delaying the whole attack. Once in, "
+            "Kemper's and Jenkins's brigades backed D. H. Hill's assault on the 31st, Jenkins pushing deep beyond Seven "
+            "Pines; on 1 June Pickett's, Pryor's and Wilcox's fought along the railroad and fell back.",
+            [("Kemper's Brigade", "Col James L. Kemper", ["1st Virginia", "7th Virginia", "11th Virginia", "17th Virginia"], "Rogers's Battery"),
+             ("Jenkins's Brigade", "Col Micah Jenkins",
+              ["5th South Carolina", "6th South Carolina", "4th South Carolina Battalion", "Palmetto Sharpshooters", "1st Louisiana Zouave Battalion"],
+              "Stribling's Battery"),
+             ("Pickett's Brigade", "Brig-Gen George E. Pickett", ["8th Virginia", "18th Virginia", "19th Virginia", "28th Virginia"], "Dearing's Battery"),
+             ("Wilcox's Brigade", "Brig-Gen Cadmus M. Wilcox", ["9th Alabama", "10th Alabama", "11th Alabama", "19th Mississippi"], "Stanard's Howitzers, 3rd Company"),
+             ("Colston's Brigade", "Brig-Gen Raleigh E. Colston", ["3rd Virginia", "13th North Carolina", "14th North Carolina"], None),
+             ("Pryor's Brigade", "Brig-Gen Roger A. Pryor", ["8th Alabama", "14th Alabama", "14th Louisiana", "32nd Virginia"], "Macon's Battery")],
+            notes=["Longstreet is the list's own James Longstreet; R. H. Anderson led the division itself while Longstreet "
+                   "commanded the right wing.",
+                   "Jenkins led R. H. Anderson's brigade. The St. Paul's Foot Rifles were attached to the Zouave battalion."],
+            missing=[("Donaldsonville Artillery and Brown's Howitzers", "The division's own batteries; a brigade takes only one")],
+            general="ce-cmd-longstreet"),
+        east_cs_force(
+            "seven-pines-dh-hill", "D. H. Hill's Division", f"Longstreet's right wing, {JOHNSTON}", "Maj-Gen Daniel H. Hill",
+            "Waited for hours for the signal that never came, then attacked on its own in the early afternoon. Rodes's and "
+            "Garland's brigades stormed Casey's redoubt through the abatis, at heavy cost, and drove the Federals back "
+            "through Seven Pines.",
+            [("Rodes's Brigade", "Brig-Gen Robert E. Rodes",
+              ["5th Alabama", "6th Alabama", "12th Alabama", "12th Mississippi", "4th Virginia Heavy Artillery (as infantry)"], "Carter's Battery"),
+             ("Featherston's Brigade", "Col George B. Anderson", ["27th Georgia", "28th Georgia", "4th North Carolina", "49th Virginia"], "Hardaway's Alabama Battery"),
+             ("Garland's Brigade", "Brig-Gen Samuel Garland Jr",
+              ["5th North Carolina", "23rd North Carolina", "24th Virginia", "38th Virginia", "2nd Florida", "2nd Mississippi Battalion"], "Bondurant's Battery"),
+             ("Rains's Brigade", "Brig-Gen Gabriel J. Rains", ["13th Alabama", "26th Alabama", "6th Georgia", "23rd Georgia"], "Rhett's South Carolina Battery")],
+            notes=["Featherston was ill, and G. B. Anderson led his brigade."],
+            missing=[("Wise's Brigade", "Posted south of the James; not engaged")]),
+        east_cs_force(
+            "seven-pines-huger", "Huger's Division", f"Longstreet's right wing, {JOHNSTON}", "Maj-Gen Benjamin Huger",
+            "Held up for hours by Longstreet's column on its road, it was hardly engaged on the 31st. On 1 June Mahone's "
+            "and Armistead's brigades attacked Richardson along the railroad and were thrown back.",
+            [("Mahone's Brigade", "Brig-Gen William Mahone", ["3rd Alabama", "12th Virginia", "41st Virginia"], None),
+             ("Blanchard's Brigade", "Brig-Gen Albert G. Blanchard", ["3rd Georgia", "4th Georgia", "22nd Georgia", "1st Louisiana"], "Huger's Battery"),
+             ("Armistead's Brigade", "Brig-Gen Lewis A. Armistead", ["9th Virginia", "14th Virginia", "53rd Virginia", "5th Virginia Battalion"], "Turner's Battery")]),
+        east_cs_force(
+            "seven-pines-whiting", "Whiting's Division", f"G. W. Smith's left wing, {JOHNSTON}", "Brig-Gen William H. C. Whiting",
+            "Smith's own division, led by Whiting. Late in the afternoon of the 31st it attacked towards Fair Oaks station "
+            "and ran into Sedgwick's fresh division and Kirby's guns; Hatton was killed, Pettigrew wounded and captured, "
+            "and Johnston, riding forward, was struck down.",
+            [bde("ce-texas-brigade", "Hood's Texas Brigade", "Brig-Gen John B. Hood",
+                 [u("ce-texas-brigade-sb", "18th Georgia"), u("ce-texas-brigade-rm", "1st Texas"),
+                  u("ce-texas-brigade-rm", "4th Texas"), u("ce-texas-brigade-rm", "5th Texas")]),
+             ("Hampton's Brigade", "Brig-Gen Wade Hampton", ["14th Georgia", "19th Georgia", "16th North Carolina", "Hampton's Legion (infantry)"],
+              "Madison Light Artillery (Moody)"),
+             ("Whiting's Brigade", "Col Evander M. Law", ["4th Alabama", "2nd Mississippi", "11th Mississippi", "6th North Carolina"], "Balthis's Battery"),
+             ("Pettigrew's Brigade", "Brig-Gen J. Johnston Pettigrew", ["2nd Arkansas Battalion", "35th Georgia", "22nd North Carolina", "47th Virginia"],
+              "Andrews's Maryland Battery"),
+             ("Hatton's Brigade", "Brig-Gen Robert H. Hatton", ["1st Tennessee", "7th Tennessee", "14th Tennessee"], "Braxton's Battery")],
+            notes=["Hood's brigade is the list's Texas Brigade; the 18th Georgia, which served in it, is one of its "
+                   "Smoothbore regiments. It was little engaged at Seven Pines."],
+            missing=[("A. P. Hill's and Magruder's commands", "North of the Chickahominy and in reserve; not engaged")]),
+    ],
+}
+
 # Generals the book names, at their own ratings: the variant label for a brigade commander, by force
 NAMED = {
     "fort-donelson-floyd": {"Lt-Col Nathan Bedford Forrest": "Nathan Bedford Forrest (Staff rating 9)"},
@@ -868,13 +1029,16 @@ GREEN = {
     "pea-ridge-price": {"Col John B. Clark Jr": 6},
     "kernstown-shields": {"Col Jeremiah C. Sullivan": 7},
     "first-winchester-banks": {None: 7},
+    "seven-pines-casey": {None: 7}, "seven-pines-couch": {"Brig-Gen Charles Devens": 7},
+    "seven-pines-kearny": {"Col J. H. Hobart Ward": 7}, "seven-pines-hooker": {"Brig-Gen Francis E. Patterson": 7},
+    "seven-pines-sedgwick": {"Brig-Gen William W. Burns": 7}, "seven-pines-richardson": {"Brig-Gen William H. French": 7},
     **{f: {who: 6} for f, who in SHILOH_GREEN.items()},
     "mill-springs-thomas": {"Col Samuel P. Carter": 6},
     "mill-springs-crittenden": {"Brig-Gen William H. Carroll": 6},
 }
 
 
-BATTLES = (MILL_SPRINGS, FORT_DONELSON, PEA_RIDGE, KERNSTOWN, SHILOH, FIRST_WINCHESTER)
+BATTLES = (MILL_SPRINGS, FORT_DONELSON, PEA_RIDGE, KERNSTOWN, SHILOH, FIRST_WINCHESTER, SEVEN_PINES)
 
 if __name__ == "__main__":
     for b in BATTLES:

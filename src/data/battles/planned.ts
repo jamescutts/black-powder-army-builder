@@ -320,8 +320,6 @@ lubeck.art = {
 // The American Civil War, in both theatres: still to come until the Glory Hallelujah! lists are written
 const ACW = "american-civil-war";
 
-export const sevenPines = planned("seven-pines", "Seven Pines (Fair Oaks)", "31 May – 1 June 1862", ACW,
-  "Johnston struck the two Federal corps cut off south of the flooded Chickahominy before Richmond; the attacks went in piecemeal, Johnston was badly wounded, and Lee took command of the army.");
 export const crossKeysPortRepublic = planned("cross-keys-port-republic", "Cross Keys and Port Republic", "8–9 June 1862", ACW,
   "Caught between Frémont and Shields, Jackson held off Frémont at Cross Keys with Ewell's division, then beat Shields's vanguard at Port Republic, closing his Valley campaign.");
 export const gainesMill = planned("gaines-mill", "Gaines' Mill", "27 June 1862", ACW,
@@ -394,14 +392,6 @@ export const appomattox = planned("appomattox", "Appomattox Court House", "9 Apr
   "Lee's last attempt to break out westward found the road blocked by Federal infantry, and that afternoon he surrendered the Army of Northern Virginia to Grant.");
 
 // Paintings for the American Civil War's battles still to come
-sevenPines.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Battle_of_Fair_Oaks%2C_Va._May_31st_1862_LCCN90709054.jpg/960px-Battle_of_Fair_Oaks%2C_Va._May_31st_1862_LCCN90709054.jpg",
-  "title": "The Battle of Fair Oaks",
-  "artist": "Currier & Ives",
-  "date": "1862",
-  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Fair_Oaks,_Va._May_31st_1862_LCCN90709054.jpg",
-  "crop": [10, 11, 12.5, 26.5]
-};
 gainesMill.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Battle_of_Gaines%27_Mill_22393u.jpg/960px-Battle_of_Gaines%27_Mill_22393u.jpg",
   "title": "The Battle of Gaines' Mill",
