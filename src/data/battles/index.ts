@@ -1,5 +1,5 @@
 import type { HistoricalBattle, HistoricalCampaign, HistoricalEra, HistoricalForce } from "../types";
-import { getNation, getSupplement, showCommunityLists, upcomingSupplements } from "../index";
+import { getNation, getSupplement, previewOf, upcomingSupplements } from "../index";
 import campaignCommanders from "./campaign-commanders.json";
 import albuera from "./albuera.json";
 import pyramids from "./pyramids.json";
@@ -678,14 +678,29 @@ const HIDDEN_CAMPAIGNS = new Set([
   "jena-1806",
   "poland-1807",
   "danube-1809",
-  // Built only from community lists, so hidden with them
-  ...(showCommunityLists ? [] : ["egypt-1798"]),
 ]);
 
-export const campaigns: HistoricalCampaign[] = allCampaigns.filter((c) => !HIDDEN_CAMPAIGNS.has(c.id)).map((c) => ({
-  ...c,
-  commanders: (campaignCommanders as Record<string, HistoricalCampaign["commanders"]>)[c.id],
-}));
+/** The preview a campaign is in: that of the supplements written for it, when they're all in the same one */
+function campaignPreview(c: HistoricalCampaign): string | undefined {
+  const previews = [...new Set((c.supplements ?? []).map((id) => previewOf(id)))];
+  return previews.length === 1 ? previews[0] : undefined;
+}
+
+/**
+ * Every campaign with a page, those in private preview (Egypt, from Blood in the Sands) included: their pages are
+ * built, but they're only listed for a visitor who has unlocked the preview (lib/preview.ts)
+ */
+export const everyCampaign: HistoricalCampaign[] = allCampaigns.filter((c) => !HIDDEN_CAMPAIGNS.has(c.id)).map((c) => {
+  const preview = campaignPreview(c);
+  return {
+    ...c,
+    commanders: (campaignCommanders as Record<string, HistoricalCampaign["commanders"]>)[c.id],
+    ...(preview ? { preview } : {}),
+  };
+});
+
+/** The campaigns listed for everyone: in Historical forces, on the home page, in search and the sitemap */
+export const campaigns: HistoricalCampaign[] = everyCampaign.filter((c) => !c.preview);
 
 /**
  * The eras the Historical forces page groups its campaigns into, in order, each with the campaigns it shows (a
@@ -709,7 +724,8 @@ const allEras: HistoricalEra[] = [
   {
     id: "napoleonic-wars",
     name: "The Napoleonic Wars",
-    years: showCommunityLists ? "1798–1815" : "1805–1815",
+    years: "1805–1815",
+    yearsWith: { "egypt-1798": "1798–1815" },
     summary: "Napoleon's Grande Armée and the coalitions raised against it, from Spain and Russia to Leipzig, the defence of France and Waterloo.",
     campaignIds: ["egypt-1798", "ulm-austerlitz-1805", "jena-1806", "poland-1807", "danube-1809", "peninsular-war", "russia-1812", "liberation-1813", "france-1814", "hundred-days"],
   },
@@ -723,8 +739,9 @@ const allEras: HistoricalEra[] = [
 ];
 
 /** The eras with campaigns to show, each with them in order */
+/** The eras, each with its campaigns, those in preview included: the page leaves those out unless they're unlocked */
 export const eras: (HistoricalEra & { campaigns: HistoricalCampaign[] })[] = allEras
-  .map((e) => ({ ...e, campaigns: campaigns.filter((c) => e.campaignIds.includes(c.id)) }))
+  .map((e) => ({ ...e, campaigns: everyCampaign.filter((c) => e.campaignIds.includes(c.id)) }))
   .filter((e) => e.campaigns.length > 0);
 
 // Every battle, in the order fought: those with forces written, and those still to come (planned.ts)
@@ -973,12 +990,17 @@ const allBattles: HistoricalBattle[] = [
 
 const schedule = allBattles.filter((b) => !HIDDEN_CAMPAIGNS.has(b.campaign));
 
-// Only the forces whose army lists this build shows (community lists can be switched off)
+// Only the forces whose army lists this build has (an archived list's are left out)
 const shown = schedule.map((b) => ({ ...b, forces: b.forces.filter((f) => getNation(f.nationId)) }));
 
-/** The battles with a page of their own: those with forces to open, and those whose forces are all still to come
- *  but whose order of battle is written */
-export const battles: HistoricalBattle[] = shown.filter((b) => b.forces.length > 0 || (b.toCome?.length ?? 0) > 0);
+const previewCampaigns = new Set(everyCampaign.filter((c) => c.preview).map((c) => c.id));
+
+/** The battles with a page of their own, those of campaigns in preview included: those with forces to open, and
+ *  those whose forces are all still to come but whose order of battle is written */
+export const everyBattle: HistoricalBattle[] = shown.filter((b) => b.forces.length > 0 || (b.toCome?.length ?? 0) > 0);
+
+/** The battles with a page, listed for everyone: not those of a campaign in preview */
+export const battles: HistoricalBattle[] = everyBattle.filter((b) => !previewCampaigns.has(b.campaign));
 
 /** A campaign's battles in order, those still to come (with no forces yet) among them */
 export function scheduleIn(campaignId: string): HistoricalBattle[] {
@@ -991,18 +1013,22 @@ export function isPlanned(battle: HistoricalBattle): boolean {
   return !battle.fleet && battle.forces.length === 0 && (battle.toCome?.length ?? 0) === 0;
 }
 
+/** A campaign by id, one in preview included (its pages check the visitor has unlocked it) */
 export function getCampaign(id: string): HistoricalCampaign | undefined {
-  return campaigns.find((c) => c.id === id);
+  return everyCampaign.find((c) => c.id === id);
 }
 
-/** The campaigns with battles to list, forces or not, each with a page of its own; the rest are still to come */
-export function campaignsWithBattles(): HistoricalCampaign[] {
-  return campaigns.filter((c) => scheduleIn(c.id).length > 0);
+/**
+ * The campaigns with battles to list, forces or not, each with a page of its own; the rest are still to come. Those
+ * listed for everyone, or with `previews`, those in preview too (for building their pages)
+ */
+export function campaignsWithBattles(previews = false): HistoricalCampaign[] {
+  return (previews ? everyCampaign : campaigns).filter((c) => scheduleIn(c.id).length > 0);
 }
 
 /** A campaign's battles, in the order they were fought */
 export function battlesIn(campaignId: string): HistoricalBattle[] {
-  return battles.filter((b) => b.campaign === campaignId);
+  return everyBattle.filter((b) => b.campaign === campaignId);
 }
 
 /** What a campaign's card shows, small enough for the home page to be sent without the battles */
@@ -1063,7 +1089,7 @@ export function getBattle(campaignId: string, battleId: string): HistoricalBattl
 }
 
 export function getForce(id: string): HistoricalForce | undefined {
-  for (const b of battles) {
+  for (const b of everyBattle) {
     const force = b.forces.find((f) => f.id === id);
     if (force) return force;
   }
@@ -1071,12 +1097,12 @@ export function getForce(id: string): HistoricalForce | undefined {
 }
 
 export function battleOf(forceId: string): HistoricalBattle | undefined {
-  return battles.find((b) => b.forces.some((f) => f.id === forceId));
+  return everyBattle.find((b) => b.forces.some((f) => f.id === forceId));
 }
 
 /** One army list's historical forces, with their battles */
 export function forcesFor(nationId: string): { battle: HistoricalBattle; force: HistoricalForce }[] {
-  return battles.flatMap((battle) =>
+  return everyBattle.flatMap((battle) =>
     battle.forces.filter((f) => f.nationId === nationId).map((force) => ({ battle, force }))
   );
 }

@@ -2,10 +2,11 @@
 
 import { Suspense, useEffect } from "react";
 import { useParams, useRouter, useSearchParams } from "next/navigation";
-import { getNation } from "@/data";
+import { getNation, previewOf } from "@/data";
 import { battleOf, getForce } from "@/data/battles";
 import { forceHref } from "@/lib/forces";
 import { ArmyBuilder } from "@/components/ArmyBuilder";
+import { PreviewGate } from "@/components/PreviewGate";
 
 export default function BuilderPage() {
   const params = useParams<{ supplement: string; nation: string }>();
@@ -24,9 +25,11 @@ export default function BuilderPage() {
 
   // Reads which saved list to open from the address (?list=...)
   return (
-    <Suspense>
-      <NationBuilder nationId={params.nation} />
-    </Suspense>
+    <PreviewGate preview={previewOf(nation.supplementId)}>
+      <Suspense>
+        <NationBuilder nationId={params.nation} />
+      </Suspense>
+    </PreviewGate>
   );
 }
 

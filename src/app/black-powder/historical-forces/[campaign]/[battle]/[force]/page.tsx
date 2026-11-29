@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import { ArmyBuilder } from "@/components/ArmyBuilder";
+import { PreviewGate } from "@/components/PreviewGate";
 import { getNation } from "@/data";
 import { getBattle, getCampaign } from "@/data/battles";
 import type { HistoricalForce } from "@/data/types";
@@ -32,6 +33,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
     title: `${force.name} at ${battle.name} · Historical forces`,
     description: `${force.name} as it fought at ${battle.name} (${battle.date})${campaign ? `, in ${campaign.name}` : ""}: a Black Powder force built from the ${nation?.name ?? ""} army list. ${force.summary}`,
     path: forceHref(battle, force),
+    noindex: !!campaign?.preview,
   });
 }
 
@@ -39,8 +41,10 @@ export default async function HistoricalForcePage({ params }: { params: Promise<
   const found = find(await params);
   if (!found) notFound();
   return (
-    <Suspense>
-      <ArmyBuilder nationId={found.force.nationId} forceId={found.force.id} />
-    </Suspense>
+    <PreviewGate preview={getCampaign(found.battle.campaign)?.preview}>
+      <Suspense>
+        <ArmyBuilder nationId={found.force.nationId} forceId={found.force.id} />
+      </Suspense>
+    </PreviewGate>
   );
 }

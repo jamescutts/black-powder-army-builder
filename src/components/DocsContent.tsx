@@ -70,7 +70,7 @@ const TOC = [
   { id: "conditional-slots", label: "Conditional & scaling slots" },
   { id: "brigade-rules", label: "Brigade-level rules" },
   { id: "army-rules", label: "Army-wide rules" },
-  { id: "community-lists", label: "Community lists" },
+  { id: "community-lists", label: "Community supplements" },
   { id: "registering", label: "Registering your files" },
   { id: "checklist", label: "Checklists" },
 ];
@@ -91,7 +91,7 @@ export function DocsContent() {
           </Title>
           <Text c="dimmed" size="sm">
             How the army lists in this builder are structured, and how to add a new supplement,
-            nation, or community list of your own. No code required — every army list is a JSON
+            nation, or community supplement of your own. No code required — every army list is a JSON
             data file.
           </Text>
           <Text size="sm">
@@ -156,11 +156,12 @@ src/data/supplements/
       brunswick.json
       french-army-corps.json
       ...
-  community-lists/
+  blood-in-the-sands/
     supplement.json
     nations/
-      ottoman-empire.json
-      prussia-1806.json
+      army-of-the-orient.json
+      army-of-the-beys.json
+      ...
 `}</CodeBlock>
           <Text size="sm">
             Which supplement a nation belongs to is determined <em>purely by which folder it sits
@@ -172,14 +173,18 @@ src/data/supplements/
 
         <Section id="supplement-file" title="The supplement file">
           <Text size="sm">
-            <Code>supplement.json</Code> is small — it just describes the book (or, for community
-            lists, the collection) that a group of nations belongs to:
+            <Code>supplement.json</Code> is small — it just describes the book that a group of nations
+            belongs to. An official book needs only the first three fields; a community one has more:
           </Text>
           <CodeBlock>{`
 {
-  "id": "community-lists",
-  "name": "Community Lists",
-  "blurb": "Fan-created Black Powder army lists shared by the community, not part of an official Warlord Games supplement. Each list credits its author."
+  "id": "blood-in-the-sands",
+  "name": "Blood in the Sands",
+  "blurb": "Tim Richardson's unofficial supplement for Napoleon's campaign in Egypt and Syria, 1798-1801: ...",
+  "community": true,
+  "author": "Tim Richardson",
+  "link": { "label": "Blood in the Sands on Kickstarter", "url": "https://www.kickstarter.com/projects/..." },
+  "preview": "blood-in-the-sands"
 }
 `}</CodeBlock>
           <Table withTableBorder withColumnBorders verticalSpacing="xs" fz="sm">
@@ -200,7 +205,28 @@ src/data/supplements/
               </Table.Tr>
               <Table.Tr>
                 <Table.Td><Code>blurb</Code></Table.Td>
-                <Table.Td>One or two sentences describing the book/collection.</Table.Td>
+                <Table.Td>One or two sentences describing the book.</Table.Td>
+              </Table.Tr>
+              <Table.Tr>
+                <Table.Td><Code>community</Code></Table.Td>
+                <Table.Td>
+                  <Code>true</Code> for a fan-made book: it&apos;s badged Community in place of Official. See{" "}
+                  <Anchor href="#community-lists" c="brown.7">Community supplements</Anchor>.
+                </Table.Td>
+              </Table.Tr>
+              <Table.Tr>
+                <Table.Td><Code>author</Code>, <Code>link</Code></Table.Td>
+                <Table.Td>
+                  A community book&apos;s author, credited in the header of a campaign written from it, and a page to
+                  get the book from (its Kickstarter), shown there as a button.
+                </Table.Td>
+              </Table.Tr>
+              <Table.Tr>
+                <Table.Td><Code>preview</Code></Table.Td>
+                <Table.Td>
+                  Puts the book in a private preview, by the preview&apos;s id: see{" "}
+                  <Anchor href="#community-lists" c="brown.7">Community supplements</Anchor>.
+                </Table.Td>
               </Table.Tr>
             </Table.Tbody>
           </Table>
@@ -271,10 +297,10 @@ src/data/supplements/
               </Table.Tr>
               <Table.Tr>
                 <Table.Td><Code>attribution</Code></Table.Td>
-                <Table.Td>Community lists only</Table.Td>
+                <Table.Td>Community supplements only</Table.Td>
                 <Table.Td>
                   <Code>{`{ author, sourceUrl? }`}</Code> — credits whoever wrote the list. See{" "}
-                  <Anchor href="#community-lists" c="brown.7">Community lists</Anchor>.
+                  <Anchor href="#community-lists" c="brown.7">Community supplements</Anchor>.
                 </Table.Td>
               </Table.Tr>
               <Table.Tr>
@@ -894,40 +920,42 @@ src/data/supplements/
 `}</CodeBlock>
         </Section>
 
-        <Section id="community-lists" title="Community lists">
+        <Section id="community-lists" title="Community supplements">
           <Text size="sm">
-            Fan-created lists that aren&apos;t from an official Warlord Games supplement go in{" "}
-            <Code>src/data/supplements/community-lists/nations/</Code>. The only difference from
-            an official list is the <Code>attribution</Code> field, which credits the original
-            author and links to their source:
+            A fan-made book with lists of its own, such as Tim Richardson&apos;s Blood in the Sands, is a supplement
+            like any other, marked <Code>&quot;community&quot;: true</Code> in its <Code>supplement.json</Code>. It&apos;s
+            badged Community in place of Official wherever books are named, and its lists say so in the builder, on
+            the roster sheet and in its PDF. Each of its nations credits the author with an{" "}
+            <Code>attribution</Code>:
           </Text>
           <CodeBlock>{`
 {
-  "id": "ottoman-empire",
-  "name": "Ottoman Empire",
-  "attribution": {
-    "author": "Napoleonic Wargames",
-    "sourceUrl": "https://www.youtube.com/watch?v=BphFMuBJvtM"
-  },
+  "id": "army-of-the-orient",
+  "name": "The Army of the Orient",
+  "attribution": { "author": "Tim Richardson (The Napoleonic Wargamer)" },
   ...
 }
 `}</CodeBlock>
           <Text size="sm">
             This shows a &quot;Community list by …&quot; credit on the nation&apos;s card, linking out to{" "}
-            <Code>sourceUrl</Code> (a video, PDF, or forum post) when provided. Everything else —
-            units, brigades, army-wide rules — works exactly the same as an official list.
+            <Code>sourceUrl</Code> (a video, PDF, or forum post) when provided. Everything else — units, brigades,
+            army-wide rules — works exactly the same as an official list.
+          </Text>
+          <SubHeading>Private previews</SubHeading>
+          <Text size="sm">
+            A book can be shown privately before it&apos;s listed, to its author say. Give it{" "}
+            <Code>&quot;preview&quot;: &quot;&lt;id&gt;&quot;</Code> in its <Code>supplement.json</Code>, and add the
+            preview&apos;s id to <Code>src/lib/preview.ts</Code> with the SHA-256 of a code you make up. Its pages,
+            lists and the campaigns written for it are built, but left out of the site&apos;s lists, search and
+            sitemap, and kept out of search engines. A link with the code, such as{" "}
+            <Code>/black-powder/&lt;supplement-id&gt;?preview=&lt;code&gt;</Code>, unlocks it in that browser (local
+            storage), and from then on it&apos;s listed and its pages open there; anyone else finds them not
+            available. The code isn&apos;t kept in the source, but the lists still ship with the site, so a preview
+            is private, not secret. To publish the book, take its <Code>preview</Code> out.
           </Text>
           <Text size="sm">
-            A fan-made book with lists of its own, such as Blood in the Sands, gets a supplement of its own
-            marked <Code>&quot;community&quot;: true</Code> in its <Code>supplement.json</Code>, and is shown with a
-            Community badge in place of Official.
-          </Text>
-          <Text size="sm">
-            Community supplements (Community Lists and Blood in the Sands) are hidden unless the{" "}
-            <Code>NEXT_PUBLIC_SHOW_COMMUNITY_LISTS</Code> environment variable is set to{" "}
-            <Code>true</Code> (see <Code>.env.example</Code>) — set it in whichever environments
-            should show fan-made lists (e.g. a preview/staging deployment), and leave it unset in
-            production until you&apos;re ready to show them there too.
+            The earlier Community Lists (an Ottoman and a Prussian 1806 list) are archived in{" "}
+            <Code>src/data/archive/community-lists</Code>: kept, but not loaded.
           </Text>
         </Section>
 
@@ -947,9 +975,9 @@ src/data/supplements/
             </List.Item>
             <List.Item>
               In <Code>src/data/index.ts</Code>, import <Code>supplement.json</Code> and each
-              nation file, add the supplement to the <Code>supplements</Code> array, and add a{" "}
+              nation file, add the supplement to the <Code>allSupplements</Code> array, and add a{" "}
               <Code>withSupplement(...)</Code> block for its nations, appended to the{" "}
-              <Code>nations</Code> array.
+              <Code>allNations</Code> array.
             </List.Item>
           </List>
           <Text size="sm">
@@ -986,13 +1014,17 @@ src/data/supplements/
             <List.Item>Add one or more nation files as above.</List.Item>
             <List.Item>
               Import the supplement and its nations in <Code>src/data/index.ts</Code>; add the
-              supplement to <Code>supplements</Code> and its nations via{" "}
+              supplement to <Code>allSupplements</Code> and its nations via{" "}
               <Code>withSupplement(...)</Code>.
             </List.Item>
           </List>
-          <SubHeading>Adding a community list</SubHeading>
+          <SubHeading>Adding a community supplement</SubHeading>
           <List size="sm" spacing={4}>
-            <List.Item>Same as &quot;adding a nation&quot;, but under <Code>community-lists/nations/</Code>.</List.Item>
+            <List.Item>
+              Same as &quot;adding a brand-new supplement&quot;, with <Code>&quot;community&quot;: true</Code> (and{" "}
+              <Code>author</Code>, <Code>link</Code> or <Code>preview</Code> as wanted) in its{" "}
+              <Code>supplement.json</Code>.
+            </List.Item>
             <List.Item>
               Include an <Code>attribution</Code> field crediting the original author, with a{" "}
               <Code>sourceUrl</Code> where possible.

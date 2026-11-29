@@ -36,7 +36,8 @@ registerHooks({
   },
 });
 
-const { battles, campaigns, eras } = await import("@/data/battles");
+// Every battle and campaign, those in private preview included
+const { everyBattle: battles, everyCampaign: campaigns, eras } = await import("@/data/battles");
 const { getNation } = await import("@/data");
 const { rosterFromForce } = await import("@/lib/forces");
 const { validateRoster } = await import("@/lib/validate");

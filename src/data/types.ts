@@ -444,6 +444,11 @@ export interface Supplement {
   author?: string;
   /** Where to get the book (its author's Kickstarter), a button in the header of a campaign written from it */
   link?: { label: string; url: string };
+  /**
+   * In private preview: listed, and its pages, lists and historical forces shown, only for a visitor who has unlocked
+   * this preview (by its id) with its code (lib/preview.ts)
+   */
+  preview?: string;
 }
 
 /** Attribution for a fan/community-created army list, as opposed to an official Warlord Games book. */
@@ -709,6 +714,8 @@ export interface HistoricalEra {
   name: string;
   /** e.g. "1805–1815" */
   years: string;
+  /** Its years when a campaign in preview is shown among its own, by the campaign's id, e.g. Egypt's "1798–1815" */
+  yearsWith?: Record<string, string>;
   /** A sentence on what it covers, in our own words */
   summary: string;
   /** Its campaigns' ids, in the order fought */
@@ -735,6 +742,8 @@ export interface HistoricalCampaign {
    * A campaign with none is built from other books' lists, and its page says so
    */
   supplements?: string[];
+  /** Set (not in the data) for a campaign in private preview, by the preview's id: listed only once it's unlocked */
+  preview?: string;
 }
 
 /** A battle whose forces are grouped together under its heading, within its campaign */

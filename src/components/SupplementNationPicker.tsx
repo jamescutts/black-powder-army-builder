@@ -17,7 +17,8 @@ import {
   Title,
 } from "@mantine/core";
 import { IconArrowRight } from "@tabler/icons-react";
-import { supplements, upcomingSupplements, getSupplement, getNationsForSupplement } from "@/data";
+import { allSupplements, upcomingSupplements, getSupplement, getNationsForSupplement } from "@/data";
+import { useUnlockedPreviews } from "@/lib/preview";
 import type { Supplement } from "@/data/types";
 import { CommunityBadge } from "./CommunityBadge";
 import type { Nation } from "@/data/types";
@@ -28,6 +29,9 @@ import type { Nation } from "@/data/types";
  */
 export function SupplementNationPicker({ initialSupplementId }: { initialSupplementId?: string }) {
   const router = useRouter();
+  // Every public supplement, and any in a private preview this browser has unlocked
+  const unlocked = useUnlockedPreviews();
+  const supplements = allSupplements.filter((s) => !s.preview || unlocked?.has(s.preview));
   const initialSupplement = initialSupplementId ? getSupplement(initialSupplementId) ?? null : null;
   const [selectedSupplement, setSelectedSupplement] = useState<Supplement | null>(initialSupplement);
   const [selectedNation, setSelectedNation] = useState<Nation | null>(null);

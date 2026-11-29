@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { BattleForces } from "@/components/HistoricalForces";
-import { battles, getBattle, getCampaign } from "@/data/battles";
+import { PreviewGate } from "@/components/PreviewGate";
+import { everyBattle, getBattle, getCampaign } from "@/data/battles";
 import { battleHref } from "@/lib/forces";
 import { pageMeta } from "@/lib/meta";
 
 // Built ahead of time, so the installed app can save every page for use offline (app/sw.js)
 export function generateStaticParams() {
-  return battles.map((b) => ({ campaign: b.campaign, battle: b.id }));
+  return everyBattle.map((b) => ({ campaign: b.campaign, battle: b.id }));
 }
 
 export async function generateMetadata({
@@ -26,11 +27,16 @@ export async function generateMetadata({
         ? `Black Powder forces as they fought at ${battle.name} (${battle.date}), in ${campaign.name}: ${battle.forces.map((f) => f.name).slice(0, 6).join(", ")}${battle.forces.length > 6 ? " and more" : ""}. Open one as a list of your own.`
         : `The armies at ${battle.name} (${battle.date}), in ${campaign.name}: ${(battle.toCome ?? []).map((f) => f.name).slice(0, 6).join(", ")}${(battle.toCome ?? []).length > 6 ? " and more" : ""}. Their Black Powder forces are still to come.`,
     path: battleHref(battle),
+    noindex: !!campaign.preview,
   });
 }
 
 export default async function BattlePage({ params }: { params: Promise<{ campaign: string; battle: string }> }) {
   const { campaign, battle } = await params;
   if (!getBattle(campaign, battle)) notFound();
-  return <BattleForces campaignId={campaign} battleId={battle} />;
+  return (
+    <PreviewGate preview={getCampaign(campaign)?.preview}>
+      <BattleForces campaignId={campaign} battleId={battle} />
+    </PreviewGate>
+  );
 }

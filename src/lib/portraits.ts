@@ -1,7 +1,7 @@
 import type { HistoricalArt, UnitEntry } from "@/data/types";
 import type { RosterState, RosterUnitLine } from "@/types/army";
 import { commanderOf } from "@/lib/units";
-import { battles, campaigns, getForce } from "@/data/battles";
+import { everyBattle, everyCampaign, getForce } from "@/data/battles";
 import named from "@/data/commander-portraits.json";
 import generals from "@/data/general-portraits.json";
 
@@ -100,7 +100,7 @@ function portraitIndex(): Map<string, NamedPortrait[]> {
     else list.push({ ...key, portrait, nations: new Set(nations), ...(onlyHere ? { onlyHere } : {}) });
     index.set(key.surname, list);
   };
-  for (const battle of battles) {
+  for (const battle of everyBattle) {
     for (const force of battle.forces) {
       // The force's portrait is of its commander, the first of its command
       add(force.command?.[0]?.name, force.portrait, [force.nationId]);
@@ -112,7 +112,7 @@ function portraitIndex(): Map<string, NamedPortrait[]> {
       if (info.portrait) add(info.portrait.title, info.portrait, nations);
     }
   }
-  for (const campaign of campaigns) {
+  for (const campaign of everyCampaign) {
     for (const c of campaign.commanders ?? []) {
       add(c.name, c.portrait);
       if (c.portrait) add(c.portrait.title, c.portrait);

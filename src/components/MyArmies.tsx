@@ -3,8 +3,9 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { ActionIcon, Alert, Badge, Button, Card, Container, Group, Menu, SimpleGrid, Stack, Text, Title } from "@mantine/core";
-import { IconArrowRight, IconCopy, IconDeviceDesktop, IconDots, IconPlus, IconTrash } from "@tabler/icons-react";
-import { getNation, getSupplement } from "@/data";
+import { IconArrowRight, IconCopy, IconDeviceDesktop, IconDots, IconEye, IconPlus, IconTrash } from "@tabler/icons-react";
+import { allSupplements, getNation, getSupplement } from "@/data";
+import { lockPreview, useUnlockedPreviews } from "@/lib/preview";
 import { deleteList, duplicateList, listHref, listSaved, LISTS_CHANGED_EVENT, type SavedList } from "@/lib/storage";
 import { rosterTotal, unitCount } from "@/lib/points";
 import { ConfirmModal } from "@/components/ConfirmModal";
@@ -86,6 +87,8 @@ export function MyArmies() {
           </Text>
         </Alert>
 
+        <UnlockedPreviews />
+
         {lists !== null && shown.length === 0 && (
           <Card withBorder radius="md" padding="xl">
             <Stack gap="sm" align="center" ta="center">
@@ -165,5 +168,38 @@ export function MyArmies() {
         )}
       </Stack>
     </Container>
+  );
+}
+
+/**
+ * The private previews unlocked in this browser (lib/preview.ts), each a way back to its book and a way to lock it
+ * again; nothing when there are none, which is so for almost everyone
+ */
+function UnlockedPreviews() {
+  const unlocked = useUnlockedPreviews();
+  const books = allSupplements.filter((s) => s.preview && unlocked?.has(s.preview));
+  if (books.length === 0) return null;
+  return (
+    <Alert color="green" variant="light" icon={<IconEye size={20} />} title="Private previews" className="preview-note">
+      <Stack gap="xs">
+        <Text size="sm" style={{ lineHeight: 1.55 }}>
+          You&apos;ve been given an early look at {books.length === 1 ? "this book" : "these books"}, which aren&apos;t
+          listed for everyone yet. They show here in this browser only.
+        </Text>
+        {books.map((b) => (
+          <Group key={b.id} gap="sm" wrap="wrap">
+            <Text size="sm" fw={600} fs="italic" c="brown.8">
+              {b.name}
+            </Text>
+            <Button component={Link} href={`/black-powder/${b.id}`} size="compact-sm" color="brown.7" rightSection={<IconArrowRight size={14} />}>
+              Open
+            </Button>
+            <Button size="compact-sm" variant="subtle" color="gray" onClick={() => lockPreview(b.preview!)}>
+              Remove
+            </Button>
+          </Group>
+        ))}
+      </Stack>
+    </Alert>
   );
 }

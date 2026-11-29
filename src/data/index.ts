@@ -42,10 +42,8 @@ import ghConfederateEast from "./supplements/glory-hallelujah/nations/confederat
 import ghUnionWest from "./supplements/glory-hallelujah/nations/union-west.json";
 import ghConfederateWest from "./supplements/glory-hallelujah/nations/confederate-west.json";
 
-// --- Community Lists ---
-import communityListsSupplement from "./supplements/community-lists/supplement.json";
-import clOttomanEmpire from "./supplements/community-lists/nations/ottoman-empire.json";
-import clPrussia1806 from "./supplements/community-lists/nations/prussia-1806.json";
+// The earlier Community Lists (Ottoman Empire, Prussia 1806) are archived in src/data/archive/community-lists, kept
+// but not loaded.
 
 // --- Blood in the Sands (Tim Richardson's fan-made supplement, Napoleon in Egypt 1798-1801) ---
 // Written by scripts/lists/blood_in_the_sands.py: change the tables there and run it, rather than editing these
@@ -70,17 +68,20 @@ function withSupplement(supplementId: string, list: NationSource[]): Nation[] {
  *    block below and append its result to `nations`.
  */
 
-// Community supplements (Community Lists, Blood in the Sands) are unofficial/fan-made and off by default;
-// set NEXT_PUBLIC_SHOW_COMMUNITY_LISTS=true (e.g. in a preview/staging environment) to show them.
-export const showCommunityLists = process.env.NEXT_PUBLIC_SHOW_COMMUNITY_LISTS === "true";
-
-export const supplements: Supplement[] = [
+/**
+ * Every supplement, those in private preview included (Blood in the Sands): their pages are built and their lists can
+ * be opened, but they're only listed for a visitor who has unlocked them with the preview's code (lib/preview.ts).
+ */
+export const allSupplements: Supplement[] = [
   clashOfEaglesSupplement as Supplement,
   albionTriumphant1Supplement as Supplement,
   albionTriumphant2Supplement as Supplement,
   gloryHallelujahSupplement as Supplement,
-  ...(showCommunityLists ? [bloodInTheSandsSupplement as Supplement, communityListsSupplement as Supplement] : []),
+  bloodInTheSandsSupplement as Supplement,
 ];
+
+/** The supplements listed for everyone: in the picker, on the home page, in search and the sitemap */
+export const supplements: Supplement[] = allSupplements.filter((s) => !s.preview);
 
 const clashOfEaglesNations = withSupplement("clash-of-eagles", [
   coeRussia,
@@ -121,11 +122,6 @@ const gloryHallelujahNations = withSupplement("glory-hallelujah", [
   ghConfederateWest,
 ] as unknown as NationSource[]);
 
-const communityListsNations = withSupplement("community-lists", [
-  clOttomanEmpire,
-  clPrussia1806,
-] as NationSource[]);
-
 const bloodInTheSandsNations = withSupplement("blood-in-the-sands", [
   bisArmyOfTheOrient,
   bisArmyOfTheBeys,
@@ -133,13 +129,17 @@ const bloodInTheSandsNations = withSupplement("blood-in-the-sands", [
   bisAbercrombyExpedition,
 ] as unknown as NationSource[]);
 
-export const nations: Nation[] = [
+/** Every army list, those of supplements in preview included */
+export const allNations: Nation[] = [
   ...clashOfEaglesNations,
   ...albionTriumphant1Nations,
   ...albionTriumphant2Nations,
   ...gloryHallelujahNations,
-  ...(showCommunityLists ? [...bloodInTheSandsNations, ...communityListsNations] : []),
+  ...bloodInTheSandsNations,
 ];
+
+/** The army lists listed for everyone: not those of a supplement in preview */
+export const nations: Nation[] = allNations.filter((n) => supplements.some((s) => s.id === n.supplementId));
 
 /**
  * Official supplements still to come: shown in the supplement lists with a "Coming soon" badge, with no army lists
@@ -178,14 +178,21 @@ export const upcomingSupplements: Supplement[] = [
   },
 ];
 
+/** A supplement by id, one in preview included (its pages check the visitor has unlocked it) */
 export function getSupplement(id: string): Supplement | undefined {
-  return supplements.find((s) => s.id === id);
+  return allSupplements.find((s) => s.id === id);
 }
 
+/** An army list by id, one in preview included */
 export function getNation(id: string): Nation | undefined {
-  return nations.find((n) => n.id === id);
+  return allNations.find((n) => n.id === id);
 }
 
 export function getNationsForSupplement(supplementId: string): Nation[] {
-  return nations.filter((n) => n.supplementId === supplementId);
+  return allNations.filter((n) => n.supplementId === supplementId);
+}
+
+/** The preview a supplement (or an army list, by its supplement) is in, by the preview's id, or undefined if it's public */
+export function previewOf(supplementId: string | undefined): string | undefined {
+  return supplementId ? getSupplement(supplementId)?.preview : undefined;
 }

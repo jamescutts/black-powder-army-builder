@@ -8,6 +8,7 @@ import { getNation, getSupplement } from "@/data";
 import { artStyle } from "./artStyle";
 import { CampaignCard } from "./CampaignCard";
 import { CommunityBadge } from "./CommunityBadge";
+import { useUnlockedPreviews } from "@/lib/preview";
 import { BattlePlans } from "./BattlePlans";
 import { CampaignMap, hasCampaignMap, routesAt } from "./CampaignMap";
 import { OrderOfBattle } from "./OrderOfBattle";
@@ -27,6 +28,14 @@ const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one :
  * the campaigns, each a card like My armies' that opens the campaign's own page.
  */
 export function HistoricalCampaigns() {
+  // Each era's public campaigns, and any in a private preview this browser has unlocked (Egypt)
+  const unlocked = useUnlockedPreviews();
+  const shownEras = eras
+    .map((e) => ({ ...e, campaigns: e.campaigns.filter((c) => !c.preview || unlocked?.has(c.preview)) }))
+    .filter((e) => e.campaigns.length > 0);
+  // An era's years reach further back when one of its campaigns in preview is shown (Egypt from 1798)
+  const yearsOf = (era: (typeof shownEras)[number]) =>
+    era.campaigns.map((c) => era.yearsWith?.[c.id]).find(Boolean) ?? era.years;
   return (
     <Container size="xl" py="lg">
       <Stack gap="xl">
@@ -43,7 +52,7 @@ export function HistoricalCampaigns() {
 
         {/* A section for each era, as Fleet Ledger groups its wars: its name, years and a line on it, then its
             campaigns' cards */}
-        {eras.map((era) => (
+        {shownEras.map((era) => (
           <Stack key={era.id} gap="sm" component="section" aria-labelledby={`era-${era.id}`}>
             <Stack gap={4}>
               <Group gap="sm" align="baseline">
@@ -51,7 +60,7 @@ export function HistoricalCampaigns() {
                   {era.name}
                 </Title>
                 <Text size="sm" fw={600} c="brown.7">
-                  {era.years}
+                  {yearsOf(era)}
                 </Text>
               </Group>
               <Text size="sm" c="brown.9" maw={720} style={{ lineHeight: 1.55 }}>
