@@ -421,6 +421,14 @@ atlanta.art = {
   "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Atlanta-Death_of_Gen._James_B._McPherson-July_22d_1864-Army_of_the_Tennessee_engaged_LCCN91482104.jpg",
   "crop": [7, 12.5, 7, 11.5]
 };
+// Only a small copy is on Commons, so it's used as it is
+crater.art = {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Battle_of_the_Crater_by_John_Adams_Elder.jpg",
+  "title": "The Battle of the Crater",
+  "artist": "John Adams Elder",
+  "date": "1869",
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_the_Crater_by_John_Adams_Elder.jpg"
+};
 cedarCreek.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Battle_of_Cedar_Creek_by_Kurz_%26_Allison_%28cropped%29.jpg/960px-Battle_of_Cedar_Creek_by_Kurz_%26_Allison_%28cropped%29.jpg",
   "title": "The Battle of Cedar Creek",
