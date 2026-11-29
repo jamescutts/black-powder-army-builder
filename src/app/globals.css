@@ -3401,15 +3401,12 @@ a.app-list-row:active {
 /* A regiment's own heading inside its brigade's table, with the builder's brown rule down its side */
 .sheet-units .sheet-regiment td {
   font-weight: 600;
+  font-size: var(--mantine-font-size-sm);
   color: var(--mantine-color-brown-7);
 }
 
 /* A regiment's battalions sit under its heading, the rule carried down beside them, as the builder's
    regiment blocks are */
-.sheet-units tr[data-regiment] td {
-  background: rgba(107, 61, 23, 0.04);
-}
-
 .sheet-units tr[data-regiment] td:first-child {
   padding-left: 10px;
   border-left: 3px solid var(--mantine-color-brown-6);
@@ -3538,7 +3535,6 @@ a.app-list-row:active {
   .sheet-units tr[data-regiment] {
     padding-left: 10px;
     border-left: 3px solid var(--mantine-color-brown-6);
-    background: rgba(107, 61, 23, 0.04);
   }
 
   .sheet-units tr[data-regiment] td,

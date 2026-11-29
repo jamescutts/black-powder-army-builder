@@ -114,12 +114,11 @@ const s = StyleSheet.create({
     paddingLeft: 8,
     borderLeftWidth: 2.5,
     borderLeftColor: BROWN,
-    backgroundColor: "#faf6f1",
   },
   regiment: {
     paddingBottom: 2,
     fontWeight: 600,
-    fontSize: 8.5,
+    fontSize: 9.5,
     color: "#6b3d17",
   },
   foot: {
