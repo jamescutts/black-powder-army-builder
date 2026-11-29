@@ -929,6 +929,13 @@ PORTRAITS.update({
     "acw_taliaferro": portrait("William B. Taliaferro, circa 1865.jpg", "William B. Taliaferro", "unknown photographer", "c. 1865", focus="50% 25%"),
     "acw_ransom": portrait("Bust portrait of Major General Robert Ransom, Jr. in uniform.png", "Robert Ransom Jr", "unknown photographer", "1861–1865", focus="50% 25%"),
     "acw_ep_alexander": portrait("EdwardPAlexander.jpg", "E. Porter Alexander", "unknown photographer", focus="50% 25%"),
+    "acw_rw_johnson": portrait("RichardWJohnson.jpg", "Richard W. Johnson", "unknown photographer", "1864", focus="50% 25%"),
+    "acw_negley": portrait("James Scott Negley.jpg", "James S. Negley", "Mathew Brady", "1860–1875", focus="50% 25%"),
+    "acw_jm_palmer": portrait("JohnMPalmer.png", "John M. Palmer", "unknown photographer", "1880–1900", focus="50% 25%"),
+    "acw_van_cleve": portrait("HoratioPVanCleve.jpg", "Horatio P. Van Cleve", "unknown photographer", "1862–1865", focus="50% 25%"),
+    "acw_st_clair_morton": portrait("James St. Clair Morton.jpg", "James St. Clair Morton", "unknown photographer", "1863", focus="50% 25%", small=True),
+    "acw_mccown": portrait("JPMcCown.jpg", "John P. McCown", "unknown photographer", "1861–1865", focus="50% 25%"),
+    "acw_cleburne": portrait("Maj. Gen. Patrick Cleburne.jpg", "Patrick R. Cleburne", "unknown photographer", focus="50% 25%"),
 })
 
 U, C = "Union", "Confederate"
@@ -951,6 +958,7 @@ COMMANDERS.update({
     "corinth": {U: ("Maj-Gen William S. Rosecrans", "acw_rosecrans"), C: ("Maj-Gen Earl Van Dorn, with Maj-Gen Price", "acw_van_dorn")},
     "perryville": {U: ("Maj-Gen Don Carlos Buell", "acw_buell"), C: ("Gen Braxton Bragg", "acw_bragg")},
     "fredericksburg": {U: ("Maj-Gen Ambrose E. Burnside", "acw_burnside"), C: ("Gen Robert E. Lee", "acw_lee")},
+    "stones-river": {U: ("Maj-Gen William S. Rosecrans", "acw_rosecrans"), C: ("Gen Braxton Bragg", "acw_bragg")},
 })
 
 # Each force's commander, by the portrait's key without its "acw_"
@@ -997,6 +1005,10 @@ for _battle, _forces in {
                        "humphreys": "humphreys", "sykes": "sykes", "ap-hill": "ap_hill", "early": "early", "taliaferro": "taliaferro",
                        "dh-hill": "dh_hill", "mclaws": "mclaws", "ransom": "ransom", "rh-anderson": "rh_anderson", "hood": "hood",
                        "artillery": "ep_alexander", "stuart": "stuart"},
+    "stones-river": {"davis": "jc_davis", "johnson": "rw_johnson", "sheridan": "sheridan", "rousseau": "rousseau", "negley": "negley",
+                     "wood": "tj_wood", "palmer": "jm_palmer", "van-cleve": "van_cleve", "stanley": "stanley",
+                     "pioneers": "st_clair_morton", "cheatham": "cheatham", "withers": "withers", "breckinridge": "breckinridge",
+                     "cleburne": "cleburne", "mccown": "mccown", "wheeler": "wheeler"},
 }.items():
     for _force, _key in _forces.items():
         FORCE_PORTRAITS[f"{_battle}-{_force}"] = f"acw_{_key}"

@@ -320,8 +320,6 @@ lubeck.art = {
 // The American Civil War, in both theatres: still to come until the Glory Hallelujah! lists are written
 const ACW = "american-civil-war";
 
-export const stonesRiver = planned("stones-river", "Stones River (Murfreesboro)", "31 December 1862 – 2 January 1863", ACW,
-  "Bragg's dawn attack folded Rosecrans's right back onto the Nashville Pike, but the Federal line held; Breckinridge's charge on 2 January was broken by massed guns and Bragg fell back.");
 export const chancellorsville = planned("chancellorsville", "Chancellorsville", "30 April – 6 May 1863", ACW,
   "Hooker's march round Lee's flank caught him from behind, but Lee split his army again and sent Jackson round the Federal right to rout Howard's corps; the victory cost him Jackson, shot by his own men in the dark.");
 export const championHill = planned("champion-hill", "Champion Hill", "16 May 1863", ACW,
@@ -374,14 +372,6 @@ export const appomattox = planned("appomattox", "Appomattox Court House", "9 Apr
   "Lee's last attempt to break out westward found the road blocked by Federal infantry, and that afternoon he surrendered the Army of Northern Virginia to Grant.");
 
 // Paintings for the American Civil War's battles still to come
-stonesRiver.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Rosecrans_at_Stones_River.jpg/960px-Rosecrans_at_Stones_River.jpg",
-  "title": "Rosecrans at Stones River",
-  "artist": "Kurz & Allison",
-  "date": "1891",
-  "page": "https://commons.wikimedia.org/wiki/File:Rosecrans_at_Stones_River.jpg",
-  "crop": [0, 0, 0, 7.5]
-};
 chancellorsville.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Battle_of_Chancellorsville_LCCN91482103.jpg/960px-Battle_of_Chancellorsville_LCCN91482103.jpg",
   "title": "The Battle of Chancellorsville",
