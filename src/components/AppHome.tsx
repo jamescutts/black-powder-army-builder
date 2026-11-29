@@ -3,7 +3,7 @@
 import Link from "next/link";
 import dynamic from "next/dynamic";
 import { useEffect, useRef, useState } from "react";
-import { ActionIcon, Button, Container, Group, Stack, Text, Title } from "@mantine/core";
+import { ActionIcon, Badge, Button, Container, Group, Stack, Text, Title } from "@mantine/core";
 import { IconArrowUpRight, IconChevronLeft, IconChevronRight, IconInfoCircle, IconPlus, IconTool } from "@tabler/icons-react";
 import { HERO, type HomeArmy, type HomeSupplement } from "@/components/HomeView";
 import { useIsApp } from "@/lib/useIsApp";
@@ -68,7 +68,20 @@ export function AppHome({
             Black Powder books
           </Title>
           <div className="app-list">
-            {supplements.map((s) => (
+            {supplements.map((s) =>
+              s.soon ? (
+                // A book still to come: no page to open yet
+                <div key={s.id} className="app-list-row" data-soon>
+                  <span className="app-list-text">
+                    <Text ff="heading" fw={600} lh={1.25} c="dimmed">
+                      {s.name}
+                    </Text>
+                  </span>
+                  <Badge color="gray" variant="light" size="sm">
+                    Coming soon
+                  </Badge>
+                </div>
+              ) : (
               <Link key={s.id} href={`/black-powder/${s.id}`} className="app-list-row">
                 <span className="app-list-text">
                   <Text ff="heading" fw={600} lh={1.25} c="brown.8">
@@ -80,7 +93,8 @@ export function AppHome({
                 </span>
                 <IconChevronRight size={18} className="app-list-chevron" aria-hidden />
               </Link>
-            ))}
+              ),
+            )}
           </div>
         </Stack>
 

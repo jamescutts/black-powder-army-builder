@@ -39,4 +39,29 @@ export const ARTWORK: Record<string, Artwork> = {
     artist: "Thure de Thulstrup",
     page: "https://commons.wikimedia.org/wiki/File:Thure_de_Thulstrup_-_L._Prang_and_Co._-_Battle_of_Gettysburg_-_Restoration_by_Adam_Cuerden.jpg",
   },
+  // Official supplements still to come
+  "last-argument-of-kings": {
+    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/The_Battle_of_Fontenoy%2C_11th_May_1745.png/960px-The_Battle_of_Fontenoy%2C_11th_May_1745.png",
+    title: "The Battle of Fontenoy",
+    artist: "Horace Vernet",
+    page: "https://commons.wikimedia.org/wiki/File:The_Battle_of_Fontenoy,_11th_May_1745.png",
+  },
+  rebellion: {
+    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/The_Death_of_General_Warren_at_the_Battle_of_Bunker%27s_Hill.jpg/960px-The_Death_of_General_Warren_at_the_Battle_of_Bunker%27s_Hill.jpg",
+    title: "The Death of General Warren at the Battle of Bunker's Hill",
+    artist: "John Trumbull",
+    page: "https://commons.wikimedia.org/wiki/File:The_Death_of_General_Warren_at_the_Battle_of_Bunker%27s_Hill.jpg",
+  },
+  zulu: {
+    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Charles_Edwin_Fripp_%281854-1906%29_-_The_Battle_of_Isandlwana%2C_22_January_1879_-_NAM._1960-11-182_-_National_Army_Museum.jpg/960px-Charles_Edwin_Fripp_%281854-1906%29_-_The_Battle_of_Isandlwana%2C_22_January_1879_-_NAM._1960-11-182_-_National_Army_Museum.jpg",
+    title: "The Battle of Isandlwana",
+    artist: "Charles Edwin Fripp",
+    page: "https://commons.wikimedia.org/wiki/File:Charles_Edwin_Fripp_(1854-1906)_-_The_Battle_of_Isandlwana,_22_January_1879_-_NAM._1960-11-182_-_National_Army_Museum.jpg",
+  },
+  "blood-on-the-nile": {
+    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Battle_of_Abu_Klea%2C_William_Barnes_Wollen.jpg/960px-Battle_of_Abu_Klea%2C_William_Barnes_Wollen.jpg",
+    title: "The Battle of Abu Klea",
+    artist: "William Barnes Wollen",
+    page: "https://commons.wikimedia.org/wiki/File:Battle_of_Abu_Klea,_William_Barnes_Wollen.jpg",
+  },
 };

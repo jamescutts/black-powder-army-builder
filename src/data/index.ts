@@ -126,6 +126,33 @@ export const nations: Nation[] = [
   ...(showCommunityLists ? communityListsNations : []),
 ];
 
+/**
+ * Official supplements still to come: shown in the supplement lists with a "Coming soon" badge, with no army lists
+ * or pages yet. Move one into `supplements` once its lists are written.
+ */
+export const upcomingSupplements: Supplement[] = [
+  {
+    id: "last-argument-of-kings",
+    name: "The Last Argument of Kings",
+    blurb: "Black Powder supplement covering the wars of the 18th century, 1700-1775: Marlborough and Charles XII, Frederick the Great, the Forty-Five, and the struggle for America and India.",
+  },
+  {
+    id: "rebellion",
+    name: "Rebellion!",
+    blurb: "Black Powder supplement covering the American War of Independence, 1775-1783: the British, Loyalists and Hessians against the Continentals, militia and their French allies.",
+  },
+  {
+    id: "zulu",
+    name: "Zulu!",
+    blurb: "Black Powder supplement covering the Anglo-Zulu War of 1879, from Isandlwana and Rorke's Drift to Ulundi.",
+  },
+  {
+    id: "blood-on-the-nile",
+    name: "Blood on the Nile",
+    blurb: "Black Powder supplement covering Britain's wars in Egypt and the Sudan, 1882-1898, from Tel-el-Kebir to Omdurman.",
+  },
+];
+
 export function getSupplement(id: string): Supplement | undefined {
   return supplements.find((s) => s.id === id);
 }

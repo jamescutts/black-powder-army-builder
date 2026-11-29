@@ -5,6 +5,7 @@ import { flushSync } from "react-dom";
 import { useRouter } from "next/navigation";
 import {
   Box,
+  Badge,
   Button,
   Card,
   Center,
@@ -16,7 +17,7 @@ import {
   Title,
 } from "@mantine/core";
 import { IconArrowRight } from "@tabler/icons-react";
-import { supplements, getSupplement, getNationsForSupplement } from "@/data";
+import { supplements, upcomingSupplements, getSupplement, getNationsForSupplement } from "@/data";
 import type { Supplement } from "@/data/types";
 import type { Nation } from "@/data/types";
 
@@ -116,6 +117,22 @@ export function SupplementNationPicker({ initialSupplementId }: { initialSupplem
                   </Card>
                 );
               })}
+              {/* The official books still to come, which can't be picked yet */}
+              {upcomingSupplements.map((supplement) => (
+                <Card key={supplement.id} withBorder radius="md" padding="lg" className="picker-card" data-soon aria-disabled>
+                  <Stack gap={6} align="center">
+                    <Text fw={600} fz="md" c="dimmed" ta="center" style={{ lineHeight: 1.3 }}>
+                      {supplement.name}
+                    </Text>
+                    <Text size="xs" c="dimmed" ta="center" style={{ lineHeight: 1.5 }}>
+                      {supplement.blurb}
+                    </Text>
+                    <Badge color="gray" variant="light" size="sm" mt={4}>
+                      Coming soon
+                    </Badge>
+                  </Stack>
+                </Card>
+              ))}
             </SimpleGrid>
           </Stack>
 

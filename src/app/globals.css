@@ -156,6 +156,17 @@ body {
   outline-offset: 2px;
 }
 
+/* A book still to come: nothing to open yet, so it stays still on hover */
+.picker-card.picker-card[data-soon] {
+  cursor: default;
+}
+
+.picker-card.picker-card[data-soon]:hover {
+  border-color: var(--mantine-color-default-border);
+  box-shadow: none;
+  transform: none;
+}
+
 
 
 /* Print styles: only show modal content */
@@ -2196,6 +2207,10 @@ a.app-list-row:active {
 
 .home-card:hover .home-card-photo img {
   transform: scale(calc(var(--art-zoom, 1) * 1.03));
+}
+
+.home-card[data-soon]:hover .home-card-photo img {
+  transform: scale(var(--art-zoom, 1));
 }
 
 /* The rule set card: picture on the left, text on the right, once there's room */

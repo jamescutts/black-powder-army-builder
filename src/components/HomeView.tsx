@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { Anchor, Box, Button, Card, Container, Grid, Group, SimpleGrid, Stack, Text, Title } from "@mantine/core";
+import { Anchor, Badge, Box, Button, Card, Container, Grid, Group, SimpleGrid, Stack, Text, Title } from "@mantine/core";
 import { IconArrowRight, IconDownload } from "@tabler/icons-react";
 import { ARTWORK } from "@/data/artwork";
 import { useInstallApp } from "@/components/InstallApp";
@@ -32,6 +32,8 @@ export interface HomeSupplement {
   name: string;
   blurb: string;
   armies: number;
+  /** An official book still to come: no army lists or page yet */
+  soon?: boolean;
 }
 
 /** An army to link to directly from the home page */
@@ -237,13 +239,19 @@ function RulesetCard({ r }: { r: HomeRuleset }) {
 }
 
 function SupplementCard({ s }: { s: HomeSupplement }) {
-  return (
-    <Card component={Link} href={`/black-powder/${s.id}`} withBorder radius="md" padding={0} className="picker-card home-card">
+  const body = (
+    <>
       <CardPhoto id={s.id} />
       <Stack gap={6} p="md" style={{ flex: 1 }}>
-        <Text size="xs" c="dimmed" fw={600}>
-          {plural(s.armies, "army list", "army lists")}
-        </Text>
+        {s.soon ? (
+          <Badge color="gray" variant="light" size="sm" style={{ alignSelf: "flex-start" }}>
+            Coming soon
+          </Badge>
+        ) : (
+          <Text size="xs" c="dimmed" fw={600}>
+            {plural(s.armies, "army list", "army lists")}
+          </Text>
+        )}
         <Text ff="heading" fw={600} fz="lg" lh={1.25} c="brown.8">
           {s.name}
         </Text>
@@ -251,6 +259,16 @@ function SupplementCard({ s }: { s: HomeSupplement }) {
           {s.blurb}
         </Text>
       </Stack>
+    </>
+  );
+  // A book still to come has no page to open, so its card isn't a link
+  return s.soon ? (
+    <Card withBorder radius="md" padding={0} className="picker-card home-card" data-soon>
+      {body}
+    </Card>
+  ) : (
+    <Card component={Link} href={`/black-powder/${s.id}`} withBorder radius="md" padding={0} className="picker-card home-card">
+      {body}
     </Card>
   );
 }

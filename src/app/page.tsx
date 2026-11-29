@@ -1,8 +1,8 @@
-import { supplements, nations, getNation, getNationsForSupplement, getSupplement } from "@/data";
+import { supplements, upcomingSupplements, nations, getNation, getNationsForSupplement, getSupplement } from "@/data";
 import { campaignSummary, campaigns } from "@/data/battles";
 import { RULESETS } from "@/data/rulesets";
 import type { Nation } from "@/data/types";
-import { HomeView } from "@/components/HomeView";
+import { HomeView, type HomeSupplement } from "@/components/HomeView";
 import { AppHome } from "@/components/AppHome";
 import { AppSwitch } from "@/components/AppSwitch";
 import { SITE_DESCRIPTION, pageMeta } from "@/lib/meta";
@@ -30,12 +30,14 @@ export default function HomePage() {
     armies: nations.length,
     unitTypes: nations.reduce((sum, n) => sum + n.units.length, 0),
   };
-  const supplementSummaries = supplements.map((s) => ({
+  const supplementSummaries: HomeSupplement[] = supplements.map((s) => ({
     id: s.id,
     name: s.name,
     blurb: s.blurb,
     armies: getNationsForSupplement(s.id).length,
   }));
+  // The official books still to come follow, marked as coming
+  supplementSummaries.push(...upcomingSupplements.map((s) => ({ id: s.id, name: s.name, blurb: s.blurb, armies: 0, soon: true })));
 
   const rulesets = RULESETS.map((r) => ({
     ...r,
