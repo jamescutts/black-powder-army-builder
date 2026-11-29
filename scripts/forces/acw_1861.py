@@ -51,9 +51,11 @@ def ce_bde(name, commander, regiments, battery=None):
     return bde("ce-infantry-brigade", name, commander, units)
 
 
-def acw_force(id_, nation, name, formation, side, summary, brigades, commander=None, notes=(), missing=(), period="1861"):
+def acw_force(id_, nation, name, formation, side, summary, brigades, commander=None, notes=(), missing=(), period="1861",
+              general=None):
+    """A force; `general` is a named commander's unit (the book's Jackson), in place of a plain Commanding General"""
     prefix = {"union-east": "ue", "confederate-east": "ce", "union-west": "uw", "confederate-west": "cw"}[nation]
-    general = f"{prefix}-commanding-general"
+    general = general or f"{prefix}-commanding-general"
     f = force(id_, nation, name, formation, side, summary, brigades, command=[cmd(general, commander)], notes=list(notes))
     f["period"] = period
     if missing:

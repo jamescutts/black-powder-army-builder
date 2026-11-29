@@ -1,0 +1,299 @@
+{
+  "id": "kernstown",
+  "name": "First Kernstown",
+  "date": "23 March 1862",
+  "campaign": "american-civil-war",
+  "summary": "Told by Ashby's scouts that only a rearguard was left at Winchester, Jackson attacked south of the town with his small army, tired from a long march, and found Shields's whole division there. Jackson sent his brigades round the Federal right along Sandy Ridge, where they fought behind a stone wall until their ammunition gave out; when Garnett ordered the Stonewall Brigade back without leave, the line collapsed. It was Jackson's only defeat, but it alarmed Washington into keeping troops in the Valley that McClellan had counted on.",
+  "sources": [
+    {
+      "label": "First Battle of Kernstown order of battle: Union (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Battle_of_Kernstown_order_of_battle:_Union"
+    },
+    {
+      "label": "First Battle of Kernstown order of battle: Confederate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Battle_of_Kernstown_order_of_battle:_Confederate"
+    },
+    {
+      "label": "First Battle of Kernstown (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Battle_of_Kernstown"
+    }
+  ],
+  "forces": [
+    {
+      "id": "kernstown-shields",
+      "nationId": "union-east",
+      "name": "Shields's Division",
+      "formation": "Banks's V Corps",
+      "side": "Union",
+      "summary": "Shields had been wounded the evening before, and Kimball fought the battle. When Jackson's brigades appeared on Sandy Ridge, Tyler's brigade went in against the stone wall and was held, until Kimball's and Sullivan's regiments came up on its flank and broke the Confederate line at dusk.",
+      "notes": [
+        "Shields, wounded the day before, directed the battle from his bed in Winchester; Kimball, the senior colonel in the field, leads the division as its Commanding General, and his own brigade too.",
+        "No order of battle gives each regiment's arms. By 1862 most of the Union's Eastern regiments had rifled muskets, and the list allows few smoothbores, so they're shown as Rifled Musket Infantry at Stamina 2.",
+        "The orders of battle don't give the batteries' guns; the 1862 list has no 6 pdrs, so they're 3\" Rifle and 12 pdr batteries, one to each brigade.",
+        "The Ohio and Pennsylvania cavalry companies are one regiment here; the list allows one Smoothbore Carbine regiment, so the others are Rifled Carbine Cavalry.",
+        "Commanders are at Staff Rating 8, the default for historical forces, except as the 1862 list requires its green generals: Col Jeremiah C. Sullivan at 7."
+      ],
+      "command": [
+        {
+          "unit": "ue-commanding-general",
+          "name": "Col Nathan Kimball",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Kimball's 1st Brigade",
+          "commander": {
+            "name": "Col Nathan Kimball",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "14th Indiana"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "4th Ohio"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "8th Ohio"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "67th Ohio"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "84th Pennsylvania"
+            },
+            {
+              "unit": "ue-art-3in6",
+              "name": "Battery H, 1st Ohio Light Artillery (Huntington)"
+            }
+          ]
+        },
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Sullivan's 2nd Brigade",
+          "commander": {
+            "name": "Col Jeremiah C. Sullivan",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "5th Ohio"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "13th Indiana"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "62nd Ohio"
+            },
+            {
+              "unit": "ue-art-12pdr6-37",
+              "name": "Battery L, 1st Ohio Light Artillery (Robinson)"
+            }
+          ]
+        },
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Tyler's 3rd Brigade",
+          "commander": {
+            "name": "Col Erastus B. Tyler",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "7th Indiana"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "7th Ohio"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "29th Ohio"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "110th Pennsylvania"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "1st West Virginia"
+            },
+            {
+              "unit": "ue-art-3in",
+              "name": "Battery E, 4th US Artillery (Clark)"
+            }
+          ]
+        },
+        {
+          "type": "ue-cavalry-brigade",
+          "name": "Brodhead's Cavalry",
+          "commander": {
+            "name": "Col Thornton F. Brodhead",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-cav-rc-s2",
+              "name": "1st Michigan Cavalry"
+            },
+            {
+              "unit": "ue-cav-sbc-s2",
+              "name": "1st West Virginia Cavalry"
+            },
+            {
+              "unit": "ue-cav-rc-s2",
+              "name": "1st Ohio and 1st Pennsylvania Cavalry companies"
+            }
+          ]
+        }
+      ],
+      "period": "1862",
+      "missing": [
+        {
+          "name": "39th Illinois",
+          "reason": "Not engaged"
+        },
+        {
+          "name": "Jenks's and Keeper's West Virginia batteries",
+          "reason": "A brigade takes only one battery"
+        },
+        {
+          "name": "Cole's, Firey's and Horner's Maryland cavalry companies",
+          "reason": "Single companies, too few for a regiment"
+        }
+      ]
+    },
+    {
+      "id": "kernstown-jackson",
+      "nationId": "confederate-east",
+      "name": "Jackson's Valley Army",
+      "formation": "Valley District, Department of Northern Virginia",
+      "side": "Confederate",
+      "summary": "Jackson's small army marched forty miles in two days to catch what it thought was a rearguard. Fulkerson's brigade and the Stonewall Brigade went up Sandy Ridge and held a stone wall against Tyler's and Kimball's attacks all afternoon, until their cartridges ran out and Garnett pulled the Stonewall Brigade back. Jackson had Garnett arrested for it.",
+      "notes": [
+        "No order of battle gives each regiment's arms. Many of the Confederates still carried smoothbores in early 1862, so they're shown as Smoothbore Musket Infantry at Stamina 2 unless noted.",
+        "Jackson is the list's own Thomas J.",
+        "The Stonewall Brigade's list takes at most three smoothbore regiments, so the 27th and 33rd are its Rifled ones, as at First Bull Run.",
+        "The orders of battle don't give the batteries' guns; they're 6 pdr smoothbores.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "ce-cmd-jackson",
+          "name": "Maj-Gen Thomas J. Jackson",
+          "variant": "Staff rating 9"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ce-stonewall-brigade",
+          "name": "The Stonewall Brigade",
+          "commander": {
+            "name": "Brig-Gen Richard B. Garnett",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-stonewall-brigade-sb",
+              "name": "2nd Virginia"
+            },
+            {
+              "unit": "ce-stonewall-brigade-sb",
+              "name": "4th Virginia"
+            },
+            {
+              "unit": "ce-stonewall-brigade-sb",
+              "name": "5th Virginia"
+            },
+            {
+              "unit": "ce-stonewall-brigade-rm",
+              "name": "27th Virginia"
+            },
+            {
+              "unit": "ce-stonewall-brigade-rm",
+              "name": "33rd Virginia"
+            },
+            {
+              "unit": "ce-stonewall-brigade-bty",
+              "name": "Rockbridge Artillery (McLaughlin)"
+            }
+          ]
+        },
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Burks's 2nd Brigade",
+          "commander": {
+            "name": "Col Jesse S. Burks",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "21st Virginia"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "42nd Virginia"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "1st Virginia Battalion (Irish)"
+            },
+            {
+              "unit": "ce-art-6pdr",
+              "name": "Hampden Artillery (Marye)"
+            }
+          ]
+        },
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Fulkerson's 3rd Brigade",
+          "commander": {
+            "name": "Col Samuel V. Fulkerson",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "23rd Virginia"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "37th Virginia"
+            },
+            {
+              "unit": "ce-art-6pdr",
+              "name": "Danville Artillery (Lanier)"
+            }
+          ]
+        }
+      ],
+      "period": "1862",
+      "missing": [
+        {
+          "name": "7th Virginia Cavalry (Ashby) and Chew's Battery",
+          "reason": "A single cavalry regiment, though a very large one: a cavalry brigade needs two"
+        },
+        {
+          "name": "West Augusta and Alleghany Artilleries",
+          "reason": "Listed with the Stonewall Brigade, which takes only one battery"
+        },
+        {
+          "name": "48th Virginia and Pleasants's Battery",
+          "reason": "Not engaged"
+        }
+      ]
+    }
+  ]
+}

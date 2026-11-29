@@ -320,8 +320,6 @@ lubeck.art = {
 // The American Civil War, in both theatres: still to come until the Glory Hallelujah! lists are written
 const ACW = "american-civil-war";
 
-export const kernstown = planned("kernstown", "First Kernstown", "23 March 1862", ACW,
-  "Jackson attacked what he took for a rearguard south of Winchester and was beaten by Shields's division, yet the blow kept Federal troops in the Shenandoah and away from McClellan.");
 export const shiloh = planned("shiloh", "Shiloh", "6–7 April 1862", ACW,
   "Albert Sidney Johnston fell on Grant's camps by Pittsburg Landing at dawn and drove them back to the river past the Hornet's Nest before he was killed; Buell's army came up overnight and the Federals retook the field next day.");
 export const firstWinchester = planned("first-winchester", "First Winchester", "25 May 1862", ACW,

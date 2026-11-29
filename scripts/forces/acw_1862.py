@@ -385,6 +385,94 @@ PEA_RIDGE = {
     ],
 }
 
+# ================================================================ First Kernstown, 23 March 1862
+
+UE = "union-east"
+CE = "confederate-east"
+
+
+def ue_bde(name, commander, regiments, battery=None):
+    units = [r if isinstance(r, dict) else u("ue-inf-rm-s2", r) for r in regiments] + ([battery] if battery else [])
+    return bde("ue-infantry-brigade", name, commander, units)
+
+
+def ce_bde(name, commander, regiments, battery=None):
+    units = [r if isinstance(r, dict) else u("ce-inf-sb-s2", r) for r in regiments] + ([battery] if battery else [])
+    return bde("ce-infantry-brigade", name, commander, units)
+
+
+EAST_ARMS_US = ("No order of battle gives each regiment's arms. By 1862 most of the Union's Eastern regiments had rifled "
+                "muskets, and the list allows few smoothbores, so they're shown as Rifled Musket Infantry at Stamina 2.")
+EAST_ARMS_CS = ("No order of battle gives each regiment's arms. Many of the Confederates still carried smoothbores in "
+                "early 1862, so they're shown as Smoothbore Musket Infantry at Stamina 2 unless noted.")
+
+KERNSTOWN = {
+    "id": "kernstown", "name": "First Kernstown", "date": "23 March 1862", "campaign": ACW,
+    "summary": "Told by Ashby's scouts that only a rearguard was left at Winchester, Jackson attacked south of the town with "
+               "his small army, tired from a long march, and found Shields's whole division there. Jackson sent his "
+               "brigades round the Federal right along Sandy Ridge, where they fought behind a stone wall until their "
+               "ammunition gave out; when Garnett ordered the Stonewall Brigade back without leave, the line collapsed. "
+               "It was Jackson's only defeat, but it alarmed Washington into keeping troops in the Valley that McClellan "
+               "had counted on.",
+    "sources": [wiki("First_Battle_of_Kernstown_order_of_battle:_Union", "First Battle of Kernstown order of battle: Union"),
+                wiki("First_Battle_of_Kernstown_order_of_battle:_Confederate", "First Battle of Kernstown order of battle: Confederate"),
+                wiki("First_Battle_of_Kernstown", "First Battle of Kernstown")],
+    "forces": [
+        acw_force(
+            "kernstown-shields", UE, "Shields's Division", "Banks's V Corps", US,
+            "Shields had been wounded the evening before, and Kimball fought the battle. When Jackson's brigades appeared "
+            "on Sandy Ridge, Tyler's brigade went in against the stone wall and was held, until Kimball's and Sullivan's "
+            "regiments came up on its flank and broke the Confederate line at dusk.",
+            [ue_bde("Kimball's 1st Brigade", "Col Nathan Kimball", ["14th Indiana", "4th Ohio", "8th Ohio", "67th Ohio", "84th Pennsylvania"],
+                    u("ue-art-3in6", "Battery H, 1st Ohio Light Artillery (Huntington)")),
+             ue_bde("Sullivan's 2nd Brigade", "Col Jeremiah C. Sullivan", ["5th Ohio", "13th Indiana", "62nd Ohio"],
+                    u("ue-art-12pdr6-37", "Battery L, 1st Ohio Light Artillery (Robinson)")),
+             ue_bde("Tyler's 3rd Brigade", "Col Erastus B. Tyler", ["7th Indiana", "7th Ohio", "29th Ohio", "110th Pennsylvania", "1st West Virginia"],
+                    u("ue-art-3in", "Battery E, 4th US Artillery (Clark)")),
+             bde("ue-cavalry-brigade", "Brodhead's Cavalry", "Col Thornton F. Brodhead",
+                 [u("ue-cav-rc-s2", "1st Michigan Cavalry"), u("ue-cav-sbc-s2", "1st West Virginia Cavalry"),
+                  u("ue-cav-rc-s2", "1st Ohio and 1st Pennsylvania Cavalry companies")])],
+            "Col Nathan Kimball",
+            notes=["Shields, wounded the day before, directed the battle from his bed in Winchester; Kimball, the senior "
+                   "colonel in the field, leads the division as its Commanding General, and his own brigade too.",
+                   EAST_ARMS_US,
+                   "The orders of battle don't give the batteries' guns; the 1862 list has no 6 pdrs, so they're 3\" Rifle "
+                   "and 12 pdr batteries, one to each brigade.",
+                   "The Ohio and Pennsylvania cavalry companies are one regiment here; the list allows one Smoothbore "
+                   "Carbine regiment, so the others are Rifled Carbine Cavalry."],
+            period="1862",
+            missing=[("39th Illinois", "Not engaged"),
+                     ("Jenks's and Keeper's West Virginia batteries", "A brigade takes only one battery"),
+                     ("Cole's, Firey's and Horner's Maryland cavalry companies", "Single companies, too few for a regiment")],
+        ),
+        acw_force(
+            "kernstown-jackson", CE, "Jackson's Valley Army", "Valley District, Department of Northern Virginia", CS,
+            "Jackson's small army marched forty miles in two days to catch what it thought was a rearguard. Fulkerson's "
+            "brigade and the Stonewall Brigade went up Sandy Ridge and held a stone wall against Tyler's and Kimball's "
+            "attacks all afternoon, until their cartridges ran out and Garnett pulled the Stonewall Brigade back. Jackson "
+            "had Garnett arrested for it.",
+            [bde("ce-stonewall-brigade", "The Stonewall Brigade", "Brig-Gen Richard B. Garnett",
+                 [u("ce-stonewall-brigade-sb", "2nd Virginia"), u("ce-stonewall-brigade-sb", "4th Virginia"),
+                  u("ce-stonewall-brigade-sb", "5th Virginia"), u("ce-stonewall-brigade-rm", "27th Virginia"),
+                  u("ce-stonewall-brigade-rm", "33rd Virginia"), u("ce-stonewall-brigade-bty", "Rockbridge Artillery (McLaughlin)")]),
+             ce_bde("Burks's 2nd Brigade", "Col Jesse S. Burks", ["21st Virginia", "42nd Virginia", "1st Virginia Battalion (Irish)"],
+                    u("ce-art-6pdr", "Hampden Artillery (Marye)")),
+             ce_bde("Fulkerson's 3rd Brigade", "Col Samuel V. Fulkerson", ["23rd Virginia", "37th Virginia"],
+                    u("ce-art-6pdr", "Danville Artillery (Lanier)"))],
+            "Maj-Gen Thomas J. Jackson",
+            notes=[EAST_ARMS_CS,
+                   "Jackson is the list's own Thomas J. \"Stonewall\" Jackson, at Staff Rating 9.",
+                   "The Stonewall Brigade's list takes at most three smoothbore regiments, so the 27th and 33rd are its "
+                   "Rifled ones, as at First Bull Run.",
+                   "The orders of battle don't give the batteries' guns; they're 6 pdr smoothbores."],
+            period="1862", general="ce-cmd-jackson",
+            missing=[("7th Virginia Cavalry (Ashby) and Chew's Battery", "A single cavalry regiment, though a very large one: a cavalry brigade needs two"),
+                     ("West Augusta and Alleghany Artilleries", "Listed with the Stonewall Brigade, which takes only one battery"),
+                     ("48th Virginia and Pleasants's Battery", "Not engaged")],
+        ),
+    ],
+}
+
 # Generals the book names, at their own ratings: the variant label for a brigade commander, by force
 NAMED = {
     "fort-donelson-floyd": {"Lt-Col Nathan Bedford Forrest": "Nathan Bedford Forrest (Staff rating 9)"},
@@ -412,12 +500,13 @@ GREEN = {
     "pea-ridge-mcculloch": {"Brig-Gen James M. McIntosh": 6},
     "pea-ridge-pike": {None: 6},
     "pea-ridge-price": {"Col John B. Clark Jr": 6},
+    "kernstown-shields": {"Col Jeremiah C. Sullivan": 7},
     "mill-springs-thomas": {"Col Samuel P. Carter": 6},
     "mill-springs-crittenden": {"Brig-Gen William H. Carroll": 6},
 }
 
 
-BATTLES = (MILL_SPRINGS, FORT_DONELSON, PEA_RIDGE)
+BATTLES = (MILL_SPRINGS, FORT_DONELSON, PEA_RIDGE, KERNSTOWN)
 
 if __name__ == "__main__":
     for b in BATTLES:
