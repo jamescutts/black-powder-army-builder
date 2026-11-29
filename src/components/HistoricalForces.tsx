@@ -12,7 +12,7 @@ import { CampaignMap, hasCampaignMap, routesAt } from "./CampaignMap";
 import { OrderOfBattle } from "./OrderOfBattle";
 import { battlePlaces, campaignMaps } from "@/data/battles/geo";
 import { battleStrengths } from "@/data/battles/strengths";
-import { battlesIn, campaignSummary, eras, getCampaign, isPlanned, scheduleIn } from "@/data/battles";
+import { battlesIn, campaignBooks, campaignSummary, eras, getCampaign, isPlanned, scheduleIn } from "@/data/battles";
 import type { HistoricalArt, HistoricalBattle, HistoricalForce } from "@/data/types";
 import { battleHref, campaignHref, forceHref, HISTORICAL_FORCES_PATH, rosterFromForce } from "@/lib/forces";
 import { nationForPeriod } from "@/lib/periods";
@@ -86,6 +86,7 @@ export function CampaignBattles({ campaignId }: { campaignId: string }) {
         trail={[{ href: HISTORICAL_FORCES_PATH, label: "Historical forces" }]}
         title={campaign.name}
         dates={campaign.dates}
+        books={campaignBooks(campaign)}
         summary={campaign.summary}
         stats={[
           { value: fought.length, label: fought.length === 1 ? "battle" : "battles" },
@@ -351,6 +352,7 @@ function HistoryHero({
   trail,
   title,
   dates,
+  books = [],
   summary,
   stats,
 }: {
@@ -358,6 +360,8 @@ function HistoryHero({
   trail: { href: string; label: string }[];
   title: string;
   dates: string;
+  /** The supplements that cover it, by name, named under its dates */
+  books?: string[];
   summary: string;
   /** Figures across the foot: a side's strength in men, with its guns and cavalry beneath, or counts of what's here */
   stats: { value: number | string; label: string; detail?: string }[];
@@ -390,6 +394,17 @@ function HistoryHero({
           <Text fw={600} size="sm" className="history-hero-dates">
             {dates}
           </Text>
+          {books.length > 0 && (
+            <Text size="sm" className="history-hero-books">
+              From{" "}
+              {books.map((b, i) => (
+                <span key={b}>
+                  {i > 0 && (i === books.length - 1 ? " and " : ", ")}
+                  <em>{b}</em>
+                </span>
+              ))}
+            </Text>
+          )}
           <div>
             <Text className="home-hero-lead history-hero-lead" data-open={open || undefined}>
               {summary}
