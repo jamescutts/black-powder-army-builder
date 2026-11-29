@@ -664,12 +664,12 @@ fiveForks.art = {
   "crop": [9.5, 11, 8, 23.5]
 };
 sailorsCreek.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/April_6._Custer_ready_for_his_3rd_charge_at_Sailors_Creek_1865_LCCN2004660781.jpg/960px-April_6._Custer_ready_for_his_3rd_charge_at_Sailors_Creek_1865_LCCN2004660781.jpg",
-  "title": "Custer Ready for His Third Charge at Sailor's Creek",
-  "artist": "Alfred Waud",
-  "date": "1865",
-  "page": "https://commons.wikimedia.org/wiki/File:April_6._Custer_ready_for_his_3rd_charge_at_Sailors_Creek_1865_LCCN2004660781.jpg",
-  "crop": [2, 3.5, 2.5, 3]
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/The_capture_of_Ewell%27s_Corps.jpg/960px-The_capture_of_Ewell%27s_Corps.jpg",
+  "title": "The Capture of Ewell's Corps",
+  "artist": "after Alfred Waud",
+  "date": "1887",
+  "page": "https://commons.wikimedia.org/wiki/File:The_capture_of_Ewell%27s_Corps.jpg",
+  "crop": [0, 0, 0, 9]
 };
 appomattox.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Lee_Surrendering_to_Grant_at_Appomattox_SAAM-1981.139_1.jpg/960px-Lee_Surrendering_to_Grant_at_Appomattox_SAAM-1981.139_1.jpg",
