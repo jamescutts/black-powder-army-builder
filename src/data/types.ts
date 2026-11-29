@@ -688,7 +688,7 @@ export interface HistoricalArt {
    * For a scan that shows the paper, border or caption round the picture: how much to trim off each edge, as
    * percentages of its width and height, [left, top, right, bottom]
    */
-  crop?: [number, number, number, number];
+  crop?: number[];
 }
 
 /** A campaign, whose battles are listed under its heading, e.g. The Hundred Days */
