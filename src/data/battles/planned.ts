@@ -320,8 +320,6 @@ lubeck.art = {
 // The American Civil War, in both theatres: still to come until the Glory Hallelujah! lists are written
 const ACW = "american-civil-war";
 
-export const millSprings = planned("mill-springs", "Mill Springs", "19 January 1862", ACW,
-  "Thomas beat back Crittenden's attack in the rain in eastern Kentucky; Zollicoffer was killed and the eastern end of the Confederate line in Kentucky gave way.");
 export const fortDonelson = planned("fort-donelson", "Fort Donelson", "11–16 February 1862", ACW,
   "Grant's army and Foote's gunboats closed on the Cumberland River fort; the garrison broke out, was ordered back in, and Buckner surrendered some twelve thousand men on Grant's terms.");
 export const peaRidge = planned("pea-ridge", "Pea Ridge", "7–8 March 1862", ACW,
@@ -406,14 +404,6 @@ export const appomattox = planned("appomattox", "Appomattox Court House", "9 Apr
   "Lee's last attempt to break out westward found the road blocked by Federal infantry, and that afternoon he surrendered the Army of Northern Virginia to Grant.");
 
 // Paintings for the American Civil War's battles still to come
-millSprings.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Battle_of_Somerset_or_Mill_Springs%2C_Harper%27s_Weekly.jpg/960px-Battle_of_Somerset_or_Mill_Springs%2C_Harper%27s_Weekly.jpg",
-  "title": "The Battle of Mill Springs",
-  "artist": "Harper's Weekly",
-  "date": "1862",
-  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Somerset_or_Mill_Springs,_Harper%27s_Weekly.jpg",
-  "crop": [3, 6.5, 3.5, 7.5]
-};
 fortDonelson.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Battle_of_Fort_Donelson-Capture_of_Generals_S.B._Buckner_and_his_army%2C_February_16th_1862_LCCN91482118.jpg/960px-Battle_of_Fort_Donelson-Capture_of_Generals_S.B._Buckner_and_his_army%2C_February_16th_1862_LCCN91482118.jpg",
   "title": "The Battle of Fort Donelson",

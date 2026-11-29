@@ -1,0 +1,250 @@
+{
+  "id": "mill-springs",
+  "name": "Mill Springs",
+  "date": "19 January 1862",
+  "campaign": "american-civil-war",
+  "summary": "Crittenden, his small army camped with its back to the flooded Cumberland, marched through a night of rain to attack Thomas's division at Logan's Cross Roads before it could be reinforced. The attack, made with flintlock muskets that misfired in the wet, broke against the 10th Indiana and 4th Kentucky; Zollicoffer, short-sighted, rode up to a Federal colonel in the smoke and was shot dead. A bayonet charge by the 9th Ohio turned the Confederate left, and Crittenden's army fled back over the river, leaving its guns and wagons. It was the first real Union victory of the war in the West.",
+  "sources": [
+    {
+      "label": "Battle of Mill Springs order of battle: Union (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Mill_Springs_order_of_battle:_Union"
+    },
+    {
+      "label": "Battle of Mill Springs order of battle: Confederate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Mill_Springs_order_of_battle:_Confederate"
+    },
+    {
+      "label": "Battle of Mill Springs (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Mill_Springs"
+    }
+  ],
+  "forces": [
+    {
+      "id": "mill-springs-thomas",
+      "nationId": "union-west",
+      "name": "Thomas's First Division",
+      "formation": "Buell's Army of the Ohio",
+      "side": "Union",
+      "summary": "Met the Confederate dawn attack at Logan's Cross Roads with Manson's two regiments, fed McCook's and Carter's brigades into the line as they came up, and broke the Confederate left with the 9th Ohio's bayonet charge. It followed the beaten army to its entrenchments at Beech Grove, which were found empty next morning.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms, so they're shown as Smoothbore Musket Infantry at Stamina 2 unless noted.",
+        "The orders of battle don't give the batteries' guns, so they're shown as 6 pdr smoothbores.",
+        "The three batteries were listed with Carter's brigade; one goes to each brigade here.",
+        "Commanders are at Staff Rating 8, the default for historical forces, except as the 1862 list requires its green generals: Col Samuel P. Carter at 6."
+      ],
+      "command": [
+        {
+          "unit": "uw-commanding-general",
+          "name": "Brig-Gen George H. Thomas",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "uw-infantry-brigade",
+          "name": "Manson's 2nd Brigade",
+          "commander": {
+            "name": "Col Mahlon D. Manson",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "10th Indiana"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "4th Kentucky"
+            },
+            {
+              "unit": "uw-art-6pdr",
+              "name": "Battery C, 1st Ohio Light Artillery (Kenny)"
+            }
+          ]
+        },
+        {
+          "type": "uw-infantry-brigade",
+          "name": "McCook's 3rd Brigade",
+          "commander": {
+            "name": "Col Robert L. McCook",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "2nd Minnesota"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "9th Ohio"
+            },
+            {
+              "unit": "uw-art-6pdr",
+              "name": "9th Ohio Battery (Wetmore)"
+            }
+          ]
+        },
+        {
+          "type": "uw-infantry-brigade",
+          "name": "Carter's 12th Brigade",
+          "commander": {
+            "name": "Col Samuel P. Carter",
+            "variant": "Staff rating 6"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "12th Kentucky"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "1st Tennessee"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "2nd Tennessee"
+            },
+            {
+              "unit": "uw-art-6pdr",
+              "name": "Battery B, 1st Ohio Light Artillery (Standart)"
+            }
+          ]
+        }
+      ],
+      "period": "1862",
+      "missing": [
+        {
+          "name": "1st Kentucky Cavalry (Wolford, four companies)",
+          "reason": "A single cavalry regiment: a cavalry brigade needs two"
+        },
+        {
+          "name": "10th Kentucky, 14th Ohio and the regiments near Somerset",
+          "reason": "Came up only for the pursuit to Beech Grove"
+        }
+      ]
+    },
+    {
+      "id": "mill-springs-crittenden",
+      "nationId": "confederate-west",
+      "name": "Crittenden's Division",
+      "formation": "District of East Tennessee",
+      "side": "Confederate",
+      "summary": "Marched nine miles through the rain in the night to attack Thomas. Zollicoffer's brigade went in first and drove back the Federal pickets, but its old flintlocks would barely fire in the wet. After Zollicoffer was killed, Carroll's brigade came up to join the fight, and the whole line gave way to the Federal counter-attack.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "The orders of battle don't give the batteries' guns, so they're shown as 6 pdr smoothbores.",
+        "Most of the Confederates carried old flintlock muskets, so the infantry is Smoothbore Musket Infantry at Stamina 2, but the 15th Mississippi, which bore the brunt of the fighting, is at Stamina 3 as the list needs one large regiment.",
+        "The two cavalry battalions, with Carroll's brigade, weren't a brigade of their own. The 1862 list allows only one Shotguns and Pistols regiment, so McClellan's is Smoothbore Carbine Cavalry.",
+        "Commanders are at Staff Rating 8, the default for historical forces, except as the 1862 list requires its green generals: Brig-Gen William H. Carroll at 6."
+      ],
+      "command": [
+        {
+          "unit": "cw-commanding-general",
+          "name": "Maj-Gen George B. Crittenden",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "cw-infantry-brigade",
+          "name": "Zollicoffer's 1st Brigade",
+          "commander": {
+            "name": "Brig-Gen Felix K. Zollicoffer",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "cw-inf-sb-s3",
+              "name": "15th Mississippi"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "19th Tennessee"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "20th Tennessee"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "25th Tennessee"
+            },
+            {
+              "unit": "cw-art-6pdr",
+              "name": "Rutledge's Tennessee Battery"
+            }
+          ]
+        },
+        {
+          "type": "cw-infantry-brigade",
+          "name": "Carroll's 2nd Brigade",
+          "commander": {
+            "name": "Brig-Gen William H. Carroll",
+            "variant": "Staff rating 6"
+          },
+          "units": [
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "16th Alabama"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "17th Tennessee"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "28th Tennessee"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "29th Tennessee"
+            }
+          ]
+        },
+        {
+          "type": "cw-cavalry-brigade",
+          "name": "Branner's and McClellan's Cavalry",
+          "commander": {
+            "name": "Lt-Col Benjamin M. Branner",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "cw-cav-sp-s2",
+              "name": "4th Tennessee Cavalry Battalion (Branner)"
+            },
+            {
+              "unit": "cw-cav-sbc-s2",
+              "name": "5th Tennessee Cavalry Battalion (McClellan)"
+            }
+          ]
+        }
+      ],
+      "period": "1862",
+      "missing": [
+        {
+          "name": "Caswell Artillery (McClung)",
+          "reason": "Not engaged"
+        },
+        {
+          "name": "Bledsoe's, Sanders's and Roberts's cavalry companies",
+          "reason": "Single companies, too few for a regiment"
+        }
+      ]
+    }
+  ],
+  "art": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Battle_of_Somerset_or_Mill_Springs%2C_Harper%27s_Weekly.jpg/960px-Battle_of_Somerset_or_Mill_Springs%2C_Harper%27s_Weekly.jpg",
+    "title": "The Battle of Mill Springs",
+    "artist": "Harper's Weekly",
+    "date": "1862",
+    "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Somerset_or_Mill_Springs,_Harper%27s_Weekly.jpg",
+    "crop": [
+      3,
+      6.5,
+      3.5,
+      7.5
+    ]
+  }
+}

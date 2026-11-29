@@ -335,23 +335,8 @@ WILSONS_CREEK = {
     ],
 }
 
-ART = {
-    "first-bull-run": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/First_Battle_of_Bull_Run_Kurz_%26_Allison_%28cropped%29.jpg/960px-First_Battle_of_Bull_Run_Kurz_%26_Allison_%28cropped%29.jpg",
-        "title": "The Battle of Bull Run",
-        "artist": "Kurz & Allison",
-        "date": "1889",
-        "page": "https://commons.wikimedia.org/wiki/File:First_Battle_of_Bull_Run_Kurz_%26_Allison_(cropped).jpg",
-    },
-    "wilsons-creek": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Battle_of_Wilson%27s_Creek-Aug._10%2C_1861-Union_%28Gen._Lyon%29_..._Conf._%28Gen._McCulloch%29_..._LCCN91482217.jpg/960px-Battle_of_Wilson%27s_Creek-Aug._10%2C_1861-Union_%28Gen._Lyon%29_..._Conf._%28Gen._McCulloch%29_..._LCCN91482217.jpg",
-        "title": "The Battle of Wilson's Creek",
-        "artist": "Kurz & Allison",
-        "date": "1893",
-        "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Wilson%27s_Creek-Aug._10,_1861-Union_(Gen._Lyon)_..._Conf._(Gen._McCulloch)_..._LCCN91482217.jpg",
-        "crop": [8, 12.5, 8, 14.5],
-    },
-}
+# Each battle's painting, moved from planned.ts by acw_promote.py
+ART = json.loads((Path(__file__).resolve().parent / "acw_art.json").read_text())
 
 # The 1861 lists' green generals: the Union must field one at Staff Rating 6 and one at 7, the Confederates one at
 # 7. Each force's are those whose handling of the day best fits it; None names the force's Commanding General.
@@ -376,9 +361,10 @@ GREEN.update({
 STANDARD = "Commanders are at Staff Rating 8, the default for historical forces."
 
 
-def green(battle):
+def green(battle, table=None):
+    table = GREEN if table is None else table
     for f in battle["forces"]:
-        lower = GREEN.get(f["id"])
+        lower = table.get(f["id"])
         if not lower:
             continue
         said = []
@@ -392,7 +378,7 @@ def green(battle):
             line["variant"] = f"Staff rating {rating}"
             said.append(f"{who} at {rating}")
         f["notes"] = [n for n in f["notes"] if n != STANDARD] + [
-            f"Commanders are at Staff Rating 8, the default for historical forces, except as the 1861 list requires "
+            f"Commanders are at Staff Rating 8, the default for historical forces, except as the {f['period']} list requires "
             f"its green generals: {' and '.join(said)}."]
 
 
