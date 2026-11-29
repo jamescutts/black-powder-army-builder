@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { DisclaimerModal } from "@/components/DisclaimerModal";
-import { PreviewUnlockedModal } from "@/components/PreviewUnlockedModal";
 import { pageMeta } from "@/lib/meta";
 
 // The supplement picker's details; supplements and armies below set their own
@@ -15,7 +14,6 @@ export default function BlackPowderLayout({ children }: { children: React.ReactN
   return (
     <>
       <DisclaimerModal />
-      <PreviewUnlockedModal />
       {children}
     </>
   );

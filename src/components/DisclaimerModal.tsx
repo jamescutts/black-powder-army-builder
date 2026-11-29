@@ -6,18 +6,6 @@ import { IconExternalLink } from "@tabler/icons-react";
 
 const STORAGE_KEY = "bp-disclaimer-acknowledged-at";
 const EXPIRY_MS = 7 * 24 * 60 * 60 * 1000; // 7 days
-/** Sent when the disclaimer is acknowledged, so a modal waiting on it (a preview just unlocked) can open */
-export const DISCLAIMER_ACKNOWLEDGED_EVENT = "bp-disclaimer-acknowledged";
-
-/** Whether the disclaimer has been acknowledged in the last week, so it won't open */
-export function disclaimerAcknowledged(): boolean {
-  try {
-    const acknowledgedAt = Number(localStorage.getItem(STORAGE_KEY));
-    return Number.isFinite(acknowledgedAt) && acknowledgedAt > 0 && Date.now() - acknowledgedAt < EXPIRY_MS;
-  } catch {
-    return false;
-  }
-}
 
 export function DisclaimerModal() {
   const [opened, setOpened] = useState(false);
@@ -45,7 +33,6 @@ export function DisclaimerModal() {
       // ignore write failures
     }
     setOpened(false);
-    window.dispatchEvent(new Event(DISCLAIMER_ACKNOWLEDGED_EVENT));
   }
 
   return (

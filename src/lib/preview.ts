@@ -4,8 +4,9 @@ import { useMemo, useSyncExternalStore } from "react";
 
 /**
  * Private previews: a supplement (with its army lists and historical forces) that isn't listed yet, shown only to
- * those given a link with its code, e.g. /black-powder/blood-in-the-sands?preview=<code>. Opening a page with the code
- * unlocks the preview in that browser (local storage), and from then on it's listed and its pages open there.
+ * those given a link to My armies with its code, /armies?preview=<code>. Opening it unlocks the preview in that
+ * browser (local storage), and from then on it's listed and its pages open there. A code on any other page does
+ * nothing.
  *
  * Each preview is kept here as the SHA-256 of its code, not the code itself, so reading the site's source doesn't give
  * it away. A supplement joins a preview with `"preview": "<id>"` in its supplement.json; its campaigns follow it.
@@ -49,10 +50,11 @@ async function sha256(text: string): Promise<string> {
 
 const notify = () => listeners.forEach((l) => l());
 
-/** Once, on first use in the browser: a ?preview= code in the address unlocks the preview it's the code for */
+/** Once, on first use in the browser: on My armies, a ?preview= code in the address unlocks the preview it's for */
 function checkAddress() {
   if (checking !== "no") return;
-  const code = new URLSearchParams(window.location.search).get("preview")?.trim();
+  const onMyArmies = window.location.pathname.replace(/\/$/, "") === "/armies";
+  const code = onMyArmies ? new URLSearchParams(window.location.search).get("preview")?.trim() : undefined;
   if (!code || !crypto?.subtle) {
     checking = "done";
     return;

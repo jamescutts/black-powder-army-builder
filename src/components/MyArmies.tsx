@@ -3,11 +3,10 @@
 import Link from "next/link";
 import { Fragment, useEffect, useState, useSyncExternalStore } from "react";
 import { ActionIcon, Badge, Button, Card, CloseButton, Container, Divider, Group, Menu, Paper, SimpleGrid, Stack, Text, Title } from "@mantine/core";
-import { IconArrowRight, IconBook2, IconCopy, IconDeviceDesktop, IconDots, IconEye, IconPlus, IconTrash } from "@tabler/icons-react";
-import { allSupplements, getNation, getNationsForSupplement, getSupplement } from "@/data";
-import { everyCampaign } from "@/data/battles";
-import { campaignHref } from "@/lib/forces";
-import { CommunityBadge } from "./CommunityBadge";
+import { IconArrowRight, IconCopy, IconDeviceDesktop, IconDots, IconEye, IconPlus, IconTrash } from "@tabler/icons-react";
+import { allSupplements, getNation, getSupplement } from "@/data";
+import { PreviewBookRow } from "./PreviewBookRow";
+import { PreviewUnlockedModal } from "./PreviewUnlockedModal";
 import { lockPreview, useUnlockedPreviews } from "@/lib/preview";
 import { deleteList, duplicateList, listHref, listSaved, LISTS_CHANGED_EVENT, type SavedList } from "@/lib/storage";
 import { rosterTotal, unitCount } from "@/lib/points";
@@ -120,6 +119,7 @@ export function MyArmies() {
         )}
 
         <UnlockedPreviews />
+        <PreviewUnlockedModal />
 
         {lists !== null && shown.length === 0 && (
           <Card withBorder radius="md" padding="xl">
@@ -226,55 +226,12 @@ function UnlockedPreviews() {
           </Text>
         </Stack>
       </Group>
-      {books.map((b) => {
-        const lists = getNationsForSupplement(b.id).length;
-        // The historical campaigns written from it (Egypt and Syria, from Blood in the Sands)
-        const campaigns = everyCampaign.filter((c) => c.supplements?.includes(b.id));
-        return (
-          <Fragment key={b.id}>
-            <Divider className="preview-card-divider" />
-            <Group justify="space-between" align="center" gap="sm" p="md" wrap="wrap">
-              <Stack gap={2} style={{ minWidth: 0 }}>
-                <Group gap="xs" align="center" wrap="wrap">
-                  <Text ff="heading" fw={600} fz="lg" c="brown.8" lh={1.25}>
-                    {b.name}
-                  </Text>
-                  {b.community && <CommunityBadge size="xs" />}
-                </Group>
-                <Text size="xs" c="dimmed">
-                  {[b.author && `by ${b.author}`, plural(lists, "army list", "army lists")].filter(Boolean).join(" · ")}
-                </Text>
-              </Stack>
-              <Group gap="xs" wrap="wrap">
-                <Button
-                  component={Link}
-                  href={`/black-powder/${b.id}`}
-                  size="xs"
-                  color="brown.7"
-                  rightSection={<IconArrowRight size={14} aria-hidden />}
-                >
-                  Build an army
-                </Button>
-                {campaigns.map((c) => (
-                  <Button
-                    key={c.id}
-                    component={Link}
-                    href={campaignHref(c.id)}
-                    size="xs"
-                    variant="default"
-                    leftSection={<IconBook2 size={14} aria-hidden />}
-                  >
-                    {c.name}
-                  </Button>
-                ))}
-                <Button size="xs" variant="subtle" color="gray" onClick={() => lockPreview(b.preview!)}>
-                  Remove
-                </Button>
-              </Group>
-            </Group>
-          </Fragment>
-        );
-      })}
+      {books.map((b) => (
+        <Fragment key={b.id}>
+          <Divider className="preview-card-divider" />
+          <PreviewBookRow book={b} onRemove={() => lockPreview(b.preview!)} />
+        </Fragment>
+      ))}
     </Card>
   );
 }

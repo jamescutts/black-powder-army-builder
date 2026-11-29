@@ -2432,6 +2432,13 @@ a.app-list-row:active {
   margin-top: 2px;
   color: var(--mantine-color-green-6);
 }
+/* The modal saying a preview's been unlocked: the previews card's green rule, its header roomier */
+.preview-modal.preview-modal {
+  border-top: 3px solid var(--mantine-color-green-6);
+}
+.preview-modal-header {
+  padding: var(--mantine-spacing-md);
+}
 .preview-card-divider {
   border-color: color-mix(in srgb, var(--mantine-color-green-6) 25%, var(--mantine-color-white));
 }

@@ -946,9 +946,9 @@ src/data/supplements/
             <Code>&quot;preview&quot;: &quot;&lt;id&gt;&quot;</Code> in its <Code>supplement.json</Code>, and add the
             preview&apos;s id to <Code>src/lib/preview.ts</Code> with the SHA-256 of a code you make up. Its pages,
             lists and the campaigns written for it are built, but left out of the site&apos;s lists, search and
-            sitemap, and kept out of search engines. A link with the code, such as{" "}
-            <Code>/black-powder/&lt;supplement-id&gt;?preview=&lt;code&gt;</Code>, unlocks it in that browser (local
-            storage), and from then on it&apos;s listed and its pages open there; anyone else finds them not
+            sitemap, and kept out of search engines. A link to My armies with the code,{" "}
+            <Code>/armies?preview=&lt;code&gt;</Code>, unlocks it in that browser (local storage), says so, and from
+            then on it&apos;s listed and its pages open there; anyone else finds them not
             available. The code isn&apos;t kept in the source, but the lists still ship with the site, so a preview
             is private, not secret. To publish the book, take its <Code>preview</Code> out.
           </Text>
