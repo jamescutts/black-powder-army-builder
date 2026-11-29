@@ -156,11 +156,10 @@ src/data/supplements/
       brunswick.json
       french-army-corps.json
       ...
-  blood-in-the-sands/
+  sons-of-the-desert/
     supplement.json
     nations/
-      army-of-the-orient.json
-      army-of-the-beys.json
+      desert-army.json
       ...
 `}</CodeBlock>
           <Text size="sm">
@@ -178,13 +177,13 @@ src/data/supplements/
           </Text>
           <CodeBlock>{`
 {
-  "id": "blood-in-the-sands",
-  "name": "Blood in the Sands",
-  "blurb": "Tim Richardson's unofficial supplement for Napoleon's campaign in Egypt and Syria, 1798-1801: ...",
+  "id": "sons-of-the-desert",
+  "name": "Sons of the Desert",
+  "blurb": "A fan's unofficial supplement for ...",
   "community": true,
-  "author": "Tim Richardson",
-  "link": { "label": "Blood in the Sands on Kickstarter", "url": "https://www.kickstarter.com/projects/..." },
-  "preview": "blood-in-the-sands"
+  "author": "A. N. Author",
+  "link": { "label": "Sons of the Desert on Kickstarter", "url": "https://www.kickstarter.com/projects/..." },
+  "preview": "sons-of-the-desert"
 }
 `}</CodeBlock>
           <Table withTableBorder withColumnBorders verticalSpacing="xs" fz="sm">
@@ -922,7 +921,7 @@ src/data/supplements/
 
         <Section id="community-lists" title="Community supplements">
           <Text size="sm">
-            A fan-made book with lists of its own, such as Tim Richardson&apos;s Blood in the Sands, is a supplement
+            A fan-made book with lists of its own is a supplement
             like any other, marked <Code>&quot;community&quot;: true</Code> in its <Code>supplement.json</Code>. It&apos;s
             badged Community in place of Official wherever books are named, and its lists say so in the builder, on
             the roster sheet and in its PDF. Each of its nations credits the author with an{" "}
@@ -930,9 +929,9 @@ src/data/supplements/
           </Text>
           <CodeBlock>{`
 {
-  "id": "army-of-the-orient",
-  "name": "The Army of the Orient",
-  "attribution": { "author": "Tim Richardson (The Napoleonic Wargamer)" },
+  "id": "desert-army",
+  "name": "The Desert Army",
+  "attribution": { "author": "A. N. Author" },
   ...
 }
 `}</CodeBlock>

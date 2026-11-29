@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 import { Button, Stack, Text, Title } from "@mantine/core";
 import { IconChevronRight, IconPlus } from "@tabler/icons-react";
 import { getNation, getSupplement } from "@/data";
+import { useUnlockedPreviews } from "@/lib/preview";
 import { listHref, listSaved, LISTS_CHANGED_EVENT, type SavedList } from "@/lib/storage";
 import { rosterTotal } from "@/lib/points";
 import { edited } from "@/lib/edited";
@@ -19,6 +20,8 @@ const SHOWN = 3;
 export default function RecentArmies() {
   // Null until read from the device after mount
   const [lists, setLists] = useState<SavedList[] | null>(null);
+  // Which private previews this browser has unlocked: their armies are listed only then
+  const unlocked = useUnlockedPreviews();
 
   useEffect(() => {
     const refresh = () => setLists(listSaved());
@@ -33,10 +36,12 @@ export default function RecentArmies() {
 
   if (lists === null) return null;
 
-  // Armies this build doesn't show are kept, just not listed (as in My armies)
+  // Armies this build doesn't show, or of a private preview not unlocked here, are kept, just not listed (as in My
+  // armies)
   const shown = lists.flatMap((list) => {
     const nation = getNation(list.roster.nationId);
     const supplement = nation && getSupplement(nation.supplementId);
+    if (supplement?.preview && !unlocked?.has(supplement.preview)) return [];
     return nation && supplement ? [{ list, nation, supplement }] : [];
   });
 

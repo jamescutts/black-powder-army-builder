@@ -68,11 +68,13 @@ export function MyArmies() {
     };
   }, []);
 
-  // Lists for armies this build doesn't show (such as community lists, when they're switched off) are
-  // kept, just not listed
+  // Lists for armies this build doesn't have (an archived list's), or of a private preview this browser hasn't
+  // unlocked (or has locked again), are kept, just not listed
+  const unlocked = useUnlockedPreviews();
   const shown = (lists ?? []).flatMap((list) => {
     const nation = getNation(list.roster.nationId);
     const supplement = nation && getSupplement(nation.supplementId);
+    if (supplement?.preview && !unlocked?.has(supplement.preview)) return [];
     return nation && supplement ? [{ list, nation, supplement }] : [];
   });
 
