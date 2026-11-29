@@ -2422,6 +2422,20 @@ a.app-list-row:active {
   --note-accent: var(--mantine-color-green-6);
 }
 
+/* My armies' private previews: a card under a green rule, a row for each book, divided in green */
+.preview-card.preview-card {
+  border-color: color-mix(in srgb, var(--mantine-color-green-6) 35%, var(--mantine-color-white));
+  border-top: 3px solid var(--mantine-color-green-6);
+}
+.preview-card-icon {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: var(--mantine-color-green-6);
+}
+.preview-card-divider {
+  border-color: color-mix(in srgb, var(--mantine-color-green-6) 25%, var(--mantine-color-white));
+}
+
 /* A closable note's cross, at its top right, in its accent */
 .note-close {
   flex-shrink: 0;

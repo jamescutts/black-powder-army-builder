@@ -1,10 +1,13 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
-import { ActionIcon, Badge, Button, Card, CloseButton, Container, Group, Menu, Paper, SimpleGrid, Stack, Text, Title } from "@mantine/core";
-import { IconArrowRight, IconCopy, IconDeviceDesktop, IconDots, IconEye, IconPlus, IconTrash } from "@tabler/icons-react";
-import { allSupplements, getNation, getSupplement } from "@/data";
+import { Fragment, useEffect, useState, useSyncExternalStore } from "react";
+import { ActionIcon, Badge, Button, Card, CloseButton, Container, Divider, Group, Menu, Paper, SimpleGrid, Stack, Text, Title } from "@mantine/core";
+import { IconArrowRight, IconBook2, IconCopy, IconDeviceDesktop, IconDots, IconEye, IconPlus, IconTrash } from "@tabler/icons-react";
+import { allSupplements, getNation, getNationsForSupplement, getSupplement } from "@/data";
+import { everyCampaign } from "@/data/battles";
+import { campaignHref } from "@/lib/forces";
+import { CommunityBadge } from "./CommunityBadge";
 import { lockPreview, useUnlockedPreviews } from "@/lib/preview";
 import { deleteList, duplicateList, listHref, listSaved, LISTS_CHANGED_EVENT, type SavedList } from "@/lib/storage";
 import { rosterTotal, unitCount } from "@/lib/points";
@@ -15,6 +18,32 @@ const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one :
 
 // Set once the "Saved in this browser only" note has been closed, so it stays closed in this browser
 const SAVED_HERE_DISMISSED = "bp-saved-here-dismissed-at";
+const savedHereListeners = new Set<() => void>();
+// Closed for good, or just for this page load when storage can't be written
+let savedHereClosedHere = false;
+
+function subscribeSavedHere(listener: () => void) {
+  savedHereListeners.add(listener);
+  return () => savedHereListeners.delete(listener);
+}
+
+function savedHereSnapshot(): boolean {
+  try {
+    return savedHereClosedHere || !!localStorage.getItem(SAVED_HERE_DISMISSED);
+  } catch {
+    return savedHereClosedHere;
+  }
+}
+
+function closeSavedHere() {
+  savedHereClosedHere = true;
+  try {
+    localStorage.setItem(SAVED_HERE_DISMISSED, new Date().toISOString());
+  } catch {
+    // Storage unavailable: it stays closed until the page is next opened
+  }
+  savedHereListeners.forEach((l) => l());
+}
 
 /**
  * Every army list saved in this browser, most recently changed first, to open, copy or delete. Lists live
@@ -24,25 +53,8 @@ export function MyArmies() {
   // Null until read from the browser after mount, so the server's page and the first render agree
   const [lists, setLists] = useState<SavedList[] | null>(null);
   const [deleting, setDeleting] = useState<SavedList | null>(null);
-  // Null until read from the browser, so a note that's been closed doesn't flash up before it's hidden
-  const [savedHereClosed, setSavedHereClosed] = useState<boolean | null>(null);
-
-  useEffect(() => {
-    try {
-      setSavedHereClosed(!!localStorage.getItem(SAVED_HERE_DISMISSED));
-    } catch {
-      setSavedHereClosed(false);
-    }
-  }, []);
-
-  const closeSavedHere = () => {
-    setSavedHereClosed(true);
-    try {
-      localStorage.setItem(SAVED_HERE_DISMISSED, new Date().toISOString());
-    } catch {
-      // Storage unavailable: it stays closed until the page is next opened
-    }
-  };
+  // Null on the server and while the page hydrates, so a note that's been closed doesn't flash up before it's hidden
+  const savedHereClosed = useSyncExternalStore(subscribeSavedHere, savedHereSnapshot, () => null);
 
   useEffect(() => {
     const refresh = () => setLists(listSaved());
@@ -190,35 +202,78 @@ export function MyArmies() {
 }
 
 /**
- * The private previews unlocked in this browser (lib/preview.ts), each a way back to its book and a way to lock it
- * again; nothing when there are none, which is so for almost everyone
+ * The private previews unlocked in this browser (lib/preview.ts): a card with a green rule, a row for each book,
+ * divided, with buttons to build from it, to open the historical campaigns written from it, and to lock it again.
+ * Nothing when there are none, which is so for almost everyone.
  */
 function UnlockedPreviews() {
   const unlocked = useUnlockedPreviews();
   const books = allSupplements.filter((s) => s.preview && unlocked?.has(s.preview));
   if (books.length === 0) return null;
   return (
-    <Note icon={IconEye} kicker="Private previews" tone="green" className="preview-note">
-      <Stack gap="xs">
-        <Text size="sm" style={{ lineHeight: 1.55 }}>
-          You&apos;ve been given an early look at {books.length === 1 ? "this book" : "these books"}, which aren&apos;t
-          listed for everyone yet. They show here in this browser only.
-        </Text>
-        {books.map((b) => (
-          <Group key={b.id} gap="sm" wrap="wrap">
-            <Text size="sm" fw={600} fs="italic" c="brown.8">
-              {b.name}
-            </Text>
-            <Button component={Link} href={`/black-powder/${b.id}`} size="compact-sm" color="brown.7" rightSection={<IconArrowRight size={14} />}>
-              Open
-            </Button>
-            <Button size="compact-sm" variant="subtle" color="gray" onClick={() => lockPreview(b.preview!)}>
-              Remove
-            </Button>
-          </Group>
-        ))}
-      </Stack>
-    </Note>
+    <Card withBorder radius="md" padding={0} className="preview-card" component="section" aria-labelledby="private-previews">
+      <Group gap="sm" p="md" wrap="nowrap" align="flex-start">
+        <IconEye size={20} aria-hidden className="preview-card-icon" />
+        <Stack gap={2} style={{ minWidth: 0 }}>
+          <Text size="xs" tt="uppercase" fw={600} c="dimmed" lts={0.5} id="private-previews">
+            Private previews
+          </Text>
+          <Text size="sm" style={{ lineHeight: 1.55 }}>
+            You&apos;ve been given an early look at {books.length === 1 ? "this book" : "these books"}, not listed for
+            everyone yet. {books.length === 1 ? "It shows" : "They show"} in this browser only.
+          </Text>
+        </Stack>
+      </Group>
+      {books.map((b) => {
+        const lists = getNationsForSupplement(b.id).length;
+        // The historical campaigns written from it (Egypt and Syria, from Blood in the Sands)
+        const campaigns = everyCampaign.filter((c) => c.supplements?.includes(b.id));
+        return (
+          <Fragment key={b.id}>
+            <Divider className="preview-card-divider" />
+            <Group justify="space-between" align="center" gap="sm" p="md" wrap="wrap">
+              <Stack gap={2} style={{ minWidth: 0 }}>
+                <Group gap="xs" align="center" wrap="wrap">
+                  <Text ff="heading" fw={600} fz="lg" c="brown.8" lh={1.25}>
+                    {b.name}
+                  </Text>
+                  {b.community && <CommunityBadge size="xs" />}
+                </Group>
+                <Text size="xs" c="dimmed">
+                  {[b.author && `by ${b.author}`, plural(lists, "army list", "army lists")].filter(Boolean).join(" · ")}
+                </Text>
+              </Stack>
+              <Group gap="xs" wrap="wrap">
+                <Button
+                  component={Link}
+                  href={`/black-powder/${b.id}`}
+                  size="xs"
+                  color="brown.7"
+                  rightSection={<IconArrowRight size={14} aria-hidden />}
+                >
+                  Build an army
+                </Button>
+                {campaigns.map((c) => (
+                  <Button
+                    key={c.id}
+                    component={Link}
+                    href={campaignHref(c.id)}
+                    size="xs"
+                    variant="default"
+                    leftSection={<IconBook2 size={14} aria-hidden />}
+                  >
+                    {c.name}
+                  </Button>
+                ))}
+                <Button size="xs" variant="subtle" color="gray" onClick={() => lockPreview(b.preview!)}>
+                  Remove
+                </Button>
+              </Group>
+            </Group>
+          </Fragment>
+        );
+      })}
+    </Card>
   );
 }
 

@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useSyncExternalStore } from "react";
 import { Button, Group, Modal, Stack, Text } from "@mantine/core";
 import { IconEye } from "@tabler/icons-react";
 import { allSupplements } from "@/data";
@@ -9,23 +9,19 @@ import { everyCampaign } from "@/data/battles";
 import { acknowledgeUnlocked, useJustUnlocked } from "@/lib/preview";
 import { DISCLAIMER_ACKNOWLEDGED_EVENT, disclaimerAcknowledged } from "./DisclaimerModal";
 
+function subscribeDisclaimer(listener: () => void) {
+  window.addEventListener(DISCLAIMER_ACKNOWLEDGED_EVENT, listener);
+  return () => window.removeEventListener(DISCLAIMER_ACKNOWLEDGED_EVENT, listener);
+}
+
 /**
  * Says so when a link's preview code has just unlocked a private preview (lib/preview.ts): what it is, and where to
  * find it from now on. It waits for the disclaimer, which a first visit opens, to be acknowledged first.
  */
 export function PreviewUnlockedModal() {
   const unlocked = useJustUnlocked();
-  const [disclaimerDone, setDisclaimerDone] = useState(false);
-
-  useEffect(() => {
-    if (disclaimerAcknowledged()) {
-      setDisclaimerDone(true);
-      return;
-    }
-    const done = () => setDisclaimerDone(true);
-    window.addEventListener(DISCLAIMER_ACKNOWLEDGED_EVENT, done);
-    return () => window.removeEventListener(DISCLAIMER_ACKNOWLEDGED_EVENT, done);
-  }, []);
+  // Whether the disclaimer is out of the way: acknowledged before, or just now (false on the server)
+  const disclaimerDone = useSyncExternalStore(subscribeDisclaimer, disclaimerAcknowledged, () => false);
 
   const books = allSupplements.filter((s) => s.preview && unlocked.includes(s.preview));
   // Campaigns written from them, now listed under Historical forces too
