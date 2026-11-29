@@ -1153,7 +1153,29 @@ NAMED_COMMANDERS.update({
     "bsm-cmd-murad": "murad", "bso-cmd-mehmet-ali": "mehmet_ali", "bsb-cmd-abercromby": "abercromby", "bsb-cmd-moore": "moore",
 })
 
+# Brigade generals in the historical forces with portraits but no force of their own to show them on: the builder and
+# the roster sheet find them by name for the brigades they lead (Leclerc's brigade at the Pyramids). Written to
+# src/data/general-portraits.json by running this file.
+# Each with the army lists he led brigades of, so he isn't taken for another general of his name (Stuart for J.E.B.)
+BRIGADE_GENERALS = {
+    "lannes": ["army-of-the-orient"],
+    "lanusse": ["army-of-the-orient"],
+    "rampon": ["army-of-the-orient"],
+    "leclerc": ["army-of-the-orient"],
+    "stuart_maida": ["abercromby-expedition"],
+}
+
+
+def write_generals():
+    import json
+    from pathlib import Path
+    out = [{"nations": nations, "portrait": PORTRAITS[key]} for key, nations in BRIGADE_GENERALS.items()]
+    path = Path(__file__).resolve().parents[2] / "src" / "data" / "general-portraits.json"
+    path.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n")
+    print(f"{len(out)} brigade generals' portraits")
+
 
 if __name__ == "__main__":
     write_named()
     write_campaigns()
+    write_generals()
