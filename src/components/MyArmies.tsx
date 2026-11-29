@@ -72,7 +72,7 @@ export function MyArmies() {
           </Button>
         </Group>
 
-        <Note icon={IconDeviceDesktop} kicker="Saved in this browser only">
+        <Note icon={IconDeviceDesktop} kicker="Saved in this browser only" tone="amber">
           <Text size="sm" style={{ lineHeight: 1.55 }}>
             Your armies are kept in this browser, on this device. They won&apos;t appear on your phone, another
             computer or another browser, and clearing this browser&apos;s history and site data deletes them. An
@@ -174,7 +174,7 @@ function UnlockedPreviews() {
   const books = allSupplements.filter((s) => s.preview && unlocked?.has(s.preview));
   if (books.length === 0) return null;
   return (
-    <Note icon={IconEye} kicker="Private previews" className="preview-note">
+    <Note icon={IconEye} kicker="Private previews" tone="green" className="preview-note">
       <Stack gap="xs">
         <Text size="sm" style={{ lineHeight: 1.55 }}>
           You&apos;ve been given an early look at {books.length === 1 ? "this book" : "these books"}, which aren&apos;t
@@ -200,21 +200,24 @@ function UnlockedPreviews() {
 
 /**
  * A note on the page, styled as the builder's others (a historical force's origin, a campaign built from several
- * books): a rule down its left side, an icon, a small capitalised heading, then what it says
+ * books): a rule down its left side, an icon, a small capitalised heading, then what it says, in its tone's colour
  */
 function Note({
   icon: Icon,
   kicker,
+  tone,
   className,
   children,
 }: {
   icon: typeof IconEye;
   kicker: string;
+  /** Amber for a caution (armies kept in this browser only), green for previews; slate blue when left out */
+  tone?: "amber" | "green";
   className?: string;
   children: React.ReactNode;
 }) {
   return (
-    <Paper withBorder radius="md" p="md" className={`force-origin${className ? ` ${className}` : ""}`}>
+    <Paper withBorder radius="md" p="md" data-tone={tone} className={`force-origin${className ? ` ${className}` : ""}`}>
       <Group gap="sm" align="flex-start" wrap="nowrap">
         <Icon size={20} aria-hidden className="force-origin-icon" />
         <Stack gap={4} style={{ minWidth: 0, flex: 1 }}>

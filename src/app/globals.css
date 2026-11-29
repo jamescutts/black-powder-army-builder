@@ -2402,16 +2402,30 @@ a.app-list-row:active {
   margin-bottom: var(--mantine-spacing-lg);
 }
 
+/* A note: slate blue, or another accent by its tone (My armies' amber for browser storage, green for previews) */
 .force-origin.force-origin {
-  border-left: 3px solid #4b5b7c;
+  --note-accent: #4b5b7c;
+  border-left: 3px solid var(--note-accent);
   /* Near solid, so the page's paper texture doesn't show through */
-  background: color-mix(in srgb, #4b5b7c 6%, var(--mantine-color-white));
+  background: color-mix(in srgb, var(--note-accent) 6%, var(--mantine-color-white));
+}
+.force-origin.force-origin[data-tone] {
+  /* A toned note is tinted more, so its colour reads at a glance */
+  background: color-mix(in srgb, var(--note-accent) 12%, var(--mantine-color-white));
+  border-color: color-mix(in srgb, var(--note-accent) 35%, var(--mantine-color-white));
+  border-left-color: var(--note-accent);
+}
+.force-origin.force-origin[data-tone="amber"] {
+  --note-accent: #a8822a;
+}
+.force-origin.force-origin[data-tone="green"] {
+  --note-accent: var(--mantine-color-green-6);
 }
 
 .force-origin-icon {
   flex-shrink: 0;
   margin-top: 2px;
-  color: #4b5b7c;
+  color: var(--note-accent, #4b5b7c);
 }
 
 .force-origin-toggle {
