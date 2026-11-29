@@ -203,7 +203,12 @@ export function RosterSheetView({ sheet }: { sheet: RosterSheet }) {
           <h2 className="sheet-title">{sheet.title}</h2>
           <div className="sheet-subtitle">{sheet.subtitle.join(" · ")}</div>
         </div>
-        <span className="sheet-total">{sheet.points} pts</span>
+        <div className="sheet-total-wrap">
+          <span className="sheet-total">{sheet.points} pts</span>
+          <span className="sheet-total-count">
+            {sheet.brigades.length} brigade{sheet.brigades.length === 1 ? "" : "s"}
+          </span>
+        </div>
       </header>
 
       {sheet.origin && (

@@ -3113,6 +3113,19 @@ a.app-list-row:active {
   color: var(--mantine-color-dimmed);
 }
 
+.sheet-total-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  flex-shrink: 0;
+}
+
+.sheet-total-count {
+  font-size: var(--mantine-font-size-xs);
+  color: var(--mantine-color-dimmed);
+}
+
 .sheet-total {
   flex-shrink: 0;
   padding: 6px 14px;
@@ -3482,7 +3495,7 @@ a.app-list-row:active {
     flex-basis: calc(100% - 90px);
   }
 
-  .sheet-total {
+  .sheet-total-wrap {
     margin-left: auto;
   }
 

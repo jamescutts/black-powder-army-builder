@@ -8,7 +8,7 @@ import { brigadeTotal, lineTotal, rosterTotal } from "@/lib/points";
 import { freeLines, resolveLine, type LineContext } from "@/lib/options";
 import { periodText, rosterPeriod } from "@/lib/periods";
 import { attachedText, brigadeDisplayName, brigadeIssueText, validateRoster } from "@/lib/validate";
-import { armyPortrait } from "@/lib/portraits";
+import { armyPortrait, portraitByName } from "@/lib/portraits";
 
 // The army lists' named commanders' portraits, by unit id
 const NAMED = named as Record<string, HistoricalArt>;
@@ -104,7 +104,8 @@ function commander(nation: Nation, line: RosterUnitLine): SheetCommander | undef
     staffRating: staffRating(unit, line.variantLabel),
     special: who.special,
     points: lineTotal(nation, line),
-    portrait: NAMED[unit.id],
+    // A named general's own, else that of the general he's named after (McClernand as a Commanding General)
+    portrait: NAMED[unit.id] ?? portraitByName(own || (who.named ? who.name : undefined), nation.id),
   };
 }
 

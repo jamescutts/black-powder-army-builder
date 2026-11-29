@@ -334,7 +334,12 @@ function RosterDocument({ sheet, images }: { sheet: RosterSheet; images: SheetIm
             <Text style={s.title}>{sheet.title}</Text>
             <Text style={s.dim}>{sheet.subtitle.join(" · ")}</Text>
           </View>
-          <Text style={s.total}>{sheet.points} pts</Text>
+          <View style={{ alignItems: "center" }}>
+            <Text style={s.total}>{sheet.points} pts</Text>
+            <Text style={[s.dim, { fontSize: 8, marginTop: 3 }]}>
+              {sheet.brigades.length} brigade{sheet.brigades.length === 1 ? "" : "s"}
+            </Text>
+          </View>
         </View>
 
         {sheet.origin && (
