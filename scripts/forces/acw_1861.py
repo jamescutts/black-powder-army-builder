@@ -1,10 +1,10 @@
 """
-Writes the American Civil War's historical forces of 1861: First Bull Run (src/data/battles/first-bull-run.json),
-built from Glory Hallelujah!'s 1861 lists for the Eastern theatre.
+Writes the American Civil War's historical forces of 1861: First Bull Run and Wilson's Creek
+(src/data/battles/{first-bull-run,wilsons-creek}.json), built from Glory Hallelujah!'s 1861 lists.
 
     python3 scripts/forces/acw_1861.py && npm run check:forces
 
-Sources (see SOURCES): Wikipedia's Union and Confederate orders of battle for First Bull Run. Summaries are our own
+Sources (see each battle's sources): Wikipedia's Union and Confederate orders of battle for each battle. Summaries are our own
 words; ratings.py sets Staff Ratings.
 """
 
@@ -52,7 +52,8 @@ def ce_bde(name, commander, regiments, battery=None):
 
 
 def acw_force(id_, nation, name, formation, side, summary, brigades, commander=None, notes=(), missing=(), period="1861"):
-    general = "ue-commanding-general" if nation.startswith("union") else "ce-commanding-general"
+    prefix = {"union-east": "ue", "confederate-east": "ce", "union-west": "uw", "confederate-west": "cw"}[nation]
+    general = f"{prefix}-commanding-general"
     f = force(id_, nation, name, formation, side, summary, brigades, command=[cmd(general, commander)], notes=list(notes))
     f["period"] = period
     if missing:
@@ -213,6 +214,127 @@ FIRST_BULL_RUN = {
     ],
 }
 
+# ================================================================ Wilson's Creek, 10 August 1861
+
+UW = "union-west"
+CW = "confederate-west"
+
+
+def uw_bde(name, commander, regiments, batteries=()):
+    units = [r if isinstance(r, dict) else u("uw-inf-sb-s2", r) for r in regiments] + list(batteries)
+    return bde("uw-infantry-brigade", name, commander, units)
+
+
+def cw_bde(name, commander, regiments, batteries=()):
+    units = [r if isinstance(r, dict) else u("cw-inf-sb-s2", r) for r in regiments] + list(batteries)
+    return bde("cw-infantry-brigade", name, commander, units)
+
+
+def cw_cav(name, commander, regiments):
+    return bde("cw-cavalry-brigade", name, commander, [u("cw-cav-sp-s2", r) for r in regiments])
+
+
+WEST_ARMS_US = ("No order of battle gives each regiment's arms. The Regulars are shown with rifled muskets and the "
+                "volunteers with smoothbores, the 1st Missouri, the largest, at Stamina 3.")
+WEST_ARMS_CS = ("Most of the Southern troops at Wilson's Creek carried whatever they had brought from home: shotguns, "
+                "hunting rifles and old muskets. The infantry is shown as Smoothbore Musket Infantry, and the mounted "
+                "regiments as Shotguns and Pistols Cavalry, at Stamina 2 unless noted.")
+
+WILSONS_CREEK = {
+    "id": "wilsons-creek", "name": "Wilson's Creek", "date": "10 August 1861", "campaign": ACW,
+    "summary": "Lyon's small Federal army, outnumbered two to one, marched out of Springfield by night to attack the camps "
+               "of McCulloch's Confederates and Price's Missouri State Guard along Wilson's Creek. Lyon's column took "
+               "the ridge that became Bloody Hill while Sigel's swung round to strike the camps from the south. Sigel's "
+               "men were routed when they mistook a Louisiana regiment for friends, and on Bloody Hill the two sides "
+               "fought for five hours at close range. Lyon was killed, the first Union general to die in the war, and "
+               "his army fell back to Springfield and on to Rolla.",
+    "sources": [wiki("Battle_of_Wilson's_Creek_order_of_battle:_Union", "Battle of Wilson's Creek order of battle: Union"),
+                wiki("Battle_of_Wilson's_Creek_order_of_battle:_Confederate", "Battle of Wilson's Creek order of battle: Confederate"),
+                wiki("Battle_of_Wilson's_Creek", "Battle of Wilson's Creek")],
+    "forces": [
+        acw_force(
+            "wilsons-creek-lyon", UW, "Lyon's Column", "Lyon's Army of the West", US,
+            "Lyon's main column came down on the Missouri State Guard's camps at dawn and took Bloody Hill. There it held "
+            "through the morning against attack after attack, Totten's and Du Bois's guns firing over the infantry. Lyon, "
+            "twice wounded, was killed leading the 2nd Kansas forward; Sturgis took command and, his ammunition nearly "
+            "gone, led the army off the hill.",
+            [uw_bde("Sturgis's 1st Brigade", "Maj Samuel D. Sturgis",
+                    [u("uw-inf-sb-s3", "1st US Infantry (four companies)", options=["steady-infantry"]), "2nd Missouri (two companies)"],
+                    [u("uw-art-6pdr", "Battery F, 2nd US Artillery (Totten)")]),
+             uw_bde("Andrews's 3rd Brigade", "Lt-Col George L. Andrews",
+                    [u("uw-inf-sb-s3", "1st Missouri"), u("uw-inf-sb-s3", "2nd US Infantry (four companies)", options=["steady-infantry"])],
+                    [u("uw-art-12pdr", "Du Bois's Battery")]),
+             uw_bde("Deitzler's 4th Brigade", "Col George W. Deitzler", ["1st Iowa", "1st Kansas", "2nd Kansas"])],
+            "Brig-Gen Nathaniel Lyon",
+            notes=[WEST_ARMS_US, "The two half-battalions of Regulars are Steady, as the 1861 list allows. It allows that only at Stamina 3, and the Western list of 1861 has no Rifled Musket Infantry at Stamina 3, so they're Smoothbore Musket Infantry at Stamina 3, though each was only four companies strong."],
+            missing=[("Company D, 1st US Cavalry, and Company I, 2nd Kansas (mounted)", "Single companies, too few for a cavalry regiment"),
+                     ("Wright's Home Guards and the 13th Illinois detachment", "Too few for a regiment"),
+                     ("Voerster's Pioneer Company", "Engineers, which the list doesn't have")],
+        ),
+        acw_force(
+            "wilsons-creek-sigel", UW, "Sigel's Column", "Lyon's Army of the West", US,
+            "Sent round by a wide night march to fall on the Southern camps from the south. Sigel's guns shelled the "
+            "cavalry camps into flight, but as his German regiments waited on the Springfield road a grey-clad column came "
+            "up that they took for the 1st Iowa. It was the 3rd Louisiana, which fired into them at close range; the "
+            "brigade broke, lost five of its guns, and took no further part.",
+            [uw_bde("Sigel's 2nd Brigade", "Col Franz Sigel", ["3rd Missouri", "5th Missouri"],
+                    [u("uw-art-6pdr", "Backof's Missouri Battery")])],
+            None,
+            notes=["Sigel led his column himself, so his brigade commander leads the force as well and its Commanding "
+                   "General is left unnamed.", WEST_ARMS_US.replace(" except the 1st Missouri, the largest", "")],
+            missing=[("Company I, 1st US Cavalry, and Company C, 2nd US Dragoons", "Single companies, too few for a cavalry regiment")],
+        ),
+        acw_force(
+            "wilsons-creek-mcculloch", CW, "McCulloch's Western Army", "McCulloch's brigade and Pearce's Arkansas State Troops", CS,
+            "Surprised in its camps along the creek, McCulloch's army rallied quickly. The 3rd Louisiana and McRae's "
+            "Arkansans drove Plummer's Regulars back across the creek from the cornfield, then the Louisianans turned south "
+            "and routed Sigel; Pearce's Arkansas state troops and Woodruff's and Reid's guns joined the attacks on Bloody "
+            "Hill.",
+            [cw_bde("McCulloch's Brigade", "Col James M. McIntosh",
+                    [u("cw-inf-sb-s3", "3rd Louisiana"), "3rd Arkansas Battalion", "1st Arkansas Mounted Rifles (dismounted)",
+                     "2nd Arkansas Mounted Rifles (dismounted)"]),
+             cw_bde("Pearce's Arkansas State Troops", "Brig-Gen N. Bart Pearce",
+                    ["3rd Arkansas State Troops", "4th Arkansas State Troops", "5th Arkansas State Troops"],
+                    [u("cw-art-6pdr", "Pulaski Light Artillery (Woodruff)"), u("cw-art-6pdr", "1st Arkansas Light Artillery (Reid)")]),
+             cw_cav("Greer's and Carroll's Cavalry", "Col Elkanah Greer",
+                    ["South Kansas-Texas Mounted Regiment", "1st Arkansas Cavalry (Carroll)"])],
+            "Brig-Gen Benjamin McCulloch",
+            notes=[WEST_ARMS_CS + " The 3rd Louisiana, McCulloch's steadiest regiment, is at Stamina 3.",
+                   "The Arkansas Mounted Rifles fought on foot, so they're in McCulloch's infantry brigade. McIntosh, "
+                   "McCulloch's second in command, led his brigade in the battle.",
+                   "Greer's Texans and De Rosey Carroll's Arkansans weren't a brigade; they're put together here as the "
+                   "mounted men who charged Bloody Hill's flank late in the morning."],
+            missing=[("Carroll's Cavalry (company)", "A single company, too few for a regiment")],
+        ),
+        acw_force(
+            "wilsons-creek-price", CW, "Price's Missouri State Guard", "The Missouri State Guard (not yet in Confederate service)", CS,
+            "Its cavalry camps overrun at dawn, the State Guard rallied below Bloody Hill and made three great attacks up "
+            "its slopes through the morning, at close range in the brush, the last of them led by Price himself, wounded. "
+            "When the Federals drew off it held the field, though too disorganised and short of powder to follow.",
+            [cw_bde("Weightman's Brigade (Rains's Division)", "Col Richard H. Weightman",
+                    ["1st Missouri State Guard Infantry", "2nd Missouri State Guard Infantry", "3rd Missouri State Guard Infantry",
+                     "4th Missouri State Guard Infantry"],
+                    [u("cw-art-6pdr", "Bledsoe's Battery")]),
+             cw_bde("Clark's and Slack's Divisions", "Brig-Gen William Y. Slack",
+                    ["Burbridge's Infantry (Clark's)", u("cw-inf-sb-s3", "Hughes's Infantry (Slack's)"), "Thornton's Infantry (Slack's)"]),
+             cw_bde("Parsons's and McBride's Divisions", "Brig-Gen Mosby M. Parsons",
+                    ["Kelly's Infantry (Parsons's)", "Wingo's Infantry (McBride's)", "Foster's Infantry (McBride's)"],
+                    [u("cw-art-6pdr", "Guibor's Battery")]),
+             cw_cav("Cawthorn's Cavalry", "Col James Cawthorn",
+                    ["Peyton's Cavalry", "McCowen's Cavalry", "Hunter's Cavalry", "Major's Cavalry (Clark's)",
+                     "Rives's Cavalry (Slack's)", "Browne's Cavalry (Parsons's)"])],
+            "Maj-Gen Sterling Price",
+            notes=[WEST_ARMS_CS + " Hughes's regiment is at Stamina 3, as the 1861 list needs one large regiment.",
+                   "The State Guard was Missouri's own army, not yet in Confederate service; it's built from the "
+                   "Confederate Western list. Its divisions were brigade-sized, each of a regiment or two and some "
+                   "cavalry, so Clark's and Slack's infantry, and Parsons's and McBride's, are paired as brigades here, "
+                   "and the divisions' cavalry is put with Rains's under Cawthorn.",
+                   "Many of the State Guard's horsemen fought on foot on Bloody Hill."],
+            missing=[("Campbell's Cavalry (McBride's)", "A cavalry brigade takes six regiments at most")],
+        ),
+    ],
+}
+
 ART = {
     "first-bull-run": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/First_Battle_of_Bull_Run_Kurz_%26_Allison_%28cropped%29.jpg/960px-First_Battle_of_Bull_Run_Kurz_%26_Allison_%28cropped%29.jpg",
@@ -220,6 +342,14 @@ ART = {
         "artist": "Kurz & Allison",
         "date": "1889",
         "page": "https://commons.wikimedia.org/wiki/File:First_Battle_of_Bull_Run_Kurz_%26_Allison_(cropped).jpg",
+    },
+    "wilsons-creek": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Battle_of_Wilson%27s_Creek-Aug._10%2C_1861-Union_%28Gen._Lyon%29_..._Conf._%28Gen._McCulloch%29_..._LCCN91482217.jpg/960px-Battle_of_Wilson%27s_Creek-Aug._10%2C_1861-Union_%28Gen._Lyon%29_..._Conf._%28Gen._McCulloch%29_..._LCCN91482217.jpg",
+        "title": "The Battle of Wilson's Creek",
+        "artist": "Kurz & Allison",
+        "date": "1893",
+        "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Wilson%27s_Creek-Aug._10,_1861-Union_(Gen._Lyon)_..._Conf._(Gen._McCulloch)_..._LCCN91482217.jpg",
+        "crop": [8, 12.5, 8, 14.5],
     },
 }
 
@@ -234,6 +364,14 @@ GREEN = {
     "first-bull-run-left": {"Col Philip St George Cocke": 7},
     "first-bull-run-right": {"Brig-Gen Milledge L. Bonham": 7},
 }
+
+GREEN.update({
+    "wilsons-creek-lyon": {"Col George W. Deitzler": 6},
+    "wilsons-creek-sigel": {None: 6},
+    "wilsons-creek-mcculloch": {"Col Elkanah Greer": 6},
+    "wilsons-creek-price": {"Col James Cawthorn": 6},
+})
+
 
 STANDARD = "Commanders are at Staff Rating 8, the default for historical forces."
 
@@ -259,7 +397,7 @@ def green(battle):
 
 
 if __name__ == "__main__":
-    for b in (FIRST_BULL_RUN,):
+    for b in (FIRST_BULL_RUN, WILSONS_CREEK):
         ratings.apply(b)
         green(b)
         if b["id"] in ART:

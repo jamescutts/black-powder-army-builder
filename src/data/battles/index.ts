@@ -8,6 +8,7 @@ import borodino from "./borodino.json";
 import bussaco from "./bussaco.json";
 import corunna from "./corunna.json";
 import firstBullRun from "./first-bull-run.json";
+import wilsonsCreek from "./wilsons-creek.json";
 import dahlenkirchen from "./dahlenkirchen.json";
 import eckau from "./eckau.json";
 import fuentesDeOnoro from "./fuentes-de-onoro.json";
@@ -138,7 +139,6 @@ import {
   raab,
   wagram,
   znaim,
-  wilsonsCreek,
   millSprings,
   fortDonelson,
   peaRidge,
@@ -548,7 +548,7 @@ const allBattles: HistoricalBattle[] = [
   wavre as HistoricalBattle,
   // The American Civil War
   firstBullRun as HistoricalBattle,
-  wilsonsCreek,
+  wilsonsCreek as HistoricalBattle,
   millSprings,
   fortDonelson,
   peaRidge,

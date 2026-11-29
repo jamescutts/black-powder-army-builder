@@ -320,8 +320,6 @@ lubeck.art = {
 // The American Civil War, in both theatres: still to come until the Glory Hallelujah! lists are written
 const ACW = "american-civil-war";
 
-export const wilsonsCreek = planned("wilsons-creek", "Wilson's Creek", "10 August 1861", ACW,
-  "Lyon attacked Price and McCulloch's larger Southern army at dawn south of Springfield, Missouri, and was killed on Bloody Hill; the Federals fell back and left southwest Missouri to the Confederates.");
 export const millSprings = planned("mill-springs", "Mill Springs", "19 January 1862", ACW,
   "Thomas beat back Crittenden's attack in the rain in eastern Kentucky; Zollicoffer was killed and the eastern end of the Confederate line in Kentucky gave way.");
 export const fortDonelson = planned("fort-donelson", "Fort Donelson", "11–16 February 1862", ACW,
@@ -408,14 +406,6 @@ export const appomattox = planned("appomattox", "Appomattox Court House", "9 Apr
   "Lee's last attempt to break out westward found the road blocked by Federal infantry, and that afternoon he surrendered the Army of Northern Virginia to Grant.");
 
 // Paintings for the American Civil War's battles still to come
-wilsonsCreek.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Battle_of_Wilson%27s_Creek-Aug._10%2C_1861-Union_%28Gen._Lyon%29_..._Conf._%28Gen._McCulloch%29_..._LCCN91482217.jpg/960px-Battle_of_Wilson%27s_Creek-Aug._10%2C_1861-Union_%28Gen._Lyon%29_..._Conf._%28Gen._McCulloch%29_..._LCCN91482217.jpg",
-  "title": "The Battle of Wilson's Creek",
-  "artist": "Kurz & Allison",
-  "date": "1893",
-  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Wilson%27s_Creek-Aug._10,_1861-Union_(Gen._Lyon)_..._Conf._(Gen._McCulloch)_..._LCCN91482217.jpg",
-  "crop": [8, 12.5, 8, 14.5]
-};
 millSprings.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Battle_of_Somerset_or_Mill_Springs%2C_Harper%27s_Weekly.jpg/960px-Battle_of_Somerset_or_Mill_Springs%2C_Harper%27s_Weekly.jpg",
   "title": "The Battle of Mill Springs",

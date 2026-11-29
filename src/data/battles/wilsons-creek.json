@@ -1,0 +1,441 @@
+{
+  "id": "wilsons-creek",
+  "name": "Wilson's Creek",
+  "date": "10 August 1861",
+  "campaign": "american-civil-war",
+  "summary": "Lyon's small Federal army, outnumbered two to one, marched out of Springfield by night to attack the camps of McCulloch's Confederates and Price's Missouri State Guard along Wilson's Creek. Lyon's column took the ridge that became Bloody Hill while Sigel's swung round to strike the camps from the south. Sigel's men were routed when they mistook a Louisiana regiment for friends, and on Bloody Hill the two sides fought for five hours at close range. Lyon was killed, the first Union general to die in the war, and his army fell back to Springfield and on to Rolla.",
+  "sources": [
+    {
+      "label": "Battle of Wilson's Creek order of battle: Union (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Wilson's_Creek_order_of_battle:_Union"
+    },
+    {
+      "label": "Battle of Wilson's Creek order of battle: Confederate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Wilson's_Creek_order_of_battle:_Confederate"
+    },
+    {
+      "label": "Battle of Wilson's Creek (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Wilson's_Creek"
+    }
+  ],
+  "forces": [
+    {
+      "id": "wilsons-creek-lyon",
+      "nationId": "union-west",
+      "name": "Lyon's Column",
+      "formation": "Lyon's Army of the West",
+      "side": "Union",
+      "summary": "Lyon's main column came down on the Missouri State Guard's camps at dawn and took Bloody Hill. There it held through the morning against attack after attack, Totten's and Du Bois's guns firing over the infantry. Lyon, twice wounded, was killed leading the 2nd Kansas forward; Sturgis took command and, his ammunition nearly gone, led the army off the hill.",
+      "notes": [
+        "No order of battle gives each regiment's arms. The Regulars are shown with rifled muskets and the volunteers with smoothbores, the 1st Missouri, the largest, at Stamina 3.",
+        "The two half-battalions of Regulars are Steady, as the 1861 list allows. It allows that only at Stamina 3, and the Western list of 1861 has no Rifled Musket Infantry at Stamina 3, so they're Smoothbore Musket Infantry at Stamina 3, though each was only four companies strong.",
+        "Commanders are at Staff Rating 8, the default for historical forces, except as the 1861 list requires its green generals: Col George W. Deitzler at 6."
+      ],
+      "command": [
+        {
+          "unit": "uw-commanding-general",
+          "name": "Brig-Gen Nathaniel Lyon",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "uw-infantry-brigade",
+          "name": "Sturgis's 1st Brigade",
+          "commander": {
+            "name": "Maj Samuel D. Sturgis",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-sb-s3",
+              "name": "1st US Infantry (four companies)",
+              "options": [
+                "steady-infantry"
+              ]
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "2nd Missouri (two companies)"
+            },
+            {
+              "unit": "uw-art-6pdr",
+              "name": "Battery F, 2nd US Artillery (Totten)"
+            }
+          ]
+        },
+        {
+          "type": "uw-infantry-brigade",
+          "name": "Andrews's 3rd Brigade",
+          "commander": {
+            "name": "Lt-Col George L. Andrews",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-sb-s3",
+              "name": "1st Missouri"
+            },
+            {
+              "unit": "uw-inf-sb-s3",
+              "name": "2nd US Infantry (four companies)",
+              "options": [
+                "steady-infantry"
+              ]
+            },
+            {
+              "unit": "uw-art-12pdr",
+              "name": "Du Bois's Battery"
+            }
+          ]
+        },
+        {
+          "type": "uw-infantry-brigade",
+          "name": "Deitzler's 4th Brigade",
+          "commander": {
+            "name": "Col George W. Deitzler",
+            "variant": "Staff rating 6"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "1st Iowa"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "1st Kansas"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "2nd Kansas"
+            }
+          ]
+        }
+      ],
+      "period": "1861",
+      "missing": [
+        {
+          "name": "Company D, 1st US Cavalry, and Company I, 2nd Kansas (mounted)",
+          "reason": "Single companies, too few for a cavalry regiment"
+        },
+        {
+          "name": "Wright's Home Guards and the 13th Illinois detachment",
+          "reason": "Too few for a regiment"
+        },
+        {
+          "name": "Voerster's Pioneer Company",
+          "reason": "Engineers, which the list doesn't have"
+        }
+      ]
+    },
+    {
+      "id": "wilsons-creek-sigel",
+      "nationId": "union-west",
+      "name": "Sigel's Column",
+      "formation": "Lyon's Army of the West",
+      "side": "Union",
+      "summary": "Sent round by a wide night march to fall on the Southern camps from the south. Sigel's guns shelled the cavalry camps into flight, but as his German regiments waited on the Springfield road a grey-clad column came up that they took for the 1st Iowa. It was the 3rd Louisiana, which fired into them at close range; the brigade broke, lost five of its guns, and took no further part.",
+      "notes": [
+        "Sigel led his column himself, so his brigade commander leads the force as well and its Commanding General is left unnamed.",
+        "No order of battle gives each regiment's arms. The Regulars are shown with rifled muskets and the volunteers with smoothbores, the 1st Missouri, the largest, at Stamina 3.",
+        "Commanders are at Staff Rating 8, the default for historical forces, except as the 1861 list requires its green generals: the Commanding General at 6."
+      ],
+      "command": [
+        {
+          "unit": "uw-commanding-general",
+          "variant": "Staff rating 6"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "uw-infantry-brigade",
+          "name": "Sigel's 2nd Brigade",
+          "commander": {
+            "name": "Col Franz Sigel",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "3rd Missouri"
+            },
+            {
+              "unit": "uw-inf-sb-s2",
+              "name": "5th Missouri"
+            },
+            {
+              "unit": "uw-art-6pdr",
+              "name": "Backof's Missouri Battery"
+            }
+          ]
+        }
+      ],
+      "period": "1861",
+      "missing": [
+        {
+          "name": "Company I, 1st US Cavalry, and Company C, 2nd US Dragoons",
+          "reason": "Single companies, too few for a cavalry regiment"
+        }
+      ]
+    },
+    {
+      "id": "wilsons-creek-mcculloch",
+      "nationId": "confederate-west",
+      "name": "McCulloch's Western Army",
+      "formation": "McCulloch's brigade and Pearce's Arkansas State Troops",
+      "side": "Confederate",
+      "summary": "Surprised in its camps along the creek, McCulloch's army rallied quickly. The 3rd Louisiana and McRae's Arkansans drove Plummer's Regulars back across the creek from the cornfield, then the Louisianans turned south and routed Sigel; Pearce's Arkansas state troops and Woodruff's and Reid's guns joined the attacks on Bloody Hill.",
+      "notes": [
+        "Most of the Southern troops at Wilson's Creek carried whatever they had brought from home: shotguns, hunting rifles and old muskets. The infantry is shown as Smoothbore Musket Infantry, and the mounted regiments as Shotguns and Pistols Cavalry, at Stamina 2 unless noted. The 3rd Louisiana, McCulloch's steadiest regiment, is at Stamina 3.",
+        "The Arkansas Mounted Rifles fought on foot, so they're in McCulloch's infantry brigade. McIntosh, McCulloch's second in command, led his brigade in the battle.",
+        "Greer's Texans and De Rosey Carroll's Arkansans weren't a brigade; they're put together here as the mounted men who charged Bloody Hill's flank late in the morning.",
+        "Commanders are at Staff Rating 8, the default for historical forces, except as the 1861 list requires its green generals: Col Elkanah Greer at 6."
+      ],
+      "command": [
+        {
+          "unit": "cw-commanding-general",
+          "name": "Brig-Gen Benjamin McCulloch",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "cw-infantry-brigade",
+          "name": "McCulloch's Brigade",
+          "commander": {
+            "name": "Col James M. McIntosh",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "cw-inf-sb-s3",
+              "name": "3rd Louisiana"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "3rd Arkansas Battalion"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "1st Arkansas Mounted Rifles (dismounted)"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "2nd Arkansas Mounted Rifles (dismounted)"
+            }
+          ]
+        },
+        {
+          "type": "cw-infantry-brigade",
+          "name": "Pearce's Arkansas State Troops",
+          "commander": {
+            "name": "Brig-Gen N. Bart Pearce",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "3rd Arkansas State Troops"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "4th Arkansas State Troops"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "5th Arkansas State Troops"
+            },
+            {
+              "unit": "cw-art-6pdr",
+              "name": "Pulaski Light Artillery (Woodruff)"
+            },
+            {
+              "unit": "cw-art-6pdr",
+              "name": "1st Arkansas Light Artillery (Reid)"
+            }
+          ]
+        },
+        {
+          "type": "cw-cavalry-brigade",
+          "name": "Greer's and Carroll's Cavalry",
+          "commander": {
+            "name": "Col Elkanah Greer",
+            "variant": "Staff rating 6"
+          },
+          "units": [
+            {
+              "unit": "cw-cav-sp-s2",
+              "name": "South Kansas-Texas Mounted Regiment"
+            },
+            {
+              "unit": "cw-cav-sp-s2",
+              "name": "1st Arkansas Cavalry (Carroll)"
+            }
+          ]
+        }
+      ],
+      "period": "1861",
+      "missing": [
+        {
+          "name": "Carroll's Cavalry (company)",
+          "reason": "A single company, too few for a regiment"
+        }
+      ]
+    },
+    {
+      "id": "wilsons-creek-price",
+      "nationId": "confederate-west",
+      "name": "Price's Missouri State Guard",
+      "formation": "The Missouri State Guard (not yet in Confederate service)",
+      "side": "Confederate",
+      "summary": "Its cavalry camps overrun at dawn, the State Guard rallied below Bloody Hill and made three great attacks up its slopes through the morning, at close range in the brush, the last of them led by Price himself, wounded. When the Federals drew off it held the field, though too disorganised and short of powder to follow.",
+      "notes": [
+        "Most of the Southern troops at Wilson's Creek carried whatever they had brought from home: shotguns, hunting rifles and old muskets. The infantry is shown as Smoothbore Musket Infantry, and the mounted regiments as Shotguns and Pistols Cavalry, at Stamina 2 unless noted. Hughes's regiment is at Stamina 3, as the 1861 list needs one large regiment.",
+        "The State Guard was Missouri's own army, not yet in Confederate service; it's built from the Confederate Western list. Its divisions were brigade-sized, each of a regiment or two and some cavalry, so Clark's and Slack's infantry, and Parsons's and McBride's, are paired as brigades here, and the divisions' cavalry is put with Rains's under Cawthorn.",
+        "Many of the State Guard's horsemen fought on foot on Bloody Hill.",
+        "Commanders are at Staff Rating 8, the default for historical forces, except as the 1861 list requires its green generals: Col James Cawthorn at 6."
+      ],
+      "command": [
+        {
+          "unit": "cw-commanding-general",
+          "name": "Maj-Gen Sterling Price",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "cw-infantry-brigade",
+          "name": "Weightman's Brigade (Rains's Division)",
+          "commander": {
+            "name": "Col Richard H. Weightman",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "1st Missouri State Guard Infantry"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "2nd Missouri State Guard Infantry"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "3rd Missouri State Guard Infantry"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "4th Missouri State Guard Infantry"
+            },
+            {
+              "unit": "cw-art-6pdr",
+              "name": "Bledsoe's Battery"
+            }
+          ]
+        },
+        {
+          "type": "cw-infantry-brigade",
+          "name": "Clark's and Slack's Divisions",
+          "commander": {
+            "name": "Brig-Gen William Y. Slack",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "Burbridge's Infantry (Clark's)"
+            },
+            {
+              "unit": "cw-inf-sb-s3",
+              "name": "Hughes's Infantry (Slack's)"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "Thornton's Infantry (Slack's)"
+            }
+          ]
+        },
+        {
+          "type": "cw-infantry-brigade",
+          "name": "Parsons's and McBride's Divisions",
+          "commander": {
+            "name": "Brig-Gen Mosby M. Parsons",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "Kelly's Infantry (Parsons's)"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "Wingo's Infantry (McBride's)"
+            },
+            {
+              "unit": "cw-inf-sb-s2",
+              "name": "Foster's Infantry (McBride's)"
+            },
+            {
+              "unit": "cw-art-6pdr",
+              "name": "Guibor's Battery"
+            }
+          ]
+        },
+        {
+          "type": "cw-cavalry-brigade",
+          "name": "Cawthorn's Cavalry",
+          "commander": {
+            "name": "Col James Cawthorn",
+            "variant": "Staff rating 6"
+          },
+          "units": [
+            {
+              "unit": "cw-cav-sp-s2",
+              "name": "Peyton's Cavalry"
+            },
+            {
+              "unit": "cw-cav-sp-s2",
+              "name": "McCowen's Cavalry"
+            },
+            {
+              "unit": "cw-cav-sp-s2",
+              "name": "Hunter's Cavalry"
+            },
+            {
+              "unit": "cw-cav-sp-s2",
+              "name": "Major's Cavalry (Clark's)"
+            },
+            {
+              "unit": "cw-cav-sp-s2",
+              "name": "Rives's Cavalry (Slack's)"
+            },
+            {
+              "unit": "cw-cav-sp-s2",
+              "name": "Browne's Cavalry (Parsons's)"
+            }
+          ]
+        }
+      ],
+      "period": "1861",
+      "missing": [
+        {
+          "name": "Campbell's Cavalry (McBride's)",
+          "reason": "A cavalry brigade takes six regiments at most"
+        }
+      ]
+    }
+  ],
+  "art": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Battle_of_Wilson%27s_Creek-Aug._10%2C_1861-Union_%28Gen._Lyon%29_..._Conf._%28Gen._McCulloch%29_..._LCCN91482217.jpg/960px-Battle_of_Wilson%27s_Creek-Aug._10%2C_1861-Union_%28Gen._Lyon%29_..._Conf._%28Gen._McCulloch%29_..._LCCN91482217.jpg",
+    "title": "The Battle of Wilson's Creek",
+    "artist": "Kurz & Allison",
+    "date": "1893",
+    "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Wilson%27s_Creek-Aug._10,_1861-Union_(Gen._Lyon)_..._Conf._(Gen._McCulloch)_..._LCCN91482217.jpg",
+    "crop": [
+      8,
+      12.5,
+      8,
+      14.5
+    ]
+  }
+}
