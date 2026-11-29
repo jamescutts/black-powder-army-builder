@@ -411,81 +411,91 @@ export const appomattox = planned("appomattox", "Appomattox Court House", "9 Apr
 
 // Paintings for the American Civil War's battles still to come
 firstBullRun.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Battle_of_Bull_Run-July_21st_1861-Federal_%28Gen._McDowell%29_..._Confederate_%28Gen._Beauregard%29_..._LCCN91481737.jpg/960px-Battle_of_Bull_Run-July_21st_1861-Federal_%28Gen._McDowell%29_..._Confederate_%28Gen._Beauregard%29_..._LCCN91481737.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/First_Battle_of_Bull_Run_Kurz_%26_Allison_%28cropped%29.jpg/960px-First_Battle_of_Bull_Run_Kurz_%26_Allison_%28cropped%29.jpg",
   "title": "The Battle of Bull Run",
   "artist": "Kurz & Allison",
   "date": "1889",
-  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Bull_Run-July_21st_1861-Federal_(Gen._McDowell)_..._Confederate_(Gen._Beauregard)_..._LCCN91481737.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:First_Battle_of_Bull_Run_Kurz_%26_Allison_(cropped).jpg"
 };
 wilsonsCreek.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Battle_of_Wilson%27s_Creek-Aug._10%2C_1861-Union_%28Gen._Lyon%29_..._Conf._%28Gen._McCulloch%29_..._LCCN91482217.jpg/960px-Battle_of_Wilson%27s_Creek-Aug._10%2C_1861-Union_%28Gen._Lyon%29_..._Conf._%28Gen._McCulloch%29_..._LCCN91482217.jpg",
   "title": "The Battle of Wilson's Creek",
   "artist": "Kurz & Allison",
   "date": "1893",
-  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Wilson%27s_Creek-Aug._10,_1861-Union_(Gen._Lyon)_..._Conf._(Gen._McCulloch)_..._LCCN91482217.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Wilson%27s_Creek-Aug._10,_1861-Union_(Gen._Lyon)_..._Conf._(Gen._McCulloch)_..._LCCN91482217.jpg",
+  "crop": [8, 12.5, 8, 14.5]
 };
 millSprings.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Battle_of_Somerset_or_Mill_Springs%2C_Harper%27s_Weekly.jpg/960px-Battle_of_Somerset_or_Mill_Springs%2C_Harper%27s_Weekly.jpg",
   "title": "The Battle of Mill Springs",
   "artist": "Harper's Weekly",
   "date": "1862",
-  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Somerset_or_Mill_Springs,_Harper%27s_Weekly.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Somerset_or_Mill_Springs,_Harper%27s_Weekly.jpg",
+  "crop": [3, 6.5, 3.5, 7.5]
 };
 fortDonelson.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Battle_of_Fort_Donelson-Capture_of_Generals_S.B._Buckner_and_his_army%2C_February_16th_1862_LCCN91482118.jpg/960px-Battle_of_Fort_Donelson-Capture_of_Generals_S.B._Buckner_and_his_army%2C_February_16th_1862_LCCN91482118.jpg",
   "title": "The Battle of Fort Donelson",
   "artist": "Kurz & Allison",
   "date": "1887",
-  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Fort_Donelson-Capture_of_Generals_S.B._Buckner_and_his_army,_February_16th_1862_LCCN91482118.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Fort_Donelson-Capture_of_Generals_S.B._Buckner_and_his_army,_February_16th_1862_LCCN91482118.jpg",
+  "crop": [7, 10, 7.5, 12]
 };
 peaRidge.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Battle_of_Pea_Ridge%2C_Ark._LCCN2013645343.jpg/960px-Battle_of_Pea_Ridge%2C_Ark._LCCN2013645343.jpg",
   "title": "The Battle of Pea Ridge",
   "artist": "Kurz & Allison",
   "date": "1889",
-  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Pea_Ridge,_Ark._LCCN2013645343.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Pea_Ridge,_Ark._LCCN2013645343.jpg",
+  "crop": [8, 13, 9, 13]
 };
 shiloh.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Thure_de_Thulstrup_-_Battle_of_Shiloh.jpg/960px-Thure_de_Thulstrup_-_Battle_of_Shiloh.jpg",
   "title": "The Battle of Shiloh",
   "artist": "Thure de Thulstrup",
   "date": "1888",
-  "page": "https://commons.wikimedia.org/wiki/File:Thure_de_Thulstrup_-_Battle_of_Shiloh.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Thure_de_Thulstrup_-_Battle_of_Shiloh.jpg",
+  "crop": [4.5, 7, 4.5, 6]
 };
 sevenPines.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Battle_of_Fair_Oaks%2C_Va._May_31st_1862_LCCN90709054.jpg/960px-Battle_of_Fair_Oaks%2C_Va._May_31st_1862_LCCN90709054.jpg",
   "title": "The Battle of Fair Oaks",
   "artist": "Currier & Ives",
   "date": "1862",
-  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Fair_Oaks,_Va._May_31st_1862_LCCN90709054.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Fair_Oaks,_Va._May_31st_1862_LCCN90709054.jpg",
+  "crop": [10, 11, 12.5, 26.5]
 };
 gainesMill.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Battle_of_Gaines%27_Mill_22393u.jpg/960px-Battle_of_Gaines%27_Mill_22393u.jpg",
   "title": "The Battle of Gaines' Mill",
   "artist": "Alfred Waud",
   "date": "1862",
-  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Gaines%27_Mill_22393u.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Gaines%27_Mill_22393u.jpg",
+  "crop": [2, 3, 2.5, 3]
 };
 malvernHill.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/The_battle_of_Malvern_Hill%2C_Va._July_1st_1862_LCCN90709064.jpg/960px-The_battle_of_Malvern_Hill%2C_Va._July_1st_1862_LCCN90709064.jpg",
   "title": "The Battle of Malvern Hill",
   "artist": "Currier & Ives",
   "date": "1862",
-  "page": "https://commons.wikimedia.org/wiki/File:The_battle_of_Malvern_Hill,_Va._July_1st_1862_LCCN90709064.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:The_battle_of_Malvern_Hill,_Va._July_1st_1862_LCCN90709064.jpg",
+  "crop": [7, 9.5, 7.5, 14]
 };
 secondManassas.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/The_second_battle_of_Bull_Run%2C_fought_Augt._29th_1862._LCCN91721281.jpg/960px-The_second_battle_of_Bull_Run%2C_fought_Augt._29th_1862._LCCN91721281.jpg",
   "title": "The Second Battle of Bull Run",
   "artist": "Currier & Ives",
   "date": "1862",
-  "page": "https://commons.wikimedia.org/wiki/File:The_second_battle_of_Bull_Run,_fought_Augt._29th_1862._LCCN91721281.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:The_second_battle_of_Bull_Run,_fought_Augt._29th_1862._LCCN91721281.jpg",
+  "crop": [7, 7.5, 5.5, 16.5]
 };
 antietam.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Thure_de_Thulstrup_-_Battle_of_Antietam.jpg/960px-Thure_de_Thulstrup_-_Battle_of_Antietam.jpg",
   "title": "The Battle of Antietam",
   "artist": "Thure de Thulstrup",
   "date": "1887",
-  "page": "https://commons.wikimedia.org/wiki/File:Thure_de_Thulstrup_-_Battle_of_Antietam.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Thure_de_Thulstrup_-_Battle_of_Antietam.jpg",
+  "crop": [4.5, 6.5, 4.5, 6]
 };
 corinth.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Second_Battle_of_Corinth.jpg/960px-Second_Battle_of_Corinth.jpg",
@@ -505,41 +515,47 @@ fredericksburg.art = {
   "title": "The Battle of Fredericksburg",
   "artist": "Kurz & Allison",
   "date": "1888",
-  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Fredericksburg-the_Army_o.t._Potomac_crossing_the_Rappahannock_in_the_morning_of_Dec._13%27_1862,_under_t._comd._of_Gen%27s_Burnside,_Sumner,_Hooker_%26_Franklin_LCCN91482051.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Fredericksburg-the_Army_o.t._Potomac_crossing_the_Rappahannock_in_the_morning_of_Dec._13%27_1862,_under_t._comd._of_Gen%27s_Burnside,_Sumner,_Hooker_%26_Franklin_LCCN91482051.jpg",
+  "crop": [7.5, 3, 8, 12.5]
 };
 stonesRiver.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Rosecrans_at_Stones_River.jpg/960px-Rosecrans_at_Stones_River.jpg",
   "title": "Rosecrans at Stones River",
   "artist": "Kurz & Allison",
   "date": "1891",
-  "page": "https://commons.wikimedia.org/wiki/File:Rosecrans_at_Stones_River.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Rosecrans_at_Stones_River.jpg",
+  "crop": [0, 0, 0, 7.5]
 };
 chancellorsville.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Battle_of_Chancellorsville_LCCN91482103.jpg/960px-Battle_of_Chancellorsville_LCCN91482103.jpg",
   "title": "The Battle of Chancellorsville",
   "artist": "Kurz & Allison",
   "date": "1889",
-  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Chancellorsville_LCCN91482103.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Chancellorsville_LCCN91482103.jpg",
+  "crop": [7, 11, 8, 12.5]
 };
 championHill.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Battle_of_Champion-Hills._-_DPLA_-_d72cefd7f9b00e74c6c511eb46fec65d.jpg/960px-Battle_of_Champion-Hills._-_DPLA_-_d72cefd7f9b00e74c6c511eb46fec65d.jpg",
   "title": "The Battle of Champion Hill",
   "artist": "Kurz & Allison",
-  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Champion-Hills._-_DPLA_-_d72cefd7f9b00e74c6c511eb46fec65d.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Champion-Hills._-_DPLA_-_d72cefd7f9b00e74c6c511eb46fec65d.jpg",
+  "crop": [8, 11, 8, 24]
 };
 vicksburg.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Siege_of_Vicksburg-13%2C_15%2C_%26_17_Corps%2C_Commanded_by_Gen._U.S._Grant%2C_assisted_by_the_Navy_under_Admiral_Porter-Surrender%2C_July_4%2C_1863_LCCN91481552.jpg/960px-Siege_of_Vicksburg-13%2C_15%2C_%26_17_Corps%2C_Commanded_by_Gen._U.S._Grant%2C_assisted_by_the_Navy_under_Admiral_Porter-Surrender%2C_July_4%2C_1863_LCCN91481552.jpg",
   "title": "The Siege of Vicksburg",
   "artist": "Kurz & Allison",
   "date": "1888",
-  "page": "https://commons.wikimedia.org/wiki/File:Siege_of_Vicksburg-13,_15,_%26_17_Corps,_Commanded_by_Gen._U.S._Grant,_assisted_by_the_Navy_under_Admiral_Porter-Surrender,_July_4,_1863_LCCN91481552.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Siege_of_Vicksburg-13,_15,_%26_17_Corps,_Commanded_by_Gen._U.S._Grant,_assisted_by_the_Navy_under_Admiral_Porter-Surrender,_July_4,_1863_LCCN91481552.jpg",
+  "crop": [6.5, 12, 7, 11]
 };
 brandyStation.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Cavalry_Charge_Near_Brandy_Station.jpg/960px-Cavalry_Charge_Near_Brandy_Station.jpg",
   "title": "Cavalry Charge near Brandy Station",
   "artist": "Edwin Forbes",
   "date": "1864",
-  "page": "https://commons.wikimedia.org/wiki/File:Cavalry_Charge_Near_Brandy_Station.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Cavalry_Charge_Near_Brandy_Station.jpg",
+  "crop": [2, 2, 2, 3]
 };
 gettysburg.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Thure_de_Thulstrup_-_L._Prang_and_Co._-_Battle_of_Gettysburg_-_Restoration_by_Adam_Cuerden_%28cropped%29.jpg/960px-Thure_de_Thulstrup_-_L._Prang_and_Co._-_Battle_of_Gettysburg_-_Restoration_by_Adam_Cuerden_%28cropped%29.jpg",
@@ -549,80 +565,88 @@ gettysburg.art = {
   "page": "https://commons.wikimedia.org/wiki/File:Thure_de_Thulstrup_-_L._Prang_and_Co._-_Battle_of_Gettysburg_-_Restoration_by_Adam_Cuerden_(cropped).jpg"
 };
 fortWagner.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Storming_Fort_Wagner_LCCN2012647346.jpg/960px-Storming_Fort_Wagner_LCCN2012647346.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/The_Storming_of_Ft_Wagner-lithograph_by_Kurz_and_Allison_1890_%28cropped%29.jpg/960px-The_Storming_of_Ft_Wagner-lithograph_by_Kurz_and_Allison_1890_%28cropped%29.jpg",
   "title": "Storming Fort Wagner",
   "artist": "Kurz & Allison",
   "date": "1890",
-  "page": "https://commons.wikimedia.org/wiki/File:Storming_Fort_Wagner_LCCN2012647346.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:The_Storming_of_Ft_Wagner-lithograph_by_Kurz_and_Allison_1890_(cropped).jpg"
 };
 chickamauga.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Battle_of_Chickamauga-Sept._19%27_%26_20%27_1863-Federal_..._%28Gen._Rosecrans_com.%29_Confederate_..._%28Gen._Bragg_com.%29_LCCN91482113.jpg/960px-Battle_of_Chickamauga-Sept._19%27_%26_20%27_1863-Federal_..._%28Gen._Rosecrans_com.%29_Confederate_..._%28Gen._Bragg_com.%29_LCCN91482113.jpg",
   "title": "The Battle of Chickamauga",
   "artist": "Kurz & Allison",
   "date": "1890",
-  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Chickamauga-Sept._19%27_%26_20%27_1863-Federal_..._(Gen._Rosecrans_com.)_Confederate_..._(Gen._Bragg_com.)_LCCN91482113.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Chickamauga-Sept._19%27_%26_20%27_1863-Federal_..._(Gen._Rosecrans_com.)_Confederate_..._(Gen._Bragg_com.)_LCCN91482113.jpg",
+  "crop": [7.5, 12.5, 8, 14]
 };
 chattanooga.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Battle_of_Chattanooga_-_Thulstrup_%3B_Fac-simile_print_by_L._Prang_%26_Co._LCCN93510295.jpg/960px-Battle_of_Chattanooga_-_Thulstrup_%3B_Fac-simile_print_by_L._Prang_%26_Co._LCCN93510295.jpg",
   "title": "The Battle of Chattanooga",
   "artist": "Thure de Thulstrup",
-  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Chattanooga_-_Thulstrup_;_Fac-simile_print_by_L._Prang_%26_Co._LCCN93510295.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Chattanooga_-_Thulstrup_;_Fac-simile_print_by_L._Prang_%26_Co._LCCN93510295.jpg",
+  "crop": [2, 2.5, 2, 2.5]
 };
 wilderness.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Battle_of_the_Wilderness-Desperate_fight_on_the_Orange_C.H._Plank_Road%2C_near_Todd%27s_Tavern%2C_May_6th%2C_1864_LCCN91721585.jpg/960px-Battle_of_the_Wilderness-Desperate_fight_on_the_Orange_C.H._Plank_Road%2C_near_Todd%27s_Tavern%2C_May_6th%2C_1864_LCCN91721585.jpg",
   "title": "The Battle of the Wilderness",
   "artist": "Kurz & Allison",
   "date": "1887",
-  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_the_Wilderness-Desperate_fight_on_the_Orange_C.H._Plank_Road,_near_Todd%27s_Tavern,_May_6th,_1864_LCCN91721585.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_the_Wilderness-Desperate_fight_on_the_Orange_C.H._Plank_Road,_near_Todd%27s_Tavern,_May_6th,_1864_LCCN91721585.jpg",
+  "crop": [7, 10.5, 7.5, 12]
 };
 spotsylvania.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Battle_of_Spottsylvania_by_Thure_de_Thulstrup.jpg/960px-Battle_of_Spottsylvania_by_Thure_de_Thulstrup.jpg",
   "title": "The Battle of Spotsylvania",
   "artist": "Thure de Thulstrup",
   "date": "1887",
-  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Spottsylvania_by_Thure_de_Thulstrup.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Spottsylvania_by_Thure_de_Thulstrup.jpg",
+  "crop": [3, 3.5, 3, 4.5]
 };
 coldHarbor.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Battle_of_Cold_Harbor_by_Kurz_%26_Allison.jpg/960px-Battle_of_Cold_Harbor_by_Kurz_%26_Allison.jpg",
   "title": "The Battle of Cold Harbor",
   "artist": "Kurz & Allison",
   "date": "1888",
-  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Cold_Harbor_by_Kurz_%26_Allison.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Cold_Harbor_by_Kurz_%26_Allison.jpg",
+  "crop": [6, 9.5, 5.5, 11]
 };
 kennesawMountain.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Battle_of_Kenesaw_Mountian.01850u.jpg/960px-Battle_of_Kenesaw_Mountian.01850u.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Battle_of_Kenesaw_Mountian.01850u_%28cropped%29.jpg/960px-Battle_of_Kenesaw_Mountian.01850u_%28cropped%29.jpg",
   "title": "The Battle of Kennesaw Mountain",
   "artist": "Kurz & Allison",
   "date": "1891",
-  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Kenesaw_Mountian.01850u.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Kenesaw_Mountian.01850u_(cropped).jpg"
 };
 peachtreeCreek.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Battle_of_Peach_Tree_Creek%2C_Georgia%2C_July_20%2C_1864_LCCN2017646908.jpg/960px-Battle_of_Peach_Tree_Creek%2C_Georgia%2C_July_20%2C_1864_LCCN2017646908.jpg",
   "title": "The Battle of Peach Tree Creek",
   "artist": "Adolph Metzner",
   "date": "1864",
-  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Peach_Tree_Creek,_Georgia,_July_20,_1864_LCCN2017646908.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Peach_Tree_Creek,_Georgia,_July_20,_1864_LCCN2017646908.jpg",
+  "crop": [3.5, 3.5, 3, 4]
 };
 atlanta.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Battle_of_Atlanta-Death_of_Gen._James_B._McPherson-July_22d_1864-Army_of_the_Tennessee_engaged_LCCN91482104.jpg/960px-Battle_of_Atlanta-Death_of_Gen._James_B._McPherson-July_22d_1864-Army_of_the_Tennessee_engaged_LCCN91482104.jpg",
   "title": "The Battle of Atlanta",
   "artist": "Kurz & Allison",
   "date": "1888",
-  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Atlanta-Death_of_Gen._James_B._McPherson-July_22d_1864-Army_of_the_Tennessee_engaged_LCCN91482104.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Atlanta-Death_of_Gen._James_B._McPherson-July_22d_1864-Army_of_the_Tennessee_engaged_LCCN91482104.jpg",
+  "crop": [7, 12.5, 7, 11.5]
 };
 cedarCreek.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Battle_of_Cedar_Creek_by_Kurz_%26_Allison.jpg/960px-Battle_of_Cedar_Creek_by_Kurz_%26_Allison.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Battle_of_Cedar_Creek_by_Kurz_%26_Allison_%28cropped%29.jpg/960px-Battle_of_Cedar_Creek_by_Kurz_%26_Allison_%28cropped%29.jpg",
   "title": "The Battle of Cedar Creek",
   "artist": "Kurz & Allison",
   "date": "c. 1890",
-  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Cedar_Creek_by_Kurz_%26_Allison.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Cedar_Creek_by_Kurz_%26_Allison_(cropped).jpg"
 };
 franklin.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Kurz_and_Allison_-_Battle_of_Franklin%2C_November_30%2C_1864.jpg/960px-Kurz_and_Allison_-_Battle_of_Franklin%2C_November_30%2C_1864.jpg",
   "title": "The Battle of Franklin",
   "artist": "Kurz & Allison",
   "date": "1891",
-  "page": "https://commons.wikimedia.org/wiki/File:Kurz_and_Allison_-_Battle_of_Franklin,_November_30,_1864.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Kurz_and_Allison_-_Battle_of_Franklin,_November_30,_1864.jpg",
+  "crop": [5.5, 7.5, 6, 9.5]
 };
 nashville.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Battle_of_Nashville_Kurz_%26_Allison.jpg/960px-Battle_of_Nashville_Kurz_%26_Allison.jpg",
@@ -636,19 +660,21 @@ fiveForks.art = {
   "title": "The Battle of Five Forks",
   "artist": "Kurz & Allison",
   "date": "1886",
-  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Five_Forks,_VA._-_DPLA_-_0abf06af147ceddd89561f07baa1b29f.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Five_Forks,_VA._-_DPLA_-_0abf06af147ceddd89561f07baa1b29f.jpg",
+  "crop": [9.5, 11, 8, 23.5]
 };
 sailorsCreek.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/April_6._Custer_ready_for_his_3rd_charge_at_Sailors_Creek_1865_LCCN2004660781.jpg/960px-April_6._Custer_ready_for_his_3rd_charge_at_Sailors_Creek_1865_LCCN2004660781.jpg",
   "title": "Custer Ready for His Third Charge at Sailor's Creek",
   "artist": "Alfred Waud",
   "date": "1865",
-  "page": "https://commons.wikimedia.org/wiki/File:April_6._Custer_ready_for_his_3rd_charge_at_Sailors_Creek_1865_LCCN2004660781.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:April_6._Custer_ready_for_his_3rd_charge_at_Sailors_Creek_1865_LCCN2004660781.jpg",
+  "crop": [2, 3.5, 2.5, 3]
 };
 appomattox.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Alonzo_Chappel_-_Lee_Surrendering_to_Grant_at_Appomattox_-_Smithsonian_American_Art_Museum.jpg/960px-Alonzo_Chappel_-_Lee_Surrendering_to_Grant_at_Appomattox_-_Smithsonian_American_Art_Museum.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Lee_Surrendering_to_Grant_at_Appomattox_SAAM-1981.139_1.jpg/960px-Lee_Surrendering_to_Grant_at_Appomattox_SAAM-1981.139_1.jpg",
   "title": "Lee Surrendering to Grant at Appomattox",
   "artist": "Alonzo Chappel",
   "date": "c. 1870",
-  "page": "https://commons.wikimedia.org/wiki/File:Alonzo_Chappel_-_Lee_Surrendering_to_Grant_at_Appomattox_-_Smithsonian_American_Art_Museum.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Lee_Surrendering_to_Grant_at_Appomattox_SAAM-1981.139_1.jpg"
 };

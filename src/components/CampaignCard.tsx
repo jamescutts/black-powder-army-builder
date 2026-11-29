@@ -3,12 +3,13 @@ import { Badge, Card, Group, Stack, Text } from "@mantine/core";
 import type { CampaignSummary } from "@/data/battles";
 import type { HistoricalCampaign } from "@/data/types";
 import { campaignHref } from "@/lib/forces";
+import { artStyle } from "./artStyle";
 
 function CampaignArt({ art }: { art: HistoricalCampaign["art"] }) {
   return (
     <div className="home-card-photo" data-empty={!art || undefined}>
       {art && (
-        <img src={art.src} alt={`${art.title}, ${art.artist}`} loading="lazy" style={{ objectPosition: art.focus }} />
+        <img src={art.src} alt={`${art.title}, ${art.artist}`} loading="lazy" style={artStyle(art)} />
       )}
     </div>
   );

@@ -5,6 +5,7 @@ import { useState } from "react";
 import { Anchor, Badge, Breadcrumbs, Card, Container, Group, SimpleGrid, Stack, Text, Title } from "@mantine/core";
 import { IconBook2, IconChevronLeft } from "@tabler/icons-react";
 import { getNation, getSupplement } from "@/data";
+import { artStyle } from "./artStyle";
 import { CampaignCard } from "./CampaignCard";
 import { BattlePlans } from "./BattlePlans";
 import { CampaignMap, hasCampaignMap, routesAt } from "./CampaignMap";
@@ -101,7 +102,7 @@ export function CampaignBattles({ campaignId }: { campaignId: string }) {
                         src={battle.art.src}
                         alt={`${battle.art.title}, ${battle.art.artist}`}
                         loading="lazy"
-                        style={{ objectPosition: battle.art.focus }}
+                        style={artStyle(battle.art)}
                       />
                     </div>
                   )}
@@ -141,7 +142,7 @@ export function CampaignBattles({ campaignId }: { campaignId: string }) {
                       src={battle.art.src}
                       alt={`${battle.art.title}, ${battle.art.artist}`}
                       loading="lazy"
-                      style={{ objectPosition: battle.art.focus }}
+                      style={artStyle(battle.art)}
                     />
                   )}
                 </div>
@@ -346,7 +347,7 @@ function HistoryHero({
   const up = trail[trail.length - 1];
   return (
     <section className="home-hero history-hero" data-empty={!art || undefined}>
-      {art && <img src={art.src} alt="" className="home-hero-image" style={{ objectPosition: art.focus ?? "50% 40%" }} />}
+      {art && <img src={art.src} alt="" className="home-hero-image" style={artStyle(art, "50% 40%")} />}
       <div className="home-hero-shade" aria-hidden />
       <Container size="xl" className="home-hero-inner">
         <Stack className="home-hero-body" gap="sm">
