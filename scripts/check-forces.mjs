@@ -77,8 +77,10 @@ for (const battle of battles) {
     // As a plain list, what the force breaks of the rules or lacks (a cavalry division has no infantry
     // brigade): its historical departures. A force missing its commander is unfinished, not history.
     const raw = validateRoster(nation, { ...built.roster, sourceForceId: undefined });
-    for (const t of raw.filter((i) => /commander/i.test(i.message))) problems.push(`unfinished: ${t.message}`);
-    const departures = raw.filter((i) => !/commander/i.test(i.message));
+    // (Only a missing commander: a rule on commanders' ratings, which the force may break, is a departure.)
+    const unfinished = (i) => /commander is required|missing a brigade commander/i.test(i.message);
+    for (const t of raw.filter(unfinished)) problems.push(`unfinished: ${t.message}`);
+    const departures = raw.filter((i) => !unfinished(i));
     if (departures.length > 0 && !force.notes?.length) problems.push("breaks the list's rules but has no notes saying why");
     // Started from the force, every one of those should read as the history, not a mistake
     const marked = validateRoster(nation, built.roster).filter((i) => i.level !== "historical");

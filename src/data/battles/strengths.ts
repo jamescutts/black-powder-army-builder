@@ -18,6 +18,23 @@ export interface SideStrength {
 }
 
 export const battleStrengths: Record<string, SideStrength[]> = {
+  // The Campaign in Egypt and Syria
+  pyramids: [
+    { label: "French", men: "25,000" },
+    { label: "Mameluke", men: "21,000–50,000", cavalry: "6,000+" },
+  ],
+  "mount-tabor": [
+    { label: "French", men: "4,000" },
+    { label: "Ottoman", men: "35,000" },
+  ],
+  "abukir-1799": [
+    { label: "French", men: "10,000", guns: "17", cavalry: "1,000" },
+    { label: "Ottoman", men: "7,000–20,000", guns: "30" },
+  ],
+  canopus: [
+    { label: "French", men: "10,000–16,000", guns: "46" },
+    { label: "British", men: "12,000–14,200", guns: "35" },
+  ],
   // The Peninsular War
   rolica: [
     { label: "Anglo-Portuguese", men: "14,800–15,700", guns: "20" },

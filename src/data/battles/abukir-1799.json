@@ -1,0 +1,563 @@
+{
+  "id": "abukir-1799",
+  "name": "Abukir",
+  "date": "25 July 1799",
+  "campaign": "egypt-1798",
+  "art": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Antoine-Jean_Gros_-_Bataille_d%27Aboukir%2C_25_juillet_1799_-_Google_Art_Project.jpg/960px-Antoine-Jean_Gros_-_Bataille_d%27Aboukir%2C_25_juillet_1799_-_Google_Art_Project.jpg",
+    "title": "The Battle of Abukir, 25 July 1799",
+    "artist": "Antoine-Jean Gros",
+    "date": "1806",
+    "page": "https://commons.wikimedia.org/wiki/File:Antoine-Jean_Gros_-_Bataille_d%27Aboukir,_25_juillet_1799_-_Google_Art_Project.jpg"
+  },
+  "sides": {
+    "French": {
+      "commander": "Napoleon Bonaparte"
+    },
+    "Ottoman": {
+      "commander": "Mustafa Pasha"
+    }
+  },
+  "summary": "An Ottoman army landed by the British fleet dug in on the Abukir peninsula. Bonaparte attacked before it could be reinforced: Lannes and Lanusse carried the first line, Murat's cavalry rode through to the redoubt behind it, and the Turks were driven into the sea. Murat took Mustafa Pasha prisoner, and within weeks Bonaparte sailed for France.",
+  "sources": [
+    {
+      "label": "Tim Richardson, Blood in the Sands: Napoleon's Campaign in Egypt (unofficial Black Powder supplement), Scenario 4: The Battle of Abukir"
+    },
+    {
+      "label": "Battle of Abukir (1799) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Abukir_(1799)"
+    }
+  ],
+  "forces": [
+    {
+      "id": "abukir-1799-infantry",
+      "nationId": "army-of-the-orient",
+      "name": "Lannes, Lanusse and Destaing",
+      "side": "French",
+      "summary": "The infantry that stormed the Ottoman lines on the Abukir peninsula: Destaing's vanguard and Lannes's and Lanusse's brigades carried the first line, then the redoubts behind it.",
+      "notes": [
+        "The scenario rates Napoleon 10; the list's Napoleon is 9.",
+        "The two batteries of the artillery reserve, under Napoleon's own command in the scenario, are with Lannes's and Lanusse's brigades here, as the French list has no artillery of its own.",
+        "The scenario doesn't name the demi-brigades.",
+        "Staff Ratings are the scenario's."
+      ],
+      "missing": [
+        {
+          "name": "Combined Grenadiers",
+          "reason": "Formed on the table from the battalions' grenadier companies, not bought from the list"
+        },
+        {
+          "name": "Combined Grenadiers",
+          "reason": "Formed on the table from the battalions' grenadier companies, not bought from the list"
+        }
+      ],
+      "command": [
+        {
+          "unit": "bsf-cmd-napoleon"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "bsf-infantry-brigade",
+          "name": "Lannes's Brigade",
+          "commander": {
+            "name": "Jean Lannes",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "bsf-foot-arty",
+              "name": "Artillery reserve"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "Line Infantry",
+              "units": [
+                {
+                  "unit": "bsf-ligne",
+                  "name": "Ligne (1)"
+                },
+                {
+                  "unit": "bsf-ligne",
+                  "name": "Ligne (2)"
+                }
+              ]
+            },
+            {
+              "name": "Line Infantry",
+              "units": [
+                {
+                  "unit": "bsf-ligne",
+                  "name": "Ligne (1)"
+                },
+                {
+                  "unit": "bsf-ligne",
+                  "name": "Ligne (2)"
+                }
+              ]
+            },
+            {
+              "name": "Light Infantry",
+              "units": [
+                {
+                  "unit": "bsf-legere",
+                  "name": "Légère (1)"
+                },
+                {
+                  "unit": "bsf-legere",
+                  "name": "Légère (2)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "bsf-infantry-brigade",
+          "name": "Lanusse's Brigade",
+          "commander": {
+            "name": "François Lanusse",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "bsf-foot-arty",
+              "name": "Artillery reserve"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "Line Infantry",
+              "units": [
+                {
+                  "unit": "bsf-ligne",
+                  "name": "Ligne (1)"
+                },
+                {
+                  "unit": "bsf-ligne",
+                  "name": "Ligne (2)"
+                }
+              ]
+            },
+            {
+              "name": "Line Infantry",
+              "units": [
+                {
+                  "unit": "bsf-ligne",
+                  "name": "Ligne (1)"
+                },
+                {
+                  "unit": "bsf-ligne",
+                  "name": "Ligne (2)"
+                }
+              ]
+            },
+            {
+              "name": "Light Infantry",
+              "units": [
+                {
+                  "unit": "bsf-legere",
+                  "name": "Légère (1)"
+                },
+                {
+                  "unit": "bsf-legere",
+                  "name": "Légère (2)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "bsf-infantry-brigade",
+          "name": "Destaing's Vanguard",
+          "commander": {
+            "name": "Jacques Zacharie Destaing",
+            "variant": "Staff rating 7"
+          },
+          "regiments": [
+            {
+              "name": "Light Infantry",
+              "units": [
+                {
+                  "unit": "bsf-legere",
+                  "name": "Légère (1)"
+                },
+                {
+                  "unit": "bsf-legere",
+                  "name": "Légère (2)"
+                }
+              ]
+            },
+            {
+              "name": "Line Infantry",
+              "units": [
+                {
+                  "unit": "bsf-ligne",
+                  "name": "Ligne (1)"
+                },
+                {
+                  "unit": "bsf-ligne",
+                  "name": "Ligne (2)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "abukir-1799-murat",
+      "nationId": "army-of-the-orient",
+      "name": "Murat's Cavalry",
+      "side": "French",
+      "summary": "Murat's horsemen charged through the Ottoman line and into the redoubt behind it, where Murat himself took Mustafa Pasha prisoner.",
+      "notes": [
+        "The scenario has one brigade of seven regiments under Murat; it's split here between a Light Cavalry Brigade of five, more than its two, and a Medium brigade for the dragoons, whose commander isn't named.",
+        "Two Hussar regiments are more than the army's one, and the cavalry come without three infantry brigades in this force; these show as historical departures.",
+        "Staff Ratings are the scenario's."
+      ],
+      "command": [
+        {
+          "unit": "bsf-div-cmd",
+          "name": "Joachim Murat",
+          "variant": "Staff rating 9"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "bsf-light-cavalry-brigade",
+          "name": "Murat's Light Cavalry",
+          "commander": {
+            "name": "Joachim Murat",
+            "variant": "Staff rating 9"
+          },
+          "units": [
+            {
+              "unit": "bsf-chasseur",
+              "name": "Chasseurs à Cheval (1)"
+            },
+            {
+              "unit": "bsf-chasseur",
+              "name": "Chasseurs à Cheval (2)"
+            },
+            {
+              "unit": "bsf-hussar",
+              "name": "Hussars (1)"
+            },
+            {
+              "unit": "bsf-hussar",
+              "name": "Hussars (2)"
+            },
+            {
+              "unit": "bsf-guides",
+              "name": "Guides à Cheval"
+            }
+          ]
+        },
+        {
+          "type": "bsf-medium-cavalry-brigade",
+          "name": "Murat's Dragoons",
+          "commander": {
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "bsf-dragoon",
+              "name": "Dragoons (1)"
+            },
+            {
+              "unit": "bsf-dragoon",
+              "name": "Dragoons (2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "abukir-1799-first-line",
+      "nationId": "army-of-the-sublime-porte",
+      "name": "The First Line",
+      "side": "Ottoman",
+      "summary": "The entrenchments across the neck of the peninsula, held by Albanians, derbents and fellaheen with janissaries in the centre, which Lannes and Lanusse broke in the first assault.",
+      "notes": [
+        "Mustafa Pasha's army at Abukir had almost no cavalry, so it lacks the Sipahi and Deli brigades the list requires; this shows as a historical departure.",
+        "The scenario gives each brigade its own foot battery; the Ottoman list keeps its guns in artillery brigades, so they're there, as Full Field batteries.",
+        "Hassan Bey's four Derbents are more than a Sekban brigade's two, it has no Bashi-bazouks, and Cairo Janissaries serve in more than one brigade of the army; Ahmed Bey's second pair may be Azabs or Derbents, and are Azabs here.",
+        "Every commander is Staff Rating 7 in the scenario, so By the Sultan's Command's half at 6 is broken; these show as historical departures.",
+        "Staff Ratings are the scenario's."
+      ],
+      "command": [
+        {
+          "unit": "bso-div-cmd",
+          "name": "Hassan Bey",
+          "variant": "Staff rating 7"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "bso-sekban-brigade",
+          "name": "Patrona Bey's Brigade",
+          "commander": {
+            "name": "Patrona Bey",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "bso-bashi-bazouk",
+              "name": "Albanians (1)"
+            },
+            {
+              "unit": "bso-bashi-bazouk",
+              "name": "Albanians (2)"
+            },
+            {
+              "unit": "bso-fellaheen",
+              "name": "Fellaheen (1)"
+            },
+            {
+              "unit": "bso-fellaheen",
+              "name": "Fellaheen (2)"
+            }
+          ]
+        },
+        {
+          "type": "bso-sekban-brigade",
+          "name": "Hassan Bey's Brigade",
+          "commander": {
+            "name": "Hassan Bey",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "bso-derbent",
+              "name": "Derbents (1)"
+            },
+            {
+              "unit": "bso-derbent",
+              "name": "Derbents (2)"
+            },
+            {
+              "unit": "bso-derbent",
+              "name": "Derbents (3)"
+            },
+            {
+              "unit": "bso-derbent",
+              "name": "Derbents (4)"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "Cairo Janissaries",
+              "units": [
+                {
+                  "unit": "bso-cairo-janissary",
+                  "name": "Cairo Janissaries (1)"
+                },
+                {
+                  "unit": "bso-cairo-janissary",
+                  "name": "Cairo Janissaries (2)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "bso-sekban-brigade",
+          "name": "Ahmed Bey's Brigade",
+          "commander": {
+            "name": "Ahmed Bey",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "bso-bashi-bazouk",
+              "name": "Albanians (1)"
+            },
+            {
+              "unit": "bso-bashi-bazouk",
+              "name": "Albanians (2)"
+            },
+            {
+              "unit": "bso-azab",
+              "name": "Azabs (1)"
+            },
+            {
+              "unit": "bso-azab",
+              "name": "Azabs (2)"
+            }
+          ]
+        },
+        {
+          "type": "bso-artillery-brigade",
+          "name": "First Line Batteries",
+          "commander": {
+            "variant": "Staff rating 6"
+          },
+          "units": [
+            {
+              "unit": "bso-field-full",
+              "name": "Foot battery (1)"
+            },
+            {
+              "unit": "bso-field-full",
+              "name": "Foot battery (2)"
+            }
+          ]
+        },
+        {
+          "type": "bso-artillery-brigade",
+          "name": "First Line Batteries",
+          "commander": {
+            "variant": "Staff rating 6"
+          },
+          "units": [
+            {
+              "unit": "bso-field-full",
+              "name": "Foot battery"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "abukir-1799-second-line",
+      "nationId": "army-of-the-sublime-porte",
+      "name": "The Second Line and the Redoubt",
+      "side": "Ottoman",
+      "summary": "Mustafa Pasha's second line and the redoubt round his headquarters at Abukir village, stormed in the afternoon; thousands of its defenders drowned trying to reach the boats.",
+      "notes": [
+        "Mustafa Pasha's army at Abukir had almost no cavalry, so it lacks the Sipahi and Deli brigades the list requires; this shows as a historical departure.",
+        "The scenario rates Mustafa Pasha 7; the book's named Seid Mustafa Bey is 8.",
+        "Ibrahim Bey's Coroudjis are a Janissary brigade of their own, the Sekban brigade being the only one that takes Cairo Janissaries.",
+        "The Sekban brigades have no Bashi-bazouks, Cairo Janissaries serve in more than one brigade, and the army has more artillery brigades than one per three; these show as historical departures.",
+        "Staff Ratings are the scenario's."
+      ],
+      "command": [
+        {
+          "unit": "bso-cmd-seid-mustafa"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "bso-janissary-brigade",
+          "name": "Ibrahim Bey's Janissaries",
+          "commander": {
+            "name": "Ibrahim Bey",
+            "variant": "Staff rating 7"
+          },
+          "regiments": [
+            {
+              "name": "Orta of Coroudjis",
+              "units": [
+                {
+                  "unit": "bso-coroudjis",
+                  "name": "Coroudjis (1)"
+                },
+                {
+                  "unit": "bso-coroudjis",
+                  "name": "Coroudjis (2)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "bso-sekban-brigade",
+          "name": "Ibrahim Bey's Brigade",
+          "commander": {
+            "name": "Ibrahim Bey",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "bso-derbent",
+              "name": "Derbents (1)"
+            },
+            {
+              "unit": "bso-derbent",
+              "name": "Derbents (2)"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "Cairo Janissaries",
+              "units": [
+                {
+                  "unit": "bso-cairo-janissary",
+                  "name": "Cairo Janissaries (1)"
+                },
+                {
+                  "unit": "bso-cairo-janissary",
+                  "name": "Cairo Janissaries (2)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "bso-sekban-brigade",
+          "name": "Mustafa Pasha's Reserve",
+          "commander": {
+            "name": "Mustafa Pasha's reserve",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "bso-derbent",
+              "name": "Derbents (1)"
+            },
+            {
+              "unit": "bso-derbent",
+              "name": "Derbents (2)"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "Cairo Janissaries",
+              "units": [
+                {
+                  "unit": "bso-cairo-janissary",
+                  "name": "Cairo Janissaries (1)"
+                },
+                {
+                  "unit": "bso-cairo-janissary",
+                  "name": "Cairo Janissaries (2)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "bso-artillery-brigade",
+          "name": "Second Line Batteries",
+          "commander": {
+            "variant": "Staff rating 6"
+          },
+          "units": [
+            {
+              "unit": "bso-field-full",
+              "name": "Foot battery (1)"
+            },
+            {
+              "unit": "bso-field-full",
+              "name": "Foot battery (2)"
+            }
+          ]
+        },
+        {
+          "type": "bso-artillery-brigade",
+          "name": "The Redoubt's Battery",
+          "commander": {
+            "variant": "Staff rating 6"
+          },
+          "units": [
+            {
+              "unit": "bso-field-full",
+              "name": "Large foot battery"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -72,7 +72,7 @@ function withSupplement(supplementId: string, list: NationSource[]): Nation[] {
 
 // Community supplements (Community Lists, Blood in the Sands) are unofficial/fan-made and off by default;
 // set NEXT_PUBLIC_SHOW_COMMUNITY_LISTS=true (e.g. in a preview/staging environment) to show them.
-const showCommunityLists = process.env.NEXT_PUBLIC_SHOW_COMMUNITY_LISTS === "true";
+export const showCommunityLists = process.env.NEXT_PUBLIC_SHOW_COMMUNITY_LISTS === "true";
 
 export const supplements: Supplement[] = [
   clashOfEaglesSupplement as Supplement,

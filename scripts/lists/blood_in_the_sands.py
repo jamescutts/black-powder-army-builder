@@ -350,7 +350,7 @@ def army_of_the_beys():
             wavering([p + "armoured-mameluke"]),
         ]),
         brigade(p + "janissary-brigade", "Cairo Janissary Brigade", 0, 2, p + "jan-cmd", [
-            regiments("Ortas of Cairo Janissaries (1-2)", "Orta of Cairo Janissaries", 1, 2,
+            regiments("Ortas of Cairo Janissaries (1-2)", "Cairo Janissary orta", 1, 2,
                       [slot("Cairo Janissaries (2 units)", [p + "cairo-janissary"], 2, 2)]),
             slot("Bashi-bazouks", [p + "bashi-bazouk"], 0, 1),
         ], options=[
@@ -515,7 +515,7 @@ def army_of_the_sublime_porte():
     jan = [p + "djemaat", p + "coroudjis", p + "oglan"]
     baktasi = lambda ids: option("baktasi", "Baktasi", ids, 6, sizeCost={"large": 9}, addSpecial=["Baktasi"])
     kazan = slot("Kazan", [p + "kazan"], 0, 1)
-    orta = lambda label, uid, lo, hi: regiments(f"{label} ({lo}-{hi})", label, lo, hi,
+    orta = lambda label, uid, lo, hi: regiments(f"{label}s ({lo}-{hi})", label, lo, hi,
                                                [slot("Oda (battalions, 1-2)", [uid], 1, 2)])
     cavalry_types = [p + "deli", p + "arab-horse", p + "yorouk", p + "mameluke", p + "armoured-mameluke"]
     militia = [p + "derbent", p + "azab"]
@@ -523,17 +523,17 @@ def army_of_the_sublime_porte():
     brigades = [
         brigade(p + "guard-janissary-brigade", "Guard Janissary Brigade", 0, 1, p + "aga", [
             kazan,
-            orta("Orta of Benluk Janissaries", p + "benluk", 0, 4),
-            orta("Orta of Solak Janissaries", p + "solak", 0, 4),
+            orta("Benluk orta", p + "benluk", 0, 4),
+            orta("Solak orta", p + "solak", 0, 4),
         ], maxRegimentsTotal={"slotIndices": [1, 2], "min": 1, "max": 4},
             maxChoices={"max": 1, "choices": [{"slotIndex": 1}, {"slotIndex": 2}], "label": "Benluks or Solaks"},
             options=[large(guard_jan), baktasi(guard_jan)],
             note="1 to 4 ortas, of Benluks or of Solaks, each of 1 or 2 oda. Solaks only in an army led by the Sultan."),
         brigade(p + "janissary-brigade", "Janissary Brigade", 0, 4, p + "aga", [
             kazan,
-            orta("Orta of Djemaat Janissaries", p + "djemaat", 0, 4),
-            orta("Orta of Coroudjis Janissaries", p + "coroudjis", 0, 3),
-            orta("Orta of Oglan Janissaries", p + "oglan", 0, 3),
+            orta("Djemaat orta", p + "djemaat", 0, 4),
+            orta("Coroudjis orta", p + "coroudjis", 0, 3),
+            orta("Oglan orta", p + "oglan", 0, 3),
             slot("Reyas or Bashi-bazouks", [p + "reyas", p + "bashi-bazouk"], 0, 2,
                  unitLimits=[{"unitId": p + "reyas", "max": 1}], singleUnitType=True),
             slot("Light Gun Battery", [p + "light-guns"], 0, 1),
@@ -551,7 +551,7 @@ def army_of_the_sublime_porte():
             ],
             note="1 to 4 ortas of Djemaat, or 1 to 3 of Coroudjis, or 1 to 3 of Oglans, each of 1 or 2 oda. Up to 1 unit of Reyas or 2 of Bashi-bazouks, and a Light Gun Battery. One Djemaat orta in the army may be the 99th."),
         brigade(p + "nizam-brigade", "Nizâm-ı Cedîd Brigade", 0, 4, p + "binbasi", [
-            regiments("Ortas of Nizâm-ı Cedîd (1-3)", "Orta of Nizâm-ı Cedîd", 1, 3,
+            regiments("Ortas of Nizâm-ı Cedîd (1-3)", "Nizâm-ı Cedîd orta", 1, 3,
                       [slot("Tabur (battalions, 1-2)", [p + "nizam"], 1, 2)]),
             slot("Light Gun Battery", [p + "light-guns"], 0, 1),
             slot("Reyas", [p + "reyas"], 0, 1),
@@ -568,7 +568,7 @@ def army_of_the_sublime_porte():
             slot("Derbents", [p + "derbent"], 0, 2),
             slot("Reyas", [p + "reyas"], 0, 1),
             slot("Fellaheen", [p + "fellaheen"], 0, 4),
-            regiments("Cairo Janissaries (not with the Sultan; 1 brigade in the army)", "Pair of Cairo Janissaries", 0, 2,
+            regiments("Cairo Janissaries (not with the Sultan; 1 brigade in the army)", "Cairo Janissary pair", 0, 2,
                       [slot("Cairo Janissaries (2 units)", [p + "cairo-janissary"], 2, 2)],
                       limitBrigadesAbove={"count": 0, "maxBrigades": 1}),
         ], options=[
@@ -577,12 +577,12 @@ def army_of_the_sublime_porte():
             baktasi([p + "cairo-janissary"]),
         ], note="1 to 4 Bashi-bazouks, with up to 2 mounted Bashi-bazouks (Yorouks) or up to 4 Azabs; up to 2 Derbents, 1 Reyas and 4 Fellaheen. If the Sultan doesn't lead the army, one Sekban brigade may add 2 or 4 Cairo Janissaries."),
         brigade(p + "guard-cavalry-brigade", "Kapıkulu Guard Cavalry Brigade", 0, 2, p + "pasha", [
-            regiments("Guard Cavalry (2 or 4)", "Pair of Guard Cavalry", 1, 2,
+            regiments("Guard Cavalry (2 or 4)", "Guard Cavalry pair", 1, 2,
                       [slot("Guard Cavalry (2 units)", [p + "guard-cavalry"], 2, 2)]),
         ], options=[large([p + "guard-cavalry"])], note="Only in an army led by the Sultan. 2 or 4 units of Guard Cavalry."),
         brigade(p + "sipahi-brigade", "Sipahi Brigade", 1, 20, p + "bey", [
-            regiments("Sipahi (2 or 4)", "Pair of Sipahi", 1, 2, [slot("Sipahi (2 units)", [p + "sipahi"], 2, 2)]),
-            regiments("Istanbul Sipahi (0 or 2)", "Pair of Istanbul Sipahi", 0, 1,
+            regiments("Sipahi (2 or 4)", "Sipahi pair", 1, 2, [slot("Sipahi (2 units)", [p + "sipahi"], 2, 2)]),
+            regiments("Istanbul Sipahi (0 or 2)", "Istanbul Sipahi pair", 0, 1,
                       [slot("Istanbul Sipahi (2 units)", [p + "istanbul-sipahi"], 2, 2)]),
         ], options=[
             option("large", "Large", [p + "sipahi", p + "istanbul-sipahi"],

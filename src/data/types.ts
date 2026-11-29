@@ -440,6 +440,8 @@ export interface Supplement {
   blurb: string;
   /** Fan-made lists rather than an official Warlord Games book, marked as such where supplements are chosen */
   community?: boolean;
+  /** Who wrote a community supplement, credited in the header of a campaign written from it */
+  author?: string;
 }
 
 /** Attribution for a fan/community-created army list, as opposed to an official Warlord Games book. */
@@ -753,6 +755,11 @@ export interface HistoricalBattle {
   /** Sides that fought as one, stacked in one column of the order of battle (e.g. [["Russian", "Prussian"]]); any
    *  side not named keeps a column of its own */
   alliances?: string[][];
+  /**
+   * A sea battle, fought between fleets, which has no forces here: its card on the campaign's page links out to it on
+   * Fleet Ledger, the naval site, in a new tab, in place of a page of its own
+   */
+  fleet?: { url: string };
   /** Forces still to be written, shown under their side as cards saying so (e.g. the Prussians of 1813, until a list fits them) */
   toCome?: { side: string; name: string; formation?: string; summary: string; flag?: string }[];
 }

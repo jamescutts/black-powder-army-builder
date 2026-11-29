@@ -1,0 +1,700 @@
+{
+  "id": "pyramids",
+  "name": "The Pyramids",
+  "date": "21 July 1798",
+  "campaign": "egypt-1798",
+  "art": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Battle_of_the_Pyramids_%28by_Louis-Fran%C3%A7ois_Lejeune%29.jpg/960px-Battle_of_the_Pyramids_%28by_Louis-Fran%C3%A7ois_Lejeune%29.jpg",
+    "title": "The Battle of the Pyramids",
+    "artist": "Louis-François Lejeune",
+    "date": "1808",
+    "page": "https://commons.wikimedia.org/wiki/File:Battle_of_the_Pyramids_(by_Louis-Fran%C3%A7ois_Lejeune).jpg"
+  },
+  "sides": {
+    "French": {
+      "commander": "Napoleon Bonaparte"
+    },
+    "Mameluke": {
+      "commander": "Murad Bey"
+    }
+  },
+  "summary": "Bonaparte's divisions advanced on Murad Bey's army near Embabeh, on the Nile across from Cairo, each formed in a great square. The Mameluke horse charged them again and again and were shot down, and Bon's and Menou's divisions stormed the entrenched camp, driving its defenders into the river. Murad withdrew into Upper Egypt, and Cairo opened its gates.",
+  "sources": [
+    {
+      "label": "Tim Richardson, Blood in the Sands: Napoleon's Campaign in Egypt (unofficial Black Powder supplement), Scenario 1: The Battle of the Pyramids"
+    },
+    {
+      "label": "Battle of the Pyramids (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Pyramids"
+    }
+  ],
+  "forces": [
+    {
+      "id": "pyramids-desaix",
+      "nationId": "army-of-the-orient",
+      "name": "Desaix's Division",
+      "formation": "Advanced Guard",
+      "side": "French",
+      "summary": "The advanced guard on the right of the French line, formed in a great square that the Mameluke charges broke upon; Bonaparte rode inside it.",
+      "notes": [
+        "The scenario fields each demi-brigade as one Large unit; the French list has no Large upgrade, so each is a standard battalion here.",
+        "Bonaparte, the army's commander, rode in Desaix's square: open the force with Napoleon Bonaparte in command instead to field him.",
+        "Staff Ratings are the scenario's."
+      ],
+      "command": [
+        {
+          "unit": "bsf-cmd-desaix"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "bsf-infantry-brigade",
+          "name": "Belliard's and Friant's Brigade",
+          "commander": {
+            "name": "Général de brigade Augustin Belliard",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "bsf-foot-arty",
+              "name": "Divisional artillery"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "21e Demi-Brigade Légère",
+              "units": [
+                {
+                  "unit": "bsf-legere",
+                  "name": "21e Demi-Brigade Légère"
+                }
+              ]
+            },
+            {
+              "name": "61e Demi-Brigade de Ligne",
+              "units": [
+                {
+                  "unit": "bsf-ligne",
+                  "name": "61e Demi-Brigade de Ligne"
+                }
+              ]
+            },
+            {
+              "name": "88e Demi-Brigade de Ligne",
+              "units": [
+                {
+                  "unit": "bsf-ligne",
+                  "name": "88e Demi-Brigade de Ligne"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pyramids-reynier",
+      "nationId": "army-of-the-orient",
+      "name": "Reynier's Division",
+      "formation": "Right",
+      "side": "French",
+      "summary": "Formed square beside Desaix's and took the weight of Murad Bey's first great charge, its volleys and guns emptying the saddles of the Mamelukes who rode round it.",
+      "notes": [
+        "The scenario fields each demi-brigade as one Large unit; the French list has no Large upgrade, so each is a standard battalion here.",
+        "Staff Ratings are the scenario's."
+      ],
+      "command": [
+        {
+          "unit": "bsf-div-cmd",
+          "name": "Général de division Jean Reynier",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "bsf-infantry-brigade",
+          "name": "Damas's and Verdier's Brigade",
+          "commander": {
+            "name": "Général de brigade François Damas",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "bsf-foot-arty",
+              "name": "Divisional artillery"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "9e Demi-Brigade de Ligne",
+              "units": [
+                {
+                  "unit": "bsf-ligne",
+                  "name": "9e Demi-Brigade de Ligne"
+                }
+              ]
+            },
+            {
+              "name": "85e Demi-Brigade de Ligne",
+              "units": [
+                {
+                  "unit": "bsf-ligne",
+                  "name": "85e Demi-Brigade de Ligne"
+                }
+              ]
+            },
+            {
+              "name": "Maltese Legion",
+              "units": [
+                {
+                  "unit": "bsf-maltese",
+                  "name": "Maltese Legion"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pyramids-kleber",
+      "nationId": "army-of-the-orient",
+      "name": "Kléber's Division",
+      "formation": "Centre",
+      "side": "French",
+      "summary": "In the centre of the advance; its squares beat off the Mamelukes and then turned on the entrenched camp at Embabeh.",
+      "notes": [
+        "The scenario fields each demi-brigade as one Large unit; the French list has no Large upgrade, so each is a standard battalion here.",
+        "Kléber was still recovering from his wound at Alexandria, and General Dugua led his division on the day; the scenario gives it to Kléber.",
+        "Staff Ratings are the scenario's."
+      ],
+      "command": [
+        {
+          "unit": "bsf-cmd-kleber"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "bsf-infantry-brigade",
+          "name": "Lannes's and Lanusse's Brigade",
+          "commander": {
+            "name": "Général de brigade Jean Lannes",
+            "variant": "Staff rating 9"
+          },
+          "units": [
+            {
+              "unit": "bsf-foot-arty",
+              "name": "Divisional artillery"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "2e Demi-Brigade Légère",
+              "units": [
+                {
+                  "unit": "bsf-legere",
+                  "name": "2e Demi-Brigade Légère"
+                }
+              ]
+            },
+            {
+              "name": "25e Demi-Brigade de Ligne",
+              "units": [
+                {
+                  "unit": "bsf-ligne",
+                  "name": "25e Demi-Brigade de Ligne"
+                }
+              ]
+            },
+            {
+              "name": "75e Demi-Brigade de Ligne",
+              "units": [
+                {
+                  "unit": "bsf-ligne",
+                  "name": "75e Demi-Brigade de Ligne"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pyramids-menou",
+      "nationId": "army-of-the-orient",
+      "name": "Menou's Division",
+      "formation": "Left",
+      "side": "French",
+      "summary": "On the left by the Nile, it stormed the earthworks of Embabeh with Bon's division and drove the garrison into the river.",
+      "notes": [
+        "The scenario fields each demi-brigade as one Large unit; the French list has no Large upgrade, so each is a standard battalion here.",
+        "Menou had also been wounded at Alexandria, and Vial led his division; the scenario gives it to Menou.",
+        "Staff Ratings are the scenario's."
+      ],
+      "command": [
+        {
+          "unit": "bsf-div-cmd",
+          "name": "Général de division Jacques-François Menou",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "bsf-infantry-brigade",
+          "name": "Vial's and Mireur's Brigade",
+          "commander": {
+            "name": "Général de brigade Honoré Vial",
+            "variant": "Staff rating 7"
+          },
+          "regiments": [
+            {
+              "name": "22e Demi-Brigade Légère",
+              "units": [
+                {
+                  "unit": "bsf-legere",
+                  "name": "22e Demi-Brigade Légère"
+                }
+              ]
+            },
+            {
+              "name": "13e Demi-Brigade de Ligne",
+              "units": [
+                {
+                  "unit": "bsf-ligne",
+                  "name": "13e Demi-Brigade de Ligne"
+                }
+              ]
+            },
+            {
+              "name": "69e Demi-Brigade de Ligne",
+              "units": [
+                {
+                  "unit": "bsf-ligne",
+                  "name": "69e Demi-Brigade de Ligne"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pyramids-bon",
+      "nationId": "army-of-the-orient",
+      "name": "Bon's Division",
+      "formation": "Reserve",
+      "side": "French",
+      "summary": "The reserve, which with Menou's division assaulted the fortified village of Embabeh, its columns carrying the trenches with the bayonet.",
+      "notes": [
+        "The scenario fields each demi-brigade as one Large unit; the French list has no Large upgrade, so each is a standard battalion here.",
+        "The scenario has the 4e Légère as a standard unit, the others Large.",
+        "Staff Ratings are the scenario's."
+      ],
+      "command": [
+        {
+          "unit": "bsf-div-cmd",
+          "name": "Général de division Louis André Bon",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "bsf-infantry-brigade",
+          "name": "Rampon's and Murat's Brigade",
+          "commander": {
+            "name": "Général de brigade Antoine-Guillaume Rampon",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "bsf-foot-arty",
+              "name": "Divisional artillery"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "4e Demi-Brigade Légère",
+              "units": [
+                {
+                  "unit": "bsf-legere",
+                  "name": "4e Demi-Brigade Légère"
+                }
+              ]
+            },
+            {
+              "name": "18e Demi-Brigade de Ligne",
+              "units": [
+                {
+                  "unit": "bsf-ligne",
+                  "name": "18e Demi-Brigade de Ligne"
+                }
+              ]
+            },
+            {
+              "name": "32e Demi-Brigade de Ligne",
+              "units": [
+                {
+                  "unit": "bsf-ligne",
+                  "name": "32e Demi-Brigade de Ligne"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pyramids-dumas",
+      "nationId": "army-of-the-orient",
+      "name": "The Cavalry Reserve",
+      "formation": "General Dumas",
+      "side": "French",
+      "summary": "Bonaparte's few horsemen, kept within the squares' shelter until the Mamelukes were broken, then sent after them.",
+      "notes": [
+        "The 7e Hussards and 18e Dragons are Large in the scenario; the French list's cavalry have no Large upgrade, so they're standard here.",
+        "Zajączek's five dragoon regiments are more than the Medium Cavalry Brigade's two, and the cavalry brigades come without the three infantry brigades the list asks for; these show as historical departures.",
+        "Staff Ratings are the scenario's."
+      ],
+      "command": [
+        {
+          "unit": "bsf-cmd-dumas"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "bsf-light-cavalry-brigade",
+          "name": "Leclerc's Brigade",
+          "commander": {
+            "name": "Général de brigade Charles Leclerc",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "bsf-hussar",
+              "name": "7e Hussards"
+            },
+            {
+              "unit": "bsf-chasseur",
+              "name": "22e Chasseurs à Cheval"
+            },
+            {
+              "unit": "bsf-horse-arty",
+              "name": "Horse artillery"
+            }
+          ]
+        },
+        {
+          "type": "bsf-medium-cavalry-brigade",
+          "name": "Zajączek's Brigade",
+          "commander": {
+            "name": "Général de brigade Józef Zajączek",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "bsf-dragoon",
+              "name": "3e Dragons"
+            },
+            {
+              "unit": "bsf-dragoon",
+              "name": "14e Dragons"
+            },
+            {
+              "unit": "bsf-dragoon",
+              "name": "15e Dragons"
+            },
+            {
+              "unit": "bsf-dragoon",
+              "name": "18e Dragons"
+            },
+            {
+              "unit": "bsf-dragoon",
+              "name": "20e Dragons"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pyramids-murad",
+      "nationId": "army-of-the-beys",
+      "name": "Murad Bey's Horse",
+      "side": "Mameluke",
+      "summary": "The Mameluke cavalry, the finest horsemen of the East, who charged the French squares again and again and were shot down in heaps before Murad led the survivors away south.",
+      "notes": [
+        "Ibrahim Bey's bodyguard of Armoured Mamelukes is a brigade of its own here, as the Light Cavalry Brigade can't take them; it fought with his Mamelukes.",
+        "Daib Bey's eight Arab units are more than the Light Cavalry Brigade's four Azabs, and the army has more cavalry brigades than the list's four; these show as historical departures.",
+        "In the scenario, Daib Bey's brigade can't make the Great Charge, and its Arabs may charge formed enemy.",
+        "Staff Ratings are the scenario's."
+      ],
+      "command": [
+        {
+          "unit": "bsm-cmd-murad"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "bsm-light-cavalry-brigade",
+          "name": "Ibrahim Bey's Mamelukes",
+          "commander": {
+            "name": "Ibrahim Bey",
+            "variant": "Staff rating 8 (max 1 in the army)"
+          },
+          "units": [
+            {
+              "unit": "bsm-mameluke",
+              "name": "Mamelukes (1)"
+            },
+            {
+              "unit": "bsm-mameluke",
+              "name": "Mamelukes (2)"
+            },
+            {
+              "unit": "bsm-light-guns",
+              "name": "Horse battery"
+            }
+          ]
+        },
+        {
+          "type": "bsm-medium-cavalry-brigade",
+          "name": "Ibrahim Bey's Bodyguard",
+          "commander": {
+            "name": "Ibrahim Bey's household",
+            "variant": "Staff rating 6"
+          },
+          "units": [
+            {
+              "unit": "bsm-armoured-mameluke",
+              "name": "Armoured Mamelukes (1)"
+            },
+            {
+              "unit": "bsm-armoured-mameluke",
+              "name": "Armoured Mamelukes (2)"
+            }
+          ]
+        },
+        {
+          "type": "bsm-light-cavalry-brigade",
+          "name": "Ayyub Bey's Mamelukes",
+          "commander": {
+            "name": "Ayyub Bey",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "bsm-mameluke",
+              "name": "Mamelukes (1)"
+            },
+            {
+              "unit": "bsm-mameluke",
+              "name": "Mamelukes (2)"
+            },
+            {
+              "unit": "bsm-mameluke",
+              "name": "Mamelukes (3)"
+            },
+            {
+              "unit": "bsm-mameluke",
+              "name": "Mamelukes (4)"
+            },
+            {
+              "unit": "bsm-mameluke",
+              "name": "Mamelukes (5)"
+            },
+            {
+              "unit": "bsm-mameluke",
+              "name": "Mamelukes (6)"
+            },
+            {
+              "unit": "bsm-light-guns",
+              "name": "Horse battery"
+            }
+          ]
+        },
+        {
+          "type": "bsm-light-cavalry-brigade",
+          "name": "Ismail Bey's Mamelukes",
+          "commander": {
+            "name": "Ismail Bey",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "bsm-mameluke",
+              "name": "Mamelukes (1)"
+            },
+            {
+              "unit": "bsm-mameluke",
+              "name": "Mamelukes (2)"
+            },
+            {
+              "unit": "bsm-mameluke",
+              "name": "Mamelukes (3)"
+            },
+            {
+              "unit": "bsm-mameluke",
+              "name": "Mamelukes (4)"
+            },
+            {
+              "unit": "bsm-mameluke",
+              "name": "Mamelukes (5)"
+            },
+            {
+              "unit": "bsm-mameluke",
+              "name": "Mamelukes (6)"
+            },
+            {
+              "unit": "bsm-light-guns",
+              "name": "Horse battery"
+            }
+          ]
+        },
+        {
+          "type": "bsm-light-cavalry-brigade",
+          "name": "Daib Bey's Arabs",
+          "commander": {
+            "name": "Daib Bey",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "bsm-azab-horse",
+              "name": "Arab cavalry (1)"
+            },
+            {
+              "unit": "bsm-azab-horse",
+              "name": "Arab cavalry (2)"
+            },
+            {
+              "unit": "bsm-azab-horse",
+              "name": "Arab cavalry (3)"
+            },
+            {
+              "unit": "bsm-azab-horse",
+              "name": "Arab cavalry (4)"
+            },
+            {
+              "unit": "bsm-azab-horse",
+              "name": "Arab camelry (1)",
+              "options": [
+                "camels"
+              ]
+            },
+            {
+              "unit": "bsm-azab-horse",
+              "name": "Arab camelry (2)",
+              "options": [
+                "camels"
+              ]
+            },
+            {
+              "unit": "bsm-azab-horse",
+              "name": "Arab camelry (3)",
+              "options": [
+                "camels"
+              ]
+            },
+            {
+              "unit": "bsm-azab-horse",
+              "name": "Arab camelry (4)",
+              "options": [
+                "camels"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pyramids-embabeh",
+      "nationId": "army-of-the-beys",
+      "name": "The Camp at Embabeh",
+      "side": "Mameluke",
+      "summary": "The entrenched village on the Nile, held by Cairo's janissaries and thousands of fellaheen behind its earthworks and heavy guns, which fell to Bon's and Menou's assault.",
+      "notes": [
+        "The scenario's two Large Positional batteries are Full Field batteries here, the Beys' list having no positional guns; with the Large Field battery that's three, one more than the brigade's two.",
+        "The fellaheen and guns had no commanders of their own named; Mohammed Bey commanded the camp.",
+        "The brigade must deploy in the camp.",
+        "Staff Ratings are the scenario's."
+      ],
+      "command": [
+        {
+          "unit": "bsm-div-cmd",
+          "name": "Mohammed Bey",
+          "variant": "Staff rating 7"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "bsm-janissary-brigade",
+          "name": "Cairo Janissaries",
+          "commander": {
+            "name": "Mohammed Bey",
+            "variant": "Staff rating 7"
+          },
+          "regiments": [
+            {
+              "name": "Orta of Cairo Janissaries",
+              "units": [
+                {
+                  "unit": "bsm-cairo-janissary",
+                  "name": "Cairo Janissaries (1)"
+                },
+                {
+                  "unit": "bsm-cairo-janissary",
+                  "name": "Cairo Janissaries (2)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "bsm-fellaheen-brigade",
+          "name": "Fellaheen",
+          "commander": {
+            "variant": "Staff rating 6"
+          },
+          "units": [
+            {
+              "unit": "bsm-fellaheen",
+              "name": "Fellaheen (1)"
+            },
+            {
+              "unit": "bsm-fellaheen",
+              "name": "Fellaheen (2)"
+            },
+            {
+              "unit": "bsm-fellaheen",
+              "name": "Fellaheen (3)"
+            },
+            {
+              "unit": "bsm-fellaheen",
+              "name": "Fellaheen (4)"
+            }
+          ]
+        },
+        {
+          "type": "bsm-artillery-brigade",
+          "name": "The Embabeh Batteries",
+          "commander": {
+            "variant": "Staff rating 6"
+          },
+          "units": [
+            {
+              "unit": "bsm-field-full",
+              "name": "Positional battery (1)"
+            },
+            {
+              "unit": "bsm-field-full",
+              "name": "Positional battery (2)"
+            },
+            {
+              "unit": "bsm-field-full",
+              "name": "Field battery"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -19,6 +19,7 @@ import {
 import { IconArrowRight } from "@tabler/icons-react";
 import { supplements, upcomingSupplements, getSupplement, getNationsForSupplement } from "@/data";
 import type { Supplement } from "@/data/types";
+import { CommunityBadge } from "./CommunityBadge";
 import type { Nation } from "@/data/types";
 
 /**
@@ -270,9 +271,7 @@ function SupplementKind({ community, soon }: { community?: boolean; soon?: boole
   return (
     <Group gap={6} justify="center" mt={4}>
       {community ? (
-        <Badge color="green" variant="light" size="sm">
-          Community
-        </Badge>
+        <CommunityBadge />
       ) : (
         <Badge color="brown" variant="light" size="sm">
           Official

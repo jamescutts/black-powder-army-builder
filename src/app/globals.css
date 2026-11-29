@@ -2466,6 +2466,46 @@ a.app-list-row:active {
   text-shadow: 0 1px 8px rgba(33, 20, 10, 0.6);
 }
 
+/* A sea battle among a campaign's battles, linking out to Fleet Ledger: set apart on that site's ink blue, with pale
+   sea-blue type and a white badge */
+.fleet-battle-card {
+  --fleet-ink: #2b5075;
+  --fleet-ink-strong: #1c3a59;
+}
+/* Doubled up to outweigh .picker-card.picker-card's white ground and brown hover border */
+.picker-card.picker-card.fleet-battle-card {
+  background: var(--fleet-ink);
+  border-color: var(--fleet-ink-strong);
+}
+.picker-card.picker-card.fleet-battle-card:hover {
+  border-color: #6789ab;
+  box-shadow: 0 2px 12px rgba(28, 58, 89, 0.3);
+}
+.fleet-battle-card .home-card-photo[data-empty] {
+  background: var(--fleet-ink-strong);
+}
+.fleet-battle-name {
+  color: #fff;
+}
+.fleet-battle-kind,
+.fleet-battle-text {
+  color: #d9e2ec;
+}
+.fleet-battle-card .saved-list-link:hover .fleet-battle-name,
+.fleet-battle-card .saved-list-link:focus-visible .fleet-battle-name {
+  color: #b3c4d6;
+}
+.fleet-battle-badge {
+  background: #fff;
+  color: var(--fleet-ink);
+}
+
+/* "Community" after a fan-made book's name, sitting on the line of text it follows */
+.book-community-badge {
+  vertical-align: 1px;
+  font-style: normal;
+}
+
 /* The summary folds to four lines until "Read more" */
 .history-hero-lead:not([data-open]) {
   display: -webkit-box;

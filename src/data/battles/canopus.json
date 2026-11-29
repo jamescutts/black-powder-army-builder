@@ -1,0 +1,669 @@
+{
+  "id": "canopus",
+  "name": "Canopus",
+  "date": "21 March 1801",
+  "campaign": "egypt-1798",
+  "art": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Philip_James_de_Loutherbourg_-_The_Battle_of_Alexandria%2C_21_March_1801_-_Google_Art_Project.jpg/960px-Philip_James_de_Loutherbourg_-_The_Battle_of_Alexandria%2C_21_March_1801_-_Google_Art_Project.jpg",
+    "title": "The Battle of Alexandria, 21 March 1801",
+    "artist": "Philip James de Loutherbourg",
+    "date": "1802",
+    "page": "https://commons.wikimedia.org/wiki/File:Philip_James_de_Loutherbourg_-_The_Battle_of_Alexandria,_21_March_1801_-_Google_Art_Project.jpg"
+  },
+  "sides": {
+    "French": {
+      "commander": "Jacques-François Menou"
+    },
+    "British": {
+      "commander": "Sir Ralph Abercromby"
+    }
+  },
+  "summary": "Also called the Battle of Alexandria. Abercromby's army, landed at Abukir Bay, lay across the isthmus east of Alexandria with its right in the ruins of the Roman camp by the sea. Menou attacked it before dawn; his columns and cavalry broke into the ruins but were beaten off by Moore's men and the Guards, and by mid-morning the French had fallen back. Abercromby was mortally wounded, and the French in Egypt surrendered that summer.",
+  "sources": [
+    {
+      "label": "Tim Richardson, Blood in the Sands: Napoleon's Campaign in Egypt (unofficial Black Powder supplement), Scenario 5: The Battle of Canopus"
+    },
+    {
+      "label": "Battle of Alexandria (1801) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Alexandria_(1801)"
+    }
+  ],
+  "forces": [
+    {
+      "id": "canopus-friant",
+      "nationId": "army-of-the-orient",
+      "name": "Friant's Attack",
+      "formation": "French left and centre",
+      "side": "French",
+      "summary": "The columns that went in before dawn against the ruins on the British right, where Moore's men held the old Roman camp, and the light infantry skirmishing ahead of them.",
+      "notes": [
+        "The 21e, 61e and 88e are Veteran and Large in the scenario; the French list has no Large upgrade, so they're standard here.",
+        "Rampon's and Destaing's four demi-brigades each are more than an infantry brigade's three, and the light brigade's two Légère more than its one; these show as historical departures.",
+        "The light infantry may begin deployed as skirmishers ahead of the line.",
+        "The scenario's artillery is the player's to distribute; it's with the brigades here.",
+        "Staff Ratings are the scenario's."
+      ],
+      "command": [
+        {
+          "unit": "bsf-div-cmd",
+          "name": "General Louis Friant",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "bsf-infantry-brigade",
+          "name": "Rampon's Brigade",
+          "commander": {
+            "name": "General Antoine-Guillaume Rampon",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "bsf-foot-arty",
+              "name": "Artillerie à pied"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "21e Demi-Brigade de Ligne",
+              "units": [
+                {
+                  "unit": "bsf-ligne",
+                  "name": "21e Demi-Brigade de Ligne",
+                  "options": [
+                    "veteran"
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "61e Demi-Brigade de Ligne",
+              "units": [
+                {
+                  "unit": "bsf-ligne",
+                  "name": "61e Demi-Brigade de Ligne",
+                  "options": [
+                    "veteran"
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "75e Demi-Brigade de Ligne",
+              "units": [
+                {
+                  "unit": "bsf-ligne",
+                  "name": "75e Demi-Brigade de Ligne"
+                }
+              ]
+            },
+            {
+              "name": "18e Demi-Brigade Légère",
+              "units": [
+                {
+                  "unit": "bsf-legere",
+                  "name": "18e Demi-Brigade Légère",
+                  "options": [
+                    "veteran"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "bsf-infantry-brigade",
+          "name": "Destaing's Brigade",
+          "commander": {
+            "name": "General Jacques Zacharie Destaing",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "bsf-foot-arty",
+              "name": "Artillerie à pied"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "9e Demi-Brigade de Ligne",
+              "units": [
+                {
+                  "unit": "bsf-ligne",
+                  "name": "9e Demi-Brigade de Ligne"
+                }
+              ]
+            },
+            {
+              "name": "14e Demi-Brigade de Ligne",
+              "units": [
+                {
+                  "unit": "bsf-ligne",
+                  "name": "14e Demi-Brigade de Ligne"
+                }
+              ]
+            },
+            {
+              "name": "88e Demi-Brigade de Ligne",
+              "units": [
+                {
+                  "unit": "bsf-ligne",
+                  "name": "88e Demi-Brigade de Ligne",
+                  "options": [
+                    "veteran"
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "79e Demi-Brigade de Ligne",
+              "units": [
+                {
+                  "unit": "bsf-ligne",
+                  "name": "79e Demi-Brigade de Ligne"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "bsf-infantry-brigade",
+          "name": "Light Infantry",
+          "commander": {
+            "name": "General Soriet",
+            "variant": "Staff rating 7"
+          },
+          "regiments": [
+            {
+              "name": "9e Demi-Brigade Légère",
+              "units": [
+                {
+                  "unit": "bsf-legere",
+                  "name": "9e Demi-Brigade Légère"
+                }
+              ]
+            },
+            {
+              "name": "21e Demi-Brigade Légère",
+              "units": [
+                {
+                  "unit": "bsf-legere",
+                  "name": "21e Demi-Brigade Légère"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "canopus-menou",
+      "nationId": "army-of-the-orient",
+      "name": "Menou's Reserve",
+      "side": "French",
+      "summary": "Lagrange's and Reynier's brigades, sent in after the first attacks had failed; they came on against the British centre and were beaten off with the rest by mid-morning.",
+      "notes": [
+        "The book lists the 61e in both Rampon's and Lagrange's brigades, and the 75e in both Rampon's and Reynier's; they're in both here, as printed.",
+        "The Large heavy battery is a foot battery here, the French list having nothing heavier.",
+        "Lagrange's four demi-brigades are more than an infantry brigade's three; this shows as a historical departure.",
+        "Staff Ratings are the scenario's."
+      ],
+      "command": [
+        {
+          "unit": "bsf-div-cmd",
+          "name": "General Jacques-François Menou",
+          "variant": "Staff rating 7"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "bsf-infantry-brigade",
+          "name": "Lagrange's Brigade",
+          "commander": {
+            "name": "General Joseph Lagrange",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "bsf-foot-arty",
+              "name": "Artillerie à pied"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "4e Demi-Brigade de Ligne",
+              "units": [
+                {
+                  "unit": "bsf-ligne",
+                  "name": "4e Demi-Brigade de Ligne"
+                }
+              ]
+            },
+            {
+              "name": "22e Demi-Brigade de Ligne",
+              "units": [
+                {
+                  "unit": "bsf-ligne",
+                  "name": "22e Demi-Brigade de Ligne"
+                }
+              ]
+            },
+            {
+              "name": "32e Demi-Brigade de Ligne",
+              "units": [
+                {
+                  "unit": "bsf-ligne",
+                  "name": "32e Demi-Brigade de Ligne"
+                }
+              ]
+            },
+            {
+              "name": "61e Demi-Brigade de Ligne",
+              "units": [
+                {
+                  "unit": "bsf-ligne",
+                  "name": "61e Demi-Brigade de Ligne"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "bsf-infantry-brigade",
+          "name": "Reynier's Reserve",
+          "commander": {
+            "name": "General Jean Reynier",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "bsf-foot-arty",
+              "name": "Heavy artillery"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "25e Demi-Brigade de Ligne",
+              "units": [
+                {
+                  "unit": "bsf-ligne",
+                  "name": "25e Demi-Brigade de Ligne",
+                  "options": [
+                    "veteran"
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "75e Demi-Brigade de Ligne",
+              "units": [
+                {
+                  "unit": "bsf-ligne",
+                  "name": "75e Demi-Brigade de Ligne"
+                }
+              ]
+            },
+            {
+              "name": "85e Demi-Brigade de Ligne",
+              "units": [
+                {
+                  "unit": "bsf-ligne",
+                  "name": "85e Demi-Brigade de Ligne"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "canopus-cavalry",
+      "nationId": "army-of-the-orient",
+      "name": "The French Cavalry",
+      "side": "French",
+      "summary": "Roize's dragoons charged into the ruins and through Moore's lines in the half-light, and were cut down or taken there; Roize was killed.",
+      "notes": [
+        "Roize's three dragoon regiments are more than the Medium brigade's two, and the cavalry come without three infantry brigades in this force; these show as historical departures.",
+        "The 7e Hussards are Small in the scenario; the Light brigade has no Small downgrade, so they're standard here.",
+        "Staff Ratings are the scenario's."
+      ],
+      "missing": [
+        {
+          "name": "Mameluke Cavalry (Large)",
+          "reason": "The French list has no Mamelukes"
+        }
+      ],
+      "command": [
+        {
+          "unit": "bsf-div-cmd",
+          "name": "General François Roize",
+          "variant": "Staff rating 7"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "bsf-medium-cavalry-brigade",
+          "name": "Roize's Brigade",
+          "commander": {
+            "name": "General François Roize",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "bsf-dragoon",
+              "name": "3e Dragons"
+            },
+            {
+              "unit": "bsf-dragoon",
+              "name": "14e Dragons"
+            },
+            {
+              "unit": "bsf-dragoon",
+              "name": "18e Dragons"
+            }
+          ]
+        },
+        {
+          "type": "bsf-light-cavalry-brigade",
+          "name": "Bron's Brigade",
+          "commander": {
+            "name": "General André Bron",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "bsf-hussar",
+              "name": "7e Hussards"
+            },
+            {
+              "unit": "bsf-chasseur",
+              "name": "22e Chasseurs à Cheval"
+            },
+            {
+              "unit": "bsf-horse-arty",
+              "name": "Artillerie à cheval"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "canopus-moore",
+      "nationId": "abercromby-expedition",
+      "name": "Moore's Reserve and the Guards",
+      "side": "British",
+      "summary": "The British right in the ruins of the Roman camp by the sea, where the 28th turned about to fight front and rear and the 42nd broke the French cavalry, with the Guards beside them.",
+      "notes": [
+        "Abercromby was mortally wounded in the ruins; he died a week later.",
+        "Moore's Corsican Rangers are with Stuart's foreign brigade here, as a British infantry brigade can't take them.",
+        "The Guards brigade comes without three infantry brigades in this force; this shows as a historical departure.",
+        "Staff Ratings are the scenario's."
+      ],
+      "command": [
+        {
+          "unit": "bsb-cmd-abercromby"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "bsb-guards-brigade",
+          "name": "Ludlow's Guards Brigade",
+          "commander": {
+            "name": "Major-General George Ludlow",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "bsb-foot-guards",
+              "name": "1st Foot Guards (Coldstream)",
+              "options": [
+                "large"
+              ]
+            },
+            {
+              "unit": "bsb-foot-guards",
+              "name": "3rd Foot Guards",
+              "options": [
+                "large"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "bsb-infantry-brigade",
+          "name": "Moore's Brigade",
+          "commander": {
+            "variant": "Sir John Moore (Staff rating 9)"
+          },
+          "units": [
+            {
+              "unit": "bsb-line",
+              "name": "28th Foot (North Gloucestershire)",
+              "options": [
+                "veteran",
+                "large"
+              ]
+            },
+            {
+              "unit": "bsb-highlanders",
+              "name": "42nd Foot (Royal Highlanders)",
+              "options": [
+                "veteran",
+                "large"
+              ]
+            },
+            {
+              "unit": "bsb-line",
+              "name": "58th Foot (Rutlandshire)",
+              "options": [
+                "veteran"
+              ]
+            },
+            {
+              "unit": "bsb-line",
+              "name": "23rd Foot (Royal Welch Fusiliers)",
+              "options": [
+                "veteran"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "canopus-hutchinson",
+      "nationId": "abercromby-expedition",
+      "name": "Hutchinson's and Cradock's Brigades",
+      "side": "British",
+      "summary": "The British left and centre along the ridge towards the lake, which the French attacks in the centre never broke.",
+      "notes": [
+        "Cradock's four Line regiments are more than a brigade's three; this shows as a historical departure.",
+        "Staff Ratings are the scenario's."
+      ],
+      "command": [
+        {
+          "unit": "bsb-div-cmd",
+          "name": "Major-General Sir John Hutchinson",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "bsb-infantry-brigade",
+          "name": "Hutchinson's Brigade",
+          "commander": {
+            "name": "Major-General Sir John Hutchinson",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "bsb-line",
+              "name": "40th Foot (2nd Somersetshire)"
+            },
+            {
+              "unit": "bsb-line",
+              "name": "54th Foot (West Norfolk)"
+            },
+            {
+              "unit": "bsb-highlanders",
+              "name": "92nd Foot (Gordon Highlanders)",
+              "options": [
+                "veteran",
+                "large"
+              ]
+            },
+            {
+              "unit": "bsb-line",
+              "name": "89th Foot"
+            }
+          ]
+        },
+        {
+          "type": "bsb-infantry-brigade",
+          "name": "Cradock's Brigade",
+          "commander": {
+            "name": "Major-General John Cradock",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "bsb-line",
+              "name": "13th Foot (1st Somersetshire)"
+            },
+            {
+              "unit": "bsb-line",
+              "name": "17th Foot (Leicestershire)"
+            },
+            {
+              "unit": "bsb-line",
+              "name": "27th Foot (Enniskillen)"
+            },
+            {
+              "unit": "bsb-line",
+              "name": "50th Foot (West Kent)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "canopus-reserve",
+      "nationId": "abercromby-expedition",
+      "name": "Stuart's and Cavan's Reserve",
+      "side": "British",
+      "summary": "The foreign corps, the Highland reserve, the light dragoons and the guns behind the British line.",
+      "notes": [
+        "The Corsican Rangers fought in Moore's brigade; they're with Stuart's here, as only the foreign brigade takes them.",
+        "The book lists the 92nd in both Hutchinson's brigade and the reserve; it's in both here, as printed. Two Highland regiments are more than a brigade's one.",
+        "The scenario's artillery is the player's to distribute; it's in an artillery brigade here.",
+        "The foreign, cavalry and artillery brigades come without the British infantry brigades the list asks for in this force; these show as historical departures.",
+        "Staff Ratings are the scenario's."
+      ],
+      "command": [
+        {
+          "unit": "bsb-div-cmd",
+          "name": "Major-General the Earl of Cavan",
+          "variant": "Staff rating 7"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "bsb-foreign-brigade",
+          "name": "Stuart's Foreign Brigade",
+          "commander": {
+            "name": "Brigadier-General Sir John Stuart",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "bsb-swiss",
+              "name": "De Roll's Regiment"
+            },
+            {
+              "unit": "bsb-dillon",
+              "name": "Dillon's Regiment"
+            },
+            {
+              "unit": "bsb-minorca",
+              "name": "Minorca Regiment"
+            },
+            {
+              "unit": "bsb-corsican-rangers",
+              "name": "Corsican Rangers"
+            }
+          ]
+        },
+        {
+          "type": "bsb-infantry-brigade",
+          "name": "Cavan's Reserve",
+          "commander": {
+            "name": "Major-General the Earl of Cavan",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "bsb-highlanders",
+              "name": "79th Foot (Cameron Highlanders)",
+              "options": [
+                "veteran",
+                "large"
+              ]
+            },
+            {
+              "unit": "bsb-line",
+              "name": "90th Foot (Perthshire Volunteers)"
+            },
+            {
+              "unit": "bsb-highlanders",
+              "name": "92nd Foot (Gordon Highlanders)",
+              "options": [
+                "veteran",
+                "large"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "bsb-light-cavalry-brigade",
+          "name": "Cavan's Cavalry",
+          "commander": {
+            "name": "Brigadier-General Lord Cavan",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "bsb-light-dragoons",
+              "name": "12th Light Dragoons"
+            },
+            {
+              "unit": "bsb-light-dragoons",
+              "name": "26th Light Dragoons"
+            },
+            {
+              "unit": "bsb-horse-arty",
+              "name": "Royal Horse Artillery"
+            }
+          ]
+        },
+        {
+          "type": "bsb-artillery-brigade",
+          "name": "Royal Artillery",
+          "commander": {
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "bsb-foot-arty",
+              "name": "Royal Artillery (1)"
+            },
+            {
+              "unit": "bsb-foot-arty",
+              "name": "Royal Artillery (2)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

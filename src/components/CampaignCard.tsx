@@ -1,9 +1,10 @@
 import Link from "next/link";
 import { Badge, Card, Group, Stack, Text } from "@mantine/core";
-import type { CampaignSummary } from "@/data/battles";
+import type { CampaignBook, CampaignSummary } from "@/data/battles";
 import type { HistoricalCampaign } from "@/data/types";
 import { campaignHref } from "@/lib/forces";
 import { artStyle } from "./artStyle";
+import { CommunityBadge } from "./CommunityBadge";
 
 function CampaignArt({ art }: { art: HistoricalCampaign["art"] }) {
   return (
@@ -109,15 +110,16 @@ function CampaignSides({ sides }: { sides: NonNullable<HistoricalCampaign["sides
 }
 
 /** The supplements that cover a campaign, e.g. "From A Clash of Eagles and Albion Triumphant: The Hundred Days" */
-function CampaignBooks({ books }: { books: string[] }) {
+function CampaignBooks({ books }: { books: CampaignBook[] }) {
   if (books.length === 0) return null;
   return (
     <Text size="xs" c="dimmed" style={{ lineHeight: 1.5 }}>
       From{" "}
       {books.map((b, i) => (
-        <span key={b}>
+        <span key={b.name}>
           {i > 0 && (i === books.length - 1 ? " and " : ", ")}
-          <em>{b}</em>
+          <em>{b.name}</em>
+          {b.community && <CommunityBadge size="xs" ml={6} className="book-community-badge" />}
         </span>
       ))}
     </Text>

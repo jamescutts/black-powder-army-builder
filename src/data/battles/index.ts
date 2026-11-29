@@ -1,7 +1,12 @@
 import type { HistoricalBattle, HistoricalCampaign, HistoricalEra, HistoricalForce } from "../types";
-import { getNation, getSupplement, upcomingSupplements } from "../index";
+import { getNation, getSupplement, showCommunityLists, upcomingSupplements } from "../index";
 import campaignCommanders from "./campaign-commanders.json";
 import albuera from "./albuera.json";
+import pyramids from "./pyramids.json";
+import nile from "./nile.json";
+import mountTabor from "./mount-tabor.json";
+import abukir1799 from "./abukir-1799.json";
+import canopus from "./canopus.json";
 import bailen from "./bailen.json";
 import berezina from "./berezina.json";
 import borodino from "./borodino.json";
@@ -391,6 +396,26 @@ const allCampaigns: HistoricalCampaign[] = [
     summary:
       "Britain's American colonies rose against the Crown, and for eight years redcoats, Hessians and Loyalists fought Washington's Continentals and the militia, from Bunker Hill and Saratoga to the war in the South at Camden, Cowpens and Guilford Courthouse, until the French helped trap Cornwallis at Yorktown.",
   },
+  // Army lists: Blood in the Sands, Tim Richardson's community supplement, whose scenarios give its battles' forces
+  {
+    id: "egypt-1798",
+    supplements: ["blood-in-the-sands"],
+    name: "The Campaign in Egypt and Syria",
+    dates: "1798–1801",
+    art: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_Bonaparte_Before_the_Sphinx.jpg/960px-Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_Bonaparte_Before_the_Sphinx.jpg",
+      title: "Bonaparte Before the Sphinx",
+      artist: "Jean-Léon Gérôme",
+      date: "1868",
+      page: "https://commons.wikimedia.org/wiki/File:Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_Bonaparte_Before_the_Sphinx.jpg",
+    },
+    sides: [
+      { name: "France", flags: [FRANCE] },
+      { name: "The Mamelukes, the Ottoman Empire and Britain", flags: [{ name: "Ottoman Empire", src: "/flags/ottoman-empire.svg" }, { name: "Britain", src: "/flags/britain.svg" }] },
+    ],
+    summary:
+      "Bonaparte sailed for Egypt to strike at Britain's road to India. He beat the Mamelukes at the Pyramids and took Cairo, but Nelson burned his fleet in Aboukir Bay and left the army stranded. He marched into Syria and failed before Acre, threw a Turkish landing into the sea at Abukir and sailed for France; Kléber and then Menou held Egypt until Abercromby's British and the Ottomans forced its surrender in 1801.",
+  },
   // Army lists: A Clash of Eagles' 1812 lists stand in for every army of 1805 (France, Bavaria, Württemberg,
   // Austria and Russia); there is no list of the 1805 Austrians or Russians of its own.
   {
@@ -648,7 +673,14 @@ const allCampaigns: HistoricalCampaign[] = [
 // Each campaign with its chief commanders' portraits, written by scripts/forces/commanders.py
 // Campaigns hidden until they're ready to show (paintings and forces still to come), with their battles; their
 // data stays here. Remove an id to show it.
-const HIDDEN_CAMPAIGNS = new Set(["ulm-austerlitz-1805", "jena-1806", "poland-1807", "danube-1809"]);
+const HIDDEN_CAMPAIGNS = new Set([
+  "ulm-austerlitz-1805",
+  "jena-1806",
+  "poland-1807",
+  "danube-1809",
+  // Built only from community lists, so hidden with them
+  ...(showCommunityLists ? [] : ["egypt-1798"]),
+]);
 
 export const campaigns: HistoricalCampaign[] = allCampaigns.filter((c) => !HIDDEN_CAMPAIGNS.has(c.id)).map((c) => ({
   ...c,
@@ -677,9 +709,9 @@ const allEras: HistoricalEra[] = [
   {
     id: "napoleonic-wars",
     name: "The Napoleonic Wars",
-    years: "1805–1815",
+    years: showCommunityLists ? "1798–1815" : "1805–1815",
     summary: "Napoleon's Grande Armée and the coalitions raised against it, from Spain and Russia to Leipzig, the defence of France and Waterloo.",
-    campaignIds: ["ulm-austerlitz-1805", "jena-1806", "poland-1807", "danube-1809", "peninsular-war", "russia-1812", "liberation-1813", "france-1814", "hundred-days"],
+    campaignIds: ["egypt-1798", "ulm-austerlitz-1805", "jena-1806", "poland-1807", "danube-1809", "peninsular-war", "russia-1812", "liberation-1813", "france-1814", "hundred-days"],
   },
   {
     id: "later-nineteenth-century",
@@ -717,6 +749,12 @@ const allBattles: HistoricalBattle[] = [
   spencersOrdinary,
   eutawSprings,
   gloucesterPoint,
+  // The Campaign in Egypt and Syria
+  pyramids as HistoricalBattle,
+  nile as HistoricalBattle,
+  mountTabor as HistoricalBattle,
+  abukir1799 as HistoricalBattle,
+  canopus as HistoricalBattle,
   // The Ulm and Austerlitz Campaign
   wertingen,
   haslach,
@@ -947,9 +985,10 @@ export function scheduleIn(campaignId: string): HistoricalBattle[] {
   return shown.filter((b) => b.campaign === campaignId);
 }
 
-/** A battle still to come: in its campaign's list, without forces, forces to come or a page yet */
+/** A battle still to come: in its campaign's list, without forces, forces to come or a page yet (a sea battle,
+ *  linked to on Fleet Ledger, isn't to come) */
 export function isPlanned(battle: HistoricalBattle): boolean {
-  return battle.forces.length === 0 && (battle.toCome?.length ?? 0) === 0;
+  return !battle.fleet && battle.forces.length === 0 && (battle.toCome?.length ?? 0) === 0;
 }
 
 export function getCampaign(id: string): HistoricalCampaign | undefined {
@@ -969,30 +1008,38 @@ export function battlesIn(campaignId: string): HistoricalBattle[] {
 /** What a campaign's card shows, small enough for the home page to be sent without the battles */
 export type CampaignSummary = Pick<HistoricalCampaign, "id" | "art" | "name" | "dates" | "summary" | "sides"> & {
   /** The supplements that cover it, by name */
-  books: string[];
+  books: CampaignBook[];
   /** Its forces, across every battle written so far */
   forces: number;
   /** No battles listed yet, so the card has no link and says it's coming */
   soon: boolean;
 };
 
+/** A supplement named as covering a campaign; community ones (fan-made) are marked as such where it's named */
+export interface CampaignBook {
+  name: string;
+  community?: boolean;
+}
+
 /** The supplements that cover a campaign: those written for it, then those its forces' army lists are from */
-export function campaignSupplements(c: HistoricalCampaign): { id: string; name: string; soon: boolean }[] {
+export function campaignSupplements(
+  c: HistoricalCampaign
+): { id: string; name: string; soon: boolean; community?: boolean }[] {
   const ids = [
     ...(c.supplements ?? []),
     ...battlesIn(c.id).flatMap((b) => b.forces.map((f) => getNation(f.nationId)?.supplementId ?? "")),
   ];
-  return [...new Set(ids)].flatMap((id): { id: string; name: string; soon: boolean }[] => {
+  return [...new Set(ids)].flatMap((id): { id: string; name: string; soon: boolean; community?: boolean }[] => {
     const s = getSupplement(id);
-    if (s) return [{ id, name: s.name, soon: false }];
+    if (s) return [{ id, name: s.name, soon: false, ...(s.community ? { community: true } : {}) }];
     const upcoming = upcomingSupplements.find((u) => u.id === id);
     return upcoming ? [{ id, name: upcoming.name, soon: true }] : [];
   });
 }
 
-/** The names of the supplements that cover a campaign */
-export function campaignBooks(c: HistoricalCampaign): string[] {
-  return campaignSupplements(c).map((s) => s.name);
+/** The supplements that cover a campaign, by name, with whether each is a community one */
+export function campaignBooks(c: HistoricalCampaign): CampaignBook[] {
+  return campaignSupplements(c).map((s) => (s.community ? { name: s.name, community: true } : { name: s.name }));
 }
 
 export function campaignSummary(c: HistoricalCampaign): CampaignSummary {

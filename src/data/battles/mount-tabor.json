@@ -1,0 +1,646 @@
+{
+  "id": "mount-tabor",
+  "name": "Mount Tabor",
+  "date": "16 April 1799",
+  "campaign": "egypt-1798",
+  "art": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/La_Bataille_du_mont_Tabor%2C_en_Syrie%2C_le_27_germinal_an_VI_by_Louis_Fran%C3%A7ois_Lejeune_Salon_de_1804.jpg/960px-La_Bataille_du_mont_Tabor%2C_en_Syrie%2C_le_27_germinal_an_VI_by_Louis_Fran%C3%A7ois_Lejeune_Salon_de_1804.jpg",
+    "title": "The Battle of Mount Tabor",
+    "artist": "Louis-François Lejeune",
+    "date": "1804",
+    "page": "https://commons.wikimedia.org/wiki/File:La_Bataille_du_mont_Tabor,_en_Syrie,_le_27_germinal_an_VI_by_Louis_Fran%C3%A7ois_Lejeune_Salon_de_1804.jpg"
+  },
+  "sides": {
+    "French": {
+      "commander": "Napoleon Bonaparte"
+    },
+    "Ottoman": {
+      "commander": "Abdullah Pasha al-Azm"
+    }
+  },
+  "summary": "While Bonaparte besieged Acre, the Pasha of Damascus sent an army to relieve it. Kléber, marching to meet it with a single division, was caught on the plain below Mount Tabor and held out in squares for hours against its cavalry, until Bonaparte came up with Bon's division and Murat's horse. Taken in flank and rear, the Ottomans fled for the Jordan and lost their camp.",
+  "sources": [
+    {
+      "label": "Tim Richardson, Blood in the Sands: Napoleon's Campaign in Egypt (unofficial Black Powder supplement), Scenario 3: The Battle of Mount Tabor"
+    },
+    {
+      "label": "Battle of Mount Tabor (1799) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Mount_Tabor_(1799)"
+    }
+  ],
+  "forces": [
+    {
+      "id": "mount-tabor-kleber",
+      "nationId": "army-of-the-orient",
+      "name": "Kléber's Division",
+      "side": "French",
+      "summary": "Sent from the siege of Acre to meet the army coming from Damascus, Kléber's few thousand were caught on the plain below Mount Tabor and formed two squares, holding off a host of horsemen from dawn to the afternoon.",
+      "notes": [
+        "The scenario gives Kléber two brigade commanders over his three demi-brigades; they're split between them here.",
+        "Staff Ratings are the scenario's."
+      ],
+      "command": [
+        {
+          "unit": "bsf-cmd-kleber"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "bsf-infantry-brigade",
+          "name": "Lannes's Brigade",
+          "commander": {
+            "name": "Général de brigade Jean Lannes",
+            "variant": "Staff rating 8"
+          },
+          "regiments": [
+            {
+              "name": "2e Demi-Brigade Légère",
+              "units": [
+                {
+                  "unit": "bsf-legere",
+                  "name": "I/2e Légère"
+                },
+                {
+                  "unit": "bsf-legere",
+                  "name": "II/2e Légère"
+                },
+                {
+                  "unit": "bsf-legere",
+                  "name": "III/2e Légère"
+                }
+              ]
+            },
+            {
+              "name": "25e Demi-Brigade de Ligne",
+              "units": [
+                {
+                  "unit": "bsf-ligne",
+                  "name": "I/25e de Ligne"
+                },
+                {
+                  "unit": "bsf-ligne",
+                  "name": "II/25e de Ligne"
+                },
+                {
+                  "unit": "bsf-ligne",
+                  "name": "III/25e de Ligne"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "bsf-infantry-brigade",
+          "name": "Lanusse's Brigade",
+          "commander": {
+            "name": "Général de brigade François Lanusse",
+            "variant": "Staff rating 8"
+          },
+          "regiments": [
+            {
+              "name": "75e Demi-Brigade de Ligne",
+              "units": [
+                {
+                  "unit": "bsf-ligne",
+                  "name": "I/75e de Ligne"
+                },
+                {
+                  "unit": "bsf-ligne",
+                  "name": "II/75e de Ligne"
+                },
+                {
+                  "unit": "bsf-ligne",
+                  "name": "III/75e de Ligne"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mount-tabor-bonaparte",
+      "nationId": "army-of-the-orient",
+      "name": "Bonaparte's Relief Force",
+      "side": "French",
+      "summary": "Bonaparte marched to the sound of Kléber's guns with Bon's division and Murat's horse, and their fire from the flank and rear broke the Ottoman army, which fled for the Jordan.",
+      "notes": [
+        "Murat's chasseurs are a Light Cavalry Brigade of their own, as the Medium brigade can't take them; the scenario has them Small, which the Light brigade can't do, so they're standard here.",
+        "Bon's two batteries are one more than an infantry brigade takes, and the cavalry come without the three infantry brigades the list asks for; these show as historical departures.",
+        "In the scenario, the relief force arrives once five counters have been rolled from turn 5, and Bonaparte takes command when he does.",
+        "Staff Ratings are the scenario's."
+      ],
+      "command": [
+        {
+          "unit": "bsf-cmd-napoleon"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "bsf-infantry-brigade",
+          "name": "Bon's Division",
+          "commander": {
+            "name": "Général de division Louis André Bon",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "bsf-foot-arty",
+              "name": "Divisional artillery (1)"
+            },
+            {
+              "unit": "bsf-foot-arty",
+              "name": "Divisional artillery (2)"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "4e Demi-Brigade Légère",
+              "units": [
+                {
+                  "unit": "bsf-legere",
+                  "name": "I/4e Légère"
+                },
+                {
+                  "unit": "bsf-legere",
+                  "name": "II/4e Légère"
+                },
+                {
+                  "unit": "bsf-legere",
+                  "name": "III/4e Légère"
+                }
+              ]
+            },
+            {
+              "name": "18e Demi-Brigade de Ligne",
+              "units": [
+                {
+                  "unit": "bsf-ligne",
+                  "name": "I/18e de Ligne"
+                },
+                {
+                  "unit": "bsf-ligne",
+                  "name": "II/18e de Ligne"
+                },
+                {
+                  "unit": "bsf-ligne",
+                  "name": "III/18e de Ligne"
+                }
+              ]
+            },
+            {
+              "name": "32e Demi-Brigade de Ligne",
+              "units": [
+                {
+                  "unit": "bsf-ligne",
+                  "name": "I/32e de Ligne"
+                },
+                {
+                  "unit": "bsf-ligne",
+                  "name": "II/32e de Ligne"
+                },
+                {
+                  "unit": "bsf-ligne",
+                  "name": "III/32e de Ligne"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "bsf-medium-cavalry-brigade",
+          "name": "Murat's Brigade",
+          "commander": {
+            "name": "Général de brigade Joachim Murat",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "bsf-dragoon",
+              "name": "3e Dragons"
+            },
+            {
+              "unit": "bsf-dragoon",
+              "name": "14e Dragons",
+              "options": [
+                "small"
+              ]
+            },
+            {
+              "unit": "bsf-horse-arty",
+              "name": "Horse artillery"
+            }
+          ]
+        },
+        {
+          "type": "bsf-light-cavalry-brigade",
+          "name": "22e Chasseurs à Cheval",
+          "commander": {
+            "name": "Général de brigade Joachim Murat",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "bsf-chasseur",
+              "name": "22e Chasseurs à Cheval"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mount-tabor-cavalry",
+      "nationId": "army-of-the-sublime-porte",
+      "name": "The Damascus Cavalry",
+      "side": "Ottoman",
+      "summary": "The horsemen of the Pasha of Damascus, Mamelukes, Sipahi, Deli, Arabs and Turcomans, who swirled round Kléber's squares all morning without breaking them.",
+      "notes": [
+        "Haşmet Bey's Arabs and the horse batteries of his and Oglan Bey's brigades are in brigades of their own here, as the Sipahi and Deli brigades can't take them.",
+        "Ahmet Bey's and Oglan Bey's brigades are all Freshly Raised in the scenario; the Deli brigade has no such downgrade, so apply it yourself.",
+        "Every commander is Staff Rating 7 in the scenario, so By the Sultan's Command's half at 6 is broken, and the artillery has no three other brigades of its own force behind it; these show as historical departures.",
+        "Staff Ratings are the scenario's."
+      ],
+      "command": [
+        {
+          "unit": "bso-div-cmd",
+          "name": "Abdullah Pasha al-Azm",
+          "variant": "Staff rating 7"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "bso-deli-brigade",
+          "name": "Kazim Bey's Mamelukes",
+          "commander": {
+            "name": "Kazim Bey",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "bso-mameluke",
+              "name": "Mamelukes (1)"
+            },
+            {
+              "unit": "bso-mameluke",
+              "name": "Mamelukes (2)"
+            },
+            {
+              "unit": "bso-armoured-mameluke",
+              "name": "Armoured Mamelukes (1)"
+            },
+            {
+              "unit": "bso-armoured-mameluke",
+              "name": "Armoured Mamelukes (2)"
+            }
+          ]
+        },
+        {
+          "type": "bso-sipahi-brigade",
+          "name": "Haşmet Bey's Sipahi",
+          "commander": {
+            "name": "Haşmet Bey",
+            "variant": "Staff rating 7"
+          },
+          "regiments": [
+            {
+              "name": "Sipahi",
+              "units": [
+                {
+                  "unit": "bso-sipahi",
+                  "name": "Sipahi (1)"
+                },
+                {
+                  "unit": "bso-sipahi",
+                  "name": "Sipahi (2)"
+                }
+              ]
+            },
+            {
+              "name": "Sipahi",
+              "units": [
+                {
+                  "unit": "bso-sipahi",
+                  "name": "Sipahi (1)"
+                },
+                {
+                  "unit": "bso-sipahi",
+                  "name": "Sipahi (2)"
+                }
+              ]
+            },
+            {
+              "name": "Istanbul Sipahi",
+              "units": [
+                {
+                  "unit": "bso-istanbul-sipahi",
+                  "name": "Istanbul Sipahi (1)",
+                  "options": [
+                    "large"
+                  ]
+                },
+                {
+                  "unit": "bso-istanbul-sipahi",
+                  "name": "Istanbul Sipahi (2)",
+                  "options": [
+                    "large"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "bso-deli-brigade",
+          "name": "Haşmet Bey's Arabs",
+          "commander": {
+            "name": "Haşmet Bey",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "bso-arab-horse",
+              "name": "Arab cavalry (1)"
+            },
+            {
+              "unit": "bso-arab-horse",
+              "name": "Arab cavalry (2)"
+            }
+          ]
+        },
+        {
+          "type": "bso-deli-brigade",
+          "name": "Ahmet Bey's Deli",
+          "commander": {
+            "name": "Ahmet Bey",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "bso-deli",
+              "name": "Deli (1)"
+            },
+            {
+              "unit": "bso-deli",
+              "name": "Deli (2)"
+            },
+            {
+              "unit": "bso-deli",
+              "name": "Deli (3)"
+            },
+            {
+              "unit": "bso-deli",
+              "name": "Deli (4)"
+            },
+            {
+              "unit": "bso-arab-horse",
+              "name": "Arab cavalry (1)"
+            },
+            {
+              "unit": "bso-arab-horse",
+              "name": "Arab cavalry (2)"
+            }
+          ]
+        },
+        {
+          "type": "bso-deli-brigade",
+          "name": "Oglan Bey's Deli",
+          "commander": {
+            "name": "Oglan Bey",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "bso-deli",
+              "name": "Deli (1)"
+            },
+            {
+              "unit": "bso-deli",
+              "name": "Deli (2)"
+            },
+            {
+              "unit": "bso-yorouk",
+              "name": "Yorouks (1)"
+            },
+            {
+              "unit": "bso-yorouk",
+              "name": "Yorouks (2)"
+            }
+          ]
+        },
+        {
+          "type": "bso-artillery-brigade",
+          "name": "Horse Artillery",
+          "commander": {
+            "variant": "Staff rating 6"
+          },
+          "units": [
+            {
+              "unit": "bso-div-light-guns",
+              "name": "Horse battery (1)"
+            },
+            {
+              "unit": "bso-div-light-guns",
+              "name": "Horse battery (2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mount-tabor-camp",
+      "nationId": "army-of-the-sublime-porte",
+      "name": "The Ottoman Camp",
+      "side": "Ottoman",
+      "summary": "The infantry and guns holding the Ottoman camp, which Bonaparte's arrival left open to the French; it was taken and burned.",
+      "notes": [
+        "Ozan Bey's brigade has Djemaat and Coroudjis ortas together, where the list takes one kind, and its two Large foot batteries are Full Field batteries in an artillery brigade of their own; it must deploy in the camp.",
+        "The Ottoman cavalry fought apart from this force, so it lacks the Sipahi and Deli brigades the list requires; this shows as a historical departure.",
+        "Yusuf Bey's Albanians are in a Sekban brigade of their own, as the Nizâm-ı Cedîd brigade can't take them.",
+        "Özcan Bey's eight Fellaheen are two more than the Militia brigade's six; the scenario rates him 7, but a Militia brigade's commander is always 6.",
+        "Every commander is Staff Rating 7 in the scenario, so By the Sultan's Command's half at 6 is broken; these show as historical departures.",
+        "Staff Ratings are the scenario's."
+      ],
+      "command": [
+        {
+          "unit": "bso-div-cmd",
+          "name": "Ozan Bey",
+          "variant": "Staff rating 7"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "bso-janissary-brigade",
+          "name": "Ozan Bey's Janissaries",
+          "commander": {
+            "name": "Ozan Bey",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "bso-kazan",
+              "name": "Kazan"
+            },
+            {
+              "unit": "bso-bashi-bazouk",
+              "name": "Albanians (1)"
+            },
+            {
+              "unit": "bso-bashi-bazouk",
+              "name": "Albanians (2)"
+            }
+          ],
+          "regiments": [
+            {
+              "name": "Orta of Djemaats",
+              "units": [
+                {
+                  "unit": "bso-djemaat",
+                  "name": "Djemaats (1)"
+                },
+                {
+                  "unit": "bso-djemaat",
+                  "name": "Djemaats (2)"
+                }
+              ]
+            },
+            {
+              "name": "Orta of Djemaats",
+              "units": [
+                {
+                  "unit": "bso-djemaat",
+                  "name": "Djemaats (1)"
+                },
+                {
+                  "unit": "bso-djemaat",
+                  "name": "Djemaats (2)"
+                }
+              ]
+            },
+            {
+              "name": "Orta of Coroudjis",
+              "units": [
+                {
+                  "unit": "bso-coroudjis",
+                  "name": "Coroudjis (1)"
+                },
+                {
+                  "unit": "bso-coroudjis",
+                  "name": "Coroudjis (2)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "bso-artillery-brigade",
+          "name": "Ozan Bey's Guns",
+          "commander": {
+            "variant": "Staff rating 6"
+          },
+          "units": [
+            {
+              "unit": "bso-field-full",
+              "name": "Foot battery (1)"
+            },
+            {
+              "unit": "bso-field-full",
+              "name": "Foot battery (2)"
+            }
+          ]
+        },
+        {
+          "type": "bso-nizam-brigade",
+          "name": "Yusuf Bey's Nizâm-ı Cedîd",
+          "commander": {
+            "name": "Yusuf Bey",
+            "variant": "Staff rating 7"
+          },
+          "regiments": [
+            {
+              "name": "Orta of Nizâm-ı Cedîd",
+              "units": [
+                {
+                  "unit": "bso-nizam",
+                  "name": "Nizâm-ı Cedîd (1)"
+                },
+                {
+                  "unit": "bso-nizam",
+                  "name": "Nizâm-ı Cedîd (2)"
+                }
+              ]
+            },
+            {
+              "name": "Orta of Nizâm-ı Cedîd",
+              "units": [
+                {
+                  "unit": "bso-nizam",
+                  "name": "Nizâm-ı Cedîd (1)"
+                },
+                {
+                  "unit": "bso-nizam",
+                  "name": "Nizâm-ı Cedîd (2)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "bso-sekban-brigade",
+          "name": "Yusuf Bey's Albanians",
+          "commander": {
+            "name": "Yusuf Bey",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "bso-bashi-bazouk",
+              "name": "Albanians"
+            }
+          ]
+        },
+        {
+          "type": "bso-militia-brigade",
+          "name": "Özcan Bey's Fellaheen",
+          "commander": {
+            "name": "Özcan Bey",
+            "variant": "Staff rating 6"
+          },
+          "units": [
+            {
+              "unit": "bso-fellaheen",
+              "name": "Fellaheen (1)"
+            },
+            {
+              "unit": "bso-fellaheen",
+              "name": "Fellaheen (2)"
+            },
+            {
+              "unit": "bso-fellaheen",
+              "name": "Fellaheen (3)"
+            },
+            {
+              "unit": "bso-fellaheen",
+              "name": "Fellaheen (4)"
+            },
+            {
+              "unit": "bso-fellaheen",
+              "name": "Fellaheen (5)"
+            },
+            {
+              "unit": "bso-fellaheen",
+              "name": "Fellaheen (6)"
+            },
+            {
+              "unit": "bso-fellaheen",
+              "name": "Fellaheen (7)"
+            },
+            {
+              "unit": "bso-fellaheen",
+              "name": "Fellaheen (8)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

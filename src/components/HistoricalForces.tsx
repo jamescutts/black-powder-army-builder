@@ -2,17 +2,18 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { Anchor, Badge, Breadcrumbs, Card, Container, Group, Paper, SimpleGrid, Stack, Text, Title } from "@mantine/core";
-import { IconBook2, IconChevronLeft } from "@tabler/icons-react";
+import { Anchor, Badge, Breadcrumbs, Card, Container, Group, Paper, SimpleGrid, Stack, Text, Title, Tooltip, VisuallyHidden } from "@mantine/core";
+import { IconAnchor, IconBook2, IconChevronLeft, IconExternalLink } from "@tabler/icons-react";
 import { getNation, getSupplement } from "@/data";
 import { artStyle } from "./artStyle";
 import { CampaignCard } from "./CampaignCard";
+import { CommunityBadge } from "./CommunityBadge";
 import { BattlePlans } from "./BattlePlans";
 import { CampaignMap, hasCampaignMap, routesAt } from "./CampaignMap";
 import { OrderOfBattle } from "./OrderOfBattle";
 import { battlePlaces, campaignMaps } from "@/data/battles/geo";
 import { battleStrengths } from "@/data/battles/strengths";
-import { battlesIn, campaignBooks, campaignSummary, campaignSupplements, eras, getCampaign, isPlanned, scheduleIn } from "@/data/battles";
+import { battlesIn, campaignBooks, campaignSummary, campaignSupplements, eras, getCampaign, isPlanned, scheduleIn, type CampaignBook } from "@/data/battles";
 import type { HistoricalArt, HistoricalBattle, HistoricalForce } from "@/data/types";
 import { battleHref, campaignHref, forceHref, HISTORICAL_FORCES_PATH, rosterFromForce } from "@/lib/forces";
 import { nationForPeriod } from "@/lib/periods";
@@ -79,6 +80,8 @@ export function CampaignBattles({ campaignId }: { campaignId: string }) {
   const battles = scheduleIn(campaign.id);
   const fought = battles.filter((b) => !isPlanned(b));
   const forces = fought.reduce((n, b) => n + b.forces.length, 0);
+  // Who wrote the community supplements the campaign was written from (Tim Richardson's Blood in the Sands)
+  const authors = [...new Set((campaign.supplements ?? []).flatMap((id) => getSupplement(id)?.author ?? []))];
   return (
     <>
       <HistoryHero
@@ -91,6 +94,7 @@ export function CampaignBattles({ campaignId }: { campaignId: string }) {
         stats={[
           { value: fought.length, label: fought.length === 1 ? "battle" : "battles" },
           { value: forces, label: forces === 1 ? "force" : "forces" },
+          ...authors.map((a) => ({ value: a, label: "author" })),
         ]}
       />
     <Container size="xl" py="xl">
@@ -113,6 +117,8 @@ export function CampaignBattles({ campaignId }: { campaignId: string }) {
         </Title>
         <SimpleGrid cols={{ base: 1, sm: 2, lg: 3 }} spacing="md">
           {battles.map((battle) => {
+            // A sea battle: no forces here, so its card, in Fleet Ledger's blue, opens it there in a new tab
+            if (battle.fleet) return <FleetBattleCard key={battle.id} battle={battle} url={battle.fleet.url} />;
             // A battle still to come: its card, without a link, saying so
             if (isPlanned(battle)) {
               return (
@@ -214,6 +220,60 @@ export function CampaignBattles({ campaignId }: { campaignId: string }) {
       </Stack>
     </Container>
     </>
+  );
+}
+
+/**
+ * A sea battle among a campaign's battles (the Nile), with no forces of its own here: a card in Fleet Ledger's ink blue
+ * that opens the battle on Fleet Ledger, the fleets' own site, in a new tab
+ */
+function FleetBattleCard({ battle, url }: { battle: HistoricalBattle; url: string }) {
+  return (
+    <Tooltip
+      label={`Opens ${battle.name} on Fleet Ledger, the fleets' own site, in a new tab`}
+      withArrow
+      multiline
+      maw={260}
+      openDelay={300}
+      events={{ hover: true, focus: true, touch: false }}
+    >
+      <Card withBorder radius="md" padding={0} className="picker-card home-card saved-list-card fleet-battle-card">
+        <div className="home-card-photo" data-empty={!battle.art || undefined}>
+          {battle.art && (
+            <img src={battle.art.src} alt={`${battle.art.title}, ${battle.art.artist}`} loading="lazy" style={artStyle(battle.art)} />
+          )}
+        </div>
+        <Stack gap={6} p="md" pb={0}>
+          <Group gap={6} className="fleet-battle-kind">
+            <IconAnchor size={14} aria-hidden />
+            <Text size="xs" fw={700} tt="uppercase" lts={0.6}>
+              A battle at sea
+            </Text>
+          </Group>
+          {/* The card's link: it covers the whole card (see .saved-list-link) */}
+          <a href={url} target="_blank" rel="noopener noreferrer" className="saved-list-link">
+            <Text ff="heading" fw={600} fz={22} lh={1.2} className="fleet-battle-name">
+              {battle.name}
+            </Text>
+            <VisuallyHidden> (opens Fleet Ledger in a new tab)</VisuallyHidden>
+          </a>
+          <Text size="sm" fw={600} className="fleet-battle-name">
+            {battle.date}
+          </Text>
+          <Text size="sm" lineClamp={4} className="fleet-battle-text" style={{ lineHeight: 1.5 }}>
+            {battle.summary}
+          </Text>
+        </Stack>
+        <Group justify="space-between" align="center" gap="xs" p="md" style={{ marginTop: "auto" }}>
+          <Text size="xs" className="fleet-battle-text">
+            The fleets are on Fleet Ledger
+          </Text>
+          <Badge size="lg" variant="filled" className="fleet-battle-badge" rightSection={<IconExternalLink size={14} aria-hidden />}>
+            Fleet Ledger
+          </Badge>
+        </Group>
+      </Card>
+    </Tooltip>
   );
 }
 
@@ -363,7 +423,7 @@ function HistoryHero({
   title: string;
   dates: string;
   /** The supplements that cover it, by name, named under its dates */
-  books?: string[];
+  books?: CampaignBook[];
   summary: string;
   /** Figures across the foot: a side's strength in men, with its guns and cavalry beneath, or counts of what's here */
   stats: { value: number | string; label: string; detail?: string }[];
@@ -400,9 +460,10 @@ function HistoryHero({
             <Text size="sm" className="history-hero-books">
               From{" "}
               {books.map((b, i) => (
-                <span key={b}>
+                <span key={b.name}>
                   {i > 0 && (i === books.length - 1 ? " and " : ", ")}
-                  <em>{b}</em>
+                  <em>{b.name}</em>
+                  {b.community && <CommunityBadge size="xs" ml={6} className="book-community-badge" />}
                 </span>
               ))}
             </Text>
