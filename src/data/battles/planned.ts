@@ -320,8 +320,6 @@ lubeck.art = {
 // The American Civil War, in both theatres: still to come until the Glory Hallelujah! lists are written
 const ACW = "american-civil-war";
 
-export const fortDonelson = planned("fort-donelson", "Fort Donelson", "11–16 February 1862", ACW,
-  "Grant's army and Foote's gunboats closed on the Cumberland River fort; the garrison broke out, was ordered back in, and Buckner surrendered some twelve thousand men on Grant's terms.");
 export const peaRidge = planned("pea-ridge", "Pea Ridge", "7–8 March 1862", ACW,
   "Van Dorn marched round Curtis's army in northwest Arkansas to strike it from behind, but McCulloch was killed at Leetown and the Federals turned about to drive the Confederates from Elkhorn Tavern, keeping Missouri in the Union.");
 export const kernstown = planned("kernstown", "First Kernstown", "23 March 1862", ACW,
@@ -404,14 +402,6 @@ export const appomattox = planned("appomattox", "Appomattox Court House", "9 Apr
   "Lee's last attempt to break out westward found the road blocked by Federal infantry, and that afternoon he surrendered the Army of Northern Virginia to Grant.");
 
 // Paintings for the American Civil War's battles still to come
-fortDonelson.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Battle_of_Fort_Donelson-Capture_of_Generals_S.B._Buckner_and_his_army%2C_February_16th_1862_LCCN91482118.jpg/960px-Battle_of_Fort_Donelson-Capture_of_Generals_S.B._Buckner_and_his_army%2C_February_16th_1862_LCCN91482118.jpg",
-  "title": "The Battle of Fort Donelson",
-  "artist": "Kurz & Allison",
-  "date": "1887",
-  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Fort_Donelson-Capture_of_Generals_S.B._Buckner_and_his_army,_February_16th_1862_LCCN91482118.jpg",
-  "crop": [7, 10, 7.5, 12]
-};
 peaRidge.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Battle_of_Pea_Ridge%2C_Ark._LCCN2013645343.jpg/960px-Battle_of_Pea_Ridge%2C_Ark._LCCN2013645343.jpg",
   "title": "The Battle of Pea Ridge",
