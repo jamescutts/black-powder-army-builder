@@ -320,10 +320,6 @@ lubeck.art = {
 // The American Civil War, in both theatres: still to come until the Glory Hallelujah! lists are written
 const ACW = "american-civil-war";
 
-export const crossKeysPortRepublic = planned("cross-keys-port-republic", "Cross Keys and Port Republic", "8–9 June 1862", ACW,
-  "Caught between Frémont and Shields, Jackson held off Frémont at Cross Keys with Ewell's division, then beat Shields's vanguard at Port Republic, closing his Valley campaign.");
-export const gainesMill = planned("gaines-mill", "Gaines' Mill", "27 June 1862", ACW,
-  "In the greatest attack of the Seven Days, Lee threw his army at Porter's corps behind Boatswain's Swamp and broke it at dusk, and McClellan began his retreat to the James.");
 export const malvernHill = planned("malvern-hill", "Malvern Hill", "1 July 1862", ACW,
   "The last of the Seven Days: Lee's brigades went up the open slope against massed Federal guns and were cut down, but McClellan still withdrew to Harrison's Landing and Richmond was saved.");
 export const cedarMountain = planned("cedar-mountain", "Cedar Mountain", "9 August 1862", ACW,
@@ -392,14 +388,6 @@ export const appomattox = planned("appomattox", "Appomattox Court House", "9 Apr
   "Lee's last attempt to break out westward found the road blocked by Federal infantry, and that afternoon he surrendered the Army of Northern Virginia to Grant.");
 
 // Paintings for the American Civil War's battles still to come
-gainesMill.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Battle_of_Gaines%27_Mill_22393u.jpg/960px-Battle_of_Gaines%27_Mill_22393u.jpg",
-  "title": "The Battle of Gaines' Mill",
-  "artist": "Alfred Waud",
-  "date": "1862",
-  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Gaines%27_Mill_22393u.jpg",
-  "crop": [2, 3, 2.5, 3]
-};
 malvernHill.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/The_battle_of_Malvern_Hill%2C_Va._July_1st_1862_LCCN90709064.jpg/960px-The_battle_of_Malvern_Hill%2C_Va._July_1st_1862_LCCN90709064.jpg",
   "title": "The Battle of Malvern Hill",

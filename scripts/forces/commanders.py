@@ -856,6 +856,21 @@ PORTRAITS.update({
     "acw_polk": portrait("Portrait of General Leonidas Polk, C.S.A.jpg", "Leonidas Polk", "Theodore Lilienthal", focus="50% 25%"),
     "acw_sumner": portrait("Edwin Vose Sumner 1.png", "Edwin V. Sumner", "Mathew Brady", "1860–1863", focus="50% 25%"),
     "acw_keyes": portrait("Erasmus D. Keyes - Brady-Handy.jpg", "Erasmus D. Keyes", "Mathew Brady", "1860–1865", focus="50% 25%"),
+    "acw_fremont": portrait("John Charles Fremont Oval.png", "John C. Frémont", "unknown photographer", "1856", focus="50% 25%"),
+    "acw_blenker": portrait("General Blenker.jpg", "Louis Blenker", "unknown photographer", "1861", focus="50% 25%"),
+    "acw_eb_tyler": portrait("Gen-ebtyler.jpg", "Erastus B. Tyler", "unknown photographer", "1861–1865", focus="50% 25%"),
+    "acw_porter": portrait("Major General Fitz-John Porter, half-length portrait.jpg", "Fitz John Porter", "unknown photographer", "1860–1870", focus="50% 25%"),
+    "acw_morell": portrait("GWMorell.jpg", "George W. Morell", "unknown photographer", "1861–1865", focus="50% 25%", small=True),
+    "acw_sykes": portrait("GenGS.jpg", "George Sykes", "Mathew Brady", "1860–1865", focus="50% 25%"),
+    "acw_mccall": portrait("GAMcCall.jpg", "George A. McCall", "unknown photographer", "c. 1862", focus="50% 25%", small=True),
+    "acw_slocum": portrait("Henry Warner Slocum (cropped).jpg", "Henry W. Slocum", "Mathew Brady", "1861–1865", focus="50% 25%"),
+    "acw_cooke": portrait("Gen. Philip St. G. Cooke (cropped).jpg", "Philip St. George Cooke", "unknown photographer", focus="50% 25%"),
+    "acw_french": portrait("William H. French - Brady-Handy.jpg", "William H. French", "Mathew Brady", "1855–1865", focus="50% 25%"),
+    "acw_ap_hill": portrait("Image of Lieutenant General A.P. Hill.jpg", "A. P. Hill", "unknown photographer", focus="50% 25%"),
+    "acw_magruder": portrait("John B Magruder.jpg", "John B. Magruder", "unknown photographer", "1861–1865", focus="50% 25%", small=True),
+    "acw_holmes": portrait("THHolmes.jpg", "Theophilus H. Holmes", "unknown photographer", "1861–1865", focus="50% 25%"),
+    "acw_mclaws": portrait("Lafayette McLaws, seated.jpg", "Lafayette McLaws", "unknown photographer", focus="50% 25%"),
+    "acw_dr_jones": portrait("David R. Jones.jpg", "David R. Jones", "unknown photographer", focus="50% 25%"),
 })
 
 U, C = "Union", "Confederate"
@@ -869,6 +884,8 @@ COMMANDERS.update({
     "shiloh": {U: ("Maj-Gen Ulysses S. Grant, with Maj-Gen Buell", "acw_grant"), C: ("Gen Albert Sidney Johnston, then Gen Beauregard", "acw_as_johnston")},
     "first-winchester": {U: ("Maj-Gen Nathaniel P. Banks", "acw_banks"), C: ("Maj-Gen Thomas J. Jackson", "acw_jackson")},
     "seven-pines": {U: ("Maj-Gen George B. McClellan", "acw_mcclellan"), C: ("Gen Joseph E. Johnston", "acw_je_johnston")},
+    "cross-keys-port-republic": {U: ("Maj-Gen John C. Frémont, and Brig-Gen Erastus B. Tyler", "acw_fremont"), C: ("Maj-Gen Thomas J. Jackson", "acw_jackson")},
+    "gaines-mill": {U: ("Brig-Gen Fitz John Porter", "acw_porter"), C: ("Gen Robert E. Lee", "acw_lee")},
 })
 
 # Each force's commander, by the portrait's key without its "acw_"
@@ -888,6 +905,10 @@ for _battle, _forces in {
     "first-winchester": {"banks": "banks", "jackson": "jackson", "ewell": "ewell"},
     "seven-pines": {"casey": "casey", "couch": "couch", "kearny": "kearny", "hooker": "hooker", "sedgwick": "sedgwick",
                     "richardson": "richardson", "longstreet": "longstreet", "dh-hill": "dh_hill", "huger": "huger", "whiting": "whiting"},
+    "cross-keys-port-republic": {"blenker": "blenker", "fremont": "fremont", "tyler": "eb_tyler", "ewell": "ewell", "jackson": "jackson"},
+    "gaines-mill": {"morell": "morell", "sykes": "sykes", "mccall": "mccall", "slocum": "slocum", "sumner": "french", "cooke": "cooke",
+                    "ap-hill": "ap_hill", "longstreet": "longstreet", "jackson": "jackson", "ewell": "ewell", "whiting": "whiting",
+                    "dh-hill": "dh_hill"},
 }.items():
     for _force, _key in _forces.items():
         FORCE_PORTRAITS[f"{_battle}-{_force}"] = f"acw_{_key}"

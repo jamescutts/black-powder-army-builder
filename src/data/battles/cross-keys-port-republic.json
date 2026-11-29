@@ -1,0 +1,778 @@
+{
+  "id": "cross-keys-port-republic",
+  "name": "Cross Keys and Port Republic",
+  "date": "8–9 June 1862",
+  "campaign": "american-civil-war",
+  "summary": "With Frémont following him up the Valley and Shields's division coming up the far side of the South Fork of the Shenandoah, Jackson stood at Port Republic, where the two Federal columns could meet only by the town's bridge. On the 8th Ewell held Frémont at Cross Keys, Trimble's volley shattering Stahel's brigade; on the 9th Jackson turned on Shields's two leading brigades at Port Republic. His first attacks were thrown back until Taylor's Louisianans took the Federal guns on the Coaling, and Tyler's men retreated. Jackson burned the bridge behind him and slipped away to join Lee before Richmond, ending his Valley campaign.",
+  "sources": [
+    {
+      "label": "Battle of Cross Keys order of battle: Union (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Cross_Keys_order_of_battle:_Union"
+    },
+    {
+      "label": "Battle of Cross Keys order of battle: Confederate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Cross_Keys_order_of_battle:_Confederate"
+    },
+    {
+      "label": "Battle of Port Republic order of battle: Union (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Port_Republic_order_of_battle:_Union"
+    },
+    {
+      "label": "Battle of Port Republic order of battle: Confederate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Port_Republic_order_of_battle:_Confederate"
+    },
+    {
+      "label": "Battle of Cross Keys (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Cross_Keys"
+    },
+    {
+      "label": "Battle of Port Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Port_Republic"
+    }
+  ],
+  "forces": [
+    {
+      "id": "cross-keys-port-republic-blenker",
+      "nationId": "union-east",
+      "name": "Blenker's Division",
+      "formation": "Frémont's Mountain Department, at Cross Keys",
+      "side": "Union",
+      "summary": "Frémont's largest division, mostly German regiments. At Cross Keys Stahel's brigade advanced across the open fields on the Federal left and walked into a single close-range volley from Trimble's hidden line, which broke it; the rest of the division did little more.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms. By 1862 most of the Union's Eastern regiments had rifled muskets, and the list allows few smoothbores, so they're shown as Rifled Musket Infantry at Stamina 2.",
+        "The orders of battle don't give the batteries' guns; the 1862 list has no 6 pdrs, so they're 3\" Rifle and 12 pdr batteries, one to a brigade.",
+        "Commanders are at Staff Rating 8, the default for historical forces, except as the 1862 list requires its green generals: Brig-Gen Julius Stahel at 7."
+      ],
+      "command": [
+        {
+          "unit": "ue-commanding-general",
+          "name": "Brig-Gen Louis Blenker",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Stahel's 1st Brigade",
+          "commander": {
+            "name": "Brig-Gen Julius Stahel",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "8th New York"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "39th New York"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "41st New York"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "45th New York"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "27th Pennsylvania"
+            },
+            {
+              "unit": "ue-art-3in6",
+              "name": "2nd New York Battery (Schirmer)"
+            }
+          ]
+        },
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Koltes's 2nd Brigade",
+          "commander": {
+            "name": "Col John A. Koltes",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "29th New York"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "68th New York"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "73rd Pennsylvania"
+            },
+            {
+              "unit": "ue-art-12pdr6-37",
+              "name": "13th New York Battery (Dieckmann)"
+            }
+          ]
+        },
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Bohlen's 3rd Brigade",
+          "commander": {
+            "name": "Brig-Gen Henry Bohlen",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "54th New York"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "58th New York"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "74th Pennsylvania"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "75th Pennsylvania"
+            },
+            {
+              "unit": "ue-art-3in6",
+              "name": "Battery I, 1st New York Light Artillery (Wiedrich)"
+            }
+          ]
+        }
+      ],
+      "period": "1862",
+      "missing": [
+        {
+          "name": "Battery C, West Virginia Light Artillery, and a howitzer battery",
+          "reason": "A brigade takes only one battery"
+        },
+        {
+          "name": "4th New York Cavalry",
+          "reason": "A single cavalry regiment: a cavalry brigade needs two"
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/General_Blenker.jpg/250px-General_Blenker.jpg",
+        "title": "Louis Blenker",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:General_Blenker.jpg",
+        "focus": "50% 25%",
+        "date": "1861"
+      }
+    },
+    {
+      "id": "cross-keys-port-republic-fremont",
+      "nationId": "union-east",
+      "name": "Frémont's Brigades",
+      "formation": "Frémont's Mountain Department, at Cross Keys",
+      "side": "Union",
+      "summary": "Frémont's other brigades held his centre and right at Cross Keys. Milroy's and Schenck's pushed forward on the right and made some headway against Elzey and Steuart, but were called back when Stahel's attack failed, and next day Frémont arrived at the river too late to cross.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms. By 1862 most of the Union's Eastern regiments had rifled muskets, and the list allows few smoothbores, so they're shown as Rifled Musket Infantry at Stamina 2.",
+        "The orders of battle don't give the batteries' guns; the 1862 list has no 6 pdrs, so they're 3\" Rifle and 12 pdr batteries, one to a brigade.",
+        "Frémont commanded the army himself; his brigades outside Blenker's division are a force under him.",
+        "The attached cavalry regiments were unbrigaded; they're put together here. Bayard's brigade, lent from Shields's division, had the Pennsylvania Bucktails with it, which are with Cluseret's brigade here, and its battery serves as horse artillery.",
+        "Commanders are at Staff Rating 8, the default for historical forces, except as the 1862 list requires its green generals: Maj-Gen John C. Frémont at 7."
+      ],
+      "command": [
+        {
+          "unit": "ue-commanding-general",
+          "name": "Maj-Gen John C. Frémont",
+          "variant": "Staff rating 7"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Milroy's Brigade",
+          "commander": {
+            "name": "Brig-Gen Robert H. Milroy",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "2nd West Virginia"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "3rd West Virginia"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "5th West Virginia"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "25th Ohio"
+            },
+            {
+              "unit": "ue-art-3in6",
+              "name": "Battery G, West Virginia Light Artillery (Ewing)"
+            }
+          ]
+        },
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Schenck's Brigade",
+          "commander": {
+            "name": "Brig-Gen Robert C. Schenck",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "32nd Ohio"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "55th Ohio"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "73rd Ohio"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "75th Ohio"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "82nd Ohio"
+            },
+            {
+              "unit": "ue-art-12pdr6-37",
+              "name": "Battery K, 1st Ohio Light Artillery (De Beck)"
+            }
+          ]
+        },
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Cluseret's Brigade",
+          "commander": {
+            "name": "Col Gustave P. Cluseret",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "8th West Virginia"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "60th Ohio"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "13th Pennsylvania Reserves (Bucktails, battalion)"
+            }
+          ]
+        },
+        {
+          "type": "ue-cavalry-brigade",
+          "name": "Frémont's Cavalry",
+          "units": [
+            {
+              "unit": "ue-cav-rc-s2",
+              "name": "6th Ohio Cavalry"
+            },
+            {
+              "unit": "ue-cav-sbc-s2",
+              "name": "3rd West Virginia Cavalry"
+            },
+            {
+              "unit": "ue-cav-rc-s2",
+              "name": "1st Connecticut Cavalry Battalion"
+            }
+          ],
+          "commander": {
+            "variant": "Staff rating 8"
+          }
+        },
+        {
+          "type": "ue-cavalry-brigade",
+          "name": "Bayard's Brigade",
+          "commander": {
+            "name": "Brig-Gen George D. Bayard",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-cav-rc-s2",
+              "name": "1st New Jersey Cavalry"
+            },
+            {
+              "unit": "ue-cav-rc-s2",
+              "name": "1st Pennsylvania Cavalry"
+            },
+            {
+              "unit": "ue-art-3in6",
+              "name": "2nd Maine Battery",
+              "options": [
+                "horse-artillery"
+              ]
+            }
+          ]
+        }
+      ],
+      "period": "1862",
+      "missing": [
+        {
+          "name": "Battery I, 1st Ohio, 12th Ohio Battery and Rigby's Indiana Battery",
+          "reason": "A brigade takes only one battery"
+        },
+        {
+          "name": "1st West Virginia Cavalry detachment",
+          "reason": "Too few for a regiment"
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/John_Charles_Fremont_Oval.png/250px-John_Charles_Fremont_Oval.png",
+        "title": "John C. Frémont",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:John_Charles_Fremont_Oval.png",
+        "focus": "50% 25%",
+        "date": "1856"
+      }
+    },
+    {
+      "id": "cross-keys-port-republic-tyler",
+      "nationId": "union-east",
+      "name": "Tyler's Command",
+      "formation": "The advance of Shields's division, at Port Republic",
+      "side": "Union",
+      "summary": "Shields's two leading brigades, some three thousand men, held a line from the river to the Coaling, a charcoal-burners' clearing on the hillside where their guns were massed. They threw back the Stonewall Brigade's first attacks, but lost the Coaling to Taylor's Louisianans and fell back down the valley.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms. By 1862 most of the Union's Eastern regiments had rifled muskets, and the list allows few smoothbores, so they're shown as Rifled Musket Infantry at Stamina 2.",
+        "The orders of battle don't give the batteries' guns; the 1862 list has no 6 pdrs, so they're 3\" Rifle and 12 pdr batteries, one to a brigade.",
+        "Shields wasn't present; Tyler commanded the two brigades that fought.",
+        "Commanders are at Staff Rating 8, the default for historical forces, except as the 1862 list requires its green generals: Col Samuel S. Carroll at 7."
+      ],
+      "command": [
+        {
+          "unit": "ue-commanding-general",
+          "name": "Brig-Gen Erastus B. Tyler",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Tyler's 3rd Brigade",
+          "commander": {
+            "name": "Brig-Gen Erastus B. Tyler",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "7th Indiana"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "7th Ohio"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "29th Ohio"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "110th Pennsylvania"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "1st West Virginia"
+            },
+            {
+              "unit": "ue-art-3in6",
+              "name": "Battery E, 4th US Artillery (Clark)"
+            }
+          ]
+        },
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Carroll's 4th Brigade",
+          "commander": {
+            "name": "Col Samuel S. Carroll",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "5th Ohio"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "66th Ohio"
+            },
+            {
+              "unit": "ue-inf-rm-s2",
+              "name": "84th Pennsylvania"
+            },
+            {
+              "unit": "ue-art-12pdr6-37",
+              "name": "Battery H, 1st Ohio Light Artillery (Huntington)"
+            }
+          ]
+        }
+      ],
+      "period": "1862",
+      "missing": [
+        {
+          "name": "Battery L, 1st Ohio Light Artillery (Robinson)",
+          "reason": "A brigade takes only one battery"
+        },
+        {
+          "name": "1st West Virginia Cavalry",
+          "reason": "A single cavalry regiment: a cavalry brigade needs two"
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Gen-ebtyler.jpg/250px-Gen-ebtyler.jpg",
+        "title": "Erastus B. Tyler",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:Gen-ebtyler.jpg",
+        "focus": "50% 25%",
+        "date": "1861–1865"
+      }
+    },
+    {
+      "id": "cross-keys-port-republic-ewell",
+      "nationId": "confederate-east",
+      "name": "Ewell's Division",
+      "formation": "Jackson's Army of the Valley",
+      "side": "Confederate",
+      "summary": "Fought both battles. At Cross Keys Ewell held a ridge behind Mill Creek with Trimble, Elzey and Steuart, Trimble wrecking Stahel's attack and then counter-attacking. Next morning it marched to Port Republic, where Taylor's Louisiana brigade went through the woods to storm the Coaling and decide the battle.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms. Many of the Confederates still carried smoothbores in early 1862, so they're shown as Smoothbore Musket Infantry at Stamina 2 unless noted.",
+        "The orders of battle don't give the batteries' guns; they're 6 pdr smoothbores, one to a brigade.",
+        "Steuart and Elzey were both wounded at Cross Keys; Scott and Walker took over their brigades for Port Republic. The 1st Maryland is at Stamina 3.",
+        "The list allows one Shotguns and Pistols regiment: Flournoy's 6th Virginia.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "ce-commanding-general",
+          "name": "Maj-Gen Richard S. Ewell",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Steuart's 2nd Brigade",
+          "commander": {
+            "name": "Brig-Gen George H. Steuart",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-sb-s3",
+              "name": "1st Maryland"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "44th Virginia"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "52nd Virginia"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "58th Virginia"
+            },
+            {
+              "unit": "ce-art-6pdr",
+              "name": "Brockenbrough's Battery"
+            }
+          ]
+        },
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Elzey's 4th Brigade",
+          "commander": {
+            "name": "Brig-Gen Arnold Elzey",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "12th Georgia"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "13th Virginia"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "25th Virginia"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "31st Virginia"
+            },
+            {
+              "unit": "ce-art-6pdr",
+              "name": "Lusk's Battery"
+            }
+          ]
+        },
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Trimble's 7th Brigade",
+          "commander": {
+            "name": "Brig-Gen Isaac R. Trimble",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "15th Alabama"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "21st Georgia"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "16th Mississippi"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "21st North Carolina"
+            },
+            {
+              "unit": "ce-art-6pdr",
+              "name": "Courtney's Battery"
+            }
+          ]
+        },
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Taylor's 8th Brigade",
+          "commander": {
+            "name": "Brig-Gen Richard Taylor",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "6th Louisiana"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "7th Louisiana"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "8th Louisiana"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "9th Louisiana"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "1st Louisiana Special Battalion (Wheat's Tigers)"
+            },
+            {
+              "unit": "ce-art-6pdr",
+              "name": "Raine's Battery"
+            }
+          ]
+        },
+        {
+          "type": "ce-cavalry-brigade",
+          "name": "Munford's Cavalry",
+          "commander": {
+            "name": "Col Thomas T. Munford",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-cav-rc-s2",
+              "name": "2nd Virginia Cavalry"
+            },
+            {
+              "unit": "ce-cav-sp-s2",
+              "name": "6th Virginia Cavalry"
+            },
+            {
+              "unit": "ce-art-6pdr",
+              "name": "Chew's Battery",
+              "options": [
+                "horse-artillery"
+              ]
+            }
+          ]
+        }
+      ],
+      "period": "1862",
+      "missing": [
+        {
+          "name": "Rice's Battery",
+          "reason": "A brigade takes only one battery"
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Richard_S_Ewell.png/250px-Richard_S_Ewell.png",
+        "title": "Richard S. Ewell",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:Richard_S_Ewell.png",
+        "focus": "50% 25%",
+        "date": "1860–1870"
+      }
+    },
+    {
+      "id": "cross-keys-port-republic-jackson",
+      "nationId": "confederate-east",
+      "name": "Jackson's Division",
+      "formation": "Jackson's Army of the Valley",
+      "side": "Confederate",
+      "summary": "Jackson's own brigades crossed the river at dawn on the 9th to attack Shields's advance. Winder's Stonewall Brigade went straight at the Federal line and was thrown back by the guns on the Coaling until Ewell's brigades came up; Taliaferro's had held the bridge at Cross Keys the day before.",
+      "notes": [
+        "Jackson is the list's own Thomas J.",
+        "Campbell's and Taliaferro's Virginians are the list's Jackson's Foot Cavalry, as at First Winchester; Patton led Campbell's brigade.",
+        "Commanders are at Staff Rating 8, the default for historical forces."
+      ],
+      "command": [
+        {
+          "unit": "ce-cmd-jackson",
+          "name": "Maj-Gen Thomas J. Jackson",
+          "variant": "Staff rating 9"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ce-stonewall-brigade",
+          "name": "The Stonewall Brigade",
+          "commander": {
+            "name": "Brig-Gen Charles S. Winder",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-stonewall-brigade-sb",
+              "name": "2nd Virginia"
+            },
+            {
+              "unit": "ce-stonewall-brigade-sb",
+              "name": "4th Virginia"
+            },
+            {
+              "unit": "ce-stonewall-brigade-sb",
+              "name": "5th Virginia"
+            },
+            {
+              "unit": "ce-stonewall-brigade-rm",
+              "name": "27th Virginia"
+            },
+            {
+              "unit": "ce-stonewall-brigade-rm",
+              "name": "33rd Virginia"
+            },
+            {
+              "unit": "ce-stonewall-brigade-bty",
+              "name": "Rockbridge Artillery (Poague)"
+            }
+          ]
+        },
+        {
+          "type": "ce-foot-cavalry",
+          "name": "Campbell's 2nd Brigade",
+          "commander": {
+            "name": "Col John M. Patton",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-foot-cavalry-sb",
+              "name": "21st Virginia"
+            },
+            {
+              "unit": "ce-foot-cavalry-sb",
+              "name": "42nd Virginia"
+            },
+            {
+              "unit": "ce-foot-cavalry-sb",
+              "name": "48th Virginia"
+            },
+            {
+              "unit": "ce-foot-cavalry-rm",
+              "name": "1st Virginia Battalion"
+            }
+          ]
+        },
+        {
+          "type": "ce-foot-cavalry",
+          "name": "Taliaferro's 3rd Brigade",
+          "commander": {
+            "name": "Brig-Gen William B. Taliaferro",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-foot-cavalry-sb",
+              "name": "10th Virginia"
+            },
+            {
+              "unit": "ce-foot-cavalry-sb",
+              "name": "23rd Virginia"
+            },
+            {
+              "unit": "ce-foot-cavalry-rm",
+              "name": "37th Virginia"
+            }
+          ]
+        }
+      ],
+      "period": "1862",
+      "missing": [
+        {
+          "name": "Wooding's and Carpenter's batteries",
+          "reason": "The Foot Cavalry brigades take no batteries"
+        }
+      ],
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Jackson-Stonewall-LOC.jpg/250px-Jackson-Stonewall-LOC.jpg",
+        "title": "Thomas J. \"Stonewall\" Jackson",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:Jackson-Stonewall-LOC.jpg",
+        "focus": "50% 25%",
+        "date": "1863"
+      }
+    }
+  ],
+  "sides": {
+    "Union": {
+      "commander": "Maj-Gen John C. Frémont, and Brig-Gen Erastus B. Tyler",
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/John_Charles_Fremont_Oval.png/250px-John_Charles_Fremont_Oval.png",
+        "title": "John C. Frémont",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:John_Charles_Fremont_Oval.png",
+        "focus": "50% 25%",
+        "date": "1856"
+      }
+    },
+    "Confederate": {
+      "commander": "Maj-Gen Thomas J. Jackson",
+      "portrait": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Jackson-Stonewall-LOC.jpg/250px-Jackson-Stonewall-LOC.jpg",
+        "title": "Thomas J. \"Stonewall\" Jackson",
+        "artist": "unknown photographer",
+        "page": "https://commons.wikimedia.org/wiki/File:Jackson-Stonewall-LOC.jpg",
+        "focus": "50% 25%",
+        "date": "1863"
+      }
+    }
+  }
+}
