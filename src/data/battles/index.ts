@@ -7,6 +7,7 @@ import berezina from "./berezina.json";
 import borodino from "./borodino.json";
 import bussaco from "./bussaco.json";
 import corunna from "./corunna.json";
+import firstBullRun from "./first-bull-run.json";
 import dahlenkirchen from "./dahlenkirchen.json";
 import eckau from "./eckau.json";
 import fuentesDeOnoro from "./fuentes-de-onoro.json";
@@ -137,7 +138,6 @@ import {
   raab,
   wagram,
   znaim,
-  firstBullRun,
   wilsonsCreek,
   millSprings,
   fortDonelson,
@@ -547,7 +547,7 @@ const allBattles: HistoricalBattle[] = [
   waterloo as HistoricalBattle,
   wavre as HistoricalBattle,
   // The American Civil War
-  firstBullRun,
+  firstBullRun as HistoricalBattle,
   wilsonsCreek,
   millSprings,
   fortDonelson,

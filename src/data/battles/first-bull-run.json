@@ -1,0 +1,896 @@
+{
+  "id": "first-bull-run",
+  "name": "First Bull Run (First Manassas)",
+  "date": "21 July 1861",
+  "campaign": "american-civil-war",
+  "summary": "The war's first great battle, fought by two armies of volunteers who had hardly drilled together. McDowell marched out of Washington to turn Beauregard's left along Bull Run; his flanking column crossed at Sudley Ford and drove the Confederates back from Matthews Hill onto Henry Hill. There Jackson's Virginians held, Johnston's brigades came up from the Shenandoah by rail, and a counter-attack in the late afternoon broke the Federal line, which fell back over Bull Run and then fled in disorder towards Washington.",
+  "sources": [
+    {
+      "label": "First Battle of Bull Run order of battle: Union (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Battle_of_Bull_Run_order_of_battle:_Union"
+    },
+    {
+      "label": "First Battle of Bull Run order of battle: Confederate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Battle_of_Bull_Run_order_of_battle:_Confederate"
+    },
+    {
+      "label": "First Battle of Bull Run (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Battle_of_Bull_Run"
+    }
+  ],
+  "forces": [
+    {
+      "id": "first-bull-run-tyler",
+      "nationId": "union-east",
+      "name": "Tyler's First Division",
+      "formation": "McDowell's Army of Northeastern Virginia",
+      "side": "Union",
+      "summary": "Opened the battle with a feint at the Stone Bridge. Sherman's brigade then crossed Bull Run by a farm ford and joined the fight for Henry Hill, where the 69th and 79th New York were thrown back, and Keyes's brigade pushed up the slope beyond; Richardson's brigade stood guard at Blackburn's Ford.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms. Most volunteer regiments of 1861 still carried smoothbore muskets, so they're shown as Smoothbore Musket Infantry at Stamina 2; the Regulars are Rifled, at Stamina 3.",
+        "The orders of battle don't give the batteries' guns. The regular and Rhode Island batteries known for their Parrott and James rifles are shown as 3\" Rifle batteries, the rest as smoothbores.",
+        "Commanders are at Staff Rating 8, the default for historical forces, except as the 1861 list requires its green generals: Brig-Gen Robert C. Schenck at 6 and Brig-Gen Daniel Tyler at 7."
+      ],
+      "command": [
+        {
+          "unit": "ue-commanding-general",
+          "name": "Brig-Gen Daniel Tyler",
+          "variant": "Staff rating 7"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Keyes's 1st Brigade",
+          "commander": {
+            "name": "Col Erasmus D. Keyes",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-sb-s2",
+              "name": "1st Connecticut"
+            },
+            {
+              "unit": "ue-inf-sb-s2",
+              "name": "2nd Connecticut"
+            },
+            {
+              "unit": "ue-inf-sb-s2",
+              "name": "3rd Connecticut"
+            },
+            {
+              "unit": "ue-inf-sb-s2",
+              "name": "2nd Maine"
+            }
+          ]
+        },
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Schenck's 2nd Brigade",
+          "commander": {
+            "name": "Brig-Gen Robert C. Schenck",
+            "variant": "Staff rating 6"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-sb-s2",
+              "name": "2nd New York Militia"
+            },
+            {
+              "unit": "ue-inf-sb-s2",
+              "name": "1st Ohio"
+            },
+            {
+              "unit": "ue-inf-sb-s2",
+              "name": "2nd Ohio"
+            },
+            {
+              "unit": "ue-art-3in",
+              "name": "Battery E, 2nd US Artillery (Carlisle)"
+            }
+          ]
+        },
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Sherman's 3rd Brigade",
+          "commander": {
+            "name": "Col William T. Sherman",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-sb-s2",
+              "name": "13th New York"
+            },
+            {
+              "unit": "ue-inf-sb-s2",
+              "name": "69th New York"
+            },
+            {
+              "unit": "ue-inf-sb-s2",
+              "name": "79th New York"
+            },
+            {
+              "unit": "ue-inf-sb-s2",
+              "name": "2nd Wisconsin"
+            },
+            {
+              "unit": "ue-art-12pdr",
+              "name": "Battery E, 3rd US Artillery (Ayres)"
+            }
+          ]
+        },
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Richardson's 4th Brigade",
+          "commander": {
+            "name": "Col Israel B. Richardson",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-sb-s2",
+              "name": "1st Massachusetts"
+            },
+            {
+              "unit": "ue-inf-sb-s2",
+              "name": "2nd Michigan"
+            },
+            {
+              "unit": "ue-inf-sb-s2",
+              "name": "3rd Michigan"
+            },
+            {
+              "unit": "ue-inf-sb-s2",
+              "name": "12th New York"
+            },
+            {
+              "unit": "ue-art-12pdr",
+              "name": "Battery M, 2nd US Artillery (Hunt)"
+            }
+          ]
+        }
+      ],
+      "period": "1861",
+      "missing": [
+        {
+          "name": "Battery G, 1st US Artillery (two sections)",
+          "reason": "Hains's 30 pdr Parrott and Edwards's section, split between Schenck and Richardson; a brigade takes only one battery"
+        }
+      ]
+    },
+    {
+      "id": "first-bull-run-hunter",
+      "nationId": "union-east",
+      "name": "Hunter's Second Division",
+      "formation": "McDowell's Army of Northeastern Virginia",
+      "side": "Union",
+      "summary": "The head of the flanking column, it crossed at Sudley Ford after a long night march. Burnside's brigade ran into Evans on Matthews Hill and, with Porter's, drove the Confederates back to Henry Hill; Griffin's guns, pushed forward onto the hill, were lost when a Virginia regiment they took for friends fired into them.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms. Most volunteer regiments of 1861 still carried smoothbore muskets, so they're shown as Smoothbore Musket Infantry at Stamina 2; the Regulars are Rifled, at Stamina 3.",
+        "The orders of battle don't give the batteries' guns. The regular and Rhode Island batteries known for their Parrott and James rifles are shown as 3\" Rifle batteries, the rest as smoothbores.",
+        "Sykes's battalion of Regulars is Steady, as the 1861 list allows. The Marines' four companies are an ordinary regiment here: the list's Marines come only in a Naval Landing Party.",
+        "Commanders are at Staff Rating 8, the default for historical forces, except as the 1861 list requires its green generals: Col Ambrose E. Burnside at 6 and Col David Hunter at 7."
+      ],
+      "command": [
+        {
+          "unit": "ue-commanding-general",
+          "name": "Col David Hunter",
+          "variant": "Staff rating 7"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Porter's 1st Brigade",
+          "commander": {
+            "name": "Col Andrew Porter",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-sb-s2",
+              "name": "8th New York Militia"
+            },
+            {
+              "unit": "ue-inf-sb-s2",
+              "name": "14th Brooklyn (14th New York Militia)"
+            },
+            {
+              "unit": "ue-inf-sb-s2",
+              "name": "27th New York"
+            },
+            {
+              "unit": "ue-inf-rm-s3",
+              "name": "US Regular Infantry Battalion (Sykes)",
+              "options": [
+                "steady-infantry"
+              ]
+            },
+            {
+              "unit": "ue-inf-sb-s2",
+              "name": "US Marine Battalion"
+            },
+            {
+              "unit": "ue-art-3in6",
+              "name": "Battery D, 5th US Artillery (Griffin)"
+            }
+          ]
+        },
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Burnside's 2nd Brigade",
+          "commander": {
+            "name": "Col Ambrose E. Burnside",
+            "variant": "Staff rating 6"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-sb-s2",
+              "name": "2nd New Hampshire"
+            },
+            {
+              "unit": "ue-inf-sb-s2",
+              "name": "71st New York Militia"
+            },
+            {
+              "unit": "ue-inf-sb-s2",
+              "name": "1st Rhode Island"
+            },
+            {
+              "unit": "ue-inf-sb-s2",
+              "name": "2nd Rhode Island"
+            },
+            {
+              "unit": "ue-art-3in6",
+              "name": "2nd Rhode Island Battery (Reynolds)"
+            }
+          ]
+        }
+      ],
+      "period": "1861",
+      "missing": [
+        {
+          "name": "US Cavalry Battalion (Palmer)",
+          "reason": "Seven companies of Regular cavalry: a cavalry brigade needs two regiments"
+        }
+      ]
+    },
+    {
+      "id": "first-bull-run-heintzelman",
+      "nationId": "union-east",
+      "name": "Heintzelman's Third Division",
+      "formation": "McDowell's Army of Northeastern Virginia",
+      "side": "Union",
+      "summary": "Followed Hunter round by Sudley Ford and carried the fight onto Henry Hill. Ricketts's and Griffin's batteries went up with it and were taken and retaken through the afternoon; the 11th New York Fire Zouaves were broken by Stuart's cavalry, and Howard's brigade, the last to arrive, was the first swept away in the rout.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms. Most volunteer regiments of 1861 still carried smoothbore muskets, so they're shown as Smoothbore Musket Infantry at Stamina 2; the Regulars are Rifled, at Stamina 3.",
+        "The orders of battle don't give the batteries' guns. The regular and Rhode Island batteries known for their Parrott and James rifles are shown as 3\" Rifle batteries, the rest as smoothbores.",
+        "Commanders are at Staff Rating 8, the default for historical forces, except as the 1861 list requires its green generals: Col Oliver O. Howard at 6 and Col Orlando B. Willcox at 7."
+      ],
+      "command": [
+        {
+          "unit": "ue-commanding-general",
+          "name": "Col Samuel P. Heintzelman",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Franklin's 1st Brigade",
+          "commander": {
+            "name": "Col William B. Franklin",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-sb-s2",
+              "name": "5th Massachusetts"
+            },
+            {
+              "unit": "ue-inf-sb-s2",
+              "name": "11th Massachusetts"
+            },
+            {
+              "unit": "ue-inf-sb-s2",
+              "name": "1st Minnesota"
+            },
+            {
+              "unit": "ue-art-3in6",
+              "name": "Battery I, 1st US Artillery (Ricketts)"
+            }
+          ]
+        },
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Willcox's 2nd Brigade",
+          "commander": {
+            "name": "Col Orlando B. Willcox",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-sb-s2",
+              "name": "1st Michigan"
+            },
+            {
+              "unit": "ue-inf-sb-s2",
+              "name": "4th Michigan"
+            },
+            {
+              "unit": "ue-inf-sb-s2",
+              "name": "11th New York (Fire Zouaves)"
+            },
+            {
+              "unit": "ue-inf-sb-s2",
+              "name": "38th New York"
+            },
+            {
+              "unit": "ue-art-6pdr",
+              "name": "Battery D, 2nd US Artillery (Arnold)"
+            }
+          ]
+        },
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Howard's 3rd Brigade",
+          "commander": {
+            "name": "Col Oliver O. Howard",
+            "variant": "Staff rating 6"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-sb-s2",
+              "name": "3rd Maine"
+            },
+            {
+              "unit": "ue-inf-sb-s2",
+              "name": "4th Maine"
+            },
+            {
+              "unit": "ue-inf-sb-s2",
+              "name": "5th Maine"
+            },
+            {
+              "unit": "ue-inf-sb-s2",
+              "name": "2nd Vermont"
+            }
+          ]
+        }
+      ],
+      "period": "1861",
+      "missing": [
+        {
+          "name": "4th Pennsylvania",
+          "reason": "Its ninety days up, it marched home the morning of the battle"
+        }
+      ]
+    },
+    {
+      "id": "first-bull-run-miles",
+      "nationId": "union-east",
+      "name": "Miles's Fifth Division",
+      "formation": "McDowell's Army of Northeastern Virginia",
+      "side": "Union",
+      "summary": "Held in reserve at Centreville and on the army's left by Blackburn's Ford. Blenker's brigade, mostly German regiments, covered the road as the beaten army streamed back through Centreville.",
+      "notes": [
+        "Glory Hallelujah! doesn't build divisional generals, so the division's commander leads it as the force's Commanding General.",
+        "No order of battle gives each regiment's arms. Most volunteer regiments of 1861 still carried smoothbore muskets, so they're shown as Smoothbore Musket Infantry at Stamina 2; the Regulars are Rifled, at Stamina 3.",
+        "The orders of battle don't give the batteries' guns. The regular and Rhode Island batteries known for their Parrott and James rifles are shown as 3\" Rifle batteries, the rest as smoothbores.",
+        "Commanders are at Staff Rating 8, the default for historical forces, except as the 1861 list requires its green generals: Col Dixon S. Miles at 6 and Col Thomas A. Davies at 7."
+      ],
+      "command": [
+        {
+          "unit": "ue-commanding-general",
+          "name": "Col Dixon S. Miles",
+          "variant": "Staff rating 6"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Blenker's 1st Brigade",
+          "commander": {
+            "name": "Col Louis Blenker",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-sb-s2",
+              "name": "8th New York"
+            },
+            {
+              "unit": "ue-inf-sb-s2",
+              "name": "29th New York"
+            },
+            {
+              "unit": "ue-inf-sb-s2",
+              "name": "39th New York (Garibaldi Guard)"
+            },
+            {
+              "unit": "ue-inf-sb-s2",
+              "name": "27th Pennsylvania"
+            },
+            {
+              "unit": "ue-art-6pdr",
+              "name": "Battery A, 2nd US Artillery (Tidball)"
+            }
+          ]
+        },
+        {
+          "type": "ue-infantry-brigade",
+          "name": "Davies's 2nd Brigade",
+          "commander": {
+            "name": "Col Thomas A. Davies",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "ue-inf-sb-s2",
+              "name": "16th New York"
+            },
+            {
+              "unit": "ue-inf-sb-s2",
+              "name": "18th New York"
+            },
+            {
+              "unit": "ue-inf-sb-s2",
+              "name": "31st New York"
+            },
+            {
+              "unit": "ue-inf-sb-s2",
+              "name": "32nd New York"
+            },
+            {
+              "unit": "ue-art-6pdr",
+              "name": "Battery G, 2nd US Artillery (Greene)"
+            }
+          ]
+        }
+      ],
+      "period": "1861",
+      "missing": [
+        {
+          "name": "Brookwood's New York Battery",
+          "reason": "The 8th New York Militia's own guns; a brigade takes only one battery"
+        }
+      ]
+    },
+    {
+      "id": "first-bull-run-shenandoah",
+      "nationId": "confederate-east",
+      "name": "Johnston's Army of the Shenandoah",
+      "formation": "Joseph E. Johnston's army, come by rail from Winchester",
+      "side": "Confederate",
+      "summary": "Slipped away from Patterson in the Valley and came to Manassas by the railroad. Bee's and Bartow's brigades met the Federal flanking attack and were driven back to Henry Hill, where Jackson's brigade stood \"like a stone wall\"; Elzey's brigade arrived from the railroad in time for the final counter-attack. Bee and Bartow were killed.",
+      "notes": [
+        "No order of battle gives each regiment's arms. Most Confederate regiments of 1861 carried smoothbore muskets, so they're shown as Smoothbore Musket Infantry at Stamina 2, the smaller battalions and detachments among them.",
+        "The orders of battle don't give the batteries' guns; most Confederate batteries of 1861 had 6 pdr smoothbores, so they're shown that way.",
+        "The Stonewall Brigade's list takes at most three smoothbore regiments, so the two smallest, the 27th and 33rd, are its Rifled ones.",
+        "Kirby Smith was wounded as his brigade came into action, and Elzey led it in the counter-attack.",
+        "Commanders are at Staff Rating 8, the default for historical forces, except as the 1861 list requires its green generals: Col Francis S. Bartow at 7."
+      ],
+      "command": [
+        {
+          "unit": "ce-commanding-general",
+          "name": "Gen Joseph E. Johnston",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ce-stonewall-brigade",
+          "name": "Jackson's 1st Brigade",
+          "commander": {
+            "name": "Brig-Gen Thomas J. Jackson",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-stonewall-brigade-sb",
+              "name": "2nd Virginia"
+            },
+            {
+              "unit": "ce-stonewall-brigade-sb",
+              "name": "4th Virginia"
+            },
+            {
+              "unit": "ce-stonewall-brigade-sb",
+              "name": "5th Virginia"
+            },
+            {
+              "unit": "ce-stonewall-brigade-rm",
+              "name": "27th Virginia"
+            },
+            {
+              "unit": "ce-stonewall-brigade-rm",
+              "name": "33rd Virginia"
+            },
+            {
+              "unit": "ce-stonewall-brigade-bty",
+              "name": "Rockbridge Artillery"
+            }
+          ]
+        },
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Bartow's 2nd Brigade",
+          "commander": {
+            "name": "Col Francis S. Bartow",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "7th Georgia"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "8th Georgia"
+            },
+            {
+              "unit": "ce-art-6pdr",
+              "name": "Wise Artillery (Pelham)"
+            }
+          ]
+        },
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Bee's 3rd Brigade",
+          "commander": {
+            "name": "Brig-Gen Barnard E. Bee",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "4th Alabama"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "2nd Mississippi"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "11th Mississippi (two companies)"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "6th North Carolina"
+            },
+            {
+              "unit": "ce-art-6pdr",
+              "name": "Staunton Artillery (Imboden)"
+            }
+          ]
+        },
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Kirby Smith's 4th Brigade",
+          "commander": {
+            "name": "Brig-Gen Edmund Kirby Smith",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "1st Maryland Battalion"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "3rd Tennessee"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "10th Virginia"
+            },
+            {
+              "unit": "ce-art-6pdr",
+              "name": "Culpeper Artillery (Beckham)"
+            }
+          ]
+        }
+      ],
+      "period": "1861",
+      "missing": [
+        {
+          "name": "1st Virginia Cavalry (Stuart)",
+          "reason": "A single cavalry regiment: a cavalry brigade needs two"
+        },
+        {
+          "name": "Thomas Artillery (Stanard)",
+          "reason": "Not attached to a brigade"
+        }
+      ]
+    },
+    {
+      "id": "first-bull-run-left",
+      "nationId": "confederate-east",
+      "name": "Beauregard's Left",
+      "formation": "Evans's, Cocke's and Early's brigades, Army of the Potomac",
+      "side": "Confederate",
+      "summary": "Evans's little demi-brigade saw the Federal column coming round by Sudley and turned to meet it on Matthews Hill, holding it for an hour with Wheat's Louisiana Tigers. Cocke's brigade and Hampton's Legion joined the fight for Henry Hill, and Early's brigade, marched across from the right, came in on the Federal flank at Chinn Ridge to finish the battle.",
+      "notes": [
+        "No order of battle gives each regiment's arms. Most Confederate regiments of 1861 carried smoothbore muskets, so they're shown as Smoothbore Musket Infantry at Stamina 2, the smaller battalions and detachments among them.",
+        "The orders of battle don't give the batteries' guns; most Confederate batteries of 1861 had 6 pdr smoothbores, so they're shown that way.",
+        "Hampton's Legion fought as infantry alone, unattached to any brigade; it's in Evans's brigade here, beside whom it fought, as a large regiment at Stamina 3.",
+        "Commanders are at Staff Rating 8, the default for historical forces, except as the 1861 list requires its green generals: Col Philip St George Cocke at 7."
+      ],
+      "command": [
+        {
+          "unit": "ce-commanding-general",
+          "name": "Brig-Gen P. G. T. Beauregard",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Evans's 7th (Demi) Brigade",
+          "commander": {
+            "name": "Col Nathan G. Evans",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "1st Louisiana Special Battalion (Wheat's Tigers)"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "4th South Carolina"
+            },
+            {
+              "unit": "ce-inf-sb-s3",
+              "name": "Hampton's Legion (infantry)"
+            },
+            {
+              "unit": "ce-art-6pdr",
+              "name": "Lynchburg Artillery, second section (Davidson)"
+            }
+          ]
+        },
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Cocke's 5th Brigade",
+          "commander": {
+            "name": "Col Philip St George Cocke",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "8th Virginia"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "18th Virginia"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "19th Virginia"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "28th Virginia"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "49th Virginia (three companies)"
+            },
+            {
+              "unit": "ce-art-6pdr",
+              "name": "Loudoun Artillery (Rogers)"
+            }
+          ]
+        },
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Early's 6th Brigade",
+          "commander": {
+            "name": "Col Jubal A. Early",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "7th Louisiana"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "13th Mississippi"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "7th Virginia"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "24th Virginia (six companies)"
+            },
+            {
+              "unit": "ce-art-how",
+              "name": "Washington Artillery, 1st and 4th Companies (Squires)"
+            }
+          ]
+        }
+      ],
+      "period": "1861",
+      "missing": [
+        {
+          "name": "Schaeffer's Virginia Battalion",
+          "reason": "Three companies, too few for a regiment"
+        },
+        {
+          "name": "30th Virginia Cavalry and the cavalry squadrons",
+          "reason": "Troops and squadrons parcelled out among the brigades"
+        }
+      ]
+    },
+    {
+      "id": "first-bull-run-right",
+      "nationId": "confederate-east",
+      "name": "Beauregard's Right",
+      "formation": "Bonham's, Longstreet's, Jones's and Ewell's brigades, Army of the Potomac",
+      "side": "Confederate",
+      "summary": "Held the fords of Bull Run below the Stone Bridge, where Beauregard had planned to attack. His orders went astray, and the brigades spent the day crossing and recrossing the stream under the Federal guns; only late in the afternoon did Bonham and Longstreet push over to follow the beaten Federals towards Centreville.",
+      "notes": [
+        "No order of battle gives each regiment's arms. Most Confederate regiments of 1861 carried smoothbore muskets, so they're shown as Smoothbore Musket Infantry at Stamina 2, the smaller battalions and detachments among them.",
+        "The orders of battle don't give the batteries' guns; most Confederate batteries of 1861 had 6 pdr smoothbores, so they're shown that way.",
+        "Beauregard commanded the whole of the line along Bull Run, and the right had no commander of its own, so its Commanding General is left unnamed.",
+        "Commanders are at Staff Rating 8, the default for historical forces, except as the 1861 list requires its green generals: Brig-Gen Milledge L. Bonham at 7."
+      ],
+      "command": [
+        {
+          "unit": "ce-commanding-general",
+          "variant": "Staff rating 8"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Bonham's 1st Brigade",
+          "commander": {
+            "name": "Brig-Gen Milledge L. Bonham",
+            "variant": "Staff rating 7"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "11th North Carolina"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "2nd South Carolina"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "3rd South Carolina"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "7th South Carolina"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "8th South Carolina"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "8th Louisiana"
+            },
+            {
+              "unit": "ce-art-6pdr",
+              "name": "Alexandria Artillery (Kemper)"
+            }
+          ]
+        },
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Ewell's 2nd Brigade",
+          "commander": {
+            "name": "Brig-Gen Richard S. Ewell",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "5th Alabama"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "6th Alabama"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "6th Louisiana"
+            }
+          ]
+        },
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Jones's 3rd Brigade",
+          "commander": {
+            "name": "Brig-Gen David R. Jones",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "17th Mississippi"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "18th Mississippi"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "5th South Carolina"
+            },
+            {
+              "unit": "ce-art-6pdr",
+              "name": "Washington Artillery, 2nd Company (Miller)"
+            }
+          ]
+        },
+        {
+          "type": "ce-infantry-brigade",
+          "name": "Longstreet's 4th Brigade",
+          "commander": {
+            "name": "Brig-Gen James Longstreet",
+            "variant": "Staff rating 8"
+          },
+          "units": [
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "5th North Carolina"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "1st Virginia"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "11th Virginia"
+            },
+            {
+              "unit": "ce-inf-sb-s2",
+              "name": "17th Virginia"
+            },
+            {
+              "unit": "ce-art-6pdr",
+              "name": "Washington Artillery, 3rd Company (Garnett)"
+            }
+          ]
+        }
+      ],
+      "period": "1861",
+      "missing": [
+        {
+          "name": "Richmond Howitzers, 1st Battery (Shields)",
+          "reason": "Bonham's second battery; a brigade takes only one"
+        },
+        {
+          "name": "Washington Artillery, 1st Company (Rosser)",
+          "reason": "Listed with Ewell as well as Early; it's with Early's brigade"
+        },
+        {
+          "name": "Cavalry squadrons",
+          "reason": "Parcelled out among the brigades"
+        }
+      ]
+    }
+  ],
+  "art": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/First_Battle_of_Bull_Run_Kurz_%26_Allison_%28cropped%29.jpg/960px-First_Battle_of_Bull_Run_Kurz_%26_Allison_%28cropped%29.jpg",
+    "title": "The Battle of Bull Run",
+    "artist": "Kurz & Allison",
+    "date": "1889",
+    "page": "https://commons.wikimedia.org/wiki/File:First_Battle_of_Bull_Run_Kurz_%26_Allison_(cropped).jpg"
+  }
+}

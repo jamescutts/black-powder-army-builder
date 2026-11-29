@@ -320,8 +320,6 @@ lubeck.art = {
 // The American Civil War, in both theatres: still to come until the Glory Hallelujah! lists are written
 const ACW = "american-civil-war";
 
-export const firstBullRun = planned("first-bull-run", "First Bull Run (First Manassas)", "21 July 1861", ACW,
-  "McDowell's untried army crossed Bull Run to turn the Confederate left, but Jackson's brigade held Henry Hill and Johnston's men, brought by rail from the Valley, sent the Federals streaming back to Washington.");
 export const wilsonsCreek = planned("wilsons-creek", "Wilson's Creek", "10 August 1861", ACW,
   "Lyon attacked Price and McCulloch's larger Southern army at dawn south of Springfield, Missouri, and was killed on Bloody Hill; the Federals fell back and left southwest Missouri to the Confederates.");
 export const millSprings = planned("mill-springs", "Mill Springs", "19 January 1862", ACW,
@@ -410,13 +408,6 @@ export const appomattox = planned("appomattox", "Appomattox Court House", "9 Apr
   "Lee's last attempt to break out westward found the road blocked by Federal infantry, and that afternoon he surrendered the Army of Northern Virginia to Grant.");
 
 // Paintings for the American Civil War's battles still to come
-firstBullRun.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/First_Battle_of_Bull_Run_Kurz_%26_Allison_%28cropped%29.jpg/960px-First_Battle_of_Bull_Run_Kurz_%26_Allison_%28cropped%29.jpg",
-  "title": "The Battle of Bull Run",
-  "artist": "Kurz & Allison",
-  "date": "1889",
-  "page": "https://commons.wikimedia.org/wiki/File:First_Battle_of_Bull_Run_Kurz_%26_Allison_(cropped).jpg"
-};
 wilsonsCreek.art = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Battle_of_Wilson%27s_Creek-Aug._10%2C_1861-Union_%28Gen._Lyon%29_..._Conf._%28Gen._McCulloch%29_..._LCCN91482217.jpg/960px-Battle_of_Wilson%27s_Creek-Aug._10%2C_1861-Union_%28Gen._Lyon%29_..._Conf._%28Gen._McCulloch%29_..._LCCN91482217.jpg",
   "title": "The Battle of Wilson's Creek",
