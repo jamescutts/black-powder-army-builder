@@ -243,11 +243,6 @@ function SupplementCard({ s }: { s: HomeSupplement }) {
     <>
       <CardPhoto id={s.id} />
       <Stack gap={6} p="md" style={{ flex: 1 }}>
-        {!s.soon && (
-          <Text size="xs" c="dimmed" fw={600}>
-            {plural(s.armies, "army list", "army lists")}
-          </Text>
-        )}
         <Text ff="heading" fw={600} fz="lg" lh={1.25} c="brown.8">
           {s.name}
         </Text>
@@ -255,14 +250,19 @@ function SupplementCard({ s }: { s: HomeSupplement }) {
           {s.blurb}
         </Text>
       </Stack>
-      {/* At its foot on the right, as a campaign still to come has it on Historical forces */}
-      {s.soon && (
-        <Group justify="flex-end" p="md" pt={0} style={{ marginTop: "auto" }}>
+      {/* Its army lists, or that it's still to come, at its foot on the right, where a campaign on Historical
+          forces has its "Coming soon" */}
+      <Group justify="flex-end" p="md" pt={0} style={{ marginTop: "auto" }}>
+        {s.soon ? (
           <Badge color="gray" variant="light" size="lg">
             Coming soon
           </Badge>
-        </Group>
-      )}
+        ) : (
+          <Badge color="brown" variant="light" size="lg">
+            {plural(s.armies, "army list", "army lists")}
+          </Badge>
+        )}
+      </Group>
     </>
   );
   // A book still to come has no page to open, so its card isn't a link
