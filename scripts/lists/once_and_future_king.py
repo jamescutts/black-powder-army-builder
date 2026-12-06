@@ -55,6 +55,35 @@ def unit(p, key, name, kind, arm, cl, su, sr, lr, mo, st, rules, pts, cat=None):
     return u
 
 
+# The heroes' attributed arms, from the French armorials of the Round Table, as plain shields: (file stem, artist,
+# licence, Commons file). Every drawing is credited where it's shown. Gaheris is the French Gaheriet (as the book
+# says), so Gareth is Guerrehet; Geraint is the French romances' Erec. Ector, Hoel, Auguselus and Lamorak have none
+# drawn, and Cador's is in another style.
+C = "https://commons.wikimedia.org/wiki/File:"
+ARMS = {
+    "Arthur": ("arthur", "Ssire", "CC BY-SA 3.0", "Blason_imaginaire_Arthur.svg"),
+    "Agravain": ("agravain", "Jean-Mahmoud", "CC BY-SA 3.0", "Blason_Agravain.svg"),
+    "Bedevere": ("bedevere", "Kaliforniyka", "CC BY-SA 3.0", "Blason_imaginaire_de_B%C3%A9doier.svg"),
+    "Bors": ("bors", "Ssire", "CC BY-SA 3.0", "Blason_imaginaire_Bohort.svg"),
+    "Gaheris": ("gaheris", "Yves LG", "CC BY-SA 3.0", "Blason_imaginaire_de_Gaheriet.svg"),
+    "Galahad": ("galahad", "Jpgibert", "CC BY 4.0", "Blason_imaginaire_Galaad.svg"),
+    "Gareth": ("gareth", "Chatsam", "CC BY-SA 3.0", "Blason_Guerrehet.svg"),
+    "Gawain": ("gawain", "Yves LG", "CC BY-SA 3.0", "Blason_imaginaire_de_Gauvain.svg"),
+    "Geraint": ("geraint", "Chatsam", "CC BY-SA 3.0", "Blason_%C3%89rec.svg"),
+    "Kay": ("kay", "Chatsam", "CC BY-SA 3.0", "Blason_Keu_table_ronde.svg"),
+    "Lancelot": ("lancelot", "Chatsam", "CC BY-SA 3.0", "Blason_Lancelot.svg"),
+    "Percival": ("percival", "Jean-Mahmoud", "CC BY-SA 3.0", "Blason_Perceval.svg"),
+    "Tristan": ("tristan", "Yves LG", "CC BY-SA 3.0", "Blason_imaginaire_de_Tristan.svg"),
+    "Loth": ("loth", "Bibar", "CC BY-SA 4.0", "Blason_imaginaire_Loth_le_Preux.svg"),
+}
+
+
+def arms(name):
+    stem, artist, licence, page = ARMS[name]
+    return {"src": f"/portraits/ok-{stem}-250.png", "title": f"Attributed arms of {name}",
+            "artist": f"{artist} ({licence})", "page": C + page, "arms": True}
+
+
 def hero(name, title, lead, fight, rules, periods=None, general_only=False):
     """A named hero: free, unique, with his Fighting Value among his rules"""
     v = {
@@ -65,6 +94,8 @@ def hero(name, title, lead, fight, rules, periods=None, general_only=False):
         "name": f"{name}{', ' + title if title else ''}",
         "special": [f"Fighting Value {fight}", *rules],
     }
+    if name in ARMS:
+        v["portrait"] = arms(name)
     if general_only:
         # The army's general, or (not built here) an allied division's commander
         v["role"] = "general"
