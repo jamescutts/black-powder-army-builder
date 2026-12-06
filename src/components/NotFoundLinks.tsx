@@ -6,7 +6,7 @@ import { Button, Group } from "@mantine/core";
 /** The 404 page's way back: home, the user's own armies, and the historical forces */
 export function NotFoundLinks() {
   return (
-    <Group gap="sm" mt="sm">
+    <Group gap="sm" mt="sm" justify="center">
       <Button component={Link} href="/">
         Home
       </Button>

@@ -3836,3 +3836,29 @@ a.app-list-row:active {
   border-radius: 2px;
   align-self: center;
 }
+
+/* 404: the page's message in the middle of the space between header and footer, under a big "404" */
+.site-main:has(.not-found) {
+  display: flex;
+  flex-direction: column;
+}
+
+.site-main:has(.not-found) + .site-footer {
+  margin-top: 0;
+}
+
+.not-found.not-found {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.not-found-code.not-found-code {
+  font-family: var(--font-heading), serif;
+  font-size: clamp(6rem, 22vw, 11rem);
+  font-weight: 600;
+  line-height: 0.9;
+  color: var(--mantine-color-brown-6);
+  opacity: 0.85;
+}
