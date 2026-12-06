@@ -475,13 +475,21 @@ function coverSource(img: HTMLImageElement, w: number, h: number, focus = "50% 5
   return { sx: (img.naturalWidth - sw) * (fx ?? 0.5), sy: (img.naturalHeight - sh) * (fy ?? 0.5), sw, sh };
 }
 
-/** A portrait cut round, with the gold rim the site gives them */
+/** A portrait cut round, with the gold rim the site gives them; a coat of arms whole, as it is on the site */
 async function roundPortrait(art: HistoricalArt): Promise<string> {
   const img = await loadImage(art.src);
   const size = 240;
   const canvas = document.createElement("canvas");
   canvas.width = canvas.height = size;
   const ctx = canvas.getContext("2d")!;
+  // A coat of arms is drawn whole, its shield's own shape, as on the site
+  if (art.arms) {
+    const scale = Math.min(size / img.naturalWidth, size / img.naturalHeight);
+    const w = img.naturalWidth * scale;
+    const h = img.naturalHeight * scale;
+    ctx.drawImage(img, (size - w) / 2, (size - h) / 2, w, h);
+    return canvas.toDataURL("image/png");
+  }
   const { sx, sy, sw, sh } = coverSource(img, size, size, art.focus ?? "50% 20%");
   ctx.save();
   ctx.beginPath();

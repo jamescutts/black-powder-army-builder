@@ -261,7 +261,7 @@ export function RosterPanel({ nation, roster, onRename }: Props) {
         <Group justify="space-between" align="flex-start" wrap="nowrap" mb="sm">
           <Group gap="sm" align="center" wrap="nowrap" style={{ minWidth: 0 }}>
             {portrait ? (
-              <span className="force-portrait" title={`${portrait.title}, ${portrait.artist}`}>
+              <span className="force-portrait" data-arms={portrait.arms || undefined} title={`${portrait.title}, ${portrait.artist}`}>
                 <img
                   src={portrait.src}
                   alt={`${portrait.title}, ${portrait.artist}`}

@@ -8,7 +8,7 @@ import type { StatColumn } from "@/data/rulesets";
 /** A round portrait, with the army's flag on its corner when given one, as the force cards have */
 function Portrait({ art, flag, size }: { art: HistoricalArt; flag?: string; size: "lg" | "sm" }) {
   return (
-    <span className="force-portrait sheet-portrait" data-size={size} title={`${art.title}, ${art.artist}`}>
+    <span className="force-portrait sheet-portrait" data-size={size} data-arms={art.arms || undefined} title={`${art.title}, ${art.artist}`}>
       <img src={art.src} alt={`${art.title}, ${art.artist}`} style={{ objectPosition: art.focus ?? "50% 20%" }} />
       {flag && (
         <span className="force-portrait-flag">

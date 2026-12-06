@@ -139,61 +139,47 @@ NOBLES = [
 ]
 
 
-# Each noble's picture, in NOBLES' order: a portrait where there's one from his time or near it, else his arms
-# (file, title, artist, date, page, focus). The arms drawings are CC BY-SA, so credited with their licence.
+# Each noble's arms, in NOBLES' order, as a plain shield: (file, whose arms, artist, licence, Commons file). The
+# Garter knights' full achievements would crowd a small avatar. Every drawing is CC BY-SA, so credited with it.
 C = "https://commons.wikimedia.org/wiki/File:"
-ARMS = "50% 60%"
+ROYAL = ("royal", "the kings of England", "Sodacan", "CC BY-SA 3.0", "Royal_Arms_of_England_(1399-1603).svg")
+MOWBRAY = ("mowbray", "Mowbray, Dukes of Norfolk", "Thom.lanaud", "CC BY-SA 4.0",
+           "Coat_of_Arms_of_Thomas_de_Mowbray,_1st_Duke_of_Norfolk.svg")
 PORTRAITS = [
-    ("york.jpg", "Richard, Duke of York, in the Talbot Shrewsbury Book", "The Talbot Master", "1444-45",
-     "Richard_of_York_Talbot_Shrewsbury_Book.jpeg", "50% 25%"),
-    ("salisbury.jpg", "Richard Neville, Earl of Salisbury, in the Salisbury Roll", "An English illuminator", "about 1463",
-     "Richard_Neville,_5th_Earl_of_Salisbury_seule.jpg", "50% 12%"),
-    ("warwick.jpg", "Richard Neville, Earl of Warwick", "An unidentified painter", "early 17th century", "Warwick1.jpg", None),
-    ("buckingham.jpg", "Humphrey Stafford, Duke of Buckingham", "William Bond, after Joseph Allen", "1798",
-     "Humphrey_Stafford,_Duke_of_Buckingham_by_William_Bond,_after_Joseph_Allen.jpg", None),
-    ("fauconberg.png", "Arms of William Neville, Lord Fauconberg, KG", "Rs-nourse (CC BY-SA 3.0)", None,
-     "Coat_of_Arms_of_Sir_William_Nevill,_6th_Baron_Fauconberg,_KG.png", ARMS),
-    ("montagu.png", "Arms of John Neville, Marquess Montagu, KG", "Rs-nourse (CC BY-SA 3.0)", None,
-     "Quartered_arms_of_Sir_John_Nevill,_1st_Marquess_of_Montagu,_KG.png", ARMS),
-    ("norfolk3.png", "Arms of John Mowbray, 3rd Duke of Norfolk, KG", "Rs-nourse", None,
-     "Coat_of_Arms_of_Sir_John_Mowbray,_3rd_Duke_of_Norfolk,_KG.png", ARMS),
-    ("norfolk4.png", "Arms of John de Mowbray, 4th Duke of Norfolk, KG", "Rs-nourse (CC BY-SA 3.0)", None,
-     "Coat_of_Arms_of_John_de_Mowbray,_4th_Duke_of_Norfok,_KG.png", ARMS),
-    ("howard.png", "Arms of John Howard, Duke of Norfolk, KG", "Rs-nourse (CC BY-SA 3.0)", None,
-     "Coat_of_Arms_of_Sir_John_Howard,_1st_Duke_of_Norfolk,_KG.png", ARMS),
-    ("herbert.png", "Arms of William Herbert, Earl of Pembroke, KG", "Rs-nourse (CC BY-SA 3.0)", None,
-     "Coat_of_arms_of_Sir_William_Herbert,_1st_Earl_of_Pembroke,_KG.png", ARMS),
-    ("somerset.png", "Arms of the Beauforts, Dukes of Somerset", "Sodacan (CC BY-SA 3.0)", None,
-     "Beaufort_Arms_(France_modern).svg", None),
-    ("percy.png", "Arms of the Percys, Earls of Northumberland", "Newm30 (CC BY-SA 4.0)", None,
-     "Arms_of_Henry_Percy,_1st_Earl_of_Northumberland_after_1381.svg", None),
-    ("exeter.png", "Arms of the Hollands, Dukes of Exeter", "Ipankonin (CC BY-SA 3.0)", None,
-     "Holland_Dukes_of_Exeter_Arms.svg", None),
-    ("ormond.png", "Arms of James Butler, Earl of Wiltshire and Ormond, KG", "Rs-nourse (CC BY-SA 3.0)", None,
-     "Coat_of_Arms_of_Sir_James_Butler,_1st_Earl_of_Wiltshire,_KG.png", ARMS),
-    ("hastings.png", "Arms of William, Lord Hastings, KG", "Rs-nourse (CC BY-SA 3.0)", None,
-     "Coat_of_Arms_of_Sir_William_Hastings,_1st_Baron_Hastings,_KG.png", ARMS),
-    ("oxford.png", "Arms of John de Vere, Earl of Oxford", "Rs-nourse (CC BY-SA 3.0)", None,
-     "Coat_of_arms_of_Sir_John_de_Vere,_13th_Earl_of_Oxford.png", ARMS),
-    ("jasper.png", "Arms of Jasper Tudor, Earl of Pembroke", "Glitterlicorn (CC BY-SA 4.0)", None,
-     "Coat_of_arms_of_Jasper_Tudor.svg", "50% 45%"),
-    ("stanley.jpg", "Thomas Stanley, Earl of Derby", "William Holl", "1836", "Thomas-Stanley-1st-Earl-of-Derby.jpg", None),
-    ("edward.jpg", "Edward IV", "An unknown artist", "about 1540", "Edward4.jpg", None),
-    ("edward.jpg", "Edward IV", "An unknown artist", "about 1540", "Edward4.jpg", None),
-    ("richard.jpg", "Richard III", "An unknown artist", "late 16th century", "King_Richard_III_from_NPG.jpg", None),
-    ("henry.jpg", "Henry VII", "An unknown artist", "1505", "Enrique_VII_de_Inglaterra,_por_un_artista_an%C3%B3nimo.jpg", None),
+    ("york", "Richard, Duke of York", "Sodacan", "CC BY-SA 3.0", "Arms_of_Richard_of_York,_3rd_Duke_of_York.svg"),
+    ("salisbury", "Richard Neville, Earl of Salisbury", "MostEpic", "CC BY-SA 4.0",
+     "Arms_of_Richard_Neville,_5th_Earl_of_Salisbury.svg"),
+    ("warwick", "Richard Neville, Earl of Warwick", "MostEpic", "CC BY-SA 4.0", "Arms_of_Richard_Neville,_16th_Earl_of_Warwick.svg"),
+    ("buckingham", "Stafford", "Lobsterthermidor", "CC BY-SA 3.0", "StaffordArms.svg"),
+    ("fauconberg", "William Neville, Lord Fauconberg", "Thom.lanaud", "CC BY-SA 4.0",
+     "Coat_of_Arms_of_William_Neville,_1st_Earl_of_Kent.svg"),
+    ("montagu", "John Neville, Marquess Montagu", "Thom.lanaud", "CC BY-SA 4.0",
+     "Coat_of_Arms_of_John_Neville,_1st_Marquess_of_Montagu.svg"),
+    MOWBRAY,
+    MOWBRAY,
+    ("howard", "John Howard, Duke of Norfolk", "Saltspan", "CC BY-SA 4.0", "Howard_arms_(John,_duke_of_Norfolk).svg"),
+    ("herbert", "Herbert, Earls of Pembroke", "117-M-I-K-E", "CC BY-SA 4.0", "Arms_of_the_Earls_of_Pembroke_(no_coronet).svg"),
+    ("somerset", "Beaufort, Dukes of Somerset", "Sodacan", "CC BY-SA 3.0", "Beaufort_Arms_(France_modern).svg"),
+    ("percy", "Percy, Earls of Northumberland", "Newm30", "CC BY-SA 4.0",
+     "Arms_of_Henry_Percy,_1st_Earl_of_Northumberland_after_1381.svg"),
+    ("exeter", "Holland, Dukes of Exeter", "Ipankonin", "CC BY-SA 3.0", "Holland_Dukes_of_Exeter_Arms.svg"),
+    ("ormond", "James Butler, Earl of Wiltshire and Ormond", "Thom.lanaud", "CC BY-SA 4.0",
+     "Coat_of_Arms_of_James_Butler,_1st_Earl_of_Wiltshire.svg"),
+    ("hastings", "Hastings", "MostEpic", "CC BY-SA 4.0", "Arms_of_the_Earl_of_Huntingdon.svg"),
+    ("oxford", "de Vere, Earls of Oxford", "Wdgwdgwdg", "CC BY-SA 4.0", "Arms_of_de_Vere.svg"),
+    ("jasper", "Jasper Tudor", "Ipankonin", "CC BY-SA 3.0", "Jasper_Tudor_Arms.svg"),
+    ("stanley", "Stanley", "Wikimandia", "CC BY-SA 4.0", "Stanley_arms.svg"),
+    ROYAL,
+    ROYAL,
+    ROYAL,
+    ROYAL,
 ]
 assert len(PORTRAITS) == len(NOBLES)
 
 
-def portrait(file, title, artist, date, page, focus):
-    stem, ext = file.rsplit(".", 1)
-    p = {"src": f"/portraits/wr-{stem}-250.{ext}", "title": title, "artist": artist, "page": C + page}
-    if date:
-        p["date"] = date
-    if focus:
-        p["focus"] = focus
-    return p
+def portrait(stem, whose, artist, licence, page):
+    return {"src": f"/portraits/wr-{stem}-250.png", "title": f"Arms of {whose}", "artist": f"{artist} ({licence})",
+            "page": C + page, "arms": True}
 
 
 def uid(key):

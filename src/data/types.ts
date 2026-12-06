@@ -731,6 +731,8 @@ export interface HistoricalArt {
    * percentages of its width and height, [left, top, right, bottom]
    */
   crop?: number[];
+  /** A coat of arms rather than a portrait: shown whole, its shield's own shape, not cut round */
+  arms?: boolean;
 }
 
 /** An era the campaigns are grouped into on the Historical forces page, e.g. The Napoleonic Wars */
