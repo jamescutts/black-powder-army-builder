@@ -5,7 +5,7 @@ import { ActionIcon, Badge, Button, Chip, Group, Select, Stack, Text, Tooltip, U
 import { IconLock, IconPlus, IconTrash } from "@tabler/icons-react";
 import type { BrigadeType, Nation, UnitEntry } from "@/data/types";
 import type { RosterBrigadeInstance, RosterUnitLine } from "@/types/army";
-import { defaultVariantLabel, unitCost, variantSelectData } from "@/lib/units";
+import { commanderOf, defaultVariantLabel, unitCost, variantSelectData } from "@/lib/units";
 import { newKey } from "@/lib/id";
 import { InlineName } from "@/components/InlineName";
 import { limitBadge, shownMax } from "@/lib/limitBadge";
@@ -177,6 +177,7 @@ export function UnitLineEditor({
               : [];
             const showVariantInName = line.variantLabel && !(maxTotal !== undefined && (unit.variants?.length ?? 0) > 0);
             const name = resolved?.unit.name ?? unit.name;
+            const famous = commanderOf(unit, line.variantLabel);
 
             const chips = brigade && options.length > 0 && (
               <Group gap={4} wrap="wrap" className="unit-row-chips" role="group" aria-label={`${name} upgrades`}>
@@ -256,6 +257,13 @@ export function UnitLineEditor({
                     <Text size="sm" span>
                       {name}
                       {showVariantInName ? ` (${line.variantLabel})` : ""}
+                      {/* A famous general picked as the commander's rating (Fairfax) by his own name, as the roster has him */}
+                      {famous.named && (
+                        <Text span size="sm" fw={600}>
+                          {" "}
+                          {famous.name}
+                        </Text>
+                      )}
                     </Text>
                   )}
                   {special.length > 0 && (

@@ -690,7 +690,9 @@ export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false,
                 </Text>
               )}
 
-              {commanderUnit && instance.commanderLine && (
+              {commanderUnit && instance.commanderLine && (() => {
+                const famous = commanderOf(commanderUnit, instance.commanderLine.variantLabel);
+                return (
                 // A plain row between rules, rather than a box within the card
                 <div className="commander-row">
                   <Group justify="space-between" wrap="nowrap">
@@ -701,10 +703,11 @@ export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false,
                         <Text span size="sm" fw={600}>
                           {capital(t.brigade)} Commander
                         </Text>{" "}
+                        {/* A famous general picked as his rating (Rupert) goes by his own name until one's typed */}
                         <InlineName
                           value={instance.commanderLine.name}
-                          placeholder="Add a name"
-                          tone="hint"
+                          placeholder={famous.named ? famous.name : "Add a name"}
+                          tone={famous.named ? "default" : "hint"}
                           onChange={(name) => handleCommanderName(instance.key, name)}
                           label={`Name of the ${brigadeLabel(instance, bt.name)} commander`}
                         />
@@ -738,7 +741,8 @@ export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false,
                     </Group>
                   </Group>
                 </div>
-              )}
+                );
+              })()}
 
               <Stack gap="sm">
                 {bt.slots.map((slot, slotIndex) => {
