@@ -218,7 +218,8 @@ function Commander({ c, img, ratingWords }: { c: SheetCommander; img?: string; r
           <Text style={s.srValue}>{c.staffRating}</Text>
         </View>
       )}
-      <Text style={s.pts}>{c.points} pts</Text>
+      {/* A general who leads a division has his points counted there */}
+      <Text style={c.leads ? [s.pts, s.dim, { width: 110, fontWeight: 400 }] : s.pts}>{c.leads ? `with ${c.leads}` : `${c.points} pts`}</Text>
     </View>
   );
 }
@@ -402,7 +403,7 @@ function RosterDocument({ sheet, images }: { sheet: RosterSheet; images: SheetIm
           <View style={[s.card, { borderTopColor: BROWN_DARK }]} wrap={false}>
             <View style={s.cardHead}>
               <Text style={s.cardTitle}>{sheet.commandTitle}</Text>
-              <Text style={s.dim}>{sheet.commandPoints} pts</Text>
+              {sheet.command.some((c) => !c.leads) && <Text style={s.dim}>{sheet.commandPoints} pts</Text>}
             </View>
             {sheet.command.map((c, i) => (
               <Commander key={i} c={c} img={c.portrait && images.portraits.get(c.portrait.src)} ratingWords={sheet.ratingWords} />

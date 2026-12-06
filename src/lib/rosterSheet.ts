@@ -53,6 +53,11 @@ export interface SheetCommander {
   special: string[];
   points: number;
   portrait?: HistoricalArt;
+  /**
+   * For a general who leads a division of his own (the Wars of the Roses'), shown in the army's command too:
+   * that division's name, where his points are counted
+   */
+  leads?: string;
 }
 
 export interface SheetUnit {
@@ -205,6 +210,21 @@ export function rosterSheet(nation: Nation, roster: RosterState): RosterSheet {
     });
   }
 
+  // A general who leads a division of his own is still the army's general: he heads the command card as in other
+  // lists, with his points left in his division
+  const generalKey = nation.generalLeadsBrigade ? roster.generalBrigadeKey : undefined;
+  const generalLine = roster.brigadeInstances.find((bi) => bi.key === generalKey)?.commanderLine;
+  const generalOf = generalLine && commander(nation, generalLine);
+  if (generalKey && generalOf) {
+    // His rules are given once, on his division's card
+    command.unshift({
+      ...generalOf,
+      post: capital(termsFor(nation).armyCommander),
+      special: [],
+      leads: brigadeDisplayName(nation, roster, generalKey),
+    });
+  }
+
   // A brigade's issue reads with its brigade's name in front, as it would away from its card. Its historical
   // departures are on its own card too, as the builder's "As it fought".
   const said = (level: "error" | "todo" | "historical") =>
@@ -239,7 +259,7 @@ export function rosterSheet(nation: Nation, roster: RosterState): RosterSheet {
         ? { battle: battle.name, date: battle.date, force: force.name, formation: force.formation, summary: force.summary }
         : undefined,
     command,
-    commandPoints: command.reduce((sum, c) => sum + c.points, 0),
+    commandPoints: command.filter((c) => !c.leads).reduce((sum, c) => sum + c.points, 0),
     brigades,
     issues: { errors: said("error"), todos: said("todo"), historical: said("historical") },
     specialRules: nation.specialRules ?? [],

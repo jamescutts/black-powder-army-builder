@@ -48,7 +48,8 @@ function CommanderRow({ c, ratingWords }: { c: SheetCommander; ratingWords: [str
         {c.special.length > 0 && <div className="sheet-rules">{c.special.join(", ")}</div>}
       </div>
       {c.staffRating !== undefined && <StaffRating value={c.staffRating} words={ratingWords} />}
-      <span className="sheet-pts">{c.points} pts</span>
+      {/* A general who leads a division has his points counted there */}
+      <span className="sheet-pts">{c.leads ? <span className="sheet-dim">with {c.leads}</span> : `${c.points} pts`}</span>
     </div>
   );
 }
@@ -237,7 +238,7 @@ export function RosterSheetView({ sheet }: { sheet: RosterSheet }) {
         <section className="sheet-card sheet-command">
           <header className="sheet-card-head">
             <h3 className="sheet-card-title">{sheet.commandTitle}</h3>
-            <span className="sheet-card-pts">{sheet.commandPoints} pts</span>
+            {sheet.command.some((c) => !c.leads) && <span className="sheet-card-pts">{sheet.commandPoints} pts</span>}
           </header>
           {sheet.command.map((c, i) => (
             <CommanderRow key={i} c={c} ratingWords={sheet.ratingWords} />
