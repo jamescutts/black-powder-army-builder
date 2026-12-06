@@ -28,7 +28,12 @@ def original(name: str) -> str:
 
 
 def portrait(file, title, artist, date=None, focus="50% 20%", small=False):
-    p = {"src": original(file) if small else thumb(file), "title": title, "artist": artist,
+    # A TIFF's thumbnail is a JPEG of its first page, under its own name
+    src = original(file) if small else thumb(file)
+    if file.lower().endswith((".tif", ".tiff")):
+        stem = src.rsplit("/", 1)[0]
+        src = f"{stem}/lossy-page1-250px-{urllib.parse.quote(file.replace(' ', '_'))}.jpg"
+    p = {"src": src, "title": title, "artist": artist,
          "page": "https://commons.wikimedia.org/wiki/File:" + urllib.parse.quote(file.replace(" ", "_")), "focus": focus}
     if date:
         p["date"] = date
@@ -1164,6 +1169,64 @@ BRIGADE_GENERALS = {
     "leclerc": ["army-of-the-orient"],
     "stuart_maida": ["abercromby-expedition"],
 }
+
+
+# The Thirty Years War (The Devil's Playground): the dramatis personae, offered as commanders' ratings in the Pike &
+# Shotte lists. Each is titled as the lists name him, as that's how the builder finds him, for the armies he can lead.
+DP_HRE_1618, DP_LEAGUE, DP_PALATINATE, DP_GERMAN = "holy-roman-empire-1618", "catholic-league", "palatinate-bohemia", "protestant-german-state"
+DP_SPAIN, DP_DUTCH, DP_DENMARK, DP_HRE_1625 = "spanish-1618", "united-provinces", "danish", "holy-roman-empire-1625"
+DP_ENGLAND, DP_SWEDEN_1618, DP_SAXONY, DP_FRANCE = "english", "swedish-1618", "saxon", "french-1635"
+DP_HRE_1635, DP_SWEDEN_1635 = "holy-roman-empire-1635", "swedish-1635"
+PORTRAITS.update({
+    "dp_bucquoy": portrait("Charles Bonaventura de Longueval, Count de Bucquoi, by Pieter Paul Rubens.jpg", "Count of Bucquoy", "Peter Paul Rubens", "1621", "50% 18%"),
+    "dp_tilly": portrait("Johann Tserclaes count of Tilly.jpg", "Count von Tilly", "unknown artist", None, "50% 18%"),
+    "dp_pappenheim": portrait("Gottfried Henrich von Pappenheim-Treuchtlingen, 1594-1632 - Nationalmuseum - 15460.tif", "Count Pappenheim", "unknown artist", None, "50% 18%"),
+    "dp_anhalt": portrait("Christian I. von Anhalt-Bernburg, 1609.jpg", "Christian I of Anhalt", "circle of Michiel van Mierevelt", "1609", "50% 18%"),
+    "dp_thurn": portrait("Arolsen Klebeband 01 363.jpg", "Heinrich von Thurn", "Willem Jacobsz Delff", "1625", "50% 22%"),
+    "dp_brunswick": portrait("Herzog Christian von Braunschweig-Lüneburg.jpg", "Christian of Brunswick", "Anthonie van Ravesteyn", "1620", "50% 16%"),
+    "dp_mansfeld": portrait("PeterErnstIIofMansfield02.jpg", "Ernst von Mansfeld", "unknown artist", None, "50% 18%"),
+    "dp_spinola": portrait("Peter Paul Rubens - Portrait of Ambrogio Spinola - WGA20376.jpg", "Ambrogio Spinola", "Peter Paul Rubens", "c. 1625", "50% 18%"),
+    "dp_cardinal_infante": portrait("Fernando de Austria (cropped).jpg", "Cardinal Infante Ferdinand", "Gaspar de Crayer", "1639", "50% 16%"),
+    "dp_frederick_henry": portrait("FrederickHenryPrinceOfOrange.jpg", "Frederick Henry, Prince of Orange", "Anthony van Dyck", "c. 1629", "50% 16%"),
+    "dp_christian_iv": portrait("Christian IV Pieter Isaacsz 1612.jpg", "Christian IV, King of Denmark", "Pieter Isaacsz", "c. 1612", "50% 16%"),
+    "dp_bernard": portrait("Portret van Bernhard, hertog van Saksen-Weimar Theatrum pontificum, imperatorum, regum, ducum (serietitel), RP-P-1911-5117.jpg", "Bernard of Saxe-Weimar", "unknown engraver", None, "50% 30%"),
+    "dp_wallenstein": portrait("Albrecht von Wallenstein.jpeg", "Albrecht von Wallenstein", "Julius Schnorr von Carolsfeld", None, "50% 18%"),
+    "dp_gallas": portrait("Matthias von Gallas, 1584-1647 - Nationalmuseum - 15463.tif", "Matthias Gallas", "unknown artist", None, "50% 18%"),
+    "dp_vere": portrait("Michiel Jansz. van Miereveld (1567-1641) - Sir Horatio de Vere (1565–1635), Baron Vere of Tilbury - 493060 - National Trust.jpg", "Horace Vere", "Michiel van Mierevelt", "1629", "50% 18%"),
+    "dp_gustav": portrait("Attributed to Jacob Hoefnagel - Gustavus Adolphus, King of Sweden 1611-1632 - Google Art Project.jpg", "King Gustav II Adolf", "attributed to Jacob Hoefnagel", "1624", "50% 16%"),
+    "dp_torstensson": portrait("Lennart Torstenson, 1603-51 - Nationalmuseum - 40308.tif", "Lennart Torstensson", "unknown artist", "1648", "50% 18%"),
+    "dp_horn": portrait("Gustav Horn af Björneborg, 1592-1657 (David Beck) - Nationalmuseum - 15324.tif", "Count Gustav Horn", "attributed to David Beck", None, "50% 18%"),
+    "dp_johann_georg": portrait("Johann Georg I Saxony.jpg", "Johann Georg I, Elector of Saxony", "Frans Luycx", "1652", "50% 16%"),
+    "dp_turenne": portrait("Henri de la Tour d'Auvergne, Vicomte de Turenne by Circle of Philippe de Champaigne.jpg", "Vicomte de Turenne", "circle of Philippe de Champaigne", None, "50% 18%"),
+    "dp_conde": portrait("Louis, Grand Condé.PNG", "Louis de Bourbon, Prince of Condé", "Justus van Egmont", "c. 1654", "50% 18%"),
+    "dp_richelieu": portrait("Champaigne portrait richelieu eb.jpg", "Cardinal Richelieu", "Philippe de Champaigne", "1642", "50% 14%"),
+    "dp_mercy": portrait("Franz von Mercy.jpg", "Franz von Mercy", "unknown artist", None, "50% 18%", small=True),
+})
+BRIGADE_GENERALS.update({
+    "dp_bucquoy": [DP_HRE_1618],
+    "dp_tilly": [DP_LEAGUE],
+    "dp_pappenheim": [DP_LEAGUE, DP_HRE_1625],
+    "dp_anhalt": [DP_PALATINATE],
+    "dp_thurn": [DP_PALATINATE, DP_SWEDEN_1618],
+    "dp_brunswick": [DP_GERMAN],
+    "dp_mansfeld": [DP_GERMAN],
+    "dp_spinola": [DP_SPAIN],
+    "dp_cardinal_infante": [DP_SPAIN],
+    "dp_frederick_henry": [DP_DUTCH],
+    "dp_christian_iv": [DP_DENMARK],
+    "dp_bernard": [DP_DENMARK, DP_SWEDEN_1618, DP_FRANCE, DP_SWEDEN_1635],
+    "dp_wallenstein": [DP_HRE_1625],
+    "dp_gallas": [DP_HRE_1625, DP_HRE_1635],
+    "dp_vere": [DP_ENGLAND],
+    "dp_gustav": [DP_SWEDEN_1618],
+    "dp_torstensson": [DP_SWEDEN_1618, DP_SWEDEN_1635],
+    "dp_horn": [DP_SWEDEN_1618, DP_SWEDEN_1635],
+    "dp_johann_georg": [DP_SAXONY],
+    "dp_turenne": [DP_FRANCE],
+    "dp_conde": [DP_FRANCE],
+    "dp_richelieu": [DP_FRANCE],
+    "dp_mercy": [DP_HRE_1635],
+})
 
 
 def write_generals():
