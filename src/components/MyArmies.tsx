@@ -24,7 +24,7 @@ import { allSupplements, getNation, getSupplement, rulesetIdOf, supplementsFor, 
 import { RULESETS } from "@/data/rulesets";
 import { PreviewBookRow } from "./PreviewBookRow";
 import { PreviewUnlockedModal } from "./PreviewUnlockedModal";
-import { lockPreview, useUnlockedPreviews } from "@/lib/preview";
+import { useUnlockedPreviews } from "@/lib/preview";
 import { deleteList, duplicateList, listHref, listSaved, LISTS_CHANGED_EVENT, type SavedList } from "@/lib/storage";
 import { rosterTotal, unitCount } from "@/lib/points";
 import { ConfirmModal } from "@/components/ConfirmModal";
@@ -164,7 +164,8 @@ export function MyArmies() {
           </Note>
         )}
 
-        <UnlockedPreviews />
+        {/* Signed in, they're on My account instead */}
+        {!inAccount && <UnlockedPreviews />}
         <PreviewUnlockedModal />
 
         {lists !== null && shown.length === 0 && (
@@ -299,7 +300,7 @@ export function UnlockedPreviews() {
       {books.map((b) => (
         <Fragment key={b.id}>
           <Divider className="preview-card-divider" />
-          <PreviewBookRow book={b} onRemove={() => lockPreview(b.preview!)} />
+          <PreviewBookRow book={b} />
         </Fragment>
       ))}
     </Card>

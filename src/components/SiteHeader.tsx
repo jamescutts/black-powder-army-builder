@@ -94,7 +94,7 @@ export function SiteHeader() {
           <Link
             href={session ? "/account" : "/sign-in"}
             className="topnav-link"
-            data-active={pathname === "/account" || undefined}
+            data-active={pathname.startsWith("/account") || undefined}
             aria-current={pathname === "/account" ? "page" : undefined}
             aria-label={session ? `Account (${session.user.email})` : "Sign in"}
             title={session ? session.user.email : undefined}

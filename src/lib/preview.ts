@@ -128,17 +128,6 @@ export function acknowledgeUnlocked() {
   notify();
 }
 
-/** Locks a preview again in this browser: it's no longer listed, and its pages aren't available */
-export function lockPreview(id: string) {
-  try {
-    localStorage.setItem(KEY, JSON.stringify(parse(stored()).filter((p) => p !== id)));
-  } catch {
-    // Storage unavailable: nothing was unlocked here to lock
-  }
-  notify();
-  changedHere();
-}
-
 /**
  * The previews this browser has unlocked, or undefined while that can't be known yet: on the server, while the page
  * hydrates, and while a code in the address is being checked. So a page shows nothing of a preview until it knows.

@@ -28,6 +28,8 @@ export async function getAuth(request: Request) {
     baseURL: new URL(request.url).origin,
     secret: env.BETTER_AUTH_SECRET,
     database: drizzleAdapter(db, { provider: "sqlite", schema }),
+    // From Settings on My account; it needs a recent sign-in (within a day), and its saved armies go with it
+    user: { deleteUser: { enabled: true } },
     session: {
       expiresIn: 60 * 60 * 24 * 60, // signed in for 60 days…
       updateAge: 60 * 60 * 24, // …renewed at most once a day while in use

@@ -112,7 +112,8 @@ async function sync(pull: boolean) {
   forgetDeleted(Object.keys(deleted).filter((id) => !(id in state.lists)));
   const unlocked = unlockedPreviewIds().filter(isPreviewId);
   const previewsAdd = unlocked.filter((p) => !state.previews.includes(p));
-  const previewsRemove = state.previews.filter((p) => !unlocked.includes(p));
+  // Previews only ever unlock: one missing here (its storage cleared) is brought back from the account, not removed from it
+  const previewsRemove: string[] = [];
 
   const outgoing = [...changed, ...deletions];
   if (!pull && outgoing.length === 0 && previewsAdd.length === 0 && previewsRemove.length === 0) return;

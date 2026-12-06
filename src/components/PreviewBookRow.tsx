@@ -14,16 +14,14 @@ const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one :
 /**
  * A book in private preview, as My armies' previews card and the modal that says one's been unlocked both show it:
  * its name and author, its army lists, and buttons to build from it and to open the historical campaigns written
- * from it. `onNavigate` runs as a button is followed (the modal closes); `onRemove` adds a button to lock it again.
+ * from it. `onNavigate` runs as a button is followed (the modal closes). Once unlocked, a preview stays unlocked.
  */
 export function PreviewBookRow({
   book,
   onNavigate,
-  onRemove,
 }: {
   book: Supplement;
   onNavigate?: () => void;
-  onRemove?: () => void;
 }) {
   const lists = getNationsForSupplement(book.id).length;
   // The historical campaigns written from it (Egypt and Syria, from Blood in the Sands)
@@ -65,11 +63,6 @@ export function PreviewBookRow({
             {c.name}
           </Button>
         ))}
-        {onRemove && (
-          <Button size="xs" variant="subtle" color="gray" onClick={onRemove}>
-            Remove
-          </Button>
-        )}
       </Group>
     </Group>
   );
