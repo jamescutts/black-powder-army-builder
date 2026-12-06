@@ -168,7 +168,7 @@ export function MyArmies() {
               </Text>
               <Group gap="sm" justify="center">
                 {RULESETS.map((r) => (
-                  <Button key={r.id} component={Link} href={r.href} color="brown" variant={r === RULESETS[0] ? "filled" : "light"} rightSection={<IconArrowRight size={16} />}>
+                  <Button key={r.id} component={Link} href={r.href} color="brown" rightSection={<IconArrowRight size={16} />}>
                     Start a {r.name} army
                   </Button>
                 ))}

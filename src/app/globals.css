@@ -2250,21 +2250,6 @@ a.app-list-row:active {
   transform: scale(var(--art-zoom, 1));
 }
 
-/* The rule set card: picture on the left, text on the right, once there's room */
-@media (min-width: 62em) {
-  .home-card-wide.home-card-wide {
-    flex-direction: row;
-  }
-
-  .home-card-wide .home-card-photo {
-    flex: 0 0 46%;
-    aspect-ratio: auto;
-    min-height: 260px;
-    border-bottom: 0;
-    border-right: 1px solid var(--mantine-color-default-border);
-  }
-}
-
 /* Phones: a bar along the foot of the screen with the army's points and state, and a way to the roster,
    which otherwise sits below the whole builder. In the site header's ink, so it reads as page chrome. */
 .roster-bar,

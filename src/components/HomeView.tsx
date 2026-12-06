@@ -231,9 +231,9 @@ function CardPhoto({ id }: { id: string }) {
 
 function RulesetCard({ r }: { r: HomeRuleset }) {
   return (
-    <Card component={Link} href={r.href} withBorder radius="md" padding={0} className="picker-card home-card home-card-wide">
+    <Card component={Link} href={r.href} withBorder radius="md" padding={0} className="picker-card home-card">
       <CardPhoto id={r.id} />
-      <Stack gap={6} p="lg" style={{ flex: 1 }} justify="center">
+      <Stack gap={6} p="lg" style={{ flex: 1 }}>
         <Text size="xs" c="dimmed" fw={600}>
           {r.era}
         </Text>
@@ -337,11 +337,12 @@ export function HomeView({
 
       <Band id="rule-sets">
         <FeatureSection f={rulesetsFeature}>
-          <Stack gap="md">
+          {/* Side by side, a picture over each, so they read as a choice of one: a third would make a third column */}
+          <SimpleGrid cols={{ base: 1, sm: 2, lg: rulesets.length > 2 ? 3 : 2 }} spacing="md">
             {rulesets.map((r) => (
               <RulesetCard key={r.id} r={r} />
             ))}
-          </Stack>
+          </SimpleGrid>
         </FeatureSection>
       </Band>
 

@@ -32,17 +32,8 @@ const BLACK_POWDER_TERMS: Terms = {
   armyCommander: "army commander",
 };
 
+// In date order, by the period each covers: the home page, My armies and their menus list them so
 export const RULESETS: Ruleset[] = [
-  {
-    id: "black-powder",
-    name: "Black Powder",
-    blurb: "Warlord Games' mass-battle rules for horse-and-musket warfare, 1700-1900.",
-    href: "/black-powder",
-    era: "Horse and musket",
-    intro: "Warlord Games' mass-battle rules for horse-and-musket warfare. Choose a supplement, then the army you want to build.",
-    link: { label: "Black Powder at Warlord Games", url: "https://store.warlordgames.com/collections/rules-books/black-powder" },
-    terms: BLACK_POWDER_TERMS,
-  },
   {
     id: "pike-and-shotte",
     name: "Pike & Shotte",
@@ -54,6 +45,16 @@ export const RULESETS: Ruleset[] = [
     // A commander leads a battalia of horse, foot and ordnance (the plural is the same), with a Command Rating
     terms: { brigade: "battalia", brigades: "battalia", rating: "Command Rating", armyCommander: "overall commander" },
   },
+  {
+    id: "black-powder",
+    name: "Black Powder",
+    blurb: "Warlord Games' mass-battle rules for horse-and-musket warfare, 1700-1900.",
+    href: "/black-powder",
+    era: "Horse and musket",
+    intro: "Warlord Games' mass-battle rules for horse-and-musket warfare. Choose a supplement, then the army you want to build.",
+    link: { label: "Black Powder at Warlord Games", url: "https://store.warlordgames.com/collections/rules-books/black-powder" },
+    terms: BLACK_POWDER_TERMS,
+  },
 ];
 
 /** The rule set every supplement belongs to unless it says otherwise */
@@ -63,5 +64,5 @@ export const DEFAULT_RULESET_ID = "black-powder";
 export const capital = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
 export function getRuleset(id: string | undefined): Ruleset {
-  return RULESETS.find((r) => r.id === (id ?? DEFAULT_RULESET_ID)) ?? RULESETS[0];
+  return RULESETS.find((r) => r.id === (id ?? DEFAULT_RULESET_ID)) ?? RULESETS.find((r) => r.id === DEFAULT_RULESET_ID)!;
 }
