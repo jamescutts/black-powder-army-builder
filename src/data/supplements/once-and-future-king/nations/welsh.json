@@ -1,0 +1,346 @@
+{
+  "id": "welsh",
+  "name": "Welsh",
+  "blurb": "The Cymry of the western uplands, sometimes Arthur's allies and sometimes his rivals, led by their Teulu.",
+  "periods": [
+    {
+      "id": "tyrants",
+      "label": "Age of Tyrants",
+      "years": "c.430-490"
+    },
+    {
+      "id": "arthur",
+      "label": "Age of Arthur",
+      "years": "c.490-540"
+    }
+  ],
+  "units": [
+    {
+      "id": "we-commander",
+      "name": "Division Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Welsh heroic commander (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "special": [
+            "Fighting Value 2 (3 as general)"
+          ]
+        },
+        {
+          "label": "Welsh tyrant, rolled: Leadership 7 on a 1, 8 on 2-4, Iron Fist on 5-6",
+          "cost": 0,
+          "staffRating": 7,
+          "special": [
+            "Leadership rolled before the battle: 7 on a 1, 8 on 2-4, on 5-6 Iron Fist (9 until he blunders, then 7)",
+            "Fighting Value rolled: 2 on a 1, 3 on 2-4, 4 on 5-6",
+            "Must be the army general (or lead an allied division)"
+          ]
+        },
+        {
+          "label": "Piebio Clafrog, King of Ergyng (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Piebio Clafrog, King of Ergyng",
+          "special": [
+            "Fighting Value 2",
+            "Insane King: whenever he uses his Leadership, roll a die: 6 on a 1, 10 on a 6",
+            "Must be the army general (or lead an allied division)"
+          ],
+          "periods": [
+            "arthur"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "we-teulu-infantry",
+      "name": "Teulu medium infantry",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Spears",
+      "clash": "6",
+      "sustained": "6",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "special": [
+        "Stubborn",
+        "Tough Fighters"
+      ],
+      "cost": 26
+    },
+    {
+      "id": "we-priodaur",
+      "name": "Priodaur light infantry",
+      "category": "Infantry",
+      "type": "Light infantry",
+      "armament": "Spears & javelins",
+      "clash": "5",
+      "sustained": "5",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "6",
+      "cost": 20
+    },
+    {
+      "id": "we-bonnedig",
+      "name": "Bonnedig light infantry",
+      "category": "Infantry",
+      "type": "Light infantry",
+      "armament": "Javelins",
+      "clash": "3",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 13
+    },
+    {
+      "id": "we-bonnedig-bows",
+      "name": "Bonnedig light infantry with bows",
+      "category": "Infantry",
+      "type": "Light infantry",
+      "armament": "Bows",
+      "clash": "2",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "6+",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 13
+    },
+    {
+      "id": "we-taeog",
+      "name": "Taeog skirmishers",
+      "category": "Infantry",
+      "type": "Skirmishers",
+      "armament": "Javelins",
+      "clash": "3",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 11
+    },
+    {
+      "id": "we-taeog-slings",
+      "name": "Taeog skirmishers with slings",
+      "category": "Infantry",
+      "type": "Skirmishers",
+      "armament": "Slings",
+      "clash": "2",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 12
+    },
+    {
+      "id": "we-teulu-cavalry",
+      "name": "Teulu medium cavalry",
+      "category": "Cavalry",
+      "type": "Medium cavalry",
+      "armament": "Spears",
+      "clash": "8",
+      "sustained": "5",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "special": [
+        "Stubborn",
+        "Tough Fighters"
+      ],
+      "cost": 30
+    }
+  ],
+  "brigades": [
+    {
+      "id": "we-division",
+      "name": "Division",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "we-commander",
+      "slots": [
+        {
+          "label": "Infantry",
+          "unitIds": [
+            "we-teulu-infantry",
+            "we-priodaur",
+            "we-bonnedig"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Skirmishers",
+          "unitIds": [
+            "we-taeog",
+            "we-taeog-slings"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Cavalry",
+          "unitIds": [
+            "we-teulu-cavalry"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "maxBattalions": {
+        "max": 99,
+        "min": 4,
+        "countSlotIndices": [
+          0,
+          2
+        ],
+        "noun": "units other than skirmishers"
+      },
+      "atLeastAsMany": {
+        "unitIds": [
+          "we-teulu-infantry",
+          "we-priodaur",
+          "we-bonnedig"
+        ],
+        "asUnitIds": [
+          "we-taeog",
+          "we-taeog-slings"
+        ],
+        "ratio": 2,
+        "label": "Up to half as many skirmishers as other infantry in the division"
+      },
+      "options": [
+        {
+          "id": "bows",
+          "label": "Bows for javelins",
+          "appliesTo": [
+            "we-bonnedig"
+          ],
+          "swapTo": {
+            "we-bonnedig": "we-bonnedig-bows"
+          },
+          "limit": {
+            "armyWide": true,
+            "share": {
+              "unitIds": [
+                "we-bonnedig"
+              ],
+              "fraction": 0.5
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "we-teulu-infantry",
+        "we-bonnedig"
+      ],
+      "perUnitIds": [
+        "we-priodaur"
+      ],
+      "ratio": 1,
+      "each": 1,
+      "perLabel": "unit of Priodaur",
+      "label": "other infantry unit (not skirmishers)"
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "we-teulu-infantry"
+      ],
+      "max": 1,
+      "label": "unit of Teulu infantry"
+    },
+    {
+      "unitIds": [
+        "we-teulu-cavalry"
+      ],
+      "max": 1,
+      "label": "unit of Teulu cavalry"
+    }
+  ],
+  "generalDivisionOnly": {
+    "unitIds": [
+      "we-teulu-infantry",
+      "we-teulu-cavalry"
+    ],
+    "label": "Teulu"
+  },
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ]
+  },
+  "generalLeadsBrigade": true,
+  "upgradesModelled": true,
+  "notes": [
+    "Each division needs at least four units other than skirmishers, and may hold up to half as many skirmishers as other infantry.",
+    "The army's general is one of the division commanders, and leads his division too; a named hero can lead only once. Named heroes cost nothing.",
+    "Teulu infantry and cavalry, one unit of each at most, must be in the general's division.",
+    "At least half the infantry other than skirmishers must be Priodaur.",
+    "Up to half the Bonnedig may swap their javelins for bows.",
+    "The army may be led by Piebio Clafrog (Age of Arthur) or a tyrant whose Leadership and Fighting Value are rolled; the builder counts the tyrant at Leadership 7, the lowest.",
+    "Allied divisions, no more than half the army's divisions, are built from their own list here and added in; an ally of another religion has its commander's Leadership 1 lower."
+  ],
+  "specialRules": [
+    "Christian: +1 combat attack against a pagan army.",
+    "Heroic Leadership: each commander is attached to a unit of his division and moves with it; he can give 'Follow me' only to that unit. If the general falls, every unit in the army takes a break test; if a division's commander falls, every unit in his division does.",
+    "Holy Icon: one Welsh commander (not a tyrant or Piebio) carries a holy icon, rolled on the table (page 44).",
+    "Heroic Last Charge: Teulu broken in hand-to-hand combat make one last attack at half their sustained value, rounding up, before they're removed."
+  ],
+  "alliesRules": [
+    {
+      "maxPercent": 50,
+      "byDivisions": true,
+      "nationIds": [
+        "arthurian-british",
+        "age-of-tyrants"
+      ],
+      "note": "a British force of the same age"
+    },
+    {
+      "maxPercent": 50,
+      "byDivisions": true,
+      "nationIds": [
+        "saxons",
+        "picts",
+        "scots-irish"
+      ],
+      "note": "if the army is led by Piebio Clafrog or a tyrant"
+    }
+  ]
+}

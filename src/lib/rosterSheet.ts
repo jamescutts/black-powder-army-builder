@@ -97,7 +97,10 @@ function allyText(rule: AlliesRule): string {
     .filter((name): name is string => name !== undefined);
   const source = names.length > 0 ? names.join(" or ") : rule.note;
   const extra = names.length > 0 && rule.note ? ` (${rule.note})` : "";
-  return `Up to ${rule.maxPercent}% of points from ${source}${extra}.`;
+  const share = rule.byDivisions
+    ? `${rule.maxPercent === 50 ? "half" : `${rule.maxPercent}%`} of the divisions`
+    : `${rule.maxPercent}% of points`;
+  return `Up to ${share} from ${source}${extra}.`;
 }
 
 function commander(nation: Nation, line: RosterUnitLine): SheetCommander | undefined {

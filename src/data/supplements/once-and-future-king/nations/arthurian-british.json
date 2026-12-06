@@ -1,0 +1,597 @@
+{
+  "id": "arthurian-british",
+  "name": "Arthurian British",
+  "blurb": "Arthur and his heroes: the Britons' mounted champions and spearmen against the Saxon invaders.",
+  "units": [
+    {
+      "id": "ab-commander",
+      "name": "Division Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Hero still to roll (The Gathering of Heroes)",
+          "cost": 0,
+          "staffRating": 8,
+          "special": [
+            "Rolled on The Gathering of Heroes table (page 18) before the battle: pick him here once rolled"
+          ]
+        },
+        {
+          "label": "Arthur (Leadership 10)",
+          "cost": 0,
+          "staffRating": 10,
+          "famous": true,
+          "name": "Arthur",
+          "special": [
+            "Fighting Value 4",
+            "Caliburn: an extra round of combat",
+            "Trained for War: a unit he joins gains Drilled"
+          ]
+        },
+        {
+          "label": "Agravain (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Agravain",
+          "special": [
+            "Fighting Value 3",
+            "The Hard Hand: a bonus attack die for each 6 in hand-to-hand combat"
+          ]
+        },
+        {
+          "label": "Auguselus, King of Albany (Leadership 9)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Auguselus, King of Albany",
+          "special": [
+            "Fighting Value 2",
+            "Re-rolls failed Rally and Follow Me orders",
+            "+1 Fighting Value against Picts and Scots"
+          ]
+        },
+        {
+          "label": "Bedevere (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Bedevere",
+          "special": [
+            "Fighting Value 3",
+            "Trusted Hand of the King: once a game, re-roll failed morale saves"
+          ]
+        },
+        {
+          "label": "Bors (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Bors",
+          "special": [
+            "Fighting Value 3",
+            "Warrior of Renown: a unit he joins gains Brave"
+          ]
+        },
+        {
+          "label": "Cador, Duke of Cornwall (Leadership 9)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Cador, Duke of Cornwall",
+          "special": [
+            "Fighting Value 2",
+            "Re-rolls failed Rally and Follow Me orders",
+            "+1 Fighting Value against the Irish"
+          ]
+        },
+        {
+          "label": "Ector (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Ector",
+          "special": [
+            "Fighting Value 3",
+            "Steady Hand: a unit he joins gains Steady"
+          ]
+        },
+        {
+          "label": "Gaheris (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Gaheris",
+          "special": [
+            "Fighting Value 3",
+            "Fiery Temper: a unit he joins gains Fanatic and Frenzied Charge (and must retreat, give ground or break as the rules say)"
+          ]
+        },
+        {
+          "label": "Galahad (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Galahad",
+          "special": [
+            "Fighting Value 3",
+            "Famed Gallantry: a unit he joins gains Elite"
+          ]
+        },
+        {
+          "label": "Gareth (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Gareth",
+          "special": [
+            "Fighting Value 3",
+            "Expert Duellist: re-roll attacks, +1 to hit an enemy commander"
+          ]
+        },
+        {
+          "label": "Gawain (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Gawain",
+          "special": [
+            "Fighting Value 1-6, rolled",
+            "Waxing & Waning Strength: his Fighting Value is a die roll",
+            "Healer: removes a casualty on a 6"
+          ]
+        },
+        {
+          "label": "Geraint, King of Dumnonia (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Geraint, King of Dumnonia",
+          "special": [
+            "Fighting Value 3",
+            "Re-rolls failed Rally and Follow Me orders",
+            "+1 Leadership against Saxons"
+          ]
+        },
+        {
+          "label": "Hoel, King of Brittany (Leadership 9)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Hoel, King of Brittany",
+          "special": [
+            "Fighting Value 2",
+            "Re-rolls failed Rally and Follow Me orders",
+            "+1 Fighting Value against Saxons"
+          ]
+        },
+        {
+          "label": "Kay (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Kay",
+          "special": [
+            "Fighting Value 3",
+            "Exceptionally Stubborn: an improved Stubborn for a unit he joins"
+          ]
+        },
+        {
+          "label": "Lamorak (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Lamorak",
+          "special": [
+            "Fighting Value 3",
+            "Martial Prowess: a unit he joins has +1 Stamina"
+          ]
+        },
+        {
+          "label": "Lancelot (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Lancelot",
+          "special": [
+            "Fighting Value 4",
+            "Greatest of Warriors: re-roll combat attacks; only hit on a 12"
+          ]
+        },
+        {
+          "label": "Percival (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Percival",
+          "special": [
+            "Fighting Value 3",
+            "Grail Hero: carries a holy icon"
+          ]
+        },
+        {
+          "label": "Tristan (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Tristan",
+          "special": [
+            "Fighting Value 3",
+            "Esteemed Warrior: a unit he joins gains Tough Fighters"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ab-medium-infantry",
+      "name": "British medium infantry",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Spears & shields",
+      "clash": "6",
+      "sustained": "6",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "cost": 23
+    },
+    {
+      "id": "ab-veterans",
+      "name": "British veteran infantry",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Spears & shields",
+      "clash": "7",
+      "sustained": "7",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "special": [
+        "Elite"
+      ],
+      "cost": 28
+    },
+    {
+      "id": "ab-veterans-heavy",
+      "name": "British veteran heavy infantry",
+      "category": "Infantry",
+      "type": "Heavy infantry",
+      "armament": "Spears & shields",
+      "clash": "7",
+      "sustained": "7",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Elite"
+      ],
+      "cost": 29
+    },
+    {
+      "id": "ab-bodyguard-foot",
+      "name": "British heavy infantry bodyguard",
+      "category": "Infantry",
+      "type": "Heavy infantry",
+      "armament": "Spears & shields",
+      "clash": "7",
+      "sustained": "7",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Elite",
+        "Tough Fighters"
+      ],
+      "cost": 30
+    },
+    {
+      "id": "ab-archers",
+      "name": "British light infantry archers",
+      "category": "Infantry",
+      "type": "Light infantry",
+      "armament": "Bows",
+      "clash": "3",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "6+",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 15
+    },
+    {
+      "id": "ab-skirmishers",
+      "name": "British skirmishers",
+      "category": "Infantry",
+      "type": "Skirmishers",
+      "armament": "Javelins",
+      "clash": "3",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 11
+    },
+    {
+      "id": "ab-skirmishing-archers",
+      "name": "British skirmishing archers",
+      "category": "Infantry",
+      "type": "Skirmishers",
+      "armament": "Bows",
+      "clash": "2",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 12
+    },
+    {
+      "id": "ab-heavy-cavalry",
+      "name": "British heavy cavalry",
+      "category": "Cavalry",
+      "type": "Heavy cavalry",
+      "armament": "Spears",
+      "clash": "9",
+      "sustained": "6",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Elite"
+      ],
+      "cost": 33
+    },
+    {
+      "id": "ab-bodyguard-horse",
+      "name": "British heavy cavalry bodyguard",
+      "category": "Cavalry",
+      "type": "Heavy cavalry",
+      "armament": "Spears",
+      "clash": "9",
+      "sustained": "6",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Elite",
+        "Tough Fighters"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "ab-light-cavalry",
+      "name": "British light cavalry",
+      "category": "Cavalry",
+      "type": "Light cavalry",
+      "armament": "Javelins or spears",
+      "clash": "5",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "4",
+      "special": [
+        "Feigned Flight",
+        "Small"
+      ],
+      "cost": 19
+    }
+  ],
+  "brigades": [
+    {
+      "id": "ab-division",
+      "name": "Division",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "ab-commander",
+      "slots": [
+        {
+          "label": "Infantry",
+          "unitIds": [
+            "ab-medium-infantry",
+            "ab-bodyguard-foot",
+            "ab-archers"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Skirmishers",
+          "unitIds": [
+            "ab-skirmishers",
+            "ab-skirmishing-archers"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Cavalry",
+          "unitIds": [
+            "ab-heavy-cavalry",
+            "ab-bodyguard-horse",
+            "ab-light-cavalry"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "maxBattalions": {
+        "max": 99,
+        "min": 4,
+        "countSlotIndices": [
+          0,
+          2
+        ],
+        "noun": "units other than skirmishers"
+      },
+      "atLeastAsMany": {
+        "unitIds": [
+          "ab-medium-infantry",
+          "ab-bodyguard-foot",
+          "ab-archers"
+        ],
+        "asUnitIds": [
+          "ab-skirmishers",
+          "ab-skirmishing-archers"
+        ],
+        "ratio": 2,
+        "label": "Up to half as many skirmishers as other infantry in the division"
+      },
+      "options": [
+        {
+          "id": "levies",
+          "label": "Levies",
+          "appliesTo": [
+            "ab-medium-infantry"
+          ],
+          "cost": -3,
+          "addSpecial": [
+            "Levy"
+          ],
+          "group": "quality",
+          "limit": {
+            "armyWide": true,
+            "share": {
+              "unitIds": [
+                "ab-medium-infantry"
+              ],
+              "fraction": 0.5
+            }
+          }
+        },
+        {
+          "id": "veterans",
+          "label": "Veterans",
+          "appliesTo": [
+            "ab-medium-infantry"
+          ],
+          "swapTo": {
+            "ab-medium-infantry": "ab-veterans"
+          },
+          "group": "quality",
+          "limit": {
+            "max": 1,
+            "armyWide": true,
+            "sharedWith": [
+              "veterans-heavy"
+            ]
+          }
+        },
+        {
+          "id": "veterans-heavy",
+          "label": "Veterans, heavy infantry",
+          "appliesTo": [
+            "ab-medium-infantry"
+          ],
+          "swapTo": {
+            "ab-medium-infantry": "ab-veterans-heavy"
+          },
+          "group": "quality",
+          "limit": {
+            "max": 1,
+            "armyWide": true,
+            "sharedWith": [
+              "veterans"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "ab-skirmishers",
+        "ab-skirmishing-archers",
+        "ab-heavy-cavalry",
+        "ab-bodyguard-horse",
+        "ab-light-cavalry"
+      ],
+      "perUnitIds": [
+        "ab-medium-infantry",
+        "ab-bodyguard-foot",
+        "ab-archers"
+      ],
+      "ratio": 1,
+      "each": 1,
+      "perLabel": "infantry unit (not skirmishers)",
+      "label": "skirmisher or cavalry unit"
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "ab-bodyguard-foot",
+        "ab-bodyguard-horse"
+      ],
+      "max": 1,
+      "label": "bodyguard unit"
+    },
+    {
+      "unitIds": [
+        "ab-archers"
+      ],
+      "max": 1,
+      "label": "unit of light infantry archers"
+    }
+  ],
+  "generalDivisionOnly": {
+    "unitIds": [
+      "ab-bodyguard-foot",
+      "ab-bodyguard-horse"
+    ],
+    "label": "The bodyguard"
+  },
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ]
+  },
+  "generalLeadsBrigade": true,
+  "upgradesModelled": true,
+  "notes": [
+    "Each division needs at least four units other than skirmishers, and may hold up to half as many skirmishers as other infantry.",
+    "The army's general is one of the division commanders, and leads his division too; a named hero can lead only once. Named heroes cost nothing.",
+    "At least half the army's units must be infantry other than skirmishers.",
+    "One bodyguard at most, in the general's division and attached to him: on foot for the infantry bodyguard, mounted for the cavalry.",
+    "Only one British heavy infantry unit in the army: the bodyguard or a heavy veteran unit, not both.",
+    "Up to half the medium infantry may be levies (-3 points), and one unit veterans (+5), who may be heavy infantry (+1 more).",
+    "The general is a hero of your choice; the other divisions' heroes are rolled on The Gathering of Heroes table (page 18). Pick each once rolled.",
+    "Merlin and the Ladies of Arthur's court (Guinevere, Morgan le Fay, Morgause) may join on a die roll, if the players agree (pages 24-27).",
+    "Allied divisions, no more than half the army's divisions, are built from their own list here and added in; an ally of another religion has its commander's Leadership 1 lower."
+  ],
+  "specialRules": [
+    "Christian: +1 combat attack against a pagan army.",
+    "Heroic Leadership: each commander is attached to a unit of his division and moves with it; he can give 'Follow me' only to that unit. If the general falls, every unit in the army takes a break test; if a division's commander falls, every unit in his division does."
+  ],
+  "alliesRules": [
+    {
+      "maxPercent": 50,
+      "byDivisions": true,
+      "note": "Welsh divisions, or one Scots division led by Fergus Mór"
+    }
+  ]
+}

@@ -28,7 +28,7 @@ function AllyRuleItem({ rule }: { rule: AlliesRule }) {
 
   return (
     <List.Item>
-      Up to {rule.maxPercent}% of points from{" "}
+      {rule.byDivisions ? `Up to ${rule.maxPercent === 50 ? "half" : `${rule.maxPercent}%`} of the divisions from` : `Up to ${rule.maxPercent}% of points from`}{" "}
       {names.length > 0 ? joinNodes(names, " or ") : rule.note}
       {names.length > 0 && rule.note && <> ({rule.note})</>}.
     </List.Item>

@@ -115,6 +115,14 @@ import wsIkkoIkki from "./supplements/wars-of-the-samurai/nations/ikko-ikki.json
 import wsShinobiOfIga from "./supplements/wars-of-the-samurai/nations/shinobi-of-iga.json";
 import warsOfTheRosesSupplement from "./supplements/the-wars-of-the-roses/supplement.json";
 import wrWarsOfTheRoses from "./supplements/the-wars-of-the-roses/nations/wars-of-the-roses.json";
+import onceAndFutureKingSupplement from "./supplements/once-and-future-king/supplement.json";
+import okArthurianBritish from "./supplements/once-and-future-king/nations/arthurian-british.json";
+import okAgeOfTyrants from "./supplements/once-and-future-king/nations/age-of-tyrants.json";
+import okSaxons from "./supplements/once-and-future-king/nations/saxons.json";
+import okPicts from "./supplements/once-and-future-king/nations/picts.json";
+import okScotsIrish from "./supplements/once-and-future-king/nations/scots-irish.json";
+import okWelsh from "./supplements/once-and-future-king/nations/welsh.json";
+import okRomans from "./supplements/once-and-future-king/nations/romans.json";
 
 type NationSource = Omit<Nation, "supplementId">;
 
@@ -145,6 +153,7 @@ export const allSupplements: Supplement[] = [
   toKillAKingSupplement as Supplement,
   warsOfTheSamuraiSupplement as Supplement,
   warsOfTheRosesSupplement as Supplement,
+  onceAndFutureKingSupplement as Supplement,
 ];
 
 /** The supplements listed for everyone: in the picker, on the home page, in search and the sitemap */
@@ -258,6 +267,16 @@ const warsOfTheSamuraiNations = withSupplement("wars-of-the-samurai", [
 
 const warsOfTheRosesNations = withSupplement("the-wars-of-the-roses", [wrWarsOfTheRoses] as unknown as NationSource[]);
 
+const onceAndFutureKingNations = withSupplement("once-and-future-king", [
+  okArthurianBritish,
+  okAgeOfTyrants,
+  okSaxons,
+  okPicts,
+  okScotsIrish,
+  okWelsh,
+  okRomans,
+] as unknown as NationSource[]);
+
 /** Every army list, those of supplements in preview included */
 export const allNations: Nation[] = [
   ...clashOfEaglesNations,
@@ -269,6 +288,7 @@ export const allNations: Nation[] = [
   ...toKillAKingNations,
   ...warsOfTheSamuraiNations,
   ...warsOfTheRosesNations,
+  ...onceAndFutureKingNations,
 ];
 
 /** The army lists listed for everyone: not those of a supplement in preview */
@@ -367,14 +387,6 @@ export const upcomingSupplements: Supplement[] = [
     blurb: "Hail Caesar supplement covering the Dark Ages in the British Isles, around AD 400-1000, from Badon Hill to Brunanburh.",
     year: 400,
     link: { label: "Shield Wall at Warlord Games", url: "https://store.warlordgames.com/products/shieldwall-pdf" },
-  },
-  {
-    id: "once-and-future-king",
-    ruleset: "hail-caesar",
-    name: "Once and Future King",
-    blurb: "Hail Caesar supplement covering Arthurian Britain: the Britons against Saxons, Picts, Scots and Irish, from Arthur's twelve battles to Camlann.",
-    year: 450,
-    link: { label: "Once and Future King at Warlord Games", url: "https://store.warlordgames.com/products/once-and-future-king-hail-caesar-supplement-with-agravain-special-miniature" },
   },
   {
     id: "last-argument-of-kings",

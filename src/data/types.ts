@@ -349,9 +349,11 @@ export interface BrigadeType {
   options?: UnitOption[];
   /**
    * The brigade must have at least as many of `unitIds` as of `asUnitIds`, e.g. Austria's Advanced
-   * Guard, whose "infantry battalions must equal or exceed the number of cavalry regiments"
+   * Guard, whose "infantry battalions must equal or exceed the number of cavalry regiments". With `ratio`, at
+   * least that many times as many, e.g. Once & Future King's "up to half as many skirmisher units as
+   * non-skirmisher infantry" → ratio 2
    */
-  atLeastAsMany?: { unitIds: string[]; asUnitIds: string[]; label: string };
+  atLeastAsMany?: { unitIds: string[]; asUnitIds: string[]; label: string; ratio?: number };
   /**
    * Brigade types this one can't be taken alongside, e.g. Prussia 1815's "You may choose between
    * Cavalry Brigades or Landwehr Cavalry Brigades"
@@ -490,6 +492,11 @@ export interface NationAttribution {
 export interface AlliesRule {
   /** Max percentage of the army's total points that may be spent on allies under this rule */
   maxPercent: number;
+  /**
+   * Counted by divisions, not points: up to `maxPercent` of the army's divisions may be allies, e.g. Once & Future
+   * King's "The total number of allied divisions an army can have is equal to half the total number of divisions"
+   */
+  byDivisions?: boolean;
   /** Ids (from this data set) of the nations eligible as allies under this rule */
   nationIds?: string[];
   /**
@@ -619,6 +626,11 @@ export interface Nation {
    * Generals): the player picks which brigade's commander he is
    */
   generalLeadsBrigade?: boolean;
+  /**
+   * Units only the general's own division may hold, where the general leads one (`generalLeadsBrigade`), e.g.
+   * Once & Future King's "Units of Teulu infantry and cavalry must be placed in the general's division"
+   */
+  generalDivisionOnly?: { unitIds: string[]; label: string };
   /**
    * The list's period has no "Any" and no default: the player picks one before anything else, as the Wars of
    * the Roses' side decides which nobles can lead

@@ -632,7 +632,7 @@ function rulesIssues(nation: Nation, roster: RosterState): ValidationIssue[] {
     if (bt.atLeastAsMany) {
       const have = countUnitsInInstance(bi, bt.atLeastAsMany.unitIds);
       const against = countUnitsInInstance(bi, bt.atLeastAsMany.asUnitIds);
-      if (against > have) {
+      if (against * (bt.atLeastAsMany.ratio ?? 1) > have) {
         issues.push({ level: "error", brigadeKey: bi.key, message: `${bt.name}: ${bt.atLeastAsMany.label} (have ${have} against ${against})` });
       }
     }
@@ -710,6 +710,22 @@ function rulesIssues(nation: Nation, roster: RosterState): ValidationIssue[] {
 
   // ─── Army-wide unit ratio caps (e.g. 1 Light battery per 6 battalions) ─────
   // ─── Units limited across the army, whichever brigade types they're in ───
+  // Units only the general's own division may hold (Once & Future King's bodyguards, Gesith and Teulu)
+  const ownOnly = nation.generalDivisionOnly;
+  if (nation.generalLeadsBrigade && ownOnly && roster.generalBrigadeKey) {
+    for (const bi of roster.brigadeInstances) {
+      if (bi.key === roster.generalBrigadeKey) continue;
+      const have = countUnitsInArmy([bi], ownOnly.unitIds);
+      if (have > 0) {
+        issues.push({
+          level: "error",
+          brigadeKey: bi.key,
+          message: `${ownOnly.label} may only be in the general's ${termsFor(nation).brigade} (have ${have})`,
+        });
+      }
+    }
+  }
+
   for (const cap of nation.armyUnitCaps ?? []) {
     if (!limitInPeriod(cap.periods, roster.period)) continue;
     const have = countUnitsInArmy(roster.brigadeInstances, cap.unitIds);
