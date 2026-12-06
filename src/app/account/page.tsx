@@ -5,7 +5,7 @@ import { pageMeta } from "@/lib/meta";
 // Signing in and out happens in the browser, so the page itself is the same for everyone
 export const metadata: Metadata = {
   ...pageMeta({
-    title: "Account",
+    title: "My account",
     description: "Sign in to Army Builder with a link sent to your email.",
     path: "/account",
   }),

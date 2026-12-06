@@ -274,7 +274,7 @@ export function MyArmies() {
  * divided, with buttons to build from it, to open the historical campaigns written from it, and to lock it again.
  * Nothing when there are none, which is so for almost everyone.
  */
-function UnlockedPreviews() {
+export function UnlockedPreviews() {
   const unlocked = useUnlockedPreviews();
   const inAccount = useSyncStatus() !== "off";
   const books = allSupplements.filter((s) => s.preview && unlocked?.has(s.preview));
