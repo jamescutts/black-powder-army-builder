@@ -1,0 +1,929 @@
+{
+  "id": "date",
+  "name": "Date Clan",
+  "blurb": "The Date of the north under the one-eyed dragon, Masamune: fierce charges and the great nodachi.",
+  "flagFile": "/flags/kamon-date.svg",
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "periods": [
+    {
+      "id": "early",
+      "label": "Before 1575",
+      "years": "to Nagashino"
+    },
+    {
+      "id": "late",
+      "label": "After 1575",
+      "years": "from Nagashino"
+    }
+  ],
+  "periodRequired": true,
+  "units": [
+    {
+      "id": "wsd-soutaisho",
+      "name": "Soutaishō",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "special": [
+        "Commander-in-chief"
+      ],
+      "variants": [
+        {
+          "label": "Random Command Rating: 8 on 1-3, 9 on 4-6",
+          "cost": 40,
+          "staffRating": 8
+        }
+      ]
+    },
+    {
+      "id": "wsd-taisho",
+      "name": "Taishō",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "special": [
+        "Leads a sonae"
+      ],
+      "variants": [
+        {
+          "label": "Command Rating 8",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Command Rating 7",
+          "cost": 20,
+          "staffRating": 7
+        }
+      ]
+    },
+    {
+      "id": "wsd-hatamoto-horse",
+      "name": "Hatamoto (horse)",
+      "category": "Cavalry",
+      "type": "Horse",
+      "armament": "Yari, sword",
+      "handToHand": "9",
+      "morale": "3+",
+      "stamina": "4",
+      "special": [
+        "Elite 3+",
+        "Fanatics",
+        "Hatamoto",
+        "Tough Fighters"
+      ],
+      "cost": 37
+    },
+    {
+      "id": "wsd-hatamoto-foot",
+      "name": "Hatamoto (foot)",
+      "category": "Infantry",
+      "type": "Infantry Battle Line",
+      "armament": "Yari, sword",
+      "handToHand": "6",
+      "morale": "3+",
+      "stamina": "4",
+      "special": [
+        "Elite 3+",
+        "Fanatics",
+        "Hatamoto",
+        "Swordsmen",
+        "Tough Fighters"
+      ],
+      "cost": 28
+    },
+    {
+      "id": "wsd-samurai-horse",
+      "name": "Samurai horsemen or mounted sōhei",
+      "category": "Cavalry",
+      "type": "Horse",
+      "armament": "Yari, sword",
+      "handToHand": "9",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Brave",
+        "Tough Fighters",
+        "Valiant"
+      ],
+      "cost": 56
+    },
+    {
+      "id": "wsd-samurai-yumi",
+      "name": "Foot samurai with yumi",
+      "category": "Infantry",
+      "type": "Infantry Battle Line",
+      "armament": "Yumi, sword",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Bows",
+        "Brave",
+        "Swordsmen",
+        "Tough Fighters",
+        "Valiant"
+      ],
+      "cost": 53
+    },
+    {
+      "id": "wsd-samurai-yari",
+      "name": "Foot samurai with yari",
+      "category": "Infantry",
+      "type": "Infantry Battle Line",
+      "armament": "Yari, sword",
+      "handToHand": "6",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Brave",
+        "Swordsmen",
+        "Tough Fighters",
+        "Valiant"
+      ],
+      "cost": 47
+    },
+    {
+      "id": "wsd-ronin",
+      "name": "Rōnin",
+      "category": "Infantry",
+      "type": "Infantry Battle Line",
+      "armament": "Yari, sword",
+      "handToHand": "6",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Mercenary",
+        "Swordsmen",
+        "Tough Fighters"
+      ],
+      "cost": 37
+    },
+    {
+      "id": "wsd-sohei",
+      "name": "Sōhei",
+      "category": "Infantry",
+      "type": "Infantry Battle Line",
+      "armament": "Naginata, sword",
+      "handToHand": "6",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Double-handed Infantry Arms",
+        "Elite 5+",
+        "Fanatics",
+        "Tough Fighters"
+      ],
+      "cost": 46
+    },
+    {
+      "id": "wsd-sohei-yumi",
+      "name": "Sōhei with yumi",
+      "category": "Infantry",
+      "type": "Infantry Battle Line",
+      "armament": "Naginata, sword, yumi",
+      "handToHand": "6",
+      "shooting": "1",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Double-handed Infantry Arms",
+        "Elite 5+",
+        "Fanatics",
+        "Tough Fighters"
+      ],
+      "cost": 48
+    },
+    {
+      "id": "wsd-sohei-teppo",
+      "name": "Sōhei with teppō",
+      "category": "Infantry",
+      "type": "Infantry Battle Line",
+      "armament": "Naginata, sword, teppō",
+      "handToHand": "6",
+      "shooting": "1",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Double-handed Infantry Arms",
+        "Elite 5+",
+        "Fanatics",
+        "Tough Fighters"
+      ],
+      "cost": 49
+    },
+    {
+      "id": "wsd-ashigaru-yari",
+      "name": "Ashigaru with yari",
+      "category": "Infantry",
+      "type": "Infantry Battle Line",
+      "armament": "Yari, sword",
+      "handToHand": "5",
+      "morale": "5+",
+      "stamina": "4",
+      "special": [
+        "Nagae Yari"
+      ],
+      "cost": 29
+    },
+    {
+      "id": "wsd-ashigaru-teppo",
+      "name": "Ashigaru with teppō",
+      "category": "Infantry",
+      "type": "Infantry Battle Line",
+      "armament": "Teppō",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "cost": 27
+    },
+    {
+      "id": "wsd-ashigaru-teppo-skirm",
+      "name": "Ashigaru skirmishers with teppō",
+      "category": "Infantry",
+      "type": "Infantry Skirmishers",
+      "armament": "Teppō",
+      "handToHand": "1",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "2",
+      "special": [
+        "Small"
+      ],
+      "cost": 19
+    },
+    {
+      "id": "wsd-ashigaru-yumi",
+      "name": "Ashigaru with yumi",
+      "category": "Infantry",
+      "type": "Infantry Battle Line",
+      "armament": "Yumi",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Bows"
+      ],
+      "cost": 24
+    },
+    {
+      "id": "wsd-ashigaru-yumi-skirm",
+      "name": "Ashigaru skirmishers with yumi",
+      "category": "Infantry",
+      "type": "Infantry Skirmishers",
+      "armament": "Yumi",
+      "handToHand": "1",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "2",
+      "special": [
+        "Bows",
+        "Small"
+      ],
+      "cost": 17
+    },
+    {
+      "id": "wsd-ozutsu",
+      "name": "Ōzutsu",
+      "category": "Artillery",
+      "type": "Artillery (Ordnance)",
+      "armament": "Light Cannon",
+      "handToHand": "2",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 17
+    },
+    {
+      "id": "wsd-taiho",
+      "name": "Taihō",
+      "category": "Artillery",
+      "type": "Artillery (Ordnance)",
+      "armament": "Medium Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 21
+    },
+    {
+      "id": "wsd-stratagem-ambush",
+      "name": "Ambush",
+      "category": "Support",
+      "type": "Stratagem",
+      "armament": "-",
+      "special": [
+        "Before deployment, write down a piece of concealing terrain in your half of the table where one unit hides, with Marauders. It's revealed when an enemy comes within one of its moves, and may shoot at or charge one of them at once."
+      ],
+      "cost": 25
+    },
+    {
+      "id": "wsd-stratagem-feigned-retreat",
+      "name": "Feigned Retreat",
+      "category": "Support",
+      "type": "Stratagem",
+      "armament": "-",
+      "special": [
+        "Once a game, one sonae moves until it's beyond 12\" of the enemy (disordered if it leaves a combat, unless its taishō passes a command roll). Enemy sonae that started within 12\" must pass a command roll or pursue one move."
+      ],
+      "cost": 25
+    },
+    {
+      "id": "wsd-stratagem-flank-march",
+      "name": "Flank March",
+      "category": "Support",
+      "type": "Stratagem",
+      "armament": "-",
+      "special": [
+        "One sonae starts off the table. From the second turn the soutaishō may roll to bring it on at a point on any edge the next turn (the enemy picks the point on a blunder)."
+      ],
+      "cost": 25
+    },
+    {
+      "id": "wsd-stratagem-forced-march",
+      "name": "Forced March",
+      "category": "Support",
+      "type": "Stratagem",
+      "armament": "-",
+      "special": [
+        "Your deployment zone is 6\" deeper."
+      ],
+      "cost": 15
+    },
+    {
+      "id": "wsd-stratagem-local-guides",
+      "name": "Local Guides",
+      "category": "Support",
+      "type": "Stratagem",
+      "armament": "-",
+      "special": [
+        "Pick one piece of terrain: your army moves through it as open ground."
+      ],
+      "cost": 15
+    },
+    {
+      "id": "wsd-stratagem-one-night-castle",
+      "name": "One-Night Castle",
+      "category": "Support",
+      "type": "Stratagem",
+      "armament": "-",
+      "special": [
+        "Before deployment, place a small wooden building up to 6\" by 6\" in your deployment zone (2+D6 structure points with Walls & Breaches)."
+      ],
+      "cost": 25
+    },
+    {
+      "id": "wsd-stratagem-scouts",
+      "name": "Scouts",
+      "category": "Support",
+      "type": "Stratagem",
+      "armament": "-",
+      "special": [
+        "Choose who deploys first. If both armies have Scouts, neither does."
+      ],
+      "cost": 15
+    },
+    {
+      "id": "wsd-stratagem-woodpecker-force",
+      "name": "Woodpecker Force",
+      "category": "Support",
+      "type": "Stratagem",
+      "armament": "-",
+      "special": [
+        "A unit hides in cover anywhere outside the enemy's deployment area. When an enemy unit comes within 12\", its taishō rolls: on a failure his units within 12\" take a break test, and the nearest steady one must charge it."
+      ],
+      "cost": 25
+    },
+    {
+      "id": "wsd-shinobi",
+      "name": "Shinobi",
+      "category": "Support",
+      "type": "Shinobi",
+      "armament": "-",
+      "special": [
+        "Shinobi: before deployment, assign shinobi models to secret missions (assassination, counter-espionage, distraction, misdirection, sabotage, sedition, spying)."
+      ],
+      "variants": [
+        {
+          "label": "1 shinobi",
+          "cost": 5
+        },
+        {
+          "label": "2 shinobi",
+          "cost": 10
+        },
+        {
+          "label": "3 shinobi",
+          "cost": 15
+        },
+        {
+          "label": "4 shinobi",
+          "cost": 20
+        },
+        {
+          "label": "5 shinobi",
+          "cost": 25
+        },
+        {
+          "label": "6 shinobi",
+          "cost": 30
+        },
+        {
+          "label": "7 shinobi",
+          "cost": 35
+        },
+        {
+          "label": "8 shinobi",
+          "cost": 40
+        },
+        {
+          "label": "9 shinobi",
+          "cost": 45
+        },
+        {
+          "label": "10 shinobi",
+          "cost": 50
+        },
+        {
+          "label": "11 shinobi",
+          "cost": 55
+        },
+        {
+          "label": "12 shinobi",
+          "cost": 60
+        }
+      ]
+    }
+  ],
+  "brigades": [
+    {
+      "id": "wsd-hatamoto",
+      "name": "Hatamoto",
+      "min": 1,
+      "max": 1,
+      "slots": [
+        {
+          "label": "Hatamoto",
+          "unitIds": [
+            "wsd-hatamoto-horse",
+            "wsd-hatamoto-foot"
+          ],
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "note": "The daimyō's bodyguard, with the soutaishō",
+      "options": [
+        {
+          "id": "uma-jirushi",
+          "label": "Uma-jirushi",
+          "cost": 5,
+          "appliesTo": [
+            "wsd-hatamoto-horse",
+            "wsd-hatamoto-foot"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "addSpecial": [
+            "Uma-jirushi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wsd-sonae",
+      "name": "Sonae",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "wsd-taisho",
+      "slots": [
+        {
+          "label": "Horse",
+          "unitIds": [
+            "wsd-samurai-horse"
+          ],
+          "min": 0,
+          "max": 1
+        },
+        {
+          "label": "Infantry",
+          "unitIds": [
+            "wsd-samurai-yumi",
+            "wsd-samurai-yari",
+            "wsd-ronin",
+            "wsd-sohei",
+            "wsd-sohei-yumi",
+            "wsd-sohei-teppo",
+            "wsd-ashigaru-yari",
+            "wsd-ashigaru-teppo",
+            "wsd-ashigaru-yumi"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Skirmishers",
+          "unitIds": [
+            "wsd-ashigaru-teppo-skirm",
+            "wsd-ashigaru-yumi-skirm"
+          ],
+          "min": 0,
+          "max": 2,
+          "requiresBrigadeCount": {
+            "unitIds": [
+              "wsd-samurai-yumi",
+              "wsd-samurai-yari",
+              "wsd-ronin",
+              "wsd-sohei",
+              "wsd-sohei-yumi",
+              "wsd-sohei-teppo",
+              "wsd-ashigaru-yari",
+              "wsd-ashigaru-teppo",
+              "wsd-ashigaru-yumi"
+            ],
+            "min": 1
+          }
+        }
+      ],
+      "maxBattalions": {
+        "max": 99,
+        "min": 3,
+        "noun": "units"
+      },
+      "note": "At least 3 units; up to one horse, and two skirmishers if it has other infantry",
+      "options": [
+        {
+          "id": "naginata",
+          "label": "Naginata or nodachi",
+          "cost": 2,
+          "appliesTo": [
+            "wsd-samurai-yari"
+          ],
+          "addSpecial": [
+            "Double-handed Infantry Arms"
+          ],
+          "group": "arms"
+        },
+        {
+          "id": "stockade",
+          "label": "Improvised stockade",
+          "cost": 5,
+          "appliesTo": [
+            "wsd-ashigaru-teppo",
+            "wsd-ashigaru-yumi"
+          ],
+          "addSpecial": [
+            "Stockade"
+          ]
+        },
+        {
+          "id": "nodachi-free",
+          "label": "Nodachi (free)",
+          "cost": 0,
+          "appliesTo": [
+            "wsd-samurai-yumi",
+            "wsd-samurai-yari"
+          ],
+          "limit": {
+            "max": 4,
+            "armyWide": true
+          },
+          "addSpecial": [
+            "Double-handed Infantry Arms"
+          ],
+          "group": "arms"
+        },
+        {
+          "id": "eager",
+          "label": "Eager",
+          "cost": 3,
+          "appliesTo": [
+            "wsd-samurai-horse",
+            "wsd-samurai-yumi",
+            "wsd-samurai-yari"
+          ],
+          "addSpecial": [
+            "Eager"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wsd-horse-sonae",
+      "name": "Horse Sonae",
+      "min": 0,
+      "max": 20,
+      "commanderUnitId": "wsd-taisho",
+      "slots": [
+        {
+          "label": "Horse",
+          "unitIds": [
+            "wsd-samurai-horse"
+          ],
+          "min": 3,
+          "max": 99
+        }
+      ],
+      "note": "All horse: at least 3 units",
+      "options": [
+        {
+          "id": "eager",
+          "label": "Eager",
+          "cost": 3,
+          "appliesTo": [
+            "wsd-samurai-horse"
+          ],
+          "addSpecial": [
+            "Eager"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wsd-artillery-sonae",
+      "name": "Artillery Sonae",
+      "min": 0,
+      "max": 1,
+      "commanderUnitId": "wsd-taisho",
+      "slots": [
+        {
+          "label": "Artillery",
+          "unitIds": [
+            "wsd-ozutsu",
+            "wsd-taiho"
+          ],
+          "min": 1,
+          "max": 2,
+          "periodOverrides": {
+            "late": {
+              "max": 4
+            }
+          }
+        }
+      ],
+      "note": "Up to 2 artillery units in the army (4 in one or two sonae after 1575)",
+      "periodOverrides": {
+        "late": {
+          "max": 2
+        }
+      }
+    },
+    {
+      "id": "wsd-stratagems",
+      "name": "Stratagems & Shinobi",
+      "min": 0,
+      "max": 1,
+      "slots": [
+        {
+          "label": "Stratagems",
+          "unitIds": [
+            "wsd-stratagem-ambush",
+            "wsd-stratagem-feigned-retreat",
+            "wsd-stratagem-flank-march",
+            "wsd-stratagem-forced-march",
+            "wsd-stratagem-local-guides",
+            "wsd-stratagem-one-night-castle",
+            "wsd-stratagem-scouts",
+            "wsd-stratagem-woodpecker-force"
+          ],
+          "min": 0,
+          "max": 8,
+          "unitLimits": [
+            {
+              "unitId": "wsd-stratagem-ambush",
+              "max": 1
+            },
+            {
+              "unitId": "wsd-stratagem-feigned-retreat",
+              "max": 1
+            },
+            {
+              "unitId": "wsd-stratagem-flank-march",
+              "max": 1
+            },
+            {
+              "unitId": "wsd-stratagem-forced-march",
+              "max": 1
+            },
+            {
+              "unitId": "wsd-stratagem-local-guides",
+              "max": 1
+            },
+            {
+              "unitId": "wsd-stratagem-one-night-castle",
+              "max": 1
+            },
+            {
+              "unitId": "wsd-stratagem-scouts",
+              "max": 1
+            },
+            {
+              "unitId": "wsd-stratagem-woodpecker-force",
+              "max": 1
+            }
+          ]
+        },
+        {
+          "label": "Shinobi",
+          "unitIds": [
+            "wsd-shinobi"
+          ],
+          "min": 0,
+          "max": 1
+        }
+      ],
+      "maxBattalions": {
+        "max": 50,
+        "countSlotIndices": [
+          0
+        ],
+        "weights": {
+          "wsd-stratagem-ambush": 25,
+          "wsd-stratagem-feigned-retreat": 25,
+          "wsd-stratagem-flank-march": 25,
+          "wsd-stratagem-forced-march": 15,
+          "wsd-stratagem-local-guides": 15,
+          "wsd-stratagem-one-night-castle": 25,
+          "wsd-stratagem-scouts": 15,
+          "wsd-stratagem-woodpecker-force": 25
+        },
+        "noun": "points of stratagems"
+      },
+      "note": "Up to 50 points of stratagems, each at most once"
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "wsd-hatamoto-horse",
+        "wsd-samurai-horse",
+        "wsd-ashigaru-teppo-skirm",
+        "wsd-ashigaru-yumi-skirm",
+        "wsd-ozutsu",
+        "wsd-taiho"
+      ],
+      "share": {
+        "of": [
+          "wsd-hatamoto-horse",
+          "wsd-hatamoto-foot",
+          "wsd-samurai-horse",
+          "wsd-samurai-yumi",
+          "wsd-samurai-yari",
+          "wsd-ronin",
+          "wsd-sohei",
+          "wsd-sohei-yumi",
+          "wsd-sohei-teppo",
+          "wsd-ashigaru-yari",
+          "wsd-ashigaru-teppo",
+          "wsd-ashigaru-teppo-skirm",
+          "wsd-ashigaru-yumi",
+          "wsd-ashigaru-yumi-skirm",
+          "wsd-ozutsu",
+          "wsd-taiho"
+        ],
+        "fraction": 0.25
+      },
+      "label": "horse, skirmishers or artillery"
+    },
+    {
+      "unitIds": [
+        "wsd-hatamoto-foot",
+        "wsd-samurai-yumi",
+        "wsd-samurai-yari",
+        "wsd-ronin",
+        "wsd-sohei",
+        "wsd-sohei-yumi",
+        "wsd-sohei-teppo"
+      ],
+      "share": {
+        "of": [
+          "wsd-hatamoto-foot",
+          "wsd-samurai-yumi",
+          "wsd-samurai-yari",
+          "wsd-ronin",
+          "wsd-sohei",
+          "wsd-sohei-yumi",
+          "wsd-sohei-teppo",
+          "wsd-ashigaru-yari",
+          "wsd-ashigaru-teppo",
+          "wsd-ashigaru-teppo-skirm",
+          "wsd-ashigaru-yumi",
+          "wsd-ashigaru-yumi-skirm"
+        ],
+        "fraction": 0.5,
+        "ofLabel": "infantry"
+      },
+      "label": "samurai, rōnin, sōhei or hatamoto"
+    },
+    {
+      "unitIds": [
+        "wsd-ashigaru-teppo",
+        "wsd-ashigaru-teppo-skirm"
+      ],
+      "share": {
+        "of": [
+          "wsd-ashigaru-yari",
+          "wsd-ashigaru-teppo",
+          "wsd-ashigaru-teppo-skirm",
+          "wsd-ashigaru-yumi",
+          "wsd-ashigaru-yumi-skirm"
+        ],
+        "fraction": 0.25,
+        "ofLabel": "ashigaru"
+      },
+      "periods": [
+        "early"
+      ],
+      "label": "armed with teppō"
+    },
+    {
+      "unitIds": [
+        "wsd-ashigaru-teppo",
+        "wsd-ashigaru-teppo-skirm"
+      ],
+      "share": {
+        "of": [
+          "wsd-ashigaru-yari",
+          "wsd-ashigaru-teppo",
+          "wsd-ashigaru-teppo-skirm",
+          "wsd-ashigaru-yumi",
+          "wsd-ashigaru-yumi-skirm"
+        ],
+        "fraction": 0.5,
+        "ofLabel": "ashigaru"
+      },
+      "periods": [
+        "late"
+      ],
+      "label": "armed with teppō"
+    },
+    {
+      "unitIds": [
+        "wsd-ozutsu",
+        "wsd-taiho"
+      ],
+      "max": 2,
+      "periods": [
+        "early"
+      ],
+      "label": "artillery"
+    },
+    {
+      "unitIds": [
+        "wsd-ozutsu",
+        "wsd-taiho"
+      ],
+      "max": 4,
+      "periods": [
+        "late"
+      ],
+      "label": "artillery"
+    },
+    {
+      "unitIds": [
+        "wsd-sohei",
+        "wsd-sohei-yumi",
+        "wsd-sohei-teppo"
+      ],
+      "max": 1,
+      "label": "sōhei"
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "Each sonae is led by a taishō and must have at least three units; the hatamoto stands outside every sonae with the soutaishō, and stratagems and shinobi models are bought as their own entry.",
+    "The soutaishō's Command Rating is rolled before the battle (8 on 1-3, 9 on 4-6): the builder counts him at 8.",
+    "Up to 50 points may be spent on stratagems, each at most once. Shinobi models may be bought for 5 points each if the players agree.",
+    "The book's shares of the army are checked as \"up to\" a share of it, rounding up: a quarter of the units for horse, skirmishers and artillery, half the infantry for samurai, rōnin and sōhei.",
+    "Dubious Loyalty, which a player may buy for one sonae at -5 points a model, isn't priced by the builder: take the points off yourself.",
+    "The soutaishō uses the Jinmaku rule.",
+    "Up to four units of samurai foot may have nodachi (Double-handed Infantry Arms) free, and samurai may be Eager (+3)."
+  ],
+  "specialRules": [
+    "Hatamoto: the daimyō's bodyguard stays within one move of the soutaishō, takes orders only from him, and attacks any enemy within 2\" of his jinmaku. If he's killed it attacks the nearest enemy until destroyed.",
+    "Uma-jirushi: with the hatamoto, it gives friendly units within 6\" +1 to their combat result. If the hatamoto is destroyed it's captured (3 VP), and the army takes -1 to its combat results until the end of its next turn.",
+    "Jinmaku: the soutaishō's screened headquarters. While he's inside, he rolls each turn for tsukai dice (two, four or six as he passes by 1, 2 or 3+), which let a taishō re-roll an order die; one more die for each 12\" past the first.",
+    "Nagae Yari: double hand-to-hand dice against horse to the front, and horse charging them from the front get no charge bonus (while steady). Not disordered by moving through or being moved through by friends, or by obstacles.",
+    "Challenges: after a successful order, a commander may challenge an enemy commander within 6\". Both roll a die and add their Command Rating; the higher by 2 or more takes the other's head. Refusing costs -1 Command Rating.",
+    "Dubious Loyalty: a sonae (one in the army) may take it for -5 points for its commander and each of its units. When it fails a whole-sonae order or blunders, roll: 4-5 it withdraws and idles for the turn, 6-7 it leaves the field.",
+    "Shinobi: before deployment, assign shinobi models to secret missions (assassination, counter-espionage, distraction, misdirection, sabotage, sedition, spying)."
+  ]
+}

@@ -98,6 +98,21 @@ import tkMontroseTraditional from "./supplements/to-kill-a-king/nations/montrose
 import tkIrishConfederate from "./supplements/to-kill-a-king/nations/irish-confederate.json";
 import tkAngloScots from "./supplements/to-kill-a-king/nations/anglo-scots.json";
 import tkOrmond from "./supplements/to-kill-a-king/nations/ormond.json";
+import warsOfTheSamuraiSupplement from "./supplements/wars-of-the-samurai/supplement.json";
+import wsSamuraiClan from "./supplements/wars-of-the-samurai/nations/samurai-clan.json";
+import wsOda from "./supplements/wars-of-the-samurai/nations/oda.json";
+import wsToyotomi from "./supplements/wars-of-the-samurai/nations/toyotomi.json";
+import wsMatsudaira from "./supplements/wars-of-the-samurai/nations/matsudaira.json";
+import wsTokugawa from "./supplements/wars-of-the-samurai/nations/tokugawa.json";
+import wsTakeda from "./supplements/wars-of-the-samurai/nations/takeda.json";
+import wsUesugi from "./supplements/wars-of-the-samurai/nations/uesugi.json";
+import wsHojo from "./supplements/wars-of-the-samurai/nations/hojo.json";
+import wsShimazu from "./supplements/wars-of-the-samurai/nations/shimazu.json";
+import wsMori from "./supplements/wars-of-the-samurai/nations/mori.json";
+import wsImagawa from "./supplements/wars-of-the-samurai/nations/imagawa.json";
+import wsDate from "./supplements/wars-of-the-samurai/nations/date.json";
+import wsIkkoIkki from "./supplements/wars-of-the-samurai/nations/ikko-ikki.json";
+import wsShinobiOfIga from "./supplements/wars-of-the-samurai/nations/shinobi-of-iga.json";
 
 type NationSource = Omit<Nation, "supplementId">;
 
@@ -126,6 +141,7 @@ export const allSupplements: Supplement[] = [
   bloodInTheSandsSupplement as Supplement,
   devilsPlaygroundSupplement as Supplement,
   toKillAKingSupplement as Supplement,
+  warsOfTheSamuraiSupplement as Supplement,
 ];
 
 /** The supplements listed for everyone: in the picker, on the home page, in search and the sitemap */
@@ -220,6 +236,23 @@ const toKillAKingNations = withSupplement("to-kill-a-king", [
   tkOrmond,
 ] as unknown as NationSource[]);
 
+const warsOfTheSamuraiNations = withSupplement("wars-of-the-samurai", [
+  wsSamuraiClan,
+  wsOda,
+  wsToyotomi,
+  wsMatsudaira,
+  wsTokugawa,
+  wsTakeda,
+  wsUesugi,
+  wsHojo,
+  wsShimazu,
+  wsMori,
+  wsImagawa,
+  wsDate,
+  wsIkkoIkki,
+  wsShinobiOfIga,
+] as unknown as NationSource[]);
+
 /** Every army list, those of supplements in preview included */
 export const allNations: Nation[] = [
   ...clashOfEaglesNations,
@@ -229,6 +262,7 @@ export const allNations: Nation[] = [
   ...bloodInTheSandsNations,
   ...devilsPlaygroundNations,
   ...toKillAKingNations,
+  ...warsOfTheSamuraiNations,
 ];
 
 /** The army lists listed for everyone: not those of a supplement in preview */
@@ -297,14 +331,6 @@ export const upcomingSupplements: Supplement[] = [
     year: 1593,
     link: { label: "The Highest Throne at Warlord Games", url: "https://store.warlordgames.com/products/digital-the-highest-throne-the-ottoman-wars-pike-shotte-pdf" },
   },
-  {
-    id: "wars-of-the-samurai",
-    ruleset: "pike-and-shotte",
-    name: "Wars of the Samurai",
-    blurb: "Pike & Shotte supplement covering the wars of Japan's Sengoku period: samurai, ashigaru pike and arquebus.",
-    year: 1467,
-    link: { label: "Wars of the Samurai at Warlord Games", url: "https://store.warlordgames.com/products/wars-of-the-samurai-pike-shotte-supplement-with-yasuke-the-black-samurai-special-miniature" },
-  },
 ];
 
 /** The id of the rule set a supplement is written for */
@@ -314,7 +340,8 @@ export function rulesetIdOf(supplement: Supplement): string {
 
 /** What an army list's rule set calls brigades, ratings and its army commander */
 export function termsFor(nation: Pick<Nation, "supplementId">): Terms {
-  return getRuleset(getSupplement(nation.supplementId)?.ruleset).terms;
+  const supplement = getSupplement(nation.supplementId);
+  return { ...getRuleset(supplement?.ruleset).terms, ...supplement?.terms };
 }
 
 /** A supplement's page, under its rule set's, e.g. /black-powder/clash-of-eagles */

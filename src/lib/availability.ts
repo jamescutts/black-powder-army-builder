@@ -79,7 +79,7 @@ export function armyUnitCapBlocked(nation: Nation, roster: RosterState, unitId: 
     if (cap.share) {
       const of = countUnitsInArmy(roster.brigadeInstances, cap.share.of) + (cap.share.of.includes(unitId) ? 1 : 0);
       if (have + 1 > shareOf(of, cap.share.fraction)) {
-        return `Up to ${fractionText(cap.share.fraction)} of the ${unitNoun(nation, cap.share.of, 2)} may be ${cap.label}`;
+        return `Up to ${fractionText(cap.share.fraction)} of the ${cap.share.ofLabel ?? unitNoun(nation, cap.share.of, 2)} may be ${cap.label}`;
       }
     }
   }

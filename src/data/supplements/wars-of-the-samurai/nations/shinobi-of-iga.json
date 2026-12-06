@@ -1,0 +1,562 @@
+{
+  "id": "shinobi-of-iga",
+  "name": "Shinobi of Iga",
+  "blurb": "The commoners of Iga Province, who fought the daimyō with ambush, stealth and subterfuge, until Nobunaga's invasion of 1581.",
+  "flagFile": "/flags/kamon-iga.svg",
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "units": [
+    {
+      "id": "wsg-soutaisho",
+      "name": "Soutaishō",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "special": [
+        "Commander-in-chief"
+      ],
+      "variants": [
+        {
+          "label": "Random Command Rating: 8 on 1-3, 9 on 4-6",
+          "cost": 40,
+          "staffRating": 8
+        }
+      ]
+    },
+    {
+      "id": "wsg-taisho",
+      "name": "Shinobi Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "special": [
+        "Leads a single unit",
+        "May not issue or be issued challenges"
+      ],
+      "variants": [
+        {
+          "label": "Command Rating 8",
+          "cost": 0,
+          "staffRating": 8
+        }
+      ]
+    },
+    {
+      "id": "wsg-samurai-yumi",
+      "name": "Foot samurai with yumi",
+      "category": "Infantry",
+      "type": "Infantry Battle Line",
+      "armament": "Yumi, sword",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Bows",
+        "Brave",
+        "Swordsmen",
+        "Tough Fighters",
+        "Valiant",
+        "Stubborn"
+      ],
+      "cost": 58
+    },
+    {
+      "id": "wsg-samurai-yari",
+      "name": "Foot samurai with yari",
+      "category": "Infantry",
+      "type": "Infantry Battle Line",
+      "armament": "Yari, sword",
+      "handToHand": "6",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Brave",
+        "Swordsmen",
+        "Tough Fighters",
+        "Valiant",
+        "Stubborn"
+      ],
+      "cost": 52
+    },
+    {
+      "id": "wsg-ronin",
+      "name": "Rōnin",
+      "category": "Infantry",
+      "type": "Infantry Battle Line",
+      "armament": "Yari, sword",
+      "handToHand": "6",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Mercenary",
+        "Swordsmen",
+        "Tough Fighters",
+        "Stubborn"
+      ],
+      "cost": 42
+    },
+    {
+      "id": "wsg-ashigaru-teppo",
+      "name": "Ashigaru with teppō",
+      "category": "Infantry",
+      "type": "Infantry Battle Line",
+      "armament": "Teppō",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "cost": 27
+    },
+    {
+      "id": "wsg-ashigaru-yumi",
+      "name": "Ashigaru with yumi",
+      "category": "Infantry",
+      "type": "Infantry Battle Line",
+      "armament": "Yumi",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Bows"
+      ],
+      "cost": 24
+    },
+    {
+      "id": "wsg-ashigaru-teppo-skirm",
+      "name": "Ashigaru skirmishers with teppō",
+      "category": "Infantry",
+      "type": "Infantry Skirmishers",
+      "armament": "Teppō",
+      "handToHand": "1",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "2",
+      "special": [
+        "Small",
+        "Fire and Evade",
+        "Sharpshooters",
+        "Stubborn"
+      ],
+      "cost": 29
+    },
+    {
+      "id": "wsg-ashigaru-yumi-skirm",
+      "name": "Ashigaru skirmishers with yumi",
+      "category": "Infantry",
+      "type": "Infantry Skirmishers",
+      "armament": "Yumi",
+      "handToHand": "1",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "2",
+      "special": [
+        "Bows",
+        "Small",
+        "Fire and Evade",
+        "Sharpshooters",
+        "Stubborn"
+      ],
+      "cost": 29
+    },
+    {
+      "id": "wsg-peasant-yari",
+      "name": "Peasants with yari",
+      "category": "Infantry",
+      "type": "Infantry Battle Line",
+      "armament": "Yari, sword",
+      "handToHand": "4",
+      "morale": "6+",
+      "stamina": "4",
+      "special": [
+        "Tough Fighters",
+        "Stubborn"
+      ],
+      "cost": 33
+    },
+    {
+      "id": "wsg-peasant-teppo",
+      "name": "Peasants with teppō",
+      "category": "Infantry",
+      "type": "Infantry Battle Line",
+      "armament": "Teppō",
+      "handToHand": "2",
+      "shooting": "2",
+      "morale": "6+",
+      "stamina": "3",
+      "special": [
+        "Fire and Evade",
+        "Sharpshooters",
+        "Stubborn"
+      ],
+      "cost": 38
+    },
+    {
+      "id": "wsg-peasant-yumi",
+      "name": "Peasants with yumi",
+      "category": "Infantry",
+      "type": "Infantry Battle Line",
+      "armament": "Yumi",
+      "handToHand": "2",
+      "shooting": "2",
+      "morale": "6+",
+      "stamina": "3",
+      "special": [
+        "Bows",
+        "Stubborn"
+      ],
+      "cost": 33
+    },
+    {
+      "id": "wsg-stratagem-ambush",
+      "name": "Ambush",
+      "category": "Support",
+      "type": "Stratagem",
+      "armament": "-",
+      "special": [
+        "Before deployment, write down a piece of concealing terrain in your half of the table where one unit hides, with Marauders. It's revealed when an enemy comes within one of its moves, and may shoot at or charge one of them at once."
+      ],
+      "cost": 25
+    },
+    {
+      "id": "wsg-stratagem-feigned-retreat",
+      "name": "Feigned Retreat",
+      "category": "Support",
+      "type": "Stratagem",
+      "armament": "-",
+      "special": [
+        "Once a game, one sonae moves until it's beyond 12\" of the enemy (disordered if it leaves a combat, unless its taishō passes a command roll). Enemy sonae that started within 12\" must pass a command roll or pursue one move."
+      ],
+      "cost": 25
+    },
+    {
+      "id": "wsg-stratagem-flank-march",
+      "name": "Flank March",
+      "category": "Support",
+      "type": "Stratagem",
+      "armament": "-",
+      "special": [
+        "One sonae starts off the table. From the second turn the soutaishō may roll to bring it on at a point on any edge the next turn (the enemy picks the point on a blunder)."
+      ],
+      "cost": 25
+    },
+    {
+      "id": "wsg-stratagem-forced-march",
+      "name": "Forced March",
+      "category": "Support",
+      "type": "Stratagem",
+      "armament": "-",
+      "special": [
+        "Your deployment zone is 6\" deeper."
+      ],
+      "cost": 15
+    },
+    {
+      "id": "wsg-stratagem-local-guides",
+      "name": "Local Guides",
+      "category": "Support",
+      "type": "Stratagem",
+      "armament": "-",
+      "special": [
+        "Pick one piece of terrain: your army moves through it as open ground."
+      ],
+      "cost": 15
+    },
+    {
+      "id": "wsg-stratagem-one-night-castle",
+      "name": "One-Night Castle",
+      "category": "Support",
+      "type": "Stratagem",
+      "armament": "-",
+      "special": [
+        "Before deployment, place a small wooden building up to 6\" by 6\" in your deployment zone (2+D6 structure points with Walls & Breaches)."
+      ],
+      "cost": 25
+    },
+    {
+      "id": "wsg-stratagem-scouts",
+      "name": "Scouts",
+      "category": "Support",
+      "type": "Stratagem",
+      "armament": "-",
+      "special": [
+        "Choose who deploys first. If both armies have Scouts, neither does."
+      ],
+      "cost": 15
+    },
+    {
+      "id": "wsg-stratagem-woodpecker-force",
+      "name": "Woodpecker Force",
+      "category": "Support",
+      "type": "Stratagem",
+      "armament": "-",
+      "special": [
+        "A unit hides in cover anywhere outside the enemy's deployment area. When an enemy unit comes within 12\", its taishō rolls: on a failure his units within 12\" take a break test, and the nearest steady one must charge it."
+      ],
+      "cost": 25
+    },
+    {
+      "id": "wsg-shinobi",
+      "name": "Shinobi",
+      "category": "Support",
+      "type": "Shinobi",
+      "armament": "-",
+      "special": [
+        "Shinobi: before deployment, assign shinobi models to secret missions (assassination, counter-espionage, distraction, misdirection, sabotage, sedition, spying)."
+      ],
+      "variants": [
+        {
+          "label": "1 shinobi",
+          "cost": 3
+        },
+        {
+          "label": "2 shinobi",
+          "cost": 6
+        },
+        {
+          "label": "3 shinobi",
+          "cost": 9
+        },
+        {
+          "label": "4 shinobi",
+          "cost": 12
+        },
+        {
+          "label": "5 shinobi",
+          "cost": 15
+        },
+        {
+          "label": "6 shinobi",
+          "cost": 18
+        },
+        {
+          "label": "7 shinobi",
+          "cost": 21
+        },
+        {
+          "label": "8 shinobi",
+          "cost": 24
+        }
+      ]
+    }
+  ],
+  "brigades": [
+    {
+      "id": "wsg-band",
+      "name": "Shinobi Band",
+      "min": 1,
+      "max": 40,
+      "commanderUnitId": "wsg-taisho",
+      "slots": [
+        {
+          "label": "Unit",
+          "unitIds": [
+            "wsg-samurai-yumi",
+            "wsg-samurai-yari",
+            "wsg-ronin",
+            "wsg-ashigaru-teppo",
+            "wsg-ashigaru-yumi",
+            "wsg-ashigaru-teppo-skirm",
+            "wsg-ashigaru-yumi-skirm",
+            "wsg-peasant-yari",
+            "wsg-peasant-teppo",
+            "wsg-peasant-yumi"
+          ],
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "note": "Each unit is its own sonae, under a commander with Command Rating 8",
+      "options": [
+        {
+          "id": "naginata",
+          "label": "Naginata or nodachi",
+          "cost": 2,
+          "appliesTo": [
+            "wsg-samurai-yari"
+          ],
+          "addSpecial": [
+            "Double-handed Infantry Arms"
+          ]
+        },
+        {
+          "id": "sharpshooters",
+          "label": "Sharpshooters",
+          "cost": 3,
+          "appliesTo": [
+            "wsg-samurai-yumi"
+          ],
+          "addSpecial": [
+            "Sharpshooters"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wsg-stratagems",
+      "name": "Stratagems & Shinobi",
+      "min": 0,
+      "max": 1,
+      "slots": [
+        {
+          "label": "Stratagems",
+          "unitIds": [
+            "wsg-stratagem-ambush",
+            "wsg-stratagem-feigned-retreat",
+            "wsg-stratagem-flank-march",
+            "wsg-stratagem-forced-march",
+            "wsg-stratagem-local-guides",
+            "wsg-stratagem-one-night-castle",
+            "wsg-stratagem-scouts",
+            "wsg-stratagem-woodpecker-force"
+          ],
+          "min": 0,
+          "max": 8,
+          "unitLimits": [
+            {
+              "unitId": "wsg-stratagem-ambush",
+              "max": 1
+            },
+            {
+              "unitId": "wsg-stratagem-feigned-retreat",
+              "max": 1
+            },
+            {
+              "unitId": "wsg-stratagem-flank-march",
+              "max": 1
+            },
+            {
+              "unitId": "wsg-stratagem-forced-march",
+              "max": 1
+            },
+            {
+              "unitId": "wsg-stratagem-local-guides",
+              "max": 1
+            },
+            {
+              "unitId": "wsg-stratagem-one-night-castle",
+              "max": 1
+            },
+            {
+              "unitId": "wsg-stratagem-scouts",
+              "max": 1
+            },
+            {
+              "unitId": "wsg-stratagem-woodpecker-force",
+              "max": 1
+            }
+          ]
+        },
+        {
+          "label": "Shinobi",
+          "unitIds": [
+            "wsg-shinobi"
+          ],
+          "min": 0,
+          "max": 1
+        }
+      ],
+      "maxBattalions": {
+        "max": 50,
+        "countSlotIndices": [
+          0
+        ],
+        "weights": {
+          "wsg-stratagem-ambush": 25,
+          "wsg-stratagem-feigned-retreat": 25,
+          "wsg-stratagem-flank-march": 25,
+          "wsg-stratagem-forced-march": 15,
+          "wsg-stratagem-local-guides": 15,
+          "wsg-stratagem-one-night-castle": 25,
+          "wsg-stratagem-scouts": 15,
+          "wsg-stratagem-woodpecker-force": 25
+        },
+        "noun": "points of stratagems"
+      },
+      "note": "Up to 50 points of stratagems, each at most once"
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "wsg-ashigaru-teppo",
+        "wsg-ashigaru-yumi",
+        "wsg-ashigaru-teppo-skirm",
+        "wsg-ashigaru-yumi-skirm",
+        "wsg-peasant-teppo",
+        "wsg-peasant-yumi"
+      ],
+      "share": {
+        "of": [
+          "wsg-samurai-yumi",
+          "wsg-samurai-yari",
+          "wsg-ronin",
+          "wsg-ashigaru-teppo",
+          "wsg-ashigaru-yumi",
+          "wsg-ashigaru-teppo-skirm",
+          "wsg-ashigaru-yumi-skirm",
+          "wsg-peasant-yari",
+          "wsg-peasant-teppo",
+          "wsg-peasant-yumi"
+        ],
+        "fraction": 0.5
+      },
+      "label": "ashigaru or peasant missile troops"
+    },
+    {
+      "unitIds": [
+        "wsg-ashigaru-teppo",
+        "wsg-ashigaru-teppo-skirm",
+        "wsg-peasant-teppo"
+      ],
+      "share": {
+        "of": [
+          "wsg-ashigaru-teppo",
+          "wsg-ashigaru-yumi",
+          "wsg-ashigaru-teppo-skirm",
+          "wsg-ashigaru-yumi-skirm",
+          "wsg-peasant-teppo",
+          "wsg-peasant-yumi"
+        ],
+        "fraction": 0.5,
+        "ofLabel": "missile troops"
+      },
+      "label": "armed with teppō"
+    },
+    {
+      "unitIds": [
+        "wsg-samurai-yumi",
+        "wsg-samurai-yari",
+        "wsg-ronin"
+      ],
+      "max": 3,
+      "label": "samurai infantry or rōnin"
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "The soutaishō's Command Rating is rolled before the battle (8 on 1-3, 9 on 4-6): the builder counts him at 8.",
+    "Up to 50 points may be spent on stratagems, each at most once.",
+    "The army has no sonae: each unit is its own, led by a commander of Command Rating 8. The book doesn't price these commanders, so the builder counts them free.",
+    "All its units change formation and evade as infantry skirmishers, and the army breaks when a quarter of its units are lost.",
+    "Peasants lose Militia and Freshly Raised and gain Stubborn (33 points; 38 with teppō, which also gain Fire and Evade and Sharpshooters). Samurai and rōnin gain Stubborn (+5).",
+    "Shinobi models cost 3 points each, up to eight."
+  ],
+  "specialRules": [
+    "Challenges: after a successful order, a commander may challenge an enemy commander within 6\". Both roll a die and add their Command Rating; the higher by 2 or more takes the other's head. Refusing costs -1 Command Rating.",
+    "Shinobi: before deployment, assign shinobi models to secret missions (assassination, counter-espionage, distraction, misdirection, sabotage, sedition, spying)."
+  ]
+}

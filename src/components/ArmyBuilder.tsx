@@ -26,7 +26,7 @@ import {
   IconPlus,
   IconTrash,
 } from "@tabler/icons-react";
-import { supplements, getSupplement, getNation, getNationsForSupplement, nationHref, rulesetIdOf, supplementHref } from "@/data";
+import { supplements, getSupplement, getNation, getNationsForSupplement, nationHref, rulesetIdOf, supplementHref, termsFor } from "@/data";
 import { getRuleset } from "@/data/rulesets";
 import { CommunityBadge } from "./CommunityBadge";
 import type { RosterState } from "@/types/army";
@@ -187,7 +187,7 @@ export function ArmyBuilder({ nationId, forceId }: { nationId: string; forceId?:
   // The rule set it's built for, in the breadcrumbs
   const ruleset = getRuleset(rulesetIdOf(supplement));
   // What it calls brigades and ratings (Pike & Shotte's battalia and Command Rating)
-  const terms = ruleset.terms;
+  const terms = termsFor(nation);
   const nationOptionsForSupplement = useMemo(
     () => getNationsForSupplement(supplement.id).map((n) => ({
       value: n.id,

@@ -700,7 +700,7 @@ function rulesIssues(nation: Nation, roster: RosterState): ValidationIssue[] {
       if (have > allowed) {
         issues.push({
           level: "error",
-          message: `Army: up to ${fractionText(cap.share.fraction)} of the ${unitNoun(nation, cap.share.of, 2)} may be ${cap.label} (have ${have} of ${of}, ${allowed} allowed)`,
+          message: `Army: up to ${fractionText(cap.share.fraction)} of the ${cap.share.ofLabel ?? unitNoun(nation, cap.share.of, 2)} may be ${cap.label} (have ${have} of ${of}, ${allowed} allowed)`,
         });
       }
     }

@@ -1272,6 +1272,19 @@ BRIGADE_GENERALS.update({
 })
 
 
+# The Sengoku Jidai (Wars of the Samurai): the dramatis personae, for the clan armies they may lead
+PORTRAITS.update({
+    "ws_nobunaga": portrait("Odanobunaga.jpg", "Oda Nobunaga", "after Kanō Sōshū", "1583", "50% 30%"),
+    "ws_hideyoshi": portrait("Toyotomi hideyoshi.jpg", "Toyotomi Hideyoshi", "Kanō Mitsunobu", "c. 1601", "50% 25%"),
+    "ws_ieyasu": portrait("Tokugawa Ieyasu2.JPG", "Tokugawa Ieyasu", "Kanō Tan'yū", "early Edo period", "50% 22%"),
+})
+BRIGADE_GENERALS.update({
+    "ws_nobunaga": ["samurai-clan", "oda"],
+    "ws_hideyoshi": ["samurai-clan", "oda", "toyotomi"],
+    "ws_ieyasu": ["samurai-clan", "matsudaira", "tokugawa"],
+})
+
+
 def write_generals():
     import json
     from pathlib import Path

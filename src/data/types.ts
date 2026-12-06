@@ -456,6 +456,8 @@ export interface Supplement {
    * this preview (by its id) with its code (lib/preview.ts)
    */
   preview?: string;
+  /** Its own words for what its rule set calls brigades, ratings and the army commander, e.g. Wars of the Samurai's sonae */
+  terms?: { brigade?: string; brigades?: string; rating?: string; armyCommander?: string };
 }
 
 /** Attribution for a fan/community-created army list, as opposed to an official Warlord Games book. */
@@ -538,9 +540,10 @@ export interface Nation {
     min?: number;
     /**
      * At most a fraction of the units listed in `of`, rounding up, e.g. "Up to ½" of the infantry →
-     * { of: [<every infantry unit>], fraction: 0.5 }
+     * { of: [<every infantry unit>], fraction: 0.5 }. `ofLabel` names what it's a share of where the unit noun
+     * doesn't, e.g. "ashigaru"
      */
-    share?: { of: string[]; fraction: number };
+    share?: { of: string[]; fraction: number; ofLabel?: string };
     /** The campaign periods it applies in; in every period when left out, and only once a period is chosen when given */
     periods?: string[];
     label: string;
