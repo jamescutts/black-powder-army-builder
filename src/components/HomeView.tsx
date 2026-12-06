@@ -24,7 +24,11 @@ export interface HomeRuleset {
   name: string;
   blurb: string;
   href: string;
+  /** The kind of warfare it covers, e.g. "Horse and musket" */
+  era: string;
   supplements: number;
+  /** Its official books still to come */
+  upcoming: number;
   armies: number;
 }
 
@@ -32,6 +36,10 @@ export interface HomeSupplement {
   id: string;
   name: string;
   blurb: string;
+  /** The rule set it's written for, by id */
+  ruleset: string;
+  /** Its page, or for a book still to come, its rule set's */
+  href: string;
   armies: number;
   /** An official book still to come: no army lists or page yet */
   soon?: boolean;
@@ -93,13 +101,12 @@ function Hero({ counts }: { counts: HomeCounts }) {
           <Group gap="sm" mt="xs">
             <Button
               component={Link}
-              href="/black-powder"
+              href="#rule-sets"
               size="md"
               className="home-hero-primary"
               rightSection={<IconArrowRight size={18} />}
             >
-              {/* While Black Powder is the only rule set; "Choose a rule set" once there's a second */}
-              Start a Black Powder army
+              Choose a rule set
             </Button>
             {installMode && (
               <Button
@@ -150,9 +157,9 @@ function Stat({ value, label }: { value: number; label: string }) {
 }
 
 /** A section running the full window width, its content lined up with the header */
-function Band({ tone, children }: { tone?: "tint"; children: React.ReactNode }) {
+function Band({ id, tone, children }: { id?: string; tone?: "tint"; children: React.ReactNode }) {
   return (
-    <Box component="section" className="home-band" data-tone={tone}>
+    <Box component="section" id={id} className="home-band" data-tone={tone}>
       <Container size="xl">{children}</Container>
     </Box>
   );
@@ -163,8 +170,9 @@ interface Feature {
   title: string;
   body: string;
   points?: string[];
-  href: string;
-  cta: string;
+  /** Where its button goes; no button when left out, where its cards are the way on */
+  href?: string;
+  cta?: string;
 }
 
 /** A section introducing one part of the site, as on Fleet Ledger: what it is on the left, what you can do on the right, then cards */
@@ -186,7 +194,7 @@ function FeatureSection({ f, children }: { f: Feature; children: React.ReactNode
           </Stack>
         </Grid.Col>
         <Grid.Col span={{ base: 12, md: 5 }}>
-          <Group justify={f.points ? "space-between" : "flex-end"} align="flex-end" gap="md">
+          <Group justify={f.points && f.href ? "space-between" : f.points ? "flex-start" : "flex-end"} align="flex-end" gap="md">
             {f.points && (
               <Box component="ul" className="home-card-points">
                 {f.points.map((p) => (
@@ -198,9 +206,11 @@ function FeatureSection({ f, children }: { f: Feature; children: React.ReactNode
                 ))}
               </Box>
             )}
-            <Button component={Link} href={f.href} color="brown.7" rightSection={<IconArrowRight size={18} />}>
-              {f.cta}
-            </Button>
+            {f.href && (
+              <Button component={Link} href={f.href} color="brown.7" rightSection={<IconArrowRight size={18} />}>
+                {f.cta}
+              </Button>
+            )}
           </Group>
         </Grid.Col>
       </Grid>
@@ -225,14 +235,16 @@ function RulesetCard({ r }: { r: HomeRuleset }) {
       <CardPhoto id={r.id} />
       <Stack gap={6} p="lg" style={{ flex: 1 }} justify="center">
         <Text size="xs" c="dimmed" fw={600}>
-          Horse and musket
+          {r.era}
         </Text>
         <Text ff="heading" fw={600} fz={26} lh={1.2} c="brown.8">
           {r.name}
         </Text>
         <Text style={{ lineHeight: 1.6 }}>{r.blurb}</Text>
         <Text size="sm" c="dimmed" fw={600} mt={4}>
-          {plural(r.supplements, "supplement", "supplements")} · {plural(r.armies, "army list", "army lists")}
+          {r.supplements > 0
+            ? `${plural(r.supplements, "supplement", "supplements")} · ${plural(r.armies, "army list", "army lists")}`
+            : `${plural(r.upcoming, "supplement", "supplements")} coming soon`}
         </Text>
       </Stack>
     </Card>
@@ -272,7 +284,7 @@ function SupplementCard({ s }: { s: HomeSupplement }) {
       {body}
     </Card>
   ) : (
-    <Card component={Link} href={`/black-powder/${s.id}`} withBorder radius="md" padding={0} className="picker-card home-card">
+    <Card component={Link} href={s.href} withBorder radius="md" padding={0} className="picker-card home-card">
       {body}
     </Card>
   );
@@ -298,15 +310,11 @@ export function HomeView({
     title: "Pick your rule set",
     body: "Each rule set has its own supplements and army lists. Choose one, then the army you want to field, and build your list unit by unit.",
     points: ["Limits checked as you build", "Points totals and roster issues", "Print or save as PDF"],
-    href: "/black-powder",
-    cta: "Start a Black Powder army",
   };
   const supplementsFeature: Feature = {
     count: `${plural(counts.supplements, "supplement", "supplements")} · ${plural(counts.armies, "army list", "army lists")}`,
-    title: "Black Powder supplements",
-    body: "Every army list comes from a Black Powder supplement, with that book's brigade limits, ratios and points caps.",
-    href: "/black-powder",
-    cta: "Choose an army",
+    title: "Supplements",
+    body: "Every army list comes from a supplement for its rule set, with that book's limits, ratios and points caps.",
   };
 
   return (
@@ -327,21 +335,40 @@ export function HomeView({
         </Container>
       </Box>
 
-      <Band>
+      <Band id="rule-sets">
         <FeatureSection f={rulesetsFeature}>
-          {rulesets.map((r) => (
-            <RulesetCard key={r.id} r={r} />
-          ))}
+          <Stack gap="md">
+            {rulesets.map((r) => (
+              <RulesetCard key={r.id} r={r} />
+            ))}
+          </Stack>
         </FeatureSection>
       </Band>
 
       <Band tone="tint">
         <FeatureSection f={supplementsFeature}>
-          <SimpleGrid cols={{ base: 1, sm: 2, md: 3 }} spacing="md">
-            {supplements.map((s) => (
-              <SupplementCard key={s.id} s={s} />
+          {/* Each rule set's books under its name */}
+          <Stack gap="xl">
+            {rulesets.map((r) => (
+              <Stack key={r.id} gap="sm">
+                <Group justify="space-between" align="flex-end" gap="sm">
+                  <Title order={3} size="h4" c="brown.8">
+                    {r.name}
+                  </Title>
+                  <Anchor component={Link} href={r.href} size="sm" c="brown.7">
+                    {r.supplements > 0 ? "Choose an army →" : "See its books →"}
+                  </Anchor>
+                </Group>
+                <SimpleGrid cols={{ base: 1, sm: 2, md: 3 }} spacing="md">
+                  {supplements
+                    .filter((s) => s.ruleset === r.id)
+                    .map((s) => (
+                      <SupplementCard key={s.id} s={s} />
+                    ))}
+                </SimpleGrid>
+              </Stack>
             ))}
-          </SimpleGrid>
+          </Stack>
         </FeatureSection>
       </Band>
 

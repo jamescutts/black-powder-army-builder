@@ -3,6 +3,7 @@ import type { BrigadeType, Nation, UnitOption } from "@/data/types";
 import type { RosterRegimentInstance, RosterState, RosterUnitLine } from "@/types/army";
 import { newKey } from "@/lib/id";
 import { getForce } from "@/data/battles";
+import { nationHref } from "@/data";
 import { regimentOptionsOf, unitOptionsOf } from "@/lib/options";
 
 // Saved army lists, kept in this browser's localStorage. Each list has its own id, so a nation can
@@ -386,5 +387,5 @@ export function duplicateList(id: string): string | null {
 
 /** The builder's address for one saved list */
 export function listHref(supplementId: string, nationId: string, id: string): string {
-  return `/black-powder/${supplementId}/${nationId}?list=${encodeURIComponent(id)}`;
+  return `${nationHref({ id: nationId, supplementId })}?list=${encodeURIComponent(id)}`;
 }

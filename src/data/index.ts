@@ -1,4 +1,5 @@
 import type { Nation, Supplement } from "./types";
+import { DEFAULT_RULESET_ID, getRuleset } from "./rulesets";
 
 // --- A Clash of Eagles (Black Powder, Russia 1812) ---
 // Nation JSON files carry no id back to their supplement — that link comes purely from folder
@@ -182,7 +183,86 @@ export const upcomingSupplements: Supplement[] = [
     blurb: "Black Powder supplement covering Britain's wars in Egypt and the Sudan, 1882-1898, from Tel-el-Kebir to Omdurman.",
     link: { label: "Blood on the Nile at Warlord Games", url: "https://store.warlordgames.com/products/blood-on-the-nile-sudan-black-powder-supplement" },
   },
+  // Pike & Shotte's, in the order of the wars they cover
+  {
+    id: "death-and-the-landsknecht",
+    ruleset: "pike-and-shotte",
+    name: "Death & the Landsknecht",
+    blurb: "Pike & Shotte supplement covering the Italian Wars of the early 16th century: landsknechts, Swiss pike, French gendarmes and Spanish tercios.",
+    link: { label: "Death & the Landsknecht at Warlord Games", url: "https://store.warlordgames.com/products/digital-death-the-landsknecht-pike-shotte-supplement-pdf" },
+  },
+  {
+    id: "the-highest-throne",
+    ruleset: "pike-and-shotte",
+    name: "The Highest Throne",
+    blurb: "Pike & Shotte supplement covering the Ottoman Wars: the Ottoman Empire against the Habsburgs and their Christian neighbours.",
+    link: { label: "The Highest Throne at Warlord Games", url: "https://store.warlordgames.com/products/digital-the-highest-throne-the-ottoman-wars-pike-shotte-pdf" },
+  },
+  {
+    id: "devils-playground",
+    ruleset: "pike-and-shotte",
+    name: "The Devil's Playground",
+    blurb: "Pike & Shotte supplement covering the Thirty Years War, 1618-1648: the Empire, the Catholic League and Spain against the Bohemians, Danes, Swedes and French, from White Mountain to Rocroi.",
+    link: { label: "The Devil's Playground at Warlord Games", url: "https://store.warlordgames.com/products/digital-the-devils-playground-pike-shotte-supplement-pdf" },
+  },
+  {
+    id: "to-kill-a-king",
+    ruleset: "pike-and-shotte",
+    name: "To Kill a King",
+    blurb: "Pike & Shotte supplement covering the English Civil Wars, 1642-1651: King and Parliament, with the Scots and the Irish.",
+    link: { label: "To Kill a King at Warlord Games", url: "https://store.warlordgames.com/products/to-kill-a-king-english-civil-war-supplement" },
+  },
+  {
+    id: "wars-of-the-samurai",
+    ruleset: "pike-and-shotte",
+    name: "Wars of the Samurai",
+    blurb: "Pike & Shotte supplement covering the wars of Japan's Sengoku period: samurai, ashigaru pike and arquebus.",
+    link: { label: "Wars of the Samurai at Warlord Games", url: "https://store.warlordgames.com/products/wars-of-the-samurai-pike-shotte-supplement-with-yasuke-the-black-samurai-special-miniature" },
+  },
 ];
+
+/** The id of the rule set a supplement is written for */
+export function rulesetIdOf(supplement: Supplement): string {
+  return supplement.ruleset ?? DEFAULT_RULESET_ID;
+}
+
+/** A supplement's page, under its rule set's, e.g. /black-powder/clash-of-eagles */
+export function supplementHref(supplement: Supplement): string {
+  return `${getRuleset(supplement.ruleset).href}/${supplement.id}`;
+}
+
+/** An army list's builder page, under its supplement's, e.g. /black-powder/clash-of-eagles/russia */
+export function nationHref(nation: Pick<Nation, "id" | "supplementId">): string {
+  const supplement = getSupplement(nation.supplementId);
+  return supplement ? `${supplementHref(supplement)}/${nation.id}` : `/${DEFAULT_RULESET_ID}/${nation.supplementId}/${nation.id}`;
+}
+
+/** A rule set's supplements, those in preview included */
+export function allSupplementsFor(rulesetId: string): Supplement[] {
+  return allSupplements.filter((s) => rulesetIdOf(s) === rulesetId);
+}
+
+/** A rule set's supplements listed for everyone */
+export function supplementsFor(rulesetId: string): Supplement[] {
+  return supplements.filter((s) => rulesetIdOf(s) === rulesetId);
+}
+
+/** A rule set's books still to come */
+export function upcomingSupplementsFor(rulesetId: string): Supplement[] {
+  return upcomingSupplements.filter((s) => rulesetIdOf(s) === rulesetId);
+}
+
+/** A rule set's army lists listed for everyone */
+export function nationsFor(rulesetId: string): Nation[] {
+  const ids = new Set(supplementsFor(rulesetId).map((s) => s.id));
+  return nations.filter((n) => ids.has(n.supplementId));
+}
+
+/** A rule set's army lists, those of supplements in preview included */
+export function allNationsFor(rulesetId: string): Nation[] {
+  const ids = new Set(allSupplementsFor(rulesetId).map((s) => s.id));
+  return allNations.filter((n) => ids.has(n.supplementId));
+}
 
 /** A supplement by id, one in preview included (its pages check the visitor has unlocked it) */
 export function getSupplement(id: string): Supplement | undefined {

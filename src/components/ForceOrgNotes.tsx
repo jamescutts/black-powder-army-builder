@@ -5,7 +5,7 @@ import Link from "next/link";
 import { Anchor, Grid, List, Paper, Stack, Text, Title } from "@mantine/core";
 import { IconFlag, IconListDetails, IconStar } from "@tabler/icons-react";
 import type { AlliesRule, Nation } from "@/data/types";
-import { getNation } from "@/data";
+import { getNation, nationHref } from "@/data";
 
 function joinNodes(nodes: ReactNode[], sep: string): ReactNode {
   return nodes.flatMap((node, i) => (i === 0 ? [node] : [sep, node]));
@@ -19,7 +19,7 @@ function AllyRuleItem({ rule }: { rule: AlliesRule }) {
       <Anchor
         key={ally.id}
         component={Link}
-        href={`/black-powder/${ally.supplementId}/${ally.id}`}
+        href={nationHref(ally)}
         c="brown.7"
       >
         {ally.name}

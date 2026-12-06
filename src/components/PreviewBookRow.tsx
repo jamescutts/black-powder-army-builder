@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { Button, Group, Stack, Text } from "@mantine/core";
 import { IconArrowRight, IconBook2 } from "@tabler/icons-react";
-import { getNationsForSupplement } from "@/data";
+import { getNationsForSupplement, supplementHref } from "@/data";
 import { everyCampaign } from "@/data/battles";
 import type { Supplement } from "@/data/types";
 import { campaignHref } from "@/lib/forces";
@@ -44,7 +44,7 @@ export function PreviewBookRow({
       <Group gap="xs" wrap="wrap">
         <Button
           component={Link}
-          href={`/black-powder/${book.id}`}
+          href={supplementHref(book)}
           onClick={onNavigate}
           size="xs"
           color="brown.7"

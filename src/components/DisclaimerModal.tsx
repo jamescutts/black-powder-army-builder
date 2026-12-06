@@ -3,11 +3,14 @@
 import { useEffect, useState } from "react";
 import { Button, Modal, Stack, Text } from "@mantine/core";
 import { IconExternalLink } from "@tabler/icons-react";
+import { getRuleset } from "@/data/rulesets";
 
 const STORAGE_KEY = "bp-disclaimer-acknowledged-at";
 const EXPIRY_MS = 7 * 24 * 60 * 60 * 1000; // 7 days
 
-export function DisclaimerModal() {
+/** Shown on a rule set's pages until acknowledged (for a week): Black Powder's when no rule set is given */
+export function DisclaimerModal({ rulesetId }: { rulesetId?: string }) {
+  const ruleset = getRuleset(rulesetId);
   const [opened, setOpened] = useState(false);
 
   useEffect(() => {
@@ -66,11 +69,11 @@ export function DisclaimerModal() {
           in any way.
         </Text>
         <Text size="sm" c="dimmed" style={{ lineHeight: 1.6 }}>
-          <em>Black Powder</em>, all supplement titles, army list content, and
+          <em>{ruleset.name}</em>, all supplement titles, army list content, and
           associated intellectual property are copyright &copy; Warlord Games.
         </Text>
         <Text size="sm" c="dimmed" style={{ lineHeight: 1.6 }}>
-          The <em>Black Powder</em> rulebook and relevant supplements are
+          The <em>{ruleset.name}</em> rulebook and relevant supplements are
           required to play.
         </Text>
         <Text size="sm" c="dimmed" style={{ lineHeight: 1.6 }}>
@@ -83,7 +86,7 @@ export function DisclaimerModal() {
             size="sm"
             color="brown.7"
             component="a"
-            href="https://store.warlordgames.com/collections/rules-books/black-powder"
+            href={ruleset.link.url}
             target="_blank"
             rel="noreferrer"
             fullWidth

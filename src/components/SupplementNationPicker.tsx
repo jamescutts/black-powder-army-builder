@@ -17,21 +17,30 @@ import {
   Title,
 } from "@mantine/core";
 import { IconArrowRight } from "@tabler/icons-react";
-import { allSupplements, upcomingSupplements, getSupplement, getNationsForSupplement } from "@/data";
+import { allSupplementsFor, upcomingSupplementsFor, getSupplement, getNationsForSupplement, nationHref, supplementHref } from "@/data";
+import { getRuleset } from "@/data/rulesets";
 import { useUnlockedPreviews } from "@/lib/preview";
 import type { Supplement } from "@/data/types";
 import { CommunityBadge } from "./CommunityBadge";
 import type { Nation } from "@/data/types";
 
 /**
- * Shared supplement/nation picker used both at /black-powder (no supplement chosen yet) and
- * /black-powder/[supplement] (supplement fixed by the URL, nation still to be chosen).
+ * A rule set's supplement/nation picker, used both at its own page, e.g. /black-powder (no supplement chosen yet),
+ * and a supplement's, e.g. /black-powder/[supplement] (supplement fixed by the URL, nation still to be chosen).
  */
-export function SupplementNationPicker({ initialSupplementId }: { initialSupplementId?: string }) {
+export function SupplementNationPicker({
+  rulesetId,
+  initialSupplementId,
+}: {
+  rulesetId: string;
+  initialSupplementId?: string;
+}) {
   const router = useRouter();
-  // Every public supplement, and any in a private preview this browser has unlocked
+  const ruleset = getRuleset(rulesetId);
+  // The rule set's public supplements, and any in a private preview this browser has unlocked
   const unlocked = useUnlockedPreviews();
-  const supplements = allSupplements.filter((s) => !s.preview || unlocked?.has(s.preview));
+  const supplements = allSupplementsFor(rulesetId).filter((s) => !s.preview || unlocked?.has(s.preview));
+  const upcomingSupplements = upcomingSupplementsFor(rulesetId);
   const initialSupplement = initialSupplementId ? getSupplement(initialSupplementId) ?? null : null;
   const [selectedSupplement, setSelectedSupplement] = useState<Supplement | null>(initialSupplement);
   const [selectedNation, setSelectedNation] = useState<Nation | null>(null);
@@ -51,7 +60,7 @@ export function SupplementNationPicker({ initialSupplementId }: { initialSupplem
       setSelectedNation(null);
     });
     revealSection(nationsRef.current);
-    router.replace(`/black-powder/${supplement.id}`, { scroll: false });
+    router.replace(supplementHref(supplement), { scroll: false });
   }
 
   function handleNationSelect(nation: Nation) {
@@ -60,7 +69,7 @@ export function SupplementNationPicker({ initialSupplementId }: { initialSupplem
 
   function handleStart() {
     if (!selectedSupplement || !selectedNation) return;
-    router.push(`/black-powder/${selectedSupplement.id}/${selectedNation.id}`);
+    router.push(nationHref(selectedNation));
   }
 
   // Keep local state in sync if the URL's supplement segment changes (e.g. back/forward nav).
@@ -76,18 +85,20 @@ export function SupplementNationPicker({ initialSupplementId }: { initialSupplem
           {/* The rule set's name and what this page is for, centred like the picker below */}
           <Stack gap={6} align="center" ta="center" maw={640} mx="auto">
             <Title order={1} fz={{ base: 26, sm: 32 }} fw={600} c="brown.7" lh={1.2} className="picker-title">
-              Black Powder
+              {ruleset.name}
             </Title>
             <Text c="dimmed" style={{ lineHeight: 1.6 }} className="picker-intro">
-              Warlord Games&apos; mass-battle rules for horse-and-musket warfare. Choose a supplement, then the army
-              you want to build.
+              {supplements.length > 0
+                ? ruleset.intro
+                : // A rule set with no army lists in yet has only books to come
+                  `${ruleset.blurb} Its supplements' army lists are still to come.`}
             </Text>
           </Stack>
 
           {/* Supplement selection */}
           <Stack gap="md">
             <Title order={3} fz={18} fw={600} c="brown.8" ta="center">
-              Choose a supplement
+              {supplements.length > 0 ? "Choose a supplement" : "Supplements"}
             </Title>
             <SimpleGrid cols={{ base: 1, sm: 3 }} spacing="md">
               {supplements.map((supplement) => {

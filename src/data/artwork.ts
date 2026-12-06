@@ -92,4 +92,41 @@ export const ARTWORK: Record<string, Artwork> = {
     artist: "William Barnes Wollen",
     page: "https://commons.wikimedia.org/wiki/File:Battle_of_Abu_Klea,_William_Barnes_Wollen.jpg",
   },
+  // Pike & Shotte, and its books
+  "pike-and-shotte": {
+    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Pieter_Snayers_-_Battle_of_Kircholm%2C_1605.jpg/960px-Pieter_Snayers_-_Battle_of_Kircholm%2C_1605.jpg",
+    title: "The Battle of Kircholm, 1605",
+    artist: "Pieter Snayers",
+    page: "https://commons.wikimedia.org/wiki/File:Pieter_Snayers_-_Battle_of_Kircholm,_1605.jpg",
+  },
+  "death-and-the-landsknecht": {
+    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/The_Battle_of_Pavia%2C_1525_%28by_Rupert_Heller%29_-_Nationalmuseum%2C_Stockholm.jpg/960px-The_Battle_of_Pavia%2C_1525_%28by_Rupert_Heller%29_-_Nationalmuseum%2C_Stockholm.jpg",
+    title: "The Battle of Pavia, 1525",
+    artist: "Ruprecht Heller",
+    page: "https://commons.wikimedia.org/wiki/File:The_Battle_of_Pavia,_1525_(by_Rupert_Heller)_-_Nationalmuseum,_Stockholm.jpg",
+  },
+  "the-highest-throne": {
+    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/King_John_III_Sobieski_sending_Message_of_Victory_to_the_Pope%2C_after_the_Battle_of_Vienna_111.png/960px-King_John_III_Sobieski_sending_Message_of_Victory_to_the_Pope%2C_after_the_Battle_of_Vienna_111.png",
+    title: "Sobieski at Vienna, 1683",
+    artist: "Jan Matejko",
+    page: "https://commons.wikimedia.org/wiki/File:King_John_III_Sobieski_sending_Message_of_Victory_to_the_Pope,_after_the_Battle_of_Vienna_111.png",
+  },
+  "devils-playground": {
+    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Gustave_Adolphe_at_Breitenfeld-Johann_Walter-f3706497.jpg/960px-Gustave_Adolphe_at_Breitenfeld-Johann_Walter-f3706497.jpg",
+    title: "Gustavus Adolphus at Breitenfeld, 1631",
+    artist: "Johann Walter",
+    page: "https://commons.wikimedia.org/wiki/File:Gustave_Adolphe_at_Breitenfeld-Johann_Walter-f3706497.jpg",
+  },
+  "to-kill-a-king": {
+    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Charles_Landseer_Cromwell_Battle_of_Naseby.JPG/960px-Charles_Landseer_Cromwell_Battle_of_Naseby.JPG",
+    title: "Cromwell at the Battle of Naseby, 1645",
+    artist: "Charles Landseer",
+    page: "https://commons.wikimedia.org/wiki/File:Charles_Landseer_Cromwell_Battle_of_Naseby.JPG",
+  },
+  "wars-of-the-samurai": {
+    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Sekigahara_Kassen_By%C5%8Dbu-zu_%28Gifu_History_Museum%29.jpg/960px-Sekigahara_Kassen_By%C5%8Dbu-zu_%28Gifu_History_Museum%29.jpg",
+    title: "The Battle of Sekigahara, 1600 (folding screen)",
+    artist: "Unknown artist",
+    page: "https://commons.wikimedia.org/wiki/File:Sekigahara_Kassen_By%C5%8Dbu-zu_(Gifu_History_Museum).jpg",
+  },
 };

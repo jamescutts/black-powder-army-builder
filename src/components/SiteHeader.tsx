@@ -8,10 +8,12 @@ import { SiteSearch } from "./SiteSearch";
 import { listSaved, LISTS_CHANGED_EVENT } from "@/lib/storage";
 import { useSwipeNav } from "@/lib/useSwipeNav";
 
-// `short` is shown on a phone, where the menu's four items don't fit at full length
-const NAV: { href: string; label: string; short?: string }[] = [
-  { href: "/", label: "Home" },
+// `short` is shown on a phone, where the menu's items don't fit at full length. So is `wide`: an item left out
+// there, as Home is, where the site's name above goes home
+const NAV: { href: string; label: string; short?: string; wide?: boolean }[] = [
+  { href: "/", label: "Home", wide: true },
   { href: "/black-powder", label: "Black Powder" },
+  { href: "/pike-and-shotte", label: "Pike & Shotte" },
   { href: "/black-powder/historical-forces", label: "Historical forces", short: "Battles" },
 ];
 
@@ -53,7 +55,7 @@ export function SiteHeader() {
             <Link
               key={item.href}
               href={item.href}
-              className="topnav-link"
+              className={item.wide ? "topnav-link topnav-wide-only" : "topnav-link"}
               data-active={isActive(item.href) || undefined}
               aria-current={pathname === item.href ? "page" : undefined}
               aria-label={item.short ? item.label : undefined}
@@ -75,8 +77,12 @@ export function SiteHeader() {
             className="topnav-link topnav-end"
             data-active={pathname === "/armies" || undefined}
             aria-current={pathname === "/armies" ? "page" : undefined}
+            aria-label="My armies"
           >
-            My armies
+            <span className="topnav-label-full">My armies</span>
+            <span className="topnav-label-short" aria-hidden>
+              Armies
+            </span>
             {savedCount > 0 && (
               <span className="topnav-count" aria-label={`${savedCount} saved`}>
                 {savedCount}

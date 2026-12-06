@@ -5,7 +5,7 @@ import dynamic from "next/dynamic";
 import { useEffect, useRef, useState } from "react";
 import { ActionIcon, Badge, Button, Container, Group, Stack, Text, Title } from "@mantine/core";
 import { IconArrowUpRight, IconChevronLeft, IconChevronRight, IconInfoCircle, IconPlus, IconTool } from "@tabler/icons-react";
-import { HERO, type HomeArmy, type HomeSupplement } from "@/components/HomeView";
+import { HERO, type HomeArmy, type HomeRuleset, type HomeSupplement } from "@/components/HomeView";
 import { useIsApp } from "@/lib/useIsApp";
 import { KOFI_URL } from "@/lib/meta";
 import { DisclaimerText } from "@/components/SiteDisclaimer";
@@ -25,10 +25,12 @@ const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one :
  * footer (the app has none).
  */
 export function AppHome({
+  rulesets,
   supplements,
   armies,
   campaigns,
 }: {
+  rulesets: HomeRuleset[];
   supplements: HomeSupplement[];
   armies: HomeArmy[];
   /** The campaigns with forces to play */
@@ -50,7 +52,7 @@ export function AppHome({
             </Title>
             <Button
               component={Link}
-              href="/black-powder"
+              href="#app-home-books"
               size="sm"
               className="home-hero-primary"
               leftSection={<IconPlus size={16} />}
@@ -63,40 +65,45 @@ export function AppHome({
 
         {isApp && <RecentArmies />}
 
-        <Stack gap="xs" component="section" aria-labelledby="app-home-books">
-          <Title order={2} id="app-home-books" className="app-home-heading">
-            Black Powder books
-          </Title>
-          <div className="app-list">
-            {supplements.map((s) =>
-              s.soon ? (
-                // A book still to come: no page to open yet
-                <div key={s.id} className="app-list-row" data-soon>
-                  <span className="app-list-text">
-                    <Text ff="heading" fw={600} lh={1.25} c="dimmed">
-                      {s.name}
-                    </Text>
-                  </span>
-                  <Badge color="gray" variant="light" size="sm">
-                    Coming soon
-                  </Badge>
-                </div>
-              ) : (
-              <Link key={s.id} href={`/black-powder/${s.id}`} className="app-list-row">
-                <span className="app-list-text">
-                  <Text ff="heading" fw={600} lh={1.25} c="brown.8">
-                    {s.name}
-                  </Text>
-                  <Text size="xs" c="dimmed">
-                    {plural(s.armies, "army list", "army lists")}
-                  </Text>
-                </span>
-                <IconChevronRight size={18} className="app-list-chevron" aria-hidden />
-              </Link>
-              ),
-            )}
-          </div>
-        </Stack>
+        {/* Each rule set's books under its name: those with army lists to open, then those still to come */}
+        {rulesets.map((r, i) => (
+          <Stack key={r.id} gap="xs" component="section" aria-labelledby={`app-home-books-${r.id}`} id={i === 0 ? "app-home-books" : undefined}>
+            <Title order={2} id={`app-home-books-${r.id}`} className="app-home-heading">
+              {r.name} books
+            </Title>
+            <div className="app-list">
+              {supplements
+                .filter((s) => s.ruleset === r.id)
+                .map((s) =>
+                  s.soon ? (
+                    // A book still to come: no page to open yet
+                    <div key={s.id} className="app-list-row" data-soon>
+                      <span className="app-list-text">
+                        <Text ff="heading" fw={600} lh={1.25} c="dimmed">
+                          {s.name}
+                        </Text>
+                      </span>
+                      <Badge color="gray" variant="light" size="sm">
+                        Coming soon
+                      </Badge>
+                    </div>
+                  ) : (
+                    <Link key={s.id} href={s.href} className="app-list-row">
+                      <span className="app-list-text">
+                        <Text ff="heading" fw={600} lh={1.25} c="brown.8">
+                          {s.name}
+                        </Text>
+                        <Text size="xs" c="dimmed">
+                          {plural(s.armies, "army list", "army lists")}
+                        </Text>
+                      </span>
+                      <IconChevronRight size={18} className="app-list-chevron" aria-hidden />
+                    </Link>
+                  ),
+                )}
+            </div>
+          </Stack>
+        ))}
 
         {campaigns.length > 0 && <Campaigns campaigns={campaigns} />}
 

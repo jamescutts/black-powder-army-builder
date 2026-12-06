@@ -8,7 +8,7 @@ import { usePathname } from "next/navigation";
 export function SiteDisclaimer() {
   const pathname = usePathname();
   // The home page names the supplements too
-  if (pathname !== "/" && !pathname.startsWith("/black-powder")) return null;
+  if (pathname !== "/" && !pathname.startsWith("/black-powder") && !pathname.startsWith("/pike-and-shotte")) return null;
 
   return (
     <section className="site-disclaimer" aria-label="Disclaimer">
@@ -32,7 +32,7 @@ export function DisclaimerText() {
       <a href="https://www.warlordgames.com" target="_blank" rel="noreferrer">
         Warlord Games
       </a>{" "}
-      in any way. <em>Black Powder</em>, all supplement titles, army list content and associated intellectual property
+      in any way. <em>Black Powder</em>, <em>Pike &amp; Shotte</em>, all supplement titles, army list content and associated intellectual property
       are copyright &copy; Warlord Games. You&apos;ll still need the books to play: Army Builder only helps you build
       your lists and add up their points.
     </>

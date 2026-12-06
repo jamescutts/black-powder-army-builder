@@ -418,8 +418,9 @@ body {
   display: none;
 }
 
-/* On a phone the four items need a little less room each: a shorter label where there is one, and
-   tighter padding, so My armies stays in view rather than off the end of the row */
+/* On a phone the items need a little less room each: a shorter label where there is one, Home left out
+   (the site's name above goes home), and tighter padding, so My armies stays in view rather than off the
+   end of the row */
 @media (max-width: 30em) {
   .topnav-label-full {
     display: none;
@@ -429,16 +430,31 @@ body {
     display: inline;
   }
 
-  .topnav .topnav-link {
-    padding: 0 10px;
+  .topnav .topnav-wide-only {
+    display: none;
   }
 
   .topnav {
-    margin-left: -10px;
+    gap: 0;
+  }
+
+  .topnav .topnav-link {
+    padding: 0 6px;
+  }
+
+  .topnav {
+    margin-left: -6px;
   }
 
   .topnav .topnav-link.topnav-end {
-    margin-right: -10px;
+    margin-right: -6px;
+  }
+}
+
+/* The narrowest phones (360px wide) take a slightly smaller label too */
+@media (max-width: 23em) {
+  .topnav .topnav-link {
+    font-size: 13px;
   }
 }
 

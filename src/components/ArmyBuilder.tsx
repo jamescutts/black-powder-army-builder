@@ -26,7 +26,8 @@ import {
   IconPlus,
   IconTrash,
 } from "@tabler/icons-react";
-import { supplements, getSupplement, getNation, getNationsForSupplement } from "@/data";
+import { supplements, getSupplement, getNation, getNationsForSupplement, nationHref, rulesetIdOf, supplementHref } from "@/data";
+import { getRuleset } from "@/data/rulesets";
 import { CommunityBadge } from "./CommunityBadge";
 import type { RosterState } from "@/types/army";
 import { emptyRoster } from "@/types/army";
@@ -183,6 +184,8 @@ export function ArmyBuilder({ nationId, forceId }: { nationId: string; forceId?:
     () => getSupplement(nation.supplementId) ?? supplements[0],
     [nation.supplementId]
   );
+  // The rule set it's built for, in the breadcrumbs
+  const ruleset = getRuleset(rulesetIdOf(supplement));
   const nationOptionsForSupplement = useMemo(
     () => getNationsForSupplement(supplement.id).map((n) => ({
       value: n.id,
@@ -214,7 +217,7 @@ export function ArmyBuilder({ nationId, forceId }: { nationId: string; forceId?:
 
   function handleNationChange(value: string | null) {
     if (!value) return;
-    router.replace(`/black-powder/${supplement.id}/${value}`, { scroll: false });
+    router.replace(nationHref({ id: value, supplementId: supplement.id }), { scroll: false });
   }
 
   const openList = (id: string) => router.push(listHref(supplement.id, nationId, id), { scroll: false });
@@ -288,7 +291,7 @@ export function ArmyBuilder({ nationId, forceId }: { nationId: string; forceId?:
         <Stack gap="sm">
           <Anchor
             component={Link}
-            href={forceTrail ? battleHref(forceTrail.battle) : `/black-powder/${supplement.id}`}
+            href={forceTrail ? battleHref(forceTrail.battle) : supplementHref(supplement)}
             size="sm"
             c="brown.7"
             className="army-back app-only"
@@ -298,8 +301,8 @@ export function ArmyBuilder({ nationId, forceId }: { nationId: string; forceId?:
           </Anchor>
           {forceTrail ? (
             <Breadcrumbs separator="›" className="army-crumbs app-hidden">
-              <Anchor component={Link} href="/black-powder" size="sm" c="brown.7">
-                Black Powder
+              <Anchor component={Link} href={ruleset.href} size="sm" c="brown.7">
+                {ruleset.name}
               </Anchor>
               <Anchor component={Link} href={HISTORICAL_FORCES_PATH} size="sm" c="brown.7">
                 Historical forces
@@ -316,10 +319,10 @@ export function ArmyBuilder({ nationId, forceId }: { nationId: string; forceId?:
             </Breadcrumbs>
           ) : (
             <Breadcrumbs separator="›" className="army-crumbs app-hidden">
-              <Anchor component={Link} href="/black-powder" size="sm" c="brown.7">
-                Black Powder
+              <Anchor component={Link} href={ruleset.href} size="sm" c="brown.7">
+                {ruleset.name}
               </Anchor>
-              <Anchor component={Link} href={`/black-powder/${supplement.id}`} size="sm" c="brown.7">
+              <Anchor component={Link} href={supplementHref(supplement)} size="sm" c="brown.7">
                 {supplement.name}
               </Anchor>
               <Text size="sm" c="dimmed">

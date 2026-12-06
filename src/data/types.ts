@@ -438,6 +438,8 @@ export interface Supplement {
   id: string;
   name: string;
   blurb: string;
+  /** The rule set it's written for, by id (data/rulesets.ts); Black Powder when left out */
+  ruleset?: string;
   /** Fan-made lists rather than an official Warlord Games book, marked as such where supplements are chosen */
   community?: boolean;
   /** Who wrote a community supplement, credited in the header of a campaign written from it */

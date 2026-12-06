@@ -4,7 +4,7 @@ import { useEffect } from "react";
 import { usePathname, useRouter } from "next/navigation";
 
 /** The main menu's pages, in its order, that a swipe moves between */
-const SECTIONS = ["/", "/black-powder", "/black-powder/historical-forces", "/armies"];
+const SECTIONS = ["/", "/black-powder", "/pike-and-shotte", "/black-powder/historical-forces", "/armies"];
 
 // A swipe: mostly sideways, far enough and quick enough to mean it, rather than a slow drag or a scroll
 const MIN_DISTANCE = 70;
@@ -13,16 +13,17 @@ const MAX_TIME_MS = 600;
 const EDGE = 24;
 
 /**
- * Which menu page this is: Home, the Black Powder pages (its book pages too, but not the army builder,
- * whose page is for building), Historical forces (its campaign pages too), or My armies. Null elsewhere,
- * where swiping does nothing.
+ * Which menu page this is: Home, a rule set's pages, Black Powder or Pike & Shotte (its book pages too, but not the
+ * army builder, whose page is for building), Historical forces (its campaign pages too), or My armies. Null
+ * elsewhere, where swiping does nothing.
  */
 function sectionOf(pathname: string): number | null {
   if (pathname === "/") return 0;
-  if (pathname === "/armies") return 3;
+  if (pathname === "/armies") return 4;
   const parts = pathname.split("/").filter(Boolean);
-  if (parts[0] === "black-powder" && parts[1] === "historical-forces") return 2;
+  if (parts[0] === "black-powder" && parts[1] === "historical-forces") return 3;
   if (parts[0] === "black-powder" && parts.length <= 2 && parts[1] !== "builder") return 1;
+  if (parts[0] === "pike-and-shotte" && parts.length <= 2) return 2;
   return null;
 }
 
@@ -42,7 +43,7 @@ function ownsSwipe(target: EventTarget | null): boolean {
 
 /**
  * On touch screens, swiping left or right moves to the next or previous page of the main menu (Home,
- * Black Powder, My armies), as a phone's tabs do. Not in the army builder, nor from anything that
+ * Black Powder, Pike & Shotte, Historical forces, My armies), as a phone's tabs do. Not in the army builder, nor from anything that
  * scrolls sideways, a text field or a pop-up, nor from the screen's edges.
  */
 export function useSwipeNav() {

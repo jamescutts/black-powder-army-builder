@@ -3,7 +3,7 @@
 // worker and browsers pick it up on their next visit.
 //
 // What it does:
-//  - On install, saves every page (home, Black Powder, My armies, each supplement and army list) and the files those
+//  - On install, saves every page (home, each rule set's, My armies, each supplement and army list) and the files those
 //    pages use: scripts, styles, fonts, flags and icons. Files the last version already saved are copied
 //    across rather than downloaded again.
 //  - Pages: from the network when it answers within a few seconds (saving the fresh copy), otherwise the
@@ -19,7 +19,8 @@
 //
 // Rosters themselves live in the browser's localStorage (lib/storage.ts), which works offline already.
 
-import { nations, supplements } from "@/data";
+import { nationHref, nations, supplementHref, supplements } from "@/data";
+import { RULESETS } from "@/data/rulesets";
 import { battles, campaignsWithBattles } from "@/data/battles";
 import { battleHref, campaignHref, HISTORICAL_FORCES_PATH } from "@/lib/forces";
 
@@ -27,10 +28,10 @@ export const dynamic = "force-static";
 
 const PAGES = [
   "/",
-  "/black-powder",
+  ...RULESETS.map((r) => r.href),
   "/armies",
-  ...supplements.map((s) => `/black-powder/${s.id}`),
-  ...nations.map((n) => `/black-powder/${n.supplementId}/${n.id}`),
+  ...supplements.map(supplementHref),
+  ...nations.map(nationHref),
   HISTORICAL_FORCES_PATH,
   ...campaignsWithBattles().map((c) => campaignHref(c.id)),
   ...battles.map((b) => battleHref(b)),

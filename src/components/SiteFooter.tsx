@@ -31,6 +31,7 @@ function Support() {
 const LINKS = [
   { href: "/", label: "Home" },
   { href: "/black-powder", label: "Black Powder" },
+  { href: "/pike-and-shotte", label: "Pike & Shotte" },
   { href: "/armies", label: "My armies" },
 ];
 
@@ -51,8 +52,8 @@ export function SiteFooter() {
               <span className="site-brand-script">Army Builder</span>
             </div>
             <p className="site-footer-muted">
-              Points calculators for tabletop wargame army lists, starting with Black Powder&apos;s horse-and-musket
-              supplements.
+              Points calculators for tabletop wargame army lists, for Black Powder&apos;s horse-and-musket
+              supplements and Pike &amp; Shotte&apos;s.
             </p>
           </div>
 
@@ -106,7 +107,7 @@ export function SiteFooter() {
               .
             </p>
             <p className="site-footer-muted">
-              An unofficial, fan-made tool. <em>Black Powder</em> and its supplements are &copy;{" "}
+              An unofficial, fan-made tool. <em>Black Powder</em>, <em>Pike &amp; Shotte</em> and their supplements are &copy;{" "}
               <a href="https://www.warlordgames.com" target="_blank" rel="noreferrer" className="site-footer-link">
                 Warlord Games
               </a>

@@ -1,8 +1,19 @@
-import { supplements, upcomingSupplements, nations, getNation, getNationsForSupplement, getSupplement } from "@/data";
+import {
+  supplements,
+  nations,
+  getNation,
+  getNationsForSupplement,
+  getSupplement,
+  nationHref,
+  nationsFor,
+  supplementHref,
+  supplementsFor,
+  upcomingSupplementsFor,
+} from "@/data";
 import { campaignSummary, campaigns } from "@/data/battles";
 import { RULESETS } from "@/data/rulesets";
 import type { Nation } from "@/data/types";
-import { HomeView, type HomeSupplement } from "@/components/HomeView";
+import { HomeView, type HomeRuleset, type HomeSupplement } from "@/components/HomeView";
 import { AppHome } from "@/components/AppHome";
 import { AppSwitch } from "@/components/AppSwitch";
 import { SITE_DESCRIPTION, pageMeta } from "@/lib/meta";
@@ -30,27 +41,35 @@ export default function HomePage() {
     armies: nations.length,
     unitTypes: nations.reduce((sum, n) => sum + n.units.length, 0),
   };
-  const supplementSummaries: HomeSupplement[] = supplements.map((s) => ({
-    id: s.id,
-    name: s.name,
-    blurb: s.blurb,
-    armies: getNationsForSupplement(s.id).length,
-  }));
-  // The official books still to come follow, marked as coming
-  supplementSummaries.push(...upcomingSupplements.map((s) => ({ id: s.id, name: s.name, blurb: s.blurb, armies: 0, soon: true })));
+  // Each rule set's books, those with army lists first, then the official books still to come, marked as coming
+  const supplementSummaries: HomeSupplement[] = RULESETS.flatMap((r) => [
+    ...supplementsFor(r.id).map((s) => ({
+      id: s.id,
+      name: s.name,
+      blurb: s.blurb,
+      ruleset: r.id,
+      href: supplementHref(s),
+      armies: getNationsForSupplement(s.id).length,
+    })),
+    ...upcomingSupplementsFor(r.id).map((s) => ({ id: s.id, name: s.name, blurb: s.blurb, ruleset: r.id, href: r.href, armies: 0, soon: true })),
+  ]);
 
-  const rulesets = RULESETS.map((r) => ({
-    ...r,
-    // Black Powder is the only rule set so far, so every supplement and army is one of its
-    supplements: supplements.length,
-    armies: nations.length,
+  const rulesets: HomeRuleset[] = RULESETS.map((r) => ({
+    id: r.id,
+    name: r.name,
+    blurb: r.blurb,
+    href: r.href,
+    era: r.era,
+    supplements: supplementsFor(r.id).length,
+    upcoming: upcomingSupplementsFor(r.id).length,
+    armies: nationsFor(r.id).length,
   }));
   const toHomeArmy = (n: Nation) => ({
     name: n.name,
     blurb: n.blurb,
     supplement: getSupplement(n.supplementId)?.name ?? "",
     flags: n.flagFiles ?? (n.flagFile ? [n.flagFile] : []),
-    href: `/black-powder/${n.supplementId}/${n.id}`,
+    href: nationHref(n),
   });
   // A few well-known armies, for the app callout's phone preview
   const armies = FEATURED_ARMIES.map(getNation)
@@ -64,7 +83,7 @@ export default function HomePage() {
   // The installed app opens on its own home page, for getting back to an army; the browser's introduces the site
   return (
     <AppSwitch
-      app={<AppHome supplements={supplementSummaries} armies={allArmies} campaigns={playable} />}
+      app={<AppHome rulesets={rulesets} supplements={supplementSummaries} armies={allArmies} campaigns={playable} />}
       browser={
         <HomeView
           counts={counts}

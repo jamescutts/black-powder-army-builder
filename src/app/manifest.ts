@@ -23,6 +23,9 @@ export default function manifest(): MetadataRoute.Manifest {
       { src: "/app-icons/maskable-192.png", sizes: "192x192", type: "image/png", purpose: "maskable" },
       { src: "/app-icons/maskable-512.png", sizes: "512x512", type: "image/png", purpose: "maskable" },
     ],
-    shortcuts: [{ name: "Black Powder army lists", short_name: "Black Powder", url: "/black-powder" }],
+    shortcuts: [
+      { name: "Black Powder army lists", short_name: "Black Powder", url: "/black-powder" },
+      { name: "Pike & Shotte army lists", short_name: "Pike & Shotte", url: "/pike-and-shotte" },
+    ],
   };
 }
