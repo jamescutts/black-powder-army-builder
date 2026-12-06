@@ -421,6 +421,22 @@ atlanta.art = {
   "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Atlanta-Death_of_Gen._James_B._McPherson-July_22d_1864-Army_of_the_Tennessee_engaged_LCCN91482104.jpg",
   "crop": [7, 12.5, 7, 11.5]
 };
+resaca.art = {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Battle_of_Resaca-May_13_to_16%2C_1864_..._LCCN91481351.jpg/960px-Battle_of_Resaca-May_13_to_16%2C_1864_..._LCCN91481351.jpg",
+  "title": "Battle of Resaca",
+  "artist": "Kurz & Allison",
+  "date": "1889",
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Resaca-May_13_to_16,_1864_..._LCCN91481351.jpg",
+  "crop": [6, 8, 5, 17]
+};
+bentonville.art = {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/OP_26_Battle_at_Bentonville_%289093488984%29.jpg/960px-OP_26_Battle_at_Bentonville_%289093488984%29.jpg",
+  "title": "The Battle of Bentonville",
+  "artist": "Frank Leslie's Illustrated Newspaper",
+  "date": "1865",
+  "page": "https://commons.wikimedia.org/wiki/File:OP_26_Battle_at_Bentonville_(9093488984).jpg",
+  "crop": [1, 1, 1, 12]
+};
 // Only a small copy is on Commons, so it's used as it is
 crater.art = {
   "src": "/art/battle-of-the-crater-by-john-adams-elder-960.jpg",
