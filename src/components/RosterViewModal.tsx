@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { Button, Group, Modal, Stack } from "@mantine/core";
-import { IconBook, IconDownload, IconExternalLink, IconEye, IconPrinter } from "@tabler/icons-react";
+import { IconDownload, IconExternalLink, IconEye, IconPrinter, IconShoppingCart } from "@tabler/icons-react";
 import { useDisclosure, useMediaQuery } from "@mantine/hooks";
 import type { Nation } from "@/data/types";
 import type { RosterState } from "@/types/army";
@@ -10,7 +10,6 @@ import { rosterSheet } from "@/lib/rosterSheet";
 import { RosterSheetView } from "@/components/RosterSheetView";
 import { loadPdfLibs } from "@/lib/pdfLibs";
 import { getSupplement } from "@/data";
-import { getRuleset } from "@/data/rulesets";
 
 interface Props {
   nation: Nation;
@@ -33,10 +32,8 @@ export function RosterViewModal({ nation, roster }: Props) {
 
   const [pdfLoading, setPdfLoading] = useState(false);
 
-  // Where to buy the list's book and the rulebook it's played with: the lists are no use without them
-  const supplement = getSupplement(nation.supplementId);
-  const bookLink = supplement?.link;
-  const rulesLink = getRuleset(supplement?.ruleset).link;
+  // Where to buy the list's book: the lists are no use without it
+  const bookLink = getSupplement(nation.supplementId)?.link;
 
   // Real text, built from the same sheet as the view; it needn't be open
   async function handleDownloadPdf() {
@@ -91,38 +88,21 @@ export function RosterViewModal({ nation, roster }: Props) {
             Download PDF
           </Button>
         </Group>
-        <Group grow gap="xs">
-          {bookLink && (
-            <Button
-              component="a"
-              href={bookLink.url}
-              target="_blank"
-              rel="noopener"
-              title={bookLink.label}
-              color="brown"
-              variant="subtle"
-              size="compact-sm"
-              leftSection={<IconBook size={15} />}
-              rightSection={<IconExternalLink size={13} />}
-            >
-              {bookLink.url.includes("warlordgames") ? "Buy the book" : "Get the book"}
-            </Button>
-          )}
+        {bookLink && (
           <Button
             component="a"
-            href={rulesLink.url}
+            href={bookLink.url}
             target="_blank"
             rel="noopener"
-            title={rulesLink.label}
-            color="brown"
-            variant="subtle"
-            size="compact-sm"
-            leftSection={<IconBook size={15} />}
-            rightSection={<IconExternalLink size={13} />}
+            title={bookLink.label}
+            color="green"
+            leftSection={<IconShoppingCart size={16} />}
+            rightSection={<IconExternalLink size={14} />}
+            fullWidth
           >
-            Buy the rules
+            {bookLink.url.includes("warlordgames") ? "Buy the book at Warlord Games" : "Get the book"}
           </Button>
-        </Group>
+        )}
       </Stack>
 
       <Modal
