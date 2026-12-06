@@ -14,7 +14,11 @@ from pike_shotte import FOOT, GUN, HORSE, MUSKET, ORDNANCE, PIKE, ROOT, Army as 
 SUPPLEMENT = ROOT / "src/data/supplements/to-kill-a-king"
 OUT = SUPPLEMENT / "nations"
 
-ENGLAND, SCOTLAND, IRELAND = "/flags/england.svg", "/flags/scotland.svg", "/flags/confederate-ireland.svg"
+ENGLAND, IRELAND = "/flags/england.svg", "/flags/confederate-ireland.svg"
+# The King's royal standard, in its English and Scottish forms; Parliament's orange-tawny with St George; the
+# Covenanters' blue and white saltire; and the Commonwealth's flag of 1649
+ROYAL, SCOTS_ROYAL = "/flags/royal-standard-england-1603.svg", "/flags/royal-standard-scotland-1603.svg"
+PARLIAMENT, COVENANTER, COMMONWEALTH = "/flags/parliament.svg", "/flags/covenanter.svg", "/flags/commonwealth-1649.svg"
 
 HALF = {"share": {"fraction": 0.5}, "armyWide": True}
 
@@ -173,7 +177,7 @@ def covenanter_1639():
     a.ordnance_per_battalia(3, ["medium-gun", "heavy-gun", "siege"], "artillery pieces other than light")
     return a.build(
         "The Covenanters' army of the Bishops' Wars, 1639-1640: Leslie's veterans home from the German wars, who faced down King Charles at Duns Law and routed the English at Newburn.",
-        [SCOTLAND],
+        [COVENANTER],
         ["Up to three artillery pieces in each battalia, or four if they're light: the builder checks four, and three that aren't light."],
     )
 
@@ -193,7 +197,7 @@ def scots_royalist_1639():
     guns(a, "light-gun", per_battalia=1)
     return a.build(
         "Huntly's Royalists in the north-east of Scotland, 1639: Gentlemen Volunteer cuirassiers, Highlanders drilled as pike and shot, and the Strathbogie Regiment at its core.",
-        [SCOTLAND],
+        [SCOTS_ROYAL],
         [
             "The book prices Reliable for the Lowland Pikemen at +34 points a unit, which looks like a misprint: the builder charges +4, as elsewhere in the book.",
             "A Clan Highlander's shooting of 1 is thrown weapons and the front rank of Highland gentlemen's firearms.",
@@ -217,7 +221,7 @@ def english_1639():
     guns(a, "light-gun", "medium-gun", "heavy-gun", per_battalia=2)
     return a.build(
         "King Charles's English army of the Bishops' Wars and the first Irish expeditions, 1639-1641: pressed men and trained bands under commissioned officers, with the northern levies' bills and bows.",
-        [ENGLAND],
+        [ROYAL],
         [
             "Up to half the Commissioned Pikemen and Musketeers may lose Freshly Raised; in Ireland any of them may.",
             "Billmen and bowmen come in pairs, one of each, and must stay within an infantry move of each other: the builder checks a bow unit for each bill unit. Levies can't be used in Ireland.",
@@ -250,7 +254,7 @@ def early_royalist():
     a.option("galloper-gun", "Galloper gun", "light-gun", 4, 1, addSpecial=["Galloper gun"])
     return a.build(
         "The King's army of 1642, raised by commission of array: dashing horse under Rupert, raw foot in great pike blocks, and the Gentlemen Pensioners round the King at Edgehill.",
-        [ENGLAND],
+        [ROYAL],
         [
             "Up to four units of cavalry may have pistols, all in the same battalia.",
             "The Storming Party can only be taken when your opponent's army has field defences.",
@@ -271,7 +275,7 @@ def early_oxford():
     guns(a, *OXFORD_GUNS, per_battalia=1)
     return a.build(
         "The King's Oxford Army re-equipped in red and blue after Edgehill, 1643-1644: veteran foot under Astley, victors at Bristol, Cropredy Bridge and Lostwithiel.",
-        [ENGLAND],
+        [ROYAL],
         ["The Storming Party can only be taken when your opponent uses field fortifications.", STORM_SMALL],
     )
 
@@ -291,7 +295,7 @@ def late_oxford():
     guns(a, "light-gun", "medium-gun", per_battalia=2)
     return a.build(
         "The Oxford Army's last campaigns, from Second Newbury to Naseby, 1644-1645: veteran foot outnumbered and eked out with garrison troops, the Oxford Horse charging as Gallopers beside the Northern Horse.",
-        [ENGLAND],
+        [ROYAL],
         [
             "Up to half the cavalry may be Gallopers, all in one battalia, and only Gallopers may be Eager. One cavalry unit that isn't a Galloper may be a Marauder.",
             "At least two units of cavalry must have Caracole, at no cost: an upgrade in the builder.",
@@ -321,7 +325,7 @@ def cornish():
     a.caps.append({"unitIds": [a.uid("light-gun"), a.uid("medium-gun")], "max": 2, "label": "Artillery pieces"})
     return a.build(
         "Sir Ralph Hopton's Cornish army of 1643: five hard-fighting Cornish regiments in great pike-and-shot formations, victorious at Stratton and Lansdown and spent at the storm of Bristol.",
-        [ENGLAND],
+        [ROYAL],
         ["Oxford Horse must be led by a Command Rating 8 Cavalry Commander.", STORM_SMALL],
         [COLUMN],
     )
@@ -340,7 +344,7 @@ def western():
     guns(a, *OXFORD_GUNS, per_battalia=2)
     return a.build(
         "The army Hopton raised to strike at London in 1644, joined by Lord Forth's Oxford contingent: good foot and reliable horse under two uneasy commanders, beaten at Cheriton.",
-        [ENGLAND],
+        [ROYAL],
         [
             "Hopton (no longer Command Rating 9) and Lord Forth must both be fielded, each with a random Command Rating: the overall commander's points are for the two of them, and either may give orders to any battalia.",
             "Hopton's and Forth's troops can't be in the same battalia. The Oxford Musketeers must be together in one battalia.",
@@ -369,7 +373,7 @@ def northern():
     guns(a, *OXFORD_GUNS, per_battalia=2, mortars=1)
     return a.build(
         "The Earl of Newcastle's army, master of the North until the Scots came: numerous foot, the Whitecoats among them, and borderers' horse, destroyed at Marston Moor in 1644.",
-        [ENGLAND],
+        [ROYAL],
         [
             "1643: one musketeer unit per pike block, and up to half the cavalry may be Gallopers. 1644: two musketeer units per pike block, and all the cavalry must be Gallopers.",
             "Gallopers must all be in the same battalia.",
@@ -409,7 +413,7 @@ def welsh_marches():
     a.caps.append({"unitIds": [a.uid("light-gun")], "max": 2, "periods": ["flying"], "label": "Light Cannon"})
     return a.build(
         "The King's forces on the Welsh Marches, 1643-1646: Byron's veterans shipped home from Ireland, beaten at Nantwich, then Rupert's army raised along the Marches for the relief of Newark and the march to Marston Moor.",
-        [ENGLAND],
+        [ROYAL],
         [
             "Byron: the army that overran Cheshire with the regiments back from Ireland. Rupert: his army of 1644, with new Lancashire levies, and all its cavalry Gallopers. Flying Column: Rupert's raids of horse, dragoons and mounted musketeers, with no pike or musketeer units, and at most two light guns.",
             "A Storming Party is one in the army, Byron and Rupert only.",
@@ -443,7 +447,7 @@ def essex():
     guns(a, *OXFORD_GUNS, per_battalia=3, mortars=1)
     return a.build(
         "Parliament's principal army under the Earl of Essex, 1642-1644: well armed from the Tower and Hull, its foot at Edgehill and Newbury backed by the London Trained Bands, until the disaster at Lostwithiel.",
-        [ENGLAND],
+        [PARLIAMENT],
         [
             "Early: up to two musketeer units per pike block, and one unit of Cuirassiers. Late: up to three per pike block.",
             "The Trained Bands must all be in one battalia.",
@@ -468,7 +472,7 @@ def waller():
     guns(a, *OXFORD_GUNS, per_battalia=1, mortars=1)
     return a.build(
         "'William the Conqueror's armies, 1643-1644: the Bristol army of Lansdown and Roundway Down, then the Southern Association's horse and the London Trained Bands, victors at Cheriton.",
-        [ENGLAND],
+        [PARLIAMENT],
         [
             "1643: up to two musketeer units per pike block, and one unit of Cuirassiers. 1644: two pike blocks may have three musketeer units each, the rest two: the builder allows three a block.",
             "The Trained Bands must all be in one battalia.",
@@ -487,7 +491,7 @@ def fairfax():
     guns(a, "light-gun", "medium-gun", per_battalia=1)
     return a.build(
         "Lord Fairfax and his son Sir Thomas's army in Yorkshire, 1642-1644: chased out by Newcastle, then victors at Nantwich and on the left at Marston Moor, with clubmen and cudgellers behind the regulars.",
-        [ENGLAND],
+        [PARLIAMENT],
     )
 
 
@@ -508,7 +512,7 @@ def eastern_association():
     a.caps.append({"unitIds": [a.uid("heavy-gun")], "max": 1, "label": "Heavy Cannon"})
     return a.build(
         "The Eastern Association's army, 1643-1645: Manchester's well-supplied East Anglians and Cromwell's Ironsides, who broke the Royalist horse at Marston Moor.",
-        [ENGLAND],
+        [PARLIAMENT],
         [
             "The Ironsides must all be in one battalia, led by Cromwell if he's fielded; with him one unit of them may be Large, as his double regiment.",
             "One unit of Association Horse may be Large, as the Earl of Manchester's double regiment.",
@@ -567,7 +571,7 @@ def new_model():
     guns(a, *OXFORD_GUNS, per_battalia=3, mortars=1)
     return a.build(
         "Parliament's New Model Army, 1645-1651: Fairfax's and Cromwell's veteran horse and firepower-heavy foot, from Naseby and Langport to Preston, Dunbar and Worcester.",
-        [ENGLAND],
+        [COMMONWEALTH, PARLIAMENT],
         [
             "Early: up to two Veteran Pikemen units, two Veteran Musketeers per pike block. Late: any number of pikemen, three musketeers per pike block.",
             "The Ironsides must all be in one battalia, led by Cromwell if he's fielded; with him one unit of them may be Large, as his double regiment.",
@@ -607,7 +611,7 @@ def covenanter():
     a.caps.append({"unitIds": [a.uid("light-gun")], "max": 2, "periods": ["home"], "label": "Light Cannon"})
     return a.build(
         "The Army of the Covenant, 1642-1651: Leven's Scots in Ulster and England, at Marston Moor and Newark, the Engagers who marched for the King to Preston, and the forces at home against Montrose.",
-        [SCOTLAND],
+        [COVENANTER],
         [
             "England: the army that fought for Parliament in England and in Ireland. Engager: the later armies that invaded for the Stuarts. Home Front: the troops fighting Montrose and the Royalist rebels.",
             "England: up to half the Scots horse may be Lancers. Engager: all of them may be. Home Front: no Lancers, half the cavalry must be Freshly Raised, and every unit of dragoons must be Small.",
@@ -655,7 +659,7 @@ def montrose_1644():
     a.caps.append({"unitIds": [a.uid("light-gun")], "max": 1, "label": "Light Cannon"})
     return a.build(
         "Montrose's year of miracles begins, 1644: MacColla's Irish Brigade and the Highland clans, with hardly any horse, victors at Tippermuir and Aberdeen.",
-        [SCOTLAND],
+        [SCOTS_ROYAL],
         MONTROSE_NOTES,
         [SALVO],
     )
@@ -677,7 +681,7 @@ def montrose_1645():
     a.caps.append({"unitIds": [a.uid("light-gun")], "max": 2, "label": "Light Cannon"})
     return a.build(
         "Montrose's army of 1645, now with the Gordons' horse: Inverlochy, Auldearn, Alford and Kilsyth, before the end at Philiphaugh.",
-        [SCOTLAND],
+        [SCOTS_ROYAL],
         ["Gordon Horse must all be in one battalia, and Lowland Recruits can't be fielded with them.", *MONTROSE_NOTES],
         [SALVO],
     )
@@ -701,7 +705,7 @@ def montrose_traditional():
     a.caps.append({"unitIds": [a.uid(k) for k in OXFORD_GUNS], "max": 2, "label": "Artillery pieces"})
     return a.build(
         "Montrose's army as legend has it, for the romantics: Gaelic heroes, swashbuckling Irish musketeers and Highland bowmen, with the Gordon lancers.",
-        [SCOTLAND],
+        [SCOTS_ROYAL],
         [
             "The Irish Brigade's pike units must all be in one battalia; its musketeers may fight in other battalias, and without the pike.",
             "MacColla's Bodyguard comes only with Alasdair MacColla, and is paid for in his points.",
@@ -760,7 +764,7 @@ def anglo_scots():
     a.caps.append({"unitIds": [a.uid(k) for k in ("light-gun", "medium-gun", "siege")], "max": 3, "label": "Artillery pieces"})
     return a.build(
         "The Protestant armies in Ireland, 1642-1649: Munro's Scots sent to Ulster after the rising, the English under Ormond and Michael Jones, and the settlers of the Laggan.",
-        [ENGLAND, SCOTLAND],
+        [COVENANTER, PARLIAMENT],
         ["A Scottish unit must be Bad War and Untested: the Scots upgrade, at no cost."],
     )
 
@@ -778,7 +782,7 @@ def ormond():
     guns(a, "light-gun", "medium-gun", per_battalia=2)
     return a.build(
         "Ormond's alliance of 1649: Confederates, Munster Protestants, Ulster Scots and Royalists joined against the English Parliament, until Cromwell landed at Dublin.",
-        [IRELAND, ENGLAND],
+        [ROYAL, IRELAND],
         ["The book gives the Pikemen Stamina \"4+\", which looks like a misprint: the builder uses 4."],
     )
 
