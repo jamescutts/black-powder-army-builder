@@ -256,15 +256,17 @@ export function UnitLineEditor({
                     </Text>
                   ) : (
                     <Text size="sm" span>
-                      {name}
-                      {showVariantInName ? ` (${line.variantLabel})` : ""}
-                      {/* A famous general picked as the commander's rating (Fairfax) by his own name, as the roster has him */}
-                      {famous.named && (
+                      {famous.named ? (
+                        // A famous general picked as the commander's rating (Fairfax) by his own name, as the roster
+                        // has him: the label above already gives his post
                         <Text span size="sm" fw={600}>
-                          {" "}
                           {famous.name}
                         </Text>
+                      ) : (
+                        // The post's own name, unless it only repeats the label above ("Overall Commander")
+                        name.toLowerCase() !== highlightLabel?.toLowerCase() && name
                       )}
+                      {showVariantInName ? ` (${line.variantLabel})` : ""}
                     </Text>
                   )}
                   {special.length > 0 && (
