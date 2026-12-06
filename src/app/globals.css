@@ -156,13 +156,17 @@ body {
   outline-offset: 2px;
 }
 
-/* A book still to come: nothing to open yet, so it stays still on hover */
+/* A book still to come: a paler card with a dashed edge, so it reads as not there yet. Nothing to open, so it
+   stays still on hover */
 .picker-card.picker-card[data-soon] {
   cursor: default;
+  background-color: color-mix(in srgb, var(--mantine-color-white) 45%, transparent);
+  border: 1px dashed color-mix(in srgb, var(--mantine-color-brown-6) 45%, transparent);
+  box-shadow: none;
 }
 
 .picker-card.picker-card[data-soon]:hover {
-  border-color: var(--mantine-color-default-border);
+  border-color: color-mix(in srgb, var(--mantine-color-brown-6) 45%, transparent);
   box-shadow: none;
   transform: none;
 }

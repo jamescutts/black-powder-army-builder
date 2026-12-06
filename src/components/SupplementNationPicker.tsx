@@ -298,16 +298,16 @@ function revealSection(el: HTMLElement | null) {
 function SupplementKind({ community, soon }: { community?: boolean; soon?: boolean }) {
   return (
     <Group gap={6} justify="center" mt={4}>
-      {community ? (
+      {/* A book to come is only ever an official one: its one tag says it's not here yet */}
+      {soon ? (
+        <Badge color="brown" variant="outline" size="sm">
+          Coming soon
+        </Badge>
+      ) : community ? (
         <CommunityBadge />
       ) : (
         <Badge color="brown" variant="light" size="sm">
           Official
-        </Badge>
-      )}
-      {soon && (
-        <Badge color="gray" variant="light" size="sm">
-          Coming soon
         </Badge>
       )}
     </Group>
