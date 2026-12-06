@@ -1,9 +1,9 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
-import { Anchor, Badge, Box, Button, Card, Container, Grid, Group, SimpleGrid, Stack, Text, Title } from "@mantine/core";
-import { IconArrowRight, IconDownload } from "@tabler/icons-react";
+import { useEffect, useRef, useState } from "react";
+import { ActionIcon, Anchor, Badge, Box, Button, Card, Container, Grid, Group, SimpleGrid, Stack, Text, Title } from "@mantine/core";
+import { IconArrowRight, IconChevronLeft, IconChevronRight, IconDownload } from "@tabler/icons-react";
 import { ARTWORK } from "@/data/artwork";
 import { artStyle } from "./artStyle";
 import { useInstallApp } from "@/components/InstallApp";
@@ -251,6 +251,67 @@ function RulesetCard({ r }: { r: HomeRuleset }) {
   );
 }
 
+/**
+ * A rule set's books in one row of three (two on a tablet, one and a bit on a phone), scrolled sideways for the
+ * rest, with buttons to step through them when they don't all fit
+ */
+function SupplementShelf({ ruleset: r, supplements }: { ruleset: HomeRuleset; supplements: HomeSupplement[] }) {
+  const shelf = useRef<HTMLDivElement>(null);
+  const [edges, setEdges] = useState({ start: true, end: true });
+
+  useEffect(() => {
+    const el = shelf.current;
+    if (!el) return;
+    const update = () =>
+      setEdges({ start: el.scrollLeft <= 1, end: el.scrollLeft + el.clientWidth >= el.scrollWidth - 1 });
+    update();
+    el.addEventListener("scroll", update, { passive: true });
+    const resize = new ResizeObserver(update);
+    resize.observe(el);
+    return () => {
+      el.removeEventListener("scroll", update);
+      resize.disconnect();
+    };
+  }, []);
+
+  // A page at a time; the snap points line the next card up at the start
+  function step(direction: 1 | -1) {
+    const el = shelf.current;
+    if (el) el.scrollBy({ left: direction * el.clientWidth, behavior: "smooth" });
+  }
+
+  const overflows = !(edges.start && edges.end);
+  return (
+    <Stack gap="sm">
+      <Group justify="space-between" align="flex-end" gap="sm">
+        <Title order={3} size="h4" c="brown.8">
+          {r.name}
+        </Title>
+        <Group gap="sm" align="center">
+          <Anchor component={Link} href={r.href} size="sm" c="brown.7">
+            {r.supplements > 0 ? "Choose an army →" : "See its books →"}
+          </Anchor>
+          {overflows && (
+            <Group gap={4} visibleFrom="sm">
+              <ActionIcon variant="default" radius="xl" onClick={() => step(-1)} disabled={edges.start} aria-label={`Earlier ${r.name} supplements`}>
+                <IconChevronLeft size={16} />
+              </ActionIcon>
+              <ActionIcon variant="default" radius="xl" onClick={() => step(1)} disabled={edges.end} aria-label={`Later ${r.name} supplements`}>
+                <IconChevronRight size={16} />
+              </ActionIcon>
+            </Group>
+          )}
+        </Group>
+      </Group>
+      <div ref={shelf} className="home-shelf">
+        {supplements.map((s) => (
+          <SupplementCard key={s.id} s={s} />
+        ))}
+      </div>
+    </Stack>
+  );
+}
+
 function SupplementCard({ s }: { s: HomeSupplement }) {
   const body = (
     <>
@@ -351,23 +412,7 @@ export function HomeView({
           {/* Each rule set's books under its name */}
           <Stack gap="xl">
             {rulesets.map((r) => (
-              <Stack key={r.id} gap="sm">
-                <Group justify="space-between" align="flex-end" gap="sm">
-                  <Title order={3} size="h4" c="brown.8">
-                    {r.name}
-                  </Title>
-                  <Anchor component={Link} href={r.href} size="sm" c="brown.7">
-                    {r.supplements > 0 ? "Choose an army →" : "See its books →"}
-                  </Anchor>
-                </Group>
-                <SimpleGrid cols={{ base: 1, sm: 2, md: 3 }} spacing="md">
-                  {supplements
-                    .filter((s) => s.ruleset === r.id)
-                    .map((s) => (
-                      <SupplementCard key={s.id} s={s} />
-                    ))}
-                </SimpleGrid>
-              </Stack>
+              <SupplementShelf key={r.id} ruleset={r} supplements={supplements.filter((s) => s.ruleset === r.id)} />
             ))}
           </Stack>
         </FeatureSection>
