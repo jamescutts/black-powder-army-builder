@@ -149,6 +149,13 @@ import pwCarthaginian from "./supplements/the-pyrrhic-wars/nations/carthaginian.
 import pwSyracusan from "./supplements/the-pyrrhic-wars/nations/syracusan.json";
 import pwLatePyrrhic from "./supplements/the-pyrrhic-wars/nations/late-pyrrhic.json";
 import pwAntigonid from "./supplements/the-pyrrhic-wars/nations/antigonid.json";
+import caesarsGallicWarsSupplement from "./supplements/caesars-gallic-wars/supplement.json";
+import cgwRoman from "./supplements/caesars-gallic-wars/nations/caesars-legions.json";
+import cgwHelvetii from "./supplements/caesars-gallic-wars/nations/helvetii.json";
+import cgwGauls from "./supplements/caesars-gallic-wars/nations/gauls.json";
+import cgwBelgae from "./supplements/caesars-gallic-wars/nations/belgae.json";
+import cgwBritons from "./supplements/caesars-gallic-wars/nations/britons.json";
+import cgwGermani from "./supplements/caesars-gallic-wars/nations/germani.json";
 
 type NationSource = Omit<Nation, "supplementId">;
 
@@ -182,6 +189,7 @@ export const allSupplements: Supplement[] = [
   onceAndFutureKingSupplement as Supplement,
   pyrrhicWarsSupplement as Supplement,
   deathAndTheLandsknechtSupplement as Supplement,
+  caesarsGallicWarsSupplement as Supplement,
 ];
 
 /** The supplements listed for everyone: in the picker, on the home page, in search and the sitemap */
@@ -335,6 +343,15 @@ const deathAndTheLandsknechtNations = withSupplement("death-and-the-landsknecht"
   dlOttomanTurkish,
 ] as unknown as NationSource[]);
 
+const caesarsGallicWarsNations = withSupplement("caesars-gallic-wars", [
+  cgwRoman,
+  cgwHelvetii,
+  cgwGauls,
+  cgwBelgae,
+  cgwBritons,
+  cgwGermani,
+] as unknown as NationSource[]);
+
 /** Every army list, those of supplements in preview included */
 export const allNations: Nation[] = [
   ...clashOfEaglesNations,
@@ -349,6 +366,7 @@ export const allNations: Nation[] = [
   ...onceAndFutureKingNations,
   ...pyrrhicWarsNations,
   ...deathAndTheLandsknechtNations,
+  ...caesarsGallicWarsNations,
 ];
 
 /** The army lists listed for everyone: not those of a supplement in preview */
@@ -399,14 +417,6 @@ export const upcomingSupplements: Supplement[] = [
     blurb: "Hail Caesar supplement covering Julius Caesar's first campaigns in Gaul, from the Helvetii and Ariovistus's Germans onwards.",
     year: -58,
     link: { label: "Age of Caesar at Warlord Games", url: "https://store.warlordgames.com/products/age-of-caesar-hail-caesar-supplement" },
-  },
-  {
-    id: "caesars-gallic-wars",
-    ruleset: "hail-caesar",
-    name: "Caesar's Gallic Wars",
-    blurb: "Hail Caesar supplement covering Caesar's conquest of Gaul, 58-50 BC, year by year, from the Helvetii to Alesia.",
-    year: -58,
-    link: { label: "Caesar's Gallic Wars at Warlord Games", url: "https://store.warlordgames.com/products/caesars-gallic-wars-hail-caesar-supplement" },
   },
   {
     id: "germania",

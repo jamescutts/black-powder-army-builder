@@ -1,0 +1,384 @@
+{
+  "id": "gauls",
+  "flagFile": "/flags/boar-standard.svg",
+  "name": "Gauls",
+  "blurb": "The wealthiest tribes of Gaul, from the Aedui and Arverni to Vercingetorix's great rising: better equipped than their neighbours, and with cavalry better than Rome's.",
+  "units": [
+    {
+      "id": "cgw-ga-commander",
+      "name": "Division Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Commander (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8
+        },
+        {
+          "label": "General (Leadership 9)",
+          "cost": 25,
+          "staffRating": 9,
+          "role": "general"
+        },
+        {
+          "label": "Druid (Leadership 8)",
+          "name": "Druid",
+          "cost": 50,
+          "staffRating": 8,
+          "role": "division",
+          "special": [
+            "The Gods are Watching!: when a unit in his division is shaken, he may order it to stand fast, testing as normal; if it succeeds, the unit discards all but one of its casualty markers and may make one move forward"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cgw-ga-medium-warband",
+      "name": "Medium infantry warband",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Swords & javelins",
+      "clash": "9",
+      "sustained": "6",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "special": [
+        "Tough Fighters"
+      ],
+      "cost": 28
+    },
+    {
+      "id": "cgw-ga-heavy-warband",
+      "name": "Heavy infantry warband",
+      "category": "Infantry",
+      "type": "Heavy infantry",
+      "armament": "Swords & javelins",
+      "clash": "9",
+      "sustained": "7",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Tough Fighters"
+      ],
+      "cost": 30
+    },
+    {
+      "id": "cgw-ga-fanatic-warband",
+      "name": "Medium infantry fanatic warband",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Swords & javelins",
+      "clash": "9",
+      "sustained": "6",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "special": [
+        "Fanatic",
+        "Frenzied Charge"
+      ],
+      "cost": 33
+    },
+    {
+      "id": "cgw-ga-light-infantry-javelins",
+      "name": "Light infantry with javelins",
+      "category": "Infantry",
+      "type": "Light infantry",
+      "armament": "Javelins",
+      "clash": "5",
+      "sustained": "5",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "6",
+      "special": [
+        "Feigned Flight"
+      ],
+      "cost": 23
+    },
+    {
+      "id": "cgw-ga-light-infantry-slings",
+      "name": "Light infantry with slings",
+      "category": "Infantry",
+      "type": "Light infantry",
+      "armament": "Slings",
+      "clash": "4",
+      "sustained": "4",
+      "shortRange": "3",
+      "longRange": "3",
+      "morale": "6+",
+      "stamina": "6",
+      "cost": 21
+    },
+    {
+      "id": "cgw-ga-light-infantry-bows",
+      "name": "Light infantry with bows",
+      "category": "Infantry",
+      "type": "Light infantry",
+      "armament": "Bows",
+      "clash": "4",
+      "sustained": "4",
+      "shortRange": "3",
+      "longRange": "3",
+      "morale": "6+",
+      "stamina": "6",
+      "cost": 21
+    },
+    {
+      "id": "cgw-ga-light-cavalry",
+      "name": "Light cavalry",
+      "category": "Cavalry",
+      "type": "Light cavalry",
+      "armament": "Javelins",
+      "clash": "7",
+      "sustained": "5",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "6",
+      "special": [
+        "Wild Fighters (1 re-roll)",
+        "Feigned Flight"
+      ],
+      "cost": 26
+    },
+    {
+      "id": "cgw-ga-medium-cavalry",
+      "name": "Medium cavalry",
+      "category": "Cavalry",
+      "type": "Medium cavalry",
+      "armament": "Spears",
+      "clash": "8",
+      "sustained": "5",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "special": [
+        "Tough Fighters"
+      ],
+      "cost": 27
+    },
+    {
+      "id": "cgw-ga-heavy-cavalry",
+      "name": "Heavy cavalry",
+      "category": "Cavalry",
+      "type": "Heavy cavalry",
+      "armament": "Spears",
+      "clash": "9",
+      "sustained": "6",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Tough Fighters"
+      ],
+      "cost": 30
+    },
+    {
+      "id": "cgw-ga-wagons",
+      "name": "Wagons and baggage",
+      "category": "Support",
+      "type": "Baggage",
+      "armament": "-",
+      "clash": "3",
+      "sustained": "1",
+      "shortRange": "1",
+      "longRange": "0",
+      "morale": "0",
+      "stamina": "6",
+      "special": [
+        "See the optional baggage rule (page 8)"
+      ],
+      "cost": 11
+    }
+  ],
+  "brigades": [
+    {
+      "id": "cgw-ga-division",
+      "name": "Division",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "cgw-ga-commander",
+      "slots": [
+        {
+          "label": "Infantry",
+          "unitIds": [
+            "cgw-ga-medium-warband",
+            "cgw-ga-heavy-warband",
+            "cgw-ga-fanatic-warband",
+            "cgw-ga-light-infantry-javelins",
+            "cgw-ga-light-infantry-slings",
+            "cgw-ga-light-infantry-bows"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Cavalry",
+          "unitIds": [
+            "cgw-ga-light-cavalry",
+            "cgw-ga-medium-cavalry",
+            "cgw-ga-heavy-cavalry"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Wagons and baggage",
+          "unitIds": [
+            "cgw-ga-wagons"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ]
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "cgw-ga-light-cavalry",
+        "cgw-ga-medium-cavalry",
+        "cgw-ga-heavy-cavalry"
+      ],
+      "perUnitIds": [
+        "cgw-ga-medium-warband",
+        "cgw-ga-heavy-warband",
+        "cgw-ga-fanatic-warband",
+        "cgw-ga-light-infantry-javelins",
+        "cgw-ga-light-infantry-slings",
+        "cgw-ga-light-infantry-bows"
+      ],
+      "ratio": 2,
+      "each": 1,
+      "perLabel": "two infantry units",
+      "label": "unit other than infantry"
+    },
+    {
+      "capUnitIds": [
+        "cgw-ga-medium-warband",
+        "cgw-ga-heavy-warband",
+        "cgw-ga-fanatic-warband",
+        "cgw-ga-medium-cavalry",
+        "cgw-ga-heavy-cavalry"
+      ],
+      "perUnitIds": [
+        "cgw-ga-light-infantry-javelins",
+        "cgw-ga-light-infantry-slings",
+        "cgw-ga-light-infantry-bows",
+        "cgw-ga-light-cavalry"
+      ],
+      "ratio": 2,
+      "each": 3,
+      "perLabel": "two light infantry or light cavalry units",
+      "label": "units other than light troops"
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "cgw-ga-medium-warband",
+        "cgw-ga-fanatic-warband",
+        "cgw-ga-medium-cavalry"
+      ],
+      "share": {
+        "of": [
+          "cgw-ga-medium-warband",
+          "cgw-ga-heavy-warband",
+          "cgw-ga-fanatic-warband",
+          "cgw-ga-light-infantry-javelins",
+          "cgw-ga-light-infantry-slings",
+          "cgw-ga-light-infantry-bows",
+          "cgw-ga-light-cavalry",
+          "cgw-ga-medium-cavalry",
+          "cgw-ga-heavy-cavalry"
+        ],
+        "fraction": 0.3333333333333333,
+        "ofLabel": "units in the army"
+      },
+      "label": "medium infantry or medium cavalry"
+    },
+    {
+      "unitIds": [
+        "cgw-ga-light-cavalry",
+        "cgw-ga-medium-cavalry",
+        "cgw-ga-heavy-cavalry"
+      ],
+      "share": {
+        "of": [
+          "cgw-ga-medium-warband",
+          "cgw-ga-heavy-warband",
+          "cgw-ga-fanatic-warband",
+          "cgw-ga-light-infantry-javelins",
+          "cgw-ga-light-infantry-slings",
+          "cgw-ga-light-infantry-bows",
+          "cgw-ga-light-cavalry",
+          "cgw-ga-medium-cavalry",
+          "cgw-ga-heavy-cavalry"
+        ],
+        "fraction": 0.3333333333333333,
+        "ofLabel": "units in the army"
+      },
+      "label": "cavalry"
+    },
+    {
+      "unitIds": [
+        "cgw-ga-heavy-warband",
+        "cgw-ga-heavy-cavalry"
+      ],
+      "share": {
+        "of": [
+          "cgw-ga-medium-warband",
+          "cgw-ga-heavy-warband",
+          "cgw-ga-fanatic-warband",
+          "cgw-ga-light-infantry-javelins",
+          "cgw-ga-light-infantry-slings",
+          "cgw-ga-light-infantry-bows",
+          "cgw-ga-light-cavalry",
+          "cgw-ga-medium-cavalry",
+          "cgw-ga-heavy-cavalry"
+        ],
+        "fraction": 0.25,
+        "ofLabel": "units in the army"
+      },
+      "label": "heavy infantry or heavy cavalry"
+    }
+  ],
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ],
+    "Support": [
+      "wagon",
+      "wagons"
+    ]
+  },
+  "generalLeadsBrigade": true,
+  "upgradesModelled": true,
+  "notes": [
+    "Each division has a commander of Leadership 8, at no cost; the army's general may be raised to Leadership 9 for 25 points.",
+    "One Druid may lead a division as its commander, for 50 points: The Gods are Watching! lets him stand a shaken unit of his division fast (page 16).",
+    "At least two thirds of the army's units must be infantry, and at least 40% light troops (light infantry or light cavalry). Up to a third may be medium infantry or medium cavalry, up to a third cavalry of any kind, and up to a quarter heavy infantry or heavy cavalry.",
+    "The book's light troops for the Gauls are \"light infantry or cavalry\"; the builder counts light infantry and light cavalry, as the other tribes' lists give it.",
+    "Wagons and baggage are for the optional baggage rule (page 8): units within 6\" of the baggage train add +1 to their Morale Saves, if all the players agree. They aren't counted in the army's shares.",
+    "The book's shares of the army are checked as you build: \"at least\" shares as so many other units per unit of that kind, \"up to\" shares as a fraction of the army's units, rounding up."
+  ]
+}
