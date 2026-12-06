@@ -186,6 +186,8 @@ export function ArmyBuilder({ nationId, forceId }: { nationId: string; forceId?:
   );
   // The rule set it's built for, in the breadcrumbs
   const ruleset = getRuleset(rulesetIdOf(supplement));
+  // What it calls brigades and ratings (Pike & Shotte's battalia and Command Rating)
+  const terms = ruleset.terms;
   const nationOptionsForSupplement = useMemo(
     () => getNationsForSupplement(supplement.id).map((n) => ({
       value: n.id,
@@ -262,8 +264,8 @@ export function ArmyBuilder({ nationId, forceId }: { nationId: string; forceId?:
         onConfirm={handleClear}
         onCancel={() => setConfirming(null)}
       >
-        This removes every unit and brigade from {roster.armyName.trim() || "this army"}, keeping its name, and
-        starts it again as a new list does, with any brigades the army must have. It can&apos;t be undone.
+        This removes every unit and {terms.brigade} from {roster.armyName.trim() || "this army"}, keeping its name, and
+        starts it again as a new list does, with any {terms.brigades} the army must have. It can&apos;t be undone.
       </ConfirmModal>
       <ConfirmModal
         opened={confirming === "reset"}

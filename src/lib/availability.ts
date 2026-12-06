@@ -14,6 +14,7 @@ import {
   unitCapRequirementMet,
 } from "@/lib/brigadeLimits";
 import { unitNoun } from "@/lib/options";
+import { termsFor } from "@/data";
 import { limitInPeriod, unitPeriodBlocked } from "@/lib/periods";
 import { fractionText, shareOf } from "@/lib/fractions";
 
@@ -44,7 +45,7 @@ export function slotLockedReason(place: SlotPlace, slot: BrigadeSlot): string | 
   if (slot.requiresBrigadeCount && !brigadeCountRequirementMet(slot, instance)) {
     const { unitIds, min } = slot.requiresBrigadeCount;
     const have = countUnitsInInstance(instance, unitIds);
-    return `Needs ${min} ${unitNoun(nation, unitIds, min)} in this brigade first (has ${have})`;
+    return `Needs ${min} ${unitNoun(nation, unitIds, min)} in this ${termsFor(nation).brigade} first (has ${have})`;
   }
   if (slot.requiresArmyUnitCount && !armyUnitCountRequirementMet(slot, roster.brigadeInstances)) {
     const { unitIds, min } = slot.requiresArmyUnitCount;
@@ -135,7 +136,7 @@ export function unitBlockedInSlot(place: SlotPlace, slot: BrigadeSlot, lines: Ro
   }
 
   const limit = slot.unitLimits?.find((u) => u.unitId === unitId);
-  if (limit && countOf(lines, [unitId]) >= limit.max) return `Up to ${limit.max} per brigade`;
+  if (limit && countOf(lines, [unitId]) >= limit.max) return `Up to ${limit.max} per ${termsFor(nation).brigade}`;
 
   for (const g of slot.unitGroupLimits ?? []) {
     if (g.unitIds.includes(unitId) && countOf(lines, g.unitIds) >= g.max) {
@@ -209,8 +210,10 @@ export function unitBlockedInSlot(place: SlotPlace, slot: BrigadeSlot, lines: Ro
       rc.capUnitIds
     );
     const per = countUnitsInArmy(roster.brigadeInstances, rc.perUnitIds);
-    if (have >= Math.floor(per / rc.ratio)) {
-      return `1 per ${rc.ratio} ${unitNoun(nation, rc.perUnitIds, rc.ratio)} in the army (has ${per})`;
+    if (have >= Math.floor(per / rc.ratio) * (rc.each ?? 1)) {
+      return rc.perLabel
+        ? `Up to ${rc.each ?? 1} per ${rc.perLabel} in the army`
+        : `1 per ${rc.ratio} ${unitNoun(nation, rc.perUnitIds, rc.ratio)} in the army (has ${per})`;
     }
   }
 

@@ -1,6 +1,7 @@
 import type { AlliesRule, HistoricalArt, Nation, UnitEntry } from "@/data/types";
 import type { RosterState, RosterUnitLine } from "@/types/army";
-import { getNation, getSupplement } from "@/data";
+import { getNation, getSupplement, termsFor } from "@/data";
+import { capital } from "@/data/rulesets";
 import { battleOf, getForce } from "@/data/battles";
 import { commanderOf } from "@/lib/units";
 import { brigadeTotal, lineTotal, rosterTotal } from "@/lib/points";
@@ -26,6 +27,12 @@ export interface RosterSheet {
   /** The historical force the list was started from, and where it fought */
   origin?: { battle: string; date: string; force: string; formation?: string; summary: string };
   command: SheetCommander[];
+  /** The command card's title, e.g. "Army command" (Pike & Shotte's "Overall command") */
+  commandTitle: string;
+  /** What a commander's rating is called, in two words for the badge: ["Staff", "Rating"] or ["Command", "Rating"] */
+  ratingWords: [string, string];
+  /** "brigade" and "brigades", or Pike & Shotte's "battalia", for the count of them */
+  brigadeWords: [string, string];
   commandPoints: number;
   brigades: SheetBrigade[];
   /** What's out of the ordinary, the whole army's */
@@ -206,8 +213,13 @@ export function rosterSheet(nation: Nation, roster: RosterState): RosterSheet {
         return `${brigadeDisplayName(nation, roster, i.brigadeKey)}: ${brigadeIssueText(i.message, type)}`;
       });
 
+  const terms = termsFor(nation);
+  const [ratingFirst, ...ratingRest] = terms.rating.split(" ");
   return {
     title: roster.armyName.trim() || nation.name,
+    commandTitle: `${capital(terms.armyCommander.split(" ")[0])} command`,
+    ratingWords: [ratingFirst, ratingRest.join(" ")],
+    brigadeWords: [terms.brigade, terms.brigades],
     subtitle: [nation.name, supplement?.name, period ? periodText(period) : undefined].filter(
       (s): s is string => !!s
     ),

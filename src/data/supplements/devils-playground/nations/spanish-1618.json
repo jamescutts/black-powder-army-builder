@@ -1,0 +1,530 @@
+{
+  "id": "spanish-1618",
+  "name": "Spanish, 1618-1648",
+  "blurb": "The tercios of the Army of Flanders and Habsburg Spain, 1618-1648: Spanish and Italian pike and shot, lancers and ginetes, under Spinola and the Cardinal Infante, until Rocroi.",
+  "flagFile": "/flags/spain-burgundy.svg",
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "units": [
+    {
+      "id": "dps-overall",
+      "name": "Overall Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Random Command Rating: 7, or 8 on a 6",
+          "cost": 20,
+          "staffRating": 7
+        },
+        {
+          "label": "Ambrogio Spinola (Command Rating 9)",
+          "cost": 70,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Ambrogio Spinola",
+          "special": [
+            "The Great Besieger: friendly heavy and siege Ordnance get +1 to hit, and he's Command Rating 10 in a siege."
+          ]
+        },
+        {
+          "label": "Cardinal Infante Ferdinand (Command Rating 8)",
+          "cost": 45,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Cardinal Infante Ferdinand",
+          "special": [
+            "Son of Spain: Spanish Foot within 12\" of him get +1 Hand-to-Hand."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dps-commander",
+      "name": "Battalia Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "special": [
+        "Leads infantry, cavalry or artillery"
+      ],
+      "variants": [
+        {
+          "label": "Command Rating 8",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Ambrogio Spinola (Command Rating 9)",
+          "cost": 70,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Ambrogio Spinola",
+          "special": [
+            "The Great Besieger: friendly heavy and siege Ordnance get +1 to hit, and he's Command Rating 10 in a siege."
+          ]
+        },
+        {
+          "label": "Cardinal Infante Ferdinand (Command Rating 8)",
+          "cost": 45,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Cardinal Infante Ferdinand",
+          "special": [
+            "Son of Spain: Spanish Foot within 12\" of him get +1 Hand-to-Hand."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dps-life-guard",
+      "name": "Life Guard Cuirassiers",
+      "category": "Cavalry",
+      "type": "Heavy Horse",
+      "armament": "Lance, Sword, Pistol",
+      "handToHand": "8",
+      "shooting": "1",
+      "morale": "3+",
+      "stamina": "4",
+      "special": [
+        "Lance",
+        "Elite 4+",
+        "Caracole",
+        "Heavy Cavalry +1"
+      ],
+      "cost": 64
+    },
+    {
+      "id": "dps-cuirassiers",
+      "name": "Cuirassiers",
+      "category": "Cavalry",
+      "type": "Heavy Horse",
+      "armament": "Sword, Pistol",
+      "handToHand": "8",
+      "shooting": "1",
+      "morale": "3+",
+      "stamina": "4",
+      "special": [
+        "Caracole",
+        "Heavy Cavalry +1"
+      ],
+      "cost": 53
+    },
+    {
+      "id": "dps-harquebusiers",
+      "name": "Harquebusiers",
+      "category": "Cavalry",
+      "type": "Horse",
+      "armament": "Sword, Arquebus",
+      "handToHand": "7",
+      "shooting": "1",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "Caracole"
+      ],
+      "cost": 39
+    },
+    {
+      "id": "dps-lancers",
+      "name": "Spanish Lancers",
+      "category": "Cavalry",
+      "type": "Light Skirmish Horse",
+      "armament": "Sword, Pistol, Lance",
+      "handToHand": "7",
+      "shooting": "1",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "Lance"
+      ],
+      "cost": 44
+    },
+    {
+      "id": "dps-ginetes",
+      "name": "Ginetes",
+      "category": "Cavalry",
+      "type": "Light Skirmish Horse",
+      "armament": "Sword, Javelin",
+      "handToHand": "7",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "3",
+      "cost": 35
+    },
+    {
+      "id": "dps-stradiots",
+      "name": "Stradiots/Italian Cavalry",
+      "category": "Cavalry",
+      "type": "Light Skirmish Horse",
+      "armament": "Sword, Crossbow",
+      "handToHand": "7",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Mercenary"
+      ],
+      "cost": 33
+    },
+    {
+      "id": "dps-elite-pike",
+      "name": "Spanish Elite Pikemen",
+      "category": "Infantry",
+      "type": "Foot Pike Block",
+      "armament": "Pike",
+      "handToHand": "6",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Elite 4+",
+        "Hedgehog"
+      ],
+      "cost": 40
+    },
+    {
+      "id": "dps-elite-musket",
+      "name": "Spanish Elite Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "Elite 4+",
+        "First Fire"
+      ],
+      "cost": 39
+    },
+    {
+      "id": "dps-vet-pike",
+      "name": "Spanish Veteran Pikemen",
+      "category": "Infantry",
+      "type": "Foot Pike Block",
+      "armament": "Pike",
+      "handToHand": "6",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Hedgehog"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "dps-vet-musket",
+      "name": "Spanish Veteran Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 33
+    },
+    {
+      "id": "dps-merc-pike",
+      "name": "Mercenary Pikemen",
+      "category": "Infantry",
+      "type": "Foot Pike Block",
+      "armament": "Pike",
+      "handToHand": "5",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "Hedgehog",
+        "Mercenary"
+      ],
+      "cost": 26
+    },
+    {
+      "id": "dps-merc-musket",
+      "name": "Mercenary Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "First Fire",
+        "Mercenary"
+      ],
+      "cost": 26
+    },
+    {
+      "id": "dps-swordsmen",
+      "name": "Swordsmen",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Swords",
+      "handToHand": "6",
+      "morale": "4+",
+      "stamina": "2",
+      "special": [
+        "Swordsmen"
+      ],
+      "cost": 30
+    },
+    {
+      "id": "dps-militia",
+      "name": "Militia",
+      "category": "Infantry",
+      "type": "Foot Warband",
+      "armament": "Mixed",
+      "handToHand": "4",
+      "shooting": "1",
+      "morale": "6+",
+      "stamina": "2",
+      "special": [
+        "Rabble",
+        "Militia"
+      ],
+      "cost": 9
+    },
+    {
+      "id": "dps-medium-gun",
+      "name": "Medium Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Medium Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 21
+    },
+    {
+      "id": "dps-heavy-gun",
+      "name": "Heavy Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Heavy Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 25
+    },
+    {
+      "id": "dps-siege",
+      "name": "Siege Artillery",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Mortar",
+      "handToHand": "1",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 25
+    }
+  ],
+  "brigades": [
+    {
+      "id": "dps-battalia",
+      "name": "Battalia",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "dps-commander",
+      "slots": [
+        {
+          "label": "Horse",
+          "unitIds": [
+            "dps-life-guard",
+            "dps-cuirassiers",
+            "dps-harquebusiers",
+            "dps-lancers",
+            "dps-ginetes",
+            "dps-stradiots"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Foot",
+          "unitIds": [
+            "dps-elite-pike",
+            "dps-elite-musket",
+            "dps-vet-pike",
+            "dps-vet-musket",
+            "dps-merc-pike",
+            "dps-merc-musket",
+            "dps-swordsmen",
+            "dps-militia"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Ordnance",
+          "unitIds": [
+            "dps-medium-gun",
+            "dps-heavy-gun",
+            "dps-siege"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "options": [
+        {
+          "id": "large-elite-pike",
+          "label": "Large",
+          "cost": 6,
+          "appliesTo": [
+            "dps-elite-pike"
+          ],
+          "group": "size",
+          "addSpecial": [
+            "Large"
+          ]
+        },
+        {
+          "id": "small-elite-musket",
+          "label": "Small",
+          "cost": -8,
+          "appliesTo": [
+            "dps-elite-musket"
+          ],
+          "group": "size",
+          "addSpecial": [
+            "Small"
+          ]
+        },
+        {
+          "id": "large-vet-pike",
+          "label": "Large",
+          "cost": 6,
+          "appliesTo": [
+            "dps-vet-pike"
+          ],
+          "group": "size",
+          "addSpecial": [
+            "Large"
+          ]
+        },
+        {
+          "id": "small-vet-musket",
+          "label": "Small",
+          "cost": -8,
+          "appliesTo": [
+            "dps-vet-musket"
+          ],
+          "group": "size",
+          "addSpecial": [
+            "Small"
+          ]
+        }
+      ]
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "dps-life-guard"
+      ],
+      "max": 1,
+      "label": "Life Guard Cuirassiers"
+    },
+    {
+      "unitIds": [
+        "dps-cuirassiers"
+      ],
+      "max": 2,
+      "label": "Cuirassiers"
+    },
+    {
+      "unitIds": [
+        "dps-harquebusiers"
+      ],
+      "max": 2,
+      "label": "Harquebusiers"
+    },
+    {
+      "unitIds": [
+        "dps-elite-pike"
+      ],
+      "max": 1,
+      "label": "Spanish Elite Pikemen"
+    },
+    {
+      "unitIds": [
+        "dps-swordsmen"
+      ],
+      "max": 2,
+      "label": "Swordsmen"
+    },
+    {
+      "unitIds": [
+        "dps-siege"
+      ],
+      "max": 1,
+      "label": "Siege Artillery"
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "dps-elite-musket"
+      ],
+      "perUnitIds": [
+        "dps-elite-pike"
+      ],
+      "ratio": 1,
+      "each": 4,
+      "perLabel": "elite pike block (4 only if they're small and the block large; 2 otherwise)",
+      "label": "Spanish Elite Musketeers"
+    },
+    {
+      "capUnitIds": [
+        "dps-vet-musket"
+      ],
+      "perUnitIds": [
+        "dps-vet-pike"
+      ],
+      "ratio": 1,
+      "each": 4,
+      "perLabel": "veteran pike block (4 only if they're small and the block large; 2 otherwise)",
+      "label": "Spanish Veteran Musketeers"
+    },
+    {
+      "capUnitIds": [
+        "dps-merc-musket"
+      ],
+      "perUnitIds": [
+        "dps-merc-pike"
+      ],
+      "ratio": 1,
+      "each": 2,
+      "perLabel": "mercenary pike block",
+      "label": "Mercenary Musketeers"
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "A Pike & Shotte army has no set battalia: each battalia commander leads whatever Horse, Foot and Ordnance you give him, so the builder lets every battalia take any number of each, and checks the book's limits across the army.",
+    "The overall commander's Command Rating is rolled before the battle; the builder counts him at the lower rating.",
+    "Large and small units are marked as such, but their stats aren't changed: Pike & Shotte's rules for unit sizes apply on the table.",
+    "The dramatis personae may lead the army or a battalia: pick one as the overall commander's or a battalia commander's rating. They cost what the book prices them at, in place of the commander's points.",
+    "Spanish musketeers come two to a standard pike block of their kind, or four small units to a large one. The builder allows four a block, so check you have two unless they're small and the block large."
+  ]
+}

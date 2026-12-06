@@ -5,7 +5,7 @@ import Link from "next/link";
 import { Anchor, Grid, List, Paper, Stack, Text, Title } from "@mantine/core";
 import { IconFlag, IconListDetails, IconStar } from "@tabler/icons-react";
 import type { AlliesRule, Nation } from "@/data/types";
-import { getNation, nationHref } from "@/data";
+import { getNation, nationHref, termsFor } from "@/data";
 
 function joinNodes(nodes: ReactNode[], sep: string): ReactNode {
   return nodes.flatMap((node, i) => (i === 0 ? [node] : [sep, node]));
@@ -106,7 +106,7 @@ export function ForceOrgNotes({ nation }: { nation: Nation }) {
         <Grid.Col span={{ base: 12, md: hasSpecial || hasAllies ? 7 : 12 }}>
           <NoteCard tone="org" icon={<IconListDetails size={16} />} title="Force organisation">
             <Text size="sm" c="dimmed" mb="xs">
-              The builder checks brigade and slot limits as you go. These
+              The builder checks {termsFor(nation).brigade} and slot limits as you go. These
               conditions aren&rsquo;t checked, so confirm them against the book.
             </Text>
             {nation.notes.length > 0 && (

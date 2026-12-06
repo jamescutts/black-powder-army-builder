@@ -1,4 +1,6 @@
 import type { Nation } from "@/data/types";
+import { termsFor } from "@/data";
+import { capital } from "@/data/rulesets";
 import { getForce } from "@/data/battles";
 import { rosterFromForce } from "@/lib/forces";
 import type { RosterState, RosterUnitLine } from "@/types/army";
@@ -57,6 +59,11 @@ export interface ValidationIssue {
  * about the same brigade, in the force as it was built. Change it so the issue reads differently (more
  * Light battalions than history had, say) and it's an ordinary issue again.
  */
+/** What issues with the army's own commander start with: "Army Command" (Pike & Shotte's "Overall Command") */
+function commandLabel(nation: Nation): string {
+  return `${capital(termsFor(nation).armyCommander.split(" ")[0])} Command`;
+}
+
 export function validateRoster(nation: Nation, roster: RosterState): ValidationIssue[] {
   const issues = rulesIssues(nation, roster);
   const force = roster.sourceForceId ? getForce(roster.sourceForceId) : undefined;
@@ -88,13 +95,13 @@ function rulesIssues(nation: Nation, roster: RosterState): ValidationIssue[] {
   if (hasArmyCommandUnits && commandTotal === 0 && !nation.armyCommandOptional) {
     issues.push({
       level: "todo",
-      message: "Army Command: an army commander is required",
+      message: `${commandLabel(nation)}: an ${termsFor(nation).armyCommander} is required`,
     });
   }
   if (commandTotal > 1) {
     issues.push({
       level: "error",
-      message: `Army Command: only one army commander allowed (have ${commandTotal})`,
+      message: `${commandLabel(nation)}: only one ${termsFor(nation).armyCommander} allowed (have ${commandTotal})`,
     });
   }
 
@@ -153,7 +160,7 @@ function rulesIssues(nation: Nation, roster: RosterState): ValidationIssue[] {
       if (missing > 0) {
         issues.push({
           level: "todo",
-          message: `${bt.name}: ${missing} brigade${missing === 1 ? "" : "s"} missing a Brigade Commander`,
+          message: `${bt.name}: ${missing} ${missing === 1 ? termsFor(nation).brigade : termsFor(nation).brigades} missing a commander`,
         });
       }
     }
@@ -379,7 +386,7 @@ function rulesIssues(nation: Nation, roster: RosterState): ValidationIssue[] {
             issues.push({
               level: "error",
               brigadeKey: bi.key,
-              message: `${bt.name} → ${slot.label}: maximum ${limit.max} ${unitName} per brigade (have ${unitTotal})`,
+              message: `${bt.name} → ${slot.label}: maximum ${limit.max} ${unitName} per ${termsFor(nation).brigade} (have ${unitTotal})`,
             });
           }
         }
@@ -394,7 +401,7 @@ function rulesIssues(nation: Nation, roster: RosterState): ValidationIssue[] {
             issues.push({
               level: "error",
               brigadeKey: bi.key,
-              message: `${bt.name} → ${slot.label}: maximum ${grp.max} ${label} combined per brigade (have ${grpTotal})`,
+              message: `${bt.name} → ${slot.label}: maximum ${grp.max} ${label} combined per ${termsFor(nation).brigade} (have ${grpTotal})`,
             });
           }
         }
@@ -712,10 +719,10 @@ function rulesIssues(nation: Nation, roster: RosterState): ValidationIssue[] {
     for (const limit of ratingLimits) {
       const have = ratings.filter((r) => r === limit.rating).length;
       if (limit.max !== undefined && have > limit.max) {
-        issues.push({ level: "error", message: `Generals: up to ${limit.max} of Staff Rating ${limit.rating} (have ${have})` });
+        issues.push({ level: "error", message: `Generals: up to ${limit.max} of ${termsFor(nation).rating} ${limit.rating} (have ${have})` });
       }
       if (limit.min !== undefined && have < limit.min) {
-        issues.push({ level: "todo", message: `Generals: needs at least ${limit.min} of Staff Rating ${limit.rating} (have ${have})` });
+        issues.push({ level: "todo", message: `Generals: needs at least ${limit.min} of ${termsFor(nation).rating} ${limit.rating} (have ${have})` });
       }
     }
   }
@@ -727,12 +734,14 @@ function rulesIssues(nation: Nation, roster: RosterState): ValidationIssue[] {
     );
     if (capCount === 0) continue;
     const perCount = countUnitsInArmy(roster.brigadeInstances, cap.perUnitIds);
-    const allowed = Math.floor(perCount / cap.ratio);
+    const allowed = Math.floor(perCount / cap.ratio) * (cap.each ?? 1);
     if (capCount > allowed) {
       const label = cap.label ?? "these units";
       issues.push({
         level: "error",
-        message: `${label}: maximum ${allowed} allowed (1 per ${cap.ratio}; have ${capCount}, based on ${perCount} qualifying units)`,
+        message: cap.perLabel
+          ? `Army: up to ${cap.each ?? 1} ${label} per ${cap.perLabel} (have ${capCount}, ${allowed} allowed)`
+          : `${label}: maximum ${allowed} allowed (1 per ${cap.ratio}; have ${capCount}, based on ${perCount} qualifying units)`,
       });
     }
   }
@@ -743,7 +752,7 @@ function rulesIssues(nation: Nation, roster: RosterState): ValidationIssue[] {
 /** "2nd Infantry Brigade" when the army has more than one of that type, otherwise just "Infantry Brigade" */
 export function brigadeDisplayName(nation: Nation, roster: RosterState, brigadeKey: string): string {
   const bi = roster.brigadeInstances.find((b) => b.key === brigadeKey);
-  const name = nation.brigades.find((b) => b.id === bi?.brigadeTypeId)?.name ?? "Brigade";
+  const name = nation.brigades.find((b) => b.id === bi?.brigadeTypeId)?.name ?? capital(termsFor(nation).brigade);
   if (!bi) return name;
   // A brigade the player has named goes by that name, with its type after it
   if (bi.name?.trim()) return `${bi.name.trim()} (${name})`;
@@ -795,7 +804,7 @@ function periodIssues(nation: Nation, roster: RosterState): ValidationIssue[] {
       issues.push({ level: "error", brigadeKey, message: `${where}: ${variant.label}, ${notIn}` });
     }
   };
-  roster.commandItems.forEach((line) => variantIssue(line, "Army Command"));
+  roster.commandItems.forEach((line) => variantIssue(line, commandLabel(nation)));
 
   for (const bi of roster.brigadeInstances) {
     const bt = nation.brigades.find((b) => b.id === bi.brigadeTypeId);

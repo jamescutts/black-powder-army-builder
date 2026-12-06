@@ -561,6 +561,10 @@ export interface Nation {
     perUnitIds: string[];
     ratio: number;
     label?: string;
+    /** How many each `ratio` of the counted units allow: 1 when left out, e.g. Pike & Shotte's "two per pike block" → 2 */
+    each?: number;
+    /** What the book counts them by, after "per", e.g. "veteran pike block" or "three light cannon" */
+    perLabel?: string;
     /** Changes in one campaign period, e.g. Late "one battery per 5 battalions" → { "late": { "ratio": 5 } } */
     periodOverrides?: Record<string, Record<string, unknown>>;
   }[];

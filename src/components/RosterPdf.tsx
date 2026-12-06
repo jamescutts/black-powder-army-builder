@@ -189,7 +189,7 @@ function Bullets({ items }: { items: string[] }) {
   );
 }
 
-function Commander({ c, img }: { c: SheetCommander; img?: string }) {
+function Commander({ c, img, ratingWords }: { c: SheetCommander; img?: string; ratingWords: [string, string] }) {
   // Beside a portrait with no rules under it, his post takes the second line, level with the picture
   const postBelow = !!img && c.special.length === 0 && !!c.post;
   return (
@@ -209,8 +209,8 @@ function Commander({ c, img }: { c: SheetCommander; img?: string }) {
       {c.staffRating !== undefined && (
         <View style={s.sr}>
           <View style={{ marginRight: 4 }}>
-            <Text style={s.srLabel}>Staff</Text>
-            <Text style={s.srLabel}>Rating</Text>
+            <Text style={s.srLabel}>{ratingWords[0]}</Text>
+            <Text style={s.srLabel}>{ratingWords[1]}</Text>
           </View>
           <Text style={s.srValue}>{c.staffRating}</Text>
         </View>
@@ -247,7 +247,7 @@ function Unit({ u, first }: { u: SheetUnit; first: boolean }) {
   );
 }
 
-function Brigade({ b, images }: { b: SheetBrigade; images: SheetImages }) {
+function Brigade({ b, images, ratingWords }: { b: SheetBrigade; images: SheetImages; ratingWords: [string, string] }) {
   const count = b.groups.reduce((n, g) => n + g.units.length + (g.label ? 1 : 0), 0);
   return (
     // Kept to one page where it fits; a long one breaks between units, its column heads repeated
@@ -260,7 +260,7 @@ function Brigade({ b, images }: { b: SheetBrigade; images: SheetImages }) {
         <Text style={s.dim}>{b.points} pts</Text>
       </View>
       {b.commander && (
-        <Commander c={b.commander} img={b.commander.portrait && images.portraits.get(b.commander.portrait.src)} />
+        <Commander c={b.commander} img={b.commander.portrait && images.portraits.get(b.commander.portrait.src)} ratingWords={ratingWords} />
       )}
       {b.historical.length > 0 && (
         <Text style={s.historical}>
@@ -365,7 +365,7 @@ function RosterDocument({ sheet, images }: { sheet: RosterSheet; images: SheetIm
           <View style={{ alignItems: "center" }}>
             <Text style={s.total}>{sheet.points} pts</Text>
             <Text style={[s.dim, { fontSize: 8, marginTop: 3 }]}>
-              {sheet.brigades.length} brigade{sheet.brigades.length === 1 ? "" : "s"}
+              {sheet.brigades.length} {sheet.brigadeWords[sheet.brigades.length === 1 ? 0 : 1]}
             </Text>
           </View>
         </View>
@@ -390,22 +390,22 @@ function RosterDocument({ sheet, images }: { sheet: RosterSheet; images: SheetIm
         {sheet.command.length > 0 && (
           <View style={[s.card, { borderTopColor: BROWN_DARK }]} wrap={false}>
             <View style={s.cardHead}>
-              <Text style={s.cardTitle}>Army command</Text>
+              <Text style={s.cardTitle}>{sheet.commandTitle}</Text>
               <Text style={s.dim}>{sheet.commandPoints} pts</Text>
             </View>
             {sheet.command.map((c, i) => (
-              <Commander key={i} c={c} img={c.portrait && images.portraits.get(c.portrait.src)} />
+              <Commander key={i} c={c} img={c.portrait && images.portraits.get(c.portrait.src)} ratingWords={sheet.ratingWords} />
             ))}
           </View>
         )}
 
         {sheet.brigades.map((b) => (
-          <Brigade key={b.key} b={b} images={images} />
+          <Brigade key={b.key} b={b} images={images} ratingWords={sheet.ratingWords} />
         ))}
 
         <View style={s.foot} wrap={false}>
           <Text style={s.dim}>
-            {sheet.brigades.length} brigade{sheet.brigades.length === 1 ? "" : "s"}
+            {sheet.brigades.length} {sheet.brigadeWords[sheet.brigades.length === 1 ? 0 : 1]}
           </Text>
           <Text style={{ fontWeight: 700, fontSize: 12 }}>{sheet.points} pts total</Text>
         </View>

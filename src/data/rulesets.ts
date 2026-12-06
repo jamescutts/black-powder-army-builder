@@ -10,7 +10,27 @@ export interface Ruleset {
   intro: string;
   /** Where to get the rulebook: its Warlord Games store page */
   link: { label: string; url: string };
+  /** What its books call things, used wherever the builder, roster and checks name them */
+  terms: Terms;
 }
+
+/** A rule set's words for the builder's parts, lower case: the UI capitalises them where they start a sentence */
+export interface Terms {
+  /** A commander's formation of units: Black Powder's brigade, Pike & Shotte's battalia */
+  brigade: string;
+  brigades: string;
+  /** A commander's rating: Black Powder's Staff Rating, Pike & Shotte's Command Rating */
+  rating: string;
+  /** The general over the whole army: Black Powder's army commander, Pike & Shotte's overall commander */
+  armyCommander: string;
+}
+
+const BLACK_POWDER_TERMS: Terms = {
+  brigade: "brigade",
+  brigades: "brigades",
+  rating: "Staff Rating",
+  armyCommander: "army commander",
+};
 
 export const RULESETS: Ruleset[] = [
   {
@@ -21,6 +41,7 @@ export const RULESETS: Ruleset[] = [
     era: "Horse and musket",
     intro: "Warlord Games' mass-battle rules for horse-and-musket warfare. Choose a supplement, then the army you want to build.",
     link: { label: "Black Powder at Warlord Games", url: "https://store.warlordgames.com/collections/rules-books/black-powder" },
+    terms: BLACK_POWDER_TERMS,
   },
   {
     id: "pike-and-shotte",
@@ -30,11 +51,16 @@ export const RULESETS: Ruleset[] = [
     era: "Pike and shot",
     intro: "Warlord Games' mass-battle rules for the age of pike and shot, from the Italian Wars to the Thirty Years War and the English Civil War. Choose a supplement, then the army you want to build.",
     link: { label: "Pike & Shotte at Warlord Games", url: "https://store.warlordgames.com/collections/pike-shotte" },
+    // A commander leads a battalia of horse, foot and ordnance (the plural is the same), with a Command Rating
+    terms: { brigade: "battalia", brigades: "battalia", rating: "Command Rating", armyCommander: "overall commander" },
   },
 ];
 
 /** The rule set every supplement belongs to unless it says otherwise */
 export const DEFAULT_RULESET_ID = "black-powder";
+
+/** "brigade" → "Brigade", to start a sentence or a title */
+export const capital = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
 export function getRuleset(id: string | undefined): Ruleset {
   return RULESETS.find((r) => r.id === (id ?? DEFAULT_RULESET_ID)) ?? RULESETS[0];

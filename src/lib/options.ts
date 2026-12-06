@@ -2,6 +2,7 @@ import type { BrigadeType, Nation, UnitEntry, UnitOption } from "@/data/types";
 import type { RosterBrigadeInstance, RosterRegimentInstance, RosterState, RosterUnitLine } from "@/types/army";
 import { unitCost } from "@/lib/units";
 import { fractionText, shareOf } from "@/lib/fractions";
+import { termsFor } from "@/data";
 
 /** Where a unit line sits, which decides which options it can have and which apply to it */
 export interface LineContext {
@@ -236,18 +237,19 @@ export function unitNoun(nation: Nation, unitIds: string[], count: number): stri
 
 /** A short limit for a toggle's tooltip, e.g. "1 per 4 battalions" or "1 per brigade" */
 export function limitText(nation: Nation, o: UnitOption): string | null {
-  const where = o.limit?.armyWide ? "in the army" : "per brigade";
+  const brigade = termsFor(nation).brigade;
+  const where = o.limit?.armyWide ? "in the army" : `per ${brigade}`;
   if (o.limit?.per) {
     const { ratio, unitIds } = o.limit.per;
     const noun = unitNoun(nation, unitIds, ratio);
     return ratio === 2
-      ? `up to half of the ${unitNoun(nation, unitIds, 2)}${o.limit.armyWide ? " in the army" : " in the brigade"}`
+      ? `up to half of the ${unitNoun(nation, unitIds, 2)}${o.limit.armyWide ? " in the army" : ` in the ${brigade}`}`
       : `1 per ${ratio} ${noun}${o.limit.armyWide ? " in the army" : ""}`;
   }
   if (o.limit?.share) {
     const { fraction } = o.limit.share;
     const unitIds = o.limit.share.unitIds ?? o.appliesTo;
-    return `up to ${fractionText(fraction)} of the ${unitNoun(nation, unitIds, 2)}${o.limit.armyWide ? " in the army" : " in the brigade"}`;
+    return `up to ${fractionText(fraction)} of the ${unitNoun(nation, unitIds, 2)}${o.limit.armyWide ? " in the army" : ` in the ${brigade}`}`;
   }
   if (o.limit?.max !== undefined) return `${o.limit.max} ${where}`;
   return null;
@@ -284,7 +286,7 @@ export function unitOptionBlocked(
   if (optionTaken(o, instance, army) >= allowed) {
     const limit = fullLimitText(nation, o);
     return allowed === 0 && o.limit?.per
-      ? `Needs ${o.limit.per.ratio} ${unitNoun(nation, o.limit.per.unitIds, o.limit.per.ratio)} in the ${o.limit.armyWide ? "army" : "brigade"} (${limit})`
+      ? `Needs ${o.limit.per.ratio} ${unitNoun(nation, o.limit.per.unitIds, o.limit.per.ratio)} in the ${o.limit.armyWide ? "army" : termsFor(nation).brigade} (${limit})`
       : `Limit reached${limit ? ` (${limit})` : ""}`;
   }
   if (o.limit?.armyMax !== undefined && army && optionTakenInArmy(o, army) >= o.limit.armyMax) {

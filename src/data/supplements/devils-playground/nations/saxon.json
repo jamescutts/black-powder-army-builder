@@ -1,0 +1,408 @@
+{
+  "id": "saxon",
+  "name": "Saxon, 1618-1648",
+  "blurb": "Elector Johann Georg's reluctant Saxon army, 1618-1648: Saxon pike and shot stiffened with hired regiments, Sweden's ally at Breitenfeld and the Emperor's after Prague.",
+  "flagFile": "/flags/saxony.svg",
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "units": [
+    {
+      "id": "dpx-overall",
+      "name": "Overall Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Random Command Rating: 7, or 8 on a 6",
+          "cost": 20,
+          "staffRating": 7
+        },
+        {
+          "label": "Johann Georg I, Elector of Saxony (Command Rating 8)",
+          "cost": 35,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Johann Georg I, Elector of Saxony",
+          "special": [
+            "Reluctant Ally: his Command Rating drops by 1 each time he blunders.",
+            "Lifeguard: one unit of Cuirassiers may become his Lifeguard, with Lance and Elite 4+ (+10 points): an upgrade in the builder."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dpx-commander",
+      "name": "Battalia Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "special": [
+        "Leads infantry, cavalry or artillery"
+      ],
+      "variants": [
+        {
+          "label": "Command Rating 7",
+          "cost": 20,
+          "staffRating": 7
+        },
+        {
+          "label": "Johann Georg I, Elector of Saxony (Command Rating 8)",
+          "cost": 35,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Johann Georg I, Elector of Saxony",
+          "special": [
+            "Reluctant Ally: his Command Rating drops by 1 each time he blunders.",
+            "Lifeguard: one unit of Cuirassiers may become his Lifeguard, with Lance and Elite 4+ (+10 points): an upgrade in the builder."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dpx-cuirassiers",
+      "name": "Cuirassiers",
+      "category": "Cavalry",
+      "type": "Heavy Horse",
+      "armament": "Sword, Pistol",
+      "handToHand": "8",
+      "shooting": "1",
+      "morale": "3+",
+      "stamina": "4",
+      "special": [
+        "Caracole",
+        "Heavy Cavalry +1"
+      ],
+      "cost": 53
+    },
+    {
+      "id": "dpx-harquebusiers",
+      "name": "Harquebusiers",
+      "category": "Cavalry",
+      "type": "Horse",
+      "armament": "Sword, Arquebus",
+      "handToHand": "7",
+      "shooting": "1",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "Caracole",
+        "Mercenary"
+      ],
+      "cost": 36
+    },
+    {
+      "id": "dpx-cavalry",
+      "name": "Cavalry",
+      "category": "Cavalry",
+      "type": "Light Horse",
+      "armament": "Sword, Pistol",
+      "handToHand": "7",
+      "shooting": "1",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "Mercenary"
+      ],
+      "cost": 36
+    },
+    {
+      "id": "dpx-militia-cavalry",
+      "name": "Militia Cavalry",
+      "category": "Cavalry",
+      "type": "Light Horse",
+      "armament": "Sword, Pistol",
+      "handToHand": "6",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Mercenary"
+      ],
+      "cost": 30
+    },
+    {
+      "id": "dpx-saxon-pike",
+      "name": "Saxon Pikemen",
+      "category": "Infantry",
+      "type": "Foot Pike Block",
+      "armament": "Pike",
+      "handToHand": "6",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "Hedgehog"
+      ],
+      "cost": 30
+    },
+    {
+      "id": "dpx-saxon-musket",
+      "name": "Saxon Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 28
+    },
+    {
+      "id": "dpx-merc-pike",
+      "name": "Mercenary Pikemen",
+      "category": "Infantry",
+      "type": "Foot Pike Block",
+      "armament": "Pike",
+      "handToHand": "5",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "Hedgehog",
+        "Mercenary"
+      ],
+      "cost": 26
+    },
+    {
+      "id": "dpx-merc-musket",
+      "name": "Mercenary Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "First Fire",
+        "Mercenary"
+      ],
+      "cost": 26
+    },
+    {
+      "id": "dpx-militia",
+      "name": "Militia",
+      "category": "Infantry",
+      "type": "Foot Warband",
+      "armament": "Mixed",
+      "handToHand": "4",
+      "shooting": "1",
+      "morale": "6+",
+      "stamina": "2",
+      "special": [
+        "Rabble",
+        "Militia"
+      ],
+      "cost": 9
+    },
+    {
+      "id": "dpx-levy",
+      "name": "Peasant Levy",
+      "category": "Infantry",
+      "type": "Foot Warband",
+      "armament": "Mixed",
+      "handToHand": "2",
+      "shooting": "1",
+      "morale": "6+",
+      "stamina": "2",
+      "special": [
+        "Rabble",
+        "Militia"
+      ],
+      "cost": 7
+    },
+    {
+      "id": "dpx-medium-gun",
+      "name": "Medium Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Medium Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 21
+    },
+    {
+      "id": "dpx-heavy-gun",
+      "name": "Heavy Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Heavy Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 25
+    }
+  ],
+  "brigades": [
+    {
+      "id": "dpx-battalia",
+      "name": "Battalia",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "dpx-commander",
+      "slots": [
+        {
+          "label": "Horse",
+          "unitIds": [
+            "dpx-cuirassiers",
+            "dpx-harquebusiers",
+            "dpx-cavalry",
+            "dpx-militia-cavalry"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Foot",
+          "unitIds": [
+            "dpx-saxon-pike",
+            "dpx-saxon-musket",
+            "dpx-merc-pike",
+            "dpx-merc-musket",
+            "dpx-militia",
+            "dpx-levy"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Ordnance",
+          "unitIds": [
+            "dpx-medium-gun",
+            "dpx-heavy-gun"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "options": [
+        {
+          "id": "elite-saxon-pike",
+          "label": "Elite 4+",
+          "cost": 6,
+          "appliesTo": [
+            "dpx-saxon-pike"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "addSpecial": [
+            "Elite 4+"
+          ]
+        },
+        {
+          "id": "elite-saxon-musket",
+          "label": "Elite 4+",
+          "cost": 6,
+          "appliesTo": [
+            "dpx-saxon-musket"
+          ],
+          "limit": {
+            "max": 2,
+            "armyWide": true
+          },
+          "addSpecial": [
+            "Elite 4+"
+          ]
+        },
+        {
+          "id": "lifeguard-cuirassiers",
+          "label": "Lifeguard (with Johann Georg)",
+          "cost": 10,
+          "appliesTo": [
+            "dpx-cuirassiers"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "addSpecial": [
+            "Lance",
+            "Elite 4+"
+          ]
+        }
+      ]
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "dpx-cuirassiers"
+      ],
+      "max": 2,
+      "label": "Cuirassiers"
+    },
+    {
+      "unitIds": [
+        "dpx-harquebusiers"
+      ],
+      "max": 2,
+      "label": "Harquebusiers"
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "dpx-merc-musket"
+      ],
+      "perUnitIds": [
+        "dpx-merc-pike"
+      ],
+      "ratio": 1,
+      "each": 2,
+      "perLabel": "mercenary pike block",
+      "label": "Mercenary Musketeers"
+    },
+    {
+      "capUnitIds": [
+        "dpx-saxon-pike"
+      ],
+      "perUnitIds": [
+        "dpx-merc-pike"
+      ],
+      "ratio": 1,
+      "each": 1,
+      "perLabel": "Mercenary Pikemen",
+      "label": "Saxon Pikemen"
+    },
+    {
+      "capUnitIds": [
+        "dpx-saxon-musket"
+      ],
+      "perUnitIds": [
+        "dpx-merc-musket"
+      ],
+      "ratio": 1,
+      "each": 1,
+      "perLabel": "Mercenary Musketeers",
+      "label": "Saxon Musketeers"
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "A Pike & Shotte army has no set battalia: each battalia commander leads whatever Horse, Foot and Ordnance you give him, so the builder lets every battalia take any number of each, and checks the book's limits across the army.",
+    "The overall commander's Command Rating is rolled before the battle; the builder counts him at the lower rating.",
+    "Large and small units are marked as such, but their stats aren't changed: Pike & Shotte's rules for unit sizes apply on the table.",
+    "The dramatis personae may lead the army or a battalia: pick one as the overall commander's or a battalia commander's rating. They cost what the book prices them at, in place of the commander's points.",
+    "The army needs at least one Mercenary Pikemen for each Saxon Pikemen, and one Mercenary Musketeers for each Saxon Musketeers.",
+    "The Lifeguard upgrade is only for an army Johann Georg is in."
+  ]
+}

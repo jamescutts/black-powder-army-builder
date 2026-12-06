@@ -1,0 +1,615 @@
+{
+  "id": "holy-roman-empire-1635",
+  "name": "Late Holy Roman Empire & Bavaria, 1635-1648",
+  "blurb": "The Emperor's and Bavaria's armies of the war's last years, 1635-1648: Gallas's Imperialists and Franz von Mercy's Bavarians, fighting the French and Swedes to Freiburg and Nördlingen.",
+  "flagFiles": [
+    "/flags/austria.svg",
+    "/flags/bavaria.svg"
+  ],
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "units": [
+    {
+      "id": "dpl-overall",
+      "name": "Overall Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Random Command Rating: 8, or 9 on a 6",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Franz von Mercy (Command Rating 8)",
+          "cost": 50,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Franz von Mercy",
+          "special": [
+            "Last Hope: friendly units within 12\" of him are Brave."
+          ]
+        },
+        {
+          "label": "Matthias Gallas (Command Rating 8)",
+          "cost": 40,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Matthias Gallas",
+          "special": [
+            "Wallenstein's Ghost: unless Wallenstein is on the field, he blunders on an 11 or 12."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dpl-commander",
+      "name": "Battalia Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "special": [
+        "Leads infantry, cavalry or artillery"
+      ],
+      "variants": [
+        {
+          "label": "Command Rating 8",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Franz von Mercy (Command Rating 8)",
+          "cost": 50,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Franz von Mercy",
+          "special": [
+            "Last Hope: friendly units within 12\" of him are Brave."
+          ]
+        },
+        {
+          "label": "Matthias Gallas (Command Rating 8)",
+          "cost": 40,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Matthias Gallas",
+          "special": [
+            "Wallenstein's Ghost: unless Wallenstein is on the field, he blunders on an 11 or 12."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dpl-life-guard",
+      "name": "Life Guard Cuirassiers",
+      "category": "Cavalry",
+      "type": "Heavy Horse",
+      "armament": "Lance, Sword, Pistol",
+      "handToHand": "8",
+      "shooting": "1",
+      "morale": "3+",
+      "stamina": "4",
+      "special": [
+        "Lance",
+        "Elite 4+",
+        "Caracole",
+        "Heavy Cavalry +1"
+      ],
+      "cost": 64
+    },
+    {
+      "id": "dpl-cuirassiers",
+      "name": "Cuirassiers",
+      "category": "Cavalry",
+      "type": "Heavy Horse",
+      "armament": "Sword, Pistol",
+      "handToHand": "8",
+      "shooting": "1",
+      "morale": "3+",
+      "stamina": "4",
+      "special": [
+        "Caracole",
+        "Heavy Cavalry +1"
+      ],
+      "cost": 53
+    },
+    {
+      "id": "dpl-harquebusiers",
+      "name": "Harquebusiers",
+      "category": "Cavalry",
+      "type": "Horse",
+      "armament": "Sword, Arquebus",
+      "handToHand": "7",
+      "shooting": "1",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "Caracole",
+        "Mercenary"
+      ],
+      "cost": 36
+    },
+    {
+      "id": "dpl-cavalry-regiments",
+      "name": "Cavalry Regiments",
+      "category": "Cavalry",
+      "type": "Light Skirmish Horse",
+      "armament": "Sword, Pistol, Spear",
+      "handToHand": "7",
+      "shooting": "1",
+      "morale": "4+",
+      "stamina": "3",
+      "cost": 39
+    },
+    {
+      "id": "dpl-hussars",
+      "name": "Hussars",
+      "category": "Cavalry",
+      "type": "Light Skirmish Horse",
+      "armament": "Sword, Bow",
+      "handToHand": "7",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "3",
+      "cost": 36
+    },
+    {
+      "id": "dpl-cossacks",
+      "name": "Cossacks",
+      "category": "Cavalry",
+      "type": "Light Skirmish Horse",
+      "armament": "Lance, Axe, Bow",
+      "handToHand": "7",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Lance",
+        "Marauder",
+        "Mercenary"
+      ],
+      "cost": 43
+    },
+    {
+      "id": "dpl-elite-pike",
+      "name": "Imperial Elite Pikemen",
+      "category": "Infantry",
+      "type": "Foot Pike Block",
+      "armament": "Pike",
+      "handToHand": "6",
+      "morale": "3+",
+      "stamina": "4",
+      "special": [
+        "Elite 4+",
+        "Hedgehog"
+      ],
+      "cost": 44
+    },
+    {
+      "id": "dpl-elite-musket",
+      "name": "Imperial Elite Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "Elite 4+",
+        "First Fire"
+      ],
+      "cost": 38
+    },
+    {
+      "id": "dpl-commanded",
+      "name": "Commanded Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 33
+    },
+    {
+      "id": "dpl-vet-pike",
+      "name": "Bavarian/HRE Veteran Pikemen",
+      "category": "Infantry",
+      "type": "Foot Pike Block",
+      "armament": "Pike",
+      "handToHand": "5",
+      "morale": "3+",
+      "stamina": "3",
+      "special": [
+        "Hedgehog"
+      ],
+      "cost": 33
+    },
+    {
+      "id": "dpl-vet-musket",
+      "name": "Bavarian/HRE Veteran Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 32
+    },
+    {
+      "id": "dpl-merc-pike",
+      "name": "Mercenary Pikemen",
+      "category": "Infantry",
+      "type": "Foot Pike Block",
+      "armament": "Pike",
+      "handToHand": "5",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "Hedgehog",
+        "Mercenary"
+      ],
+      "cost": 26
+    },
+    {
+      "id": "dpl-merc-musket",
+      "name": "Mercenary Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "First Fire",
+        "Mercenary"
+      ],
+      "cost": 25
+    },
+    {
+      "id": "dpl-storming",
+      "name": "Storming Party",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Firelocks, Assault Weapons, Grenades",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 35
+    },
+    {
+      "id": "dpl-militia",
+      "name": "Militia",
+      "category": "Infantry",
+      "type": "Foot Warband",
+      "armament": "Mixed",
+      "handToHand": "4",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "2",
+      "special": [
+        "Rabble",
+        "Militia"
+      ],
+      "cost": 13
+    },
+    {
+      "id": "dpl-light-gun",
+      "name": "Light Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Light Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 17
+    },
+    {
+      "id": "dpl-medium-gun",
+      "name": "Medium Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Medium Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 21
+    },
+    {
+      "id": "dpl-heavy-gun",
+      "name": "Heavy Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Heavy Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 25
+    },
+    {
+      "id": "dpl-siege",
+      "name": "Siege Artillery",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Mortar",
+      "handToHand": "1",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 25
+    }
+  ],
+  "brigades": [
+    {
+      "id": "dpl-battalia",
+      "name": "Battalia",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "dpl-commander",
+      "slots": [
+        {
+          "label": "Horse",
+          "unitIds": [
+            "dpl-life-guard",
+            "dpl-cuirassiers",
+            "dpl-harquebusiers",
+            "dpl-cavalry-regiments",
+            "dpl-hussars",
+            "dpl-cossacks"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Foot",
+          "unitIds": [
+            "dpl-elite-pike",
+            "dpl-elite-musket",
+            "dpl-commanded",
+            "dpl-vet-pike",
+            "dpl-vet-musket",
+            "dpl-merc-pike",
+            "dpl-merc-musket",
+            "dpl-storming",
+            "dpl-militia"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Ordnance",
+          "unitIds": [
+            "dpl-light-gun",
+            "dpl-medium-gun",
+            "dpl-heavy-gun",
+            "dpl-siege"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "options": [
+        {
+          "id": "large-elite-pike",
+          "label": "Large",
+          "cost": 6,
+          "appliesTo": [
+            "dpl-elite-pike"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "group": "size",
+          "addSpecial": [
+            "Large"
+          ]
+        },
+        {
+          "id": "small-elite-musket",
+          "label": "Small",
+          "cost": -8,
+          "appliesTo": [
+            "dpl-elite-musket"
+          ],
+          "limit": {
+            "max": 2,
+            "armyWide": true
+          },
+          "group": "size",
+          "addSpecial": [
+            "Small"
+          ]
+        },
+        {
+          "id": "large-commanded",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "dpl-commanded"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "group": "size",
+          "addSpecial": [
+            "Large"
+          ]
+        },
+        {
+          "id": "elite-vet-pike",
+          "label": "Elite 4+",
+          "cost": 6,
+          "appliesTo": [
+            "dpl-vet-pike"
+          ],
+          "addSpecial": [
+            "Elite 4+"
+          ]
+        },
+        {
+          "id": "elite-vet-musket",
+          "label": "Elite 4+",
+          "cost": 6,
+          "appliesTo": [
+            "dpl-vet-musket"
+          ],
+          "addSpecial": [
+            "Elite 4+"
+          ]
+        },
+        {
+          "id": "elite-storming",
+          "label": "Elite 4+",
+          "cost": 6,
+          "appliesTo": [
+            "dpl-storming"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "addSpecial": [
+            "Elite 4+"
+          ]
+        },
+        {
+          "id": "petard-storming",
+          "label": "Petard",
+          "cost": 20,
+          "appliesTo": [
+            "dpl-storming"
+          ],
+          "addSpecial": [
+            "Petard"
+          ]
+        }
+      ]
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "dpl-life-guard"
+      ],
+      "max": 1,
+      "label": "Life Guard Cuirassiers"
+    },
+    {
+      "unitIds": [
+        "dpl-elite-pike"
+      ],
+      "max": 1,
+      "label": "Imperial Elite Pikemen"
+    },
+    {
+      "unitIds": [
+        "dpl-commanded"
+      ],
+      "max": 2,
+      "label": "Commanded Musketeers"
+    },
+    {
+      "unitIds": [
+        "dpl-storming"
+      ],
+      "max": 1,
+      "label": "Storming Party"
+    },
+    {
+      "unitIds": [
+        "dpl-siege"
+      ],
+      "max": 1,
+      "label": "Siege Artillery"
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "dpl-elite-musket"
+      ],
+      "perUnitIds": [
+        "dpl-elite-pike"
+      ],
+      "ratio": 1,
+      "each": 2,
+      "perLabel": "elite pike block",
+      "label": "Imperial Elite Musketeers"
+    },
+    {
+      "capUnitIds": [
+        "dpl-vet-musket"
+      ],
+      "perUnitIds": [
+        "dpl-vet-pike"
+      ],
+      "ratio": 1,
+      "each": 2,
+      "perLabel": "veteran pike block",
+      "label": "Bavarian/HRE Veteran Musketeers"
+    },
+    {
+      "capUnitIds": [
+        "dpl-merc-musket"
+      ],
+      "perUnitIds": [
+        "dpl-merc-pike"
+      ],
+      "ratio": 1,
+      "each": 2,
+      "perLabel": "mercenary pike block",
+      "label": "Mercenary Musketeers"
+    },
+    {
+      "capUnitIds": [
+        "dpl-militia"
+      ],
+      "perUnitIds": [
+        "dpl-merc-pike"
+      ],
+      "ratio": 1,
+      "each": 2,
+      "perLabel": "mercenary pike block",
+      "label": "Militia"
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "A Pike & Shotte army has no set battalia: each battalia commander leads whatever Horse, Foot and Ordnance you give him, so the builder lets every battalia take any number of each, and checks the book's limits across the army.",
+    "The overall commander's Command Rating is rolled before the battle; the builder counts him at the lower rating.",
+    "Large and small units are marked as such, but their stats aren't changed: Pike & Shotte's rules for unit sizes apply on the table.",
+    "The dramatis personae may lead the army or a battalia: pick one as the overall commander's or a battalia commander's rating. They cost what the book prices them at, in place of the commander's points."
+  ]
+}

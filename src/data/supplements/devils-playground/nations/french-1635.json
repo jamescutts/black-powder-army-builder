@@ -1,0 +1,687 @@
+{
+  "id": "french-1635",
+  "name": "French, 1635-1648",
+  "blurb": "Louis XIII's and the young Louis XIV's armies in the open war with Spain and the Empire, 1635-1648: Richelieu's new regiments, gendarmes and Swiss, led by Condé at Rocroi and Turenne on the Rhine.",
+  "flagFile": "/flags/france-bourbon.svg",
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "units": [
+    {
+      "id": "dpf-overall",
+      "name": "Overall Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Random Command Rating: 8, or 9 on a 6",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Vicomte de Turenne (Command Rating 10)",
+          "cost": 95,
+          "staffRating": 10,
+          "famous": true,
+          "name": "Vicomte de Turenne",
+          "special": [
+            "Champion of France: he may redeploy one battalia after both armies have set up, and a unit he rallies gets back 2 casualties (never its last).",
+            "If he leads the army, the Guard and French/Swiss Musketeers may take Swedish Salvo and Swedish Feathers."
+          ]
+        },
+        {
+          "label": "Louis de Bourbon, Prince of Condé (Command Rating 9)",
+          "cost": 90,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Louis de Bourbon, Prince of Condé",
+          "special": [
+            "The Great Condé: friendly units within 12\" of him get +D3 combat resolution.",
+            "If he leads the army, the Guard and French/Swiss Musketeers may take Swedish Salvo and Swedish Feathers."
+          ]
+        },
+        {
+          "label": "Cardinal Richelieu (Command Rating 8)",
+          "cost": 45,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Cardinal Richelieu",
+          "special": [
+            "The Peasants are Revolting: he's Command Rating 9 against an army with any peasants or militia."
+          ]
+        },
+        {
+          "label": "Bernard of Saxe-Weimar (Command Rating 7)",
+          "cost": 25,
+          "staffRating": 7,
+          "famous": true,
+          "name": "Bernard of Saxe-Weimar",
+          "special": [
+            "Bernard Ascendant: each time he rolls a double 1 to give an order, his Command Rating goes up by 1."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dpf-commander",
+      "name": "Battalia Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "special": [
+        "Leads infantry, cavalry or artillery"
+      ],
+      "variants": [
+        {
+          "label": "Command Rating 8",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Vicomte de Turenne (Command Rating 10)",
+          "cost": 95,
+          "staffRating": 10,
+          "famous": true,
+          "name": "Vicomte de Turenne",
+          "special": [
+            "Champion of France: he may redeploy one battalia after both armies have set up, and a unit he rallies gets back 2 casualties (never its last).",
+            "If he leads the army, the Guard and French/Swiss Musketeers may take Swedish Salvo and Swedish Feathers."
+          ]
+        },
+        {
+          "label": "Louis de Bourbon, Prince of Condé (Command Rating 9)",
+          "cost": 90,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Louis de Bourbon, Prince of Condé",
+          "special": [
+            "The Great Condé: friendly units within 12\" of him get +D3 combat resolution.",
+            "If he leads the army, the Guard and French/Swiss Musketeers may take Swedish Salvo and Swedish Feathers."
+          ]
+        },
+        {
+          "label": "Cardinal Richelieu (Command Rating 8)",
+          "cost": 45,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Cardinal Richelieu",
+          "special": [
+            "The Peasants are Revolting: he's Command Rating 9 against an army with any peasants or militia."
+          ]
+        },
+        {
+          "label": "Bernard of Saxe-Weimar (Command Rating 7)",
+          "cost": 25,
+          "staffRating": 7,
+          "famous": true,
+          "name": "Bernard of Saxe-Weimar",
+          "special": [
+            "Bernard Ascendant: each time he rolls a double 1 to give an order, his Command Rating goes up by 1."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dpf-guard-gendarmes",
+      "name": "Guard Gendarmes",
+      "category": "Cavalry",
+      "type": "Heavy Horse",
+      "armament": "Lance, Sword, Pistol",
+      "handToHand": "8",
+      "shooting": "1",
+      "morale": "3+",
+      "stamina": "4",
+      "special": [
+        "Lance",
+        "Elite 4+",
+        "Caracole",
+        "Heavy Cavalry +1"
+      ],
+      "cost": 64
+    },
+    {
+      "id": "dpf-gendarmes",
+      "name": "Gendarmes",
+      "category": "Cavalry",
+      "type": "Heavy Horse",
+      "armament": "Sword, Pistol",
+      "handToHand": "8",
+      "shooting": "1",
+      "morale": "3+",
+      "stamina": "4",
+      "special": [
+        "Caracole",
+        "Heavy Cavalry +1"
+      ],
+      "cost": 53
+    },
+    {
+      "id": "dpf-harquebusiers",
+      "name": "Harquebusiers",
+      "category": "Cavalry",
+      "type": "Horse",
+      "armament": "Sword, Arquebus",
+      "handToHand": "7",
+      "shooting": "1",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "Caracole",
+        "Mercenary"
+      ],
+      "cost": 36
+    },
+    {
+      "id": "dpf-cavalry-regiments",
+      "name": "Cavalry Regiments",
+      "category": "Cavalry",
+      "type": "Light Skirmish Horse",
+      "armament": "Sword, Pistol, Spear",
+      "handToHand": "7",
+      "shooting": "1",
+      "morale": "4+",
+      "stamina": "3",
+      "cost": 39
+    },
+    {
+      "id": "dpf-croats",
+      "name": "Croat Cavalry",
+      "category": "Cavalry",
+      "type": "Light Skirmish Horse",
+      "armament": "Sword, Bow",
+      "handToHand": "7",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Mercenary"
+      ],
+      "cost": 33
+    },
+    {
+      "id": "dpf-dragoons",
+      "name": "Dragoons",
+      "category": "Cavalry",
+      "type": "Horse Skirmisher / Foot Skirmisher",
+      "armament": "Firelocks",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Fire & Evade",
+        "Dragoons"
+      ],
+      "cost": 35
+    },
+    {
+      "id": "dpf-guard-pike",
+      "name": "Guard Pikemen",
+      "category": "Infantry",
+      "type": "Foot Pike Block",
+      "armament": "Pike",
+      "handToHand": "6",
+      "morale": "3+",
+      "stamina": "4",
+      "special": [
+        "Elite 4+",
+        "Hedgehog"
+      ],
+      "cost": 44
+    },
+    {
+      "id": "dpf-guard-musket",
+      "name": "Guard Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "Elite 4+",
+        "First Fire"
+      ],
+      "cost": 38
+    },
+    {
+      "id": "dpf-commanded",
+      "name": "Commanded Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 33
+    },
+    {
+      "id": "dpf-vet-pike",
+      "name": "French/Swiss Veteran Pikemen",
+      "category": "Infantry",
+      "type": "Foot Pike Block",
+      "armament": "Pike",
+      "handToHand": "5",
+      "morale": "3+",
+      "stamina": "3",
+      "special": [
+        "Hedgehog"
+      ],
+      "cost": 33
+    },
+    {
+      "id": "dpf-vet-musket",
+      "name": "French/Swiss Veteran Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 33
+    },
+    {
+      "id": "dpf-merc-pike",
+      "name": "Mercenary Pikemen",
+      "category": "Infantry",
+      "type": "Foot Pike Block",
+      "armament": "Pike",
+      "handToHand": "5",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "Hedgehog",
+        "Mercenary"
+      ],
+      "cost": 26
+    },
+    {
+      "id": "dpf-merc-musket",
+      "name": "Mercenary Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "First Fire",
+        "Mercenary"
+      ],
+      "cost": 25
+    },
+    {
+      "id": "dpf-storming",
+      "name": "Storming Party",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Firelocks, Assault Weapons, Grenades",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 35
+    },
+    {
+      "id": "dpf-militia",
+      "name": "Militia",
+      "category": "Infantry",
+      "type": "Foot Warband",
+      "armament": "Mixed",
+      "handToHand": "4",
+      "shooting": "1",
+      "morale": "6+",
+      "stamina": "2",
+      "special": [
+        "Rabble",
+        "Militia"
+      ],
+      "cost": 9
+    },
+    {
+      "id": "dpf-light-gun",
+      "name": "Light Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Light Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 17
+    },
+    {
+      "id": "dpf-medium-gun",
+      "name": "Medium Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Medium Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 21
+    },
+    {
+      "id": "dpf-heavy-gun",
+      "name": "Heavy Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Heavy Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 25
+    },
+    {
+      "id": "dpf-siege",
+      "name": "Siege Artillery",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Mortar",
+      "handToHand": "1",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 25
+    }
+  ],
+  "brigades": [
+    {
+      "id": "dpf-battalia",
+      "name": "Battalia",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "dpf-commander",
+      "slots": [
+        {
+          "label": "Horse",
+          "unitIds": [
+            "dpf-guard-gendarmes",
+            "dpf-gendarmes",
+            "dpf-harquebusiers",
+            "dpf-cavalry-regiments",
+            "dpf-croats",
+            "dpf-dragoons"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Foot",
+          "unitIds": [
+            "dpf-guard-pike",
+            "dpf-guard-musket",
+            "dpf-commanded",
+            "dpf-vet-pike",
+            "dpf-vet-musket",
+            "dpf-merc-pike",
+            "dpf-merc-musket",
+            "dpf-storming",
+            "dpf-militia"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Ordnance",
+          "unitIds": [
+            "dpf-light-gun",
+            "dpf-medium-gun",
+            "dpf-heavy-gun",
+            "dpf-siege"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "options": [
+        {
+          "id": "large-guard-pike",
+          "label": "Large",
+          "cost": 6,
+          "appliesTo": [
+            "dpf-guard-pike"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "group": "size",
+          "addSpecial": [
+            "Large"
+          ]
+        },
+        {
+          "id": "salvo-guard-musket",
+          "label": "Swedish Salvo (with Turenne or Condé)",
+          "cost": 5,
+          "appliesTo": [
+            "dpf-guard-musket"
+          ],
+          "addSpecial": [
+            "Swedish Salvo"
+          ]
+        },
+        {
+          "id": "feathers-guard-musket",
+          "label": "Swedish Feathers (with Turenne or Condé)",
+          "cost": 4,
+          "appliesTo": [
+            "dpf-guard-musket"
+          ],
+          "addSpecial": [
+            "Swedish Feathers"
+          ]
+        },
+        {
+          "id": "large-commanded",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "dpf-commanded"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "group": "size",
+          "addSpecial": [
+            "Large"
+          ]
+        },
+        {
+          "id": "elite-vet-pike",
+          "label": "Elite 4+",
+          "cost": 6,
+          "appliesTo": [
+            "dpf-vet-pike"
+          ],
+          "addSpecial": [
+            "Elite 4+"
+          ]
+        },
+        {
+          "id": "elite-vet-musket",
+          "label": "Elite 4+",
+          "cost": 6,
+          "appliesTo": [
+            "dpf-vet-musket"
+          ],
+          "addSpecial": [
+            "Elite 4+"
+          ]
+        },
+        {
+          "id": "salvo-vet-musket",
+          "label": "Swedish Salvo (with Turenne or Condé)",
+          "cost": 5,
+          "appliesTo": [
+            "dpf-vet-musket"
+          ],
+          "addSpecial": [
+            "Swedish Salvo"
+          ]
+        },
+        {
+          "id": "feathers-vet-musket",
+          "label": "Swedish Feathers (with Turenne or Condé)",
+          "cost": 4,
+          "appliesTo": [
+            "dpf-vet-musket"
+          ],
+          "addSpecial": [
+            "Swedish Feathers"
+          ]
+        },
+        {
+          "id": "elite-storming",
+          "label": "Elite 4+",
+          "cost": 6,
+          "appliesTo": [
+            "dpf-storming"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "addSpecial": [
+            "Elite 4+"
+          ]
+        },
+        {
+          "id": "petard-storming",
+          "label": "Petard",
+          "cost": 20,
+          "appliesTo": [
+            "dpf-storming"
+          ],
+          "addSpecial": [
+            "Petard"
+          ]
+        }
+      ]
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "dpf-guard-gendarmes"
+      ],
+      "max": 1,
+      "label": "Guard Gendarmes"
+    },
+    {
+      "unitIds": [
+        "dpf-dragoons"
+      ],
+      "max": 1,
+      "label": "Dragoons"
+    },
+    {
+      "unitIds": [
+        "dpf-guard-pike"
+      ],
+      "max": 1,
+      "label": "Guard Pikemen"
+    },
+    {
+      "unitIds": [
+        "dpf-commanded"
+      ],
+      "max": 2,
+      "label": "Commanded Musketeers"
+    },
+    {
+      "unitIds": [
+        "dpf-storming"
+      ],
+      "max": 1,
+      "label": "Storming Party"
+    },
+    {
+      "unitIds": [
+        "dpf-siege"
+      ],
+      "max": 1,
+      "label": "Siege Artillery"
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "dpf-guard-musket"
+      ],
+      "perUnitIds": [
+        "dpf-guard-pike"
+      ],
+      "ratio": 1,
+      "each": 2,
+      "perLabel": "Guard pike block",
+      "label": "Guard Musketeers"
+    },
+    {
+      "capUnitIds": [
+        "dpf-vet-musket"
+      ],
+      "perUnitIds": [
+        "dpf-vet-pike"
+      ],
+      "ratio": 1,
+      "each": 2,
+      "perLabel": "veteran pike block",
+      "label": "French/Swiss Veteran Musketeers"
+    },
+    {
+      "capUnitIds": [
+        "dpf-merc-musket"
+      ],
+      "perUnitIds": [
+        "dpf-merc-pike"
+      ],
+      "ratio": 1,
+      "each": 2,
+      "perLabel": "mercenary pike block",
+      "label": "Mercenary Musketeers"
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "A Pike & Shotte army has no set battalia: each battalia commander leads whatever Horse, Foot and Ordnance you give him, so the builder lets every battalia take any number of each, and checks the book's limits across the army.",
+    "The overall commander's Command Rating is rolled before the battle; the builder counts him at the lower rating.",
+    "Large and small units are marked as such, but their stats aren't changed: Pike & Shotte's rules for unit sizes apply on the table.",
+    "The dramatis personae may lead the army or a battalia: pick one as the overall commander's or a battalia commander's rating. They cost what the book prices them at, in place of the commander's points.",
+    "Swedish Salvo and Swedish Feathers are only for an army the Vicomte de Turenne or the Prince of Condé leads.",
+    "The list gives Turenne the Defender's Bonus rule, but his own page gives him Champion of France; the builder uses his page."
+  ],
+  "specialRules": [
+    "Swedish Salvo (+5 points): the unit may fire when it charges.",
+    "Swedish Feathers (+4 points): cavalry charging the unit get no charge bonus."
+  ]
+}

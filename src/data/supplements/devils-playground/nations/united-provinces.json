@@ -1,0 +1,434 @@
+{
+  "id": "united-provinces",
+  "name": "United Provinces, 1618-1648",
+  "blurb": "The Dutch Republic's army of Maurice of Nassau and Frederick Henry in the Eighty Years War's last decades: drilled Dutch and Walloon foot, English and Scots volunteers, and siege trains.",
+  "flagFile": "/flags/united-provinces.svg",
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "units": [
+    {
+      "id": "dpu-overall",
+      "name": "Overall Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Random Command Rating: 8, or 9 on a 6",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Frederick Henry, Prince of Orange (Command Rating 9)",
+          "cost": 80,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Frederick Henry, Prince of Orange",
+          "special": [
+            "Maurice's Legacy: friendly units within 12\" of him get +1 combat resolution, or +2 against the Spanish."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dpu-commander",
+      "name": "Battalia Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "special": [
+        "Leads infantry, cavalry or artillery"
+      ],
+      "variants": [
+        {
+          "label": "Command Rating 8",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Frederick Henry, Prince of Orange (Command Rating 9)",
+          "cost": 80,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Frederick Henry, Prince of Orange",
+          "special": [
+            "Maurice's Legacy: friendly units within 12\" of him get +1 combat resolution, or +2 against the Spanish."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dpu-cuirassiers",
+      "name": "Cuirassiers",
+      "category": "Cavalry",
+      "type": "Heavy Horse",
+      "armament": "Sword, Pistol",
+      "handToHand": "8",
+      "shooting": "1",
+      "morale": "3+",
+      "stamina": "4",
+      "special": [
+        "Caracole",
+        "Heavy Cavalry +1"
+      ],
+      "cost": 53
+    },
+    {
+      "id": "dpu-harquebusiers",
+      "name": "Harquebusiers",
+      "category": "Cavalry",
+      "type": "Horse",
+      "armament": "Sword, Arquebus",
+      "handToHand": "7",
+      "shooting": "1",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "Caracole"
+      ],
+      "cost": 39
+    },
+    {
+      "id": "dpu-cavalry-regiments",
+      "name": "Cavalry Regiments",
+      "category": "Cavalry",
+      "type": "Light Skirmish Horse",
+      "armament": "Sword, Pistol, Spear",
+      "handToHand": "7",
+      "shooting": "1",
+      "morale": "4+",
+      "stamina": "3",
+      "cost": 39
+    },
+    {
+      "id": "dpu-border-horse",
+      "name": "English Border Horse",
+      "category": "Cavalry",
+      "type": "Light Skirmish Horse",
+      "armament": "Lance, Pistol",
+      "handToHand": "7",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Lance",
+        "Mercenary"
+      ],
+      "cost": 37
+    },
+    {
+      "id": "dpu-vet-pike",
+      "name": "Dutch Veteran Pikemen",
+      "category": "Infantry",
+      "type": "Foot Pike Block",
+      "armament": "Pike",
+      "handToHand": "6",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Superbly Drilled",
+        "Hedgehog"
+      ],
+      "cost": 39
+    },
+    {
+      "id": "dpu-vet-musket",
+      "name": "Dutch Veteran Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "Superbly Drilled",
+        "First Fire"
+      ],
+      "cost": 38
+    },
+    {
+      "id": "dpu-commanded",
+      "name": "Commanded Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "Superbly Drilled",
+        "First Fire"
+      ],
+      "cost": 38
+    },
+    {
+      "id": "dpu-walloon-pike",
+      "name": "Walloon Pikemen",
+      "category": "Infantry",
+      "type": "Foot Pike Block",
+      "armament": "Pike",
+      "handToHand": "5",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "Hedgehog"
+      ],
+      "cost": 29
+    },
+    {
+      "id": "dpu-walloon-musket",
+      "name": "Walloon Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 29
+    },
+    {
+      "id": "dpu-merc-pike",
+      "name": "Mercenary Pikemen",
+      "category": "Infantry",
+      "type": "Foot Pike Block",
+      "armament": "Pike",
+      "handToHand": "5",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "Hedgehog",
+        "Mercenary"
+      ],
+      "cost": 26
+    },
+    {
+      "id": "dpu-merc-musket",
+      "name": "Mercenary Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "First Fire",
+        "Mercenary"
+      ],
+      "cost": 26
+    },
+    {
+      "id": "dpu-militia",
+      "name": "Militia",
+      "category": "Infantry",
+      "type": "Foot Warband",
+      "armament": "Mixed",
+      "handToHand": "4",
+      "shooting": "1",
+      "morale": "6+",
+      "stamina": "2",
+      "special": [
+        "Rabble",
+        "Militia"
+      ],
+      "cost": 9
+    },
+    {
+      "id": "dpu-medium-gun",
+      "name": "Medium Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Medium Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 21
+    },
+    {
+      "id": "dpu-heavy-gun",
+      "name": "Heavy Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Heavy Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 25
+    },
+    {
+      "id": "dpu-siege",
+      "name": "Siege Artillery",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Mortar",
+      "handToHand": "1",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 25
+    }
+  ],
+  "brigades": [
+    {
+      "id": "dpu-battalia",
+      "name": "Battalia",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "dpu-commander",
+      "slots": [
+        {
+          "label": "Horse",
+          "unitIds": [
+            "dpu-cuirassiers",
+            "dpu-harquebusiers",
+            "dpu-cavalry-regiments",
+            "dpu-border-horse"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Foot",
+          "unitIds": [
+            "dpu-vet-pike",
+            "dpu-vet-musket",
+            "dpu-commanded",
+            "dpu-walloon-pike",
+            "dpu-walloon-musket",
+            "dpu-merc-pike",
+            "dpu-merc-musket",
+            "dpu-militia"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Ordnance",
+          "unitIds": [
+            "dpu-medium-gun",
+            "dpu-heavy-gun",
+            "dpu-siege"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "options": [
+        {
+          "id": "tough-cuirassiers",
+          "label": "Tough Fighters",
+          "cost": 2,
+          "appliesTo": [
+            "dpu-cuirassiers"
+          ],
+          "addSpecial": [
+            "Tough Fighters"
+          ]
+        },
+        {
+          "id": "elite-vet-pike",
+          "label": "Elite 4+",
+          "cost": 6,
+          "appliesTo": [
+            "dpu-vet-pike"
+          ],
+          "addSpecial": [
+            "Elite 4+"
+          ]
+        },
+        {
+          "id": "elite-vet-musket",
+          "label": "Elite 4+",
+          "cost": 6,
+          "appliesTo": [
+            "dpu-vet-musket"
+          ],
+          "addSpecial": [
+            "Elite 4+"
+          ]
+        }
+      ]
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "dpu-commanded"
+      ],
+      "max": 2,
+      "label": "Commanded Musketeers"
+    },
+    {
+      "unitIds": [
+        "dpu-siege"
+      ],
+      "max": 1,
+      "label": "Siege Artillery"
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "dpu-vet-musket"
+      ],
+      "perUnitIds": [
+        "dpu-vet-pike"
+      ],
+      "ratio": 1,
+      "each": 2,
+      "perLabel": "veteran pike block",
+      "label": "Dutch Veteran Musketeers"
+    },
+    {
+      "capUnitIds": [
+        "dpu-walloon-musket"
+      ],
+      "perUnitIds": [
+        "dpu-walloon-pike"
+      ],
+      "ratio": 1,
+      "each": 2,
+      "perLabel": "Walloon pike block",
+      "label": "Walloon Musketeers"
+    },
+    {
+      "capUnitIds": [
+        "dpu-merc-musket"
+      ],
+      "perUnitIds": [
+        "dpu-merc-pike"
+      ],
+      "ratio": 1,
+      "each": 2,
+      "perLabel": "mercenary pike block",
+      "label": "Mercenary Musketeers"
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "A Pike & Shotte army has no set battalia: each battalia commander leads whatever Horse, Foot and Ordnance you give him, so the builder lets every battalia take any number of each, and checks the book's limits across the army.",
+    "The overall commander's Command Rating is rolled before the battle; the builder counts him at the lower rating.",
+    "Large and small units are marked as such, but their stats aren't changed: Pike & Shotte's rules for unit sizes apply on the table.",
+    "The dramatis personae may lead the army or a battalia: pick one as the overall commander's or a battalia commander's rating. They cost what the book prices them at, in place of the commander's points."
+  ]
+}

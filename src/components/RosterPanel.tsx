@@ -19,6 +19,7 @@ import {
 import { RosterViewModal } from "@/components/RosterViewModal";
 import { InstallCard } from "@/components/InstallCard";
 import { armyPortrait } from "@/lib/portraits";
+import { termsFor } from "@/data";
 
 interface Props {
   nation: Nation;
@@ -77,7 +78,7 @@ function LineList({
               {commander ? "★ " : ""}
               {line.qty > 1 ? `${line.qty}× ` : ""}
               {name}
-              {sr !== undefined ? ` (Staff Rating ${sr})` : ""}
+              {sr !== undefined ? ` (${termsFor(nation).rating} ${sr})` : ""}
               {attached && (
                 <Text span size="xs" c="dimmed" fs="italic">
                   {" "}
@@ -398,7 +399,7 @@ export function RosterPanel({ nation, roster, onRename }: Props) {
 
             {roster.commandItems.length === 0 && brigadeTotals.length === 0 && (
               <Text c="dimmed" size="sm">
-                No units added yet. Start with a Divisional Commander, then add brigades.
+                No units added yet. Start with the {termsFor(nation).armyCommander}, then add {termsFor(nation).brigades}.
               </Text>
             )}
           </Stack>
@@ -407,7 +408,8 @@ export function RosterPanel({ nation, roster, onRename }: Props) {
         <Divider my="sm" />
         <Group justify="space-between">
           <Text size="sm" c="dimmed">
-            {roster.brigadeInstances.length} brigade{roster.brigadeInstances.length === 1 ? "" : "s"}
+            {roster.brigadeInstances.length}{" "}
+            {roster.brigadeInstances.length === 1 ? termsFor(nation).brigade : termsFor(nation).brigades}
           </Text>
           <Text fw={700}>{grandTotal} pts total</Text>
         </Group>
@@ -418,7 +420,7 @@ export function RosterPanel({ nation, roster, onRename }: Props) {
           <div className="roster-status" data-state="ok">
             <Group gap={6} wrap="nowrap">
               <IconCircleCheck size={16} aria-hidden />
-              <Text size="sm">Within every brigade&apos;s limits</Text>
+              <Text size="sm">Within every {termsFor(nation).brigade}&apos;s limits</Text>
             </Group>
           </div>
         )}

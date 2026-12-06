@@ -43,6 +43,8 @@ import {
   toggleRegimentOption,
 } from "@/lib/options";
 import { newKey } from "@/lib/id";
+import { termsFor } from "@/data";
+import { capital } from "@/data/rulesets";
 import { limitBadge } from "@/lib/limitBadge";
 import { attachedText, brigadeDisplayName, brigadeIssueText, brigadeLabel, REVEAL_BRIGADE_EVENT, validateRoster } from "@/lib/validate";
 import { countByType, effectiveMax, effectiveSlotMax, requirementLabel, requirementMet } from "@/lib/brigadeLimits";
@@ -58,6 +60,8 @@ interface Props {
 }
 
 export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false, missing }: Props) {
+  // What the list's rule set calls brigades and ratings (Pike & Shotte's battalia and Command Rating)
+  const t = termsFor(nation);
   // Army-level commanders only: exclude any Command unit that's tied to a brigade, either as
   // its required commander or as a purchasable option within one of its slots (e.g. a
   // subordinate commander attached to an Infantry Brigade).
@@ -181,7 +185,7 @@ export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false,
     const fielded = commanderUnit ? commanderOf(commanderUnit, bi.commanderLine?.variantLabel) : undefined;
     const variant = commanderUnit?.variants?.find((v) => v.label === bi.commanderLine?.variantLabel);
     const rating = fielded?.named
-      ? ` (Staff rating ${variant?.staffRating})`
+      ? ` (${t.rating} ${variant?.staffRating})`
       : bi.commanderLine?.variantLabel
         ? ` (${bi.commanderLine.variantLabel})`
         : "";
@@ -263,7 +267,7 @@ export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false,
     const index = roster.brigadeInstances.findIndex((bi) => bi.key === key);
     if (index < 0) return;
     const removed = roster.brigadeInstances[index];
-    const name = brigadeLabel(removed, nation.brigades.find((b) => b.id === removed.brigadeTypeId)?.name ?? "Brigade");
+    const name = brigadeLabel(removed, nation.brigades.find((b) => b.id === removed.brigadeTypeId)?.name ?? capital(t.brigade));
     onChange({
       ...roster,
       brigadeInstances: roster.brigadeInstances.filter((bi) => bi.key !== key),
@@ -360,7 +364,7 @@ export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false,
           mt={6}
           maw={280}
           label="Attached to"
-          aria-label="Brigade this battery is attached to"
+          aria-label={`${capital(t.brigade)} this battery is attached to`}
           data={data}
           value={line.attachedTo && targets.some((t) => t.key === line.attachedTo) ? line.attachedTo : "none"}
           onChange={(v) =>
@@ -473,7 +477,7 @@ export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false,
     <Stack gap="xl">
       <Stack gap="sm">
         <Title order={2} className="builder-heading">
-          Army command
+          {capital(t.armyCommander.split(" ")[0])} command
         </Title>
         {/* Topped with the brigades' rule, a shade darker as it outranks them. No inline warning here: a
             missing commander is just the starting state, and the roster panel already lists it. */}
@@ -495,7 +499,7 @@ export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false,
               lines={roster.commandItems}
               onChange={(lines) => onChange({ ...roster, commandItems: lines })}
               maxTotal={1}
-              highlightLabel="Army Commander"
+              highlightLabel={t.armyCommander.replace(/\b\w/g, (c) => c.toUpperCase())}
               leading={(line) => (
                 <CommanderPortrait art={commanderPortrait(line, nation.units.find((u) => u.id === line.unitId), nation.id)} />
               )}
@@ -507,7 +511,7 @@ export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false,
             />
           ) : (
             <Text size="sm" c="dimmed">
-              This army has no separate army commander. Each brigade below comes with its own.
+              This army has no separate {t.armyCommander}. Each {t.brigade} below comes with its own.
             </Text>
           )}
         </Paper>
@@ -516,7 +520,7 @@ export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false,
       <Stack gap="sm">
         <Group justify="space-between" align="baseline">
           <Title order={2} className="builder-heading">
-            Brigades{" "}
+            {capital(t.brigades)}{" "}
             {roster.brigadeInstances.length > 0 && (
               <Text span c="dimmed" fz="md" ff="body" fw={400}>
                 {roster.brigadeInstances.length}
@@ -595,7 +599,7 @@ export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false,
                   </Title>
                 )}
                 <Group gap={4} wrap="nowrap">
-                  <Tooltip label="Rename this brigade">
+                  <Tooltip label={`Rename this ${t.brigade}`}>
                     <ActionIcon
                       color="brown"
                       variant="subtle"
@@ -606,13 +610,13 @@ export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false,
                     </ActionIcon>
                   </Tooltip>
                   {effectiveMax(bt, roster.brigadeInstances) > countByType(roster.brigadeInstances, bt.id) && (
-                    <Tooltip label="Clone this brigade">
+                    <Tooltip label={`Clone this ${t.brigade}`}>
                       <ActionIcon color="brown" variant="subtle" aria-label={`Clone ${brigadeLabel(instance, bt.name)}`} onClick={() => handleCloneBrigade(instance.key)}>
                         <IconCopy size={16} />
                       </ActionIcon>
                     </Tooltip>
                   )}
-                  <Tooltip label="Remove this brigade">
+                  <Tooltip label={`Remove this ${t.brigade}`}>
                     <ActionIcon color="red" variant="subtle" aria-label={`Remove ${brigadeLabel(instance, bt.name)}`} onClick={() => handleRemoveBrigade(instance.key)}>
                       <IconTrash size={16} />
                     </ActionIcon>
@@ -695,7 +699,7 @@ export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false,
                       {/* The commander's own name, typed in place, e.g. "Generalmajor v. Horn" */}
                       <Text size="sm" style={{ minWidth: 0 }}>
                         <Text span size="sm" fw={600}>
-                          Brigade Commander
+                          {capital(t.brigade)} Commander
                         </Text>{" "}
                         <InlineName
                           value={instance.commanderLine.name}
@@ -986,15 +990,15 @@ export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false,
 
         <Paper p="md" radius="md" className="add-brigade">
           <Text fw={600} mb={4}>
-            {roster.brigadeInstances.length === 0 ? "Add your first brigade" : "Add another brigade"}
+            {roster.brigadeInstances.length === 0 ? `Add your first ${t.brigade}` : `Add another ${t.brigade}`}
           </Text>
           <Text size="xs" c="dimmed" mb="sm">
-            Each brigade comes with its own commander. Fill its slots within the limits shown.
+            Each {t.brigade} comes with its own commander. Fill its slots within the limits shown.
           </Text>
           <Group gap="xs" wrap="nowrap">
             <Select
               style={{ flex: 1, minWidth: 0 }}
-              aria-label="Brigade type"
+              aria-label={`${capital(t.brigade)} type`}
               data={brigadeOptions}
               value={pickedBrigadeTypeId}
               onChange={setPickedBrigadeTypeId}
@@ -1002,7 +1006,7 @@ export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false,
               allowDeselect={false}
             />
             <Button leftSection={<IconPlus size={16} />} onClick={handleAddBrigade} disabled={!pickedIsAvailable}>
-              Add brigade
+              Add {t.brigade}
             </Button>
           </Group>
         </Paper>

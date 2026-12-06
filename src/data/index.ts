@@ -1,5 +1,5 @@
 import type { Nation, Supplement } from "./types";
-import { DEFAULT_RULESET_ID, getRuleset } from "./rulesets";
+import { DEFAULT_RULESET_ID, getRuleset, type Terms } from "./rulesets";
 
 // --- A Clash of Eagles (Black Powder, Russia 1812) ---
 // Nation JSON files carry no id back to their supplement — that link comes purely from folder
@@ -54,6 +54,24 @@ import bisArmyOfTheBeys from "./supplements/blood-in-the-sands/nations/army-of-t
 import bisArmyOfTheSublimePorte from "./supplements/blood-in-the-sands/nations/army-of-the-sublime-porte.json";
 import bisAbercrombyExpedition from "./supplements/blood-in-the-sands/nations/abercromby-expedition.json";
 
+// --- The Devil's Playground (Pike & Shotte, the Thirty Years War 1618-1648) ---
+// Written by scripts/lists/devils_playground.py: change the tables there and run it, rather than editing these
+import devilsPlaygroundSupplement from "./supplements/devils-playground/supplement.json";
+import dpHolyRomanEmpire1618 from "./supplements/devils-playground/nations/holy-roman-empire-1618.json";
+import dpCatholicLeague from "./supplements/devils-playground/nations/catholic-league.json";
+import dpPalatinateBohemia from "./supplements/devils-playground/nations/palatinate-bohemia.json";
+import dpProtestantGermanState from "./supplements/devils-playground/nations/protestant-german-state.json";
+import dpSpanish1618 from "./supplements/devils-playground/nations/spanish-1618.json";
+import dpUnitedProvinces from "./supplements/devils-playground/nations/united-provinces.json";
+import dpDanish from "./supplements/devils-playground/nations/danish.json";
+import dpHolyRomanEmpire1625 from "./supplements/devils-playground/nations/holy-roman-empire-1625.json";
+import dpEnglish from "./supplements/devils-playground/nations/english.json";
+import dpSwedish1618 from "./supplements/devils-playground/nations/swedish-1618.json";
+import dpSaxon from "./supplements/devils-playground/nations/saxon.json";
+import dpFrench1635 from "./supplements/devils-playground/nations/french-1635.json";
+import dpHolyRomanEmpire1635 from "./supplements/devils-playground/nations/holy-roman-empire-1635.json";
+import dpSwedish1635 from "./supplements/devils-playground/nations/swedish-1635.json";
+
 type NationSource = Omit<Nation, "supplementId">;
 
 function withSupplement(supplementId: string, list: NationSource[]): Nation[] {
@@ -79,6 +97,7 @@ export const allSupplements: Supplement[] = [
   albionTriumphant2Supplement as Supplement,
   gloryHallelujahSupplement as Supplement,
   bloodInTheSandsSupplement as Supplement,
+  devilsPlaygroundSupplement as Supplement,
 ];
 
 /** The supplements listed for everyone: in the picker, on the home page, in search and the sitemap */
@@ -130,6 +149,23 @@ const bloodInTheSandsNations = withSupplement("blood-in-the-sands", [
   bisAbercrombyExpedition,
 ] as unknown as NationSource[]);
 
+const devilsPlaygroundNations = withSupplement("devils-playground", [
+  dpHolyRomanEmpire1618,
+  dpCatholicLeague,
+  dpPalatinateBohemia,
+  dpProtestantGermanState,
+  dpSpanish1618,
+  dpUnitedProvinces,
+  dpDanish,
+  dpHolyRomanEmpire1625,
+  dpEnglish,
+  dpSwedish1618,
+  dpSaxon,
+  dpFrench1635,
+  dpHolyRomanEmpire1635,
+  dpSwedish1635,
+] as unknown as NationSource[]);
+
 /** Every army list, those of supplements in preview included */
 export const allNations: Nation[] = [
   ...clashOfEaglesNations,
@@ -137,6 +173,7 @@ export const allNations: Nation[] = [
   ...albionTriumphant2Nations,
   ...gloryHallelujahNations,
   ...bloodInTheSandsNations,
+  ...devilsPlaygroundNations,
 ];
 
 /** The army lists listed for everyone: not those of a supplement in preview */
@@ -199,13 +236,6 @@ export const upcomingSupplements: Supplement[] = [
     link: { label: "The Highest Throne at Warlord Games", url: "https://store.warlordgames.com/products/digital-the-highest-throne-the-ottoman-wars-pike-shotte-pdf" },
   },
   {
-    id: "devils-playground",
-    ruleset: "pike-and-shotte",
-    name: "The Devil's Playground",
-    blurb: "Pike & Shotte supplement covering the Thirty Years War, 1618-1648: the Empire, the Catholic League and Spain against the Bohemians, Danes, Swedes and French, from White Mountain to Rocroi.",
-    link: { label: "The Devil's Playground at Warlord Games", url: "https://store.warlordgames.com/products/digital-the-devils-playground-pike-shotte-supplement-pdf" },
-  },
-  {
     id: "to-kill-a-king",
     ruleset: "pike-and-shotte",
     name: "To Kill a King",
@@ -224,6 +254,11 @@ export const upcomingSupplements: Supplement[] = [
 /** The id of the rule set a supplement is written for */
 export function rulesetIdOf(supplement: Supplement): string {
   return supplement.ruleset ?? DEFAULT_RULESET_ID;
+}
+
+/** What an army list's rule set calls brigades, ratings and its army commander */
+export function termsFor(nation: Pick<Nation, "supplementId">): Terms {
+  return getRuleset(getSupplement(nation.supplementId)?.ruleset).terms;
 }
 
 /** A supplement's page, under its rule set's, e.g. /black-powder/clash-of-eagles */

@@ -8,7 +8,7 @@ import type { RosterBrigadeInstance, RosterUnitLine } from "@/types/army";
 import { defaultVariantLabel, unitCost, variantSelectData } from "@/lib/units";
 import { newKey } from "@/lib/id";
 import { InlineName } from "@/components/InlineName";
-import { limitBadge } from "@/lib/limitBadge";
+import { limitBadge, shownMax } from "@/lib/limitBadge";
 import { optionDelta, optionsForUnit, resolveLine, signedPoints, toggleLineOption, unitOptionBlocked } from "@/lib/options";
 
 interface Props {
@@ -97,7 +97,7 @@ export function UnitLineEditor({
         : undefined;
 
   const total = lines.reduce((s, l) => s + l.qty, 0);
-  const effectiveMaxValue = computeMax ? computeMax(lines) : max;
+  const effectiveMaxValue = shownMax(computeMax ? computeMax(lines) : max);
   const hasConstraint = min !== undefined || effectiveMaxValue !== undefined;
   const atMaxTotal = maxTotal !== undefined && total >= maxTotal;
   // Once the slot is full there's nothing more to add, so the picker goes away

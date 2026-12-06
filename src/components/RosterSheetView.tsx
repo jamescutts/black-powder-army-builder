@@ -18,20 +18,20 @@ function Portrait({ art, flag, size }: { art: HistoricalArt; flag?: string; size
   );
 }
 
-function StaffRating({ value }: { value: number }) {
+function StaffRating({ value, words }: { value: number; words: [string, string] }) {
   return (
     <span className="sheet-sr" data-staff-rating>
       <span className="sheet-sr-label">
-        Staff
+        {words[0]}
         <br />
-        Rating
+        {words[1]}
       </span>
       <span className="sheet-sr-value">{value}</span>
     </span>
   );
 }
 
-function CommanderRow({ c }: { c: SheetCommander }) {
+function CommanderRow({ c, ratingWords }: { c: SheetCommander; ratingWords: [string, string] }) {
   // Beside a portrait with no rules under it, his post takes the second line, level with the picture
   const postBelow = !!c.portrait && c.special.length === 0 && !!c.post;
   return (
@@ -46,7 +46,7 @@ function CommanderRow({ c }: { c: SheetCommander }) {
         {postBelow && <div className="sheet-commander-post">{c.post}</div>}
         {c.special.length > 0 && <div className="sheet-rules">{c.special.join(", ")}</div>}
       </div>
-      {c.staffRating !== undefined && <StaffRating value={c.staffRating} />}
+      {c.staffRating !== undefined && <StaffRating value={c.staffRating} words={ratingWords} />}
       <span className="sheet-pts">{c.points} pts</span>
     </div>
   );
@@ -82,7 +82,7 @@ function UnitRow({ u, regiment }: { u: SheetUnit; regiment?: boolean }) {
   );
 }
 
-function BrigadeCard({ b }: { b: SheetBrigade }) {
+function BrigadeCard({ b, ratingWords }: { b: SheetBrigade; ratingWords: [string, string] }) {
   const units = b.groups.some((g) => g.units.length > 0);
   const rows = b.groups.reduce((n, g) => n + g.units.length + (g.label ? 1 : 0), 0);
   return (
@@ -95,7 +95,7 @@ function BrigadeCard({ b }: { b: SheetBrigade }) {
         </h3>
         <span className="sheet-card-pts">{b.points} pts</span>
       </header>
-      {b.commander && <CommanderRow c={b.commander} />}
+      {b.commander && <CommanderRow c={b.commander} ratingWords={ratingWords} />}
       {b.historical.length > 0 && (
         <div className="brigade-historical sheet-historical">
           <span className="brigade-todos-label">As it fought:</span> {b.historical.join("; ")}
@@ -218,7 +218,7 @@ export function RosterSheetView({ sheet }: { sheet: RosterSheet }) {
         <div className="sheet-total-wrap">
           <span className="sheet-total">{sheet.points} pts</span>
           <span className="sheet-total-count">
-            {sheet.brigades.length} brigade{sheet.brigades.length === 1 ? "" : "s"}
+            {sheet.brigades.length} {sheet.brigadeWords[sheet.brigades.length === 1 ? 0 : 1]}
           </span>
         </div>
       </header>
@@ -243,22 +243,22 @@ export function RosterSheetView({ sheet }: { sheet: RosterSheet }) {
       {sheet.command.length > 0 && (
         <section className="sheet-card sheet-command">
           <header className="sheet-card-head">
-            <h3 className="sheet-card-title">Army command</h3>
+            <h3 className="sheet-card-title">{sheet.commandTitle}</h3>
             <span className="sheet-card-pts">{sheet.commandPoints} pts</span>
           </header>
           {sheet.command.map((c, i) => (
-            <CommanderRow key={i} c={c} />
+            <CommanderRow key={i} c={c} ratingWords={sheet.ratingWords} />
           ))}
         </section>
       )}
 
       {sheet.brigades.map((b) => (
-        <BrigadeCard key={b.key} b={b} />
+        <BrigadeCard key={b.key} b={b} ratingWords={sheet.ratingWords} />
       ))}
 
       <div className="sheet-foot">
         <span>
-          {sheet.brigades.length} brigade{sheet.brigades.length === 1 ? "" : "s"}
+          {sheet.brigades.length} {sheet.brigadeWords[sheet.brigades.length === 1 ? 0 : 1]}
         </span>
         <span className="sheet-foot-total">{sheet.points} pts total</span>
       </div>

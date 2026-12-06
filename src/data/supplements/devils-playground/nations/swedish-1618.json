@@ -1,0 +1,743 @@
+{
+  "id": "swedish-1618",
+  "name": "Swedish, 1618-1634",
+  "blurb": "Gustavus Adolphus's army, 1618-1634: Swedish and Finnish horse, the brigades of Swedish, German and Scots foot, and light guns that won Breitenfeld and Lützen.",
+  "flagFile": "/flags/sweden.svg",
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "units": [
+    {
+      "id": "dpsw-overall",
+      "name": "Overall Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Random Command Rating: 8, or 9 on a 6",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "King Gustav II Adolf (Command Rating 10)",
+          "cost": 95,
+          "staffRating": 10,
+          "famous": true,
+          "name": "King Gustav II Adolf",
+          "special": [
+            "Lion of the North: when he joins a unit and gives a Follow Me order, it applies to every unit in his battalia, and the unit he's with gets +1 combat resolution."
+          ]
+        },
+        {
+          "label": "Lennart Torstensson (Command Rating 9)",
+          "cost": 70,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Lennart Torstensson",
+          "special": [
+            "Double Shotte: while he's in command, his army's artillery may shoot twice a turn."
+          ]
+        },
+        {
+          "label": "Count Gustav Horn (Command Rating 8)",
+          "cost": 45,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Count Gustav Horn",
+          "special": [
+            "Defender's Bonus: he's Command Rating 9 when his side is on the strategic or tactical defensive."
+          ]
+        },
+        {
+          "label": "Heinrich von Thurn (Command Rating 8)",
+          "cost": 45,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Heinrich von Thurn",
+          "special": [
+            "Resilient: one unit under his command is Steady."
+          ]
+        },
+        {
+          "label": "Bernard of Saxe-Weimar (Command Rating 7)",
+          "cost": 25,
+          "staffRating": 7,
+          "famous": true,
+          "name": "Bernard of Saxe-Weimar",
+          "special": [
+            "Bernard Ascendant: each time he rolls a double 1 to give an order, his Command Rating goes up by 1."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dpsw-commander",
+      "name": "Battalia Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "special": [
+        "Leads infantry, cavalry or artillery"
+      ],
+      "variants": [
+        {
+          "label": "Command Rating 8",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "King Gustav II Adolf (Command Rating 10)",
+          "cost": 95,
+          "staffRating": 10,
+          "famous": true,
+          "name": "King Gustav II Adolf",
+          "special": [
+            "Lion of the North: when he joins a unit and gives a Follow Me order, it applies to every unit in his battalia, and the unit he's with gets +1 combat resolution."
+          ]
+        },
+        {
+          "label": "Lennart Torstensson (Command Rating 9)",
+          "cost": 70,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Lennart Torstensson",
+          "special": [
+            "Double Shotte: while he's in command, his army's artillery may shoot twice a turn."
+          ]
+        },
+        {
+          "label": "Count Gustav Horn (Command Rating 8)",
+          "cost": 45,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Count Gustav Horn",
+          "special": [
+            "Defender's Bonus: he's Command Rating 9 when his side is on the strategic or tactical defensive."
+          ]
+        },
+        {
+          "label": "Heinrich von Thurn (Command Rating 8)",
+          "cost": 45,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Heinrich von Thurn",
+          "special": [
+            "Resilient: one unit under his command is Steady."
+          ]
+        },
+        {
+          "label": "Bernard of Saxe-Weimar (Command Rating 7)",
+          "cost": 25,
+          "staffRating": 7,
+          "famous": true,
+          "name": "Bernard of Saxe-Weimar",
+          "special": [
+            "Bernard Ascendant: each time he rolls a double 1 to give an order, his Command Rating goes up by 1."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dpsw-cuirassiers",
+      "name": "Cuirassiers",
+      "category": "Cavalry",
+      "type": "Heavy Horse",
+      "armament": "Sword, Pistol",
+      "handToHand": "8",
+      "shooting": "1",
+      "morale": "3+",
+      "stamina": "4",
+      "special": [
+        "Caracole",
+        "Heavy Cavalry +1"
+      ],
+      "cost": 53
+    },
+    {
+      "id": "dpsw-finns",
+      "name": "Finnish Hakkapelitta",
+      "category": "Cavalry",
+      "type": "Light Horse",
+      "armament": "Sword, Pistol",
+      "handToHand": "9",
+      "shooting": "1",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Ferocious Charge",
+        "Gallopers"
+      ],
+      "cost": 50
+    },
+    {
+      "id": "dpsw-swedish-cavalry",
+      "name": "Swedish Cavalry",
+      "category": "Cavalry",
+      "type": "Light Horse",
+      "armament": "Sword, Pistol",
+      "handToHand": "8",
+      "shooting": "1",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Gallopers"
+      ],
+      "cost": 43
+    },
+    {
+      "id": "dpsw-harquebusiers",
+      "name": "Harquebusiers",
+      "category": "Cavalry",
+      "type": "Horse",
+      "armament": "Sword, Arquebus",
+      "handToHand": "7",
+      "shooting": "1",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "Mercenary"
+      ],
+      "cost": 36
+    },
+    {
+      "id": "dpsw-light-cavalry",
+      "name": "Light Cavalry",
+      "category": "Cavalry",
+      "type": "Light Horse",
+      "armament": "Sword, Pistol",
+      "handToHand": "7",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Marauder"
+      ],
+      "cost": 40
+    },
+    {
+      "id": "dpsw-dragoons",
+      "name": "Dragoons",
+      "category": "Cavalry",
+      "type": "Horse Skirmisher / Foot Skirmisher",
+      "armament": "Firelocks",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Fire & Evade",
+        "Dragoons"
+      ],
+      "cost": 35
+    },
+    {
+      "id": "dpsw-guard-pike",
+      "name": "Swedish/German Guard Pikemen",
+      "category": "Infantry",
+      "type": "Foot Pike Block",
+      "armament": "Pike",
+      "handToHand": "5",
+      "morale": "3+",
+      "stamina": "4",
+      "special": [
+        "Stubborn",
+        "Hedgehog"
+      ],
+      "cost": 42
+    },
+    {
+      "id": "dpsw-guard-musket",
+      "name": "Swedish/German Guard Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "Stubborn",
+        "First Fire",
+        "Swedish Salvo",
+        "Swedish Feathers"
+      ],
+      "cost": 47
+    },
+    {
+      "id": "dpsw-commanded",
+      "name": "Swedish Commanded Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "First Fire",
+        "Swedish Salvo",
+        "Swedish Feathers"
+      ],
+      "cost": 42
+    },
+    {
+      "id": "dpsw-vet-pike",
+      "name": "Swedish/German Veteran Pikemen",
+      "category": "Infantry",
+      "type": "Foot Pike Block",
+      "armament": "Pike",
+      "handToHand": "5",
+      "morale": "3+",
+      "stamina": "4",
+      "special": [
+        "Hedgehog"
+      ],
+      "cost": 37
+    },
+    {
+      "id": "dpsw-vet-musket",
+      "name": "Swedish/German Veteran Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "First Fire",
+        "Swedish Salvo",
+        "Swedish Feathers"
+      ],
+      "cost": 42
+    },
+    {
+      "id": "dpsw-gs-pike",
+      "name": "German/Scots Pikemen",
+      "category": "Infantry",
+      "type": "Foot Pike Block",
+      "armament": "Pike",
+      "handToHand": "5",
+      "morale": "3+",
+      "stamina": "3",
+      "special": [
+        "Hedgehog",
+        "Mercenary"
+      ],
+      "cost": 30
+    },
+    {
+      "id": "dpsw-gs-musket",
+      "name": "German/Scots Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "First Fire",
+        "Mercenary"
+      ],
+      "cost": 30
+    },
+    {
+      "id": "dpsw-merc-pike",
+      "name": "Mercenary Pikemen",
+      "category": "Infantry",
+      "type": "Foot Pike Block",
+      "armament": "Pike",
+      "handToHand": "5",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "Hedgehog",
+        "Mercenary"
+      ],
+      "cost": 26
+    },
+    {
+      "id": "dpsw-merc-musket",
+      "name": "Mercenary Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "First Fire",
+        "Mercenary"
+      ],
+      "cost": 26
+    },
+    {
+      "id": "dpsw-storming",
+      "name": "Storming Party",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Firelocks, Assault Weapons, Grenades",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 35
+    },
+    {
+      "id": "dpsw-militia",
+      "name": "Militia",
+      "category": "Infantry",
+      "type": "Foot Warband",
+      "armament": "Mixed",
+      "handToHand": "4",
+      "shooting": "1",
+      "morale": "6+",
+      "stamina": "2",
+      "special": [
+        "Rabble",
+        "Militia"
+      ],
+      "cost": 9
+    },
+    {
+      "id": "dpsw-light-gun",
+      "name": "Light Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Light Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "4+",
+      "stamina": "2",
+      "cost": 19
+    },
+    {
+      "id": "dpsw-medium-gun",
+      "name": "Medium Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Medium Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "4+",
+      "stamina": "2",
+      "cost": 23
+    }
+  ],
+  "brigades": [
+    {
+      "id": "dpsw-battalia",
+      "name": "Battalia",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "dpsw-commander",
+      "slots": [
+        {
+          "label": "Horse",
+          "unitIds": [
+            "dpsw-cuirassiers",
+            "dpsw-finns",
+            "dpsw-swedish-cavalry",
+            "dpsw-harquebusiers",
+            "dpsw-light-cavalry",
+            "dpsw-dragoons"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Foot",
+          "unitIds": [
+            "dpsw-guard-pike",
+            "dpsw-guard-musket",
+            "dpsw-commanded",
+            "dpsw-vet-pike",
+            "dpsw-vet-musket",
+            "dpsw-gs-pike",
+            "dpsw-gs-musket",
+            "dpsw-merc-pike",
+            "dpsw-merc-musket",
+            "dpsw-storming",
+            "dpsw-militia"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Ordnance",
+          "unitIds": [
+            "dpsw-light-gun",
+            "dpsw-medium-gun"
+          ],
+          "min": 0,
+          "max": 99,
+          "unitLimits": [
+            {
+              "unitId": "dpsw-light-gun",
+              "max": 3
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "elite-guard-pike",
+          "label": "Elite 4+",
+          "cost": 6,
+          "appliesTo": [
+            "dpsw-guard-pike"
+          ],
+          "addSpecial": [
+            "Elite 4+"
+          ]
+        },
+        {
+          "id": "elite-guard-musket",
+          "label": "Elite 4+",
+          "cost": 6,
+          "appliesTo": [
+            "dpsw-guard-musket"
+          ],
+          "addSpecial": [
+            "Elite 4+"
+          ]
+        },
+        {
+          "id": "large-commanded",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "dpsw-commanded"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "group": "size",
+          "addSpecial": [
+            "Large"
+          ]
+        },
+        {
+          "id": "elite-vet-pike",
+          "label": "Elite 4+",
+          "cost": 6,
+          "appliesTo": [
+            "dpsw-vet-pike"
+          ],
+          "addSpecial": [
+            "Elite 4+"
+          ]
+        },
+        {
+          "id": "elite-vet-musket",
+          "label": "Elite 4+",
+          "cost": 6,
+          "appliesTo": [
+            "dpsw-vet-musket"
+          ],
+          "addSpecial": [
+            "Elite 4+"
+          ]
+        },
+        {
+          "id": "elite-gs-pike",
+          "label": "Elite 4+",
+          "cost": 6,
+          "appliesTo": [
+            "dpsw-gs-pike"
+          ],
+          "addSpecial": [
+            "Elite 4+"
+          ]
+        },
+        {
+          "id": "elite-gs-musket",
+          "label": "Elite 4+",
+          "cost": 6,
+          "appliesTo": [
+            "dpsw-gs-musket"
+          ],
+          "addSpecial": [
+            "Elite 4+"
+          ]
+        },
+        {
+          "id": "longbows-gs-musket",
+          "label": "Longbows (Scots)",
+          "cost": -3,
+          "appliesTo": [
+            "dpsw-gs-musket"
+          ],
+          "limit": {
+            "max": 2,
+            "armyWide": true
+          },
+          "addSpecial": [
+            "Longbows"
+          ],
+          "removeSpecial": [
+            "First Fire"
+          ]
+        },
+        {
+          "id": "elite-storming",
+          "label": "Elite 4+",
+          "cost": 6,
+          "appliesTo": [
+            "dpsw-storming"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "addSpecial": [
+            "Elite 4+"
+          ]
+        },
+        {
+          "id": "petard-storming",
+          "label": "Petard",
+          "cost": 20,
+          "appliesTo": [
+            "dpsw-storming"
+          ],
+          "addSpecial": [
+            "Petard"
+          ]
+        }
+      ]
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "dpsw-cuirassiers"
+      ],
+      "max": 2,
+      "label": "Cuirassiers"
+    },
+    {
+      "unitIds": [
+        "dpsw-guard-pike"
+      ],
+      "max": 2,
+      "label": "Swedish/German Guard Pikemen"
+    },
+    {
+      "unitIds": [
+        "dpsw-guard-musket"
+      ],
+      "max": 4,
+      "label": "Swedish/German Guard Musketeers"
+    },
+    {
+      "unitIds": [
+        "dpsw-commanded"
+      ],
+      "max": 2,
+      "label": "Swedish Commanded Musketeers"
+    },
+    {
+      "unitIds": [
+        "dpsw-storming"
+      ],
+      "max": 1,
+      "label": "Storming Party"
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "dpsw-finns"
+      ],
+      "perUnitIds": [
+        "dpsw-swedish-cavalry",
+        "dpsw-light-cavalry"
+      ],
+      "ratio": 1,
+      "each": 1,
+      "perLabel": "light cavalry unit (Swedish Cavalry or Light Cavalry)",
+      "label": "Finnish Hakkapelitta"
+    },
+    {
+      "capUnitIds": [
+        "dpsw-vet-musket"
+      ],
+      "perUnitIds": [
+        "dpsw-vet-pike"
+      ],
+      "ratio": 1,
+      "each": 3,
+      "perLabel": "veteran pike block",
+      "label": "Swedish/German Veteran Musketeers"
+    },
+    {
+      "capUnitIds": [
+        "dpsw-gs-musket"
+      ],
+      "perUnitIds": [
+        "dpsw-gs-pike"
+      ],
+      "ratio": 1,
+      "each": 3,
+      "perLabel": "German/Scots pike block",
+      "label": "German/Scots Musketeers"
+    },
+    {
+      "capUnitIds": [
+        "dpsw-merc-musket"
+      ],
+      "perUnitIds": [
+        "dpsw-merc-pike"
+      ],
+      "ratio": 1,
+      "each": 2,
+      "perLabel": "mercenary pike block",
+      "label": "Mercenary Musketeers"
+    },
+    {
+      "capUnitIds": [
+        "dpsw-medium-gun"
+      ],
+      "perUnitIds": [
+        "dpsw-light-gun"
+      ],
+      "ratio": 3,
+      "each": 1,
+      "perLabel": "three Light Cannon",
+      "label": "Medium Cannon"
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "A Pike & Shotte army has no set battalia: each battalia commander leads whatever Horse, Foot and Ordnance you give him, so the builder lets every battalia take any number of each, and checks the book's limits across the army.",
+    "The overall commander's Command Rating is rolled before the battle; the builder counts him at the lower rating.",
+    "Large and small units are marked as such, but their stats aren't changed: Pike & Shotte's rules for unit sizes apply on the table.",
+    "The dramatis personae may lead the army or a battalia: pick one as the overall commander's or a battalia commander's rating. They cost what the book prices them at, in place of the commander's points.",
+    "Finnish Hakkapelitta can't outnumber the light cavalry: the builder counts Swedish Cavalry and Light Cavalry.",
+    "Up to three Light Cannon in each battalia, and one Medium Cannon for every three Light Cannon in the army.",
+    "Only Scots units of German/Scots Musketeers may swap their muskets for longbows."
+  ],
+  "specialRules": [
+    "Swedish Salvo (+5 points): the unit may fire when it charges.",
+    "Swedish Feathers (+4 points): cavalry charging the unit get no charge bonus."
+  ]
+}
