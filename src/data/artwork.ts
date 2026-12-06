@@ -176,10 +176,10 @@ export const ARTWORK: Record<string, Artwork> = {
     page: "https://commons.wikimedia.org/wiki/File:Battle_Between_King_Arthur_and_Sir_Mordred_by_William_Hatherell.jpg",
   },
   "the-wars-of-the-roses": {
-    src: "/art/abraham-cooper-battle-of-bosworth-1959-9-dallas-museum-of-art-960.jpg",
+    src: "/art/james-doyle-battle-of-bosworth-960.jpg",
     title: "The Battle of Bosworth, 1485",
-    artist: "Abraham Cooper",
-    page: "https://commons.wikimedia.org/wiki/File:Abraham_Cooper_-_Battle_of_Bosworth_-_1959.9_-_Dallas_Museum_of_Art.jpg",
+    artist: "James William Edmund Doyle",
+    page: "https://commons.wikimedia.org/wiki/File:James_Doyle%27s_Battle_of_Bosworth.jpg",
   },
   // Pike & Shotte, and its books
   "pike-and-shotte": {
