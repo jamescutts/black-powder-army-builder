@@ -10,6 +10,10 @@ profile (veterans, heavy infantry, small units) swaps it for that profile, at it
 
 The Perfidious Alliance (Mordred's or Paschent's army of divisions from any list), allied divisions, Merlin, the
 Ladies of Arthur's court, druids and seers aren't built here: the notes say so.
+
+Flags (public/flags): Arthur's arms, the Picts' crescent and V-rod, and the Romans' Chi-Rho on purple are drawn for
+the site; Uther's red dragon on gold, the Saxons' white dragon and Wales are made from public-domain drawings (the
+flag of Wales, Hogweard's Wessex dragon), and the green harp is AVeryLuckyLeprechaun's CC0 drawing.
 """
 
 import json
@@ -249,6 +253,8 @@ def british(p, tyrants):
     others = skirm + horse
     nation = {
         "id": "age-of-tyrants" if tyrants else "arthurian-british",
+        # Uther Pendragon's red dragon, or Arthur's arms (azure, three crowns or)
+        "flagFile": "/flags/pendragon.svg" if tyrants else "/flags/arthur-crowns.svg",
         "name": "Britons of the Age of Tyrants" if tyrants else "Arthurian British",
         "blurb": ("The warring British kings before Arthur, from Vortigern and his Saxon mercenaries to Ambrosius "
                   "and Uther Pendragon." if tyrants else
@@ -338,6 +344,7 @@ def saxons():
     heroes = [hero(n, "", l, f, r, [era]) for n, l, f, r, era in SAXON_HEROES]
     return {
         "id": "saxons",
+        "flagFile": "/flags/saxon-white-dragon.svg",
         "name": "Saxons",
         "blurb": "Pagan warbands of Saxons, Angles and Jutes, first as Vortigern's mercenaries, then as invaders.",
         "periods": AGES,
@@ -402,6 +409,7 @@ def picts():
                    ["Bloodthirsty: a unit he joins gains Eager"], general_only=True)]
     return {
         "id": "picts",
+        "flagFile": "/flags/pictish-symbol.svg",
         "name": "Picts",
         "blurb": "The painted raiders of the far north, with their Attacotti, war dogs, druids and seers.",
         "units": [commander(p, rolled, heroes), *units],
@@ -463,6 +471,7 @@ def scots_irish():
     ]
     return {
         "id": "scots-irish",
+        "flagFile": "/flags/green-harp.svg",
         "name": "Scots or Irish",
         "blurb": "Irish raiders and the Scotti of Dál Riata: warbands of fierce, ill-armoured warriors and their fianna.",
         "periods": AGES,
@@ -526,6 +535,7 @@ def welsh():
     ]
     return {
         "id": "welsh",
+        "flagFile": "/flags/wales.svg",
         "name": "Welsh",
         "blurb": "The Cymry of the western uplands, sometimes Arthur's allies and sometimes his rivals, led by their Teulu.",
         "periods": AGES,
@@ -625,6 +635,7 @@ def romans():
     ]
     return {
         "id": "romans",
+        "flagFile": "/flags/labarum-purple.svg",
         "name": "Romans",
         "blurb": "The late Roman army of Lucius Hiberius and Frollo, Tribune of Gaul, as Geoffrey of Monmouth imagined it.",
         "units": [commander(p, rolled, heroes), *units],
