@@ -8,6 +8,7 @@ import { theme } from "@/theme";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_URL, pageMeta } from "@/lib/meta";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
+import { SiteChrome } from "@/components/SiteChrome";
 import { OfflineSupport } from "@/components/OfflineSupport";
 import { CloudSync } from "@/components/CloudSync";
 import { CATCH_INSTALL_PROMPT } from "@/lib/installPrompt";
@@ -51,9 +52,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <MantineProvider theme={theme} defaultColorScheme="light" forceColorScheme="light">
           {/* Column layout keeps the footer at the bottom of short pages */}
           <div className="site-shell">
-            <SiteHeader />
+            <SiteChrome>
+              <SiteHeader />
+            </SiteChrome>
             <main className="site-main">{children}</main>
-            <SiteFooter />
+            <SiteChrome>
+              <SiteFooter />
+            </SiteChrome>
           </div>
           <OfflineSupport />
           <CloudSync />

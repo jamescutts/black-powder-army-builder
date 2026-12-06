@@ -2,21 +2,26 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { Alert, Button, Card, Container, Group, Stack, Text, TextInput, Title } from "@mantine/core";
-import { IconArrowRight, IconCloudCheck, IconCloudOff, IconCloudUp, IconLogout, IconMail, IconMailCheck } from "@tabler/icons-react";
-import { authClient, signOut, useSession } from "@/lib/authClient";
+import { useRouter } from "next/navigation";
+import { Button, Card, Container, Group, Stack, Text, Title } from "@mantine/core";
+import { IconArrowRight, IconCloudCheck, IconCloudOff, IconCloudUp, IconLogout } from "@tabler/icons-react";
+import { signOut, useSession } from "@/lib/authClient";
 import { useSyncStatus } from "@/lib/cloudSync";
 import { listSaved, LISTS_CHANGED_EVENT } from "@/lib/storage";
 import { UnlockedPreviews } from "@/components/MyArmies";
 
 /**
- * My account, laid out as My armies: the page title, then either signing in with a link sent to your email (no
- * passwords; the first sign-in makes the account), or, once signed in, what's kept in the account: the armies and
- * any private previews unlocked.
+ * My account, laid out as My armies: who's signed in, and what's kept in their account: the armies and any private
+ * previews unlocked. Signed out, it goes to the sign-in page (components/SignIn.tsx).
  */
 export function AccountPanel() {
+  const router = useRouter();
   const { data: session, isPending, refetch } = useSession();
   const [busy, setBusy] = useState(false);
+  // Signed out (or just signed out here): signing in is a page of its own
+  useEffect(() => {
+    if (!isPending && !session) router.replace("/sign-in");
+  }, [isPending, session, router]);
 
   return (
     <Container size="xl" py="lg">
@@ -27,11 +32,7 @@ export function AccountPanel() {
               My account
             </Title>
             <Text size="sm" c="dimmed">
-              {isPending
-                ? "Checking whether you’re signed in…"
-                : session
-                  ? <>Signed in as <strong>{session.user.email}</strong>.</>
-                  : "Sign in to keep your armies and private previews in your account, on every device you sign in on."}
+              {session ? <>Signed in as <strong>{session.user.email}</strong>.</> : "Checking whether you’re signed in…"}
             </Text>
           </Stack>
           {session && (
@@ -51,7 +52,6 @@ export function AccountPanel() {
           )}
         </Group>
 
-        {!isPending && !session && <SignInForm />}
         {session && (
           <>
             <ArmiesSummary />
@@ -103,84 +103,6 @@ function ArmiesSummary() {
           My armies
         </Button>
       </Group>
-    </Card>
-  );
-}
-
-function SignInForm() {
-  const [email, setEmail] = useState("");
-  const [busy, setBusy] = useState(false);
-  const [sentTo, setSentTo] = useState<string | null>(null);
-  const [error, setError] = useState<string | null>(null);
-
-  // A link that failed (expired, or already used) comes back here with ?error=
-  const linkError =
-    typeof window !== "undefined" ? new URLSearchParams(window.location.search).get("error") : null;
-
-  return (
-    <Card withBorder radius="md" padding="xl" maw={520}>
-      {sentTo ? (
-        <Stack>
-          <Text ff="heading" fw={600} fz="lg" c="brown.8">
-            Check your email
-          </Text>
-          <Text size="sm">
-            We’ve sent a sign-in link to <strong>{sentTo}</strong>. It works once, for the next 15 minutes.
-          </Text>
-          <Button variant="subtle" color="brown" onClick={() => setSentTo(null)} style={{ alignSelf: "flex-start" }}>
-            Use a different address
-          </Button>
-        </Stack>
-      ) : (
-        <form
-          onSubmit={async (e) => {
-            e.preventDefault();
-            setBusy(true);
-            setError(null);
-            const { error } = await authClient.signIn.magicLink({
-              email: email.trim(),
-              callbackURL: "/account",
-              errorCallbackURL: "/account",
-            });
-            setBusy(false);
-            if (error) setError(error.message ?? "Couldn't send the link. Please try again.");
-            else setSentTo(email.trim());
-          }}
-        >
-          <Stack>
-            <Text ff="heading" fw={600} fz="lg" c="brown.8">
-              Sign in
-            </Text>
-            <Text size="sm" c="dimmed">
-              Enter your email and we’ll send you a link to sign in. There’s no password, and your first sign-in makes
-              your account. Armies already in this browser are added to it.
-            </Text>
-            {linkError && !error && (
-              <Alert color="red" variant="light">
-                That sign-in link has expired or was already used. Ask for a new one below.
-              </Alert>
-            )}
-            {error && (
-              <Alert color="red" variant="light">
-                {error}
-              </Alert>
-            )}
-            <TextInput
-              type="email"
-              label="Email"
-              placeholder="you@example.com"
-              autoComplete="email"
-              required
-              value={email}
-              onChange={(e) => setEmail(e.currentTarget.value)}
-              leftSection={<IconMail size={16} />}
-            />
-            <Button type="submit" color="brown" loading={busy} leftSection={<IconMailCheck size={16} />} style={{ alignSelf: "flex-start" }}>
-              Email me a sign-in link
-            </Button>
-          </Stack>
-        </form>
-      )}
     </Card>
   );
 }

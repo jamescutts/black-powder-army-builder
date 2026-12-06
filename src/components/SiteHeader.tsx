@@ -92,7 +92,7 @@ export function SiteHeader() {
             )}
           </Link>
           <Link
-            href="/account"
+            href={session ? "/account" : "/sign-in"}
             className="topnav-link"
             data-active={pathname === "/account" || undefined}
             aria-current={pathname === "/account" ? "page" : undefined}

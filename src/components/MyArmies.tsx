@@ -158,7 +158,7 @@ export function MyArmies() {
               Your armies are kept in this browser, on this device. They won&apos;t appear on your phone, another
               computer or another browser, and clearing this browser&apos;s history and site data deletes them. An
               installed copy of Army Builder keeps its own armies, separate from the browser&apos;s.{" "}
-              <Link href="/account">Sign in</Link> to save them to your account as well, and see them wherever you
+              <Link href="/sign-in">Sign in</Link> to save them to your account as well, and see them wherever you
               sign in.
             </Text>
           </Note>
