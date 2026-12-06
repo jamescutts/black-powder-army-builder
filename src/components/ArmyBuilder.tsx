@@ -36,7 +36,7 @@ import { startingRoster } from "@/lib/newRoster";
 import { battleHref, campaignHref, forceHref, HISTORICAL_FORCES_PATH, rosterFromForce } from "@/lib/forces";
 import { battleOf, forcesFor, getCampaign, getForce } from "@/data/battles";
 import { ForceOrigin } from "@/components/ForceOrigin";
-import { nationForPeriod } from "@/lib/periods";
+import { nationForPeriod, rosterFlag } from "@/lib/periods";
 import { BrigadeBoard } from "@/components/BrigadeBoard";
 import { RosterBar, RosterPanel } from "@/components/RosterPanel";
 import { ForceOrgNotes } from "@/components/ForceOrgNotes";
@@ -336,9 +336,10 @@ export function ArmyBuilder({ nationId, forceId }: { nationId: string; forceId?:
 
           <Group justify="space-between" align="flex-end" wrap="wrap" gap="md">
             <Group gap="md" wrap="nowrap" align="center" style={{ flex: "1 1 360px", minWidth: 0 }}>
-              {(nation.flagFile ?? nation.flagFiles?.[0]) && (
+              {/* The side's own flag, for a list built for one (the Wars of the Roses' roses) */}
+              {rosterFlag(nation, roster) && (
                 <span className="army-flag">
-                  <img src={(nation.flagFile ?? nation.flagFiles?.[0])} alt="" />
+                  <img src={rosterFlag(nation, roster)} alt="" />
                 </span>
               )}
               <Stack gap={2} style={{ minWidth: 0 }}>

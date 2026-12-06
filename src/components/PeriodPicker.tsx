@@ -2,6 +2,8 @@
 
 import { SegmentedControl, Text } from "@mantine/core";
 import type { Nation } from "@/data/types";
+import { capital } from "@/data/rulesets";
+import { periodWord } from "@/lib/periods";
 
 const ANY = "any";
 
@@ -20,10 +22,11 @@ export function PeriodPicker({
   onChange: (period: string | undefined) => void;
 }) {
   if (!nation.periods?.length) return null;
+  const word = periodWord(nation);
   return (
     <div className="period-picker">
       <Text size="sm" fw={600} id="period-picker-label">
-        Campaign period
+        {nation.periodWord ? capital(word) : "Campaign period"}
       </Text>
       <SegmentedControl
         fullWidth
@@ -41,7 +44,7 @@ export function PeriodPicker({
                   label: (
                     <span className="period-option">
                       <span>Any</span>
-                      <span className="period-years">every period</span>
+                      <span className="period-years">every {word}</span>
                     </span>
                   ),
                 },

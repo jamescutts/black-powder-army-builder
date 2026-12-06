@@ -7,7 +7,7 @@ import type { BrigadeType, Nation, UnitEntry } from "@/data/types";
 import type { RosterState, RosterUnitLine } from "@/types/army";
 import { brigadeTotal, commandTotal as armyCommandTotal, lineTotal, rosterTotal } from "@/lib/points";
 import { freeLines, resolveLine, type LineContext } from "@/lib/options";
-import { periodText, rosterPeriod } from "@/lib/periods";
+import { periodText, rosterFlag, rosterPeriod } from "@/lib/periods";
 import {
   attachedText,
   brigadeDisplayName,
@@ -239,7 +239,7 @@ export function RosterPanel({ nation, roster, onRename }: Props) {
   }));
   const grandTotal = rosterTotal(nation, roster);
   const period = rosterPeriod(nation, roster);
-  const flag = nation.flagFile ?? nation.flagFiles?.[0];
+  const flag = rosterFlag(nation, roster);
   // A named commander's portrait, or the historical force's, with the flag on its corner, as the force cards have
   const portrait = armyPortrait(roster, nation);
 
@@ -285,7 +285,7 @@ export function RosterPanel({ nation, roster, onRename }: Props) {
                 flexShrink: 0,
               }}>
                 <img
-                  src={nation.flagFile ?? nation.flagFiles?.[0]}
+                  src={flag}
                   alt={`${nation.name} flag`}
                   style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }}
                 />

@@ -176,6 +176,22 @@ PORTRAITS = [
 ]
 assert len(PORTRAITS) == len(NOBLES)
 
+# The sides a list can be built for, each flying its rose, and the sides each noble fought for, in NOBLES' order:
+# Warwick and Montagu turned Lancastrian in 1470-71, Oxford and Jasper Tudor fought on for Henry Tudor, and Stanley
+# was for whoever was winning
+SIDES = [
+    {"id": "yorkist", "label": "Yorkist", "years": "", "flag": "/flags/rose-york.svg"},
+    {"id": "lancastrian", "label": "Lancastrian", "years": "", "flag": "/flags/rose-lancaster.svg"},
+    {"id": "tudor", "label": "Tudor", "years": "", "flag": "/flags/rose-tudor.svg"},
+]
+Y, L, T = "yorkist", "lancastrian", "tudor"
+NOBLE_SIDES = [
+    [Y], [Y], [Y, L], [L], [Y], [Y, L], [Y], [Y], [Y], [Y],  # York to Herbert
+    [L], [L], [L], [L], [Y], [L, T], [L, T], [Y, L, T],  # Somerset to Stanley
+    [Y], [Y], [Y], [T],  # the kings
+]
+assert len(NOBLE_SIDES) == len(NOBLES)
+
 
 def portrait(stem, whose, artist, licence, page):
     return {"src": f"/portraits/wr-{stem}-250.png", "title": f"Arms of {whose}", "artist": f"{artist} ({licence})",
@@ -211,7 +227,8 @@ def build():
             "name": f"{name}, {title}",
             "special": [f"Fighting Value {fight}", "Dismiss the Horses!", *rules],
             "portrait": portrait(*pic),
-        } for (name, title, side, lead, fight, pts, rules), pic in zip(NOBLES, PORTRAITS)],
+            "periods": sides,
+        } for (name, title, side, lead, fight, pts, rules), pic, sides in zip(NOBLES, PORTRAITS, NOBLE_SIDES)],
     }
     joint = {"id": uid("joint"), "name": "Joint commander", "category": SUPPORT, "type": "Command", "armament": "-",
              "special": ["Joint Commander"], "cost": 20}
@@ -257,7 +274,10 @@ def build():
         "id": "wars-of-the-roses",
         "name": "Wars of the Roses",
         "blurb": "Lancastrian, Yorkist or Tudor: the book's one list for every side, from the first St Albans in 1455 to Stoke Field in 1487.",
-        "flagFiles": ["/flags/rose-york.svg", "/flags/rose-lancaster.svg"],
+        "flagFiles": ["/flags/rose-york.svg", "/flags/rose-lancaster.svg", "/flags/rose-tudor.svg"],
+        # Its "periods" are the sides: pick one, and only the nobles who fought for it are offered
+        "periods": SIDES,
+        "periodWord": "side",
         "unitNouns": {"Infantry": ["unit", "units"], "Cavalry": ["unit", "units"], "Artillery": ["piece", "pieces"]},
         "units": units,
         "brigades": [division],

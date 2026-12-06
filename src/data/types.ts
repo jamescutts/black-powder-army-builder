@@ -40,6 +40,8 @@ export interface CampaignPeriod {
   label: string;
   /** e.g. "1806-1808"; empty when the label is itself the year, as Glory Hallelujah!'s "1863" */
   years: string;
+  /** The flag the list flies when built for it, in place of the nation's (the Wars of the Roses' sides' roses) */
+  flag?: string;
 }
 
 export interface UnitEntry {
@@ -606,6 +608,11 @@ export interface Nation {
    * Generals): the player picks which brigade's commander he is
    */
   generalLeadsBrigade?: boolean;
+  /**
+   * What the list's `periods` are, when they aren't campaign periods: the Wars of the Roses' "side" (Yorkist,
+   * Lancastrian, Tudor), each with the nobles who fought for it
+   */
+  periodWord?: string;
   /**
    * The list's upgrades and downgrades are in, including a list whose book has none to add (the Vistula
    * Legion), so its notes don't say they're still to come

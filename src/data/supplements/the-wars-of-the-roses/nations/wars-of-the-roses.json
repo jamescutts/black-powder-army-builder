@@ -4,8 +4,30 @@
   "blurb": "Lancastrian, Yorkist or Tudor: the book's one list for every side, from the first St Albans in 1455 to Stoke Field in 1487.",
   "flagFiles": [
     "/flags/rose-york.svg",
-    "/flags/rose-lancaster.svg"
+    "/flags/rose-lancaster.svg",
+    "/flags/rose-tudor.svg"
   ],
+  "periods": [
+    {
+      "id": "yorkist",
+      "label": "Yorkist",
+      "years": "",
+      "flag": "/flags/rose-york.svg"
+    },
+    {
+      "id": "lancastrian",
+      "label": "Lancastrian",
+      "years": "",
+      "flag": "/flags/rose-lancaster.svg"
+    },
+    {
+      "id": "tudor",
+      "label": "Tudor",
+      "years": "",
+      "flag": "/flags/rose-tudor.svg"
+    }
+  ],
+  "periodWord": "side",
   "unitNouns": {
     "Infantry": [
       "unit",
@@ -54,7 +76,10 @@
             "artist": "Sodacan (CC BY-SA 3.0)",
             "page": "https://commons.wikimedia.org/wiki/File:Arms_of_Richard_of_York,_3rd_Duke_of_York.svg",
             "arms": true
-          }
+          },
+          "periods": [
+            "yorkist"
+          ]
         },
         {
           "label": "Richard Neville, Earl of Salisbury (Yorkist, Leadership 8)",
@@ -73,7 +98,10 @@
             "artist": "MostEpic (CC BY-SA 4.0)",
             "page": "https://commons.wikimedia.org/wiki/File:Arms_of_Richard_Neville,_5th_Earl_of_Salisbury.svg",
             "arms": true
-          }
+          },
+          "periods": [
+            "yorkist"
+          ]
         },
         {
           "label": "Richard Neville, Earl of Warwick (Warwick's own, Leadership 8)",
@@ -93,7 +121,11 @@
             "artist": "MostEpic (CC BY-SA 4.0)",
             "page": "https://commons.wikimedia.org/wiki/File:Arms_of_Richard_Neville,_16th_Earl_of_Warwick.svg",
             "arms": true
-          }
+          },
+          "periods": [
+            "yorkist",
+            "lancastrian"
+          ]
         },
         {
           "label": "Humphrey Stafford, Duke of Buckingham (Lancastrian, Leadership 8)",
@@ -112,7 +144,10 @@
             "artist": "Lobsterthermidor (CC BY-SA 3.0)",
             "page": "https://commons.wikimedia.org/wiki/File:StaffordArms.svg",
             "arms": true
-          }
+          },
+          "periods": [
+            "lancastrian"
+          ]
         },
         {
           "label": "William Neville, Lord Fauconberg (Yorkist, Leadership 9)",
@@ -131,7 +166,10 @@
             "artist": "Thom.lanaud (CC BY-SA 4.0)",
             "page": "https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_William_Neville,_1st_Earl_of_Kent.svg",
             "arms": true
-          }
+          },
+          "periods": [
+            "yorkist"
+          ]
         },
         {
           "label": "John Neville, Marquess Montagu (Yorkist, then a Neville rebel, Leadership 8)",
@@ -150,7 +188,11 @@
             "artist": "Thom.lanaud (CC BY-SA 4.0)",
             "page": "https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_John_Neville,_1st_Marquess_of_Montagu.svg",
             "arms": true
-          }
+          },
+          "periods": [
+            "yorkist",
+            "lancastrian"
+          ]
         },
         {
           "label": "John de Mowbray, 3rd Duke of Norfolk (Yorkist, Leadership 8)",
@@ -169,7 +211,10 @@
             "artist": "Thom.lanaud (CC BY-SA 4.0)",
             "page": "https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_Thomas_de_Mowbray,_1st_Duke_of_Norfolk.svg",
             "arms": true
-          }
+          },
+          "periods": [
+            "yorkist"
+          ]
         },
         {
           "label": "John de Mowbray, 4th Duke of Norfolk (Yorkist, Leadership 8)",
@@ -188,7 +233,10 @@
             "artist": "Thom.lanaud (CC BY-SA 4.0)",
             "page": "https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_Thomas_de_Mowbray,_1st_Duke_of_Norfolk.svg",
             "arms": true
-          }
+          },
+          "periods": [
+            "yorkist"
+          ]
         },
         {
           "label": "John Howard, Duke of Norfolk (Yorkist, Leadership 8)",
@@ -207,7 +255,10 @@
             "artist": "Saltspan (CC BY-SA 4.0)",
             "page": "https://commons.wikimedia.org/wiki/File:Howard_arms_(John,_duke_of_Norfolk).svg",
             "arms": true
-          }
+          },
+          "periods": [
+            "yorkist"
+          ]
         },
         {
           "label": "William Herbert, Earl of Pembroke (Yorkist, Leadership 8)",
@@ -227,7 +278,10 @@
             "artist": "117-M-I-K-E (CC BY-SA 4.0)",
             "page": "https://commons.wikimedia.org/wiki/File:Arms_of_the_Earls_of_Pembroke_(no_coronet).svg",
             "arms": true
-          }
+          },
+          "periods": [
+            "yorkist"
+          ]
         },
         {
           "label": "Henry Beaufort, Duke of Somerset (Lancastrian, Leadership 9)",
@@ -247,7 +301,10 @@
             "artist": "Sodacan (CC BY-SA 3.0)",
             "page": "https://commons.wikimedia.org/wiki/File:Beaufort_Arms_(France_modern).svg",
             "arms": true
-          }
+          },
+          "periods": [
+            "lancastrian"
+          ]
         },
         {
           "label": "Henry Percy, Earl of Northumberland (Lancastrian, Leadership 8)",
@@ -266,7 +323,10 @@
             "artist": "Newm30 (CC BY-SA 4.0)",
             "page": "https://commons.wikimedia.org/wiki/File:Arms_of_Henry_Percy,_1st_Earl_of_Northumberland_after_1381.svg",
             "arms": true
-          }
+          },
+          "periods": [
+            "lancastrian"
+          ]
         },
         {
           "label": "Henry Holland, Duke of Exeter (Lancastrian, Leadership 8)",
@@ -285,7 +345,10 @@
             "artist": "Ipankonin (CC BY-SA 3.0)",
             "page": "https://commons.wikimedia.org/wiki/File:Holland_Dukes_of_Exeter_Arms.svg",
             "arms": true
-          }
+          },
+          "periods": [
+            "lancastrian"
+          ]
         },
         {
           "label": "James Butler, Earl of Ormond and Wiltshire (Lancastrian, Leadership 8)",
@@ -304,7 +367,10 @@
             "artist": "Thom.lanaud (CC BY-SA 4.0)",
             "page": "https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_James_Butler,_1st_Earl_of_Wiltshire.svg",
             "arms": true
-          }
+          },
+          "periods": [
+            "lancastrian"
+          ]
         },
         {
           "label": "William Hastings, Lord Hastings (Yorkist, Leadership 8)",
@@ -323,7 +389,10 @@
             "artist": "MostEpic (CC BY-SA 4.0)",
             "page": "https://commons.wikimedia.org/wiki/File:Arms_of_the_Earl_of_Huntingdon.svg",
             "arms": true
-          }
+          },
+          "periods": [
+            "yorkist"
+          ]
         },
         {
           "label": "John de Vere, Earl of Oxford (Lancastrian, Leadership 9)",
@@ -342,7 +411,11 @@
             "artist": "Wdgwdgwdg (CC BY-SA 4.0)",
             "page": "https://commons.wikimedia.org/wiki/File:Arms_of_de_Vere.svg",
             "arms": true
-          }
+          },
+          "periods": [
+            "lancastrian",
+            "tudor"
+          ]
         },
         {
           "label": "Jasper Tudor, Earl of Pembroke (Lancastrian, Leadership 8)",
@@ -362,7 +435,11 @@
             "artist": "Ipankonin (CC BY-SA 3.0)",
             "page": "https://commons.wikimedia.org/wiki/File:Jasper_Tudor_Arms.svg",
             "arms": true
-          }
+          },
+          "periods": [
+            "lancastrian",
+            "tudor"
+          ]
         },
         {
           "label": "Thomas Stanley, Lord Stanley (His own side, Leadership 8)",
@@ -381,7 +458,12 @@
             "artist": "Wikimandia (CC BY-SA 4.0)",
             "page": "https://commons.wikimedia.org/wiki/File:Stanley_arms.svg",
             "arms": true
-          }
+          },
+          "periods": [
+            "yorkist",
+            "lancastrian",
+            "tudor"
+          ]
         },
         {
           "label": "Edward IV, before Towton (Yorkist, Leadership 8)",
@@ -401,7 +483,10 @@
             "artist": "Sodacan (CC BY-SA 3.0)",
             "page": "https://commons.wikimedia.org/wiki/File:Royal_Arms_of_England_(1399-1603).svg",
             "arms": true
-          }
+          },
+          "periods": [
+            "yorkist"
+          ]
         },
         {
           "label": "Edward IV, Towton onwards (Yorkist, Leadership 9)",
@@ -421,7 +506,10 @@
             "artist": "Sodacan (CC BY-SA 3.0)",
             "page": "https://commons.wikimedia.org/wiki/File:Royal_Arms_of_England_(1399-1603).svg",
             "arms": true
-          }
+          },
+          "periods": [
+            "yorkist"
+          ]
         },
         {
           "label": "Richard III, at Barnet and Tewkesbury (Yorkist, Leadership 8)",
@@ -440,7 +528,10 @@
             "artist": "Sodacan (CC BY-SA 3.0)",
             "page": "https://commons.wikimedia.org/wiki/File:Royal_Arms_of_England_(1399-1603).svg",
             "arms": true
-          }
+          },
+          "periods": [
+            "yorkist"
+          ]
         },
         {
           "label": "Henry VII, King of England (Tudor, Leadership 7)",
@@ -459,7 +550,10 @@
             "artist": "Sodacan (CC BY-SA 3.0)",
             "page": "https://commons.wikimedia.org/wiki/File:Royal_Arms_of_England_(1399-1603).svg",
             "arms": true
-          }
+          },
+          "periods": [
+            "tudor"
+          ]
         }
       ]
     },

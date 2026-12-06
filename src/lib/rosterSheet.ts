@@ -6,7 +6,7 @@ import { battleOf, getForce } from "@/data/battles";
 import { commanderOf, commanderRating } from "@/lib/units";
 import { brigadeTotal, lineTotal, rosterTotal } from "@/lib/points";
 import { freeLines, resolveLine, type LineContext } from "@/lib/options";
-import { periodText, rosterPeriod } from "@/lib/periods";
+import { periodText, rosterFlag, rosterPeriod } from "@/lib/periods";
 import { attachedText, brigadeDisplayName, brigadeIssueText, validateRoster } from "@/lib/validate";
 import { armyPortrait, commanderPortrait } from "@/lib/portraits";
 
@@ -232,7 +232,7 @@ export function rosterSheet(nation: Nation, roster: RosterState): RosterSheet {
     ),
     community: supplement?.community ? { author: nation.attribution?.author ?? supplement.author } : undefined,
     points: rosterTotal(nation, roster),
-    flag: nation.flagFile ?? nation.flagFiles?.[0],
+    flag: rosterFlag(nation, roster),
     portrait: armyPortrait(roster, nation),
     origin:
       force && battle

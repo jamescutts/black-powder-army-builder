@@ -804,7 +804,7 @@ export function brigadeLabel(bi: { name?: string }, typeName: string): string {
 function periodIssues(nation: Nation, roster: RosterState): ValidationIssue[] {
   const period = nation.periods?.find((p) => p.id === roster.period);
   if (!period) return [];
-  const notIn = `not in the ${period.label} period`;
+  const notIn = nation.periodWord ? `not for the ${period.label} ${nation.periodWord}` : `not in the ${period.label} period`;
   const issues: ValidationIssue[] = [];
   const variantIssue = (line: RosterUnitLine | null | undefined, where: string, brigadeKey?: string) => {
     if (!line) return;
