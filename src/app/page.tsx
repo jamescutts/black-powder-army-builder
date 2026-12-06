@@ -1,5 +1,4 @@
 import {
-  byDate,
   supplements,
   nations,
   getNation,
@@ -46,11 +45,11 @@ export default function HomePage() {
     armies: nations.length,
     unitTypes: nations.reduce((sum, n) => sum + n.units.length, 0),
   };
-  // Each rule set's books in date order, the official books still to come among them, marked as coming
+  // Each rule set's books with army lists first, in date order, then the official books still to come, in date
+  // order too, marked as coming
   const supplementSummaries: HomeSupplement[] = RULESETS.flatMap((r) =>
-    byDate([
+    [
       ...supplementsFor(r.id).map((s) => ({
-        year: s.year,
         id: s.id,
         name: s.name,
         blurb: s.blurb,
@@ -59,7 +58,6 @@ export default function HomePage() {
         armies: getNationsForSupplement(s.id).length,
       })),
       ...upcomingSupplementsFor(r.id).map((s) => ({
-        year: s.year,
         id: s.id,
         name: s.name,
         blurb: s.blurb,
@@ -68,7 +66,7 @@ export default function HomePage() {
         armies: 0,
         soon: true,
       })),
-    ]).map(({ year: _year, ...s }) => s),
+    ],
   );
 
   const rulesets: HomeRuleset[] = RULESETS.map((r) => ({
