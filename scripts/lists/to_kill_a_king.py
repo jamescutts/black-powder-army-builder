@@ -9,7 +9,7 @@ Scots in England, as Engagers or at home), it's one list with a period to choose
 Run from the repository root:  python3 scripts/lists/to_kill_a_king.py
 """
 
-from pike_shotte import FOOT, GUN, HORSE, MUSKET, ORDNANCE, PIKE, ROOT, Army as _Army, cap, musket, pike, up, write
+from pike_shotte import grouped, FOOT, GUN, HORSE, MUSKET, ORDNANCE, PIKE, ROOT, Army as _Army, cap, musket, pike, up, write
 
 SUPPLEMENT = ROOT / "src/data/supplements/to-kill-a-king"
 OUT = SUPPLEMENT / "nations"
@@ -805,8 +805,19 @@ SUPPLEMENT_JSON = {
 }
 
 
+# The headings the book's lists are shown under
+GROUPS = {
+    "The Bishops' Wars, 1639-1641": ["scots-covenanter-1639", "scots-royalist-1639", "english-1639"],
+    "The King's armies": ["early-royalist", "early-oxford", "late-oxford", "cornish-1643", "western-1644", "northern-royalist", "welsh-marches"],
+    "Parliament's armies": ["essex", "waller", "fairfax-northern", "eastern-association", "new-model-army"],
+    "The Scots": ["scots-covenanter", "montrose-1644", "montrose-1645", "montrose-traditional"],
+    "Ireland": ["irish-confederate", "anglo-scots", "ormond"],
+    "Neither side": ["clubmen"],
+}
+
+
 if __name__ == "__main__":
     write(SUPPLEMENT / "supplement.json", SUPPLEMENT_JSON)
     for make in LISTS:
-        nation = make()
+        nation = grouped(make(), GROUPS)
         write(OUT / f"{nation['id']}.json", nation)

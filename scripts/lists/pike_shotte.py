@@ -222,6 +222,19 @@ def up(oid, label, cost, limit=None, add=None, remove=None, **more):
     return (oid, label, cost, limit, more)
 
 
+def grouped(nation, groups):
+    """The nation with its heading among the book's lists (from {heading: [ids]}), placed after its blurb"""
+    group = next((g for g, ids in groups.items() if nation["id"] in ids), None)
+    if group is None:
+        return nation
+    out = {}
+    for k, v in nation.items():
+        out[k] = v
+        if k == "blurb":
+            out["group"] = group
+    return out
+
+
 def write(path, data):
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")

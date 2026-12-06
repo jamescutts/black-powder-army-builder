@@ -26,10 +26,11 @@ import {
   IconPlus,
   IconTrash,
 } from "@tabler/icons-react";
-import { supplements, getSupplement, getNation, getNationsForSupplement, nationHref, rulesetIdOf, supplementHref, termsFor } from "@/data";
+import { supplements, getSupplement, getNation, getNationsForSupplement, nationGroups, nationHref, rulesetIdOf, supplementHref, termsFor } from "@/data";
 import { getRuleset } from "@/data/rulesets";
 import { CommunityBadge } from "./CommunityBadge";
 import type { RosterState } from "@/types/army";
+import type { Nation } from "@/data/types";
 import { emptyRoster } from "@/types/army";
 import { startingRoster } from "@/lib/newRoster";
 import { battleHref, campaignHref, forceHref, HISTORICAL_FORCES_PATH, rosterFromForce } from "@/lib/forces";
@@ -188,14 +189,14 @@ export function ArmyBuilder({ nationId, forceId }: { nationId: string; forceId?:
   const ruleset = getRuleset(rulesetIdOf(supplement));
   // What it calls brigades and ratings (Pike & Shotte's battalia and Command Rating)
   const terms = termsFor(nation);
-  const nationOptionsForSupplement = useMemo(
-    () => getNationsForSupplement(supplement.id).map((n) => ({
-      value: n.id,
-      label: n.name,
-      flagFile: n.flagFile ?? n.flagFiles?.[0],
-    })),
-    [supplement.id]
-  );
+  // The book's army lists, under its headings where it has them
+  const nationOptionsForSupplement = useMemo(() => {
+    const option = (n: Nation) => ({ value: n.id, label: n.name, flagFile: n.flagFile ?? n.flagFiles?.[0] });
+    const groups = nationGroups(getNationsForSupplement(supplement.id));
+    return groups.length === 1 && !groups[0].group
+      ? groups[0].nations.map(option)
+      : groups.map((g) => ({ group: g.group ?? "", items: g.nations.map(option) }));
+  }, [supplement.id]);
 
   // The historical force the list was started from, and this army's forces to start another from
   const sourceForce = roster.sourceForceId ? getForce(roster.sourceForceId) : undefined;
@@ -383,7 +384,7 @@ export function ArmyBuilder({ nationId, forceId }: { nationId: string; forceId?:
                   ) : undefined
                 }
                 renderOption={({ option }) => {
-                  const flag = (option as typeof nationOptionsForSupplement[number]).flagFile;
+                  const flag = (option as { flagFile?: string }).flagFile;
                   return (
                     <Group gap="xs" wrap="nowrap">
                       {flag && <FlagIcon src={flag} alt="" />}

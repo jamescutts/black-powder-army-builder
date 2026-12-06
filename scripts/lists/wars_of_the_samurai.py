@@ -8,7 +8,7 @@ buys stratagems with its points. One list for a samurai clan with no clan rules,
 gives rules for, the Ikkō-ikki and the shinobi of Iga.
 """
 
-from pike_shotte import ANY, ROOT, famous_variant, write
+from pike_shotte import grouped, ANY, ROOT, famous_variant, write
 
 SUPPLEMENT = ROOT / "src/data/supplements/wars-of-the-samurai"
 OUT = SUPPLEMENT / "nations"
@@ -573,8 +573,16 @@ SUPPLEMENT_JSON = {
 }
 
 
+# The headings the book's lists are shown under
+GROUPS = {
+    "The samurai clans": ["samurai-clan", "oda", "toyotomi", "matsudaira", "tokugawa", "takeda", "uesugi", "hojo", "shimazu",
+                          "mori", "imagawa", "date"],
+    "Other armies": ["ikko-ikki", "shinobi-of-iga"],
+}
+
+
 if __name__ == "__main__":
     write(SUPPLEMENT / "supplement.json", SUPPLEMENT_JSON)
     for make in LISTS:
-        nation = make()
+        nation = grouped(make(), GROUPS)
         write(OUT / f"{nation['id']}.json", nation)

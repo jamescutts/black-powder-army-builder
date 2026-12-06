@@ -496,6 +496,11 @@ export interface Nation {
   supplementId: string;
   name: string;
   blurb: string;
+  /**
+   * The heading it's listed under among its supplement's army lists, e.g. To Kill a King's "The King's armies".
+   * A book's lists are shown in one grid when none has a group.
+   */
+  group?: string;
   /** Path to the flag SVG served from /public, e.g. "/flags/france.svg" */
   flagFile?: string;
   /** Multiple flag paths, used when a nation entry covers several states (e.g. Confederation of the Rhine) */

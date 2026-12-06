@@ -17,7 +17,7 @@ import {
   Title,
 } from "@mantine/core";
 import { IconArrowRight } from "@tabler/icons-react";
-import { allSupplementsFor, byDate, upcomingSupplementsFor, getSupplement, getNationsForSupplement, nationHref, supplementHref } from "@/data";
+import { allSupplementsFor, byDate, upcomingSupplementsFor, getSupplement, getNationsForSupplement, nationGroups, nationHref, supplementHref } from "@/data";
 import { getRuleset } from "@/data/rulesets";
 import { useUnlockedPreviews } from "@/lib/preview";
 import type { Supplement } from "@/data/types";
@@ -160,94 +160,104 @@ export function SupplementNationPicker({
               <Title order={3} fz={18} fw={600} c="brown.8" ta="center">
                 Choose a nation
               </Title>
-              {/* Equal-height rows, with a short last row centred (see .nation-grid) */}
-              <div className="nation-grid">
-                {nations.map((nation) => {
-                  const isSelected = selectedNation?.id === nation.id;
-                  return (
-                    <Card
-                      key={nation.id}
-                      component="button"
-                      type="button"
-                      withBorder
-                      radius="md"
-                      padding="md"
-                      className="picker-card"
-                      data-selected={isSelected || undefined}
-                      aria-pressed={isSelected}
-                      onClick={() => handleNationSelect(nation)}
-                    >
-                      <Stack gap={8} align="center">
-                        {(() => {
-                          const flags = nation.flagFiles ?? (nation.flagFile ? [nation.flagFile] : []);
-                          if (flags.length === 0) return null;
-                          return (
-                            <Group gap={flags.length === 1 ? 4 : 8} justify="center" align="center" wrap="nowrap" style={{ width: "100%", height: 56, paddingInline: flags.length > 1 ? 8 : 0 }}>
-                              {flags.map((f, i) => (
-                                <div
-                                  key={i}
-                                  style={{
-                                    position: "relative",
-                                    height: flags.length === 1 ? 56 : 32,
-                                    aspectRatio: "3 / 2",
-                                    borderRadius: 4,
-                                    border: "1px solid var(--mantine-color-gray-3)",
-                                    overflow: "hidden",
-                                    flexShrink: 0,
-                                  }}
-                                >
-                                  <img
-                                    src={f}
-                                    alt=""
-                                    style={{
-                                      width: "100%",
-                                      height: "100%",
-                                      objectFit: "cover",
-                                      display: "block",
-                                    }}
-                                  />
-                                  {/* Weathered overlay: sepia tint + edge vignette */}
-                                  <div style={{
-                                    position: "absolute",
-                                    inset: 0,
-                                    background: [
-                                      "radial-gradient(ellipse at center, transparent 40%, rgba(60,30,5,0.35) 100%)",
-                                      "linear-gradient(135deg, rgba(180,130,60,0.18) 0%, rgba(120,70,20,0.22) 100%)",
-                                    ].join(", "),
-                                    mixBlendMode: "multiply",
-                                    pointerEvents: "none",
-                                  }} />
-                                </div>
-                              ))}
-                            </Group>
-                          );
-                        })()}
-                        <Stack gap={4} align="center">
-                          <Text
-                            fw={600}
-                            fz="sm"
-                            c={isSelected ? "brown.7" : "brown.9"}
-                            ta="center"
-                            style={{ lineHeight: 1.3 }}
-                          >
-                            {nation.name}
-                          </Text>
-                          {nation.blurb && (
-                            <Text size="xs" c="dimmed" ta="center" lineClamp={2} style={{ lineHeight: 1.5 }}>
-                              {nation.blurb}
-                            </Text>
-                          )}
-                          {nation.attribution && (
-                            <Text size="xs" c="brown.6" fs="italic" ta="center">
-                              Community list by {nation.attribution.author}
-                            </Text>
-                          )}
-                        </Stack>
-                      </Stack>
-                    </Card>
-                  );
-                })}
-              </div>
+              {/* Under the book's headings where it has them (To Kill a King's sides); equal-height rows, with a
+                  short last row centred (see .nation-grid) */}
+              {nationGroups(nations).map(({ group, nations: grouped }) => (
+                <Stack key={group ?? ""} gap="sm">
+                  {group && (
+                    <Text fw={600} fz="sm" c="brown.7" ta="center" tt="uppercase" style={{ letterSpacing: "0.06em" }}>
+                      {group}
+                    </Text>
+                  )}
+                  <div className="nation-grid">
+                    {grouped.map((nation) => {
+                      const isSelected = selectedNation?.id === nation.id;
+                      return (
+                        <Card
+                          key={nation.id}
+                          component="button"
+                          type="button"
+                          withBorder
+                          radius="md"
+                          padding="md"
+                          className="picker-card"
+                          data-selected={isSelected || undefined}
+                          aria-pressed={isSelected}
+                          onClick={() => handleNationSelect(nation)}
+                        >
+                          <Stack gap={8} align="center">
+                            {(() => {
+                              const flags = nation.flagFiles ?? (nation.flagFile ? [nation.flagFile] : []);
+                              if (flags.length === 0) return null;
+                              return (
+                                <Group gap={flags.length === 1 ? 4 : 8} justify="center" align="center" wrap="nowrap" style={{ width: "100%", height: 56, paddingInline: flags.length > 1 ? 8 : 0 }}>
+                                  {flags.map((f, i) => (
+                                    <div
+                                      key={i}
+                                      style={{
+                                        position: "relative",
+                                        height: flags.length === 1 ? 56 : 32,
+                                        aspectRatio: "3 / 2",
+                                        borderRadius: 4,
+                                        border: "1px solid var(--mantine-color-gray-3)",
+                                        overflow: "hidden",
+                                        flexShrink: 0,
+                                      }}
+                                    >
+                                      <img
+                                        src={f}
+                                        alt=""
+                                        style={{
+                                          width: "100%",
+                                          height: "100%",
+                                          objectFit: "cover",
+                                          display: "block",
+                                        }}
+                                      />
+                                      {/* Weathered overlay: sepia tint + edge vignette */}
+                                      <div style={{
+                                        position: "absolute",
+                                        inset: 0,
+                                        background: [
+                                          "radial-gradient(ellipse at center, transparent 40%, rgba(60,30,5,0.35) 100%)",
+                                          "linear-gradient(135deg, rgba(180,130,60,0.18) 0%, rgba(120,70,20,0.22) 100%)",
+                                        ].join(", "),
+                                        mixBlendMode: "multiply",
+                                        pointerEvents: "none",
+                                      }} />
+                                    </div>
+                                  ))}
+                                </Group>
+                              );
+                            })()}
+                            <Stack gap={4} align="center">
+                              <Text
+                                fw={600}
+                                fz="sm"
+                                c={isSelected ? "brown.7" : "brown.9"}
+                                ta="center"
+                                style={{ lineHeight: 1.3 }}
+                              >
+                                {nation.name}
+                              </Text>
+                              {nation.blurb && (
+                                <Text size="xs" c="dimmed" ta="center" lineClamp={2} style={{ lineHeight: 1.5 }}>
+                                  {nation.blurb}
+                                </Text>
+                              )}
+                              {nation.attribution && (
+                                <Text size="xs" c="brown.6" fs="italic" ta="center">
+                                  Community list by {nation.attribution.author}
+                                </Text>
+                              )}
+                            </Stack>
+                          </Stack>
+                        </Card>
+                      );
+                    })}
+                  </div>
+                </Stack>
+              ))}
             </Stack>
           )}
 

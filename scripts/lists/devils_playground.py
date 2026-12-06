@@ -9,7 +9,7 @@ are army-wide.
 Run from the repository root:  python3 scripts/lists/devils_playground.py
 """
 
-from pike_shotte import (ANY, FOOT, GUN, HORSE, LS, MUSKET, NOUNS, ORDNANCE, PIKE, ROOT, Army as _Army, cap, musket,
+from pike_shotte import (grouped, ANY, FOOT, GUN, HORSE, LS, MUSKET, NOUNS, ORDNANCE, PIKE, ROOT, Army as _Army, cap, musket,
                          pike, write)
 
 SUPPLEMENT = ROOT / "src/data/supplements/devils-playground"
@@ -553,8 +553,16 @@ SUPPLEMENT_JSON = {
 
 
 
+# The headings the book's lists are shown under
+GROUPS = {
+    "The Emperor and his allies": ["holy-roman-empire-1618", "catholic-league", "holy-roman-empire-1625", "holy-roman-empire-1635", "spanish-1618"],
+    "The Protestant powers and France": ["palatinate-bohemia", "protestant-german-state", "united-provinces", "danish", "english",
+                                         "swedish-1618", "saxon", "french-1635", "swedish-1635"],
+}
+
+
 if __name__ == "__main__":
     write(SUPPLEMENT / "supplement.json", SUPPLEMENT_JSON)
     for make in LISTS:
-        nation = make()
+        nation = grouped(make(), GROUPS)
         write(OUT / f"{nation['id']}.json", nation)

@@ -225,7 +225,6 @@ const toKillAKingNations = withSupplement("to-kill-a-king", [
   tkWaller,
   tkFairfaxNorthern,
   tkEasternAssociation,
-  tkClubmen,
   tkNewModelArmy,
   tkScotsCovenanter,
   tkMontrose1644,
@@ -234,6 +233,7 @@ const toKillAKingNations = withSupplement("to-kill-a-king", [
   tkIrishConfederate,
   tkAngloScots,
   tkOrmond,
+  tkClubmen,
 ] as unknown as NationSource[]);
 
 const warsOfTheSamuraiNations = withSupplement("wars-of-the-samurai", [
@@ -342,6 +342,20 @@ export function rulesetIdOf(supplement: Supplement): string {
 export function termsFor(nation: Pick<Nation, "supplementId">): Terms {
   const supplement = getSupplement(nation.supplementId);
   return { ...getRuleset(supplement?.ruleset).terms, ...supplement?.terms };
+}
+
+/**
+ * A supplement's army lists under their headings (`group`), each heading where its first list comes; one
+ * group with no heading when none has one
+ */
+export function nationGroups(nations: Nation[]): { group?: string; nations: Nation[] }[] {
+  const groups: { group?: string; nations: Nation[] }[] = [];
+  for (const nation of nations) {
+    const found = groups.find((g) => g.group === nation.group);
+    if (found) found.nations.push(nation);
+    else groups.push({ group: nation.group, nations: [nation] });
+  }
+  return groups;
 }
 
 /** A supplement's page, under its rule set's, e.g. /black-powder/clash-of-eagles */
