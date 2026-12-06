@@ -249,7 +249,7 @@ const allCampaigns: HistoricalCampaign[] = [
     name: "The War of the Spanish Succession",
     dates: "1701–1714",
     art: {
-      src: "https://upload.wikimedia.org/wikipedia/commons/e/ec/John_Churchill%2C_1st_Duke_of_Marlborough_%281650%E2%80%931722%29_and_Prince_Eugene_of_Savoy_%281663%E2%80%931736%29%2C_on_horseback_at_the_Battle_of_Blenheim_%28Hochstedt%29.jpg",
+      src: "/art/john-churchill-1st-duke-of-marlborough-1650-1722-and-prince-eugene-of-savoy-1663-1736-on-horseback-at-the-battle-of-blenheim-hochstedt-960.jpg",
       title: "Marlborough and Prince Eugene at the Battle of Blenheim",
       artist: "Jan van Huchtenburgh",
       date: "c. 1704–1733",
@@ -270,7 +270,7 @@ const allCampaigns: HistoricalCampaign[] = [
     name: "The Great Northern War",
     dates: "1700–1721",
     art: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Marten%27s_Poltava.jpg/960px-Marten%27s_Poltava.jpg",
+      src: "/art/marten-s-poltava-960.jpg",
       title: "The Battle of Poltava",
       artist: "Pierre-Denis Martin",
       date: "1726",
@@ -289,7 +289,7 @@ const allCampaigns: HistoricalCampaign[] = [
     name: "The War of the Austrian Succession",
     dates: "1740–1748",
     art: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/The_Battle_of_Fontenoy%2C_11th_May_1745.png/960px-The_Battle_of_Fontenoy%2C_11th_May_1745.png",
+      src: "/art/the-battle-of-fontenoy-11th-may-1745-960.png",
       title: "The Battle of Fontenoy",
       artist: "Horace Vernet",
       date: "1828",
@@ -308,7 +308,7 @@ const allCampaigns: HistoricalCampaign[] = [
     name: "The Jacobite Rising",
     dates: "1745–1746",
     art: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Attributed_to_David_Morier_%281705%5E-70%29_-_An_Incident_in_the_Rebellion_of_1745_-_RCIN_401243_-_Royal_Collection.jpg/960px-Attributed_to_David_Morier_%281705%5E-70%29_-_An_Incident_in_the_Rebellion_of_1745_-_RCIN_401243_-_Royal_Collection.jpg",
+      src: "/art/attributed-to-david-morier-1705-70-an-incident-in-the-rebellion-of-1745-rcin-401243-royal-collection-960.jpg",
       title: "An Incident in the Rebellion of 1745",
       artist: "attributed to David Morier",
       date: "c. 1745–1785",
@@ -327,7 +327,7 @@ const allCampaigns: HistoricalCampaign[] = [
     name: "The Seven Years' War in Europe",
     dates: "1756–1763",
     art: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Prussian_infantry_advance_at_Leuthen.jpg/960px-Prussian_infantry_advance_at_Leuthen.jpg",
+      src: "/art/prussian-infantry-advance-at-leuthen-960.jpg",
       title: "Prussian infantry advance at Leuthen",
       artist: "Carl Röchling",
       date: "c. 1890",
@@ -346,7 +346,7 @@ const allCampaigns: HistoricalCampaign[] = [
     name: "The French and Indian War",
     dates: "1754–1763",
     art: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Benjamin_West_005.jpg/960px-Benjamin_West_005.jpg",
+      src: "/art/benjamin-west-005-960.jpg",
       title: "The Death of General Wolfe",
       artist: "Benjamin West",
       date: "1770",
@@ -365,7 +365,7 @@ const allCampaigns: HistoricalCampaign[] = [
     name: "The Wars in India",
     dates: "1746–1763",
     art: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Robert_Clive_and_Mir_Jafar_after_the_Battle_of_Plassey%2C_1757_by_Francis_Hayman.jpg/960px-Robert_Clive_and_Mir_Jafar_after_the_Battle_of_Plassey%2C_1757_by_Francis_Hayman.jpg",
+      src: "/art/robert-clive-and-mir-jafar-after-the-battle-of-plassey-1757-by-francis-hayman-960.jpg",
       title: "Robert Clive and Mir Jafar after the Battle of Plassey",
       artist: "Francis Hayman",
       date: "c. 1760",
@@ -386,7 +386,7 @@ const allCampaigns: HistoricalCampaign[] = [
     name: "The American War of Independence",
     dates: "1775–1783",
     art: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Surrender_of_Lord_Cornwallis.jpg/960px-Surrender_of_Lord_Cornwallis.jpg",
+      src: "/art/surrender-of-lord-cornwallis-960.jpg",
       title: "Surrender of Lord Cornwallis",
       artist: "John Trumbull",
       date: "1820",
@@ -406,7 +406,7 @@ const allCampaigns: HistoricalCampaign[] = [
     name: "The Campaign in Egypt and Syria",
     dates: "1798–1801",
     art: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_Bonaparte_Before_the_Sphinx.jpg/960px-Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_Bonaparte_Before_the_Sphinx.jpg",
+      src: "/art/jean-leon-gerome-bonaparte-before-the-sphinx-960.jpg",
       title: "Bonaparte Before the Sphinx",
       artist: "Jean-Léon Gérôme",
       date: "1868",
@@ -439,7 +439,7 @@ const allCampaigns: HistoricalCampaign[] = [
     name: "The Jena Campaign",
     dates: "October–November 1806",
     art: {
-      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Charles_Meynier_-_Entr%C3%A9e_de_Napol%C3%A9on_%C3%A0_Berlin._27_octobre_1806.jpg/960px-Charles_Meynier_-_Entr%C3%A9e_de_Napol%C3%A9on_%C3%A0_Berlin._27_octobre_1806.jpg",
+      src: "/art/charles-meynier-entree-de-napoleon-a-berlin-27-octobre-1806-960.jpg",
       title: "Napoleon's Entry into Berlin, 27 October 1806",
       artist: "Charles Meynier",
       date: "1810",
@@ -485,7 +485,7 @@ const allCampaigns: HistoricalCampaign[] = [
     name: "The Peninsular War",
     dates: "1808–1814",
     art: {
-      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Louis-Fran%C3%A7ois_Lejeune_-_Battle_of_Somosierra%2C_November_30%2C_1808.jpg/960px-Louis-Fran%C3%A7ois_Lejeune_-_Battle_of_Somosierra%2C_November_30%2C_1808.jpg",
+      src: "/art/louis-francois-lejeune-battle-of-somosierra-november-30-1808-960.jpg",
       title: "The Battle of Somosierra",
       artist: "Louis-François Lejeune",
       date: "1810",
@@ -504,7 +504,7 @@ const allCampaigns: HistoricalCampaign[] = [
     name: "The Russian Campaign",
     dates: "June–December 1812",
     art: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/De_overtocht_over_de_Berezina.jpg/960px-De_overtocht_over_de_Berezina.jpg",
+      src: "/art/de-overtocht-over-de-berezina-960.jpg",
       title: "The Crossing of the Berezina",
       artist: "Jan Hoynck van Papendrecht",
       date: "1908–09",
@@ -522,7 +522,7 @@ const allCampaigns: HistoricalCampaign[] = [
     name: "The War of Liberation",
     dates: "1813",
     art: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Declaration_of_victory_after_the_Battle_of_Leipzig%2C_1813_%28by_Johann_Peter_Krafft%29.jpg/960px-Declaration_of_victory_after_the_Battle_of_Leipzig%2C_1813_%28by_Johann_Peter_Krafft%29.jpg",
+      src: "/art/declaration-of-victory-after-the-battle-of-leipzig-1813-by-johann-peter-krafft-960.jpg",
       title: "The Declaration of Victory after the Battle of Leipzig",
       artist: "Johann Peter Krafft",
       date: "1839",
@@ -540,7 +540,7 @@ const allCampaigns: HistoricalCampaign[] = [
     name: "The Campaign in France",
     dates: "January–March 1814",
     art: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Jean-Louis-Ernest_Meissonier-Campagne_de_France.jpg/960px-Jean-Louis-Ernest_Meissonier-Campagne_de_France.jpg",
+      src: "/art/jean-louis-ernest-meissonier-campagne-de-france-960.jpg",
       title: "1814, Campagne de France",
       artist: "Ernest Meissonier",
       date: "1864",
@@ -559,7 +559,7 @@ const allCampaigns: HistoricalCampaign[] = [
     name: "The Hundred Days",
     dates: "June 1815",
     art: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/1815-06-18_Adolph_Northen_oil_on_canvas_Die_Verteidigung_des_Meierhofes_La_Haye_Sainte_bei_Waterloo%2C_Historisches_Museum_Hannover.webp/960px-1815-06-18_Adolph_Northen_oil_on_canvas_Die_Verteidigung_des_Meierhofes_La_Haye_Sainte_bei_Waterloo%2C_Historisches_Museum_Hannover.webp",
+      src: "/art/1815-06-18-adolph-northen-oil-on-canvas-die-verteidigung-des-meierhofes-la-haye-sainte-bei-waterloo-historisches-museum-hannover-960.webp",
       title: "The Defence of La Haye Sainte",
       artist: "Adolph Northen",
       page: "https://commons.wikimedia.org/wiki/File:1815-06-18_Adolph_Northen_oil_on_canvas_Die_Verteidigung_des_Meierhofes_La_Haye_Sainte_bei_Waterloo,_Historisches_Museum_Hannover.webp",
@@ -578,7 +578,7 @@ const allCampaigns: HistoricalCampaign[] = [
     name: "The Crimean War",
     dates: "1854–1856",
     art: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Robert_Gibb_-_The_Thin_Red_Line.jpg/960px-Robert_Gibb_-_The_Thin_Red_Line.jpg",
+      src: "/art/robert-gibb-the-thin-red-line-960.jpg",
       title: "The Thin Red Line",
       artist: "Robert Gibb",
       date: "1881",
@@ -607,7 +607,7 @@ const allCampaigns: HistoricalCampaign[] = [
     name: "The American Civil War",
     dates: "1861–1865",
     art: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Thure_de_Thulstrup_-_L._Prang_and_Co._-_Battle_of_Gettysburg_-_Restoration_by_Adam_Cuerden.jpg/960px-Thure_de_Thulstrup_-_L._Prang_and_Co._-_Battle_of_Gettysburg_-_Restoration_by_Adam_Cuerden.jpg",
+      src: "/art/thure-de-thulstrup-l-prang-and-co-battle-of-gettysburg-restoration-by-adam-cuerden-960.jpg",
       title: "Battle of Gettysburg",
       artist: "Thure de Thulstrup",
       date: "1887",
@@ -630,7 +630,7 @@ const allCampaigns: HistoricalCampaign[] = [
     name: "The Anglo-Zulu War",
     dates: "January–July 1879",
     art: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Alphonse_de_Neuville_-_The_defence_of_Rorke%27s_Drift_1879_-_Google_Art_Project.jpg/960px-Alphonse_de_Neuville_-_The_defence_of_Rorke%27s_Drift_1879_-_Google_Art_Project.jpg",
+      src: "/art/alphonse-de-neuville-the-defence-of-rorke-s-drift-1879-google-art-project-960.jpg",
       title: "The Defence of Rorke's Drift",
       artist: "Alphonse de Neuville",
       date: "1880",
@@ -651,7 +651,7 @@ const allCampaigns: HistoricalCampaign[] = [
     name: "Egypt and the Sudan",
     dates: "1882–1898",
     art: {
-      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/J%C3%B3zef_Che%C5%82mo%C5%84ski_Bitwa_pod_El_Teb_1884.jpg/960px-J%C3%B3zef_Che%C5%82mo%C5%84ski_Bitwa_pod_El_Teb_1884.jpg",
+      src: "/art/jozef-che-monski-bitwa-pod-el-teb-1884-960.jpg",
       title: "The Battle of El Teb",
       artist: "Józef Chełmoński",
       date: "1884",

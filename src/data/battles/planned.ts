@@ -24,7 +24,7 @@ export const somosierra = planned("somosierra", "Somosierra", "30 November 1808"
   "The Polish light horse of the Guard charged up the mountain pass through the Spanish batteries, opening the way to Madrid.");
 // Battles still to come can have their painting already
 somosierra.art = {
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Louis-Fran%C3%A7ois_Lejeune_-_Battle_of_Somosierra%2C_November_30%2C_1808.jpg/960px-Louis-Fran%C3%A7ois_Lejeune_-_Battle_of_Somosierra%2C_November_30%2C_1808.jpg",
+  src: "/art/louis-francois-lejeune-battle-of-somosierra-november-30-1808-960.jpg",
   title: "The Battle of Somosierra",
   artist: "Louis-François Lejeune",
   date: "1810",
@@ -39,13 +39,13 @@ export const toulouse = planned("toulouse", "Toulouse", "10 April 1814", P,
 
 // Paintings for the Peninsular War's battles still to come
 ocana.art = {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Bataille_d%27Oca%C3%B1a%2C_19_novembre_1809.jpg/960px-Bataille_d%27Oca%C3%B1a%2C_19_novembre_1809.jpg",
+  "src": "/art/bataille-d-ocana-19-novembre-1809-960.jpg",
   "title": "The Battle of Ocaña",
   "artist": "after Adolphe Roehn",
   "page": "https://commons.wikimedia.org/wiki/File:Bataille_d%27Oca%C3%B1a%2C_19_novembre_1809.jpg"
 };
 nivelle.art = {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Bataille_de_la_Nivelle.jpg/960px-Bataille_de_la_Nivelle.jpg",
+  "src": "/art/bataille-de-la-nivelle-960.jpg",
   "title": "The Battle of the Nivelle",
   "artist": "William Heath and James Jenkins",
   "date": "1831",
@@ -53,7 +53,7 @@ nivelle.art = {
 };
 
 toulouse.art = {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Battle_of_Toulouse.jpg/960px-Battle_of_Toulouse.jpg",
+  "src": "/art/battle-of-toulouse-960.jpg",
   "title": "The Battle of Toulouse",
   "artist": "Henri Louis Dupray",
   "date": "c. 1890",
@@ -84,14 +84,14 @@ export const pamplona = planned("pamplona", "Siege of Pamplona", "26 June – 31
 
 // Paintings for the sieges
 saragossa.art = {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Girardet-Siege_of_Saragossa.jpg/960px-Girardet-Siege_of_Saragossa.jpg",
+  "src": "/art/girardet-siege-of-saragossa-960.jpg",
   "title": "The Siege of Saragossa",
   "artist": "Jules Girardet",
   "date": "1906",
   "page": "https://commons.wikimedia.org/wiki/File:Girardet-Siege_of_Saragossa.jpg"
 };
 saragossa2.art = {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Siege_of_Saragossa.jpg/960px-Siege_of_Saragossa.jpg",
+  "src": "/art/siege-of-saragossa-960.jpg",
   "title": "The Siege of Saragossa",
   "artist": "Horace Vernet",
   "date": "1819",
@@ -99,21 +99,21 @@ saragossa2.art = {
   "focus": "50% 45%"
 };
 gerona.art = {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Des1809-Girona-Pronostich1847.jpg",
+  "src": "/art/des1809-girona-pronostich1847-960.jpg",
   "title": "The Siege of Gerona, 1809",
   "artist": "unknown artist",
   "date": "c. 1846",
   "page": "https://commons.wikimedia.org/wiki/File:Des1809-Girona-Pronostich1847.jpg"
 };
 tarragona.art = {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/2/20/Remond_-_Prise_de_Tarragone_en_Catalogne_par_le_g%C3%A9n%C3%A9ral_en_chef_Suchet%2C_le_28_juin_1811.jpg",
+  "src": "/art/remond-prise-de-tarragone-en-catalogne-par-le-general-en-chef-suchet-le-28-juin-1811-960.jpg",
   "title": "The Taking of Tarragona by Suchet",
   "artist": "Jean-Charles-Joseph Rémond",
   "date": "1837",
   "page": "https://commons.wikimedia.org/wiki/File:Remond_-_Prise_de_Tarragone_en_Catalogne_par_le_g%C3%A9n%C3%A9ral_en_chef_Suchet%2C_le_28_juin_1811.jpg"
 };
 ciudadRodrigo.art = {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/P427_STORMING_OF_THE_FORTRESS_CIUDAD_RODRIGO_BY_THE_ENGLISH_UNDER_LORD_WELLINGTON_1812.jpg/960px-P427_STORMING_OF_THE_FORTRESS_CIUDAD_RODRIGO_BY_THE_ENGLISH_UNDER_LORD_WELLINGTON_1812.jpg",
+  "src": "/art/p427-storming-of-the-fortress-ciudad-rodrigo-by-the-english-under-lord-wellington-1812-960.jpg",
   "title": "The Storming of Ciudad Rodrigo",
   "artist": "from Cassell's history",
   "date": "1865",
@@ -121,21 +121,21 @@ ciudadRodrigo.art = {
   "focus": "50% 40%"
 };
 badajoz.art = {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Siege_of_Badajoz%2C_by_Richard_Caton_Woodville_Jr.jpg/960px-Siege_of_Badajoz%2C_by_Richard_Caton_Woodville_Jr.jpg",
+  "src": "/art/siege-of-badajoz-by-richard-caton-woodville-jr-960.jpg",
   "title": "The Storming of Badajoz",
   "artist": "Richard Caton Woodville Jr.",
   "date": "1908",
   "page": "https://commons.wikimedia.org/wiki/File:Siege_of_Badajoz%2C_by_Richard_Caton_Woodville_Jr.jpg"
 };
 burgos.art = {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Siege_of_burgos_1812_heim.jpg",
+  "src": "/art/siege-of-burgos-1812-heim-960.jpg",
   "title": "The Siege of Burgos",
   "artist": "François Joseph Heim",
   "date": "1813",
   "page": "https://commons.wikimedia.org/wiki/File:Siege_of_burgos_1812_heim.jpg"
 };
 sanSebastian.art = {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Asalto_a_San_Sebasti%C3%A1n_el_25_de_julio_de_1813.jpg/960px-Asalto_a_San_Sebasti%C3%A1n_el_25_de_julio_de_1813.jpg",
+  "src": "/art/asalto-a-san-sebastian-el-25-de-julio-de-1813-960.jpg",
   "title": "The Assault on San Sebastián",
   "artist": "Denis Dighton",
   "date": "1813",
@@ -166,14 +166,14 @@ export const soissons = planned("soissons", "Soissons", "3 March 1814", F,
 
 // Paintings for 1813 and 1814
 danzig.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Die_Russen_belagern_Danzig.jpg/960px-Die_Russen_belagern_Danzig.jpg",
+  "src": "/art/die-russen-belagern-danzig-960.jpg",
   "title": "The Russian Lines before Danzig, Winter 1813",
   "artist": "Johann Michael Voltz",
   "date": "c. 1820",
   "page": "https://commons.wikimedia.org/wiki/File:Die_Russen_belagern_Danzig.jpg"
 };
 sehested.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/J%C3%B8rgen_V_Sonne%2C_Slaget_ved_Sehested%2C_KMS42%2C_Statens_Museum_for_Kunst.jpg/960px-J%C3%B8rgen_V_Sonne%2C_Slaget_ved_Sehested%2C_KMS42%2C_Statens_Museum_for_Kunst.jpg",
+  "src": "/art/j-rgen-v-sonne-slaget-ved-sehested-kms42-statens-museum-for-kunst-960.jpg",
   "title": "The Battle of Sehested",
   "artist": "Jørgen Sonne",
   "date": "1822",
@@ -270,7 +270,7 @@ export const znaim = planned("znaim", "Znaim", "10–11 July 1809", Dn,
 
 // Paintings for the Jena campaign
 jena.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Bataille_d%27I%C3%A9na%2C_14_octobre_1806_%28Vernet%29.jpg/960px-Bataille_d%27I%C3%A9na%2C_14_octobre_1806_%28Vernet%29.jpg",
+  "src": "/art/bataille-d-iena-14-octobre-1806-vernet-960.jpg",
   "title": "The Battle of Jena, 14 October 1806",
   "artist": "Horace Vernet",
   "date": "1836",
@@ -278,39 +278,39 @@ jena.art = {
   "focus": "50% 35%"
 };
 schleiz.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Bataille_de_Schleiz.jpg/960px-Bataille_de_Schleiz.jpg",
+  "src": "/art/bataille-de-schleiz-960.jpg",
   "title": "The Battle of Schleiz",
   "artist": "Benjamin Zix",
   "date": "1806",
   "page": "https://commons.wikimedia.org/wiki/File:Bataille_de_Schleiz.jpg"
 };
 saalfeld.art = {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Heldentod_der_Prinzen_Louis_Ferdinand_bei_Saalfeld.jpg",
+  "src": "/art/heldentod-der-prinzen-louis-ferdinand-bei-saalfeld-960.jpg",
   "title": "The Death of Prince Louis Ferdinand at Saalfeld",
   "artist": "Richard Knötel",
   "page": "https://commons.wikimedia.org/wiki/File:Heldentod_der_Prinzen_Louis_Ferdinand_bei_Saalfeld.jpg"
 };
 halle.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Per_Krafft_d.y._-_The_Battle_of_Halle%2C_October_17th_1806_-_NM_4782_-_Nationalmuseum.jpg/960px-Per_Krafft_d.y._-_The_Battle_of_Halle%2C_October_17th_1806_-_NM_4782_-_Nationalmuseum.jpg",
+  "src": "/art/per-krafft-d-y-the-battle-of-halle-october-17th-1806-nm-4782-nationalmuseum-960.jpg",
   "title": "The Battle of Halle, 17 October 1806",
   "artist": "Per Krafft the Younger",
   "date": "1821",
   "page": "https://commons.wikimedia.org/wiki/File:Per_Krafft_d.y._-_The_Battle_of_Halle,_October_17th_1806_-_NM_4782_-_Nationalmuseum.jpg"
 };
 auerstedt.art = {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Bataille_d%27Auerstaedt%2C_14_octobre_1806.jpg",
+  "src": "/art/bataille-d-auerstaedt-14-octobre-1806-960.jpg",
   "title": "French Squares against the Prussian Cavalry at Auerstedt",
   "artist": "Michelet",
   "page": "https://commons.wikimedia.org/wiki/File:Bataille_d%27Auerstaedt,_14_octobre_1806.jpg"
 };
 prenzlau.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Combat_de_Prenzlau%2C_28_octobre_1806.jpg/960px-Combat_de_Prenzlau%2C_28_octobre_1806.jpg",
+  "src": "/art/combat-de-prenzlau-28-octobre-1806-960.jpg",
   "title": "Prussian Grenadiers at Prenzlau",
   "artist": "Richard Knötel",
   "page": "https://commons.wikimedia.org/wiki/File:Combat_de_Prenzlau,_28_octobre_1806.jpg"
 };
 lubeck.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Bl%C3%BCcher%27s_capitulation_at_Ratekau%2C_7_November_1806.jpg/960px-Bl%C3%BCcher%27s_capitulation_at_Ratekau%2C_7_November_1806.jpg",
+  "src": "/art/blucher-s-capitulation-at-ratekau-7-november-1806-960.jpg",
   "title": "Blücher's Capitulation at Ratekau, after Lübeck",
   "artist": "Carl Röchling",
   "date": "1901",
@@ -353,14 +353,14 @@ export const bentonville = planned("bentonville", "Bentonville", "19–21 March 
 
 // Paintings for the American Civil War's battles still to come
 gettysburg.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Thure_de_Thulstrup_-_L._Prang_and_Co._-_Battle_of_Gettysburg_-_Restoration_by_Adam_Cuerden_%28cropped%29.jpg/960px-Thure_de_Thulstrup_-_L._Prang_and_Co._-_Battle_of_Gettysburg_-_Restoration_by_Adam_Cuerden_%28cropped%29.jpg",
+  "src": "/art/thure-de-thulstrup-l-prang-and-co-battle-of-gettysburg-restoration-by-adam-cuerden-cropped-960.jpg",
   "title": "Hancock at Gettysburg",
   "artist": "Thure de Thulstrup",
   "date": "1887",
   "page": "https://commons.wikimedia.org/wiki/File:Thure_de_Thulstrup_-_L._Prang_and_Co._-_Battle_of_Gettysburg_-_Restoration_by_Adam_Cuerden_(cropped).jpg"
 };
 chickamauga.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Battle_of_Chickamauga-Sept._19%27_%26_20%27_1863-Federal_..._%28Gen._Rosecrans_com.%29_Confederate_..._%28Gen._Bragg_com.%29_LCCN91482113.jpg/960px-Battle_of_Chickamauga-Sept._19%27_%26_20%27_1863-Federal_..._%28Gen._Rosecrans_com.%29_Confederate_..._%28Gen._Bragg_com.%29_LCCN91482113.jpg",
+  "src": "/art/battle-of-chickamauga-sept-19-20-1863-federal-gen-rosecrans-com-confederate-gen-bragg-com-lccn91482113-960.jpg",
   "title": "The Battle of Chickamauga",
   "artist": "Kurz & Allison",
   "date": "1890",
@@ -368,14 +368,14 @@ chickamauga.art = {
   "crop": [7.5, 12.5, 8, 14]
 };
 chattanooga.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Battle_of_Chattanooga_-_Thulstrup_%3B_Fac-simile_print_by_L._Prang_%26_Co._LCCN93510295.jpg/960px-Battle_of_Chattanooga_-_Thulstrup_%3B_Fac-simile_print_by_L._Prang_%26_Co._LCCN93510295.jpg",
+  "src": "/art/battle-of-chattanooga-thulstrup-fac-simile-print-by-l-prang-co-lccn93510295-960.jpg",
   "title": "The Battle of Chattanooga",
   "artist": "Thure de Thulstrup",
   "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Chattanooga_-_Thulstrup_;_Fac-simile_print_by_L._Prang_%26_Co._LCCN93510295.jpg",
   "crop": [2, 2.5, 2, 2.5]
 };
 wilderness.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Battle_of_the_Wilderness-Desperate_fight_on_the_Orange_C.H._Plank_Road%2C_near_Todd%27s_Tavern%2C_May_6th%2C_1864_LCCN91721585.jpg/960px-Battle_of_the_Wilderness-Desperate_fight_on_the_Orange_C.H._Plank_Road%2C_near_Todd%27s_Tavern%2C_May_6th%2C_1864_LCCN91721585.jpg",
+  "src": "/art/battle-of-the-wilderness-desperate-fight-on-the-orange-c-h-plank-road-near-todd-s-tavern-may-6th-1864-lccn91721585-960.jpg",
   "title": "The Battle of the Wilderness",
   "artist": "Kurz & Allison",
   "date": "1887",
@@ -383,7 +383,7 @@ wilderness.art = {
   "crop": [7, 10.5, 7.5, 12]
 };
 spotsylvania.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Battle_of_Spottsylvania_by_Thure_de_Thulstrup.jpg/960px-Battle_of_Spottsylvania_by_Thure_de_Thulstrup.jpg",
+  "src": "/art/battle-of-spottsylvania-by-thure-de-thulstrup-960.jpg",
   "title": "The Battle of Spotsylvania",
   "artist": "Thure de Thulstrup",
   "date": "1887",
@@ -391,7 +391,7 @@ spotsylvania.art = {
   "crop": [3, 3.5, 3, 4.5]
 };
 coldHarbor.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Battle_of_Cold_Harbor_by_Kurz_%26_Allison.jpg/960px-Battle_of_Cold_Harbor_by_Kurz_%26_Allison.jpg",
+  "src": "/art/battle-of-cold-harbor-by-kurz-allison-960.jpg",
   "title": "The Battle of Cold Harbor",
   "artist": "Kurz & Allison",
   "date": "1888",
@@ -399,14 +399,14 @@ coldHarbor.art = {
   "crop": [6, 9.5, 5.5, 11]
 };
 kennesawMountain.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Battle_of_Kenesaw_Mountian.01850u_%28cropped%29.jpg/960px-Battle_of_Kenesaw_Mountian.01850u_%28cropped%29.jpg",
+  "src": "/art/battle-of-kenesaw-mountian-01850u-cropped-960.jpg",
   "title": "The Battle of Kennesaw Mountain",
   "artist": "Kurz & Allison",
   "date": "1891",
   "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Kenesaw_Mountian.01850u_(cropped).jpg"
 };
 peachtreeCreek.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Battle_of_Peach_Tree_Creek%2C_Georgia%2C_July_20%2C_1864_LCCN2017646908.jpg/960px-Battle_of_Peach_Tree_Creek%2C_Georgia%2C_July_20%2C_1864_LCCN2017646908.jpg",
+  "src": "/art/battle-of-peach-tree-creek-georgia-july-20-1864-lccn2017646908-960.jpg",
   "title": "The Battle of Peach Tree Creek",
   "artist": "Adolph Metzner",
   "date": "1864",
@@ -414,7 +414,7 @@ peachtreeCreek.art = {
   "crop": [3.5, 3.5, 3, 4]
 };
 atlanta.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Battle_of_Atlanta-Death_of_Gen._James_B._McPherson-July_22d_1864-Army_of_the_Tennessee_engaged_LCCN91482104.jpg/960px-Battle_of_Atlanta-Death_of_Gen._James_B._McPherson-July_22d_1864-Army_of_the_Tennessee_engaged_LCCN91482104.jpg",
+  "src": "/art/battle-of-atlanta-death-of-gen-james-b-mcpherson-july-22d-1864-army-of-the-tennessee-engaged-lccn91482104-960.jpg",
   "title": "The Battle of Atlanta",
   "artist": "Kurz & Allison",
   "date": "1888",
@@ -423,21 +423,21 @@ atlanta.art = {
 };
 // Only a small copy is on Commons, so it's used as it is
 crater.art = {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Battle_of_the_Crater_by_John_Adams_Elder.jpg",
+  "src": "/art/battle-of-the-crater-by-john-adams-elder-960.jpg",
   "title": "The Battle of the Crater",
   "artist": "John Adams Elder",
   "date": "1869",
   "page": "https://commons.wikimedia.org/wiki/File:Battle_of_the_Crater_by_John_Adams_Elder.jpg"
 };
 cedarCreek.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Battle_of_Cedar_Creek_by_Kurz_%26_Allison_%28cropped%29.jpg/960px-Battle_of_Cedar_Creek_by_Kurz_%26_Allison_%28cropped%29.jpg",
+  "src": "/art/battle-of-cedar-creek-by-kurz-allison-cropped-960.jpg",
   "title": "The Battle of Cedar Creek",
   "artist": "Kurz & Allison",
   "date": "c. 1890",
   "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Cedar_Creek_by_Kurz_%26_Allison_(cropped).jpg"
 };
 franklin.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Kurz_and_Allison_-_Battle_of_Franklin%2C_November_30%2C_1864.jpg/960px-Kurz_and_Allison_-_Battle_of_Franklin%2C_November_30%2C_1864.jpg",
+  "src": "/art/kurz-and-allison-battle-of-franklin-november-30-1864-960.jpg",
   "title": "The Battle of Franklin",
   "artist": "Kurz & Allison",
   "date": "1891",
@@ -445,7 +445,7 @@ franklin.art = {
   "crop": [5.5, 7.5, 6, 9.5]
 };
 nashville.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Battle_of_Nashville_Kurz_%26_Allison.jpg/960px-Battle_of_Nashville_Kurz_%26_Allison.jpg",
+  "src": "/art/battle-of-nashville-kurz-allison-960.jpg",
   "title": "The Battle of Nashville",
   "artist": "Kurz & Allison",
   "date": "c. 1888",
@@ -476,42 +476,42 @@ export const ulundi = planned("ulundi", "Ulundi", "4 July 1879", AZ,
 
 // Paintings for the Anglo-Zulu War's battles still to come
 isandlwana.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Charles_Edwin_Fripp_%281854-1906%29_-_The_Battle_of_Isandlwana%2C_22_January_1879_-_NAM._1960-11-182_-_National_Army_Museum.jpg/960px-Charles_Edwin_Fripp_%281854-1906%29_-_The_Battle_of_Isandlwana%2C_22_January_1879_-_NAM._1960-11-182_-_National_Army_Museum.jpg",
+  "src": "/art/charles-edwin-fripp-1854-1906-the-battle-of-isandlwana-22-january-1879-nam-1960-11-182-national-army-museum-960.jpg",
   "title": "The Battle of Isandlwana",
   "artist": "Charles Edwin Fripp",
   "date": "1885",
   "page": "https://commons.wikimedia.org/wiki/File:Charles_Edwin_Fripp_(1854-1906)_-_The_Battle_of_Isandlwana,_22_January_1879_-_NAM._1960-11-182_-_National_Army_Museum.jpg"
 };
 rorkesDrift.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Elizabeth_Southerden_Butler%2C_Lady_Butler_%281846-1933%29_-_The_Defence_of_Rorke%27s_Drift_-_RCIN_405897_-_Royal_Collection.jpg/960px-Elizabeth_Southerden_Butler%2C_Lady_Butler_%281846-1933%29_-_The_Defence_of_Rorke%27s_Drift_-_RCIN_405897_-_Royal_Collection.jpg",
+  "src": "/art/elizabeth-southerden-butler-lady-butler-1846-1933-the-defence-of-rorke-s-drift-rcin-405897-royal-collection-960.jpg",
   "title": "The Defence of Rorke's Drift",
   "artist": "Elizabeth Thompson",
   "date": "1880",
   "page": "https://commons.wikimedia.org/wiki/File:Elizabeth_Southerden_Butler,_Lady_Butler_(1846-1933)_-_The_Defence_of_Rorke%27s_Drift_-_RCIN_405897_-_Royal_Collection.jpg"
 };
 eshowe.art = {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Zuku_War%2C_the_Etshowe_relief_force_crossing_a_stream.jpg",
+  "src": "/art/zuku-war-the-etshowe-relief-force-crossing-a-stream-960.jpg",
   "title": "The Eshowe Relief Force Crossing a Stream",
   "artist": "William Heysham Overend",
   "date": "1879",
   "page": "https://commons.wikimedia.org/wiki/File:Zuku_War,_the_Etshowe_relief_force_crossing_a_stream.jpg"
 };
 intombe.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Ntombe.jpg/960px-Ntombe.jpg",
+  "src": "/art/ntombe-960.jpg",
   "title": "The Disaster on the Intombe River",
   "artist": "The Illustrated London News",
   "date": "1879",
   "page": "https://commons.wikimedia.org/wiki/File:Ntombe.jpg"
 };
 gingindlovu.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/The_final_repulse_of_the_Zulus_at_Ginghilovo_-_ILN_1879.jpg/960px-The_final_repulse_of_the_Zulus_at_Ginghilovo_-_ILN_1879.jpg",
+  "src": "/art/the-final-repulse-of-the-zulus-at-ginghilovo-iln-1879-960.jpg",
   "title": "The Final Repulse of the Zulus at Gingindlovu",
   "artist": "The Illustrated London News",
   "date": "1879",
   "page": "https://commons.wikimedia.org/wiki/File:The_final_repulse_of_the_Zulus_at_Ginghilovo_-_ILN_1879.jpg"
 };
 ulundi.art = {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Adolphe_Yvon_%281817-1893%29_-_The_Battle_of_Ulundi%2C_Zulu_War%2C_4_July_1879_-_NAM._1965-09-46_-_National_Army_Museum.jpg",
+  "src": "/art/adolphe-yvon-1817-1893-the-battle-of-ulundi-zulu-war-4-july-1879-nam-1965-09-46-national-army-museum-960.jpg",
   "title": "The Battle of Ulundi",
   "artist": "Adolphe Yvon",
   "date": "1880",
@@ -521,7 +521,7 @@ ulundi.art = {
   "crop": [6, 0, 6, 0]
 };
 nyezane.art = {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/3/39/The_Zulu_War%2C_the_Naval_Brigade_landed_from_HMS_%27Active%27%2C_a_Sketch_at_the_Lower_Tugela_Drift_-_The_Graphic_1879.jpg",
+  "src": "/art/the-zulu-war-the-naval-brigade-landed-from-hms-active-a-sketch-at-the-lower-tugela-drift-the-graphic-1879-960.jpg",
   "title": "The Naval Brigade from HMS Active at the Lower Tugela Drift, before it marched with Pearson's column",
   "artist": "The Graphic",
   "date": "1879",
@@ -529,7 +529,7 @@ nyezane.art = {
   "crop": [2, 3, 2, 10]
 };
 hlobane.art = {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Battle_of_Hlobane01.jpg",
+  "src": "/art/battle-of-hlobane01-960.jpg",
   "title": "Captain Campbell's Rush on the Cave at Hlobane",
   "artist": "unknown artist",
   "date": "c. 1879",
@@ -538,7 +538,7 @@ hlobane.art = {
   "focus": "50% 12%"
 };
 khambula.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Kambula_1.jpg/960px-Kambula_1.jpg",
+  "src": "/art/kambula-1-960.jpg",
   "title": "The Battle of Khambula",
   "artist": "Charles Robinson, after Melton Prior",
   "date": "1879",
@@ -565,21 +565,21 @@ export const omdurman = planned("omdurman", "Omdurman", "2 September 1898", ES,
 
 // Paintings for Egypt and the Sudan's battles still to come
 telElKebir.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Richard_Caton_Woodville_%281856-1927%29_-_The_Guards_at_Tel-el-Kebir%2C_13_September_1882_-_RCIN_407434_-_Royal_Collection.jpg/960px-Richard_Caton_Woodville_%281856-1927%29_-_The_Guards_at_Tel-el-Kebir%2C_13_September_1882_-_RCIN_407434_-_Royal_Collection.jpg",
+  "src": "/art/richard-caton-woodville-1856-1927-the-guards-at-tel-el-kebir-13-september-1882-rcin-407434-royal-collection-960.jpg",
   "title": "The Guards at Tel-el-Kebir",
   "artist": "Richard Caton Woodville",
   "date": "1884",
   "page": "https://commons.wikimedia.org/wiki/File:Richard_Caton_Woodville_(1856-1927)_-_The_Guards_at_Tel-el-Kebir,_13_September_1882_-_RCIN_407434_-_Royal_Collection.jpg"
 };
 shaikan.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Death_of_Hicks_Pasha.jpg/960px-Death_of_Hicks_Pasha.jpg",
+  "src": "/art/death-of-hicks-pasha-960.jpg",
   "title": "The Death of Hicks Pasha",
   "artist": "Robert Talbot Kelly",
   "date": "1896",
   "page": "https://commons.wikimedia.org/wiki/File:Death_of_Hicks_Pasha.jpg"
 };
 firstElTeb.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Defaite_de_Tokar-f%C3%A9vrier_1884.jpg/960px-Defaite_de_Tokar-f%C3%A9vrier_1884.jpg",
+  "src": "/art/defaite-de-tokar-fevrier-1884-960.jpg",
   "title": "The defeat at Tokar",
   "artist": "after M. C. Mary",
   "date": "1884",
@@ -588,21 +588,21 @@ firstElTeb.art = {
   "crop": [3, 3, 3, 7]
 };
 secondElTeb.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Bataille_d%27El_Teb.jpg/960px-Bataille_d%27El_Teb.jpg",
+  "src": "/art/bataille-d-el-teb-960.jpg",
   "title": "The Battle of El Teb",
   "artist": "Godfrey Douglas Giles",
   "date": "1884",
   "page": "https://commons.wikimedia.org/wiki/File:Bataille_d%27El_Teb.jpg"
 };
 abuKlea.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Battle_of_Abu_Klea%2C_William_Barnes_Wollen.jpg/960px-Battle_of_Abu_Klea%2C_William_Barnes_Wollen.jpg",
+  "src": "/art/battle-of-abu-klea-william-barnes-wollen-960.jpg",
   "title": "The Battle of Abu Klea",
   "artist": "William Barnes Wollen",
   "date": "1896",
   "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Abu_Klea,_William_Barnes_Wollen.jpg"
 };
 khartoum.art = {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/8/80/George_William_Joy_%281844-1925%29_-_General_Gordon%27s_Last_Stand_-_LEEAG.PA.1920.0274_-_Leeds_Art_Gallery.jpg",
+  "src": "/art/george-william-joy-1844-1925-general-gordon-s-last-stand-leeag-pa-1920-0274-leeds-art-gallery-960.jpg",
   "title": "General Gordon's Last Stand",
   "artist": "George William Joy",
   "date": "1893",
@@ -611,7 +611,7 @@ khartoum.art = {
   "focus": "40% 30%"
 };
 omdurman.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Richard_Caton_Woodville_%281856-1927%29_-_The_Charge_of_the_21st_Lancers_at_the_Battle_of_Omdurman%2C_2_September_1898_-_WAG_152_-_Walker_Art_Gallery.jpg/960px-Richard_Caton_Woodville_%281856-1927%29_-_The_Charge_of_the_21st_Lancers_at_the_Battle_of_Omdurman%2C_2_September_1898_-_WAG_152_-_Walker_Art_Gallery.jpg",
+  "src": "/art/richard-caton-woodville-1856-1927-the-charge-of-the-21st-lancers-at-the-battle-of-omdurman-2-september-1898-wag-152-walker-art-gallery-960.jpg",
   "title": "The Charge of the 21st Lancers at Omdurman",
   "artist": "Richard Caton Woodville",
   "date": "1898",
@@ -662,7 +662,7 @@ export const gloucesterPoint = planned("gloucester-point", "Gloucester Point", "
 
 // Paintings for the American War of Independence's battles still to come
 bunkerHill.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/The_Death_of_General_Warren_at_the_Battle_of_Bunker%27s_Hill.jpg/960px-The_Death_of_General_Warren_at_the_Battle_of_Bunker%27s_Hill.jpg",
+  "src": "/art/the-death-of-general-warren-at-the-battle-of-bunker-s-hill-960.jpg",
   "title": "The Death of General Warren at the Battle of Bunker's Hill",
   "artist": "John Trumbull",
   "date": "1786",
@@ -671,34 +671,34 @@ bunkerHill.art = {
   "crop": [1.5, 1.5, 1.5, 1.5]
 };
 princeton.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/The_Death_of_General_Mercer_at_the_Battle_of_Princeton_January_3_1777.jpeg/960px-The_Death_of_General_Mercer_at_the_Battle_of_Princeton_January_3_1777.jpeg",
+  "src": "/art/the-death-of-general-mercer-at-the-battle-of-princeton-january-3-1777-960.jpg",
   "title": "The Death of General Mercer at the Battle of Princeton",
   "artist": "John Trumbull",
   "date": "c. 1787–1831",
   "page": "https://commons.wikimedia.org/wiki/File:The_Death_of_General_Mercer_at_the_Battle_of_Princeton_January_3_1777.jpeg"
 };
 bennington.art = {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/5/50/Battle_of_Bennington_1777.jpeg",
+  "src": "/art/battle-of-bennington-1777-960.jpg",
   "title": "The Battle of Bennington",
   "artist": "after Alonzo Chappel",
   "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Bennington_1777.jpeg"
 };
 brandywine.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Battle_of_the_Brandywine_-_F.C._Yohn_%3B_drawn_by_F.C._Yohn._LCCN90713897.jpg/960px-Battle_of_the_Brandywine_-_F.C._Yohn_%3B_drawn_by_F.C._Yohn._LCCN90713897.jpg",
+  "src": "/art/battle-of-the-brandywine-f-c-yohn-drawn-by-f-c-yohn-lccn90713897-960.jpg",
   "title": "The Battle of the Brandywine",
   "artist": "Frederick Coffay Yohn",
   "date": "1898",
   "page": "https://commons.wikimedia.org/wiki/File:Battle_of_the_Brandywine_-_F.C._Yohn_;_drawn_by_F.C._Yohn._LCCN90713897.jpg"
 };
 germantown.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Edward_Lamson_Henry_-_The_Attack_on_Chew%27s_House_during_the_Battle_of_Germantown%2C_1777_-_1982.770_-_Art_Institute_of_Chicago.jpg/960px-Edward_Lamson_Henry_-_The_Attack_on_Chew%27s_House_during_the_Battle_of_Germantown%2C_1777_-_1982.770_-_Art_Institute_of_Chicago.jpg",
+  "src": "/art/edward-lamson-henry-the-attack-on-chew-s-house-during-the-battle-of-germantown-1777-1982-770-art-institute-of-chicago-960.jpg",
   "title": "The Attack on Chew's House during the Battle of Germantown",
   "artist": "Edward Lamson Henry",
   "date": "1878",
   "page": "https://commons.wikimedia.org/wiki/File:Edward_Lamson_Henry_-_The_Attack_on_Chew%27s_House_during_the_Battle_of_Germantown,_1777_-_1982.770_-_Art_Institute_of_Chicago.jpg"
 };
 bemisHeights.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Battle_of_Saratoga_-_Gen._Arnold_wounded_in_the_attack_on_th_-_%283990851016%29.jpg/960px-Battle_of_Saratoga_-_Gen._Arnold_wounded_in_the_attack_on_th_-_%283990851016%29.jpg",
+  "src": "/art/battle-of-saratoga-gen-arnold-wounded-in-the-attack-on-th-3990851016-960.jpg",
   "title": "General Arnold wounded in the attack on the Hessian redoubt",
   "artist": "after Alonzo Chappel",
   "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Saratoga_-_Gen._Arnold_wounded_in_the_attack_on_th_-_(3990851016).jpg",
@@ -706,14 +706,14 @@ bemisHeights.art = {
   "crop": [0, 0, 0, 10]
 };
 monmouth.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Washington_Rallying_the_Troops_at_Monmouth%2C_1857%2C_Leutze.jpg/960px-Washington_Rallying_the_Troops_at_Monmouth%2C_1857%2C_Leutze.jpg",
+  "src": "/art/washington-rallying-the-troops-at-monmouth-1857-leutze-960.jpg",
   "title": "Washington Rallying the Troops at Monmouth",
   "artist": "Emanuel Leutze",
   "date": "1857",
   "page": "https://commons.wikimedia.org/wiki/File:Washington_Rallying_the_Troops_at_Monmouth,_1857,_Leutze.jpg"
 };
 newport.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Battle_of_Rhode_Island.jpg/960px-Battle_of_Rhode_Island.jpg",
+  "src": "/art/battle-of-rhode-island-960.jpg",
   "title": "The Siege of Rhode Island, from Mr. Brindley's House",
   "artist": "unknown engraver",
   "date": "1779",
@@ -722,7 +722,7 @@ newport.art = {
   "crop": [2, 3, 2, 18]
 };
 camden.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Battle_of_Camden_-_death_of_De_Kalb_%28NYPL_Hades-257486-EM15410%29.jpg/960px-Battle_of_Camden_-_death_of_De_Kalb_%28NYPL_Hades-257486-EM15410%29.jpg",
+  "src": "/art/battle-of-camden-death-of-de-kalb-nypl-hades-257486-em15410-960.jpg",
   "title": "Battle of Camden: the death of de Kalb",
   "artist": "after Alonzo Chappel",
   "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Camden_-_death_of_De_Kalb_(NYPL_Hades-257486-EM15410).jpg",
@@ -730,20 +730,20 @@ camden.art = {
   "crop": [11, 4, 10, 30]
 };
 cowpens.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Cowpens.jpg/960px-Cowpens.jpg",
+  "src": "/art/cowpens-960.jpg",
   "title": "The Battle of Cowpens",
   "artist": "William Ranney",
   "date": "1845",
   "page": "https://commons.wikimedia.org/wiki/File:Cowpens.jpg"
 };
 guilfordCourthouse.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Battle_of_Guilford_Courthouse_15_March_1781.jpg/960px-Battle_of_Guilford_Courthouse_15_March_1781.jpg",
+  "src": "/art/battle-of-guilford-courthouse-15-march-1781-960.jpg",
   "title": "The Battle of Guilford Courthouse",
   "artist": "H. Charles McBarron",
   "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Guilford_Courthouse_15_March_1781.jpg"
 };
 eutawSprings.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Battle_of_Eutaw_Springs_%28NYPL_Hades-254180-478749%29.jpg/960px-Battle_of_Eutaw_Springs_%28NYPL_Hades-254180-478749%29.jpg",
+  "src": "/art/battle-of-eutaw-springs-nypl-hades-254180-478749-960.jpg",
   "title": "The Battle of Eutaw Springs",
   "artist": "after Alonzo Chappel",
   "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Eutaw_Springs_(NYPL_Hades-254180-478749).jpg"
@@ -767,33 +767,33 @@ export const malakoff = planned("malakoff", "The Malakoff and the Redan", "8 Sep
 
 // Paintings for the Crimean War's battles still to come
 alma.art = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/The_battle_of_the_Alma_in_1854_%281856%29%2C_by_Horace_Vernet.png/960px-The_battle_of_the_Alma_in_1854_%281856%29%2C_by_Horace_Vernet.png",
+  "src": "/art/the-battle-of-the-alma-in-1854-1856-by-horace-vernet-960.png",
   "title": "The Battle of the Alma",
   "artist": "Horace Vernet",
   "date": "1856",
   "page": "https://commons.wikimedia.org/wiki/File:The_battle_of_the_Alma_in_1854_(1856),_by_Horace_Vernet.png"
 };
 balaclava.art = {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/1/18/Charge_of_the_Light_Brigade.jpg",
+  "src": "/art/charge-of-the-light-brigade-960.jpg",
   "title": "The Charge of the Light Brigade",
   "artist": "Richard Caton Woodville",
   "page": "https://commons.wikimedia.org/wiki/File:Charge_of_the_Light_Brigade.jpg"
 };
 inkerman.art = {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Thomas_Rose_Miles_%281844-1916%29_-_Portrait_of_the_Battle_of_Inkerman%2C_Ukraine%2C_5_November_1854_-_PCF18_-_Defence_Academy_of_the_United_Kingdom.jpg",
+  "src": "/art/thomas-rose-miles-1844-1916-portrait-of-the-battle-of-inkerman-ukraine-5-november-1854-pcf18-defence-academy-of-the-united-kingdom-960.jpg",
   "title": "The Battle of Inkerman",
   "artist": "Thomas Rose Miles",
   "page": "https://commons.wikimedia.org/wiki/File:Thomas_Rose_Miles_(1844-1916)_-_Portrait_of_the_Battle_of_Inkerman,_Ukraine,_5_November_1854_-_PCF18_-_Defence_Academy_of_the_United_Kingdom.jpg"
 };
 chernaya.art = {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/0/04/Battle_of_the_Tchernaya%2C_August_16th_1855.PNG",
+  "src": "/art/battle-of-the-tchernaya-august-16th-1855-960.png",
   "title": "The Battle of the Tchernaya",
   "artist": "William Simpson",
   "date": "1856",
   "page": "https://commons.wikimedia.org/wiki/File:Battle_of_the_Tchernaya,_August_16th_1855.PNG"
 };
 malakoff.art = {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/a/ac/AttackOnRedanByRobertHillingford1899.jpg",
+  "src": "/art/attackonredanbyroberthillingford1899-960.jpg",
   "title": "The Attack on the Redan",
   "artist": "Robert Alexander Hillingford",
   "date": "c. 1899",

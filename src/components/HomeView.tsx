@@ -58,9 +58,9 @@ export interface HomeArmy {
 // The app's home page (AppHome) shows it too.
 export const HERO = {
   large:
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Wilhelm_Camphausen%2C_Bl%C3%BCchers_Rhein%C3%BCbergang_bei_Kaub.jpg/1920px-Wilhelm_Camphausen%2C_Bl%C3%BCchers_Rhein%C3%BCbergang_bei_Kaub.jpg",
+    "/art/wilhelm-camphausen-bluchers-rheinubergang-bei-kaub-1920.jpg",
   small:
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Wilhelm_Camphausen%2C_Bl%C3%BCchers_Rhein%C3%BCbergang_bei_Kaub.jpg/960px-Wilhelm_Camphausen%2C_Bl%C3%BCchers_Rhein%C3%BCbergang_bei_Kaub.jpg",
+    "/art/wilhelm-camphausen-bluchers-rheinubergang-bei-kaub-960.jpg",
   page: "https://commons.wikimedia.org/wiki/File:Wilhelm_Camphausen,_Bl%C3%BCchers_Rhein%C3%BCbergang_bei_Kaub.jpg",
 };
 

@@ -175,8 +175,8 @@ self.addEventListener("fetch", (event) => {
     event.respondWith(inApp(req, url));
   } else if (url.pathname.startsWith("/_next/static/")) {
     event.respondWith(cacheFirst(req, STATIC_CACHE));
-  } else if (url.pathname.startsWith("/portraits/")) {
-    // Commander portraits are named after their Commons file, so a name's picture never changes
+  } else if (url.pathname.startsWith("/portraits/") || url.pathname.startsWith("/art/")) {
+    // Portraits and paintings are named after their Commons file and size, so a name's picture never changes
     event.respondWith(cacheFirst(req, ART_CACHE));
   } else {
     event.respondWith(saved(req));
