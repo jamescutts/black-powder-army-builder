@@ -515,6 +515,8 @@ export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false,
                 return unit ? commanderPeriodBlocked(unit) : null;
               }}
             />
+          ) : nation.generalLeadsBrigade ? (
+            <GeneralPicker nation={nation} roster={roster} onChange={onChange} />
           ) : (
             <Text size="sm" c="dimmed">
               This army has no separate {t.armyCommander}. Each {t.brigade} below comes with its own.
@@ -1070,5 +1072,44 @@ function RatingText({ text, lead }: { text: string; lead: boolean }) {
       {lead && " \u00b7 "}
       {text}
     </Text>
+  );
+}
+
+/**
+ * For a list whose general leads a division of his own (the Wars of the Roses' Roving Generals): which
+ * division's commander he is, picked from the divisions below
+ */
+function GeneralPicker({ nation, roster, onChange }: { nation: Nation; roster: RosterState; onChange: (r: RosterState) => void }) {
+  const t = termsFor(nation);
+  const who = (bi: RosterBrigadeInstance) => {
+    const line = bi.commanderLine;
+    const unit = line && nation.units.find((u) => u.id === line.unitId);
+    if (!line || !unit) return undefined;
+    return line.name?.trim() || commanderOf(unit, line.variantLabel).name;
+  };
+  const data = roster.brigadeInstances.map((bi) => {
+    const name = who(bi);
+    return { value: bi.key, label: `${brigadeDisplayName(nation, roster, bi.key)}${name ? `: ${name}` : ""}` };
+  });
+  const value = roster.brigadeInstances.some((b) => b.key === roster.generalBrigadeKey) ? roster.generalBrigadeKey! : null;
+  return (
+    <Stack gap={6}>
+      <Text size="sm" c="dimmed">
+        The {t.armyCommander} is one of the {t.brigade} commanders below, and leads his own {t.brigade} as well as the
+        army.
+      </Text>
+      <Select
+        size="sm"
+        maw={420}
+        label={`${capital(t.armyCommander)}`}
+        placeholder={data.length > 0 ? `Choose his ${t.brigade}` : `Add a ${t.brigade} first`}
+        data={data}
+        value={value}
+        disabled={data.length === 0}
+        onChange={(v) => onChange({ ...roster, generalBrigadeKey: v ?? undefined })}
+        allowDeselect={false}
+        comboboxProps={{ withinPortal: true }}
+      />
+    </Stack>
   );
 }

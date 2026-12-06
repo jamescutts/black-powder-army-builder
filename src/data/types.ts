@@ -602,6 +602,11 @@ export interface Nation {
    */
   armyCommandOptional?: boolean;
   /**
+   * The army's general is one of its brigade commanders, not a model of his own (the Wars of the Roses' Roving
+   * Generals): the player picks which brigade's commander he is
+   */
+  generalLeadsBrigade?: boolean;
+  /**
    * The list's upgrades and downgrades are in, including a list whose book has none to add (the Vistula
    * Legion), so its notes don't say they're still to come
    */

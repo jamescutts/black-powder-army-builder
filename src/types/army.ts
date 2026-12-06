@@ -66,6 +66,8 @@ export interface RosterState {
   sourceForceId?: string;
   /** Free-standing Command category units (Divisional/Brigade Commanders) */
   commandItems: RosterUnitLine[];
+  /** For a list whose general leads a brigade of his own (`Nation.generalLeadsBrigade`): that brigade's key */
+  generalBrigadeKey?: string;
   brigadeInstances: RosterBrigadeInstance[];
 }
 

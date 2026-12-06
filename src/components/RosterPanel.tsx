@@ -20,6 +20,7 @@ import { RosterViewModal } from "@/components/RosterViewModal";
 import { InstallCard } from "@/components/InstallCard";
 import { armyPortrait } from "@/lib/portraits";
 import { termsFor } from "@/data";
+import { capital } from "@/data/rulesets";
 
 interface Props {
   nation: Nation;
@@ -353,6 +354,13 @@ export function RosterPanel({ nation, roster, onRename }: Props) {
                         <Text span size="xs" c="dimmed" fw={400}>
                           {" "}
                           · {bt.name}
+                        </Text>
+                      )}
+                      {/* The general's own division, where he leads one */}
+                      {nation.generalLeadsBrigade && instance.key === roster.generalBrigadeKey && (
+                        <Text span size="xs" c="brown.6" fw={400}>
+                          {" "}
+                          · {capital(termsFor(nation).armyCommander)}
                         </Text>
                       )}
                     </Text>

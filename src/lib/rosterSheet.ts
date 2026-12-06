@@ -188,12 +188,16 @@ export function rosterSheet(nation: Nation, roster: RosterState): RosterSheet {
     }
 
     const own = instance.name?.trim();
+    // The general, where he leads a division of his own, is named as such over his post there
+    const general = nation.generalLeadsBrigade && instance.key === roster.generalBrigadeKey;
+    const lead = instance.commanderLine ? commander(nation, instance.commanderLine) : undefined;
+    if (lead && general) lead.post = [capital(termsFor(nation).armyCommander), lead.post].filter(Boolean).join(" · ");
     brigades.push({
       key: instance.key,
       name: own || bt.name,
       type: own ? bt.name : undefined,
       points: brigadeTotal(nation, instance, free),
-      commander: instance.commanderLine ? commander(nation, instance.commanderLine) : undefined,
+      commander: lead,
       historical: issues
         .filter((i) => i.level === "historical" && i.brigadeKey === instance.key)
         .map((i) => brigadeIssueText(i.message, bt.name)),

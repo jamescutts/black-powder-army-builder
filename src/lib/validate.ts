@@ -98,6 +98,15 @@ function rulesIssues(nation: Nation, roster: RosterState): ValidationIssue[] {
       message: `${commandLabel(nation)}: an ${termsFor(nation).armyCommander} is required`,
     });
   }
+  // A general who leads a division of his own: which one, once there's a division to choose
+  if (
+    nation.generalLeadsBrigade &&
+    roster.brigadeInstances.length > 0 &&
+    !roster.brigadeInstances.some((b) => b.key === roster.generalBrigadeKey)
+  ) {
+    const t = termsFor(nation);
+    issues.push({ level: "todo", message: `${commandLabel(nation)}: choose which ${t.brigade}'s commander is the ${t.armyCommander}` });
+  }
   if (commandTotal > 1) {
     issues.push({
       level: "error",

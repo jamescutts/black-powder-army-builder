@@ -18,12 +18,14 @@ export function armyPortrait(roster: RosterState, nation?: Nation): HistoricalAr
     if (p) return p;
   }
   const force = roster.sourceForceId ? getForce(roster.sourceForceId)?.portrait : undefined;
-  // Else the general the army commander is named after, else the first famous division commander picked (the Wars
-  // of the Roses' general leads a division of his own)
+  // Else the general the army commander is named after, else the commander of the general's own division, or the
+  // first famous division commander picked (the Wars of the Roses' general leads a division of his own)
   return (
     force ??
     roster.commandItems.map((l) => portraitByName(l.name, roster.nationId)).find(Boolean) ??
-    roster.brigadeInstances
+    // The general's own division first, where he leads one
+    [...roster.brigadeInstances]
+      .sort((a, b) => Number(b.key === roster.generalBrigadeKey) - Number(a.key === roster.generalBrigadeKey))
       .map((bi) => bi.commanderLine && variantPortrait(bi.commanderLine, nation?.units.find((u) => u.id === bi.commanderLine!.unitId)))
       .find((p): p is HistoricalArt => !!p)
   );

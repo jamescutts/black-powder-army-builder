@@ -315,6 +315,10 @@ function tidy(nation: Nation, saved: RosterState): RosterState | null {
     const keys = new Set(tidied.brigadeInstances.map((b) => b.key));
     const unattach = (l: RosterUnitLine) => (l.attachedTo && !keys.has(l.attachedTo) ? { ...l, attachedTo: undefined } : l);
     tidied.brigadeInstances = tidied.brigadeInstances.map((b) => ({ ...b, slotLines: b.slotLines.map((ls) => ls.map(unattach)) }));
+    // The general's brigade, while the list has one and it's still there
+    if (nation.generalLeadsBrigade && typeof saved.generalBrigadeKey === "string" && keys.has(saved.generalBrigadeKey)) {
+      tidied.generalBrigadeKey = saved.generalBrigadeKey;
+    }
     return tidied;
   } catch {
     return null;
