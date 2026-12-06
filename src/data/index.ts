@@ -124,6 +124,18 @@ import okScotsIrish from "./supplements/once-and-future-king/nations/scots-irish
 import okWelsh from "./supplements/once-and-future-king/nations/welsh.json";
 import okRomans from "./supplements/once-and-future-king/nations/romans.json";
 import okPerfidiousAlliance from "./supplements/once-and-future-king/nations/perfidious-alliance.json";
+import deathAndTheLandsknechtSupplement from "./supplements/death-and-the-landsknecht/supplement.json";
+import dlItalianStates from "./supplements/death-and-the-landsknecht/nations/italian-states.json";
+import dlVenetian from "./supplements/death-and-the-landsknecht/nations/venetian.json";
+import dlVenetianOverseas from "./supplements/death-and-the-landsknecht/nations/venetian-overseas.json";
+import dlFrenchItalianWars from "./supplements/death-and-the-landsknecht/nations/french-italian-wars.json";
+import dlSpanishItalianWars from "./supplements/death-and-the-landsknecht/nations/spanish-italian-wars.json";
+import dlSwissConfederacy from "./supplements/death-and-the-landsknecht/nations/swiss-confederacy.json";
+import dlGermanImperial from "./supplements/death-and-the-landsknecht/nations/german-imperial.json";
+import dlGermanPeasants from "./supplements/death-and-the-landsknecht/nations/german-peasants.json";
+import dlEnglish1513 from "./supplements/death-and-the-landsknecht/nations/english-1513.json";
+import dlScottish1513 from "./supplements/death-and-the-landsknecht/nations/scottish-1513.json";
+import dlOttomanTurkish from "./supplements/death-and-the-landsknecht/nations/ottoman-turkish.json";
 import pyrrhicWarsSupplement from "./supplements/the-pyrrhic-wars/supplement.json";
 import pwMacedonianSuccessors from "./supplements/the-pyrrhic-wars/nations/macedonian-successors.json";
 import pwEarlyEpirote from "./supplements/the-pyrrhic-wars/nations/early-epirote.json";
@@ -169,6 +181,7 @@ export const allSupplements: Supplement[] = [
   warsOfTheRosesSupplement as Supplement,
   onceAndFutureKingSupplement as Supplement,
   pyrrhicWarsSupplement as Supplement,
+  deathAndTheLandsknechtSupplement as Supplement,
 ];
 
 /** The supplements listed for everyone: in the picker, on the home page, in search and the sitemap */
@@ -308,6 +321,20 @@ const pyrrhicWarsNations = withSupplement("the-pyrrhic-wars", [
   pwAntigonid,
 ] as unknown as NationSource[]);
 
+const deathAndTheLandsknechtNations = withSupplement("death-and-the-landsknecht", [
+  dlItalianStates,
+  dlVenetian,
+  dlVenetianOverseas,
+  dlFrenchItalianWars,
+  dlSpanishItalianWars,
+  dlSwissConfederacy,
+  dlGermanImperial,
+  dlGermanPeasants,
+  dlEnglish1513,
+  dlScottish1513,
+  dlOttomanTurkish,
+] as unknown as NationSource[]);
+
 /** Every army list, those of supplements in preview included */
 export const allNations: Nation[] = [
   ...clashOfEaglesNations,
@@ -321,6 +348,7 @@ export const allNations: Nation[] = [
   ...warsOfTheRosesNations,
   ...onceAndFutureKingNations,
   ...pyrrhicWarsNations,
+  ...deathAndTheLandsknechtNations,
 ];
 
 /** The army lists listed for everyone: not those of a supplement in preview */
@@ -453,14 +481,6 @@ export const upcomingSupplements: Supplement[] = [
     blurb: "Black Powder supplement covering Britain's wars in Egypt and the Sudan, 1882-1898, from Tel-el-Kebir to Omdurman.",
     year: 1882,
     link: { label: "Blood on the Nile at Warlord Games", url: "https://store.warlordgames.com/products/blood-on-the-nile-sudan-black-powder-supplement" },
-  },
-  {
-    id: "death-and-the-landsknecht",
-    ruleset: "pike-and-shotte",
-    name: "Death & the Landsknecht",
-    blurb: "Pike & Shotte supplement covering the Italian Wars of the early 16th century: landsknechts, Swiss pike, French gendarmes and Spanish tercios.",
-    year: 1494,
-    link: { label: "Death & the Landsknecht at Warlord Games", url: "https://store.warlordgames.com/products/digital-death-the-landsknecht-pike-shotte-supplement-pdf" },
   },
   {
     id: "the-highest-throne",

@@ -1,0 +1,813 @@
+{
+  "id": "french-italian-wars",
+  "name": "French",
+  "blurb": "The armies of Charles VIII, Louis XII and Francis I: the gendarmes of the Compagnies d'Ordonnance, the best heavy cavalry in Europe, with Swiss and landsknecht pike hired to stand beside them.",
+  "flagFile": "/flags/france-bourbon.svg",
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "units": [
+    {
+      "id": "dlfr-overall",
+      "name": "Overall Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Gaston de Foix, Duc de Nemours (Command Rating 9)",
+          "cost": 70,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Gaston de Foix, Duc de Nemours",
+          "special": [
+            "Follow me!: a unit of gendarmes he leads becomes Rash, and every other unit Eager."
+          ]
+        },
+        {
+          "label": "Richard de la Pole, 'The White Rose' (Command Rating 8)",
+          "cost": 55,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Richard de la Pole, 'The White Rose'",
+          "special": [
+            "Leads by Example: once a game, a unit he joins gains Brave."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlfr-commander",
+      "name": "Battalia Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "special": [
+        "An Infantry/Artillery or a Cavalry Commander: pick which as his rating"
+      ],
+      "variants": [
+        {
+          "label": "Infantry/Artillery Commander, Command Rating 8",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Cavalry Commander, Command Rating 7",
+          "cost": 20,
+          "staffRating": 7
+        },
+        {
+          "label": "Gaston de Foix, Duc de Nemours (Command Rating 9)",
+          "cost": 70,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Gaston de Foix, Duc de Nemours",
+          "special": [
+            "Follow me!: a unit of gendarmes he leads becomes Rash, and every other unit Eager."
+          ]
+        },
+        {
+          "label": "Richard de la Pole, 'The White Rose' (Command Rating 8)",
+          "cost": 55,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Richard de la Pole, 'The White Rose'",
+          "special": [
+            "Leads by Example: once a game, a unit he joins gains Brave."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlfr-gendarmes",
+      "name": "Gendarmes d'Ordonnance",
+      "category": "Cavalry",
+      "type": "Heavy Horse",
+      "armament": "Lance, Mace, Sword",
+      "handToHand": "9",
+      "morale": "3+",
+      "stamina": "4",
+      "special": [
+        "Heavy Cavalry D3",
+        "Elite 4+"
+      ],
+      "cost": 64
+    },
+    {
+      "id": "dlfr-archers",
+      "name": "Archers d'Ordonnance",
+      "category": "Cavalry",
+      "type": "Heavy Horse",
+      "armament": "Lance, Sword",
+      "handToHand": "8",
+      "morale": "3+",
+      "stamina": "4",
+      "special": [
+        "Heavy Cavalry +1",
+        "Lancers"
+      ],
+      "cost": 57
+    },
+    {
+      "id": "dlfr-light-horse",
+      "name": "French Light Horse",
+      "category": "Cavalry",
+      "type": "Horse",
+      "armament": "Crossbow",
+      "handToHand": "7",
+      "shooting": "1",
+      "morale": "4+",
+      "stamina": "3",
+      "cost": 40
+    },
+    {
+      "id": "dlfr-pikes",
+      "name": "French Pikemen",
+      "category": "Infantry",
+      "type": "Infantry Pike Block",
+      "armament": "Pike",
+      "handToHand": "5",
+      "shooting": "1",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Hedgehog",
+        "Militia"
+      ],
+      "cost": 31
+    },
+    {
+      "id": "dlfr-infantry",
+      "name": "French Infantry",
+      "category": "Infantry",
+      "type": "Infantry Battle Line",
+      "armament": "Crossbow",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "4",
+      "special": [
+        "Militia"
+      ],
+      "cost": 28
+    },
+    {
+      "id": "dlfr-swiss-pikes",
+      "name": "Swiss Pikemen",
+      "category": "Infantry",
+      "type": "Infantry Pike Block",
+      "armament": "Pike",
+      "handToHand": "7",
+      "shooting": "1",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Hedgehog",
+        "Ferocious Charge",
+        "Elite 4+"
+      ],
+      "cost": 45
+    },
+    {
+      "id": "dlfr-swiss-crossbows",
+      "name": "Swiss Crossbowmen or Arquebusiers",
+      "category": "Infantry",
+      "type": "Infantry Battle Line",
+      "armament": "Crossbow",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4+",
+      "stamina": "3",
+      "cost": 32
+    },
+    {
+      "id": "dlfr-italian-men-at-arms",
+      "name": "Italian Men-at-Arms",
+      "category": "Cavalry",
+      "type": "Heavy Cavalry",
+      "armament": "Lance, Sword",
+      "handToHand": "8",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Heavy Cavalry +1"
+      ],
+      "cost": 48
+    },
+    {
+      "id": "dlfr-italian-light-horse",
+      "name": "Italian Light Horse",
+      "category": "Cavalry",
+      "type": "Light Horse",
+      "armament": "Crossbow",
+      "handToHand": "6",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Mercenary"
+      ],
+      "cost": 31
+    },
+    {
+      "id": "dlfr-stradiots",
+      "name": "Stradiots",
+      "category": "Cavalry",
+      "type": "Light Cavalry Skirmishers",
+      "armament": "Javelin, Sword, Shield",
+      "handToHand": "6",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Fire and Evade"
+      ],
+      "cost": 35
+    },
+    {
+      "id": "dlfr-italian-arquebusiers",
+      "name": "Italian Arquebusiers",
+      "category": "Infantry",
+      "type": "Infantry Battle Line",
+      "armament": "Arquebus",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "4",
+      "special": [
+        "Mercenary"
+      ],
+      "cost": 26
+    },
+    {
+      "id": "dlfr-landsknecht-pikes",
+      "name": "Landsknecht or other Mercenary Pikemen",
+      "category": "Infantry",
+      "type": "Infantry Pike Block",
+      "armament": "Pike",
+      "handToHand": "6",
+      "shooting": "1",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Hedgehog",
+        "Mercenary"
+      ],
+      "cost": 32
+    },
+    {
+      "id": "dlfr-landsknecht-arquebusiers",
+      "name": "Landsknecht or other Mercenary Arquebusiers",
+      "category": "Infantry",
+      "type": "Infantry Battle Line",
+      "armament": "Arquebus",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "4",
+      "special": [
+        "Mercenary"
+      ],
+      "cost": 26
+    },
+    {
+      "id": "dlfr-light-gun",
+      "name": "Light Gun",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Light Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 17
+    },
+    {
+      "id": "dlfr-medium-gun",
+      "name": "Medium Gun",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Medium Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 21
+    },
+    {
+      "id": "dlfr-heavy-gun",
+      "name": "Heavy Gun",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Heavy Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 25
+    },
+    {
+      "id": "dlfr-mortar",
+      "name": "Siege Artillery",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Mortar",
+      "handToHand": "1",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 25
+    }
+  ],
+  "brigades": [
+    {
+      "id": "dlfr-battalia",
+      "name": "Battalia",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "dlfr-commander",
+      "slots": [
+        {
+          "label": "Horse",
+          "unitIds": [
+            "dlfr-gendarmes",
+            "dlfr-archers",
+            "dlfr-light-horse",
+            "dlfr-italian-men-at-arms",
+            "dlfr-italian-light-horse",
+            "dlfr-stradiots"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Foot",
+          "unitIds": [
+            "dlfr-pikes",
+            "dlfr-infantry",
+            "dlfr-swiss-pikes",
+            "dlfr-swiss-crossbows",
+            "dlfr-italian-arquebusiers",
+            "dlfr-landsknecht-pikes",
+            "dlfr-landsknecht-arquebusiers"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Ordnance",
+          "unitIds": [
+            "dlfr-light-gun",
+            "dlfr-medium-gun",
+            "dlfr-heavy-gun",
+            "dlfr-mortar"
+          ],
+          "min": 0,
+          "max": 99,
+          "unitGroupLimits": [
+            {
+              "unitIds": [
+                "dlfr-light-gun",
+                "dlfr-medium-gun",
+                "dlfr-heavy-gun"
+              ],
+              "max": 3,
+              "label": "artillery pieces"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "composite-gendarmes",
+          "label": "Composite Formation (no Archers d'Ordonnance in the army)",
+          "cost": -8,
+          "appliesTo": [
+            "dlfr-gendarmes"
+          ],
+          "addSpecial": [
+            "Composite Formation"
+          ]
+        },
+        {
+          "id": "arquebuses-light-horse",
+          "label": "Arquebuses instead of crossbows (free)",
+          "cost": 0,
+          "appliesTo": [
+            "dlfr-light-horse"
+          ],
+          "group": "weapon",
+          "removeSpecial": [
+            "Crossbows"
+          ]
+        },
+        {
+          "id": "skirmish-light-horse",
+          "label": "Skirmish (free)",
+          "cost": 0,
+          "appliesTo": [
+            "dlfr-light-horse"
+          ],
+          "addSpecial": [
+            "Skirmish"
+          ]
+        },
+        {
+          "id": "large-pikes",
+          "label": "Large",
+          "cost": 6,
+          "appliesTo": [
+            "dlfr-pikes"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "eager-pikes",
+          "label": "Eager",
+          "cost": 3,
+          "appliesTo": [
+            "dlfr-pikes"
+          ],
+          "addSpecial": [
+            "Eager"
+          ]
+        },
+        {
+          "id": "not-militia-pikes",
+          "label": "Not Militia",
+          "cost": 3,
+          "appliesTo": [
+            "dlfr-pikes"
+          ],
+          "removeSpecial": [
+            "Militia"
+          ]
+        },
+        {
+          "id": "reliable-pikes",
+          "label": "Reliable",
+          "cost": 4,
+          "appliesTo": [
+            "dlfr-pikes"
+          ],
+          "addSpecial": [
+            "Reliable"
+          ]
+        },
+        {
+          "id": "armoured-front-ranks-pikes",
+          "label": "Armoured Front Ranks",
+          "cost": 3,
+          "appliesTo": [
+            "dlfr-pikes"
+          ],
+          "addSpecial": [
+            "Armoured Front Ranks"
+          ]
+        },
+        {
+          "id": "arquebusiers-forward-pikes",
+          "label": "Arquebusiers Forward!",
+          "cost": 1,
+          "appliesTo": [
+            "dlfr-pikes"
+          ],
+          "addSpecial": [
+            "Arquebusiers Forward!"
+          ]
+        },
+        {
+          "id": "swordsmen-forward-pikes",
+          "label": "Swordsmen Forward!",
+          "cost": 2,
+          "appliesTo": [
+            "dlfr-pikes"
+          ],
+          "addSpecial": [
+            "Swordsmen Forward!"
+          ]
+        },
+        {
+          "id": "arquebuses-infantry",
+          "label": "Arquebuses instead of crossbows (free)",
+          "cost": 0,
+          "appliesTo": [
+            "dlfr-infantry"
+          ],
+          "group": "weapon",
+          "removeSpecial": [
+            "Crossbows"
+          ]
+        },
+        {
+          "id": "not-militia-infantry",
+          "label": "Not Militia",
+          "cost": 3,
+          "appliesTo": [
+            "dlfr-infantry"
+          ],
+          "removeSpecial": [
+            "Militia"
+          ]
+        },
+        {
+          "id": "reliable-infantry",
+          "label": "Reliable",
+          "cost": 4,
+          "appliesTo": [
+            "dlfr-infantry"
+          ],
+          "addSpecial": [
+            "Reliable"
+          ]
+        },
+        {
+          "id": "large-swiss-pikes",
+          "label": "Large",
+          "cost": 6,
+          "appliesTo": [
+            "dlfr-swiss-pikes"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "eager-swiss-pikes",
+          "label": "Eager",
+          "cost": 3,
+          "appliesTo": [
+            "dlfr-swiss-pikes"
+          ],
+          "addSpecial": [
+            "Eager"
+          ]
+        },
+        {
+          "id": "armoured-front-ranks-swiss-pikes",
+          "label": "Armoured Front Ranks",
+          "cost": 3,
+          "appliesTo": [
+            "dlfr-swiss-pikes"
+          ],
+          "addSpecial": [
+            "Armoured Front Ranks"
+          ]
+        },
+        {
+          "id": "arquebuses-swiss-crossbows",
+          "label": "Arquebuses instead of crossbows (free)",
+          "cost": 0,
+          "appliesTo": [
+            "dlfr-swiss-crossbows"
+          ],
+          "group": "weapon",
+          "removeSpecial": [
+            "Crossbows"
+          ]
+        },
+        {
+          "id": "mercenary-italian-men-at-arms",
+          "label": "Mercenary (contracted)",
+          "cost": -3,
+          "appliesTo": [
+            "dlfr-italian-men-at-arms"
+          ],
+          "addSpecial": [
+            "Mercenary"
+          ]
+        },
+        {
+          "id": "arquebuses-italian-light-horse",
+          "label": "Arquebuses instead of crossbows (free)",
+          "cost": 0,
+          "appliesTo": [
+            "dlfr-italian-light-horse"
+          ],
+          "group": "weapon",
+          "removeSpecial": [
+            "Crossbows"
+          ]
+        },
+        {
+          "id": "not-mercenary-italian-light-horse",
+          "label": "Not Mercenary (state-retained)",
+          "cost": 3,
+          "appliesTo": [
+            "dlfr-italian-light-horse"
+          ],
+          "removeSpecial": [
+            "Mercenary"
+          ]
+        },
+        {
+          "id": "lances-stradiots",
+          "label": "Lances instead of javelins (Shooting 0)",
+          "cost": -1,
+          "appliesTo": [
+            "dlfr-stradiots"
+          ],
+          "group": "weapon"
+        },
+        {
+          "id": "bows-stradiots",
+          "label": "Bows instead of javelins",
+          "cost": 2,
+          "appliesTo": [
+            "dlfr-stradiots"
+          ],
+          "group": "weapon"
+        },
+        {
+          "id": "mercenary-stradiots",
+          "label": "Mercenary (contracted)",
+          "cost": -3,
+          "appliesTo": [
+            "dlfr-stradiots"
+          ],
+          "addSpecial": [
+            "Mercenary"
+          ]
+        },
+        {
+          "id": "not-mercenary-italian-arquebusiers",
+          "label": "Not Mercenary (state-retained)",
+          "cost": 3,
+          "appliesTo": [
+            "dlfr-italian-arquebusiers"
+          ],
+          "removeSpecial": [
+            "Mercenary"
+          ]
+        },
+        {
+          "id": "large-landsknecht-pikes",
+          "label": "Large",
+          "cost": 6,
+          "appliesTo": [
+            "dlfr-landsknecht-pikes"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "eager-landsknecht-pikes",
+          "label": "Eager",
+          "cost": 3,
+          "appliesTo": [
+            "dlfr-landsknecht-pikes"
+          ],
+          "addSpecial": [
+            "Eager"
+          ]
+        },
+        {
+          "id": "armoured-front-ranks-landsknecht-pikes",
+          "label": "Armoured Front Ranks",
+          "cost": 3,
+          "appliesTo": [
+            "dlfr-landsknecht-pikes"
+          ],
+          "addSpecial": [
+            "Armoured Front Ranks"
+          ]
+        },
+        {
+          "id": "stubborn-landsknecht-pikes",
+          "label": "Stubborn",
+          "cost": 5,
+          "appliesTo": [
+            "dlfr-landsknecht-pikes"
+          ],
+          "addSpecial": [
+            "Stubborn"
+          ]
+        },
+        {
+          "id": "tough-fighters-landsknecht-pikes",
+          "label": "Tough Fighters",
+          "cost": 1,
+          "appliesTo": [
+            "dlfr-landsknecht-pikes"
+          ],
+          "addSpecial": [
+            "Tough Fighters"
+          ]
+        },
+        {
+          "id": "not-mercenary-landsknecht-pikes",
+          "label": "Not Mercenary (landsknechts)",
+          "cost": 3,
+          "appliesTo": [
+            "dlfr-landsknecht-pikes"
+          ],
+          "removeSpecial": [
+            "Mercenary"
+          ]
+        },
+        {
+          "id": "not-mercenary-landsknecht-arquebusiers",
+          "label": "Not Mercenary (state-retained)",
+          "cost": 3,
+          "appliesTo": [
+            "dlfr-landsknecht-arquebusiers"
+          ],
+          "removeSpecial": [
+            "Mercenary"
+          ]
+        }
+      ]
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "dlfr-gendarmes"
+      ],
+      "max": 4,
+      "label": "Gendarmes d'Ordonnance"
+    },
+    {
+      "unitIds": [
+        "dlfr-archers"
+      ],
+      "max": 4,
+      "label": "Archers d'Ordonnance"
+    },
+    {
+      "unitIds": [
+        "dlfr-infantry"
+      ],
+      "max": 4,
+      "label": "French Infantry"
+    },
+    {
+      "unitIds": [
+        "dlfr-mortar"
+      ],
+      "max": 2,
+      "label": "Siege Artillery"
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "dlfr-swiss-crossbows"
+      ],
+      "perUnitIds": [
+        "dlfr-swiss-pikes"
+      ],
+      "ratio": 1,
+      "each": 1,
+      "perLabel": "unit of Swiss pikemen",
+      "label": "Swiss Crossbowmen or Arquebusiers"
+    },
+    {
+      "capUnitIds": [
+        "dlfr-landsknecht-arquebusiers"
+      ],
+      "perUnitIds": [
+        "dlfr-landsknecht-pikes"
+      ],
+      "ratio": 1,
+      "each": 1,
+      "perLabel": "unit of mercenary pikemen",
+      "label": "Landsknecht or other Mercenary Arquebusiers"
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "A Pike & Shotte army has no set battalia: each battalia commander leads whatever Horse, Foot and Ordnance you give him, so the builder lets every battalia take any number of each, and checks the book's limits across the army.",
+    "The overall commander's Command Rating is rolled before the battle; the builder counts him at the rating he's most likely to roll.",
+    "The dramatis personae may lead the army or a battalia: pick one as the overall commander's or a battalia commander's rating. They cost what the book prices them at, in place of the commander's points.",
+    "Upgrades that change a unit's weapons or stats (arquebuses for crossbows, lances for javelins) are priced as the book prices them; the builder doesn't change the unit's stats.",
+    "Command: all the gendarmes fight together under the overall commander; French and Swiss pike each in their own battalia; landsknechts and mercenaries may share one with Italian arquebusiers; Italian light horse and stradiots fight together.",
+    "If any gendarmes take the Composite Formation, the army can't have Archers d'Ordonnance.",
+    "French infantry: up to four with crossbows or two with arquebuses if no French pike are fielded, and only one with arquebuses if the French pike form a keil. The builder checks four at most.",
+    "One unit of Swiss crossbowmen or arquebusiers per unit of Swiss pike, and one landsknecht arquebusier unit per mercenary pike block; only one of either if their pike form a keil.",
+    "The book's optional halberdiers, dismounted men-at-arms and infantry skirmishers (page 37), used only where the players agree, aren't in the builder."
+  ],
+  "specialRules": [
+    "Massed-pike keil: two or more pike blocks of one battalia may form a keil with a formation change, and move and fight as one: a free move if its order fails, +1 morale save against shooting and in combat, casualties spread across its blocks, but +1 to hit it. Keils and separate pike blocks can't be mixed in one army (page 27).",
+    "Armoured Front Ranks (+3): +1 morale save in the first round of combat, and against non-gunpowder missiles from the front, until shaken or disordered.",
+    "Arquebusiers Forward! (+1): the pike block gains Shooting 1 for closing fire. Swordsmen Forward! (+2): an extra combat die, and -1 to the enemy's morale save, once a melee.",
+    "Composite Formation: heavy cavalry backed by lighter horsemen in its rear ranks; it fights with the heavy profile until shaken, disordered or at half its Stamina in casualties, and then with the lighter one.",
+    "No money, no Swiss: the book's mercenaries may desert if unpaid, as the Mercenary rule says."
+  ]
+}

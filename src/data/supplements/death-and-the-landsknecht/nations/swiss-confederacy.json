@@ -1,0 +1,415 @@
+{
+  "id": "swiss-confederacy",
+  "name": "Swiss",
+  "blurb": "The Confederation's armies of the Swabian War and the wars for Milan: pike keils of the vorhut, gewaltshaufen and nachhut, screened by crossbowmen and halberdiers, and feared across Europe.",
+  "flagFile": "/flags/swiss-confederacy.svg",
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "units": [
+    {
+      "id": "dlsw-overall",
+      "name": "Overall Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Arnold Winkelried (Command Rating 9)",
+          "cost": 50,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Arnold Winkelried",
+          "special": [
+            "Tough Fighter: a unit he fights with in the front rank may re-roll one failed hand-to-hand attack each turn."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlsw-commander",
+      "name": "Battalia Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "special": [
+        "An Infantry/Artillery or a Cavalry Commander: pick which as his rating"
+      ],
+      "variants": [
+        {
+          "label": "Infantry/Artillery Commander, Command Rating 8",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Cavalry Commander, Command Rating 7",
+          "cost": 20,
+          "staffRating": 7
+        },
+        {
+          "label": "Arnold Winkelried (Command Rating 9)",
+          "cost": 50,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Arnold Winkelried",
+          "special": [
+            "Tough Fighter: a unit he fights with in the front rank may re-roll one failed hand-to-hand attack each turn."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlsw-light-horse",
+      "name": "Swiss Light Horse",
+      "category": "Cavalry",
+      "type": "Light Cavalry",
+      "armament": "Crossbow",
+      "handToHand": "7",
+      "shooting": "1",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "Fire and Evade"
+      ],
+      "cost": 35
+    },
+    {
+      "id": "dlsw-milanese",
+      "name": "Milanese Men-at-Arms",
+      "category": "Cavalry",
+      "type": "Heavy Cavalry",
+      "armament": "Lance, Sword",
+      "handToHand": "6",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "Heavy Cavalry +1",
+        "Lancers",
+        "Small"
+      ],
+      "cost": 45
+    },
+    {
+      "id": "dlsw-pikes",
+      "name": "Swiss Pikemen",
+      "category": "Infantry",
+      "type": "Infantry Pike Block",
+      "armament": "Pike",
+      "handToHand": "7",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Elite 4+",
+        "Hedgehog",
+        "Ferocious Charge"
+      ],
+      "cost": 44
+    },
+    {
+      "id": "dlsw-halberdiers",
+      "name": "Swiss Halberdiers",
+      "category": "Infantry",
+      "type": "Infantry Battle Line",
+      "armament": "Halberd",
+      "handToHand": "6",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Double-Handed Infantry Arms",
+        "Elite 4+",
+        "Ferocious Charge"
+      ],
+      "cost": 45
+    },
+    {
+      "id": "dlsw-crossbows",
+      "name": "Swiss Crossbowmen/Arquebusiers",
+      "category": "Infantry",
+      "type": "Infantry Battle Line",
+      "armament": "Crossbow",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4+",
+      "stamina": "3",
+      "cost": 32
+    },
+    {
+      "id": "dlsw-light-gun",
+      "name": "Light Gun",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Light Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 17
+    }
+  ],
+  "brigades": [
+    {
+      "id": "dlsw-battalia",
+      "name": "Battalia",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "dlsw-commander",
+      "slots": [
+        {
+          "label": "Horse",
+          "unitIds": [
+            "dlsw-light-horse",
+            "dlsw-milanese"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Foot",
+          "unitIds": [
+            "dlsw-pikes",
+            "dlsw-halberdiers",
+            "dlsw-crossbows"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Ordnance",
+          "unitIds": [
+            "dlsw-light-gun"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "options": [
+        {
+          "id": "arquebuses-light-horse",
+          "label": "Arquebuses instead of crossbows (free)",
+          "cost": 0,
+          "appliesTo": [
+            "dlsw-light-horse"
+          ],
+          "group": "weapon",
+          "removeSpecial": [
+            "Crossbows"
+          ]
+        },
+        {
+          "id": "skirmish-light-horse",
+          "label": "Skirmish (free)",
+          "cost": 0,
+          "appliesTo": [
+            "dlsw-light-horse"
+          ],
+          "addSpecial": [
+            "Skirmish"
+          ]
+        },
+        {
+          "id": "standard-milanese",
+          "label": "Standard size",
+          "cost": 6,
+          "appliesTo": [
+            "dlsw-milanese"
+          ],
+          "group": "size",
+          "size": "standard"
+        },
+        {
+          "id": "large-pikes",
+          "label": "Large",
+          "cost": 6,
+          "appliesTo": [
+            "dlsw-pikes"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "eager-pikes",
+          "label": "Eager",
+          "cost": 3,
+          "appliesTo": [
+            "dlsw-pikes"
+          ],
+          "addSpecial": [
+            "Eager"
+          ]
+        },
+        {
+          "id": "armoured-front-ranks-pikes",
+          "label": "Armoured Front Ranks",
+          "cost": 3,
+          "appliesTo": [
+            "dlsw-pikes"
+          ],
+          "addSpecial": [
+            "Armoured Front Ranks"
+          ]
+        },
+        {
+          "id": "stubborn-pikes",
+          "label": "Stubborn",
+          "cost": 5,
+          "appliesTo": [
+            "dlsw-pikes"
+          ],
+          "addSpecial": [
+            "Stubborn"
+          ]
+        },
+        {
+          "id": "tough-fighters-pikes",
+          "label": "Tough Fighters",
+          "cost": 1,
+          "appliesTo": [
+            "dlsw-pikes"
+          ],
+          "addSpecial": [
+            "Tough Fighters"
+          ]
+        },
+        {
+          "id": "arquebusiers-forward-pikes",
+          "label": "Arquebusiers Forward!",
+          "cost": 1,
+          "appliesTo": [
+            "dlsw-pikes"
+          ],
+          "addSpecial": [
+            "Arquebusiers Forward!"
+          ]
+        },
+        {
+          "id": "swordsmen-forward-pikes",
+          "label": "Swordsmen Forward!",
+          "cost": 2,
+          "appliesTo": [
+            "dlsw-pikes"
+          ],
+          "addSpecial": [
+            "Swordsmen Forward!"
+          ]
+        },
+        {
+          "id": "bad-war-pikes",
+          "label": "Bad War",
+          "cost": 0,
+          "appliesTo": [
+            "dlsw-pikes"
+          ],
+          "addSpecial": [
+            "Bad War"
+          ]
+        },
+        {
+          "id": "blood-flag-pikes",
+          "label": "Blood Flag",
+          "cost": 2,
+          "appliesTo": [
+            "dlsw-pikes"
+          ],
+          "addSpecial": [
+            "Blood Flag"
+          ]
+        },
+        {
+          "id": "arquebuses-crossbows",
+          "label": "Arquebuses instead of crossbows (free)",
+          "cost": 0,
+          "appliesTo": [
+            "dlsw-crossbows"
+          ],
+          "group": "weapon",
+          "removeSpecial": [
+            "Crossbows"
+          ]
+        }
+      ]
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "dlsw-light-horse"
+      ],
+      "max": 2,
+      "label": "Swiss Light Horse"
+    },
+    {
+      "unitIds": [
+        "dlsw-milanese"
+      ],
+      "max": 2,
+      "label": "Milanese Men-at-Arms"
+    },
+    {
+      "unitIds": [
+        "dlsw-light-gun"
+      ],
+      "max": 2,
+      "label": "Light Gun"
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "dlsw-halberdiers"
+      ],
+      "perUnitIds": [
+        "dlsw-pikes"
+      ],
+      "ratio": 1,
+      "each": 1,
+      "perLabel": "pike block",
+      "label": "Swiss Halberdiers"
+    },
+    {
+      "capUnitIds": [
+        "dlsw-crossbows"
+      ],
+      "perUnitIds": [
+        "dlsw-pikes"
+      ],
+      "ratio": 1,
+      "each": 1,
+      "perLabel": "pike block",
+      "label": "Swiss Crossbowmen/Arquebusiers"
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "A Pike & Shotte army has no set battalia: each battalia commander leads whatever Horse, Foot and Ordnance you give him, so the builder lets every battalia take any number of each, and checks the book's limits across the army.",
+    "The overall commander's Command Rating is rolled before the battle; the builder counts him at the rating he's most likely to roll.",
+    "The dramatis personae may lead the army or a battalia: pick one as the overall commander's or a battalia commander's rating. They cost what the book prices them at, in place of the commander's points.",
+    "Upgrades that change a unit's weapons or stats (arquebuses for crossbows, lances for javelins) are priced as the book prices them; the builder doesn't change the unit's stats.",
+    "Command: the army forms three battalias, the vorhut (vanguard), gewaltshaufen (main body) and nachhut (rearguard). The main body and rearguard each need at least two pike units with their missile and halberdier support; the vanguard may be halberdiers, missile troops, light horse and pike. Every unit of a battalia keeps within 6\" of the rest.",
+    "A fourth battalia of Milanese allies may be formed, under a Milanese cavalry commander, with no Swiss in it and none of them in the Swiss battalias.",
+    "One unit of halberdiers and one of crossbowmen or arquebusiers per pike block. If the pike form keils, at least half the halberdiers and two thirds of the missile troops go in the vorhut.",
+    "Up to two light guns in the army."
+  ],
+  "specialRules": [
+    "Massed-pike keil: two or more pike blocks of one battalia may form a keil with a formation change, and move and fight as one: a free move if its order fails, +1 morale save against shooting and in combat, casualties spread across its blocks, but +1 to hit it. Keils and separate pike blocks can't be mixed in one army (page 27).",
+    "Armoured Front Ranks (+3): +1 morale save in the first round of combat, and against non-gunpowder missiles from the front, until shaken or disordered.",
+    "Arquebusiers Forward! (+1): the pike block gains Shooting 1 for closing fire. Swordsmen Forward! (+2): an extra combat die, and -1 to the enemy's morale save, once a melee.",
+    "Bad War (free, if both players agree): Swiss and landsknecht pike and double-handed units re-roll every failed combat attack against each other.",
+    "Blood Flag (+2, landsknechts and Swiss): Ferocious Charge on its first charge of the game, but its target gains +1 to the combat result in that first round."
+  ]
+}

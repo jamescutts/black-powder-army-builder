@@ -1,0 +1,787 @@
+{
+  "id": "german-imperial",
+  "name": "German",
+  "blurb": "The Holy Roman Empire under Maximilian I, and the armies of the German princes and cities: landsknechts, the Emperor's own answer to the Swiss, with knights, reiter and city militia.",
+  "flagFile": "/flags/reichsadler.svg",
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "periods": [
+    {
+      "id": "imperial",
+      "label": "The Emperor's army",
+      "years": ""
+    },
+    {
+      "id": "princes",
+      "label": "German princes and city states",
+      "years": ""
+    }
+  ],
+  "periodRequired": true,
+  "units": [
+    {
+      "id": "dlge-overall",
+      "name": "Overall Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Emperor Maximilian I (Command Rating 9)",
+          "cost": 70,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Emperor Maximilian I",
+          "special": [
+            "The Last Knight: a pike block he joins becomes Brave and Steady, and gains 1 Stamina."
+          ],
+          "periods": [
+            "imperial"
+          ]
+        },
+        {
+          "label": "Götz von Berlichingen (Command Rating 8)",
+          "cost": 50,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Götz von Berlichingen",
+          "special": [
+            "Stubborn: a unit he joins gains Stubborn."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlge-commander",
+      "name": "Battalia Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "special": [
+        "Leads infantry, cavalry or artillery"
+      ],
+      "variants": [
+        {
+          "label": "Infantry/Cavalry/Artillery Commander, Command Rating 8",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Emperor Maximilian I (Command Rating 9)",
+          "cost": 70,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Emperor Maximilian I",
+          "special": [
+            "The Last Knight: a pike block he joins becomes Brave and Steady, and gains 1 Stamina."
+          ],
+          "periods": [
+            "imperial"
+          ]
+        },
+        {
+          "label": "Götz von Berlichingen (Command Rating 8)",
+          "cost": 50,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Götz von Berlichingen",
+          "special": [
+            "Stubborn: a unit he joins gains Stubborn."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlge-household-knights",
+      "name": "Household Knights",
+      "category": "Cavalry",
+      "type": "Heavy Cavalry",
+      "armament": "Lance, Mace, Sword",
+      "handToHand": "9",
+      "morale": "3+",
+      "stamina": "4",
+      "special": [
+        "Heavy Cavalry D3",
+        "Elite 4+"
+      ],
+      "cost": 64
+    },
+    {
+      "id": "dlge-men-at-arms",
+      "name": "Men-at-Arms and Lesser Knights",
+      "category": "Cavalry",
+      "type": "Heavy Cavalry",
+      "armament": "Lance, Sword",
+      "handToHand": "8",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Heavy Cavalry +1"
+      ],
+      "cost": 48
+    },
+    {
+      "id": "dlge-local-horse",
+      "name": "Locally Raised Horse",
+      "category": "Cavalry",
+      "type": "Cavalry",
+      "armament": "Spear, Sword",
+      "handToHand": "6",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "3",
+      "cost": 33
+    },
+    {
+      "id": "dlge-reiter",
+      "name": "Reiter",
+      "category": "Cavalry",
+      "type": "Cavalry",
+      "armament": "Spear, Pistol, Sword",
+      "handToHand": "8",
+      "shooting": "1",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "Fire and Evade"
+      ],
+      "cost": 43
+    },
+    {
+      "id": "dlge-light-horse",
+      "name": "Skirmishing Light Horse",
+      "category": "Cavalry",
+      "type": "Light Cavalry Skirmishers",
+      "armament": "Javelin, Sword, Shield",
+      "handToHand": "6",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Fire and Evade"
+      ],
+      "cost": 35
+    },
+    {
+      "id": "dlge-mercenary-light-horse",
+      "name": "Mercenary Light Horse",
+      "category": "Cavalry",
+      "type": "Light Cavalry",
+      "armament": "Crossbow",
+      "handToHand": "6",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Mercenary"
+      ],
+      "cost": 31
+    },
+    {
+      "id": "dlge-landsknecht-pikes",
+      "name": "Landsknecht and other Mercenary Pikemen",
+      "category": "Infantry",
+      "type": "Infantry Pike Block",
+      "armament": "Pike",
+      "handToHand": "6",
+      "shooting": "1",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Hedgehog",
+        "Mercenary"
+      ],
+      "cost": 32
+    },
+    {
+      "id": "dlge-landsknecht-arquebusiers",
+      "name": "Landsknecht and other Mercenary Arquebusiers",
+      "category": "Infantry",
+      "type": "Infantry Battle Line",
+      "armament": "Arquebus",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "4",
+      "special": [
+        "Mercenary"
+      ],
+      "cost": 22
+    },
+    {
+      "id": "dlge-city-militia",
+      "name": "City Militia",
+      "category": "Infantry",
+      "type": "Infantry Battle Line",
+      "armament": "Halberds, Spears, Swords, Shields",
+      "handToHand": "6",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Double-Handed Infantry Arms",
+        "Militia"
+      ],
+      "cost": 33
+    },
+    {
+      "id": "dlge-city-crossbows",
+      "name": "City Militia Crossbowmen/Arquebusiers",
+      "category": "Infantry",
+      "type": "Infantry Battle Line",
+      "armament": "Crossbow",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Crossbows",
+        "Militia"
+      ],
+      "cost": 27
+    },
+    {
+      "id": "dlge-city-pikes",
+      "name": "City-hired Mercenary Pikemen",
+      "category": "Infantry",
+      "type": "Infantry Pike Block",
+      "armament": "Pike",
+      "handToHand": "6",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Hedgehog",
+        "Mercenary"
+      ],
+      "cost": 31
+    },
+    {
+      "id": "dlge-italian-men-at-arms",
+      "name": "Italian Men-at-Arms",
+      "category": "Cavalry",
+      "type": "Heavy Cavalry",
+      "armament": "Lance, Sword",
+      "handToHand": "8",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Heavy Cavalry +1"
+      ],
+      "cost": 48
+    },
+    {
+      "id": "dlge-italian-light-horse",
+      "name": "Italian Light Horse",
+      "category": "Cavalry",
+      "type": "Light Horse",
+      "armament": "Crossbow",
+      "handToHand": "6",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Mercenary"
+      ],
+      "cost": 31
+    },
+    {
+      "id": "dlge-stradiots",
+      "name": "Stradiots",
+      "category": "Cavalry",
+      "type": "Light Cavalry Skirmishers",
+      "armament": "Javelin, Sword, Shield",
+      "handToHand": "6",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Fire and Evade",
+        "Mercenary"
+      ],
+      "cost": 32
+    },
+    {
+      "id": "dlge-italian-arquebusiers",
+      "name": "Italian Arquebusiers",
+      "category": "Infantry",
+      "type": "Infantry Battle Line",
+      "armament": "Arquebus",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "4",
+      "special": [
+        "Mercenary"
+      ],
+      "cost": 26
+    },
+    {
+      "id": "dlge-light-gun",
+      "name": "Light Gun",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Light Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 17
+    },
+    {
+      "id": "dlge-medium-gun",
+      "name": "Medium Gun",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Medium Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 21
+    },
+    {
+      "id": "dlge-heavy-gun",
+      "name": "Heavy Gun",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Heavy Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 25
+    },
+    {
+      "id": "dlge-mortar",
+      "name": "Siege Artillery",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Mortar",
+      "handToHand": "1",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 25
+    }
+  ],
+  "brigades": [
+    {
+      "id": "dlge-battalia",
+      "name": "Battalia",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "dlge-commander",
+      "slots": [
+        {
+          "label": "Horse",
+          "unitIds": [
+            "dlge-household-knights",
+            "dlge-men-at-arms",
+            "dlge-local-horse",
+            "dlge-reiter",
+            "dlge-light-horse",
+            "dlge-mercenary-light-horse",
+            "dlge-italian-men-at-arms",
+            "dlge-italian-light-horse",
+            "dlge-stradiots"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Foot",
+          "unitIds": [
+            "dlge-landsknecht-pikes",
+            "dlge-landsknecht-arquebusiers",
+            "dlge-city-militia",
+            "dlge-city-crossbows",
+            "dlge-city-pikes",
+            "dlge-italian-arquebusiers"
+          ],
+          "min": 0,
+          "max": 99,
+          "unitPeriods": {
+            "dlge-city-militia": [
+              "princes"
+            ],
+            "dlge-city-crossbows": [
+              "princes"
+            ],
+            "dlge-city-pikes": [
+              "princes"
+            ]
+          }
+        },
+        {
+          "label": "Ordnance",
+          "unitIds": [
+            "dlge-light-gun",
+            "dlge-medium-gun",
+            "dlge-heavy-gun",
+            "dlge-mortar"
+          ],
+          "min": 0,
+          "max": 99,
+          "unitGroupLimits": [
+            {
+              "unitIds": [
+                "dlge-light-gun",
+                "dlge-medium-gun",
+                "dlge-heavy-gun"
+              ],
+              "max": 2,
+              "label": "artillery pieces"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "large-men-at-arms",
+          "label": "Large",
+          "cost": 6,
+          "appliesTo": [
+            "dlge-men-at-arms"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "composite-men-at-arms",
+          "label": "Composite Formation (no locally raised horse in the army)",
+          "cost": -8,
+          "appliesTo": [
+            "dlge-men-at-arms"
+          ],
+          "sizeCost": {
+            "large": -10
+          },
+          "addSpecial": [
+            "Composite Formation"
+          ]
+        },
+        {
+          "id": "large-reiter",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "dlge-reiter"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "arquebuses-mercenary-light-horse",
+          "label": "Arquebuses instead of crossbows (free)",
+          "cost": 0,
+          "appliesTo": [
+            "dlge-mercenary-light-horse"
+          ],
+          "group": "weapon",
+          "removeSpecial": [
+            "Crossbows"
+          ]
+        },
+        {
+          "id": "halbbuchsen-mercenary-light-horse",
+          "label": "Halbbüchsenschützen: heavily armoured handgunners (Hand-to-Hand 7, Stamina 4, Cavalry, may skirmish)",
+          "cost": 9,
+          "appliesTo": [
+            "dlge-mercenary-light-horse"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          }
+        },
+        {
+          "id": "large-landsknecht-pikes",
+          "label": "Large",
+          "cost": 6,
+          "appliesTo": [
+            "dlge-landsknecht-pikes"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "eager-landsknecht-pikes",
+          "label": "Eager",
+          "cost": 3,
+          "appliesTo": [
+            "dlge-landsknecht-pikes"
+          ],
+          "addSpecial": [
+            "Eager"
+          ]
+        },
+        {
+          "id": "armoured-front-ranks-landsknecht-pikes",
+          "label": "Armoured Front Ranks",
+          "cost": 3,
+          "appliesTo": [
+            "dlge-landsknecht-pikes"
+          ],
+          "addSpecial": [
+            "Armoured Front Ranks"
+          ]
+        },
+        {
+          "id": "stubborn-landsknecht-pikes",
+          "label": "Stubborn",
+          "cost": 5,
+          "appliesTo": [
+            "dlge-landsknecht-pikes"
+          ],
+          "addSpecial": [
+            "Stubborn"
+          ]
+        },
+        {
+          "id": "tough-fighters-landsknecht-pikes",
+          "label": "Tough Fighters",
+          "cost": 1,
+          "appliesTo": [
+            "dlge-landsknecht-pikes"
+          ],
+          "addSpecial": [
+            "Tough Fighters"
+          ]
+        },
+        {
+          "id": "arquebusiers-forward-landsknecht-pikes",
+          "label": "Arquebusiers Forward!",
+          "cost": 1,
+          "appliesTo": [
+            "dlge-landsknecht-pikes"
+          ],
+          "addSpecial": [
+            "Arquebusiers Forward!"
+          ]
+        },
+        {
+          "id": "swordsmen-forward-landsknecht-pikes",
+          "label": "Swordsmen Forward!",
+          "cost": 2,
+          "appliesTo": [
+            "dlge-landsknecht-pikes"
+          ],
+          "addSpecial": [
+            "Swordsmen Forward!"
+          ]
+        },
+        {
+          "id": "bad-war-landsknecht-pikes",
+          "label": "Bad War",
+          "cost": 0,
+          "appliesTo": [
+            "dlge-landsknecht-pikes"
+          ],
+          "addSpecial": [
+            "Bad War"
+          ]
+        },
+        {
+          "id": "blood-flag-landsknecht-pikes",
+          "label": "Blood Flag",
+          "cost": 2,
+          "appliesTo": [
+            "dlge-landsknecht-pikes"
+          ],
+          "addSpecial": [
+            "Blood Flag"
+          ]
+        },
+        {
+          "id": "not-mercenary-landsknecht-pikes",
+          "label": "Not Mercenary (landsknechts)",
+          "cost": 3,
+          "appliesTo": [
+            "dlge-landsknecht-pikes"
+          ],
+          "removeSpecial": [
+            "Mercenary"
+          ]
+        },
+        {
+          "id": "not-mercenary-landsknecht-arquebusiers",
+          "label": "Not Mercenary (state-retained)",
+          "cost": 3,
+          "appliesTo": [
+            "dlge-landsknecht-arquebusiers"
+          ],
+          "removeSpecial": [
+            "Mercenary"
+          ]
+        },
+        {
+          "id": "reliable-city-militia",
+          "label": "Reliable in place of Militia",
+          "cost": 7,
+          "appliesTo": [
+            "dlge-city-militia"
+          ],
+          "addSpecial": [
+            "Reliable"
+          ],
+          "removeSpecial": [
+            "Militia"
+          ]
+        },
+        {
+          "id": "arquebuses-city-crossbows",
+          "label": "Arquebuses instead of crossbows (free)",
+          "cost": 0,
+          "appliesTo": [
+            "dlge-city-crossbows"
+          ],
+          "group": "weapon",
+          "removeSpecial": [
+            "Crossbows"
+          ]
+        },
+        {
+          "id": "reliable-city-crossbows",
+          "label": "Reliable in place of Militia",
+          "cost": 7,
+          "appliesTo": [
+            "dlge-city-crossbows"
+          ],
+          "addSpecial": [
+            "Reliable"
+          ],
+          "removeSpecial": [
+            "Militia"
+          ]
+        },
+        {
+          "id": "large-city-pikes",
+          "label": "Large",
+          "cost": 6,
+          "appliesTo": [
+            "dlge-city-pikes"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "mercenary-italian-men-at-arms",
+          "label": "Mercenary (contracted)",
+          "cost": -3,
+          "appliesTo": [
+            "dlge-italian-men-at-arms"
+          ],
+          "addSpecial": [
+            "Mercenary"
+          ]
+        },
+        {
+          "id": "arquebuses-italian-light-horse",
+          "label": "Arquebuses instead of crossbows (free)",
+          "cost": 0,
+          "appliesTo": [
+            "dlge-italian-light-horse"
+          ],
+          "group": "weapon",
+          "removeSpecial": [
+            "Crossbows"
+          ]
+        },
+        {
+          "id": "lances-stradiots",
+          "label": "Lances instead of javelins (Shooting 0)",
+          "cost": -1,
+          "appliesTo": [
+            "dlge-stradiots"
+          ],
+          "group": "weapon"
+        },
+        {
+          "id": "bows-stradiots",
+          "label": "Bows instead of javelins",
+          "cost": 2,
+          "appliesTo": [
+            "dlge-stradiots"
+          ],
+          "group": "weapon"
+        }
+      ]
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "dlge-household-knights"
+      ],
+      "max": 1,
+      "label": "Household Knights"
+    },
+    {
+      "unitIds": [
+        "dlge-italian-arquebusiers"
+      ],
+      "max": 2,
+      "label": "Italian Arquebusiers"
+    },
+    {
+      "unitIds": [
+        "dlge-mortar"
+      ],
+      "max": 1,
+      "label": "Siege Artillery"
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "dlge-landsknecht-arquebusiers"
+      ],
+      "perUnitIds": [
+        "dlge-landsknecht-pikes"
+      ],
+      "ratio": 1,
+      "each": 1,
+      "perLabel": "unit of mercenary pikemen",
+      "label": "Landsknecht and other Mercenary Arquebusiers"
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "A Pike & Shotte army has no set battalia: each battalia commander leads whatever Horse, Foot and Ordnance you give him, so the builder lets every battalia take any number of each, and checks the book's limits across the army.",
+    "The overall commander's Command Rating is rolled before the battle; the builder counts him at the rating he's most likely to roll.",
+    "The dramatis personae may lead the army or a battalia: pick one as the overall commander's or a battalia commander's rating. They cost what the book prices them at, in place of the commander's points.",
+    "Upgrades that change a unit's weapons or stats (arquebuses for crossbows, lances for javelins) are priced as the book prices them; the builder doesn't change the unit's stats.",
+    "Command: landsknechts fight in their own battalias, and so do Italian allies and mercenaries. The household knights (one unit) must be in the overall commander's battalia.",
+    "City militia serve only the princes and city states, not the Emperor.",
+    "If any men-at-arms take the Composite Formation (-8, or -10 if Large), the army can't have locally raised horse.",
+    "Reiter only from the 1530s. One mercenary light horse unit may be Halbbüchsenschützen.",
+    "One landsknecht arquebusier unit per mercenary pike block, or up to two if the pike form keils.",
+    "Maximilian leads the Emperor's army; Götz von Berlichingen the princes' and cities'.",
+    "The book's optional halberdiers, dismounted men-at-arms and infantry skirmishers (page 37), used only where the players agree, aren't in the builder."
+  ],
+  "specialRules": [
+    "Massed-pike keil: two or more pike blocks of one battalia may form a keil with a formation change, and move and fight as one: a free move if its order fails, +1 morale save against shooting and in combat, casualties spread across its blocks, but +1 to hit it. Keils and separate pike blocks can't be mixed in one army (page 27).",
+    "Armoured Front Ranks (+3): +1 morale save in the first round of combat, and against non-gunpowder missiles from the front, until shaken or disordered.",
+    "Arquebusiers Forward! (+1): the pike block gains Shooting 1 for closing fire. Swordsmen Forward! (+2): an extra combat die, and -1 to the enemy's morale save, once a melee.",
+    "Bad War (free, if both players agree): Swiss and landsknecht pike and double-handed units re-roll every failed combat attack against each other.",
+    "Blood Flag (+2, landsknechts and Swiss): Ferocious Charge on its first charge of the game, but its target gains +1 to the combat result in that first round.",
+    "Composite Formation: heavy cavalry backed by lighter horsemen in its rear ranks; it fights with the heavy profile until shaken, disordered or at half its Stamina in casualties, and then with the lighter one.",
+    "No money, no Swiss: the book's mercenaries may desert if unpaid, as the Mercenary rule says."
+  ]
+}

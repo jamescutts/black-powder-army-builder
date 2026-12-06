@@ -1,0 +1,586 @@
+{
+  "id": "english-1513",
+  "name": "English",
+  "blurb": "Henry VIII's armies of 1513: the invasion of France and the Battle of the Spurs, and Surrey's army that met the Scots at Flodden, mostly bill and longbow companies with the latest guns.",
+  "flagFile": "/flags/england.svg",
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "periods": [
+    {
+      "id": "france",
+      "label": "In France",
+      "years": "1513"
+    },
+    {
+      "id": "britain",
+      "label": "In Britain",
+      "years": "1513"
+    }
+  ],
+  "periodRequired": true,
+  "units": [
+    {
+      "id": "dlen-overall",
+      "name": "Overall Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "cost": 40,
+          "staffRating": 8
+        }
+      ]
+    },
+    {
+      "id": "dlen-commander",
+      "name": "Battalia Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "special": [
+        "Leads infantry, cavalry or artillery"
+      ],
+      "variants": [
+        {
+          "label": "Infantry/Cavalry/Artillery Commander, Command Rating 8",
+          "cost": 40,
+          "staffRating": 8
+        }
+      ]
+    },
+    {
+      "id": "dlen-pensioners",
+      "name": "Gentlemen Pensioners and the King's Entourage",
+      "category": "Cavalry",
+      "type": "Heavy Cavalry",
+      "armament": "Lance, Mace, Sword",
+      "handToHand": "7",
+      "morale": "3+",
+      "stamina": "3",
+      "special": [
+        "Heavy Cavalry D3",
+        "Elite 4+",
+        "Small"
+      ],
+      "cost": 56
+    },
+    {
+      "id": "dlen-burgundians",
+      "name": "Mercenary Burgundian Horse",
+      "category": "Cavalry",
+      "type": "Heavy Cavalry",
+      "armament": "Lance, Sword",
+      "handToHand": "8",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Heavy Cavalry +1",
+        "Mercenary"
+      ],
+      "cost": 45
+    },
+    {
+      "id": "dlen-demi-lances",
+      "name": "Demi-lances",
+      "category": "Cavalry",
+      "type": "Heavy Cavalry",
+      "armament": "Lance, Sword",
+      "handToHand": "6",
+      "morale": "3+",
+      "stamina": "3",
+      "special": [
+        "Heavy Cavalry +1",
+        "Small"
+      ],
+      "cost": 44
+    },
+    {
+      "id": "dlen-border-horse",
+      "name": "Border Staves, Reivers and other Light Horse",
+      "category": "Cavalry",
+      "type": "Cavalry",
+      "armament": "Spear, Sword, Shield",
+      "handToHand": "7",
+      "morale": "4+",
+      "stamina": "3",
+      "cost": 38
+    },
+    {
+      "id": "dlen-landsknecht-pikes",
+      "name": "Landsknechts and other Mercenary Pikemen",
+      "category": "Infantry",
+      "type": "Infantry Pike Block",
+      "armament": "Pike",
+      "handToHand": "6",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Hedgehog",
+        "Mercenary"
+      ],
+      "cost": 31
+    },
+    {
+      "id": "dlen-landsknecht-arquebusiers",
+      "name": "Landsknechts and other Mercenary Arquebusiers",
+      "category": "Infantry",
+      "type": "Infantry Battle Line",
+      "armament": "Arquebus",
+      "handToHand": "2",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Mercenary",
+        "Small"
+      ],
+      "cost": 20
+    },
+    {
+      "id": "dlen-gallowglass",
+      "name": "Enlisted Irish Gallowglass",
+      "category": "Infantry",
+      "type": "Infantry Battle Line",
+      "armament": "Double-handed Axe, Javelins",
+      "handToHand": "6",
+      "shooting": "1",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Double-Handed Infantry Arms",
+        "Ferocious Charge",
+        "Stubborn",
+        "Mercenary"
+      ],
+      "cost": 40
+    },
+    {
+      "id": "dlen-bonnachts",
+      "name": "Bonnachts",
+      "category": "Infantry",
+      "type": "Infantry Battle Line",
+      "armament": "Double-handed Axe, Javelins",
+      "handToHand": "4",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Double-Handed Infantry Arms",
+        "Mercenary"
+      ],
+      "cost": 25
+    },
+    {
+      "id": "dlen-kern",
+      "name": "Enlisted Irish Kern",
+      "category": "Infantry",
+      "type": "Infantry Skirmishers",
+      "armament": "Sword, Javelins",
+      "handToHand": "4",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Mercenary"
+      ],
+      "cost": 22
+    },
+    {
+      "id": "dlen-marines",
+      "name": "'Marines'",
+      "category": "Infantry",
+      "type": "Infantry Block",
+      "armament": "Bills or Halberds",
+      "handToHand": "6",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Double-Handed Infantry Arms"
+      ],
+      "cost": 36
+    },
+    {
+      "id": "dlen-bill-and-bow",
+      "name": "Bill and Longbow",
+      "category": "Infantry",
+      "type": "Infantry Battle Line",
+      "armament": "Bill, Longbow",
+      "handToHand": "6",
+      "shooting": "2",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Double-Handed Infantry Arms"
+      ],
+      "cost": 40
+    },
+    {
+      "id": "dlen-light-gun",
+      "name": "Light Gun",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Light Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 17
+    },
+    {
+      "id": "dlen-medium-gun",
+      "name": "Medium Gun",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Medium Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 21
+    },
+    {
+      "id": "dlen-heavy-gun",
+      "name": "Heavy Gun",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Heavy Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 25
+    },
+    {
+      "id": "dlen-mortar",
+      "name": "Siege Artillery",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Mortar",
+      "handToHand": "1",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 25
+    }
+  ],
+  "brigades": [
+    {
+      "id": "dlen-battalia",
+      "name": "Battalia",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "dlen-commander",
+      "slots": [
+        {
+          "label": "Horse",
+          "unitIds": [
+            "dlen-pensioners",
+            "dlen-burgundians",
+            "dlen-demi-lances",
+            "dlen-border-horse"
+          ],
+          "min": 0,
+          "max": 99,
+          "unitPeriods": {
+            "dlen-pensioners": [
+              "france"
+            ],
+            "dlen-burgundians": [
+              "france"
+            ]
+          }
+        },
+        {
+          "label": "Foot",
+          "unitIds": [
+            "dlen-landsknecht-pikes",
+            "dlen-landsknecht-arquebusiers",
+            "dlen-gallowglass",
+            "dlen-bonnachts",
+            "dlen-kern",
+            "dlen-marines",
+            "dlen-bill-and-bow"
+          ],
+          "min": 0,
+          "max": 99,
+          "unitPeriods": {
+            "dlen-landsknecht-pikes": [
+              "france"
+            ],
+            "dlen-landsknecht-arquebusiers": [
+              "france"
+            ],
+            "dlen-gallowglass": [
+              "france"
+            ],
+            "dlen-bonnachts": [
+              "france"
+            ],
+            "dlen-kern": [
+              "france"
+            ],
+            "dlen-marines": [
+              "britain"
+            ]
+          }
+        },
+        {
+          "label": "Ordnance",
+          "unitIds": [
+            "dlen-light-gun",
+            "dlen-medium-gun",
+            "dlen-heavy-gun",
+            "dlen-mortar"
+          ],
+          "min": 0,
+          "max": 99,
+          "unitPeriods": {
+            "dlen-heavy-gun": [
+              "france"
+            ],
+            "dlen-mortar": [
+              "france"
+            ]
+          },
+          "unitGroupLimits": [
+            {
+              "unitIds": [
+                "dlen-light-gun",
+                "dlen-medium-gun",
+                "dlen-heavy-gun"
+              ],
+              "max": 2,
+              "label": "artillery pieces"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "standard-demi-lances",
+          "label": "Standard size",
+          "cost": 6,
+          "appliesTo": [
+            "dlen-demi-lances"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "group": "size",
+          "size": "standard"
+        },
+        {
+          "id": "skirmish-border-horse",
+          "label": "Skirmish (free)",
+          "cost": 0,
+          "appliesTo": [
+            "dlen-border-horse"
+          ],
+          "addSpecial": [
+            "Skirmish"
+          ]
+        },
+        {
+          "id": "javelins-border-horse",
+          "label": "Javelins (Shooting 1)",
+          "cost": 1,
+          "appliesTo": [
+            "dlen-border-horse"
+          ],
+          "group": "weapon"
+        },
+        {
+          "id": "crossbows-border-horse",
+          "label": "Crossbows (Shooting 1)",
+          "cost": 2,
+          "appliesTo": [
+            "dlen-border-horse"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "group": "weapon"
+        },
+        {
+          "id": "large-landsknecht-pikes",
+          "label": "Large",
+          "cost": 6,
+          "appliesTo": [
+            "dlen-landsknecht-pikes"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "standard-landsknecht-arquebusiers",
+          "label": "Standard size",
+          "cost": 8,
+          "appliesTo": [
+            "dlen-landsknecht-arquebusiers"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "group": "size",
+          "size": "standard"
+        },
+        {
+          "id": "sword-shield-bonnachts",
+          "label": "Sword and shield (Swordsmen)",
+          "cost": 2,
+          "appliesTo": [
+            "dlen-bonnachts"
+          ],
+          "addSpecial": [
+            "Swordsmen"
+          ],
+          "removeSpecial": [
+            "Double-Handed Infantry Arms"
+          ]
+        },
+        {
+          "id": "armoured-front-ranks-marines",
+          "label": "Armoured Front Ranks",
+          "cost": 3,
+          "appliesTo": [
+            "dlen-marines"
+          ],
+          "addSpecial": [
+            "Armoured Front Ranks"
+          ]
+        },
+        {
+          "id": "armoured-front-ranks-bill-and-bow",
+          "label": "Armoured Front Ranks",
+          "cost": 3,
+          "appliesTo": [
+            "dlen-bill-and-bow"
+          ],
+          "addSpecial": [
+            "Armoured Front Ranks"
+          ]
+        }
+      ]
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "dlen-pensioners"
+      ],
+      "max": 1,
+      "label": "Gentlemen Pensioners and the King's Entourage"
+    },
+    {
+      "unitIds": [
+        "dlen-burgundians"
+      ],
+      "max": 1,
+      "label": "Mercenary Burgundian Horse"
+    },
+    {
+      "unitIds": [
+        "dlen-demi-lances"
+      ],
+      "max": 2,
+      "label": "Demi-lances"
+    },
+    {
+      "unitIds": [
+        "dlen-border-horse"
+      ],
+      "max": 3,
+      "label": "Border Staves, Reivers and other Light Horse"
+    },
+    {
+      "unitIds": [
+        "dlen-gallowglass"
+      ],
+      "max": 2,
+      "label": "Enlisted Irish Gallowglass"
+    },
+    {
+      "unitIds": [
+        "dlen-marines"
+      ],
+      "max": 2,
+      "label": "'Marines'"
+    },
+    {
+      "unitIds": [
+        "dlen-mortar"
+      ],
+      "max": 1,
+      "label": "Siege Artillery"
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "dlen-landsknecht-arquebusiers"
+      ],
+      "perUnitIds": [
+        "dlen-landsknecht-pikes"
+      ],
+      "ratio": 1,
+      "each": 1,
+      "perLabel": "mercenary pike block",
+      "label": "Landsknechts and other Mercenary Arquebusiers"
+    },
+    {
+      "capUnitIds": [
+        "dlen-bonnachts"
+      ],
+      "perUnitIds": [
+        "dlen-gallowglass"
+      ],
+      "ratio": 1,
+      "each": 1,
+      "perLabel": "unit of Gallowglass",
+      "label": "Bonnachts"
+    },
+    {
+      "capUnitIds": [
+        "dlen-kern"
+      ],
+      "perUnitIds": [
+        "dlen-gallowglass"
+      ],
+      "ratio": 1,
+      "each": 2,
+      "perLabel": "unit of Gallowglass",
+      "label": "units of Enlisted Irish Kern"
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "A Pike & Shotte army has no set battalia: each battalia commander leads whatever Horse, Foot and Ordnance you give him, so the builder lets every battalia take any number of each, and checks the book's limits across the army.",
+    "The overall commander's Command Rating is rolled before the battle; the builder counts him at the rating he's most likely to roll.",
+    "The dramatis personae may lead the army or a battalia: pick one as the overall commander's or a battalia commander's rating. They cost what the book prices them at, in place of the commander's points.",
+    "Upgrades that change a unit's weapons or stats (arquebuses for crossbows, lances for javelins) are priced as the book prices them; the builder doesn't change the unit's stats.",
+    "Choose where the battle is: the Gentlemen Pensioners, Burgundian horse, landsknechts, the Irish, heavy guns and mortars fight only in France; Lord Howard's 'marines' from the fleet only in Britain.",
+    "One mercenary arquebusier unit per mercenary pike block; one unit of Bonnachts and two of Irish Kern per unit of Gallowglass. One demi-lance unit may be standard-sized.",
+    "Bill and Longbow are the book's combined companies; for separate billmen and bowmen use the Pike & Shotte rulebook (page 115)."
+  ],
+  "specialRules": [
+    "English longbowmen: a Bill and Longbow unit may re-roll one missed hit each Shooting phase.",
+    "Armoured Front Ranks (+3): +1 morale save in the first round of combat, and against non-gunpowder missiles from the front, until shaken or disordered."
+  ]
+}
