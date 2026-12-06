@@ -15,9 +15,9 @@ SUPPLEMENT = ROOT / "src/data/supplements/to-kill-a-king"
 OUT = SUPPLEMENT / "nations"
 
 ENGLAND, IRELAND = "/flags/england.svg", "/flags/confederate-ireland.svg"
-# The King's royal standard, in its English and Scottish forms; Parliament's orange-tawny with St George; the
+# The King's royal standard, and his lion rampant banner as King of Scots; Parliament's orange-tawny with St George; the
 # Covenanters' blue and white saltire; and the Commonwealth's flag of 1649
-ROYAL, SCOTS_ROYAL = "/flags/royal-standard-england-1603.svg", "/flags/royal-standard-scotland-1603.svg"
+ROYAL, SCOTS_ROYAL = "/flags/royal-standard-england-1603.svg", "/flags/royal-banner-scotland.svg"
 PARLIAMENT, COVENANTER, COMMONWEALTH = "/flags/parliament.svg", "/flags/covenanter.svg", "/flags/commonwealth-1649.svg"
 
 HALF = {"share": {"fraction": 0.5}, "armyWide": True}
