@@ -3837,24 +3837,29 @@ a.app-list-row:active {
   align-self: center;
 }
 
-/* 404: the page's message in the middle of the space between header and footer, under a big "404" */
-.site-main:has(.not-found) {
+/* Error pages (404, 500): the message in the middle of the space between header and footer, under a big code */
+.site-main:has(.error-page) {
   display: flex;
   flex-direction: column;
 }
 
-.site-main:has(.not-found) + .site-footer {
+.site-main:has(.error-page) + .site-footer {
   margin-top: 0;
 }
 
-.not-found.not-found {
+.error-page.error-page {
   flex: 1;
   display: flex;
   flex-direction: column;
   justify-content: center;
 }
 
-.not-found-code.not-found-code {
+/* With nothing around it, the page fills the window */
+.error-page.error-page[data-full-screen] {
+  min-height: 100vh;
+}
+
+.error-page-code.error-page-code {
   font-family: var(--font-heading), serif;
   font-size: clamp(6rem, 22vw, 11rem);
   font-weight: 600;
