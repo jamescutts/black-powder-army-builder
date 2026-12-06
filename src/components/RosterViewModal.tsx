@@ -95,7 +95,7 @@ export function RosterViewModal({ nation, roster }: Props) {
             target="_blank"
             rel="noopener"
             title={bookLink.label}
-            color="green"
+            className="buy-book-button"
             leftSection={<IconShoppingCart size={16} />}
             rightSection={<IconExternalLink size={14} />}
             fullWidth
