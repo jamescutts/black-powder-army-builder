@@ -59,9 +59,11 @@ def hero(name, title, lead, fight, rules, periods=None, general_only=False):
         "staffRating": lead,
         "famous": True,
         "name": f"{name}{', ' + title if title else ''}",
-        "special": [f"Fighting Value {fight}", *rules,
-                    *(["Must be the army general (or lead an allied division)"] if general_only else [])],
+        "special": [f"Fighting Value {fight}", *rules],
     }
+    if general_only:
+        # The army's general, or (not built here) an allied division's commander
+        v["role"] = "general"
     if periods:
         v["periods"] = periods
     return v
@@ -234,10 +236,14 @@ def british(p, tyrants):
         rolled = generic("Rolled tyrant: Leadership 7 on 1-2, 8 on 3-5, 8 and Feared on 6", 7, [
             "Leadership rolled before the battle (Tyrant Qualities): 7 on 1-2, 8 on 3-5, 8 and Feared on a 6",
             "Fighting Value rolled: 1 on 1-2, 2 on 3-5, 3 on a 6 (+1 as general)"])
-        heroes = [hero(n, t, l, f, r) for n, t, l, f, r in TYRANT_LEADERS]
+        # Uther, Gorlois and Loth may also lead divisions under Ambrosius or Uther; the others only the army
+        heroes = [hero(n, t, l, f, r, general_only=n not in ("Uther Pendragon", "Gorlois", "Loth"))
+                  for n, t, l, f, r in TYRANT_LEADERS]
     else:
         rolled = generic("Hero still to roll (The Gathering of Heroes)", 8, [
             "Rolled on The Gathering of Heroes table (page 18) before the battle: pick him here once rolled"])
+        # The general is chosen, not rolled
+        rolled["role"] = "division"
         heroes = [hero(n, t, l, f, r) for n, t, l, f, r in ARTHURIAN_HEROES]
 
     others = skirm + horse
@@ -513,8 +519,7 @@ def welsh():
     heroes = [
         {"label": "Welsh tyrant, rolled: Leadership 7 on a 1, 8 on 2-4, Iron Fist on 5-6", "cost": 0, "staffRating": 7,
          "special": ["Leadership rolled before the battle: 7 on a 1, 8 on 2-4, on 5-6 Iron Fist (9 until he blunders, "
-                     "then 7)", "Fighting Value rolled: 2 on a 1, 3 on 2-4, 4 on 5-6",
-                     "Must be the army general (or lead an allied division)"]},
+                     "then 7)", "Fighting Value rolled: 2 on a 1, 3 on 2-4, 4 on 5-6"], "role": "general"},
         hero("Piebio Clafrog", "King of Ergyng", 8, 2,
              ["Insane King: whenever he uses his Leadership, roll a die: 6 on a 1, 10 on a 6"], [ARTHUR],
              general_only=True),

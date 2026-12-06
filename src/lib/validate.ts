@@ -109,6 +109,22 @@ function rulesIssues(nation: Nation, roster: RosterState): ValidationIssue[] {
     if (seen.has(who)) issues.push({ level: "error", brigadeKey, message: `${who} already leads elsewhere in the army` });
     seen.add(who);
   }
+  // A choice only the general may be, or that he may not (Once & Future King's kings, and its heroes still to roll)
+  if (nation.generalLeadsBrigade) {
+    for (const bi of roster.brigadeInstances) {
+      const line = bi.commanderLine;
+      const unit = line && nation.units.find((u) => u.id === line.unitId);
+      const variant = unit?.variants?.find((v) => v.label === line?.variantLabel);
+      if (!variant?.role) continue;
+      const general = bi.key === roster.generalBrigadeKey;
+      const who = variant.name ?? variant.label;
+      if (variant.role === "general" && !general) {
+        issues.push({ level: "error", brigadeKey: bi.key, message: `${who} can only lead as the ${termsFor(nation).armyCommander}` });
+      } else if (variant.role === "division" && general) {
+        issues.push({ level: "error", brigadeKey: bi.key, message: `"${who}" can't be the ${termsFor(nation).armyCommander}: pick another for him` });
+      }
+    }
+  }
   // A list whose period (the Wars of the Roses' side) is picked before anything else
   if (nation.periodChosenFirst && !nation.periods?.some((p) => p.id === roster.period)) {
     issues.push({ level: "todo", message: `${commandLabel(nation)}: choose a ${nation.periodWord ?? "period"}` });

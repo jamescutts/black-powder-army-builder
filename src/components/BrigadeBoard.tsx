@@ -762,14 +762,20 @@ export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false,
                               const taken = famousInUse(nation, roster, instance.commanderLine!.key).has(
                                 famousOf(commanderUnit, v.label) ?? ""
                               );
+                              // One only the general may be, or that he may not (Once & Future King's kings)
+                              const general = instance.key === roster.generalBrigadeKey;
+                              const wrongRole =
+                                nation.generalLeadsBrigade &&
+                                ((v.role === "general" && !general) || (v.role === "division" && general));
+                              const roleText = wrongRole ? (general ? "not the general" : "general only") : "";
                               // A free commander just shows its rating; "(0 pts)" adds nothing
-                              const extra = [v.cost ? `${v.cost} pts` : "", v.periodBlocked ?? "", taken ? "already leading" : ""]
+                              const extra = [v.cost ? `${v.cost} pts` : "", v.periodBlocked ?? "", taken ? "already leading" : "", roleText]
                                 .filter(Boolean)
                                 .join(", ");
                               return {
                                 value: v.label,
                                 label: extra ? `${v.label} (${extra})` : v.label,
-                                disabled: taken && v.label !== instance.commanderLine!.variantLabel,
+                                disabled: (taken || wrongRole) && v.label !== instance.commanderLine!.variantLabel,
                               };
                             })}
                           value={instance.commanderLine.variantLabel}
@@ -1129,7 +1135,8 @@ function GeneralPicker({ nation, roster, onChange }: { nation: Nation; roster: R
   // The side's nobles, less any already leading one of the army's divisions
   const inUse = famousInUse(nation, roster);
   const generals = (commanderUnit?.variants ?? [])
-    .filter((v) => !v.periodBlocked)
+    // Not a choice the general may not be (Once & Future King's heroes still to roll)
+    .filter((v) => !v.periodBlocked && v.role !== "division")
     .map((v) => {
       const taken = inUse.has(famousOf(commanderUnit, v.label) ?? "");
       const extra = [v.cost ? `${v.cost} pts` : "", taken ? "already leading" : ""].filter(Boolean).join(", ");

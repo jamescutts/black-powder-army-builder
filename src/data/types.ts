@@ -23,6 +23,12 @@ export interface UnitVariant {
   who?: string;
   /** That general's own rules, e.g. "Aggressive: +1 to charge orders" */
   special?: string[];
+  /**
+   * Where the general leads a division of his own (`Nation.generalLeadsBrigade`): "general" for a choice only
+   * the general may be (Once & Future King's Drest or Lucius Hiberius), "division" for one he may not (the
+   * Arthurian British "hero still to roll", where the general is chosen)
+   */
+  role?: "general" | "division";
   /** That general's portrait (or his arms), for a list where his name alone can't find it (two Richard Nevilles) */
   portrait?: HistoricalArt;
   /** Optional stat overrides for this variant, merged over the base unit stats */
