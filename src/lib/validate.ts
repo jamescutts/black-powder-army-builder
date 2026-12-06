@@ -5,6 +5,7 @@ import { getForce } from "@/data/battles";
 import { rosterFromForce } from "@/lib/forces";
 import type { RosterState, RosterUnitLine } from "@/types/army";
 import { limitInPeriod, unitPeriodBlocked } from "@/lib/periods";
+import { commanderLines, famousOf } from "@/lib/units";
 import { fractionText, shareOf } from "@/lib/fractions";
 import { brigadeTotal, rosterTotal } from "@/lib/points";
 import {
@@ -97,6 +98,15 @@ function rulesIssues(nation: Nation, roster: RosterState): ValidationIssue[] {
       level: "todo",
       message: `${commandLabel(nation)}: an ${termsFor(nation).armyCommander} is required`,
     });
+  }
+  // A famous general leads only once: a second Custer, or Edward IV both before and after Towton, is flagged
+  // where he's picked again
+  const seen = new Set<string>();
+  for (const { line, brigadeKey } of commanderLines(roster)) {
+    const who = famousOf(nation.units.find((u) => u.id === line.unitId), line.variantLabel);
+    if (!who) continue;
+    if (seen.has(who)) issues.push({ level: "error", brigadeKey, message: `${who} already leads elsewhere in the army` });
+    seen.add(who);
   }
   // A list whose period (the Wars of the Roses' side) is picked before anything else
   if (nation.periodChosenFirst && !nation.periods?.some((p) => p.id === roster.period)) {

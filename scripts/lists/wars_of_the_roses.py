@@ -225,6 +225,8 @@ def build():
             "staffRating": lead,
             "famous": True,
             "name": f"{name}, {title}",
+            # Edward IV before and after Towton is one man, who can lead only once
+            **({"who": name} if name == "Edward IV" else {}),
             "special": [f"Fighting Value {fight}", "Dismiss the Horses!", *rules],
             "portrait": portrait(*pic),
             "periods": sides,

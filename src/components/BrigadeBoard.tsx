@@ -28,7 +28,7 @@ import { PeriodPicker } from "./PeriodPicker";
 import { CommanderPortrait } from "./CommanderPortrait";
 import { commanderPortrait } from "@/lib/portraits";
 import { unitPeriodBlocked } from "@/lib/periods";
-import { commanderOf, commanderPeriodBlocked, commanderRatingText, defaultVariantLabel, unitCost } from "@/lib/units";
+import { commanderOf, commanderPeriodBlocked, commanderRatingText, defaultVariantLabel, famousInUse, famousOf, unitCost } from "@/lib/units";
 import { brigadeTotal, lineTotal, rosterTotal } from "@/lib/points";
 import { newBrigadeInstance } from "@/lib/newRoster";
 import { regimentBlockedReason, slotLockedReason, unitBlockedInRegimentSlot, unitBlockedInSlot } from "@/lib/availability";
@@ -291,8 +291,16 @@ export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false,
       // A copy gets the same units but not the same name
       name: undefined,
       // ...nor do its commander, regiments and units
+      // ...and a famous general (Edward IV) can't lead twice, so the copy's commander is the plain one
       commanderLine: source.commanderLine
-        ? { ...source.commanderLine, key: newKey("cmd"), name: undefined }
+        ? {
+            ...source.commanderLine,
+            key: newKey("cmd"),
+            name: undefined,
+            variantLabel: famousOf(nation.units.find((u) => u.id === source.commanderLine!.unitId), source.commanderLine.variantLabel)
+              ? defaultVariantLabel(nation.units.find((u) => u.id === source.commanderLine!.unitId)!)
+              : source.commanderLine.variantLabel,
+          }
         : null,
       slotLines: source.slotLines.map((slot) =>
         slot.map((line) => ({ ...line, key: newKey("unit"), name: undefined }))
@@ -750,9 +758,19 @@ export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false,
                             // Another period's ratings are left out, unless it's the one chosen (flagged)
                             .filter((v) => !v.periodBlocked || v.label === instance.commanderLine!.variantLabel)
                             .map((v) => {
+                              // A famous general already leading another of the army's brigades can't lead this too
+                              const taken = famousInUse(nation, roster, instance.commanderLine!.key).has(
+                                famousOf(commanderUnit, v.label) ?? ""
+                              );
                               // A free commander just shows its rating; "(0 pts)" adds nothing
-                              const extra = [v.cost ? `${v.cost} pts` : "", v.periodBlocked ?? ""].filter(Boolean).join(", ");
-                              return { value: v.label, label: extra ? `${v.label} (${extra})` : v.label };
+                              const extra = [v.cost ? `${v.cost} pts` : "", v.periodBlocked ?? "", taken ? "already leading" : ""]
+                                .filter(Boolean)
+                                .join(", ");
+                              return {
+                                value: v.label,
+                                label: extra ? `${v.label} (${extra})` : v.label,
+                                disabled: taken && v.label !== instance.commanderLine!.variantLabel,
+                              };
                             })}
                           value={instance.commanderLine.variantLabel}
                           onChange={(v) => v && handleCommanderVariant(instance.key, v)}
@@ -1108,9 +1126,15 @@ function GeneralPicker({ nation, roster, onChange }: { nation: Nation; roster: R
     const name = who(bi);
     return { value: bi.key, label: `${brigadeDisplayName(nation, roster, bi.key)}${name ? `: ${name}` : ""}` };
   });
+  // The side's nobles, less any already leading one of the army's divisions
+  const inUse = famousInUse(nation, roster);
   const generals = (commanderUnit?.variants ?? [])
     .filter((v) => !v.periodBlocked)
-    .map((v) => ({ value: v.label, label: v.cost ? `${v.label} (${v.cost} pts)` : v.label }));
+    .map((v) => {
+      const taken = inUse.has(famousOf(commanderUnit, v.label) ?? "");
+      const extra = [v.cost ? `${v.cost} pts` : "", taken ? "already leading" : ""].filter(Boolean).join(", ");
+      return { value: v.label, label: extra ? `${v.label} (${extra})` : v.label, disabled: taken };
+    });
 
   // Picking the general makes his division, first in the list, with him at its head
   const appoint = (variantLabel: string) => {

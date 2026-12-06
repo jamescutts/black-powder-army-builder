@@ -16,6 +16,11 @@ export interface UnitVariant {
    * Rating (Glory Hallelujah!'s Custer or Stuart): shown as his name, with his rules, wherever the list is
    */
   name?: string;
+  /**
+   * The man himself, when two choices are him at different times (the Wars of the Roses' Edward IV before and
+   * after Towton), so the army can't take him twice; his `name` when left out
+   */
+  who?: string;
   /** That general's own rules, e.g. "Aggressive: +1 to charge orders" */
   special?: string[];
   /** That general's portrait (or his arms), for a list where his name alone can't find it (two Richard Nevilles) */
