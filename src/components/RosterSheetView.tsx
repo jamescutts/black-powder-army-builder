@@ -201,7 +201,7 @@ export function RosterSheetView({ sheet }: { sheet: RosterSheet }) {
           <div className="sheet-subtitle">{sheet.subtitle.join(" · ")}</div>
           {sheet.community && (
             <div className="sheet-community">
-              <span className="sheet-community-badge">Fan-made</span>
+              <span className="sheet-community-badge">Community-made</span>
               <span>
                 {sheet.community.author ? `List by ${sheet.community.author}` : "A fan-made list"}, not an official Warlord
                 Games list

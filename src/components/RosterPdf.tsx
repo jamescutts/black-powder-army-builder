@@ -35,7 +35,7 @@ const s = StyleSheet.create({
   flag: { width: 54, height: 36, marginRight: 14, borderRadius: 2 },
   title: { fontFamily: "Spectral", fontWeight: 600, fontSize: 20, lineHeight: 1.2 },
   dim: { color: DIM, fontWeight: 400 },
-  // A community list's credit: the builder's green Fan-made badge, outlined
+  // A community list's credit: the builder's green Community-made badge, outlined
   community: { flexDirection: "row", alignItems: "center", marginTop: 3 },
   communityBadge: {
     fontSize: 6.5,
@@ -376,7 +376,7 @@ function RosterDocument({ sheet, images }: { sheet: RosterSheet; images: SheetIm
             <Text style={s.dim}>{sheet.subtitle.join(" · ")}</Text>
             {sheet.community && (
               <View style={s.community}>
-                <Text style={s.communityBadge}>FAN-MADE</Text>
+                <Text style={s.communityBadge}>COMMUNITY-MADE</Text>
                 <Text style={[s.dim, { fontSize: 8 }]}>
                   {sheet.community.author ? `List by ${sheet.community.author}` : "A fan-made list"}, not an official
                   Warlord Games list
