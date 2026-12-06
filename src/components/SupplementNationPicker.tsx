@@ -294,7 +294,7 @@ function revealSection(el: HTMLElement | null) {
   el.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
 }
 
-/** Whether a supplement is an official Warlord Games book or fan-made, and whether it's still to come */
+/** Whether a supplement is an official Warlord Games book or fan-made, or one of Warlord's still to come */
 function SupplementKind({ community, soon }: { community?: boolean; soon?: boolean }) {
   return (
     <Group gap={6} justify="center" mt={4}>
@@ -307,7 +307,7 @@ function SupplementKind({ community, soon }: { community?: boolean; soon?: boole
         <CommunityBadge />
       ) : (
         <Badge color="brown" variant="light" size="sm">
-          Official
+          Warlord Games
         </Badge>
       )}
     </Group>
