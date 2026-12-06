@@ -1,3 +1,8 @@
+import { initOpenNextCloudflareForDev } from "@opennextjs/cloudflare";
+
+// `next dev` gets the Worker's bindings (D1, email) from wrangler.jsonc, run locally
+initOpenNextCloudflareForDev();
+
 // One id per build. The service worker (app/sw.js) names its caches after it, so each deploy replaces
 // the last one's saved copy of the site, and the page uses it to tell whether the worker matches it.
 const buildVersion = Date.now().toString(36);

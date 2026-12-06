@@ -3,11 +3,12 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
-import { IconWifiOff } from "@tabler/icons-react";
+import { IconUserCircle, IconWifiOff } from "@tabler/icons-react";
 import { SiteSearch } from "./SiteSearch";
 import { listSaved, LISTS_CHANGED_EVENT } from "@/lib/storage";
 import { useSwipeNav } from "@/lib/useSwipeNav";
 import { RULES_PATH } from "@/data/rulesets";
+import { useSession } from "@/lib/authClient";
 
 // `short` is shown on a phone, where the menu's items don't fit at full length. So is `wide`: an item left out
 // there, as Home is, where the site's name above goes home
@@ -29,6 +30,7 @@ export function SiteHeader() {
   )[0]?.href;
   const isActive = (href: string) => href === current;
   const savedCount = useSavedCount();
+  const { data: session } = useSession();
   // On touch screens, swiping sideways moves between these menu pages (lib/useSwipeNav.ts)
   useSwipeNav();
 
@@ -88,6 +90,17 @@ export function SiteHeader() {
                 {savedCount}
               </span>
             )}
+          </Link>
+          <Link
+            href="/account"
+            className="topnav-link"
+            data-active={pathname === "/account" || undefined}
+            aria-current={pathname === "/account" ? "page" : undefined}
+            aria-label={session ? `Account (${session.user.email})` : "Sign in"}
+            title={session ? session.user.email : undefined}
+          >
+            <IconUserCircle size={18} aria-hidden style={{ verticalAlign: "-4px" }} />
+            <span className="topnav-label-full"> {session ? "Account" : "Sign in"}</span>
           </Link>
         </nav>
       </div>

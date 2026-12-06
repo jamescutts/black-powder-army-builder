@@ -169,6 +169,8 @@ self.addEventListener("fetch", (event) => {
     return;
   }
   if (url.pathname === "/sw.js") return;
+  // Signing in and out goes straight to the server, never a saved copy
+  if (url.pathname.startsWith("/api/")) return;
 
   if (req.mode === "navigate") {
     event.respondWith(page(event, url));

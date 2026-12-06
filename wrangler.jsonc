@@ -28,6 +28,22 @@
       "custom_domain": true
     }
   ],
+  // Accounts: users, sessions and sign-in links (schema in src/db/schema.ts, migrations in drizzle/)
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "army-builder",
+      "database_id": "a66d0cac-d342-4340-8e47-c6f5f63ae454",
+      "migrations_dir": "drizzle"
+    }
+  ],
+  // Cloudflare Email Sending, for the sign-in links (enabled for builder.shakosandsprues.com)
+  "send_email": [
+    {
+      "name": "EMAIL",
+      "allowed_sender_addresses": ["signin@builder.shakosandsprues.com"]
+    }
+  ],
   "observability": {
     "enabled": true
   }
