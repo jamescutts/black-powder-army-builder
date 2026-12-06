@@ -20,7 +20,7 @@ import {
   Title,
 } from "@mantine/core";
 import { IconArrowRight, IconChevronDown, IconCopy, IconDeviceDesktop, IconDots, IconEye, IconPlus, IconTrash } from "@tabler/icons-react";
-import { allSupplements, getNation, getSupplement, rulesetIdOf, termsFor } from "@/data";
+import { allSupplements, getNation, getSupplement, rulesetIdOf, supplementsFor, termsFor } from "@/data";
 import { RULESETS } from "@/data/rulesets";
 import { PreviewBookRow } from "./PreviewBookRow";
 import { PreviewUnlockedModal } from "./PreviewUnlockedModal";
@@ -31,6 +31,9 @@ import { ConfirmModal } from "@/components/ConfirmModal";
 import { edited } from "@/lib/edited";
 
 const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
+
+// The rule sets with army lists to build: not one whose books are all still to come
+const BUILDABLE = RULESETS.filter((r) => supplementsFor(r.id).length > 0);
 
 // Set once the "Saved in this browser only" note has been closed, so it stays closed in this browser
 const SAVED_HERE_DISMISSED = "bp-saved-here-dismissed-at";
@@ -134,7 +137,7 @@ export function MyArmies() {
             </Menu.Target>
             <Menu.Dropdown>
               <Menu.Label>Choose a rule set</Menu.Label>
-              {RULESETS.map((r) => (
+              {BUILDABLE.map((r) => (
                 <Menu.Item key={r.id} component={Link} href={r.href}>
                   {r.name}
                 </Menu.Item>
@@ -167,7 +170,7 @@ export function MyArmies() {
                 Armies save themselves as you build them, and appear here.
               </Text>
               <Group gap="sm" justify="center">
-                {RULESETS.map((r) => (
+                {BUILDABLE.map((r) => (
                   <Button key={r.id} component={Link} href={r.href} color="brown" rightSection={<IconArrowRight size={16} />}>
                     Start a {r.name} army
                   </Button>

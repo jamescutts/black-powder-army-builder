@@ -35,6 +35,17 @@ const BLACK_POWDER_TERMS: Terms = {
 // In date order, by the period each covers: the home page, My armies and their menus list them so
 export const RULESETS: Ruleset[] = [
   {
+    id: "hail-caesar",
+    name: "Hail Caesar",
+    blurb: "Warlord Games' mass-battle rules for ancient and medieval warfare, from the Bronze Age to the Wars of the Roses.",
+    href: "/hail-caesar",
+    era: "Ancient and medieval",
+    intro: "Warlord Games' mass-battle rules for ancient and medieval warfare, from the chariots of the Bronze Age to Rome's legions and the Wars of the Roses. Choose a supplement, then the army you want to build.",
+    link: { label: "Hail Caesar at Warlord Games", url: "https://store.warlordgames.com/collections/hail-caesar" },
+    // A commander leads a division, and the army's general the whole army, each with a Leadership rating
+    terms: { brigade: "division", brigades: "divisions", rating: "Leadership", armyCommander: "general" },
+  },
+  {
     id: "pike-and-shotte",
     name: "Pike & Shotte",
     blurb: "Warlord Games' mass-battle rules for the age of pike and shot, 1500-1700.",

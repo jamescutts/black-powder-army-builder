@@ -26,6 +26,7 @@ export default function manifest(): MetadataRoute.Manifest {
     shortcuts: [
       { name: "Black Powder army lists", short_name: "Black Powder", url: "/black-powder" },
       { name: "Pike & Shotte army lists", short_name: "Pike & Shotte", url: "/pike-and-shotte" },
+      { name: "Hail Caesar army lists", short_name: "Hail Caesar", url: "/hail-caesar" },
     ],
   };
 }

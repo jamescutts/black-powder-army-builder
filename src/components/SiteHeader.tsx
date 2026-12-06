@@ -12,6 +12,8 @@ import { useSwipeNav } from "@/lib/useSwipeNav";
 // there, as Home is, where the site's name above goes home
 const NAV: { href: string; label: string; short?: string; wide?: boolean }[] = [
   { href: "/", label: "Home", wide: true },
+  // Not on a phone until its army lists are in, so the menu still fits there
+  { href: "/hail-caesar", label: "Hail Caesar", wide: true },
   { href: "/pike-and-shotte", label: "Pike & Shotte" },
   { href: "/black-powder", label: "Black Powder" },
   { href: "/black-powder/historical-forces", label: "Historical forces", short: "Battles" },
