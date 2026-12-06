@@ -1,0 +1,395 @@
+{
+  "id": "western-1644",
+  "name": "Royalist Western Army, 1644",
+  "blurb": "The army Hopton raised to strike at London in 1644, joined by Lord Forth's Oxford contingent: good foot and reliable horse under two uneasy commanders, beaten at Cheriton.",
+  "flagFile": "/flags/england.svg",
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "units": [
+    {
+      "id": "tkwe-overall",
+      "name": "Overall Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Hopton and his second, Lord Forth: each a Random Command Rating, 7 on a 1, 8 on 2-5, 9 on a 6",
+          "cost": 80,
+          "staffRating": 8
+        }
+      ]
+    },
+    {
+      "id": "tkwe-commander",
+      "name": "Battalia Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "special": [
+        "An Infantry/Artillery or a Cavalry Commander: pick which as his rating"
+      ],
+      "variants": [
+        {
+          "label": "Infantry/Artillery Commander, Command Rating 8",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Cavalry Commander, Command Rating 8",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "George Lisle (Command Rating 9)",
+          "cost": 100,
+          "staffRating": 9,
+          "famous": true,
+          "name": "George Lisle",
+          "special": [
+            "He may lead the Oxford Musketeers, who gain First Fire, and may take Salvo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tkwe-cavalry",
+      "name": "Cavalry",
+      "category": "Cavalry",
+      "type": "Horse",
+      "armament": "Sword, Pistol",
+      "handToHand": "8",
+      "shooting": "1",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "Gallopers"
+      ],
+      "cost": 39
+    },
+    {
+      "id": "tkwe-dragoons",
+      "name": "Dragoons",
+      "category": "Cavalry",
+      "type": "Horse Skirmishers / Foot Skirmishers",
+      "armament": "Firelocks",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Marauder"
+      ],
+      "cost": 35
+    },
+    {
+      "id": "tkwe-pike",
+      "name": "Hopton's Army Pikemen",
+      "category": "Infantry",
+      "type": "Foot Pike Block",
+      "armament": "Pike",
+      "handToHand": "6",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Hedgehog"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "tkwe-musket",
+      "name": "Hopton's Army Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Stubborn"
+      ],
+      "cost": 32
+    },
+    {
+      "id": "tkwe-commanded",
+      "name": "Hopton's Army Commanded Shotte",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "1",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "2",
+      "special": [
+        "First Fire",
+        "Small"
+      ],
+      "cost": 17
+    },
+    {
+      "id": "tkwe-oxford-musket",
+      "name": "Forth's Oxford Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "5",
+      "shooting": "3",
+      "morale": "5+",
+      "stamina": "5",
+      "special": [
+        "Large"
+      ],
+      "cost": 41
+    },
+    {
+      "id": "tkwe-light-gun",
+      "name": "Light Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Light Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 17
+    },
+    {
+      "id": "tkwe-medium-gun",
+      "name": "Medium Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Medium Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 21
+    },
+    {
+      "id": "tkwe-heavy-gun",
+      "name": "Heavy Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Heavy Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 25
+    },
+    {
+      "id": "tkwe-siege",
+      "name": "Siege Artillery",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Mortar",
+      "handToHand": "1",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 25
+    }
+  ],
+  "brigades": [
+    {
+      "id": "tkwe-battalia",
+      "name": "Battalia",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "tkwe-commander",
+      "slots": [
+        {
+          "label": "Horse",
+          "unitIds": [
+            "tkwe-cavalry",
+            "tkwe-dragoons"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Foot",
+          "unitIds": [
+            "tkwe-pike",
+            "tkwe-musket",
+            "tkwe-commanded",
+            "tkwe-oxford-musket"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Ordnance",
+          "unitIds": [
+            "tkwe-light-gun",
+            "tkwe-medium-gun",
+            "tkwe-heavy-gun",
+            "tkwe-siege"
+          ],
+          "min": 0,
+          "max": 99,
+          "unitGroupLimits": [
+            {
+              "unitIds": [
+                "tkwe-light-gun",
+                "tkwe-medium-gun",
+                "tkwe-heavy-gun",
+                "tkwe-siege"
+              ],
+              "max": 2,
+              "label": "artillery pieces"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "not-gallopers-cavalry",
+          "label": "Not Gallopers",
+          "cost": 2,
+          "appliesTo": [
+            "tkwe-cavalry"
+          ],
+          "limit": {
+            "share": {
+              "fraction": 0.5
+            },
+            "armyWide": true
+          },
+          "removeSpecial": [
+            "Gallopers"
+          ]
+        },
+        {
+          "id": "carbines-cavalry",
+          "label": "Carbines",
+          "cost": 1,
+          "appliesTo": [
+            "tkwe-cavalry"
+          ],
+          "limit": {
+            "max": 2,
+            "armyWide": true
+          }
+        },
+        {
+          "id": "standard-commanded",
+          "label": "Standard size",
+          "cost": 8,
+          "appliesTo": [
+            "tkwe-commanded"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "group": "size",
+          "size": "standard"
+        },
+        {
+          "id": "standard-oxford-musket",
+          "label": "Standard size",
+          "cost": -8,
+          "appliesTo": [
+            "tkwe-oxford-musket"
+          ],
+          "group": "size",
+          "size": "standard"
+        },
+        {
+          "id": "first-fire-oxford-musket",
+          "label": "First Fire",
+          "cost": 0,
+          "appliesTo": [
+            "tkwe-oxford-musket"
+          ],
+          "limit": {
+            "max": 2,
+            "armyWide": true
+          },
+          "addSpecial": [
+            "First Fire"
+          ]
+        },
+        {
+          "id": "salvo-oxford-musket",
+          "label": "Salvo",
+          "cost": 3,
+          "appliesTo": [
+            "tkwe-oxford-musket"
+          ],
+          "limit": {
+            "max": 2,
+            "armyWide": true
+          },
+          "addSpecial": [
+            "Salvo"
+          ]
+        }
+      ]
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "tkwe-dragoons"
+      ],
+      "max": 1,
+      "label": "Dragoons"
+    },
+    {
+      "unitIds": [
+        "tkwe-commanded"
+      ],
+      "max": 1,
+      "label": "Hopton's Army Commanded Shotte"
+    },
+    {
+      "unitIds": [
+        "tkwe-oxford-musket"
+      ],
+      "max": 2,
+      "label": "Forth's Oxford Musketeers"
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "tkwe-musket"
+      ],
+      "perUnitIds": [
+        "tkwe-pike"
+      ],
+      "ratio": 1,
+      "each": 2,
+      "perLabel": "pike block",
+      "label": "Hopton's Army Musketeers"
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "A Pike & Shotte army has no set battalia: each battalia commander leads whatever Horse, Foot and Ordnance you give him, so the builder lets every battalia take any number of each, and checks the book's limits across the army.",
+    "The overall commander's Command Rating is rolled before the battle; the builder counts him at the rating he's most likely to roll.",
+    "The dramatis personae may lead the army or a battalia: pick one as the overall commander's or a battalia commander's rating. They cost what the book prices them at, in place of the commander's points.",
+    "Hopton (no longer Command Rating 9) and Lord Forth must both be fielded, each with a random Command Rating: the overall commander's points are for the two of them, and either may give orders to any battalia.",
+    "Hopton's and Forth's troops can't be in the same battalia. The Oxford Musketeers must be together in one battalia.",
+    "Up to half the cavalry may lose Gallopers; those that keep it must all be in the same battalia.",
+    "First Fire and Salvo for the Oxford Musketeers come with George Lisle leading them."
+  ],
+  "specialRules": [
+    "Salvo (+3 points): at close range, a musket unit that didn't fire in either player's last turn may fire a salvo, and any unit it hits must take a break test at once. It can be a charge response and goes with First Fire, but not for shaken or disordered units, hedgehogs, dragoons or skirmishers."
+  ]
+}

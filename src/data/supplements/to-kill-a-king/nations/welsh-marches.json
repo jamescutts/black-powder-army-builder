@@ -1,0 +1,705 @@
+{
+  "id": "welsh-marches",
+  "name": "Welsh Marches and Anglo-Irish Royalists, 1643-1646",
+  "blurb": "The King's forces on the Welsh Marches, 1643-1646: Byron's veterans shipped home from Ireland, beaten at Nantwich, then Rupert's army raised along the Marches for the relief of Newark and the march to Marston Moor.",
+  "flagFile": "/flags/england.svg",
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "periods": [
+    {
+      "id": "byron",
+      "label": "Byron",
+      "years": "1643-1644"
+    },
+    {
+      "id": "rupert",
+      "label": "Rupert",
+      "years": "1644"
+    },
+    {
+      "id": "flying",
+      "label": "Flying Column",
+      "years": ""
+    }
+  ],
+  "periodRequired": true,
+  "units": [
+    {
+      "id": "tkwm-overall",
+      "name": "Overall Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Prince Rupert (Command Rating 9)",
+          "cost": 70,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Prince Rupert",
+          "special": [
+            "Headstrong: the cavalry of the battalia he leads have Ferocious Charge, and all the army's cavalry (not cuirassiers) must be Gallopers."
+          ]
+        },
+        {
+          "label": "Lord Byron (Command Rating 8)",
+          "cost": 60,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Lord Byron",
+          "special": [
+            "All the units of one infantry battalia are Marauders at no cost."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tkwm-commander",
+      "name": "Battalia Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "special": [
+        "An Infantry/Artillery or a Cavalry Commander: pick which as his rating"
+      ],
+      "variants": [
+        {
+          "label": "Infantry/Artillery Commander, Command Rating 8",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Cavalry Commander, Command Rating 8",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Prince Rupert (Command Rating 9)",
+          "cost": 70,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Prince Rupert",
+          "special": [
+            "Headstrong: the cavalry of the battalia he leads have Ferocious Charge, and all the army's cavalry (not cuirassiers) must be Gallopers."
+          ]
+        },
+        {
+          "label": "Lord Byron (Command Rating 8)",
+          "cost": 60,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Lord Byron",
+          "special": [
+            "All the units of one infantry battalia are Marauders at no cost."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tkwm-lifeguard",
+      "name": "Lifeguard Troop of Horse",
+      "category": "Cavalry",
+      "type": "Heavy Horse",
+      "armament": "Sword, Pistol",
+      "handToHand": "6",
+      "shooting": "1",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "Heavy Cavalry +1",
+        "Small"
+      ],
+      "cost": 45
+    },
+    {
+      "id": "tkwm-cavalry",
+      "name": "Cavalry",
+      "category": "Cavalry",
+      "type": "Horse",
+      "armament": "Sword",
+      "handToHand": "8",
+      "shooting": "1",
+      "morale": "4+",
+      "stamina": "3",
+      "cost": 41
+    },
+    {
+      "id": "tkwm-dragoons",
+      "name": "Dragoons",
+      "category": "Cavalry",
+      "type": "Horse Skirmishers / Foot Skirmishers",
+      "armament": "Firelocks",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Marauder"
+      ],
+      "cost": 30
+    },
+    {
+      "id": "tkwm-pike",
+      "name": "Pikemen",
+      "category": "Infantry",
+      "type": "Foot Pike Block",
+      "armament": "Pike",
+      "handToHand": "6",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Hedgehog"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "tkwm-musket",
+      "name": "Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "cost": 27
+    },
+    {
+      "id": "tkwm-levy-pike",
+      "name": "Lancashire Levies Pike",
+      "category": "Infantry",
+      "type": "Foot Pike Block",
+      "armament": "Pike",
+      "handToHand": "5",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Hedgehog",
+        "Freshly Raised"
+      ],
+      "cost": 30
+    },
+    {
+      "id": "tkwm-levy-musket",
+      "name": "Lancashire Levies Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "4",
+      "special": [
+        "Freshly Raised"
+      ],
+      "cost": 27
+    },
+    {
+      "id": "tkwm-commanded",
+      "name": "Commanded Shotte and Firelock Companies",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "3",
+      "morale": "5+",
+      "stamina": "4",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "tkwm-storming",
+      "name": "Storming Party",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Firelocks, Assorted Assault Weapons",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "tkwm-light-gun",
+      "name": "Light Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Light Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 17
+    },
+    {
+      "id": "tkwm-medium-gun",
+      "name": "Medium Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Medium Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 21
+    },
+    {
+      "id": "tkwm-heavy-gun",
+      "name": "Heavy Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Heavy Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 25
+    }
+  ],
+  "brigades": [
+    {
+      "id": "tkwm-battalia",
+      "name": "Battalia",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "tkwm-commander",
+      "slots": [
+        {
+          "label": "Horse",
+          "unitIds": [
+            "tkwm-lifeguard",
+            "tkwm-cavalry",
+            "tkwm-dragoons"
+          ],
+          "min": 0,
+          "max": 99,
+          "unitPeriods": {
+            "tkwm-lifeguard": [
+              "rupert"
+            ]
+          }
+        },
+        {
+          "label": "Foot",
+          "unitIds": [
+            "tkwm-pike",
+            "tkwm-musket",
+            "tkwm-levy-pike",
+            "tkwm-levy-musket",
+            "tkwm-commanded",
+            "tkwm-storming"
+          ],
+          "min": 0,
+          "max": 99,
+          "unitPeriods": {
+            "tkwm-pike": [
+              "byron",
+              "rupert"
+            ],
+            "tkwm-musket": [
+              "byron",
+              "rupert"
+            ],
+            "tkwm-levy-pike": [
+              "rupert"
+            ],
+            "tkwm-levy-musket": [
+              "rupert"
+            ],
+            "tkwm-storming": [
+              "byron",
+              "rupert"
+            ]
+          }
+        },
+        {
+          "label": "Ordnance",
+          "unitIds": [
+            "tkwm-light-gun",
+            "tkwm-medium-gun",
+            "tkwm-heavy-gun"
+          ],
+          "min": 0,
+          "max": 99,
+          "unitPeriods": {
+            "tkwm-medium-gun": [
+              "byron",
+              "rupert"
+            ],
+            "tkwm-heavy-gun": [
+              "byron",
+              "rupert"
+            ]
+          },
+          "unitGroupLimits": [
+            {
+              "unitIds": [
+                "tkwm-light-gun",
+                "tkwm-medium-gun",
+                "tkwm-heavy-gun"
+              ],
+              "max": 2,
+              "label": "artillery pieces"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "carbines-cavalry",
+          "label": "Carbines",
+          "cost": 1,
+          "appliesTo": [
+            "tkwm-cavalry"
+          ],
+          "limit": {
+            "max": 3,
+            "armyWide": true
+          },
+          "periodOverrides": {
+            "rupert": {
+              "limit": {
+                "max": 2,
+                "armyWide": true
+              }
+            },
+            "flying": {
+              "limit": {
+                "max": 2,
+                "armyWide": true
+              }
+            }
+          }
+        },
+        {
+          "id": "tough-fighters-cavalry",
+          "label": "Tough Fighters",
+          "cost": 1,
+          "appliesTo": [
+            "tkwm-cavalry"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "periods": [
+            "byron"
+          ],
+          "addSpecial": [
+            "Tough Fighters"
+          ]
+        },
+        {
+          "id": "gallopers-cavalry",
+          "label": "Gallopers",
+          "cost": -2,
+          "appliesTo": [
+            "tkwm-cavalry"
+          ],
+          "periods": [
+            "rupert",
+            "flying"
+          ],
+          "addSpecial": [
+            "Gallopers"
+          ],
+          "removeSpecial": [
+            "Caracole"
+          ]
+        },
+        {
+          "id": "tough-fighters-dragoons",
+          "label": "Tough Fighters",
+          "cost": 2,
+          "appliesTo": [
+            "tkwm-dragoons"
+          ],
+          "periods": [
+            "rupert",
+            "flying"
+          ],
+          "addSpecial": [
+            "Tough Fighters"
+          ]
+        },
+        {
+          "id": "tough-fighters-pike",
+          "label": "Tough Fighters",
+          "cost": 1,
+          "appliesTo": [
+            "tkwm-pike"
+          ],
+          "periods": [
+            "byron"
+          ],
+          "addSpecial": [
+            "Tough Fighters"
+          ]
+        },
+        {
+          "id": "ruperts-own-pike",
+          "label": "Rupert's own regiment",
+          "cost": 3,
+          "appliesTo": [
+            "tkwm-pike"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "periods": [
+            "rupert"
+          ],
+          "addSpecial": [
+            "Valiant"
+          ]
+        },
+        {
+          "id": "first-fire-musket",
+          "label": "First Fire",
+          "cost": 1,
+          "appliesTo": [
+            "tkwm-musket"
+          ],
+          "limit": {
+            "max": 2,
+            "armyWide": true
+          },
+          "periods": [
+            "byron"
+          ],
+          "addSpecial": [
+            "First Fire"
+          ]
+        },
+        {
+          "id": "trained-levy-pike",
+          "label": "Not Freshly Raised",
+          "cost": 3,
+          "appliesTo": [
+            "tkwm-levy-pike"
+          ],
+          "removeSpecial": [
+            "Freshly Raised"
+          ]
+        },
+        {
+          "id": "trained-levy-musket",
+          "label": "Not Freshly Raised",
+          "cost": 3,
+          "appliesTo": [
+            "tkwm-levy-musket"
+          ],
+          "removeSpecial": [
+            "Freshly Raised"
+          ]
+        },
+        {
+          "id": "firelocks-commanded",
+          "label": "Firelocks",
+          "cost": 1,
+          "appliesTo": [
+            "tkwm-commanded"
+          ],
+          "periods": [
+            "byron",
+            "rupert"
+          ]
+        },
+        {
+          "id": "tough-fighters-commanded",
+          "label": "Tough Fighters",
+          "cost": 1,
+          "appliesTo": [
+            "tkwm-commanded"
+          ],
+          "periods": [
+            "byron"
+          ],
+          "addSpecial": [
+            "Tough Fighters"
+          ]
+        },
+        {
+          "id": "large-commanded",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "tkwm-commanded"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "group": "size",
+          "size": "large",
+          "periodOverrides": {
+            "flying": {
+              "limit": {
+                "max": 2,
+                "armyWide": true
+              }
+            }
+          },
+          "periods": [
+            "byron",
+            "flying"
+          ]
+        },
+        {
+          "id": "mounted-commanded",
+          "label": "Mounted",
+          "cost": 2,
+          "appliesTo": [
+            "tkwm-commanded"
+          ],
+          "statBonus": {
+            "handToHand": -1
+          },
+          "periods": [
+            "flying"
+          ],
+          "addSpecial": [
+            "Mounted Musketeers"
+          ]
+        },
+        {
+          "id": "elite-storming",
+          "label": "Elite 4+",
+          "cost": 6,
+          "appliesTo": [
+            "tkwm-storming"
+          ],
+          "addSpecial": [
+            "Elite 4+"
+          ]
+        },
+        {
+          "id": "petard-storming",
+          "label": "Petard",
+          "cost": 20,
+          "appliesTo": [
+            "tkwm-storming"
+          ],
+          "addSpecial": [
+            "Petard"
+          ]
+        },
+        {
+          "id": "grenades-storming",
+          "label": "Grenades",
+          "cost": 1,
+          "appliesTo": [
+            "tkwm-storming"
+          ]
+        }
+      ]
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "tkwm-lifeguard"
+      ],
+      "max": 1,
+      "label": "Lifeguard Troop of Horse"
+    },
+    {
+      "unitIds": [
+        "tkwm-commanded"
+      ],
+      "max": 2,
+      "label": "Commanded Shotte and Firelock Companies",
+      "periods": [
+        "byron",
+        "rupert"
+      ]
+    },
+    {
+      "unitIds": [
+        "tkwm-commanded"
+      ],
+      "max": 4,
+      "label": "Commanded Shotte and Firelock Companies",
+      "periods": [
+        "flying"
+      ]
+    },
+    {
+      "unitIds": [
+        "tkwm-storming"
+      ],
+      "max": 1,
+      "label": "Storming Party"
+    },
+    {
+      "unitIds": [
+        "tkwm-light-gun"
+      ],
+      "max": 2,
+      "periods": [
+        "flying"
+      ],
+      "label": "Light Cannon"
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "tkwm-musket"
+      ],
+      "perUnitIds": [
+        "tkwm-pike"
+      ],
+      "ratio": 1,
+      "each": 2,
+      "perLabel": "pike block",
+      "label": "Musketeers"
+    },
+    {
+      "capUnitIds": [
+        "tkwm-levy-musket"
+      ],
+      "perUnitIds": [
+        "tkwm-levy-pike"
+      ],
+      "ratio": 1,
+      "each": 2,
+      "perLabel": "levied pike block",
+      "label": "Lancashire Levies Musketeers"
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "A Pike & Shotte army has no set battalia: each battalia commander leads whatever Horse, Foot and Ordnance you give him, so the builder lets every battalia take any number of each, and checks the book's limits across the army.",
+    "The overall commander's Command Rating is rolled before the battle; the builder counts him at the rating he's most likely to roll.",
+    "The dramatis personae may lead the army or a battalia: pick one as the overall commander's or a battalia commander's rating. They cost what the book prices them at, in place of the commander's points.",
+    "Byron: the army that overran Cheshire with the regiments back from Ireland. Rupert: his army of 1644, with new Lancashire levies, and all its cavalry Gallopers. Flying Column: Rupert's raids of horse, dragoons and mounted musketeers, with no pike or musketeer units, and at most two light guns.",
+    "A Storming Party is one in the army, Byron and Rupert only."
+  ],
+  "specialRules": [
+    "Mounted Musketeers (+2 points): they move 9\" as horse but can't shoot mounted, take a move to mount or dismount, drop 1 Hand-to-Hand if caught mounted by cavalry, and can only evade as a charge response. The builder takes 1 off their Hand-to-Hand."
+  ]
+}

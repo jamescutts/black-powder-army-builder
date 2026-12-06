@@ -1,0 +1,600 @@
+{
+  "id": "early-royalist",
+  "name": "Early Royalist, 1642",
+  "blurb": "The King's army of 1642, raised by commission of array: dashing horse under Rupert, raw foot in great pike blocks, and the Gentlemen Pensioners round the King at Edgehill.",
+  "flagFile": "/flags/england.svg",
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "units": [
+    {
+      "id": "tker-overall",
+      "name": "Overall Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "King Charles I (Command Rating 8)",
+          "cost": 58,
+          "staffRating": 8,
+          "famous": true,
+          "name": "King Charles I",
+          "special": [
+            "The King's Guard: one unit of Horse and one Pike unit are Elite and Valiant at no cost: upgrades in the builder."
+          ]
+        },
+        {
+          "label": "Prince Rupert (Command Rating 9)",
+          "cost": 70,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Prince Rupert",
+          "special": [
+            "Headstrong: the cavalry of the battalia he leads have Ferocious Charge, and all the army's cavalry (not cuirassiers) must be Gallopers."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tker-commander",
+      "name": "Battalia Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "special": [
+        "An Infantry/Artillery or a Cavalry Commander: pick which as his rating"
+      ],
+      "variants": [
+        {
+          "label": "Infantry/Artillery Commander, Command Rating 8",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Cavalry Commander, Command Rating 8",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Prince Rupert (Command Rating 9)",
+          "cost": 70,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Prince Rupert",
+          "special": [
+            "Headstrong: the cavalry of the battalia he leads have Ferocious Charge, and all the army's cavalry (not cuirassiers) must be Gallopers."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tker-lifeguard",
+      "name": "Gentlemen Pensioners and Lifeguard of Horse",
+      "category": "Cavalry",
+      "type": "Heavy Horse",
+      "armament": "Sword, Pistol",
+      "handToHand": "7",
+      "shooting": "1",
+      "morale": "3+",
+      "stamina": "5",
+      "special": [
+        "Caracole",
+        "Small",
+        "Heavy Cavalry +1"
+      ],
+      "cost": 46
+    },
+    {
+      "id": "tker-cavalry",
+      "name": "Cavalry",
+      "category": "Cavalry",
+      "type": "Horse",
+      "armament": "Sword",
+      "handToHand": "8",
+      "shooting": "0",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "Gallopers"
+      ],
+      "cost": 39
+    },
+    {
+      "id": "tker-dragoons",
+      "name": "Dragoons",
+      "category": "Cavalry",
+      "type": "Horse Skirmishers / Foot Skirmishers",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Marauder"
+      ],
+      "cost": 32
+    },
+    {
+      "id": "tker-pike",
+      "name": "Pikemen",
+      "category": "Infantry",
+      "type": "Foot Pike Block",
+      "armament": "Pike",
+      "handToHand": "6",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Hedgehog",
+        "Large",
+        "Freshly Raised"
+      ],
+      "cost": 37
+    },
+    {
+      "id": "tker-musket",
+      "name": "Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "1",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "2",
+      "special": [
+        "Small",
+        "Freshly Raised"
+      ],
+      "cost": 16
+    },
+    {
+      "id": "tker-commanded",
+      "name": "Commanded Shot and Dismounted Dragoons",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "1",
+      "shooting": "1",
+      "morale": "4+",
+      "stamina": "2",
+      "special": [
+        "Small",
+        "Freshly Raised"
+      ],
+      "cost": 22
+    },
+    {
+      "id": "tker-storming",
+      "name": "Storming Party",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4+",
+      "stamina": "3",
+      "cost": 33
+    },
+    {
+      "id": "tker-recruits",
+      "name": "Freshly Raised Recruits",
+      "category": "Infantry",
+      "type": "Foot Warband",
+      "armament": "Mixed",
+      "handToHand": "2",
+      "morale": "6+",
+      "stamina": "2",
+      "special": [
+        "Rabble",
+        "Militia"
+      ],
+      "cost": 6
+    },
+    {
+      "id": "tker-light-gun",
+      "name": "Light Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Light Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 17
+    },
+    {
+      "id": "tker-medium-gun",
+      "name": "Medium Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Medium Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 21
+    },
+    {
+      "id": "tker-heavy-gun",
+      "name": "Heavy Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Heavy Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 25
+    }
+  ],
+  "brigades": [
+    {
+      "id": "tker-battalia",
+      "name": "Battalia",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "tker-commander",
+      "slots": [
+        {
+          "label": "Horse",
+          "unitIds": [
+            "tker-lifeguard",
+            "tker-cavalry",
+            "tker-dragoons"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Foot",
+          "unitIds": [
+            "tker-pike",
+            "tker-musket",
+            "tker-commanded",
+            "tker-storming",
+            "tker-recruits"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Ordnance",
+          "unitIds": [
+            "tker-light-gun",
+            "tker-medium-gun",
+            "tker-heavy-gun"
+          ],
+          "min": 0,
+          "max": 99,
+          "unitGroupLimits": [
+            {
+              "unitIds": [
+                "tker-light-gun",
+                "tker-medium-gun",
+                "tker-heavy-gun"
+              ],
+              "max": 1,
+              "label": "artillery pieces"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "elite-cavalry",
+          "label": "Elite 4+",
+          "cost": 6,
+          "appliesTo": [
+            "tker-cavalry"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "addSpecial": [
+            "Elite 4+"
+          ]
+        },
+        {
+          "id": "pistols-cavalry",
+          "label": "Pistols",
+          "cost": 1,
+          "appliesTo": [
+            "tker-cavalry"
+          ],
+          "limit": {
+            "max": 4,
+            "armyWide": true
+          },
+          "statBonus": {
+            "shooting": 1
+          }
+        },
+        {
+          "id": "kings-guard-cavalry",
+          "label": "King's Guard (with King Charles)",
+          "cost": 0,
+          "appliesTo": [
+            "tker-cavalry"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "addSpecial": [
+            "Elite 4+",
+            "Valiant"
+          ]
+        },
+        {
+          "id": "firelocks-dragoons",
+          "label": "Firelocks",
+          "cost": 2,
+          "appliesTo": [
+            "tker-dragoons"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          }
+        },
+        {
+          "id": "small-pike",
+          "label": "Small",
+          "cost": -12,
+          "appliesTo": [
+            "tker-pike"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "standard-pike",
+          "label": "Standard size",
+          "cost": -6,
+          "appliesTo": [
+            "tker-pike"
+          ],
+          "group": "size",
+          "size": "standard"
+        },
+        {
+          "id": "trained-pike",
+          "label": "Not Freshly Raised",
+          "cost": 3,
+          "appliesTo": [
+            "tker-pike"
+          ],
+          "limit": {
+            "max": 3,
+            "armyWide": true
+          },
+          "removeSpecial": [
+            "Freshly Raised"
+          ]
+        },
+        {
+          "id": "kings-guard-pike",
+          "label": "King's Guard (with King Charles)",
+          "cost": 0,
+          "appliesTo": [
+            "tker-pike"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "addSpecial": [
+            "Elite 4+",
+            "Valiant"
+          ]
+        },
+        {
+          "id": "standard-musket",
+          "label": "Standard size",
+          "cost": 8,
+          "appliesTo": [
+            "tker-musket"
+          ],
+          "limit": {
+            "max": 4,
+            "armyWide": true
+          },
+          "group": "size",
+          "size": "standard"
+        },
+        {
+          "id": "trained-musket",
+          "label": "Not Freshly Raised",
+          "cost": 3,
+          "appliesTo": [
+            "tker-musket"
+          ],
+          "limit": {
+            "max": 4,
+            "armyWide": true
+          },
+          "removeSpecial": [
+            "Freshly Raised"
+          ]
+        },
+        {
+          "id": "standard-commanded",
+          "label": "Standard size",
+          "cost": 8,
+          "appliesTo": [
+            "tker-commanded"
+          ],
+          "group": "size",
+          "size": "standard"
+        },
+        {
+          "id": "firelocks-commanded",
+          "label": "Firelocks",
+          "cost": 1,
+          "appliesTo": [
+            "tker-commanded"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          }
+        },
+        {
+          "id": "trained-commanded",
+          "label": "Not Freshly Raised",
+          "cost": 3,
+          "appliesTo": [
+            "tker-commanded"
+          ],
+          "removeSpecial": [
+            "Freshly Raised"
+          ]
+        },
+        {
+          "id": "first-fire-commanded",
+          "label": "First Fire",
+          "cost": 1,
+          "appliesTo": [
+            "tker-commanded"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "addSpecial": [
+            "First Fire"
+          ]
+        },
+        {
+          "id": "elite-storming",
+          "label": "Elite 4+",
+          "cost": 6,
+          "appliesTo": [
+            "tker-storming"
+          ],
+          "addSpecial": [
+            "Elite 4+"
+          ]
+        },
+        {
+          "id": "petard-storming",
+          "label": "Petard",
+          "cost": 20,
+          "appliesTo": [
+            "tker-storming"
+          ],
+          "addSpecial": [
+            "Petard"
+          ]
+        },
+        {
+          "id": "grenades-storming",
+          "label": "Grenades",
+          "cost": 1,
+          "appliesTo": [
+            "tker-storming"
+          ]
+        },
+        {
+          "id": "firelocks-storming",
+          "label": "Firelocks",
+          "cost": 1,
+          "appliesTo": [
+            "tker-storming"
+          ]
+        },
+        {
+          "id": "first-fire-storming",
+          "label": "First Fire",
+          "cost": 1,
+          "appliesTo": [
+            "tker-storming"
+          ],
+          "addSpecial": [
+            "First Fire"
+          ]
+        },
+        {
+          "id": "galloper-gun",
+          "label": "Galloper gun",
+          "cost": 4,
+          "appliesTo": [
+            "tker-light-gun"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "addSpecial": [
+            "Galloper gun"
+          ]
+        }
+      ]
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "tker-lifeguard"
+      ],
+      "max": 1,
+      "label": "Gentlemen Pensioners and Lifeguard of Horse"
+    },
+    {
+      "unitIds": [
+        "tker-commanded"
+      ],
+      "max": 2,
+      "label": "Commanded Shot and Dismounted Dragoons"
+    },
+    {
+      "unitIds": [
+        "tker-storming"
+      ],
+      "max": 1,
+      "label": "Storming Party"
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "tker-musket"
+      ],
+      "perUnitIds": [
+        "tker-pike"
+      ],
+      "ratio": 1,
+      "each": 2,
+      "perLabel": "pike block",
+      "label": "Musketeers"
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "A Pike & Shotte army has no set battalia: each battalia commander leads whatever Horse, Foot and Ordnance you give him, so the builder lets every battalia take any number of each, and checks the book's limits across the army.",
+    "The overall commander's Command Rating is rolled before the battle; the builder counts him at the rating he's most likely to roll.",
+    "The dramatis personae may lead the army or a battalia: pick one as the overall commander's or a battalia commander's rating. They cost what the book prices them at, in place of the commander's points.",
+    "Up to four units of cavalry may have pistols, all in the same battalia.",
+    "The Storming Party can only be taken when your opponent's army has field defences."
+  ],
+  "specialRules": [
+    "Galloper gun (+4 points): a light gun that moves 6\" manhandled or 9\" limbered, takes a whole move to limber or unlimber but may shoot that turn, and can use all three moves."
+  ]
+}

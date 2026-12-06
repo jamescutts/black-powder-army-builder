@@ -1,0 +1,479 @@
+{
+  "id": "cornish-1643",
+  "name": "Royalist Cornish Army, 1643",
+  "blurb": "Sir Ralph Hopton's Cornish army of 1643: five hard-fighting Cornish regiments in great pike-and-shot formations, victorious at Stratton and Lansdown and spent at the storm of Bristol.",
+  "flagFile": "/flags/england.svg",
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "units": [
+    {
+      "id": "tkco-overall",
+      "name": "Overall Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Lord Hopton (Command Rating 9)",
+          "cost": 60,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Lord Hopton",
+          "special": [
+            "The pike units of one battalia gain Tough Fighters and Stubborn, at 6 points a unit."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tkco-commander",
+      "name": "Battalia Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "special": [
+        "An Infantry/Artillery or a Cavalry Commander: pick which as his rating"
+      ],
+      "variants": [
+        {
+          "label": "Infantry/Artillery Commander, Command Rating 8",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Cavalry Commander, Command Rating 7 (not the Oxford Horse)",
+          "cost": 20,
+          "staffRating": 7
+        },
+        {
+          "label": "Cavalry Commander, Command Rating 8 (Oxford Horse only)",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Sir Bevil Grenville (Command Rating 8)",
+          "cost": 60,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Sir Bevil Grenville",
+          "special": [
+            "Large pike blocks within 12\" of him may form Column of Pike, and while they do his Command Rating is 9."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tkco-local-horse",
+      "name": "Local Horse",
+      "category": "Cavalry",
+      "type": "Horse",
+      "armament": "Sword, Pistol",
+      "handToHand": "7",
+      "shooting": "1",
+      "morale": "4+",
+      "stamina": "3",
+      "cost": 39
+    },
+    {
+      "id": "tkco-oxford-horse",
+      "name": "Oxford Horse",
+      "category": "Cavalry",
+      "type": "Horse",
+      "armament": "Sword, Pistol",
+      "handToHand": "8",
+      "shooting": "1",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "Gallopers"
+      ],
+      "cost": 39
+    },
+    {
+      "id": "tkco-dragoons",
+      "name": "Dragoons",
+      "category": "Cavalry",
+      "type": "Horse Skirmishers / Foot Skirmishers",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Marauder"
+      ],
+      "cost": 32
+    },
+    {
+      "id": "tkco-pike",
+      "name": "Cornish Pikemen",
+      "category": "Infantry",
+      "type": "Foot Pike Block",
+      "armament": "Pike",
+      "handToHand": "6",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Hedgehog",
+        "Stubborn",
+        "Tough Fighters"
+      ],
+      "cost": 40
+    },
+    {
+      "id": "tkco-musket",
+      "name": "Cornish Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Stubborn"
+      ],
+      "cost": 32
+    },
+    {
+      "id": "tkco-tb-pike",
+      "name": "Local Train Bands Pikemen",
+      "category": "Infantry",
+      "type": "Foot Pike Block",
+      "armament": "Pike",
+      "handToHand": "5",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Hedgehog",
+        "Militia"
+      ],
+      "cost": 18
+    },
+    {
+      "id": "tkco-tb-musket",
+      "name": "Local Train Bands Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "1",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "2",
+      "special": [
+        "Militia",
+        "Small"
+      ],
+      "cost": 16
+    },
+    {
+      "id": "tkco-commanded",
+      "name": "Oxford Musketeers and Commanded Foot",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "tkco-storming",
+      "name": "Storming Party",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Firelocks, Assorted Assault Weapons",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "tkco-light-gun",
+      "name": "Light Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Light Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 17
+    },
+    {
+      "id": "tkco-medium-gun",
+      "name": "Medium Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Medium Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 21
+    }
+  ],
+  "brigades": [
+    {
+      "id": "tkco-battalia",
+      "name": "Battalia",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "tkco-commander",
+      "slots": [
+        {
+          "label": "Horse",
+          "unitIds": [
+            "tkco-local-horse",
+            "tkco-oxford-horse",
+            "tkco-dragoons"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Foot",
+          "unitIds": [
+            "tkco-pike",
+            "tkco-musket",
+            "tkco-tb-pike",
+            "tkco-tb-musket",
+            "tkco-commanded",
+            "tkco-storming"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Ordnance",
+          "unitIds": [
+            "tkco-light-gun",
+            "tkco-medium-gun"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "options": [
+        {
+          "id": "hth-8-local-horse",
+          "label": "Hand-to-Hand 8",
+          "cost": 2,
+          "appliesTo": [
+            "tkco-local-horse"
+          ],
+          "statBonus": {
+            "handToHand": 1
+          }
+        },
+        {
+          "id": "carbines-oxford-horse",
+          "label": "Carbines",
+          "cost": 1,
+          "appliesTo": [
+            "tkco-oxford-horse"
+          ],
+          "limit": {
+            "max": 2,
+            "armyWide": true
+          }
+        },
+        {
+          "id": "large-pike",
+          "label": "Large",
+          "cost": 6,
+          "appliesTo": [
+            "tkco-pike"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "large-musket",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "tkco-musket"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "standard-tb-musket",
+          "label": "Standard size",
+          "cost": 8,
+          "appliesTo": [
+            "tkco-tb-musket"
+          ],
+          "group": "size",
+          "size": "standard"
+        },
+        {
+          "id": "large-commanded",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "tkco-commanded"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "elite-storming",
+          "label": "Elite 4+",
+          "cost": 6,
+          "appliesTo": [
+            "tkco-storming"
+          ],
+          "addSpecial": [
+            "Elite 4+"
+          ]
+        },
+        {
+          "id": "small-storming",
+          "label": "Small",
+          "cost": -8,
+          "appliesTo": [
+            "tkco-storming"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "petard-storming",
+          "label": "Petard",
+          "cost": 20,
+          "appliesTo": [
+            "tkco-storming"
+          ],
+          "addSpecial": [
+            "Petard"
+          ]
+        },
+        {
+          "id": "grenades-storming",
+          "label": "Grenades",
+          "cost": 1,
+          "appliesTo": [
+            "tkco-storming"
+          ]
+        }
+      ]
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "tkco-oxford-horse"
+      ],
+      "max": 3,
+      "label": "Oxford Horse"
+    },
+    {
+      "unitIds": [
+        "tkco-pike"
+      ],
+      "max": 5,
+      "label": "Cornish Pikemen"
+    },
+    {
+      "unitIds": [
+        "tkco-tb-pike"
+      ],
+      "max": 1,
+      "label": "Local Train Bands Pikemen"
+    },
+    {
+      "unitIds": [
+        "tkco-commanded"
+      ],
+      "max": 3,
+      "label": "Oxford Musketeers and Commanded Foot"
+    },
+    {
+      "unitIds": [
+        "tkco-storming"
+      ],
+      "max": 2,
+      "label": "Storming Party"
+    },
+    {
+      "unitIds": [
+        "tkco-light-gun",
+        "tkco-medium-gun"
+      ],
+      "max": 2,
+      "label": "Artillery pieces"
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "tkco-musket"
+      ],
+      "perUnitIds": [
+        "tkco-pike"
+      ],
+      "ratio": 1,
+      "each": 1,
+      "perLabel": "Cornish pike block",
+      "label": "Cornish Musketeers"
+    },
+    {
+      "capUnitIds": [
+        "tkco-tb-musket"
+      ],
+      "perUnitIds": [
+        "tkco-tb-pike"
+      ],
+      "ratio": 1,
+      "each": 2,
+      "perLabel": "train band pike block",
+      "label": "Local Train Bands Musketeers"
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "A Pike & Shotte army has no set battalia: each battalia commander leads whatever Horse, Foot and Ordnance you give him, so the builder lets every battalia take any number of each, and checks the book's limits across the army.",
+    "The overall commander's Command Rating is rolled before the battle; the builder counts him at the rating he's most likely to roll.",
+    "The dramatis personae may lead the army or a battalia: pick one as the overall commander's or a battalia commander's rating. They cost what the book prices them at, in place of the commander's points.",
+    "Oxford Horse must be led by a Command Rating 8 Cavalry Commander.",
+    "One Storming Party, or two Small ones: the builder allows two, Small or not."
+  ],
+  "specialRules": [
+    "Column of Pike: a Large pike block deeper than it is wide may form a column, gaining +1 Stamina and Eager, but artillery shooting at it gets +1 to hit."
+  ]
+}

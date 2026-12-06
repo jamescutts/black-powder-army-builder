@@ -1,0 +1,429 @@
+{
+  "id": "scots-covenanter-1639",
+  "name": "Scots Covenanter, Bishops' Wars 1639-1640",
+  "blurb": "The Covenanters' army of the Bishops' Wars, 1639-1640: Leslie's veterans home from the German wars, who faced down King Charles at Duns Law and routed the English at Newburn.",
+  "flagFile": "/flags/scotland.svg",
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "units": [
+    {
+      "id": "tkcb-overall",
+      "name": "Overall Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Lord Leven (Command Rating 9)",
+          "cost": 65,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Lord Leven",
+          "special": [
+            "Tough as Old Boots: friendly units within 12\" of him are Tough Fighters."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tkcb-commander",
+      "name": "Battalia Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "special": [
+        "An Infantry/Artillery or a Cavalry Commander: pick which as his rating"
+      ],
+      "variants": [
+        {
+          "label": "Infantry/Artillery Commander, Command Rating 8",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Cavalry Commander, Command Rating 7",
+          "cost": 20,
+          "staffRating": 7
+        }
+      ]
+    },
+    {
+      "id": "tkcb-cavalry",
+      "name": "Cavalry",
+      "category": "Cavalry",
+      "type": "Horse",
+      "armament": "Sword, Pistol",
+      "handToHand": "7",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Caracole"
+      ],
+      "cost": 35
+    },
+    {
+      "id": "tkcb-dragoons",
+      "name": "Dragoons",
+      "category": "Cavalry",
+      "type": "Horse Skirmishers / Foot Skirmishers",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Marauder"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "tkcb-reivers",
+      "name": "Reivers and Mossers",
+      "category": "Cavalry",
+      "type": "Light Skirmish Horse",
+      "armament": "Sword, Pistol",
+      "handToHand": "4",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Marauder"
+      ],
+      "cost": 30
+    },
+    {
+      "id": "tkcb-pike",
+      "name": "Covenanter Pikemen",
+      "category": "Infantry",
+      "type": "Foot Pike Block",
+      "armament": "Pike",
+      "handToHand": "6",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Hedgehog"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "tkcb-musket",
+      "name": "Covenanter Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "cost": 27
+    },
+    {
+      "id": "tkcb-commanded",
+      "name": "Commanded Shotte",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "tkcb-storming",
+      "name": "Storming Party",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Firelocks, Assorted Assault Weapons",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "tkcb-light-gun",
+      "name": "Light Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Light Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 17
+    },
+    {
+      "id": "tkcb-medium-gun",
+      "name": "Medium Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Medium Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 21
+    },
+    {
+      "id": "tkcb-heavy-gun",
+      "name": "Heavy Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Heavy Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 25
+    },
+    {
+      "id": "tkcb-siege",
+      "name": "Siege Artillery",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Mortar",
+      "handToHand": "1",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 25
+    }
+  ],
+  "brigades": [
+    {
+      "id": "tkcb-battalia",
+      "name": "Battalia",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "tkcb-commander",
+      "slots": [
+        {
+          "label": "Horse",
+          "unitIds": [
+            "tkcb-cavalry",
+            "tkcb-dragoons",
+            "tkcb-reivers"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Foot",
+          "unitIds": [
+            "tkcb-pike",
+            "tkcb-musket",
+            "tkcb-commanded",
+            "tkcb-storming"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Ordnance",
+          "unitIds": [
+            "tkcb-light-gun",
+            "tkcb-medium-gun",
+            "tkcb-heavy-gun",
+            "tkcb-siege"
+          ],
+          "min": 0,
+          "max": 99,
+          "unitGroupLimits": [
+            {
+              "unitIds": [
+                "tkcb-light-gun",
+                "tkcb-medium-gun",
+                "tkcb-heavy-gun",
+                "tkcb-siege"
+              ],
+              "max": 4,
+              "label": "artillery pieces"
+            },
+            {
+              "unitIds": [
+                "tkcb-medium-gun",
+                "tkcb-heavy-gun",
+                "tkcb-siege"
+              ],
+              "max": 3,
+              "label": "artillery pieces other than light"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "closing-fire-cavalry",
+          "label": "+1 closing fire",
+          "cost": 2,
+          "appliesTo": [
+            "tkcb-cavalry"
+          ],
+          "limit": {
+            "share": {
+              "fraction": 0.5
+            },
+            "armyWide": true
+          }
+        },
+        {
+          "id": "carbines-cavalry",
+          "label": "Carbines",
+          "cost": 1,
+          "appliesTo": [
+            "tkcb-cavalry"
+          ]
+        },
+        {
+          "id": "large-pike",
+          "label": "Large",
+          "cost": 6,
+          "appliesTo": [
+            "tkcb-pike"
+          ],
+          "limit": {
+            "max": 3,
+            "armyWide": true
+          },
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "steady-pike",
+          "label": "Steady",
+          "cost": 5,
+          "appliesTo": [
+            "tkcb-pike"
+          ],
+          "addSpecial": [
+            "Steady"
+          ]
+        },
+        {
+          "id": "tough-fighters-pike",
+          "label": "Tough Fighters",
+          "cost": 1,
+          "appliesTo": [
+            "tkcb-pike"
+          ],
+          "addSpecial": [
+            "Tough Fighters"
+          ]
+        },
+        {
+          "id": "large-commanded",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "tkcb-commanded"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "elite-storming",
+          "label": "Elite 4+",
+          "cost": 6,
+          "appliesTo": [
+            "tkcb-storming"
+          ],
+          "addSpecial": [
+            "Elite 4+"
+          ]
+        },
+        {
+          "id": "petard-storming",
+          "label": "Petard",
+          "cost": 20,
+          "appliesTo": [
+            "tkcb-storming"
+          ],
+          "addSpecial": [
+            "Petard"
+          ]
+        },
+        {
+          "id": "grenades-storming",
+          "label": "Grenades",
+          "cost": 1,
+          "appliesTo": [
+            "tkcb-storming"
+          ]
+        }
+      ]
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "tkcb-reivers"
+      ],
+      "max": 1,
+      "label": "Reivers and Mossers"
+    },
+    {
+      "unitIds": [
+        "tkcb-commanded"
+      ],
+      "max": 2,
+      "label": "Commanded Shotte"
+    },
+    {
+      "unitIds": [
+        "tkcb-storming"
+      ],
+      "max": 1,
+      "label": "Storming Party"
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "tkcb-musket"
+      ],
+      "perUnitIds": [
+        "tkcb-pike"
+      ],
+      "ratio": 1,
+      "each": 2,
+      "perLabel": "pike block",
+      "label": "Covenanter Musketeers"
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "A Pike & Shotte army has no set battalia: each battalia commander leads whatever Horse, Foot and Ordnance you give him, so the builder lets every battalia take any number of each, and checks the book's limits across the army.",
+    "The overall commander's Command Rating is rolled before the battle; the builder counts him at the rating he's most likely to roll.",
+    "The dramatis personae may lead the army or a battalia: pick one as the overall commander's or a battalia commander's rating. They cost what the book prices them at, in place of the commander's points.",
+    "Up to three artillery pieces in each battalia, or four if they're light: the builder checks four, and three that aren't light."
+  ]
+}

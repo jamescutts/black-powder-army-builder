@@ -1229,6 +1229,49 @@ BRIGADE_GENERALS.update({
 })
 
 
+# The British Civil Wars (To Kill a King): the dramatis personae, titled as the lists name them, for the armies they lead
+TK_COV_1639, TK_COV, TK_EARLY_ROY, TK_EARLY_OX, TK_LATE_OX = "scots-covenanter-1639", "scots-covenanter", "early-royalist", "early-oxford", "late-oxford"
+TK_CORNISH, TK_WESTERN, TK_NORTHERN, TK_MARCHES = "cornish-1643", "western-1644", "northern-royalist", "welsh-marches"
+TK_ESSEX, TK_WALLER, TK_FAIRFAX, TK_EASTERN, TK_NEW_MODEL = "essex", "waller", "fairfax-northern", "eastern-association", "new-model-army"
+TK_MONTROSE = ["montrose-1644", "montrose-1645", "montrose-traditional"]
+PORTRAITS.update({
+    "tk_leven": portrait("Alexleslie.jpg", "Lord Leven", "unknown artist", None, "50% 18%"),
+    "tk_charles": portrait("King Charles I after original by van Dyck.jpg", "King Charles I", "workshop of Anthony van Dyck", "1636", "50% 12%"),
+    "tk_rupert": portrait("Peter Lely - Prince Rupert of the Rhine - Google Art Project.jpg", "Prince Rupert", "Peter Lely", "c. 1670", "50% 16%"),
+    "tk_astley": portrait("Jacob Astley, 1st Baron Astley of Reading.jpg", "Lord Jacob Astley", "English school", "mid-17th century", "50% 18%"),
+    "tk_hopton": portrait("Ralph Hopton, 1st Baron Hopton of Stratton from NPG.jpg", "Lord Hopton", "unknown artist", "c. 1637", "50% 18%"),
+    "tk_grenville": portrait("BevilGrenvilleAfterVanDyckV&A.PNG", "Sir Bevil Grenville", "after Anthony van Dyck", None, "50% 18%"),
+    "tk_lisle": portrait("Sir George Lisle.jpg", "George Lisle", "Michiel van der Gucht", "1713", "50% 22%"),
+    "tk_byron": portrait("John1stLordByron.jpg", "Lord Byron", "William Dobson", "c. 1643", "50% 16%"),
+    "tk_essex": portrait("Mw02134.jpg", "The Earl of Essex", "unknown artist", "c. 1620", "50% 14%"),
+    "tk_skippon": portrait("Philipskippon (cropped).jpg", "Philip Skippon", "unknown artist", None, "50% 18%"),
+    "tk_waller": portrait("Sir William Waller by Cornelius Johnson.jpg", "Sir William Waller", "Cornelis Janssens van Ceulen", None, "50% 18%"),
+    "tk_haselrig": portrait("SirArthurHaselrig.jpg", "Sir Arthur Haselrig", "unknown artist", "1640", "50% 18%"),
+    "tk_fairfax": portrait("General Thomas Fairfax (1612-1671) by Robert Walker and studio.jpg", "Sir Thomas Fairfax", "workshop of Robert Walker", None, "50% 14%"),
+    "tk_cromwell": portrait("Oliver Cromwell by Samuel Cooper.jpg", "Oliver Cromwell", "after Samuel Cooper", "1656", "50% 20%"),
+    "tk_montrose": portrait("1st Marquess of Montrose.jpg", "James Graham, Marquis of Montrose", "workshop of Anthony van Dyck", "1636", "50% 18%"),
+    "tk_oneill": portrait("Owen Roe O'Neill.JPG", "Owen Roe O'Neill", "unknown artist", None, "50% 18%"),
+})
+BRIGADE_GENERALS.update({
+    "tk_leven": [TK_COV_1639, TK_COV],
+    "tk_charles": [TK_EARLY_ROY, TK_EARLY_OX, TK_LATE_OX],
+    "tk_rupert": [TK_EARLY_ROY, TK_EARLY_OX, TK_LATE_OX, TK_NORTHERN, TK_MARCHES],
+    "tk_astley": [TK_EARLY_OX, TK_LATE_OX],
+    "tk_hopton": [TK_CORNISH],
+    "tk_grenville": [TK_CORNISH],
+    "tk_lisle": [TK_WESTERN],
+    "tk_byron": [TK_MARCHES],
+    "tk_essex": [TK_ESSEX],
+    "tk_skippon": [TK_ESSEX, TK_NEW_MODEL],
+    "tk_waller": [TK_WALLER],
+    "tk_haselrig": [TK_WALLER],
+    "tk_fairfax": [TK_FAIRFAX, TK_NEW_MODEL],
+    "tk_cromwell": [TK_EASTERN, TK_NEW_MODEL],
+    "tk_montrose": TK_MONTROSE,
+    "tk_oneill": ["irish-confederate"],
+})
+
+
 def write_generals():
     import json
     from pathlib import Path

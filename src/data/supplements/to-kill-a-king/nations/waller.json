@@ -1,0 +1,555 @@
+{
+  "id": "waller",
+  "name": "Armies of Sir William Waller, 1643-1644",
+  "blurb": "'William the Conqueror's armies, 1643-1644: the Bristol army of Lansdown and Roundway Down, then the Southern Association's horse and the London Trained Bands, victors at Cheriton.",
+  "flagFile": "/flags/england.svg",
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "periods": [
+    {
+      "id": "1643",
+      "label": "1643",
+      "years": ""
+    },
+    {
+      "id": "1644",
+      "label": "1644",
+      "years": ""
+    }
+  ],
+  "periodRequired": true,
+  "units": [
+    {
+      "id": "tkwa-overall",
+      "name": "Overall Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Sir William Waller (Command Rating 8)",
+          "cost": 55,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Sir William Waller",
+          "special": [
+            "Once both armies have deployed, the Parliamentarian player may redeploy one battalia."
+          ]
+        },
+        {
+          "label": "Sir Arthur Haselrig (Command Rating 8)",
+          "cost": 55,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Sir Arthur Haselrig",
+          "special": [
+            "Cuirassiers in a battalia he leads are Stubborn."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tkwa-commander",
+      "name": "Battalia Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "special": [
+        "An Infantry/Artillery or a Cavalry Commander: pick which as his rating"
+      ],
+      "variants": [
+        {
+          "label": "Infantry/Artillery Commander, Command Rating 8",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Cavalry Commander, Command Rating 8",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Sir Arthur Haselrig (Command Rating 8)",
+          "cost": 55,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Sir Arthur Haselrig",
+          "special": [
+            "Cuirassiers in a battalia he leads are Stubborn."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tkwa-cuirassiers",
+      "name": "Cuirassiers",
+      "category": "Cavalry",
+      "type": "Heavy Horse",
+      "armament": "Sword, Pistol",
+      "handToHand": "8",
+      "shooting": "1",
+      "morale": "3+",
+      "stamina": "4",
+      "special": [
+        "Caracole",
+        "Heavy Cavalry +1"
+      ],
+      "cost": 53
+    },
+    {
+      "id": "tkwa-horse",
+      "name": "Horse",
+      "category": "Cavalry",
+      "type": "Horse",
+      "armament": "Sword, Pistol",
+      "handToHand": "8",
+      "shooting": "1",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "Caracole"
+      ],
+      "cost": 41
+    },
+    {
+      "id": "tkwa-dragoons",
+      "name": "Dragoons",
+      "category": "Cavalry",
+      "type": "Horse Skirmishers / Foot Skirmishers",
+      "armament": "Firelocks",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Marauder"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "tkwa-pike",
+      "name": "Pikemen",
+      "category": "Infantry",
+      "type": "Foot Pike Block",
+      "armament": "Pike",
+      "handToHand": "6",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Hedgehog"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "tkwa-musket",
+      "name": "Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "cost": 27
+    },
+    {
+      "id": "tkwa-tb-pike",
+      "name": "Trained Band Pikemen",
+      "category": "Infantry",
+      "type": "Foot Pike Block",
+      "armament": "Pike",
+      "handToHand": "6",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Hedgehog",
+        "Home, home!"
+      ],
+      "cost": 31
+    },
+    {
+      "id": "tkwa-tb-musket",
+      "name": "Trained Band Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Home, home!"
+      ],
+      "cost": 24
+    },
+    {
+      "id": "tkwa-commanded",
+      "name": "Commanded Shot and Garrison Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "tkwa-storming",
+      "name": "Storming Party",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Firelocks, Assorted Assault Weapons",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "tkwa-light-gun",
+      "name": "Light Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Light Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 17
+    },
+    {
+      "id": "tkwa-medium-gun",
+      "name": "Medium Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Medium Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 21
+    },
+    {
+      "id": "tkwa-heavy-gun",
+      "name": "Heavy Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Heavy Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 25
+    },
+    {
+      "id": "tkwa-siege",
+      "name": "Siege Artillery",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Mortar",
+      "handToHand": "1",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 25
+    }
+  ],
+  "brigades": [
+    {
+      "id": "tkwa-battalia",
+      "name": "Battalia",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "tkwa-commander",
+      "slots": [
+        {
+          "label": "Horse",
+          "unitIds": [
+            "tkwa-cuirassiers",
+            "tkwa-horse",
+            "tkwa-dragoons"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Foot",
+          "unitIds": [
+            "tkwa-pike",
+            "tkwa-musket",
+            "tkwa-tb-pike",
+            "tkwa-tb-musket",
+            "tkwa-commanded",
+            "tkwa-storming"
+          ],
+          "min": 0,
+          "max": 99,
+          "unitPeriods": {
+            "tkwa-tb-pike": [
+              "1644"
+            ],
+            "tkwa-tb-musket": [
+              "1644"
+            ]
+          }
+        },
+        {
+          "label": "Ordnance",
+          "unitIds": [
+            "tkwa-light-gun",
+            "tkwa-medium-gun",
+            "tkwa-heavy-gun",
+            "tkwa-siege"
+          ],
+          "min": 0,
+          "max": 99,
+          "unitGroupLimits": [
+            {
+              "unitIds": [
+                "tkwa-light-gun",
+                "tkwa-medium-gun",
+                "tkwa-heavy-gun",
+                "tkwa-siege"
+              ],
+              "max": 1,
+              "label": "artillery pieces"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "carbines-horse",
+          "label": "Carbines",
+          "cost": 1,
+          "appliesTo": [
+            "tkwa-horse"
+          ],
+          "limit": {
+            "max": 3,
+            "armyWide": true
+          }
+        },
+        {
+          "id": "tough-fighters-horse",
+          "label": "Tough Fighters",
+          "cost": 2,
+          "appliesTo": [
+            "tkwa-horse"
+          ],
+          "limit": {
+            "max": 3,
+            "armyWide": true
+          },
+          "periods": [
+            "1644"
+          ],
+          "addSpecial": [
+            "Tough Fighters"
+          ]
+        },
+        {
+          "id": "reliable-musket",
+          "label": "Reliable",
+          "cost": 4,
+          "appliesTo": [
+            "tkwa-musket"
+          ],
+          "limit": {
+            "max": 3,
+            "armyWide": true
+          },
+          "addSpecial": [
+            "Reliable"
+          ]
+        },
+        {
+          "id": "large-tb-pike",
+          "label": "Large",
+          "cost": 6,
+          "appliesTo": [
+            "tkwa-tb-pike"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "large-tb-musket",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "tkwa-tb-musket"
+          ],
+          "limit": {
+            "max": 2,
+            "armyWide": true
+          },
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "large-commanded",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "tkwa-commanded"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "firelocks-commanded",
+          "label": "Firelocks",
+          "cost": 1,
+          "appliesTo": [
+            "tkwa-commanded"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          }
+        },
+        {
+          "id": "elite-storming",
+          "label": "Elite 4+",
+          "cost": 6,
+          "appliesTo": [
+            "tkwa-storming"
+          ],
+          "addSpecial": [
+            "Elite 4+"
+          ]
+        },
+        {
+          "id": "petard-storming",
+          "label": "Petard",
+          "cost": 20,
+          "appliesTo": [
+            "tkwa-storming"
+          ],
+          "addSpecial": [
+            "Petard"
+          ]
+        },
+        {
+          "id": "grenades-storming",
+          "label": "Grenades",
+          "cost": 1,
+          "appliesTo": [
+            "tkwa-storming"
+          ]
+        }
+      ]
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "tkwa-cuirassiers"
+      ],
+      "max": 1,
+      "label": "Cuirassiers",
+      "periods": [
+        "1643"
+      ]
+    },
+    {
+      "unitIds": [
+        "tkwa-tb-pike"
+      ],
+      "max": 2,
+      "label": "Trained Band Pikemen"
+    },
+    {
+      "unitIds": [
+        "tkwa-commanded"
+      ],
+      "max": 3,
+      "label": "Commanded Shot and Garrison Musketeers"
+    },
+    {
+      "unitIds": [
+        "tkwa-storming"
+      ],
+      "max": 1,
+      "label": "Storming Party"
+    },
+    {
+      "unitIds": [
+        "tkwa-siege"
+      ],
+      "max": 1,
+      "label": "Siege Artillery"
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "tkwa-musket"
+      ],
+      "perUnitIds": [
+        "tkwa-pike"
+      ],
+      "ratio": 1,
+      "each": 2,
+      "perLabel": "pike block",
+      "label": "Musketeers",
+      "periodOverrides": {
+        "1644": {
+          "each": 3
+        }
+      }
+    },
+    {
+      "capUnitIds": [
+        "tkwa-tb-musket"
+      ],
+      "perUnitIds": [
+        "tkwa-tb-pike"
+      ],
+      "ratio": 1,
+      "each": 2,
+      "perLabel": "trained band pike block",
+      "label": "Trained Band Musketeers"
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "A Pike & Shotte army has no set battalia: each battalia commander leads whatever Horse, Foot and Ordnance you give him, so the builder lets every battalia take any number of each, and checks the book's limits across the army.",
+    "The overall commander's Command Rating is rolled before the battle; the builder counts him at the rating he's most likely to roll.",
+    "The dramatis personae may lead the army or a battalia: pick one as the overall commander's or a battalia commander's rating. They cost what the book prices them at, in place of the commander's points.",
+    "1643: up to two musketeer units per pike block, and one unit of Cuirassiers. 1644: two pike blocks may have three musketeer units each, the rest two: the builder allows three a block.",
+    "The Trained Bands must all be in one battalia."
+  ],
+  "specialRules": [
+    "Home, home! (Trained Bands, -3 points): if the unit blunders, or fails a break test while shaken, it leaves the table, and every other Trained Band unit in its battalia must take the same test at once."
+  ]
+}

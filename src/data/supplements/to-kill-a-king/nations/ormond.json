@@ -1,0 +1,432 @@
+{
+  "id": "ormond",
+  "name": "Ormond's Irish Royalist Alliance, 1649-1650",
+  "blurb": "Ormond's alliance of 1649: Confederates, Munster Protestants, Ulster Scots and Royalists joined against the English Parliament, until Cromwell landed at Dublin.",
+  "flagFiles": [
+    "/flags/confederate-ireland.svg",
+    "/flags/england.svg"
+  ],
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "units": [
+    {
+      "id": "tkor-overall",
+      "name": "Overall Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Sir William Vaughan (Command Rating 9)",
+          "cost": 70,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Sir William Vaughan",
+          "special": [
+            "With him one unit of cavalry is Tough Fighters at no cost: an upgrade in the builder."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tkor-commander",
+      "name": "Battalia Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "special": [
+        "An Infantry/Artillery or a Cavalry Commander: pick which as his rating"
+      ],
+      "variants": [
+        {
+          "label": "Infantry/Artillery Commander, Command Rating 8",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Cavalry Commander, Command Rating 7",
+          "cost": 20,
+          "staffRating": 7
+        },
+        {
+          "label": "Sir William Vaughan (Command Rating 9)",
+          "cost": 70,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Sir William Vaughan",
+          "special": [
+            "With him one unit of cavalry is Tough Fighters at no cost: an upgrade in the builder."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tkor-cavalry",
+      "name": "Cavalry",
+      "category": "Cavalry",
+      "type": "Horse",
+      "armament": "Sword, Pistol",
+      "handToHand": "8",
+      "shooting": "1",
+      "morale": "4+",
+      "stamina": "3",
+      "cost": 41
+    },
+    {
+      "id": "tkor-dragoons",
+      "name": "Dragoon",
+      "category": "Cavalry",
+      "type": "Horse Skirmishers / Foot Skirmishers",
+      "armament": "Firelocks",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Marauder"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "tkor-pike",
+      "name": "Pikemen",
+      "category": "Infantry",
+      "type": "Foot Pike Block",
+      "armament": "Pike",
+      "handToHand": "6",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Hedgehog"
+      ],
+      "cost": 36
+    },
+    {
+      "id": "tkor-musket",
+      "name": "Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "4+",
+      "stamina": "3",
+      "cost": 27
+    },
+    {
+      "id": "tkor-commanded",
+      "name": "Commanded Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "tkor-tories",
+      "name": "Tories, Bandits and Rebels",
+      "category": "Infantry",
+      "type": "Foot Skirmishers",
+      "armament": "Matchlock Muskets",
+      "handToHand": "1",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "2",
+      "special": [
+        "Sharpshooters",
+        "Small"
+      ],
+      "cost": 22
+    },
+    {
+      "id": "tkor-storming",
+      "name": "Storming Party",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Firelocks, Assorted Assault Weapons",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "tkor-light-gun",
+      "name": "Light Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Light Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 17
+    },
+    {
+      "id": "tkor-medium-gun",
+      "name": "Medium Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Medium Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 21
+    }
+  ],
+  "brigades": [
+    {
+      "id": "tkor-battalia",
+      "name": "Battalia",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "tkor-commander",
+      "slots": [
+        {
+          "label": "Horse",
+          "unitIds": [
+            "tkor-cavalry",
+            "tkor-dragoons"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Foot",
+          "unitIds": [
+            "tkor-pike",
+            "tkor-musket",
+            "tkor-commanded",
+            "tkor-tories",
+            "tkor-storming"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Ordnance",
+          "unitIds": [
+            "tkor-light-gun",
+            "tkor-medium-gun"
+          ],
+          "min": 0,
+          "max": 99,
+          "unitGroupLimits": [
+            {
+              "unitIds": [
+                "tkor-light-gun",
+                "tkor-medium-gun"
+              ],
+              "max": 2,
+              "label": "artillery pieces"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "lances-cavalry",
+          "label": "Lances",
+          "cost": 5,
+          "appliesTo": [
+            "tkor-cavalry"
+          ],
+          "limit": {
+            "max": 2,
+            "armyWide": true
+          },
+          "addSpecial": [
+            "Lance"
+          ]
+        },
+        {
+          "id": "vaughan-cavalry",
+          "label": "Tough Fighters (with Vaughan)",
+          "cost": 0,
+          "appliesTo": [
+            "tkor-cavalry"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "addSpecial": [
+            "Tough Fighters"
+          ]
+        },
+        {
+          "id": "large-pike",
+          "label": "Large",
+          "cost": 6,
+          "appliesTo": [
+            "tkor-pike"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "tough-fighters-pike",
+          "label": "Tough Fighters",
+          "cost": 1,
+          "appliesTo": [
+            "tkor-pike"
+          ],
+          "limit": {
+            "max": 3,
+            "armyWide": true
+          },
+          "addSpecial": [
+            "Tough Fighters"
+          ]
+        },
+        {
+          "id": "tough-fighters-musket",
+          "label": "Tough Fighters",
+          "cost": 1,
+          "appliesTo": [
+            "tkor-musket"
+          ],
+          "limit": {
+            "max": 2,
+            "armyWide": true
+          },
+          "addSpecial": [
+            "Tough Fighters"
+          ]
+        },
+        {
+          "id": "large-commanded",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "tkor-commanded"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "standard-tories",
+          "label": "Standard size",
+          "cost": 8,
+          "appliesTo": [
+            "tkor-tories"
+          ],
+          "group": "size",
+          "size": "standard"
+        },
+        {
+          "id": "elite-storming",
+          "label": "Elite 4+",
+          "cost": 6,
+          "appliesTo": [
+            "tkor-storming"
+          ],
+          "addSpecial": [
+            "Elite 4+"
+          ]
+        },
+        {
+          "id": "petard-storming",
+          "label": "Petard",
+          "cost": 20,
+          "appliesTo": [
+            "tkor-storming"
+          ],
+          "addSpecial": [
+            "Petard"
+          ]
+        },
+        {
+          "id": "grenades-storming",
+          "label": "Grenades",
+          "cost": 1,
+          "appliesTo": [
+            "tkor-storming"
+          ]
+        }
+      ]
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "tkor-dragoons"
+      ],
+      "max": 1,
+      "label": "Dragoon"
+    },
+    {
+      "unitIds": [
+        "tkor-commanded"
+      ],
+      "max": 1,
+      "label": "Commanded Musketeers"
+    },
+    {
+      "unitIds": [
+        "tkor-tories"
+      ],
+      "max": 2,
+      "label": "Tories, Bandits and Rebels"
+    },
+    {
+      "unitIds": [
+        "tkor-storming"
+      ],
+      "max": 1,
+      "label": "Storming Party"
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "tkor-musket"
+      ],
+      "perUnitIds": [
+        "tkor-pike"
+      ],
+      "ratio": 1,
+      "each": 2,
+      "perLabel": "pike block",
+      "label": "Musketeers"
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "A Pike & Shotte army has no set battalia: each battalia commander leads whatever Horse, Foot and Ordnance you give him, so the builder lets every battalia take any number of each, and checks the book's limits across the army.",
+    "The overall commander's Command Rating is rolled before the battle; the builder counts him at the rating he's most likely to roll.",
+    "The dramatis personae may lead the army or a battalia: pick one as the overall commander's or a battalia commander's rating. They cost what the book prices them at, in place of the commander's points.",
+    "The book gives the Pikemen Stamina \"4+\", which looks like a misprint: the builder uses 4."
+  ]
+}

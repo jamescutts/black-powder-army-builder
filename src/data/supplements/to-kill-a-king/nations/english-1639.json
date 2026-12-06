@@ -1,0 +1,374 @@
+{
+  "id": "english-1639",
+  "name": "English Pre-Civil War, 1639-1641",
+  "blurb": "King Charles's English army of the Bishops' Wars and the first Irish expeditions, 1639-1641: pressed men and trained bands under commissioned officers, with the northern levies' bills and bows.",
+  "flagFile": "/flags/england.svg",
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "units": [
+    {
+      "id": "tken-overall",
+      "name": "Overall Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "cost": 40,
+          "staffRating": 8
+        }
+      ]
+    },
+    {
+      "id": "tken-commander",
+      "name": "Battalia Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "special": [
+        "An Infantry/Artillery or a Cavalry Commander: pick which as his rating"
+      ],
+      "variants": [
+        {
+          "label": "Infantry/Artillery Commander, Command Rating 8",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Cavalry Commander, Command Rating 7",
+          "cost": 20,
+          "staffRating": 7
+        }
+      ]
+    },
+    {
+      "id": "tken-cuirassiers",
+      "name": "Cuirassiers",
+      "category": "Cavalry",
+      "type": "Heavy Horse",
+      "armament": "Sword, Pistol",
+      "handToHand": "8",
+      "shooting": "1",
+      "morale": "3+",
+      "stamina": "4",
+      "special": [
+        "Caracole",
+        "Heavy Cavalry +1"
+      ],
+      "cost": 53
+    },
+    {
+      "id": "tken-cavalry",
+      "name": "Cavalry",
+      "category": "Cavalry",
+      "type": "Horse",
+      "armament": "Sword, Pistol",
+      "handToHand": "8",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "3",
+      "cost": 41
+    },
+    {
+      "id": "tken-dragoons",
+      "name": "Dragoons",
+      "category": "Cavalry",
+      "type": "Horse Skirmishers / Foot Skirmishers",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Marauder"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "tken-pike",
+      "name": "Commissioned Pikemen",
+      "category": "Infantry",
+      "type": "Foot Pike Block",
+      "armament": "Pike",
+      "handToHand": "6",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Hedgehog",
+        "Freshly Raised"
+      ],
+      "cost": 31
+    },
+    {
+      "id": "tken-musket",
+      "name": "Commissioned Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Freshly Raised"
+      ],
+      "cost": 24
+    },
+    {
+      "id": "tken-billmen",
+      "name": "Levies, Billmen",
+      "category": "Infantry",
+      "type": "Foot Infantry Block",
+      "armament": "Bill Hook or Halberds",
+      "handToHand": "6",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Double-handed Infantry Arm",
+        "Freshly Raised"
+      ],
+      "cost": 33
+    },
+    {
+      "id": "tken-bowmen",
+      "name": "Levies, Bowmen",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Longbows",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "cost": 27
+    },
+    {
+      "id": "tken-commanded",
+      "name": "Commanded Shotte",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "tken-light-gun",
+      "name": "Light Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Light Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 17
+    },
+    {
+      "id": "tken-medium-gun",
+      "name": "Medium Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Medium Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 21
+    },
+    {
+      "id": "tken-heavy-gun",
+      "name": "Heavy Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Heavy Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 25
+    }
+  ],
+  "brigades": [
+    {
+      "id": "tken-battalia",
+      "name": "Battalia",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "tken-commander",
+      "slots": [
+        {
+          "label": "Horse",
+          "unitIds": [
+            "tken-cuirassiers",
+            "tken-cavalry",
+            "tken-dragoons"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Foot",
+          "unitIds": [
+            "tken-pike",
+            "tken-musket",
+            "tken-billmen",
+            "tken-bowmen",
+            "tken-commanded"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Ordnance",
+          "unitIds": [
+            "tken-light-gun",
+            "tken-medium-gun",
+            "tken-heavy-gun"
+          ],
+          "min": 0,
+          "max": 99,
+          "unitGroupLimits": [
+            {
+              "unitIds": [
+                "tken-light-gun",
+                "tken-medium-gun",
+                "tken-heavy-gun"
+              ],
+              "max": 2,
+              "label": "artillery pieces"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "trained-pike",
+          "label": "Not Freshly Raised",
+          "cost": 3,
+          "appliesTo": [
+            "tken-pike"
+          ],
+          "limit": {
+            "share": {
+              "fraction": 0.5
+            },
+            "armyWide": true
+          },
+          "removeSpecial": [
+            "Freshly Raised"
+          ]
+        },
+        {
+          "id": "trained-musket",
+          "label": "Not Freshly Raised",
+          "cost": 3,
+          "appliesTo": [
+            "tken-musket"
+          ],
+          "limit": {
+            "share": {
+              "fraction": 0.5
+            },
+            "armyWide": true
+          },
+          "removeSpecial": [
+            "Freshly Raised"
+          ]
+        },
+        {
+          "id": "trained-billmen",
+          "label": "Not Freshly Raised",
+          "cost": 3,
+          "appliesTo": [
+            "tken-billmen"
+          ],
+          "removeSpecial": [
+            "Freshly Raised"
+          ]
+        },
+        {
+          "id": "large-commanded",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "tken-commanded"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "group": "size",
+          "size": "large"
+        }
+      ]
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "tken-cuirassiers"
+      ],
+      "max": 1,
+      "label": "Cuirassiers"
+    },
+    {
+      "unitIds": [
+        "tken-commanded"
+      ],
+      "max": 1,
+      "label": "Commanded Shotte"
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "tken-musket"
+      ],
+      "perUnitIds": [
+        "tken-pike"
+      ],
+      "ratio": 1,
+      "each": 2,
+      "perLabel": "pike block",
+      "label": "Commissioned Musketeers"
+    },
+    {
+      "capUnitIds": [
+        "tken-bowmen"
+      ],
+      "perUnitIds": [
+        "tken-billmen"
+      ],
+      "ratio": 1,
+      "each": 1,
+      "perLabel": "unit of billmen",
+      "label": "Levies, Bowmen"
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "A Pike & Shotte army has no set battalia: each battalia commander leads whatever Horse, Foot and Ordnance you give him, so the builder lets every battalia take any number of each, and checks the book's limits across the army.",
+    "The overall commander's Command Rating is rolled before the battle; the builder counts him at the rating he's most likely to roll.",
+    "The dramatis personae may lead the army or a battalia: pick one as the overall commander's or a battalia commander's rating. They cost what the book prices them at, in place of the commander's points.",
+    "Up to half the Commissioned Pikemen and Musketeers may lose Freshly Raised; in Ireland any of them may.",
+    "Billmen and bowmen come in pairs, one of each, and must stay within an infantry move of each other: the builder checks a bow unit for each bill unit. Levies can't be used in Ireland."
+  ]
+}

@@ -1,0 +1,576 @@
+{
+  "id": "essex",
+  "name": "Army of the Earl of Essex, 1642-1644",
+  "blurb": "Parliament's principal army under the Earl of Essex, 1642-1644: well armed from the Tower and Hull, its foot at Edgehill and Newbury backed by the London Trained Bands, until the disaster at Lostwithiel.",
+  "flagFile": "/flags/england.svg",
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "periods": [
+    {
+      "id": "early",
+      "label": "Early",
+      "years": "1642-1643"
+    },
+    {
+      "id": "late",
+      "label": "Late",
+      "years": "1644"
+    }
+  ],
+  "periodRequired": true,
+  "units": [
+    {
+      "id": "tkes-overall",
+      "name": "Overall Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "The Earl of Essex (Command Rating 8)",
+          "cost": 45,
+          "staffRating": 8,
+          "famous": true,
+          "name": "The Earl of Essex",
+          "special": [
+            "With him the army may take his Lifeguard of cuirassiers and his Guard of Halberdiers: units in the builder."
+          ]
+        },
+        {
+          "label": "Philip Skippon (Command Rating 8)",
+          "cost": 55,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Philip Skippon",
+          "special": [
+            "The battalia he leads (one in the battle) is Brave."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tkes-commander",
+      "name": "Battalia Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "special": [
+        "An Infantry/Artillery or a Cavalry Commander: pick which as his rating"
+      ],
+      "variants": [
+        {
+          "label": "Infantry/Artillery Commander, Command Rating 8",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Cavalry Commander, Command Rating 8",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Philip Skippon (Command Rating 8)",
+          "cost": 55,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Philip Skippon",
+          "special": [
+            "The battalia he leads (one in the battle) is Brave."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tkes-cuirassiers",
+      "name": "Cuirassiers",
+      "category": "Cavalry",
+      "type": "Heavy Horse",
+      "armament": "Sword, Pistol",
+      "handToHand": "8",
+      "shooting": "1",
+      "morale": "3+",
+      "stamina": "4",
+      "special": [
+        "Caracole",
+        "Heavy Cavalry +1"
+      ],
+      "cost": 53
+    },
+    {
+      "id": "tkes-lifeguard",
+      "name": "The Earl's Lifeguard",
+      "category": "Cavalry",
+      "type": "Heavy Horse",
+      "armament": "Sword, Pistol",
+      "handToHand": "8",
+      "shooting": "1",
+      "morale": "3+",
+      "stamina": "4",
+      "special": [
+        "Caracole",
+        "Small",
+        "Elite 4+",
+        "Heavy Cavalry +1"
+      ],
+      "cost": 45
+    },
+    {
+      "id": "tkes-horse",
+      "name": "Horse",
+      "category": "Cavalry",
+      "type": "Horse",
+      "armament": "Sword, Pistol",
+      "handToHand": "8",
+      "shooting": "1",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "Caracole"
+      ],
+      "cost": 41
+    },
+    {
+      "id": "tkes-dragoons",
+      "name": "Dragoons",
+      "category": "Cavalry",
+      "type": "Horse Skirmishers / Foot Skirmishers",
+      "armament": "Firelocks",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Marauder"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "tkes-pike",
+      "name": "Pikemen",
+      "category": "Infantry",
+      "type": "Foot Pike Block",
+      "armament": "Pike",
+      "handToHand": "6",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Hedgehog"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "tkes-musket",
+      "name": "Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "cost": 27
+    },
+    {
+      "id": "tkes-tb-pike",
+      "name": "Trained Band Pikemen",
+      "category": "Infantry",
+      "type": "Foot Pike Block",
+      "armament": "Pike",
+      "handToHand": "6",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Hedgehog"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "tkes-tb-musket",
+      "name": "Trained Band Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "cost": 27
+    },
+    {
+      "id": "tkes-halberdiers",
+      "name": "Guard of Halberdiers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Halberd",
+      "handToHand": "4",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "Double-handed Infantry Arms",
+        "Small"
+      ],
+      "cost": 28
+    },
+    {
+      "id": "tkes-commanded",
+      "name": "Commanded Shot",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "tkes-storming",
+      "name": "Storming Party",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Firelocks, Assorted Assault Weapons",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "tkes-light-gun",
+      "name": "Light Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Light Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 17
+    },
+    {
+      "id": "tkes-medium-gun",
+      "name": "Medium Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Medium Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 21
+    },
+    {
+      "id": "tkes-heavy-gun",
+      "name": "Heavy Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Heavy Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 25
+    },
+    {
+      "id": "tkes-siege",
+      "name": "Siege Artillery",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Mortar",
+      "handToHand": "1",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 25
+    }
+  ],
+  "brigades": [
+    {
+      "id": "tkes-battalia",
+      "name": "Battalia",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "tkes-commander",
+      "slots": [
+        {
+          "label": "Horse",
+          "unitIds": [
+            "tkes-cuirassiers",
+            "tkes-lifeguard",
+            "tkes-horse",
+            "tkes-dragoons"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Foot",
+          "unitIds": [
+            "tkes-pike",
+            "tkes-musket",
+            "tkes-tb-pike",
+            "tkes-tb-musket",
+            "tkes-halberdiers",
+            "tkes-commanded",
+            "tkes-storming"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Ordnance",
+          "unitIds": [
+            "tkes-light-gun",
+            "tkes-medium-gun",
+            "tkes-heavy-gun",
+            "tkes-siege"
+          ],
+          "min": 0,
+          "max": 99,
+          "unitGroupLimits": [
+            {
+              "unitIds": [
+                "tkes-light-gun",
+                "tkes-medium-gun",
+                "tkes-heavy-gun",
+                "tkes-siege"
+              ],
+              "max": 3,
+              "label": "artillery pieces"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "carbines-horse",
+          "label": "Carbines",
+          "cost": 1,
+          "appliesTo": [
+            "tkes-horse"
+          ],
+          "limit": {
+            "share": {
+              "fraction": 0.5
+            },
+            "armyWide": true
+          }
+        },
+        {
+          "id": "large-pike",
+          "label": "Large",
+          "cost": 6,
+          "appliesTo": [
+            "tkes-pike"
+          ],
+          "limit": {
+            "max": 3,
+            "armyWide": true
+          },
+          "group": "size",
+          "size": "large",
+          "periods": [
+            "early"
+          ]
+        },
+        {
+          "id": "large-tb-pike",
+          "label": "Large",
+          "cost": 6,
+          "appliesTo": [
+            "tkes-tb-pike"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "large-tb-musket",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "tkes-tb-musket"
+          ],
+          "limit": {
+            "max": 2,
+            "armyWide": true
+          },
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "large-commanded",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "tkes-commanded"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "firelocks-commanded",
+          "label": "Firelocks",
+          "cost": 1,
+          "appliesTo": [
+            "tkes-commanded"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          }
+        },
+        {
+          "id": "elite-storming",
+          "label": "Elite 4+",
+          "cost": 6,
+          "appliesTo": [
+            "tkes-storming"
+          ],
+          "addSpecial": [
+            "Elite 4+"
+          ]
+        },
+        {
+          "id": "petard-storming",
+          "label": "Petard",
+          "cost": 20,
+          "appliesTo": [
+            "tkes-storming"
+          ],
+          "addSpecial": [
+            "Petard"
+          ]
+        },
+        {
+          "id": "grenades-storming",
+          "label": "Grenades",
+          "cost": 1,
+          "appliesTo": [
+            "tkes-storming"
+          ]
+        }
+      ]
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "tkes-cuirassiers"
+      ],
+      "max": 1,
+      "label": "Cuirassiers",
+      "periods": [
+        "early"
+      ]
+    },
+    {
+      "unitIds": [
+        "tkes-lifeguard"
+      ],
+      "max": 1,
+      "label": "The Earl's Lifeguard"
+    },
+    {
+      "unitIds": [
+        "tkes-tb-pike"
+      ],
+      "max": 3,
+      "label": "Trained Band Pikemen"
+    },
+    {
+      "unitIds": [
+        "tkes-halberdiers"
+      ],
+      "max": 1,
+      "label": "Guard of Halberdiers"
+    },
+    {
+      "unitIds": [
+        "tkes-commanded"
+      ],
+      "max": 3,
+      "label": "Commanded Shot"
+    },
+    {
+      "unitIds": [
+        "tkes-storming"
+      ],
+      "max": 1,
+      "label": "Storming Party"
+    },
+    {
+      "unitIds": [
+        "tkes-siege"
+      ],
+      "max": 1,
+      "label": "Siege Artillery"
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "tkes-musket"
+      ],
+      "perUnitIds": [
+        "tkes-pike"
+      ],
+      "ratio": 1,
+      "each": 2,
+      "perLabel": "pike block",
+      "label": "Musketeers",
+      "periodOverrides": {
+        "late": {
+          "each": 3
+        }
+      }
+    },
+    {
+      "capUnitIds": [
+        "tkes-tb-musket"
+      ],
+      "perUnitIds": [
+        "tkes-tb-pike"
+      ],
+      "ratio": 1,
+      "each": 2,
+      "perLabel": "trained band pike block",
+      "label": "Trained Band Musketeers"
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "A Pike & Shotte army has no set battalia: each battalia commander leads whatever Horse, Foot and Ordnance you give him, so the builder lets every battalia take any number of each, and checks the book's limits across the army.",
+    "The overall commander's Command Rating is rolled before the battle; the builder counts him at the rating he's most likely to roll.",
+    "The dramatis personae may lead the army or a battalia: pick one as the overall commander's or a battalia commander's rating. They cost what the book prices them at, in place of the commander's points.",
+    "Early: up to two musketeer units per pike block, and one unit of Cuirassiers. Late: up to three per pike block.",
+    "The Trained Bands must all be in one battalia.",
+    "The Earl's Lifeguard and his Guard of Halberdiers come only with the Earl of Essex."
+  ]
+}

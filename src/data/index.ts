@@ -72,6 +72,33 @@ import dpFrench1635 from "./supplements/devils-playground/nations/french-1635.js
 import dpHolyRomanEmpire1635 from "./supplements/devils-playground/nations/holy-roman-empire-1635.json";
 import dpSwedish1635 from "./supplements/devils-playground/nations/swedish-1635.json";
 
+// --- To Kill a King (Pike & Shotte, the British Civil Wars 1639-1651) ---
+// Written by scripts/lists/to_kill_a_king.py: change the tables there and run it, rather than editing these
+import toKillAKingSupplement from "./supplements/to-kill-a-king/supplement.json";
+import tkScotsCovenanter1639 from "./supplements/to-kill-a-king/nations/scots-covenanter-1639.json";
+import tkScotsRoyalist1639 from "./supplements/to-kill-a-king/nations/scots-royalist-1639.json";
+import tkEnglish1639 from "./supplements/to-kill-a-king/nations/english-1639.json";
+import tkEarlyRoyalist from "./supplements/to-kill-a-king/nations/early-royalist.json";
+import tkEarlyOxford from "./supplements/to-kill-a-king/nations/early-oxford.json";
+import tkLateOxford from "./supplements/to-kill-a-king/nations/late-oxford.json";
+import tkCornish1643 from "./supplements/to-kill-a-king/nations/cornish-1643.json";
+import tkWestern1644 from "./supplements/to-kill-a-king/nations/western-1644.json";
+import tkNorthernRoyalist from "./supplements/to-kill-a-king/nations/northern-royalist.json";
+import tkWelshMarches from "./supplements/to-kill-a-king/nations/welsh-marches.json";
+import tkEssex from "./supplements/to-kill-a-king/nations/essex.json";
+import tkWaller from "./supplements/to-kill-a-king/nations/waller.json";
+import tkFairfaxNorthern from "./supplements/to-kill-a-king/nations/fairfax-northern.json";
+import tkEasternAssociation from "./supplements/to-kill-a-king/nations/eastern-association.json";
+import tkClubmen from "./supplements/to-kill-a-king/nations/clubmen.json";
+import tkNewModelArmy from "./supplements/to-kill-a-king/nations/new-model-army.json";
+import tkScotsCovenanter from "./supplements/to-kill-a-king/nations/scots-covenanter.json";
+import tkMontrose1644 from "./supplements/to-kill-a-king/nations/montrose-1644.json";
+import tkMontrose1645 from "./supplements/to-kill-a-king/nations/montrose-1645.json";
+import tkMontroseTraditional from "./supplements/to-kill-a-king/nations/montrose-traditional.json";
+import tkIrishConfederate from "./supplements/to-kill-a-king/nations/irish-confederate.json";
+import tkAngloScots from "./supplements/to-kill-a-king/nations/anglo-scots.json";
+import tkOrmond from "./supplements/to-kill-a-king/nations/ormond.json";
+
 type NationSource = Omit<Nation, "supplementId">;
 
 function withSupplement(supplementId: string, list: NationSource[]): Nation[] {
@@ -98,6 +125,7 @@ export const allSupplements: Supplement[] = [
   gloryHallelujahSupplement as Supplement,
   bloodInTheSandsSupplement as Supplement,
   devilsPlaygroundSupplement as Supplement,
+  toKillAKingSupplement as Supplement,
 ];
 
 /** The supplements listed for everyone: in the picker, on the home page, in search and the sitemap */
@@ -166,6 +194,32 @@ const devilsPlaygroundNations = withSupplement("devils-playground", [
   dpSwedish1635,
 ] as unknown as NationSource[]);
 
+const toKillAKingNations = withSupplement("to-kill-a-king", [
+  tkScotsCovenanter1639,
+  tkScotsRoyalist1639,
+  tkEnglish1639,
+  tkEarlyRoyalist,
+  tkEarlyOxford,
+  tkLateOxford,
+  tkCornish1643,
+  tkWestern1644,
+  tkNorthernRoyalist,
+  tkWelshMarches,
+  tkEssex,
+  tkWaller,
+  tkFairfaxNorthern,
+  tkEasternAssociation,
+  tkClubmen,
+  tkNewModelArmy,
+  tkScotsCovenanter,
+  tkMontrose1644,
+  tkMontrose1645,
+  tkMontroseTraditional,
+  tkIrishConfederate,
+  tkAngloScots,
+  tkOrmond,
+] as unknown as NationSource[]);
+
 /** Every army list, those of supplements in preview included */
 export const allNations: Nation[] = [
   ...clashOfEaglesNations,
@@ -174,6 +228,7 @@ export const allNations: Nation[] = [
   ...gloryHallelujahNations,
   ...bloodInTheSandsNations,
   ...devilsPlaygroundNations,
+  ...toKillAKingNations,
 ];
 
 /** The army lists listed for everyone: not those of a supplement in preview */
@@ -241,14 +296,6 @@ export const upcomingSupplements: Supplement[] = [
     blurb: "Pike & Shotte supplement covering the Ottoman Wars: the Ottoman Empire against the Habsburgs and their Christian neighbours.",
     year: 1593,
     link: { label: "The Highest Throne at Warlord Games", url: "https://store.warlordgames.com/products/digital-the-highest-throne-the-ottoman-wars-pike-shotte-pdf" },
-  },
-  {
-    id: "to-kill-a-king",
-    ruleset: "pike-and-shotte",
-    name: "To Kill a King",
-    blurb: "Pike & Shotte supplement covering the English Civil Wars, 1642-1651: King and Parliament, with the Scots and the Irish.",
-    year: 1642,
-    link: { label: "To Kill a King at Warlord Games", url: "https://store.warlordgames.com/products/to-kill-a-king-english-civil-war-supplement" },
   },
   {
     id: "wars-of-the-samurai",

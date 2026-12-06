@@ -1,0 +1,489 @@
+{
+  "id": "montrose-1645",
+  "name": "Scots Royalist Army of Montrose, 1645",
+  "blurb": "Montrose's army of 1645, now with the Gordons' horse: Inverlochy, Auldearn, Alford and Kilsyth, before the end at Philiphaugh.",
+  "flagFile": "/flags/scotland.svg",
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "units": [
+    {
+      "id": "tkm5-overall",
+      "name": "Overall Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "James Graham, Marquis of Montrose (Command Rating 10)",
+          "cost": 85,
+          "staffRating": 10,
+          "famous": true,
+          "name": "James Graham, Marquis of Montrose",
+          "special": [
+            "Inspiring Leader: a unit he joins rallies without a roll, and gets back D3 casualties (never its last)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tkm5-commander",
+      "name": "Battalia Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "special": [
+        "An Infantry/Artillery or a Cavalry Commander: pick which as his rating"
+      ],
+      "variants": [
+        {
+          "label": "Infantry/Artillery Commander, Command Rating 8",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Cavalry Commander, Command Rating 7",
+          "cost": 20,
+          "staffRating": 7
+        },
+        {
+          "label": "Lord Lewis Gordon (Command Rating 9)",
+          "cost": 75,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Lord Lewis Gordon",
+          "special": [
+            "Lion of the Gordons: a unit he joins adds 1 to its combat resolution."
+          ]
+        },
+        {
+          "label": "Alasdair MacColla (Command Rating 9)",
+          "cost": 92,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Alasdair MacColla",
+          "special": [
+            "Bodyguard: his points include MacColla's Bodyguard, a unit in the builder."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tkm5-gordon-horse",
+      "name": "Gordon Horse",
+      "category": "Cavalry",
+      "type": "Horse",
+      "armament": "Sword, Pistol",
+      "handToHand": "8",
+      "shooting": "1",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "Gallopers"
+      ],
+      "cost": 39
+    },
+    {
+      "id": "tkm5-cavalry",
+      "name": "Cavalry",
+      "category": "Cavalry",
+      "type": "Horse",
+      "armament": "Sword, Pistol",
+      "handToHand": "7",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Caracole"
+      ],
+      "cost": 35
+    },
+    {
+      "id": "tkm5-lowland-horse",
+      "name": "Lowland Recruits",
+      "category": "Cavalry",
+      "type": "Horse",
+      "armament": "Sword",
+      "handToHand": "4",
+      "morale": "6+",
+      "stamina": "2",
+      "special": [
+        "Militia"
+      ],
+      "cost": 16
+    },
+    {
+      "id": "tkm5-mounted-irish",
+      "name": "Mounted Irish Musketeers",
+      "category": "Cavalry",
+      "type": "Horse Skirmishers / Foot Skirmishers",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Marauder"
+      ],
+      "cost": 28
+    },
+    {
+      "id": "tkm5-pike",
+      "name": "Scottish Pikemen",
+      "category": "Infantry",
+      "type": "Foot Pike Block",
+      "armament": "Pike",
+      "handToHand": "6",
+      "morale": "5+",
+      "stamina": "4",
+      "special": [
+        "Hedgehog"
+      ],
+      "cost": 30
+    },
+    {
+      "id": "tkm5-musket",
+      "name": "Scottish Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "cost": 27
+    },
+    {
+      "id": "tkm5-irish-pike",
+      "name": "Irish Brigade Pikemen",
+      "category": "Infantry",
+      "type": "Foot Pike Block",
+      "armament": "Pike, Assorted Melee Weapons",
+      "handToHand": "7",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Hedgehog",
+        "Stubborn",
+        "Elite 4+"
+      ],
+      "cost": 46
+    },
+    {
+      "id": "tkm5-irish-musket",
+      "name": "Irish Brigade Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "Stubborn",
+        "Elite 4+"
+      ],
+      "cost": 43
+    },
+    {
+      "id": "tkm5-irish-commanded",
+      "name": "Irish Commanded Musket",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 38
+    },
+    {
+      "id": "tkm5-clansmen",
+      "name": "Highland Clansmen",
+      "category": "Infantry",
+      "type": "Foot Warband",
+      "armament": "Mixed",
+      "handToHand": "7",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Eager",
+        "Clansmen",
+        "Swordsmen"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "tkm5-bodyguard",
+      "name": "MacColla's Bodyguard",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets, Assorted Melee Weapons",
+      "handToHand": "5",
+      "shooting": "1",
+      "morale": "3+",
+      "stamina": "2",
+      "special": [
+        "Small",
+        "Stubborn",
+        "Swordsmen",
+        "Elite 4+",
+        "Valiant"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "tkm5-light-gun",
+      "name": "Light Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Light Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 17
+    }
+  ],
+  "brigades": [
+    {
+      "id": "tkm5-battalia",
+      "name": "Battalia",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "tkm5-commander",
+      "slots": [
+        {
+          "label": "Horse",
+          "unitIds": [
+            "tkm5-gordon-horse",
+            "tkm5-cavalry",
+            "tkm5-lowland-horse",
+            "tkm5-mounted-irish"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Foot",
+          "unitIds": [
+            "tkm5-pike",
+            "tkm5-musket",
+            "tkm5-irish-pike",
+            "tkm5-irish-musket",
+            "tkm5-irish-commanded",
+            "tkm5-clansmen",
+            "tkm5-bodyguard"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Ordnance",
+          "unitIds": [
+            "tkm5-light-gun"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "options": [
+        {
+          "id": "lances-lowland-horse",
+          "label": "Lances",
+          "cost": 5,
+          "appliesTo": [
+            "tkm5-lowland-horse"
+          ],
+          "addSpecial": [
+            "Lance"
+          ]
+        },
+        {
+          "id": "strathbogie-pike",
+          "label": "Strathbogie Regiment",
+          "cost": 4,
+          "appliesTo": [
+            "tkm5-pike"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "addSpecial": [
+            "Reliable"
+          ]
+        },
+        {
+          "id": "strathbogie-musket",
+          "label": "Strathbogie Regiment",
+          "cost": 4,
+          "appliesTo": [
+            "tkm5-musket"
+          ],
+          "limit": {
+            "max": 2,
+            "armyWide": true
+          },
+          "addSpecial": [
+            "Reliable"
+          ]
+        },
+        {
+          "id": "small-irish-pike",
+          "label": "Small",
+          "cost": -6,
+          "appliesTo": [
+            "tkm5-irish-pike"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "small-irish-musket",
+          "label": "Small",
+          "cost": -8,
+          "appliesTo": [
+            "tkm5-irish-musket"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "salvo-irish-musket",
+          "label": "Salvo",
+          "cost": 3,
+          "appliesTo": [
+            "tkm5-irish-musket"
+          ],
+          "group": "salvo",
+          "addSpecial": [
+            "Salvo"
+          ]
+        },
+        {
+          "id": "salvo-once-irish-musket",
+          "label": "Salvo once a game",
+          "cost": 2,
+          "appliesTo": [
+            "tkm5-irish-musket"
+          ],
+          "group": "salvo",
+          "addSpecial": [
+            "Salvo (once)"
+          ]
+        }
+      ]
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "tkm5-gordon-horse"
+      ],
+      "max": 2,
+      "label": "Gordon Horse"
+    },
+    {
+      "unitIds": [
+        "tkm5-cavalry"
+      ],
+      "max": 2,
+      "label": "Cavalry"
+    },
+    {
+      "unitIds": [
+        "tkm5-mounted-irish"
+      ],
+      "max": 1,
+      "label": "Mounted Irish Musketeers"
+    },
+    {
+      "unitIds": [
+        "tkm5-irish-pike"
+      ],
+      "max": 2,
+      "label": "Irish Brigade Pikemen"
+    },
+    {
+      "unitIds": [
+        "tkm5-irish-commanded"
+      ],
+      "max": 1,
+      "label": "Irish Commanded Musket"
+    },
+    {
+      "unitIds": [
+        "tkm5-bodyguard"
+      ],
+      "max": 1,
+      "label": "MacColla's Bodyguard"
+    },
+    {
+      "unitIds": [
+        "tkm5-light-gun"
+      ],
+      "max": 2,
+      "label": "Light Cannon"
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "tkm5-musket"
+      ],
+      "perUnitIds": [
+        "tkm5-pike"
+      ],
+      "ratio": 1,
+      "each": 2,
+      "perLabel": "Scottish pike block",
+      "label": "Scottish Musketeers"
+    },
+    {
+      "capUnitIds": [
+        "tkm5-irish-musket"
+      ],
+      "perUnitIds": [
+        "tkm5-irish-pike"
+      ],
+      "ratio": 1,
+      "each": 2,
+      "perLabel": "Irish pike block",
+      "label": "Irish Brigade Musketeers"
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "A Pike & Shotte army has no set battalia: each battalia commander leads whatever Horse, Foot and Ordnance you give him, so the builder lets every battalia take any number of each, and checks the book's limits across the army.",
+    "The overall commander's Command Rating is rolled before the battle; the builder counts him at the rating he's most likely to roll.",
+    "The dramatis personae may lead the army or a battalia: pick one as the overall commander's or a battalia commander's rating. They cost what the book prices them at, in place of the commander's points.",
+    "Gordon Horse must all be in one battalia, and Lowland Recruits can't be fielded with them.",
+    "The Irish Brigade's pike units must all be in one battalia; its musketeers may fight in other battalias, in support of the horse.",
+    "A Highlander's shooting of 1 is thrown weapons and the front rank of Highland gentlemen's firearms.",
+    "MacColla's Bodyguard comes only with Alasdair MacColla, and is paid for in his points."
+  ],
+  "specialRules": [
+    "Salvo (+3 points): at close range, a musket unit that didn't fire in either player's last turn may fire a salvo, and any unit it hits must take a break test at once. It can be a charge response and goes with First Fire, but not for shaken or disordered units, hedgehogs, dragoons or skirmishers."
+  ]
+}

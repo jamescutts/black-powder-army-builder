@@ -1,0 +1,435 @@
+{
+  "id": "northern-royalist",
+  "name": "Royalist Northern Army, 1643-1644",
+  "blurb": "The Earl of Newcastle's army, master of the North until the Scots came: numerous foot, the Whitecoats among them, and borderers' horse, destroyed at Marston Moor in 1644.",
+  "flagFile": "/flags/england.svg",
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "periods": [
+    {
+      "id": "1643",
+      "label": "1643",
+      "years": ""
+    },
+    {
+      "id": "1644",
+      "label": "1644",
+      "years": ""
+    }
+  ],
+  "periodRequired": true,
+  "units": [
+    {
+      "id": "tkno-overall",
+      "name": "Overall Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Prince Rupert (Command Rating 9)",
+          "cost": 70,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Prince Rupert",
+          "special": [
+            "Headstrong: the cavalry of the battalia he leads have Ferocious Charge, and all the army's cavalry (not cuirassiers) must be Gallopers."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tkno-commander",
+      "name": "Battalia Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "special": [
+        "An Infantry/Artillery or a Cavalry Commander: pick which as his rating"
+      ],
+      "variants": [
+        {
+          "label": "Infantry/Artillery Commander, Command Rating 8",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Cavalry Commander, Command Rating 8",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Prince Rupert (Command Rating 9)",
+          "cost": 70,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Prince Rupert",
+          "special": [
+            "Headstrong: the cavalry of the battalia he leads have Ferocious Charge, and all the army's cavalry (not cuirassiers) must be Gallopers."
+          ]
+        },
+        {
+          "label": "Posthumous Kirton (Command Rating 8)",
+          "cost": 60,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Posthumous Kirton",
+          "special": [
+            "Large pike blocks within 12\" of him may form Column of Pike, and while they do his Command Rating is 9."
+          ],
+          "periods": [
+            "1643"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tkno-cavalry",
+      "name": "Cavalry",
+      "category": "Cavalry",
+      "type": "Horse",
+      "armament": "Sword",
+      "handToHand": "8",
+      "shooting": "0",
+      "morale": "4+",
+      "stamina": "3",
+      "cost": 39
+    },
+    {
+      "id": "tkno-dragoons",
+      "name": "Dragoons",
+      "category": "Cavalry",
+      "type": "Horse Skirmishers / Foot Skirmishers",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Marauder"
+      ],
+      "cost": 32
+    },
+    {
+      "id": "tkno-pike",
+      "name": "Pikemen",
+      "category": "Infantry",
+      "type": "Foot Pike Block",
+      "armament": "Pike",
+      "handToHand": "6",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Hedgehog"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "tkno-musket",
+      "name": "Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "cost": 27
+    },
+    {
+      "id": "tkno-commanded",
+      "name": "Commanded Shotte",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "3",
+      "morale": "5+",
+      "stamina": "4",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "tkno-light-gun",
+      "name": "Light Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Light Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 17
+    },
+    {
+      "id": "tkno-medium-gun",
+      "name": "Medium Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Medium Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 21
+    },
+    {
+      "id": "tkno-heavy-gun",
+      "name": "Heavy Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Heavy Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 25
+    },
+    {
+      "id": "tkno-siege",
+      "name": "Siege Artillery",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Mortar",
+      "handToHand": "1",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 25
+    }
+  ],
+  "brigades": [
+    {
+      "id": "tkno-battalia",
+      "name": "Battalia",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "tkno-commander",
+      "slots": [
+        {
+          "label": "Horse",
+          "unitIds": [
+            "tkno-cavalry",
+            "tkno-dragoons"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Foot",
+          "unitIds": [
+            "tkno-pike",
+            "tkno-musket",
+            "tkno-commanded"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Ordnance",
+          "unitIds": [
+            "tkno-light-gun",
+            "tkno-medium-gun",
+            "tkno-heavy-gun",
+            "tkno-siege"
+          ],
+          "min": 0,
+          "max": 99,
+          "unitGroupLimits": [
+            {
+              "unitIds": [
+                "tkno-light-gun",
+                "tkno-medium-gun",
+                "tkno-heavy-gun",
+                "tkno-siege"
+              ],
+              "max": 2,
+              "label": "artillery pieces"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "pistols-cavalry",
+          "label": "Pistols",
+          "cost": 2,
+          "appliesTo": [
+            "tkno-cavalry"
+          ],
+          "statBonus": {
+            "shooting": 1
+          }
+        },
+        {
+          "id": "marauder-cavalry",
+          "label": "Marauder",
+          "cost": 5,
+          "appliesTo": [
+            "tkno-cavalry"
+          ],
+          "limit": {
+            "max": 2,
+            "armyWide": true
+          },
+          "addSpecial": [
+            "Marauder"
+          ]
+        },
+        {
+          "id": "gallopers-cavalry",
+          "label": "Gallopers",
+          "cost": -2,
+          "appliesTo": [
+            "tkno-cavalry"
+          ],
+          "limit": {
+            "share": {
+              "fraction": 0.5
+            },
+            "armyWide": true
+          },
+          "periodOverrides": {
+            "1644": {
+              "limit": null
+            }
+          },
+          "addSpecial": [
+            "Gallopers"
+          ],
+          "removeSpecial": [
+            "Caracole"
+          ]
+        },
+        {
+          "id": "large-pike",
+          "label": "Large",
+          "cost": 6,
+          "appliesTo": [
+            "tkno-pike"
+          ],
+          "group": "size",
+          "size": "large",
+          "periods": [
+            "1643"
+          ]
+        },
+        {
+          "id": "small-pike",
+          "label": "Small",
+          "cost": -6,
+          "appliesTo": [
+            "tkno-pike"
+          ],
+          "group": "size",
+          "size": "small",
+          "periods": [
+            "1644"
+          ]
+        },
+        {
+          "id": "brave-pike",
+          "label": "Brave",
+          "cost": 5,
+          "appliesTo": [
+            "tkno-pike"
+          ],
+          "limit": {
+            "max": 2,
+            "armyWide": true
+          },
+          "periods": [
+            "1644"
+          ],
+          "addSpecial": [
+            "Brave"
+          ]
+        },
+        {
+          "id": "valiant-pike",
+          "label": "Valiant",
+          "cost": 5,
+          "appliesTo": [
+            "tkno-pike"
+          ],
+          "limit": {
+            "max": 2,
+            "armyWide": true
+          },
+          "periods": [
+            "1644"
+          ],
+          "addSpecial": [
+            "Valiant"
+          ]
+        }
+      ]
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "tkno-commanded"
+      ],
+      "max": 1,
+      "label": "Commanded Shotte"
+    },
+    {
+      "unitIds": [
+        "tkno-siege"
+      ],
+      "max": 1,
+      "label": "Siege Artillery"
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "tkno-musket"
+      ],
+      "perUnitIds": [
+        "tkno-pike"
+      ],
+      "ratio": 1,
+      "each": 1,
+      "perLabel": "pike block",
+      "label": "Musketeers",
+      "periodOverrides": {
+        "1644": {
+          "each": 2
+        }
+      }
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "A Pike & Shotte army has no set battalia: each battalia commander leads whatever Horse, Foot and Ordnance you give him, so the builder lets every battalia take any number of each, and checks the book's limits across the army.",
+    "The overall commander's Command Rating is rolled before the battle; the builder counts him at the rating he's most likely to roll.",
+    "The dramatis personae may lead the army or a battalia: pick one as the overall commander's or a battalia commander's rating. They cost what the book prices them at, in place of the commander's points.",
+    "1643: one musketeer unit per pike block, and up to half the cavalry may be Gallopers. 1644: two musketeer units per pike block, and all the cavalry must be Gallopers.",
+    "Gallopers must all be in the same battalia.",
+    "1644's upgrade of the cavalry to Hand-to-Hand 8 (+2 points) is left out: the book's cavalry already have 8."
+  ],
+  "specialRules": [
+    "Column of Pike: a Large pike block deeper than it is wide may form a column, gaining +1 Stamina and Eager, but artillery shooting at it gets +1 to hit."
+  ]
+}

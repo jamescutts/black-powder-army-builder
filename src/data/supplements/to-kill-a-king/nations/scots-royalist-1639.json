@@ -1,0 +1,374 @@
+{
+  "id": "scots-royalist-1639",
+  "name": "Scots Royalist, Bishops' Wars 1639",
+  "blurb": "Huntly's Royalists in the north-east of Scotland, 1639: Gentlemen Volunteer cuirassiers, Highlanders drilled as pike and shot, and the Strathbogie Regiment at its core.",
+  "flagFile": "/flags/scotland.svg",
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "units": [
+    {
+      "id": "tksr-overall",
+      "name": "Overall Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "cost": 40,
+          "staffRating": 8
+        }
+      ]
+    },
+    {
+      "id": "tksr-commander",
+      "name": "Battalia Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "special": [
+        "An Infantry/Artillery or a Cavalry Commander: pick which as his rating"
+      ],
+      "variants": [
+        {
+          "label": "Infantry/Artillery Commander, Command Rating 8",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Cavalry Commander, Command Rating 7",
+          "cost": 20,
+          "staffRating": 7
+        }
+      ]
+    },
+    {
+      "id": "tksr-cuirassiers",
+      "name": "Cuirassiers",
+      "category": "Cavalry",
+      "type": "Heavy Horse",
+      "armament": "Sword, Pistol",
+      "handToHand": "8",
+      "shooting": "1",
+      "morale": "3+",
+      "stamina": "4",
+      "special": [
+        "Caracole",
+        "Heavy Cavalry +1"
+      ],
+      "cost": 53
+    },
+    {
+      "id": "tksr-cavalry",
+      "name": "Cavalry",
+      "category": "Cavalry",
+      "type": "Horse",
+      "armament": "Sword, Pistol",
+      "handToHand": "5",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "2",
+      "special": [
+        "Caracole",
+        "Small"
+      ],
+      "cost": 27
+    },
+    {
+      "id": "tksr-reivers",
+      "name": "Reivers and Mossers",
+      "category": "Cavalry",
+      "type": "Light Skirmish Horse",
+      "armament": "Sword, Pistol",
+      "handToHand": "4",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Marauder"
+      ],
+      "cost": 30
+    },
+    {
+      "id": "tksr-pike",
+      "name": "Lowland Pikemen",
+      "category": "Infantry",
+      "type": "Foot Pike Block",
+      "armament": "Pike",
+      "handToHand": "6",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Hedgehog"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "tksr-musket",
+      "name": "Lowland Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "cost": 27
+    },
+    {
+      "id": "tksr-militia-pike",
+      "name": "Highland and Militia Pike",
+      "category": "Infantry",
+      "type": "Foot Pike Block",
+      "armament": "Pike",
+      "handToHand": "6",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Hedgehog",
+        "Militia"
+      ],
+      "cost": 29
+    },
+    {
+      "id": "tksr-militia-musket",
+      "name": "Highland and Militia Musket",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Militia"
+      ],
+      "cost": 24
+    },
+    {
+      "id": "tksr-commanded",
+      "name": "Commanded Shotte",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "tksr-clansmen",
+      "name": "Clan Highlanders",
+      "category": "Infantry",
+      "type": "Foot Warband",
+      "armament": "Mixed Hand Weapons and Muskets",
+      "handToHand": "6",
+      "shooting": "1",
+      "morale": "6+",
+      "stamina": "3",
+      "special": [
+        "Militia",
+        "Clansmen",
+        "Rabble"
+      ],
+      "cost": 17
+    },
+    {
+      "id": "tksr-light-gun",
+      "name": "Light Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Light Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 17
+    }
+  ],
+  "brigades": [
+    {
+      "id": "tksr-battalia",
+      "name": "Battalia",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "tksr-commander",
+      "slots": [
+        {
+          "label": "Horse",
+          "unitIds": [
+            "tksr-cuirassiers",
+            "tksr-cavalry",
+            "tksr-reivers"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Foot",
+          "unitIds": [
+            "tksr-pike",
+            "tksr-musket",
+            "tksr-militia-pike",
+            "tksr-militia-musket",
+            "tksr-commanded",
+            "tksr-clansmen"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Ordnance",
+          "unitIds": [
+            "tksr-light-gun"
+          ],
+          "min": 0,
+          "max": 99,
+          "unitGroupLimits": [
+            {
+              "unitIds": [
+                "tksr-light-gun"
+              ],
+              "max": 1,
+              "label": "artillery pieces"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "standard-cavalry",
+          "label": "Standard size",
+          "cost": 8,
+          "appliesTo": [
+            "tksr-cavalry"
+          ],
+          "limit": {
+            "max": 2,
+            "armyWide": true
+          },
+          "group": "size",
+          "size": "standard"
+        },
+        {
+          "id": "reliable-pike",
+          "label": "Reliable",
+          "cost": 4,
+          "appliesTo": [
+            "tksr-pike"
+          ],
+          "limit": {
+            "max": 2,
+            "armyWide": true
+          },
+          "addSpecial": [
+            "Reliable"
+          ]
+        },
+        {
+          "id": "strathbogie-pike",
+          "label": "Strathbogie Regiment",
+          "cost": 5,
+          "appliesTo": [
+            "tksr-pike"
+          ],
+          "limit": {
+            "max": 2,
+            "armyWide": true
+          },
+          "addSpecial": [
+            "Steady"
+          ]
+        },
+        {
+          "id": "strathbogie-musket",
+          "label": "Strathbogie Regiment",
+          "cost": 5,
+          "appliesTo": [
+            "tksr-musket"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "addSpecial": [
+            "Steady"
+          ]
+        }
+      ]
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "tksr-cuirassiers"
+      ],
+      "max": 1,
+      "label": "Cuirassiers"
+    },
+    {
+      "unitIds": [
+        "tksr-reivers"
+      ],
+      "max": 1,
+      "label": "Reivers and Mossers"
+    },
+    {
+      "unitIds": [
+        "tksr-commanded"
+      ],
+      "max": 1,
+      "label": "Commanded Shotte"
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "tksr-musket"
+      ],
+      "perUnitIds": [
+        "tksr-pike"
+      ],
+      "ratio": 1,
+      "each": 2,
+      "perLabel": "pike block",
+      "label": "Lowland Musketeers"
+    },
+    {
+      "capUnitIds": [
+        "tksr-militia-musket"
+      ],
+      "perUnitIds": [
+        "tksr-militia-pike"
+      ],
+      "ratio": 1,
+      "each": 2,
+      "perLabel": "Highland or militia pike block",
+      "label": "Highland and Militia Musket"
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "A Pike & Shotte army has no set battalia: each battalia commander leads whatever Horse, Foot and Ordnance you give him, so the builder lets every battalia take any number of each, and checks the book's limits across the army.",
+    "The overall commander's Command Rating is rolled before the battle; the builder counts him at the rating he's most likely to roll.",
+    "The dramatis personae may lead the army or a battalia: pick one as the overall commander's or a battalia commander's rating. They cost what the book prices them at, in place of the commander's points.",
+    "The book prices Reliable for the Lowland Pikemen at +34 points a unit, which looks like a misprint: the builder charges +4, as elsewhere in the book.",
+    "A Clan Highlander's shooting of 1 is thrown weapons and the front rank of Highland gentlemen's firearms."
+  ]
+}

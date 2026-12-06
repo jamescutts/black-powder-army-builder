@@ -1,0 +1,586 @@
+{
+  "id": "irish-confederate",
+  "name": "Irish Confederate, 1642-1652",
+  "blurb": "The Confederate Catholics of Ireland, 1642-1652: Owen Roe O'Neill's Ulster army and Preston's Leinstermen, with great pike blocks and expert shots, victors over the Scots at Benburb.",
+  "flagFile": "/flags/confederate-ireland.svg",
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "units": [
+    {
+      "id": "tkic-overall",
+      "name": "Overall Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Owen Roe O'Neill (Command Rating 9)",
+          "cost": 70,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Owen Roe O'Neill",
+          "special": []
+        },
+        {
+          "label": "Thomas Preston (Command Rating 8)",
+          "cost": 40,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Thomas Preston",
+          "special": [
+            "Siege expert: with him the army may take a Storming Party, a unit in the builder."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tkic-commander",
+      "name": "Battalia Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "special": [
+        "An Infantry/Artillery or a Cavalry Commander: pick which as his rating"
+      ],
+      "variants": [
+        {
+          "label": "Infantry/Artillery Commander, Command Rating 8",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Cavalry Commander, Command Rating 7",
+          "cost": 20,
+          "staffRating": 7
+        },
+        {
+          "label": "Alasdair MacColla (Command Rating 9)",
+          "cost": 90,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Alasdair MacColla",
+          "special": [
+            "Bodyguard: his points include MacColla's Bodyguard, a unit in the builder.",
+            "With him the Redshanks may have Morale 4+."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tkic-cavalry",
+      "name": "Cavalry",
+      "category": "Cavalry",
+      "type": "Horse",
+      "armament": "Sword, Pistol",
+      "handToHand": "8",
+      "shooting": "1",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "Rabble"
+      ],
+      "cost": 36
+    },
+    {
+      "id": "tkic-dragoons",
+      "name": "Dragoons",
+      "category": "Cavalry",
+      "type": "Horse Skirmishers / Foot Skirmishers",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Marauder"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "tkic-pike",
+      "name": "Confederate Pikemen",
+      "category": "Infantry",
+      "type": "Foot Pike Block",
+      "armament": "Pike",
+      "handToHand": "8",
+      "morale": "4+",
+      "stamina": "5",
+      "special": [
+        "Hedgehog",
+        "Large"
+      ],
+      "cost": 40
+    },
+    {
+      "id": "tkic-musket",
+      "name": "Confederate Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "1",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "2",
+      "special": [
+        "Small"
+      ],
+      "cost": 19
+    },
+    {
+      "id": "tkic-commanded",
+      "name": "Commanded Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "tkic-tories",
+      "name": "Tories, Bandits and Rebels",
+      "category": "Infantry",
+      "type": "Foot Skirmishers",
+      "armament": "Matchlock Muskets",
+      "handToHand": "1",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "2",
+      "special": [
+        "Sharpshooters",
+        "Small"
+      ],
+      "cost": 22
+    },
+    {
+      "id": "tkic-redshanks",
+      "name": "Redshanks",
+      "category": "Infantry",
+      "type": "Foot Warband",
+      "armament": "Musket, Sword, Shield",
+      "handToHand": "7",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Ferocious Charge",
+        "Swordsmen"
+      ],
+      "cost": 39
+    },
+    {
+      "id": "tkic-storming",
+      "name": "Storming Party",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Muskets, Assorted Assault Weapons",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "tkic-bodyguard",
+      "name": "MacColla's Bodyguard",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets, Assorted Melee Weapons",
+      "handToHand": "5",
+      "shooting": "1",
+      "morale": "3+",
+      "stamina": "2",
+      "special": [
+        "Small",
+        "Stubborn",
+        "Swordsmen",
+        "Elite 4+",
+        "Valiant"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "tkic-light-gun",
+      "name": "Light Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Light Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 17
+    },
+    {
+      "id": "tkic-medium-gun",
+      "name": "Medium Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Medium Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 21
+    }
+  ],
+  "brigades": [
+    {
+      "id": "tkic-battalia",
+      "name": "Battalia",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "tkic-commander",
+      "slots": [
+        {
+          "label": "Horse",
+          "unitIds": [
+            "tkic-cavalry",
+            "tkic-dragoons"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Foot",
+          "unitIds": [
+            "tkic-pike",
+            "tkic-musket",
+            "tkic-commanded",
+            "tkic-tories",
+            "tkic-redshanks",
+            "tkic-storming",
+            "tkic-bodyguard"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Ordnance",
+          "unitIds": [
+            "tkic-light-gun",
+            "tkic-medium-gun"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "options": [
+        {
+          "id": "lances-cavalry",
+          "label": "Lances",
+          "cost": 5,
+          "appliesTo": [
+            "tkic-cavalry"
+          ],
+          "addSpecial": [
+            "Lance"
+          ]
+        },
+        {
+          "id": "trained-cavalry",
+          "label": "Well trained and officered",
+          "cost": 5,
+          "appliesTo": [
+            "tkic-cavalry"
+          ],
+          "removeSpecial": [
+            "Rabble"
+          ]
+        },
+        {
+          "id": "reliable-cavalry",
+          "label": "Reliable",
+          "cost": 4,
+          "appliesTo": [
+            "tkic-cavalry"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "addSpecial": [
+            "Reliable"
+          ]
+        },
+        {
+          "id": "raw-pike",
+          "label": "Freshly Raised",
+          "cost": -3,
+          "appliesTo": [
+            "tkic-pike"
+          ],
+          "limit": {
+            "share": {
+              "fraction": 0.5
+            },
+            "armyWide": true
+          },
+          "addSpecial": [
+            "Freshly Raised"
+          ]
+        },
+        {
+          "id": "reliable-pike",
+          "label": "Reliable",
+          "cost": 4,
+          "appliesTo": [
+            "tkic-pike"
+          ],
+          "limit": {
+            "share": {
+              "fraction": 0.5
+            },
+            "armyWide": true
+          },
+          "addSpecial": [
+            "Reliable"
+          ]
+        },
+        {
+          "id": "tough-fighters-pike",
+          "label": "Tough Fighters",
+          "cost": 1,
+          "appliesTo": [
+            "tkic-pike"
+          ],
+          "addSpecial": [
+            "Tough Fighters"
+          ]
+        },
+        {
+          "id": "raw-musket",
+          "label": "Freshly Raised",
+          "cost": -3,
+          "appliesTo": [
+            "tkic-musket"
+          ],
+          "limit": {
+            "share": {
+              "fraction": 0.5
+            },
+            "armyWide": true
+          },
+          "addSpecial": [
+            "Freshly Raised"
+          ]
+        },
+        {
+          "id": "standard-musket",
+          "label": "Standard size",
+          "cost": 8,
+          "appliesTo": [
+            "tkic-musket"
+          ],
+          "group": "size",
+          "size": "standard"
+        },
+        {
+          "id": "large-musket",
+          "label": "Large",
+          "cost": 16,
+          "appliesTo": [
+            "tkic-musket"
+          ],
+          "limit": {
+            "per": {
+              "unitIds": [
+                "tkic-pike"
+              ],
+              "ratio": 1
+            },
+            "armyWide": true
+          },
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "reliable-musket",
+          "label": "Reliable",
+          "cost": 4,
+          "appliesTo": [
+            "tkic-musket"
+          ],
+          "limit": {
+            "max": 4,
+            "armyWide": true
+          },
+          "addSpecial": [
+            "Reliable"
+          ]
+        },
+        {
+          "id": "tough-fighters-musket",
+          "label": "Tough Fighters",
+          "cost": 1,
+          "appliesTo": [
+            "tkic-musket"
+          ],
+          "addSpecial": [
+            "Tough Fighters"
+          ]
+        },
+        {
+          "id": "large-commanded",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "tkic-commanded"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "standard-tories",
+          "label": "Standard size",
+          "cost": 8,
+          "appliesTo": [
+            "tkic-tories"
+          ],
+          "group": "size",
+          "size": "standard"
+        },
+        {
+          "id": "morale-4-redshanks",
+          "label": "Morale 4+ (with MacColla)",
+          "cost": 1,
+          "appliesTo": [
+            "tkic-redshanks"
+          ],
+          "statBonus": {
+            "morale": -1
+          }
+        },
+        {
+          "id": "petard-storming",
+          "label": "Petard",
+          "cost": 20,
+          "appliesTo": [
+            "tkic-storming"
+          ],
+          "addSpecial": [
+            "Petard"
+          ]
+        },
+        {
+          "id": "grenades-storming",
+          "label": "Grenades",
+          "cost": 1,
+          "appliesTo": [
+            "tkic-storming"
+          ]
+        }
+      ]
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "tkic-cavalry"
+      ],
+      "max": 4,
+      "label": "Cavalry"
+    },
+    {
+      "unitIds": [
+        "tkic-dragoons"
+      ],
+      "max": 1,
+      "label": "Dragoons"
+    },
+    {
+      "unitIds": [
+        "tkic-commanded"
+      ],
+      "max": 1,
+      "label": "Commanded Musketeers"
+    },
+    {
+      "unitIds": [
+        "tkic-tories"
+      ],
+      "max": 2,
+      "label": "Tories, Bandits and Rebels"
+    },
+    {
+      "unitIds": [
+        "tkic-redshanks"
+      ],
+      "max": 1,
+      "label": "Redshanks"
+    },
+    {
+      "unitIds": [
+        "tkic-storming"
+      ],
+      "max": 1,
+      "label": "Storming Party (with Thomas Preston)"
+    },
+    {
+      "unitIds": [
+        "tkic-bodyguard"
+      ],
+      "max": 1,
+      "label": "MacColla's Bodyguard"
+    },
+    {
+      "unitIds": [
+        "tkic-light-gun",
+        "tkic-medium-gun"
+      ],
+      "max": 2,
+      "label": "Artillery pieces"
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "tkic-musket"
+      ],
+      "perUnitIds": [
+        "tkic-pike"
+      ],
+      "ratio": 1,
+      "each": 2,
+      "perLabel": "pike block",
+      "label": "Confederate Musketeers"
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "A Pike & Shotte army has no set battalia: each battalia commander leads whatever Horse, Foot and Ordnance you give him, so the builder lets every battalia take any number of each, and checks the book's limits across the army.",
+    "The overall commander's Command Rating is rolled before the battle; the builder counts him at the rating he's most likely to roll.",
+    "The dramatis personae may lead the army or a battalia: pick one as the overall commander's or a battalia commander's rating. They cost what the book prices them at, in place of the commander's points.",
+    "Only Reliable units may be Tough Fighters. Each Confederate Musketeers unit made Large (+8 points on top of standard size) needs a pike block of its own.",
+    "The Storming Party comes only with Thomas Preston; MacColla's Bodyguard only with Alasdair MacColla, paid for in his points."
+  ]
+}

@@ -1,0 +1,607 @@
+{
+  "id": "late-oxford",
+  "name": "Late Oxford Army, 1644-1645",
+  "blurb": "The Oxford Army's last campaigns, from Second Newbury to Naseby, 1644-1645: veteran foot outnumbered and eked out with garrison troops, the Oxford Horse charging as Gallopers beside the Northern Horse.",
+  "flagFile": "/flags/england.svg",
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "units": [
+    {
+      "id": "tklo-overall",
+      "name": "Overall Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "King Charles I (Command Rating 8)",
+          "cost": 58,
+          "staffRating": 8,
+          "famous": true,
+          "name": "King Charles I",
+          "special": [
+            "The King's Guard: one unit of Horse and one Pike unit are Elite and Valiant at no cost: upgrades in the builder."
+          ]
+        },
+        {
+          "label": "Lord Jacob Astley (Command Rating 9)",
+          "cost": 60,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Lord Jacob Astley",
+          "special": [
+            "March On, Boys: infantry within 12\" of him may count as Superbly Drilled, and take a free move once in the battle."
+          ]
+        },
+        {
+          "label": "Prince Rupert (Command Rating 9)",
+          "cost": 70,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Prince Rupert",
+          "special": [
+            "Headstrong: the cavalry of the battalia he leads have Ferocious Charge, and all the army's cavalry (not cuirassiers) must be Gallopers."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tklo-commander",
+      "name": "Battalia Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "special": [
+        "An Infantry/Artillery or a Cavalry Commander: pick which as his rating"
+      ],
+      "variants": [
+        {
+          "label": "Infantry/Artillery Commander, Command Rating 8",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Cavalry Commander, Command Rating 8",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Prince Rupert (Command Rating 9)",
+          "cost": 70,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Prince Rupert",
+          "special": [
+            "Headstrong: the cavalry of the battalia he leads have Ferocious Charge, and all the army's cavalry (not cuirassiers) must be Gallopers."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tklo-cavalry",
+      "name": "Cavalry",
+      "category": "Cavalry",
+      "type": "Horse",
+      "armament": "Sword, Pistol",
+      "handToHand": "8",
+      "shooting": "1",
+      "morale": "4+",
+      "stamina": "3",
+      "cost": 41
+    },
+    {
+      "id": "tklo-dragoons",
+      "name": "Dragoons",
+      "category": "Cavalry",
+      "type": "Horse Skirmishers / Foot Skirmishers",
+      "armament": "Firelocks",
+      "handToHand": "1",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "2",
+      "special": [
+        "Marauder",
+        "Small"
+      ],
+      "cost": 27
+    },
+    {
+      "id": "tklo-pike",
+      "name": "Pikemen",
+      "category": "Infantry",
+      "type": "Foot Pike Block",
+      "armament": "Pike",
+      "handToHand": "6",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Hedgehog",
+        "Stubborn"
+      ],
+      "cost": 39
+    },
+    {
+      "id": "tklo-musket",
+      "name": "Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Stubborn",
+        "First Fire"
+      ],
+      "cost": 33
+    },
+    {
+      "id": "tklo-commanded",
+      "name": "Commanded and Independent Shot",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "tklo-storming",
+      "name": "Storming Party",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Firelocks, Assorted Assault Weapons",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "tklo-light-gun",
+      "name": "Light Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Light Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 17
+    },
+    {
+      "id": "tklo-medium-gun",
+      "name": "Medium Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Medium Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 21
+    }
+  ],
+  "brigades": [
+    {
+      "id": "tklo-battalia",
+      "name": "Battalia",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "tklo-commander",
+      "slots": [
+        {
+          "label": "Horse",
+          "unitIds": [
+            "tklo-cavalry",
+            "tklo-dragoons"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Foot",
+          "unitIds": [
+            "tklo-pike",
+            "tklo-musket",
+            "tklo-commanded",
+            "tklo-storming"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Ordnance",
+          "unitIds": [
+            "tklo-light-gun",
+            "tklo-medium-gun"
+          ],
+          "min": 0,
+          "max": 99,
+          "unitGroupLimits": [
+            {
+              "unitIds": [
+                "tklo-light-gun",
+                "tklo-medium-gun"
+              ],
+              "max": 2,
+              "label": "artillery pieces"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "gallopers-cavalry",
+          "label": "Gallopers",
+          "cost": -2,
+          "appliesTo": [
+            "tklo-cavalry"
+          ],
+          "limit": {
+            "share": {
+              "fraction": 0.5
+            },
+            "armyWide": true
+          },
+          "addSpecial": [
+            "Gallopers"
+          ],
+          "removeSpecial": [
+            "Caracole"
+          ]
+        },
+        {
+          "id": "eager-cavalry",
+          "label": "Eager (Gallopers)",
+          "cost": 3,
+          "appliesTo": [
+            "tklo-cavalry"
+          ],
+          "addSpecial": [
+            "Eager"
+          ]
+        },
+        {
+          "id": "steady-cavalry",
+          "label": "Steady",
+          "cost": 5,
+          "appliesTo": [
+            "tklo-cavalry"
+          ],
+          "addSpecial": [
+            "Steady"
+          ]
+        },
+        {
+          "id": "marauder-cavalry",
+          "label": "Marauder",
+          "cost": 5,
+          "appliesTo": [
+            "tklo-cavalry"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "addSpecial": [
+            "Marauder"
+          ]
+        },
+        {
+          "id": "caracole-cavalry",
+          "label": "Caracole",
+          "cost": 0,
+          "appliesTo": [
+            "tklo-cavalry"
+          ],
+          "addSpecial": [
+            "Caracole"
+          ]
+        },
+        {
+          "id": "kings-guard-cavalry",
+          "label": "King's Guard (with King Charles)",
+          "cost": 0,
+          "appliesTo": [
+            "tklo-cavalry"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "addSpecial": [
+            "Elite 4+",
+            "Valiant"
+          ]
+        },
+        {
+          "id": "standard-dragoons",
+          "label": "Standard size",
+          "cost": 8,
+          "appliesTo": [
+            "tklo-dragoons"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "group": "size",
+          "size": "standard"
+        },
+        {
+          "id": "small-pike",
+          "label": "Small",
+          "cost": -6,
+          "appliesTo": [
+            "tklo-pike"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "tough-fighters-pike",
+          "label": "Tough Fighters",
+          "cost": 1,
+          "appliesTo": [
+            "tklo-pike"
+          ],
+          "limit": {
+            "max": 3,
+            "armyWide": true
+          },
+          "addSpecial": [
+            "Tough Fighters"
+          ]
+        },
+        {
+          "id": "reliable-pike",
+          "label": "Reliable",
+          "cost": 4,
+          "appliesTo": [
+            "tklo-pike"
+          ],
+          "limit": {
+            "max": 3,
+            "armyWide": true
+          },
+          "addSpecial": [
+            "Reliable"
+          ]
+        },
+        {
+          "id": "steady-pike",
+          "label": "Steady",
+          "cost": 5,
+          "appliesTo": [
+            "tklo-pike"
+          ],
+          "limit": {
+            "max": 3,
+            "armyWide": true
+          },
+          "addSpecial": [
+            "Steady"
+          ]
+        },
+        {
+          "id": "kings-guard-pike",
+          "label": "King's Guard (with King Charles)",
+          "cost": 0,
+          "appliesTo": [
+            "tklo-pike"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "addSpecial": [
+            "Elite 4+",
+            "Valiant"
+          ]
+        },
+        {
+          "id": "tough-fighters-musket",
+          "label": "Tough Fighters",
+          "cost": 1,
+          "appliesTo": [
+            "tklo-musket"
+          ],
+          "limit": {
+            "max": 6,
+            "armyWide": true
+          },
+          "addSpecial": [
+            "Tough Fighters"
+          ]
+        },
+        {
+          "id": "reliable-musket",
+          "label": "Reliable",
+          "cost": 4,
+          "appliesTo": [
+            "tklo-musket"
+          ],
+          "limit": {
+            "max": 6,
+            "armyWide": true
+          },
+          "addSpecial": [
+            "Reliable"
+          ]
+        },
+        {
+          "id": "steady-musket",
+          "label": "Steady",
+          "cost": 5,
+          "appliesTo": [
+            "tklo-musket"
+          ],
+          "limit": {
+            "max": 6,
+            "armyWide": true
+          },
+          "addSpecial": [
+            "Steady"
+          ]
+        },
+        {
+          "id": "salvo-musket",
+          "label": "Salvo",
+          "cost": 3,
+          "appliesTo": [
+            "tklo-musket"
+          ],
+          "limit": {
+            "max": 6,
+            "armyWide": true
+          },
+          "addSpecial": [
+            "Salvo"
+          ]
+        },
+        {
+          "id": "large-commanded",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "tklo-commanded"
+          ],
+          "limit": {
+            "max": 2,
+            "armyWide": true
+          },
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "firelocks-commanded",
+          "label": "Firelocks",
+          "cost": 1,
+          "appliesTo": [
+            "tklo-commanded"
+          ],
+          "limit": {
+            "max": 2,
+            "armyWide": true
+          }
+        },
+        {
+          "id": "elite-storming",
+          "label": "Elite 4+",
+          "cost": 6,
+          "appliesTo": [
+            "tklo-storming"
+          ],
+          "addSpecial": [
+            "Elite 4+"
+          ]
+        },
+        {
+          "id": "small-storming",
+          "label": "Small",
+          "cost": -8,
+          "appliesTo": [
+            "tklo-storming"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "petard-storming",
+          "label": "Petard",
+          "cost": 20,
+          "appliesTo": [
+            "tklo-storming"
+          ],
+          "addSpecial": [
+            "Petard"
+          ]
+        },
+        {
+          "id": "grenades-storming",
+          "label": "Grenades",
+          "cost": 1,
+          "appliesTo": [
+            "tklo-storming"
+          ]
+        }
+      ]
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "tklo-dragoons"
+      ],
+      "max": 1,
+      "label": "Dragoons"
+    },
+    {
+      "unitIds": [
+        "tklo-commanded"
+      ],
+      "max": 4,
+      "label": "Commanded and Independent Shot"
+    },
+    {
+      "unitIds": [
+        "tklo-storming"
+      ],
+      "max": 2,
+      "label": "Storming Party"
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "tklo-musket"
+      ],
+      "perUnitIds": [
+        "tklo-pike"
+      ],
+      "ratio": 1,
+      "each": 2,
+      "perLabel": "pike block",
+      "label": "Musketeers"
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "A Pike & Shotte army has no set battalia: each battalia commander leads whatever Horse, Foot and Ordnance you give him, so the builder lets every battalia take any number of each, and checks the book's limits across the army.",
+    "The overall commander's Command Rating is rolled before the battle; the builder counts him at the rating he's most likely to roll.",
+    "The dramatis personae may lead the army or a battalia: pick one as the overall commander's or a battalia commander's rating. They cost what the book prices them at, in place of the commander's points.",
+    "Up to half the cavalry may be Gallopers, all in one battalia, and only Gallopers may be Eager. One cavalry unit that isn't a Galloper may be a Marauder.",
+    "At least two units of cavalry must have Caracole, at no cost: an upgrade in the builder.",
+    "One Storming Party, or two Small ones: the builder allows two, Small or not."
+  ],
+  "specialRules": [
+    "Salvo (+3 points): at close range, a musket unit that didn't fire in either player's last turn may fire a salvo, and any unit it hits must take a break test at once. It can be a charge response and goes with First Fire, but not for shaken or disordered units, hedgehogs, dragoons or skirmishers."
+  ]
+}

@@ -1,0 +1,398 @@
+{
+  "id": "anglo-scots",
+  "name": "Anglo-Scots Army in Ireland, 1642-1649",
+  "blurb": "The Protestant armies in Ireland, 1642-1649: Munro's Scots sent to Ulster after the rising, the English under Ormond and Michael Jones, and the settlers of the Laggan.",
+  "flagFiles": [
+    "/flags/england.svg",
+    "/flags/scotland.svg"
+  ],
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "units": [
+    {
+      "id": "tkas-overall",
+      "name": "Overall Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Major-General Robert Monro (Command Rating 8)",
+          "cost": 40,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Major-General Robert Monro",
+          "special": []
+        },
+        {
+          "label": "Michael Jones (Command Rating 8)",
+          "cost": 40,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Michael Jones",
+          "special": []
+        }
+      ]
+    },
+    {
+      "id": "tkas-commander",
+      "name": "Battalia Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "special": [
+        "An Infantry/Artillery or a Cavalry Commander: pick which as his rating"
+      ],
+      "variants": [
+        {
+          "label": "Infantry/Artillery Commander, Command Rating 8",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Cavalry Commander, Command Rating 7",
+          "cost": 20,
+          "staffRating": 7
+        }
+      ]
+    },
+    {
+      "id": "tkas-lancers",
+      "name": "Lancers",
+      "category": "Cavalry",
+      "type": "Horse",
+      "armament": "Lance, Sword, Pistol",
+      "handToHand": "6",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Lance"
+      ],
+      "cost": 38
+    },
+    {
+      "id": "tkas-cavalry",
+      "name": "Cavalry",
+      "category": "Cavalry",
+      "type": "Horse",
+      "armament": "Sword, Pistol",
+      "handToHand": "7",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Caracole"
+      ],
+      "cost": 35
+    },
+    {
+      "id": "tkas-dragoons",
+      "name": "Dragoon",
+      "category": "Cavalry",
+      "type": "Horse Skirmishers / Foot Skirmishers",
+      "armament": "Firelocks",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Fire & Evade",
+        "Marauder"
+      ],
+      "cost": 35
+    },
+    {
+      "id": "tkas-pike",
+      "name": "British and New Scots Pikemen",
+      "category": "Infantry",
+      "type": "Foot Pike Block",
+      "armament": "Pike",
+      "handToHand": "6",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Hedgehog"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "tkas-musket",
+      "name": "British and New Scots Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "1",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "2",
+      "special": [
+        "Small"
+      ],
+      "cost": 19
+    },
+    {
+      "id": "tkas-commanded",
+      "name": "Commanded Shot",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "tkas-storming",
+      "name": "Storming Party",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Firelocks, Assorted Assault Weapons",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "tkas-light-gun",
+      "name": "Light Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Light Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 17
+    },
+    {
+      "id": "tkas-medium-gun",
+      "name": "Medium Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Medium Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 21
+    },
+    {
+      "id": "tkas-siege",
+      "name": "Siege Artillery",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Mortar",
+      "handToHand": "1",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 25
+    }
+  ],
+  "brigades": [
+    {
+      "id": "tkas-battalia",
+      "name": "Battalia",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "tkas-commander",
+      "slots": [
+        {
+          "label": "Horse",
+          "unitIds": [
+            "tkas-lancers",
+            "tkas-cavalry",
+            "tkas-dragoons"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Foot",
+          "unitIds": [
+            "tkas-pike",
+            "tkas-musket",
+            "tkas-commanded",
+            "tkas-storming"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Ordnance",
+          "unitIds": [
+            "tkas-light-gun",
+            "tkas-medium-gun",
+            "tkas-siege"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "options": [
+        {
+          "id": "carbines-cavalry",
+          "label": "Carbines",
+          "cost": 1,
+          "appliesTo": [
+            "tkas-cavalry"
+          ],
+          "limit": {
+            "max": 2,
+            "armyWide": true
+          }
+        },
+        {
+          "id": "scots-pike",
+          "label": "Scots",
+          "cost": 0,
+          "appliesTo": [
+            "tkas-pike"
+          ],
+          "addSpecial": [
+            "Bad War",
+            "Untested"
+          ]
+        },
+        {
+          "id": "scots-musket",
+          "label": "Scots",
+          "cost": 0,
+          "appliesTo": [
+            "tkas-musket"
+          ],
+          "addSpecial": [
+            "Bad War",
+            "Untested"
+          ]
+        },
+        {
+          "id": "large-commanded",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "tkas-commanded"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "petard-storming",
+          "label": "Petard",
+          "cost": 20,
+          "appliesTo": [
+            "tkas-storming"
+          ],
+          "addSpecial": [
+            "Petard"
+          ]
+        },
+        {
+          "id": "grenades-storming",
+          "label": "Grenades",
+          "cost": 1,
+          "appliesTo": [
+            "tkas-storming"
+          ]
+        }
+      ]
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "tkas-lancers"
+      ],
+      "max": 1,
+      "label": "Lancers"
+    },
+    {
+      "unitIds": [
+        "tkas-cavalry"
+      ],
+      "max": 4,
+      "label": "Cavalry"
+    },
+    {
+      "unitIds": [
+        "tkas-dragoons"
+      ],
+      "max": 1,
+      "label": "Dragoon"
+    },
+    {
+      "unitIds": [
+        "tkas-commanded"
+      ],
+      "max": 1,
+      "label": "Commanded Shot"
+    },
+    {
+      "unitIds": [
+        "tkas-storming"
+      ],
+      "max": 1,
+      "label": "Storming Party"
+    },
+    {
+      "unitIds": [
+        "tkas-light-gun",
+        "tkas-medium-gun",
+        "tkas-siege"
+      ],
+      "max": 3,
+      "label": "Artillery pieces"
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "tkas-musket"
+      ],
+      "perUnitIds": [
+        "tkas-pike"
+      ],
+      "ratio": 1,
+      "each": 2,
+      "perLabel": "pike block",
+      "label": "British and New Scots Musketeers"
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "A Pike & Shotte army has no set battalia: each battalia commander leads whatever Horse, Foot and Ordnance you give him, so the builder lets every battalia take any number of each, and checks the book's limits across the army.",
+    "The overall commander's Command Rating is rolled before the battle; the builder counts him at the rating he's most likely to roll.",
+    "The dramatis personae may lead the army or a battalia: pick one as the overall commander's or a battalia commander's rating. They cost what the book prices them at, in place of the commander's points.",
+    "A Scottish unit must be Bad War and Untested: the Scots upgrade, at no cost."
+  ]
+}

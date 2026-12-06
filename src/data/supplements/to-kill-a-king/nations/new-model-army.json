@@ -1,0 +1,644 @@
+{
+  "id": "new-model-army",
+  "name": "New Model Army, 1645-1651",
+  "blurb": "Parliament's New Model Army, 1645-1651: Fairfax's and Cromwell's veteran horse and firepower-heavy foot, from Naseby and Langport to Preston, Dunbar and Worcester.",
+  "flagFile": "/flags/england.svg",
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "periods": [
+    {
+      "id": "early",
+      "label": "Early",
+      "years": "1645"
+    },
+    {
+      "id": "late",
+      "label": "Late",
+      "years": "1645-1651"
+    }
+  ],
+  "periodRequired": true,
+  "units": [
+    {
+      "id": "tknm-overall",
+      "name": "Overall Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Sir Thomas Fairfax (Command Rating 9)",
+          "cost": 75,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Sir Thomas Fairfax",
+          "special": [
+            "Inspiring Leader: a unit he joins rallies without a roll, and gets back D3 casualties (never its last).",
+            "He can't be fielded against a Scottish or Irish army."
+          ]
+        },
+        {
+          "label": "Oliver Cromwell (Command Rating 9)",
+          "cost": 85,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Oliver Cromwell",
+          "special": [
+            "Will of Iron: with the Ironsides, a unit he joins gets +1 Morale, and he adds 2 to the combat resolution of any combat he joins.",
+            "The Ironsides must be in the battalia he leads."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tknm-commander",
+      "name": "Battalia Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "special": [
+        "An Infantry/Artillery or a Cavalry Commander: pick which as his rating"
+      ],
+      "variants": [
+        {
+          "label": "Infantry/Artillery Commander, Command Rating 8",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Cavalry Commander, Command Rating 8",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Oliver Cromwell (Command Rating 9)",
+          "cost": 85,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Oliver Cromwell",
+          "special": [
+            "Will of Iron: with the Ironsides, a unit he joins gets +1 Morale, and he adds 2 to the combat resolution of any combat he joins.",
+            "The Ironsides must be in the battalia he leads."
+          ]
+        },
+        {
+          "label": "Philip Skippon (Command Rating 8)",
+          "cost": 55,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Philip Skippon",
+          "special": [
+            "Skippon's Brave Boys (Early only): infantry within 12\" of him are Brave."
+          ]
+        },
+        {
+          "label": "John Okey (Command Rating 8)",
+          "cost": 55,
+          "staffRating": 8,
+          "famous": true,
+          "name": "John Okey",
+          "special": [
+            "Follow Me: a unit of dragoons he joins may re-roll failed combat dice, as Tough Fighters."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tknm-ironsides",
+      "name": "Ironsides and Veteran Cavalry",
+      "category": "Cavalry",
+      "type": "Horse",
+      "armament": "Sword, Pistol",
+      "handToHand": "8",
+      "shooting": "1",
+      "morale": "3+",
+      "stamina": "4",
+      "special": [
+        "Elite 4+",
+        "Stubborn"
+      ],
+      "cost": 60
+    },
+    {
+      "id": "tknm-horse",
+      "name": "Association and New Model Horse",
+      "category": "Cavalry",
+      "type": "Horse",
+      "armament": "Sword, Pistol",
+      "handToHand": "8",
+      "shooting": "1",
+      "morale": "4+",
+      "stamina": "3",
+      "cost": 41
+    },
+    {
+      "id": "tknm-dragoons",
+      "name": "Dragoons",
+      "category": "Cavalry",
+      "type": "Horse Skirmishers / Foot Skirmishers",
+      "armament": "Firelocks",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Marauder"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "tknm-pike",
+      "name": "Veteran Pikemen",
+      "category": "Infantry",
+      "type": "Foot Pike Block",
+      "armament": "Pike",
+      "handToHand": "6",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Hedgehog"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "tknm-musket",
+      "name": "Veteran Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 28
+    },
+    {
+      "id": "tknm-storming",
+      "name": "Storming Party",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Firelocks, Assorted Assault Weapons",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "tknm-new-pike",
+      "name": "Newly Raised and Militia Pikemen",
+      "category": "Infantry",
+      "type": "Foot Pike Block",
+      "armament": "Pike",
+      "handToHand": "6",
+      "morale": "5+",
+      "stamina": "4",
+      "special": [
+        "Freshly Raised"
+      ],
+      "cost": 27
+    },
+    {
+      "id": "tknm-new-musket",
+      "name": "Newly Raised and Militia Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Freshly Raised"
+      ],
+      "cost": 24
+    },
+    {
+      "id": "tknm-commanded",
+      "name": "Commanded Shot",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "tknm-light-gun",
+      "name": "Light Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Light Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 17
+    },
+    {
+      "id": "tknm-medium-gun",
+      "name": "Medium Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Medium Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 21
+    },
+    {
+      "id": "tknm-heavy-gun",
+      "name": "Heavy Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Heavy Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 25
+    },
+    {
+      "id": "tknm-siege",
+      "name": "Siege Artillery",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Mortar",
+      "handToHand": "1",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 25
+    }
+  ],
+  "brigades": [
+    {
+      "id": "tknm-battalia",
+      "name": "Battalia",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "tknm-commander",
+      "slots": [
+        {
+          "label": "Horse",
+          "unitIds": [
+            "tknm-ironsides",
+            "tknm-horse",
+            "tknm-dragoons"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Foot",
+          "unitIds": [
+            "tknm-pike",
+            "tknm-musket",
+            "tknm-storming",
+            "tknm-new-pike",
+            "tknm-new-musket",
+            "tknm-commanded"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Ordnance",
+          "unitIds": [
+            "tknm-light-gun",
+            "tknm-medium-gun",
+            "tknm-heavy-gun",
+            "tknm-siege"
+          ],
+          "min": 0,
+          "max": 99,
+          "unitGroupLimits": [
+            {
+              "unitIds": [
+                "tknm-light-gun",
+                "tknm-medium-gun",
+                "tknm-heavy-gun",
+                "tknm-siege"
+              ],
+              "max": 3,
+              "label": "artillery pieces"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "large-ironsides",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "tknm-ironsides"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "carbines-ironsides",
+          "label": "Carbines",
+          "cost": 1,
+          "appliesTo": [
+            "tknm-ironsides"
+          ]
+        },
+        {
+          "id": "large-dragoons",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "tknm-dragoons"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "stubborn-pike",
+          "label": "Stubborn",
+          "cost": 5,
+          "appliesTo": [
+            "tknm-pike"
+          ],
+          "periods": [
+            "early"
+          ],
+          "addSpecial": [
+            "Stubborn"
+          ]
+        },
+        {
+          "id": "reliable-pike",
+          "label": "Reliable",
+          "cost": 4,
+          "appliesTo": [
+            "tknm-pike"
+          ],
+          "periods": [
+            "late"
+          ],
+          "addSpecial": [
+            "Reliable"
+          ]
+        },
+        {
+          "id": "reliable-musket",
+          "label": "Reliable",
+          "cost": 4,
+          "appliesTo": [
+            "tknm-musket"
+          ],
+          "addSpecial": [
+            "Reliable"
+          ]
+        },
+        {
+          "id": "firelocks-musket",
+          "label": "Firelocks",
+          "cost": 1,
+          "appliesTo": [
+            "tknm-musket"
+          ],
+          "limit": {
+            "max": 2,
+            "armyWide": true
+          },
+          "periodOverrides": {
+            "late": {
+              "limit": {
+                "max": 3,
+                "armyWide": true
+              }
+            }
+          }
+        },
+        {
+          "id": "large-musket",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "tknm-musket"
+          ],
+          "limit": {
+            "max": 2,
+            "armyWide": true
+          },
+          "group": "size",
+          "size": "large",
+          "periodOverrides": {
+            "late": {
+              "limit": {
+                "max": 3,
+                "armyWide": true
+              }
+            }
+          }
+        },
+        {
+          "id": "elite-storming",
+          "label": "Elite 4+",
+          "cost": 6,
+          "appliesTo": [
+            "tknm-storming"
+          ],
+          "addSpecial": [
+            "Elite 4+"
+          ]
+        },
+        {
+          "id": "petard-storming",
+          "label": "Petard",
+          "cost": 20,
+          "appliesTo": [
+            "tknm-storming"
+          ],
+          "addSpecial": [
+            "Petard"
+          ]
+        },
+        {
+          "id": "grenades-storming",
+          "label": "Grenades",
+          "cost": 1,
+          "appliesTo": [
+            "tknm-storming"
+          ]
+        },
+        {
+          "id": "trained-new-pike",
+          "label": "Not Freshly Raised",
+          "cost": 3,
+          "appliesTo": [
+            "tknm-new-pike"
+          ],
+          "removeSpecial": [
+            "Freshly Raised"
+          ]
+        },
+        {
+          "id": "trained-new-musket",
+          "label": "Not Freshly Raised",
+          "cost": 3,
+          "appliesTo": [
+            "tknm-new-musket"
+          ],
+          "removeSpecial": [
+            "Freshly Raised"
+          ]
+        },
+        {
+          "id": "first-fire-new-musket",
+          "label": "First Fire",
+          "cost": 1,
+          "appliesTo": [
+            "tknm-new-musket"
+          ],
+          "addSpecial": [
+            "First Fire"
+          ]
+        },
+        {
+          "id": "large-commanded",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "tknm-commanded"
+          ],
+          "limit": {
+            "max": 2,
+            "armyWide": true
+          },
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "firelocks-commanded",
+          "label": "Firelocks",
+          "cost": 1,
+          "appliesTo": [
+            "tknm-commanded"
+          ]
+        }
+      ]
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "tknm-ironsides"
+      ],
+      "max": 4,
+      "label": "Ironsides and Veteran Cavalry"
+    },
+    {
+      "unitIds": [
+        "tknm-pike"
+      ],
+      "max": 2,
+      "label": "Veteran Pikemen",
+      "periods": [
+        "early"
+      ]
+    },
+    {
+      "unitIds": [
+        "tknm-storming"
+      ],
+      "max": 2,
+      "label": "Storming Party"
+    },
+    {
+      "unitIds": [
+        "tknm-commanded"
+      ],
+      "max": 3,
+      "label": "Commanded Shot"
+    },
+    {
+      "unitIds": [
+        "tknm-siege"
+      ],
+      "max": 1,
+      "label": "Siege Artillery"
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "tknm-musket"
+      ],
+      "perUnitIds": [
+        "tknm-pike"
+      ],
+      "ratio": 1,
+      "each": 2,
+      "perLabel": "veteran pike block",
+      "label": "Veteran Musketeers",
+      "periodOverrides": {
+        "late": {
+          "each": 3
+        }
+      }
+    },
+    {
+      "capUnitIds": [
+        "tknm-new-musket"
+      ],
+      "perUnitIds": [
+        "tknm-new-pike"
+      ],
+      "ratio": 1,
+      "each": 2,
+      "perLabel": "newly raised pike block",
+      "label": "Newly Raised and Militia Musketeers"
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "A Pike & Shotte army has no set battalia: each battalia commander leads whatever Horse, Foot and Ordnance you give him, so the builder lets every battalia take any number of each, and checks the book's limits across the army.",
+    "The overall commander's Command Rating is rolled before the battle; the builder counts him at the rating he's most likely to roll.",
+    "The dramatis personae may lead the army or a battalia: pick one as the overall commander's or a battalia commander's rating. They cost what the book prices them at, in place of the commander's points.",
+    "Early: up to two Veteran Pikemen units, two Veteran Musketeers per pike block. Late: any number of pikemen, three musketeers per pike block.",
+    "The Ironsides must all be in one battalia, led by Cromwell if he's fielded; with him one unit of them may be Large, as his double regiment.",
+    "One standard-size unit of dragoons may be a storming party, at the storming party's upgrade costs."
+  ]
+}

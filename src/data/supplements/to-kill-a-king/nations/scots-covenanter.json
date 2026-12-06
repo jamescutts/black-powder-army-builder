@@ -1,0 +1,664 @@
+{
+  "id": "scots-covenanter",
+  "name": "Scots Covenanter, 1642-1651",
+  "blurb": "The Army of the Covenant, 1642-1651: Leven's Scots in Ulster and England, at Marston Moor and Newark, the Engagers who marched for the King to Preston, and the forces at home against Montrose.",
+  "flagFile": "/flags/scotland.svg",
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "periods": [
+    {
+      "id": "england",
+      "label": "England",
+      "years": "1644-1647"
+    },
+    {
+      "id": "engager",
+      "label": "Engager",
+      "years": "1648-1651"
+    },
+    {
+      "id": "home",
+      "label": "Home Front",
+      "years": "1644-1646"
+    }
+  ],
+  "periodRequired": true,
+  "units": [
+    {
+      "id": "tksc-overall",
+      "name": "Overall Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Lord Leven (Command Rating 9)",
+          "cost": 65,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Lord Leven",
+          "special": [
+            "Tough as Old Boots: friendly units within 12\" of him are Tough Fighters."
+          ],
+          "periods": [
+            "england",
+            "engager"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tksc-commander",
+      "name": "Battalia Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "special": [
+        "An Infantry/Artillery or a Cavalry Commander: pick which as his rating"
+      ],
+      "variants": [
+        {
+          "label": "Infantry/Artillery Commander, Command Rating 8",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Cavalry Commander, Command Rating 7",
+          "cost": 20,
+          "staffRating": 7
+        }
+      ]
+    },
+    {
+      "id": "tksc-lancers",
+      "name": "Scots Lancers",
+      "category": "Cavalry",
+      "type": "Horse",
+      "armament": "Lance, Sword, Pistol",
+      "handToHand": "6",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Lance"
+      ],
+      "cost": 38
+    },
+    {
+      "id": "tksc-cavalry",
+      "name": "Cavalry",
+      "category": "Cavalry",
+      "type": "Horse",
+      "armament": "Sword, Pistol",
+      "handToHand": "7",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Caracole"
+      ],
+      "cost": 35
+    },
+    {
+      "id": "tksc-dragoons",
+      "name": "Dragoons",
+      "category": "Cavalry",
+      "type": "Horse Skirmishers / Foot Skirmishers",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Fire & Evade",
+        "Marauder"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "tksc-reivers",
+      "name": "Reivers and Mossers",
+      "category": "Cavalry",
+      "type": "Light Skirmisher Horse",
+      "armament": "Sword, Pistol",
+      "handToHand": "4",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Fire & Evade",
+        "Marauder"
+      ],
+      "cost": 32
+    },
+    {
+      "id": "tksc-pike",
+      "name": "Covenanter Pikemen",
+      "category": "Infantry",
+      "type": "Foot Pike Block",
+      "armament": "Pike",
+      "handToHand": "6",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Hedgehog"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "tksc-musket",
+      "name": "Covenanter Musketeers",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "1",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "2",
+      "special": [
+        "Small"
+      ],
+      "cost": 19
+    },
+    {
+      "id": "tksc-commanded",
+      "name": "Commanded Shot",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Matchlock Muskets",
+      "handToHand": "3",
+      "shooting": "3",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "tksc-storming",
+      "name": "Storming Party",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Firelocks, Assorted Assault Weapons",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "tksc-highlanders",
+      "name": "Highlanders",
+      "category": "Infantry",
+      "type": "Foot Warband",
+      "armament": "Mixed",
+      "handToHand": "6",
+      "shooting": "1",
+      "morale": "6+",
+      "stamina": "3",
+      "special": [
+        "Militia",
+        "Clansmen",
+        "Swordsmen"
+      ],
+      "cost": 24
+    },
+    {
+      "id": "tksc-light-gun",
+      "name": "Light Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Light Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 17
+    },
+    {
+      "id": "tksc-medium-gun",
+      "name": "Medium Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Medium Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 21
+    },
+    {
+      "id": "tksc-heavy-gun",
+      "name": "Heavy Cannon",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Heavy Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 25
+    },
+    {
+      "id": "tksc-siege",
+      "name": "Siege Artillery",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Mortar",
+      "handToHand": "1",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 25
+    }
+  ],
+  "brigades": [
+    {
+      "id": "tksc-battalia",
+      "name": "Battalia",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "tksc-commander",
+      "slots": [
+        {
+          "label": "Horse",
+          "unitIds": [
+            "tksc-lancers",
+            "tksc-cavalry",
+            "tksc-dragoons",
+            "tksc-reivers"
+          ],
+          "min": 0,
+          "max": 99,
+          "unitPeriods": {
+            "tksc-lancers": [
+              "england",
+              "engager"
+            ],
+            "tksc-reivers": [
+              "engager"
+            ]
+          }
+        },
+        {
+          "label": "Foot",
+          "unitIds": [
+            "tksc-pike",
+            "tksc-musket",
+            "tksc-commanded",
+            "tksc-storming",
+            "tksc-highlanders"
+          ],
+          "min": 0,
+          "max": 99,
+          "unitPeriods": {
+            "tksc-highlanders": [
+              "engager",
+              "home"
+            ]
+          }
+        },
+        {
+          "label": "Ordnance",
+          "unitIds": [
+            "tksc-light-gun",
+            "tksc-medium-gun",
+            "tksc-heavy-gun",
+            "tksc-siege"
+          ],
+          "min": 0,
+          "max": 99,
+          "unitGroupLimits": [
+            {
+              "unitIds": [
+                "tksc-light-gun",
+                "tksc-medium-gun",
+                "tksc-heavy-gun",
+                "tksc-siege"
+              ],
+              "max": 3,
+              "label": "artillery pieces"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "first-fire-cavalry",
+          "label": "First Fire",
+          "cost": 1,
+          "appliesTo": [
+            "tksc-cavalry"
+          ],
+          "addSpecial": [
+            "First Fire"
+          ]
+        },
+        {
+          "id": "carbines-cavalry",
+          "label": "Carbines",
+          "cost": 1,
+          "appliesTo": [
+            "tksc-cavalry"
+          ],
+          "limit": {
+            "max": 2,
+            "armyWide": true
+          },
+          "periods": [
+            "england",
+            "engager"
+          ]
+        },
+        {
+          "id": "raw-cavalry",
+          "label": "Freshly Raised",
+          "cost": -3,
+          "appliesTo": [
+            "tksc-cavalry"
+          ],
+          "limit": {
+            "share": {
+              "fraction": 0.5
+            },
+            "armyWide": true
+          },
+          "periods": [
+            "home"
+          ],
+          "addSpecial": [
+            "Freshly Raised"
+          ]
+        },
+        {
+          "id": "small-dragoons",
+          "label": "Small",
+          "cost": -8,
+          "appliesTo": [
+            "tksc-dragoons"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "carbines-reivers",
+          "label": "Carbines",
+          "cost": 1,
+          "appliesTo": [
+            "tksc-reivers"
+          ]
+        },
+        {
+          "id": "reliable-pike",
+          "label": "Reliable",
+          "cost": 4,
+          "appliesTo": [
+            "tksc-pike"
+          ],
+          "limit": {
+            "share": {
+              "fraction": 0.5
+            },
+            "armyWide": true
+          },
+          "periods": [
+            "england"
+          ],
+          "addSpecial": [
+            "Reliable"
+          ]
+        },
+        {
+          "id": "raw-pike",
+          "label": "Freshly Raised",
+          "cost": -3,
+          "appliesTo": [
+            "tksc-pike"
+          ],
+          "limit": {
+            "share": {
+              "fraction": 0.5
+            },
+            "armyWide": true
+          },
+          "periods": [
+            "engager",
+            "home"
+          ],
+          "addSpecial": [
+            "Freshly Raised"
+          ]
+        },
+        {
+          "id": "halberds-pike",
+          "label": "Halberds",
+          "cost": 2,
+          "appliesTo": [
+            "tksc-pike"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "periods": [
+            "engager",
+            "home"
+          ],
+          "addSpecial": [
+            "Double-handed Infantry Arm"
+          ],
+          "removeSpecial": [
+            "Hedgehog"
+          ]
+        },
+        {
+          "id": "standard-musket",
+          "label": "Standard size",
+          "cost": 8,
+          "appliesTo": [
+            "tksc-musket"
+          ],
+          "group": "size",
+          "size": "standard"
+        },
+        {
+          "id": "reliable-musket",
+          "label": "Reliable",
+          "cost": 4,
+          "appliesTo": [
+            "tksc-musket"
+          ],
+          "limit": {
+            "share": {
+              "fraction": 0.5
+            },
+            "armyWide": true
+          },
+          "periods": [
+            "england"
+          ],
+          "addSpecial": [
+            "Reliable"
+          ]
+        },
+        {
+          "id": "large-commanded",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "tksc-commanded"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "elite-storming",
+          "label": "Elite 4+",
+          "cost": 6,
+          "appliesTo": [
+            "tksc-storming"
+          ],
+          "addSpecial": [
+            "Elite 4+"
+          ]
+        },
+        {
+          "id": "petard-storming",
+          "label": "Petard",
+          "cost": 20,
+          "appliesTo": [
+            "tksc-storming"
+          ],
+          "addSpecial": [
+            "Petard"
+          ]
+        },
+        {
+          "id": "grenades-storming",
+          "label": "Grenades",
+          "cost": 1,
+          "appliesTo": [
+            "tksc-storming"
+          ]
+        },
+        {
+          "id": "bad-war-storming",
+          "label": "Bad War",
+          "cost": 0,
+          "appliesTo": [
+            "tksc-storming"
+          ],
+          "periods": [
+            "england",
+            "home"
+          ],
+          "addSpecial": [
+            "Bad War"
+          ]
+        },
+        {
+          "id": "bad-war-highlanders",
+          "label": "Bad War",
+          "cost": 0,
+          "appliesTo": [
+            "tksc-highlanders"
+          ],
+          "periods": [
+            "home"
+          ],
+          "addSpecial": [
+            "Bad War"
+          ]
+        }
+      ]
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "tksc-lancers"
+      ],
+      "share": {
+        "of": [
+          "tksc-lancers",
+          "tksc-cavalry"
+        ],
+        "fraction": 0.5
+      },
+      "periods": [
+        "england"
+      ],
+      "label": "Scots Lancers"
+    },
+    {
+      "unitIds": [
+        "tksc-dragoons"
+      ],
+      "max": 1,
+      "label": "Dragoons"
+    },
+    {
+      "unitIds": [
+        "tksc-commanded"
+      ],
+      "max": 1,
+      "label": "Commanded Shot"
+    },
+    {
+      "unitIds": [
+        "tksc-storming"
+      ],
+      "max": 1,
+      "label": "Storming Party"
+    },
+    {
+      "unitIds": [
+        "tksc-siege"
+      ],
+      "max": 2,
+      "periods": [
+        "england",
+        "engager"
+      ],
+      "label": "Siege Artillery"
+    },
+    {
+      "unitIds": [
+        "tksc-siege"
+      ],
+      "max": 1,
+      "periods": [
+        "home"
+      ],
+      "label": "Siege Artillery"
+    },
+    {
+      "unitIds": [
+        "tksc-light-gun"
+      ],
+      "max": 2,
+      "periods": [
+        "home"
+      ],
+      "label": "Light Cannon"
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "A Pike & Shotte army has no set battalia: each battalia commander leads whatever Horse, Foot and Ordnance you give him, so the builder lets every battalia take any number of each, and checks the book's limits across the army.",
+    "The overall commander's Command Rating is rolled before the battle; the builder counts him at the rating he's most likely to roll.",
+    "The dramatis personae may lead the army or a battalia: pick one as the overall commander's or a battalia commander's rating. They cost what the book prices them at, in place of the commander's points.",
+    "England: the army that fought for Parliament in England and in Ireland. Engager: the later armies that invaded for the Stuarts. Home Front: the troops fighting Montrose and the Royalist rebels.",
+    "England: up to half the Scots horse may be Lancers. Engager: all of them may be. Home Front: no Lancers, half the cavalry must be Freshly Raised, and every unit of dragoons must be Small.",
+    "Engager and Home Front: half the pike blocks must be Freshly Raised. A unit with halberds is a battle line, not a pike block.",
+    "A Highlander's shooting of 1 is thrown weapons and the front rank of Highland gentlemen's firearms."
+  ],
+  "specialRules": [
+    "Salvo (+3 points): at close range, a musket unit that didn't fire in either player's last turn may fire a salvo, and any unit it hits must take a break test at once. It can be a charge response and goes with First Fire, but not for shaken or disordered units, hedgehogs, dragoons or skirmishers."
+  ]
+}
