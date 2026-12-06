@@ -1,9 +1,9 @@
-import type { AlliesRule, HistoricalArt, Nation, UnitEntry } from "@/data/types";
+import type { AlliesRule, HistoricalArt, Nation } from "@/data/types";
 import type { RosterState, RosterUnitLine } from "@/types/army";
 import { getNation, getSupplement, termsFor } from "@/data";
 import { capital } from "@/data/rulesets";
 import { battleOf, getForce } from "@/data/battles";
-import { commanderOf } from "@/lib/units";
+import { commanderOf, commanderRating } from "@/lib/units";
 import { brigadeTotal, lineTotal, rosterTotal } from "@/lib/points";
 import { freeLines, resolveLine, type LineContext } from "@/lib/options";
 import { periodText, rosterPeriod } from "@/lib/periods";
@@ -83,10 +83,6 @@ export interface SheetBrigade {
   groups: { label?: string; units: SheetUnit[] }[];
 }
 
-function staffRating(unit: UnitEntry, variantLabel?: string): number | undefined {
-  if (unit.staffRating !== undefined) return unit.staffRating;
-  return unit.variants?.find((v) => v.label === variantLabel)?.staffRating;
-}
 
 function allyText(rule: AlliesRule): string {
   const names = (rule.nationIds ?? [])
@@ -106,7 +102,7 @@ function commander(nation: Nation, line: RosterUnitLine): SheetCommander | undef
     // The player's (or the force's) name for him, else a famous general's own (Custer), with his post after it
     name: own || who.name,
     post: own ? who.name : who.named ? unit.name : undefined,
-    staffRating: staffRating(unit, line.variantLabel),
+    staffRating: commanderRating(unit, line.variantLabel),
     special: who.special,
     points: lineTotal(nation, line),
     portrait: commanderPortrait(line, unit, nation.id),

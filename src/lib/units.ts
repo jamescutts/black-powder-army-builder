@@ -53,3 +53,20 @@ export function commanderPeriodBlocked(unit: UnitEntry): string | null {
   const variants = unit.variants ?? [];
   return variants.length > 0 && variants.every((v) => v.periodBlocked) ? (variants[0].periodBlocked ?? null) : null;
 }
+
+/** A commander's rating as fielded: his own, or the one he's picked at */
+export function commanderRating(unit: UnitEntry, variantLabel?: string): number | undefined {
+  if (unit.staffRating !== undefined) return unit.staffRating;
+  return unit.variants?.find((v) => v.label === variantLabel)?.staffRating;
+}
+
+/**
+ * A commander's rating in words for his row, e.g. "Command Rating 9" for a famous general, or the rating picked
+ * when it says more ("Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6"); undefined for one without a rating
+ */
+export function commanderRatingText(unit: UnitEntry, variantLabel: string | undefined, term: string): string | undefined {
+  const variant = unit.variants?.find((v) => v.label === variantLabel);
+  if (variant && !variant.famous && variant.label.includes(term)) return variant.label;
+  const rating = commanderRating(unit, variantLabel);
+  return rating === undefined ? undefined : `${term} ${rating}`;
+}

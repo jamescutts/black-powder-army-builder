@@ -49,6 +49,8 @@ interface Props {
   grouped?: boolean;
   /** Anything more to show under a unit's name, e.g. which brigade an army battery is attached to */
   extraInfo?: (line: RosterUnitLine) => ReactNode;
+  /** Shown after a single-choice line's name, e.g. a commander's "Command Rating 9"; `afterName` when a name shows before it */
+  nameSuffix?: (line: RosterUnitLine, afterName: boolean) => ReactNode;
   /** Shown before a highlighted line (the army commander's portrait) */
   leading?: (line: RosterUnitLine) => ReactNode;
   /**
@@ -73,6 +75,7 @@ export function UnitLineEditor({
   brigade,
   grouped,
   extraInfo,
+  nameSuffix,
   leading,
   unitBlocked,
   lockedReason,
@@ -179,6 +182,8 @@ export function UnitLineEditor({
               : [];
             const showVariantInName = line.variantLabel && !(maxTotal !== undefined && (unit.variants?.length ?? 0) > 0);
             const name = resolved?.unit.name ?? unit.name;
+            // The post's own name shows unless it only repeats the label above ("Overall Commander")
+            const showName = name.toLowerCase() !== highlightLabel?.toLowerCase();
 
             const chips = brigade && options.length > 0 && (
               <Group gap={4} wrap="wrap" className="unit-row-chips" role="group" aria-label={`${name} upgrades`}>
@@ -264,9 +269,10 @@ export function UnitLineEditor({
                         </Text>
                       ) : (
                         // The post's own name, unless it only repeats the label above ("Overall Commander")
-                        name.toLowerCase() !== highlightLabel?.toLowerCase() && name
+                        showName && name
                       )}
                       {showVariantInName ? ` (${line.variantLabel})` : ""}
+                      {nameSuffix?.(line, famous.named || !!showName || !!showVariantInName)}
                     </Text>
                   )}
                   {special.length > 0 && (

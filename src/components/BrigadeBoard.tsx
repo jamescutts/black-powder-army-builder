@@ -28,7 +28,7 @@ import { PeriodPicker } from "./PeriodPicker";
 import { CommanderPortrait } from "./CommanderPortrait";
 import { commanderPortrait } from "@/lib/portraits";
 import { unitPeriodBlocked } from "@/lib/periods";
-import { commanderOf, commanderPeriodBlocked, defaultVariantLabel, unitCost } from "@/lib/units";
+import { commanderOf, commanderPeriodBlocked, commanderRatingText, defaultVariantLabel, unitCost } from "@/lib/units";
 import { brigadeTotal, lineTotal, rosterTotal } from "@/lib/points";
 import { newBrigadeInstance } from "@/lib/newRoster";
 import { regimentBlockedReason, slotLockedReason, unitBlockedInRegimentSlot, unitBlockedInSlot } from "@/lib/availability";
@@ -503,6 +503,12 @@ export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false,
               leading={(line) => (
                 <CommanderPortrait art={commanderPortrait(line, nation.units.find((u) => u.id === line.unitId), nation.id)} />
               )}
+              // His rating in words, which the picker beside him cuts short
+              nameSuffix={(line, afterName) => {
+                const unit = nation.units.find((u) => u.id === line.unitId);
+                const rating = unit ? commanderRatingText(unit, line.variantLabel, capital(t.rating)) : undefined;
+                return rating && <RatingText text={rating} lead={afterName} />;
+              }}
               // A famous general from other years only (Lee before 1862) can't be picked
               unitBlocked={(id) => {
                 const unit = commandUnits.find((u) => u.id === id);
@@ -694,6 +700,8 @@ export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false,
                 const famous = commanderOf(commanderUnit, instance.commanderLine.variantLabel);
                 // His rules without the post's own note ("pick which as his rating"), which the rating already settles
                 const famousRules = commanderUnit.variants?.find((v) => v.label === instance.commanderLine!.variantLabel)?.special ?? [];
+                // His rating in words, which the picker beside him cuts short
+                const ratingText = commanderRatingText(commanderUnit, instance.commanderLine.variantLabel, capital(t.rating));
                 return (
                 // A plain row between rules, rather than a box within the card
                 <div className="commander-row">
@@ -713,6 +721,7 @@ export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false,
                           onChange={(name) => handleCommanderName(instance.key, name)}
                           label={`Name of the ${brigadeLabel(instance, bt.name)} commander`}
                         />
+                        {ratingText && <RatingText text={ratingText} lead />}
                         {/* His own rules (Rupert's Headstrong), each kept whole, as on the unit rows */}
                         {famous.named && famousRules.length > 0 && (
                           <Text size="xs" c="dimmed" fs="italic" className="unit-row-special" span display="block">
@@ -1051,5 +1060,15 @@ export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false,
         </div>
       )}
     </Stack>
+  );
+}
+
+/** A commander's rating, e.g. "Command Rating 9", set off from a name before it ("· Command Rating 9") */
+function RatingText({ text, lead }: { text: string; lead: boolean }) {
+  return (
+    <Text span size="xs" c="dimmed">
+      {lead && " \u00b7 "}
+      {text}
+    </Text>
   );
 }
