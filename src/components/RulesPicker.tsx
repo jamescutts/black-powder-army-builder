@@ -63,6 +63,10 @@ export function RulesPicker({ rulesets }: { rulesets: RulesPickerRuleset[] }) {
                     {r.blurb}
                   </Text>
                   <Group gap={6} justify="center" mt={4}>
+                    {/* Every rule set here is Warlord's, badged as its books are on its own page */}
+                    <Badge color="brown" variant="filled" size="sm">
+                      Warlord Games
+                    </Badge>
                     {r.supplements > 0 ? (
                       <>
                         <Badge color="brown" variant="light" size="sm">
