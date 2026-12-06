@@ -547,26 +547,30 @@
       "each": 3,
       "perLabel": "pike phalanx unit",
       "label": "infantry units other than pike phalanx"
-    },
+    }
+  ],
+  "armyUnitCaps": [
     {
-      "capUnitIds": [
+      "unitIds": [
         "lp-phalangites"
       ],
-      "perUnitIds": [
-        "lp-hoplites",
-        "lp-thureophoroi",
-        "lp-galatians",
-        "lp-peltasts",
-        "lp-illyrians",
-        "lp-illyrian-peltasts"
-      ],
-      "ratio": 1,
-      "each": 1,
-      "perLabel": "infantry unit other than pike phalanx",
-      "label": "pike phalanx unit"
+      "share": {
+        "of": [
+          "lp-phalangites",
+          "lp-hoplites",
+          "lp-thureophoroi",
+          "lp-galatians",
+          "lp-peltasts",
+          "lp-illyrians",
+          "lp-illyrian-peltasts"
+        ],
+        "fraction": 0.5,
+        "ofLabel": "infantry units (not skirmishers)"
+      },
+      "label": "pike phalanx"
     },
     {
-      "capUnitIds": [
+      "unitIds": [
         "lp-phalangites",
         "lp-hoplites",
         "lp-thureophoroi",
@@ -579,17 +583,27 @@
         "lp-thessalian-light-cavalry",
         "lp-elephants"
       ],
-      "perUnitIds": [
-        "lp-galatians",
-        "lp-galatian-cavalry"
-      ],
-      "ratio": 1,
-      "each": 4,
-      "perLabel": "Galatian unit",
-      "label": "units other than Galatians or skirmishers"
-    }
-  ],
-  "armyUnitCaps": [
+      "share": {
+        "of": [
+          "lp-phalangites",
+          "lp-hoplites",
+          "lp-thureophoroi",
+          "lp-galatians",
+          "lp-peltasts",
+          "lp-illyrians",
+          "lp-illyrian-peltasts",
+          "lp-medium-cavalry",
+          "lp-heavy-cavalry",
+          "lp-galatian-cavalry",
+          "lp-light-cavalry",
+          "lp-thessalian-light-cavalry",
+          "lp-elephants"
+        ],
+        "fraction": 0.8,
+        "ofLabel": "units other than skirmishers"
+      },
+      "label": "units other than Galatians"
+    },
     {
       "unitIds": [
         "lp-medium-cavalry",

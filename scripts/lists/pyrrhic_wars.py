@@ -823,7 +823,10 @@ def sicilian_pyrrhic():
     a.infantry(Fraction(3, 4))
     a.foot_share(["macedonian-veterans", "epirote-veterans", "phalangites", "tarentines"], Fraction(1, 4),
                  "pike phalanx")
-    a.foot_share(["italian-light"], Fraction(1, 4), "light infantry")
+    # As a share, not per unit: a second "at least" kept as so many per unit would lock against the pike's, with
+    # neither able to come first
+    a.up_to([f for f in a.foot if f != a.id("italian-light")], a.foot, Fraction(3, 4),
+            "infantry other than light infantry", "infantry units (not skirmishers)")
     a.cavalry(Fraction(1, 5))
     a.light_cavalry(["thessalian-light-cavalry"], at_least=True)
     a.elephants(max=1)
@@ -985,11 +988,12 @@ def late_pyrrhic():
     galatians = a.ids("galatians", "galatian-cavalry")
     a.infantry(Fraction(3, 4))
     a.foot_share(["phalangites"], Fraction(1, 4), "pike phalanx")
-    a.at_least([f for f in a.foot if f not in pike], pike, Fraction(1, 2),
-               ("infantry unit other than pike phalanx", ""), ("pike phalanx unit", ""))
-    others = [u for u in a.foot + a.horse + a.other if u not in galatians]
-    a.at_least(galatians, others, Fraction(1, 5), ("Galatian unit", "Galatian units"),
-               ("unit other than Galatians or skirmishers", "units other than Galatians or skirmishers"))
+    # The upper limit on pike, and the Galatians' share, as shares of the army rather than so many per unit: as
+    # per-unit caps they'd lock against the pike's own minimum, with nothing able to come first
+    a.up_to(pike, a.foot, Fraction(1, 2), "pike phalanx", "infantry units (not skirmishers)")
+    unskirmished = a.foot + a.horse + a.other
+    a.up_to([u for u in unskirmished if u not in galatians], unskirmished, Fraction(4, 5),
+            "units other than Galatians", "units other than skirmishers")
     a.cavalry(Fraction(1, 5))
     a.light_cavalry(["light-cavalry", "thessalian-light-cavalry"], at_least=False)
     a.elephants(max=2)

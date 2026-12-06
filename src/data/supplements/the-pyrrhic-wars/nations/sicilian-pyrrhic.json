@@ -629,25 +629,6 @@
     },
     {
       "capUnitIds": [
-        "sp-macedonian-veterans",
-        "sp-epirote-veterans",
-        "sp-phalangites",
-        "sp-tarentines",
-        "sp-hoplites",
-        "sp-citizen-hoplites",
-        "sp-italians",
-        "sp-syracusans"
-      ],
-      "perUnitIds": [
-        "sp-italian-light"
-      ],
-      "ratio": 1,
-      "each": 3,
-      "perLabel": "light infantry unit",
-      "label": "infantry units other than light infantry"
-    },
-    {
-      "capUnitIds": [
         "sp-medium-cavalry",
         "sp-heavy-cavalry",
         "sp-thessalian-cavalry"
@@ -701,6 +682,34 @@
       ],
       "max": 1,
       "label": "unit of Epirote heavy cavalry"
+    },
+    {
+      "unitIds": [
+        "sp-macedonian-veterans",
+        "sp-epirote-veterans",
+        "sp-phalangites",
+        "sp-tarentines",
+        "sp-hoplites",
+        "sp-citizen-hoplites",
+        "sp-italians",
+        "sp-syracusans"
+      ],
+      "share": {
+        "of": [
+          "sp-macedonian-veterans",
+          "sp-epirote-veterans",
+          "sp-phalangites",
+          "sp-tarentines",
+          "sp-hoplites",
+          "sp-citizen-hoplites",
+          "sp-italians",
+          "sp-syracusans",
+          "sp-italian-light"
+        ],
+        "fraction": 0.75,
+        "ofLabel": "infantry units (not skirmishers)"
+      },
+      "label": "infantry other than light infantry"
     },
     {
       "unitIds": [
