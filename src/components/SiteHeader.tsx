@@ -7,15 +7,13 @@ import { IconWifiOff } from "@tabler/icons-react";
 import { SiteSearch } from "./SiteSearch";
 import { listSaved, LISTS_CHANGED_EVENT } from "@/lib/storage";
 import { useSwipeNav } from "@/lib/useSwipeNav";
+import { RULES_PATH } from "@/data/rulesets";
 
 // `short` is shown on a phone, where the menu's items don't fit at full length. So is `wide`: an item left out
 // there, as Home is, where the site's name above goes home
 const NAV: { href: string; label: string; short?: string; wide?: boolean }[] = [
   { href: "/", label: "Home", wide: true },
-  // Not on a phone, where the menu has no room for a third rule set
-  { href: "/hail-caesar", label: "Hail Caesar", wide: true },
-  { href: "/pike-and-shotte", label: "Pike & Shotte" },
-  { href: "/black-powder", label: "Black Powder" },
+  { href: RULES_PATH, label: "Rules" },
   { href: "/forces", label: "Historical forces", short: "Battles" },
 ];
 
@@ -25,7 +23,7 @@ const NAV: { href: string; label: string; short?: string; wide?: boolean }[] = [
  */
 export function SiteHeader() {
   const pathname = usePathname();
-  // The longest link the address starts with is where you are, so Historical forces isn't also Black Powder
+  // The longest link the address starts with is where you are
   const current = NAV.filter((i) => (i.href === "/" ? pathname === "/" : pathname.startsWith(i.href))).sort(
     (a, b) => b.href.length - a.href.length
   )[0]?.href;

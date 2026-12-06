@@ -24,9 +24,9 @@ export default function manifest(): MetadataRoute.Manifest {
       { src: "/app-icons/maskable-512.png", sizes: "512x512", type: "image/png", purpose: "maskable" },
     ],
     shortcuts: [
-      { name: "Black Powder army lists", short_name: "Black Powder", url: "/black-powder" },
-      { name: "Pike & Shotte army lists", short_name: "Pike & Shotte", url: "/pike-and-shotte" },
-      { name: "Hail Caesar army lists", short_name: "Hail Caesar", url: "/hail-caesar" },
+      { name: "Black Powder army lists", short_name: "Black Powder", url: "/rules/black-powder" },
+      { name: "Pike & Shotte army lists", short_name: "Pike & Shotte", url: "/rules/pike-and-shotte" },
+      { name: "Hail Caesar army lists", short_name: "Hail Caesar", url: "/rules/hail-caesar" },
     ],
   };
 }

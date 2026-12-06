@@ -475,15 +475,15 @@ export function nationGroups(nations: Nation[]): { group?: string; nations: Nati
   return groups;
 }
 
-/** A supplement's page, under its rule set's, e.g. /black-powder/clash-of-eagles */
+/** A supplement's page, under its rule set's, e.g. /rules/black-powder/clash-of-eagles */
 export function supplementHref(supplement: Supplement): string {
   return `${getRuleset(supplement.ruleset).href}/${supplement.id}`;
 }
 
-/** An army list's builder page, under its supplement's, e.g. /black-powder/clash-of-eagles/russia */
+/** An army list's builder page, under its supplement's, e.g. /rules/black-powder/clash-of-eagles/russia */
 export function nationHref(nation: Pick<Nation, "id" | "supplementId">): string {
   const supplement = getSupplement(nation.supplementId);
-  return supplement ? `${supplementHref(supplement)}/${nation.id}` : `/${DEFAULT_RULESET_ID}/${nation.supplementId}/${nation.id}`;
+  return supplement ? `${supplementHref(supplement)}/${nation.id}` : `${getRuleset(DEFAULT_RULESET_ID).href}/${nation.supplementId}/${nation.id}`;
 }
 
 /** A rule set's supplements, those in preview included */

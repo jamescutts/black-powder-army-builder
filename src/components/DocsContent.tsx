@@ -95,7 +95,7 @@ export function DocsContent() {
             data file.
           </Text>
           <Text size="sm">
-            <Anchor component={Link} href="/black-powder">
+            <Anchor component={Link} href="/rules/black-powder">
               ← Back to the army builder
             </Anchor>
           </Text>

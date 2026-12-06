@@ -65,7 +65,7 @@ export const RULESETS: Ruleset[] = [
     id: "hail-caesar",
     name: "Hail Caesar",
     blurb: "Warlord Games' mass-battle rules for ancient and medieval warfare, from the Bronze Age to the Wars of the Roses.",
-    href: "/hail-caesar",
+    href: "/rules/hail-caesar",
     era: "Ancient and medieval",
     intro: "Warlord Games' mass-battle rules for ancient and medieval warfare, from the chariots of the Bronze Age to Rome's legions and the Wars of the Roses. Choose a supplement, then the army you want to build.",
     link: { label: "Hail Caesar at Warlord Games", url: "https://store.warlordgames.com/collections/hail-caesar" },
@@ -77,7 +77,7 @@ export const RULESETS: Ruleset[] = [
     id: "pike-and-shotte",
     name: "Pike & Shotte",
     blurb: "Warlord Games' mass-battle rules for the age of pike and shot, 1500-1700.",
-    href: "/pike-and-shotte",
+    href: "/rules/pike-and-shotte",
     era: "Pike and shot",
     intro: "Warlord Games' mass-battle rules for the age of pike and shot, from the Italian Wars to the Thirty Years War and the English Civil War. Choose a supplement, then the army you want to build.",
     link: { label: "Pike & Shotte at Warlord Games", url: "https://store.warlordgames.com/collections/pike-shotte" },
@@ -89,7 +89,7 @@ export const RULESETS: Ruleset[] = [
     id: "black-powder",
     name: "Black Powder",
     blurb: "Warlord Games' mass-battle rules for horse-and-musket warfare, 1700-1900.",
-    href: "/black-powder",
+    href: "/rules/black-powder",
     era: "Horse and musket",
     intro: "Warlord Games' mass-battle rules for horse-and-musket warfare. Choose a supplement, then the army you want to build.",
     link: { label: "Black Powder at Warlord Games", url: "https://store.warlordgames.com/collections/rules-books/black-powder" },
@@ -97,6 +97,9 @@ export const RULESETS: Ruleset[] = [
     stats: BLACK_POWDER_STATS,
   },
 ];
+
+/** The page listing the rule sets, each with its own page of supplements under it */
+export const RULES_PATH = "/rules";
 
 /** The rule set every supplement belongs to unless it says otherwise */
 export const DEFAULT_RULESET_ID = "black-powder";

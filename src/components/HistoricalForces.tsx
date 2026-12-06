@@ -494,8 +494,8 @@ function HistoryHero({
             {up.label}
           </Anchor>
           <Breadcrumbs separator="›" className="history-hero-crumbs app-hidden">
-            <Anchor component={Link} href="/black-powder" size="sm" className="history-hero-crumb">
-              Black Powder
+            <Anchor component={Link} href="/" size="sm" className="history-hero-crumb">
+              Home
             </Anchor>
             {trail.map((t) => (
               <Anchor key={t.href} component={Link} href={t.href} size="sm" className="history-hero-crumb">

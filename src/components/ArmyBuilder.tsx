@@ -27,7 +27,7 @@ import {
   IconTrash,
 } from "@tabler/icons-react";
 import { supplements, getSupplement, getNation, getNationsForSupplement, nationGroups, nationHref, rulesetIdOf, supplementHref, termsFor } from "@/data";
-import { getRuleset } from "@/data/rulesets";
+import { getRuleset, RULES_PATH } from "@/data/rulesets";
 import { CommunityBadge } from "./CommunityBadge";
 import type { RosterState } from "@/types/army";
 import type { Nation } from "@/data/types";
@@ -305,9 +305,6 @@ export function ArmyBuilder({ nationId, forceId }: { nationId: string; forceId?:
           </Anchor>
           {forceTrail ? (
             <Breadcrumbs separator="›" className="army-crumbs app-hidden">
-              <Anchor component={Link} href={ruleset.href} size="sm" c="brown.7">
-                {ruleset.name}
-              </Anchor>
               <Anchor component={Link} href={HISTORICAL_FORCES_PATH} size="sm" c="brown.7">
                 Historical forces
               </Anchor>
@@ -323,6 +320,9 @@ export function ArmyBuilder({ nationId, forceId }: { nationId: string; forceId?:
             </Breadcrumbs>
           ) : (
             <Breadcrumbs separator="›" className="army-crumbs app-hidden">
+              <Anchor component={Link} href={RULES_PATH} size="sm" c="brown.7">
+                Rules
+              </Anchor>
               <Anchor component={Link} href={ruleset.href} size="sm" c="brown.7">
                 {ruleset.name}
               </Anchor>

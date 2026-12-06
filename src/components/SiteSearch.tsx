@@ -66,7 +66,7 @@ function savedEntries(lists: SavedList[], nations: SearchEntry[]): SearchEntry[]
   return lists.flatMap((list) => {
     const nation = nations.find((n) => n.h.endsWith(`/${list.roster.nationId}`));
     if (!nation) return [];
-    const [, , supplementId, nationId] = nation.h.split("/");
+    const [supplementId, nationId] = nation.h.split("/").slice(-2);
     return [
       {
         k: "army",
