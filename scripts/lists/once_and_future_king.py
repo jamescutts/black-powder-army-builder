@@ -8,8 +8,8 @@ allies, the Saxons, Picts, Scots or Irish, Welsh and Romans. Every army is divis
 list's generic one. The army's general is one of the division commanders. A unit's upgrade that changes its
 profile (veterans, heavy infantry, small units) swaps it for that profile, at its points.
 
-The Perfidious Alliance (Mordred's or Paschent's army of divisions from any list), allied divisions, Merlin, the
-Ladies of Arthur's court, druids and seers aren't built here: the notes say so.
+The Perfidious Alliance (page 50) is Mordred's or Paschent's army of divisions from any of the seven, built from
+their own lists. Merlin, the Ladies of Arthur's court, druids and seers aren't built here: the notes say so.
 
 Flags (public/flags): Arthur's arms, the Picts' crescent and V-rod, and the Romans' Chi-Rho on purple are drawn for
 the site; Uther's red dragon on gold, the Saxons' white dragon and Wales are made from public-domain drawings (the
@@ -692,6 +692,105 @@ def romans():
     }
 
 
+# ─── The Perfidious Alliance (page 50) ───────────────────────────────────────────────────────────────────────────
+
+ALLIANCE_GENERALS = [
+    hero("Mordred", "", 9, 3, [
+        "Power Hungry: Stubborn",
+        "The Perjurer: in combat with Arthur's unit, he and Arthur must both join in with every attack they can; "
+        "Mordred is Fanatic there, and his Fighting Value is 4",
+    ], periods=[ARTHUR], general_only=True),
+    hero("Paschent", "son of Vortigern", 8, 3, [
+        "Unlimited Gold: Tough Fighters",
+        "The Avenger: in combat with any British unit, he re-rolls one of his own missed attacks",
+    ], periods=[TYRANTS], general_only=True),
+]
+
+
+DIVISION_NAMES = {
+    "arthurian-british": "Arthurian British", "age-of-tyrants": "Age of Tyrants British", "saxons": "Saxon",
+    "picts": "Pictish", "scots-irish": "Scots or Irish", "welsh": "Welsh", "romans": "Roman",
+}
+
+
+def of_list(label, word):
+    """ "three infantry units (not skirmishers)" as one list's: "three Pictish infantry units (not skirmishers)" """
+    if "other units" in label:
+        return label.replace("other units", f"other {word} units")
+    count, _, rest = label.partition(" ")
+    return f"{count} {word} {rest}" if count in ("three", "nine") else f"{word} {label}"
+
+
+def alliance(sources):
+    """
+    Mordred's or Paschent's army: divisions each picked from one of the book's lists, with that list's units,
+    upgrades and heroic commanders, the general leading one of them. None of them count as allies, and the
+    other lists' kings who can only be an army's general aren't offered; nor is Arthur, the enemy.
+    """
+    units, brigades, own_only, ratio_caps, unit_caps = [], [], [], [], []
+    for n in sources:
+        cmd, *rest = n["units"]
+        # Only Mordred or Paschent may be the general: every other commander leads a division under him
+        variants = [{**v, "role": "division"} for v in cmd["variants"]
+                    if v.get("role") != "general" and not v["label"].startswith("Arthur ")]
+        units += [{**cmd, "variants": [*variants, *ALLIANCE_GENERALS]}, *rest]
+        prefix = cmd["id"].removesuffix("commander")
+        for b in n["brigades"]:
+            # Each list's upgrades keep to its own divisions (the Saxons' and Romans' pila are two upgrades)
+            def oid(o):
+                return prefix + o
+
+            options = []
+            for o in b.get("options", []):
+                o = {**o, "id": oid(o["id"])}
+                if "limit" in o and "sharedWith" in o["limit"]:
+                    o["limit"] = {**o["limit"], "sharedWith": [oid(x) for x in o["limit"]["sharedWith"]]}
+                options.append(o)
+            brigade = {**b, "name": f"{DIVISION_NAMES[n['id']]} division", "options": options, "min": 0}
+            # The two British lists are of their own ages
+            if n["id"] == "arthurian-british":
+                brigade["periods"] = [ARTHUR]
+            elif n["id"] == "age-of-tyrants":
+                brigade["periods"] = [TYRANTS]
+            brigades.append(brigade)
+        if n.get("generalDivisionOnly"):
+            own_only += n["generalDivisionOnly"]["unitIds"]
+        # Each list's shares are of its own units, so they say whose
+        word = DIVISION_NAMES[n["id"]]
+        ratio_caps += [{**c, "label": f"{word} {c['label']}", "perLabel": of_list(c["perLabel"], word)}
+                       for c in n.get("unitRatioCaps", [])]
+        unit_caps += [{**c, "label": f"{word} {c['label']}"} for c in n.get("armyUnitCaps", [])]
+
+    return {
+        "id": "perfidious-alliance",
+        "flagFile": "/flags/perfidious-alliance.svg",
+        "name": "The Perfidious Alliance",
+        "blurb": "Mordred's rebellion against Arthur, or Paschent's vengeance on the Britons: divisions gathered "
+                 "from any of the book's armies under one treacherous general.",
+        "periods": AGES,
+        "periodChosenFirst": True,
+        "units": units,
+        "brigades": brigades,
+        "unitRatioCaps": ratio_caps,
+        "armyUnitCaps": unit_caps,
+        "generalDivisionOnly": {"unitIds": own_only, "label": "Bodyguards, Gesith and Teulu"},
+        **COMMON,
+        "notes": [
+            "The army is one or more divisions, each picked from one of the book's army lists, with that list's "
+            "units, upgrades and heroic commanders.",
+            *ORG,
+            "Mordred (in the Age of Arthur) or Paschent (in the Age of Tyrants) must be the general, and leads one "
+            "of the divisions. The divisions don't count as allied divisions.",
+            "Each list's own limits on its units still apply to its divisions: the share of infantry, of cavalry, "
+            "and units it allows only once.",
+            "Bodyguards, Gesith and Teulu go only in the general's division.",
+            "Other lists' kings who can only be an army's general aren't offered, and nor is Arthur.",
+            "A division keeps its list's religion: Christian or pagan, as that list says.",
+        ],
+        "specialRules": [*HEROIC],
+    }
+
+
 SUPPLEMENT_JSON = {
     "id": "once-and-future-king",
     "ruleset": "hail-caesar",
@@ -714,5 +813,6 @@ def write(path, data):
 
 if __name__ == "__main__":
     write(SUPPLEMENT / "supplement.json", SUPPLEMENT_JSON)
-    for nation in [british("ab-", False), british("at-", True), saxons(), picts(), scots_irish(), welsh(), romans()]:
+    lists = [british("ab-", False), british("at-", True), saxons(), picts(), scots_irish(), welsh(), romans()]
+    for nation in [*lists, alliance(lists)]:
         write(OUT / f"{nation['id']}.json", nation)

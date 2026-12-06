@@ -1119,7 +1119,10 @@ function RatingText({ text, lead }: { text: string; lead: boolean }) {
  */
 function GeneralPicker({ nation, roster, onChange }: { nation: Nation; roster: RosterState; onChange: (r: RosterState) => void }) {
   const t = termsFor(nation);
-  const bt = nation.brigades.find((b) => b.commanderUnitId && !b.periodBlocked);
+  // Which kind of division he leads, where there's a choice (the Perfidious Alliance's, one per list)
+  const types = nation.brigades.filter((b) => b.commanderUnitId && !b.periodBlocked);
+  const [typeId, setTypeId] = useState<string | null>(null);
+  const bt = types.find((b) => b.id === typeId) ?? types[0];
   const commanderUnit = bt && nation.units.find((u) => u.id === bt.commanderUnitId);
   const hasGeneral = roster.brigadeInstances.some((b) => b.key === roster.generalBrigadeKey);
 
@@ -1181,6 +1184,18 @@ function GeneralPicker({ nation, roster, onChange }: { nation: Nation; roster: R
         />
       ) : (
         <>
+          {types.length > 1 && (
+            <Select
+              size="sm"
+              maw={420}
+              label={`His ${t.brigade}`}
+              data={types.map((b) => ({ value: b.id, label: b.name }))}
+              value={bt?.id ?? null}
+              onChange={setTypeId}
+              allowDeselect={false}
+              comboboxProps={{ withinPortal: true }}
+            />
+          )}
           <Select
             size="sm"
             maw={420}

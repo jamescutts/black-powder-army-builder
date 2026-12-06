@@ -123,6 +123,7 @@ import okPicts from "./supplements/once-and-future-king/nations/picts.json";
 import okScotsIrish from "./supplements/once-and-future-king/nations/scots-irish.json";
 import okWelsh from "./supplements/once-and-future-king/nations/welsh.json";
 import okRomans from "./supplements/once-and-future-king/nations/romans.json";
+import okPerfidiousAlliance from "./supplements/once-and-future-king/nations/perfidious-alliance.json";
 
 type NationSource = Omit<Nation, "supplementId">;
 
@@ -275,6 +276,7 @@ const onceAndFutureKingNations = withSupplement("once-and-future-king", [
   okScotsIrish,
   okWelsh,
   okRomans,
+  okPerfidiousAlliance,
 ] as unknown as NationSource[]);
 
 /** Every army list, those of supplements in preview included */

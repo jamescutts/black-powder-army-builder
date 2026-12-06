@@ -1,0 +1,2880 @@
+{
+  "id": "perfidious-alliance",
+  "flagFile": "/flags/perfidious-alliance.svg",
+  "name": "The Perfidious Alliance",
+  "blurb": "Mordred's rebellion against Arthur, or Paschent's vengeance on the Britons: divisions gathered from any of the book's armies under one treacherous general.",
+  "periods": [
+    {
+      "id": "tyrants",
+      "label": "Age of Tyrants",
+      "years": "c.430-490"
+    },
+    {
+      "id": "arthur",
+      "label": "Age of Arthur",
+      "years": "c.490-540"
+    }
+  ],
+  "periodChosenFirst": true,
+  "units": [
+    {
+      "id": "ab-commander",
+      "name": "Division Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Hero still to roll (The Gathering of Heroes)",
+          "cost": 0,
+          "staffRating": 8,
+          "special": [
+            "Rolled on The Gathering of Heroes table (page 18) before the battle: pick him here once rolled"
+          ],
+          "role": "division"
+        },
+        {
+          "label": "Agravain (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Agravain",
+          "special": [
+            "Fighting Value 3",
+            "The Hard Hand: a bonus attack die for each 6 in hand-to-hand combat"
+          ],
+          "portrait": {
+            "src": "/portraits/ok-agravain-250.png",
+            "title": "Attributed arms of Agravain",
+            "artist": "Jean-Mahmoud (CC BY-SA 3.0)",
+            "page": "https://commons.wikimedia.org/wiki/File:Blason_Agravain.svg",
+            "arms": true
+          },
+          "role": "division"
+        },
+        {
+          "label": "Auguselus, King of Albany (Leadership 9)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Auguselus, King of Albany",
+          "special": [
+            "Fighting Value 2",
+            "Re-rolls failed Rally and Follow Me orders",
+            "+1 Fighting Value against Picts and Scots"
+          ],
+          "role": "division"
+        },
+        {
+          "label": "Bedevere (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Bedevere",
+          "special": [
+            "Fighting Value 3",
+            "Trusted Hand of the King: once a game, re-roll failed morale saves"
+          ],
+          "portrait": {
+            "src": "/portraits/ok-bedevere-250.png",
+            "title": "Attributed arms of Bedevere",
+            "artist": "Kaliforniyka (CC BY-SA 3.0)",
+            "page": "https://commons.wikimedia.org/wiki/File:Blason_imaginaire_de_B%C3%A9doier.svg",
+            "arms": true
+          },
+          "role": "division"
+        },
+        {
+          "label": "Bors (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Bors",
+          "special": [
+            "Fighting Value 3",
+            "Warrior of Renown: a unit he joins gains Brave"
+          ],
+          "portrait": {
+            "src": "/portraits/ok-bors-250.png",
+            "title": "Attributed arms of Bors",
+            "artist": "Ssire (CC BY-SA 3.0)",
+            "page": "https://commons.wikimedia.org/wiki/File:Blason_imaginaire_Bohort.svg",
+            "arms": true
+          },
+          "role": "division"
+        },
+        {
+          "label": "Cador, Duke of Cornwall (Leadership 9)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Cador, Duke of Cornwall",
+          "special": [
+            "Fighting Value 2",
+            "Re-rolls failed Rally and Follow Me orders",
+            "+1 Fighting Value against the Irish"
+          ],
+          "role": "division"
+        },
+        {
+          "label": "Ector (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Ector",
+          "special": [
+            "Fighting Value 3",
+            "Steady Hand: a unit he joins gains Steady"
+          ],
+          "role": "division"
+        },
+        {
+          "label": "Gaheris (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Gaheris",
+          "special": [
+            "Fighting Value 3",
+            "Fiery Temper: a unit he joins gains Fanatic and Frenzied Charge (and must retreat, give ground or break as the rules say)"
+          ],
+          "portrait": {
+            "src": "/portraits/ok-gaheris-250.png",
+            "title": "Attributed arms of Gaheris",
+            "artist": "Yves LG (CC BY-SA 3.0)",
+            "page": "https://commons.wikimedia.org/wiki/File:Blason_imaginaire_de_Gaheriet.svg",
+            "arms": true
+          },
+          "role": "division"
+        },
+        {
+          "label": "Galahad (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Galahad",
+          "special": [
+            "Fighting Value 3",
+            "Famed Gallantry: a unit he joins gains Elite"
+          ],
+          "portrait": {
+            "src": "/portraits/ok-galahad-250.png",
+            "title": "Attributed arms of Galahad",
+            "artist": "Jpgibert (CC BY 4.0)",
+            "page": "https://commons.wikimedia.org/wiki/File:Blason_imaginaire_Galaad.svg",
+            "arms": true
+          },
+          "role": "division"
+        },
+        {
+          "label": "Gareth (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Gareth",
+          "special": [
+            "Fighting Value 3",
+            "Expert Duellist: re-roll attacks, +1 to hit an enemy commander"
+          ],
+          "portrait": {
+            "src": "/portraits/ok-gareth-250.png",
+            "title": "Attributed arms of Gareth",
+            "artist": "Chatsam (CC BY-SA 3.0)",
+            "page": "https://commons.wikimedia.org/wiki/File:Blason_Guerrehet.svg",
+            "arms": true
+          },
+          "role": "division"
+        },
+        {
+          "label": "Gawain (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Gawain",
+          "special": [
+            "Fighting Value 1-6, rolled",
+            "Waxing & Waning Strength: his Fighting Value is a die roll",
+            "Healer: removes a casualty on a 6"
+          ],
+          "portrait": {
+            "src": "/portraits/ok-gawain-250.png",
+            "title": "Attributed arms of Gawain",
+            "artist": "Yves LG (CC BY-SA 3.0)",
+            "page": "https://commons.wikimedia.org/wiki/File:Blason_imaginaire_de_Gauvain.svg",
+            "arms": true
+          },
+          "role": "division"
+        },
+        {
+          "label": "Geraint, King of Dumnonia (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Geraint, King of Dumnonia",
+          "special": [
+            "Fighting Value 3",
+            "Re-rolls failed Rally and Follow Me orders",
+            "+1 Leadership against Saxons"
+          ],
+          "portrait": {
+            "src": "/portraits/ok-geraint-250.png",
+            "title": "Attributed arms of Geraint",
+            "artist": "Chatsam (CC BY-SA 3.0)",
+            "page": "https://commons.wikimedia.org/wiki/File:Blason_%C3%89rec.svg",
+            "arms": true
+          },
+          "role": "division"
+        },
+        {
+          "label": "Hoel, King of Brittany (Leadership 9)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Hoel, King of Brittany",
+          "special": [
+            "Fighting Value 2",
+            "Re-rolls failed Rally and Follow Me orders",
+            "+1 Fighting Value against Saxons"
+          ],
+          "role": "division"
+        },
+        {
+          "label": "Kay (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Kay",
+          "special": [
+            "Fighting Value 3",
+            "Exceptionally Stubborn: an improved Stubborn for a unit he joins"
+          ],
+          "portrait": {
+            "src": "/portraits/ok-kay-250.png",
+            "title": "Attributed arms of Kay",
+            "artist": "Chatsam (CC BY-SA 3.0)",
+            "page": "https://commons.wikimedia.org/wiki/File:Blason_Keu_table_ronde.svg",
+            "arms": true
+          },
+          "role": "division"
+        },
+        {
+          "label": "Lamorak (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Lamorak",
+          "special": [
+            "Fighting Value 3",
+            "Martial Prowess: a unit he joins has +1 Stamina"
+          ],
+          "role": "division"
+        },
+        {
+          "label": "Lancelot (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Lancelot",
+          "special": [
+            "Fighting Value 4",
+            "Greatest of Warriors: re-roll combat attacks; only hit on a 12"
+          ],
+          "portrait": {
+            "src": "/portraits/ok-lancelot-250.png",
+            "title": "Attributed arms of Lancelot",
+            "artist": "Chatsam (CC BY-SA 3.0)",
+            "page": "https://commons.wikimedia.org/wiki/File:Blason_Lancelot.svg",
+            "arms": true
+          },
+          "role": "division"
+        },
+        {
+          "label": "Percival (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Percival",
+          "special": [
+            "Fighting Value 3",
+            "Grail Hero: carries a holy icon"
+          ],
+          "portrait": {
+            "src": "/portraits/ok-percival-250.png",
+            "title": "Attributed arms of Percival",
+            "artist": "Jean-Mahmoud (CC BY-SA 3.0)",
+            "page": "https://commons.wikimedia.org/wiki/File:Blason_Perceval.svg",
+            "arms": true
+          },
+          "role": "division"
+        },
+        {
+          "label": "Tristan (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Tristan",
+          "special": [
+            "Fighting Value 3",
+            "Esteemed Warrior: a unit he joins gains Tough Fighters"
+          ],
+          "portrait": {
+            "src": "/portraits/ok-tristan-250.png",
+            "title": "Attributed arms of Tristan",
+            "artist": "Yves LG (CC BY-SA 3.0)",
+            "page": "https://commons.wikimedia.org/wiki/File:Blason_imaginaire_de_Tristan.svg",
+            "arms": true
+          },
+          "role": "division"
+        },
+        {
+          "label": "Mordred (Leadership 9)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Mordred",
+          "special": [
+            "Fighting Value 3",
+            "Power Hungry: Stubborn",
+            "The Perjurer: in combat with Arthur's unit, he and Arthur must both join in with every attack they can; Mordred is Fanatic there, and his Fighting Value is 4"
+          ],
+          "role": "general",
+          "periods": [
+            "arthur"
+          ]
+        },
+        {
+          "label": "Paschent, son of Vortigern (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Paschent, son of Vortigern",
+          "special": [
+            "Fighting Value 3",
+            "Unlimited Gold: Tough Fighters",
+            "The Avenger: in combat with any British unit, he re-rolls one of his own missed attacks"
+          ],
+          "role": "general",
+          "periods": [
+            "tyrants"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ab-medium-infantry",
+      "name": "British medium infantry",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Spears & shields",
+      "clash": "6",
+      "sustained": "6",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "cost": 23
+    },
+    {
+      "id": "ab-veterans",
+      "name": "British veteran infantry",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Spears & shields",
+      "clash": "7",
+      "sustained": "7",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "special": [
+        "Elite"
+      ],
+      "cost": 28
+    },
+    {
+      "id": "ab-veterans-heavy",
+      "name": "British veteran heavy infantry",
+      "category": "Infantry",
+      "type": "Heavy infantry",
+      "armament": "Spears & shields",
+      "clash": "7",
+      "sustained": "7",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Elite"
+      ],
+      "cost": 29
+    },
+    {
+      "id": "ab-bodyguard-foot",
+      "name": "British heavy infantry bodyguard",
+      "category": "Infantry",
+      "type": "Heavy infantry",
+      "armament": "Spears & shields",
+      "clash": "7",
+      "sustained": "7",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Elite",
+        "Tough Fighters"
+      ],
+      "cost": 30
+    },
+    {
+      "id": "ab-archers",
+      "name": "British light infantry archers",
+      "category": "Infantry",
+      "type": "Light infantry",
+      "armament": "Bows",
+      "clash": "3",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "6+",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 15
+    },
+    {
+      "id": "ab-skirmishers",
+      "name": "British skirmishers",
+      "category": "Infantry",
+      "type": "Skirmishers",
+      "armament": "Javelins",
+      "clash": "3",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 11
+    },
+    {
+      "id": "ab-skirmishing-archers",
+      "name": "British skirmishing archers",
+      "category": "Infantry",
+      "type": "Skirmishers",
+      "armament": "Bows",
+      "clash": "2",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 12
+    },
+    {
+      "id": "ab-heavy-cavalry",
+      "name": "British heavy cavalry",
+      "category": "Cavalry",
+      "type": "Heavy cavalry",
+      "armament": "Spears",
+      "clash": "9",
+      "sustained": "6",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Elite"
+      ],
+      "cost": 33
+    },
+    {
+      "id": "ab-bodyguard-horse",
+      "name": "British heavy cavalry bodyguard",
+      "category": "Cavalry",
+      "type": "Heavy cavalry",
+      "armament": "Spears",
+      "clash": "9",
+      "sustained": "6",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Elite",
+        "Tough Fighters"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "ab-light-cavalry",
+      "name": "British light cavalry",
+      "category": "Cavalry",
+      "type": "Light cavalry",
+      "armament": "Javelins or spears",
+      "clash": "5",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "4",
+      "special": [
+        "Feigned Flight",
+        "Small"
+      ],
+      "cost": 19
+    },
+    {
+      "id": "at-commander",
+      "name": "Division Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Rolled tyrant: Leadership 7 on 1-2, 8 on 3-5, 8 and Feared on 6",
+          "cost": 0,
+          "staffRating": 7,
+          "special": [
+            "Leadership rolled before the battle (Tyrant Qualities): 7 on 1-2, 8 on 3-5, 8 and Feared on a 6",
+            "Fighting Value rolled: 1 on 1-2, 2 on 3-5, 3 on a 6 (+1 as general)"
+          ],
+          "role": "division"
+        },
+        {
+          "label": "Gorlois, Duke of Cornwall (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Gorlois, Duke of Cornwall",
+          "special": [
+            "Fighting Value 3",
+            "Wise Counsel: wins the roll for who goes first"
+          ],
+          "role": "division"
+        },
+        {
+          "label": "Loth, of Lodonesia (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Loth, of Lodonesia",
+          "special": [
+            "Fighting Value 3",
+            "Mature in Wisdom: re-rolls a result when giving orders",
+            "Arrogant Troops: as general, all levies are Freshly Raised"
+          ],
+          "portrait": {
+            "src": "/portraits/ok-loth-250.png",
+            "title": "Attributed arms of Loth",
+            "artist": "Bibar (CC BY-SA 4.0)",
+            "page": "https://commons.wikimedia.org/wiki/File:Blason_imaginaire_Loth_le_Preux.svg",
+            "arms": true
+          },
+          "role": "division"
+        },
+        {
+          "label": "Uther Pendragon (Leadership 9)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Uther Pendragon",
+          "special": [
+            "Fighting Value 3",
+            "Pendragon: passes Rally tests automatically",
+            "Motivated: +1 to levy tests"
+          ],
+          "role": "division"
+        },
+        {
+          "label": "Mordred (Leadership 9)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Mordred",
+          "special": [
+            "Fighting Value 3",
+            "Power Hungry: Stubborn",
+            "The Perjurer: in combat with Arthur's unit, he and Arthur must both join in with every attack they can; Mordred is Fanatic there, and his Fighting Value is 4"
+          ],
+          "role": "general",
+          "periods": [
+            "arthur"
+          ]
+        },
+        {
+          "label": "Paschent, son of Vortigern (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Paschent, son of Vortigern",
+          "special": [
+            "Fighting Value 3",
+            "Unlimited Gold: Tough Fighters",
+            "The Avenger: in combat with any British unit, he re-rolls one of his own missed attacks"
+          ],
+          "role": "general",
+          "periods": [
+            "tyrants"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "at-medium-infantry",
+      "name": "British levies",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Spears & shields",
+      "clash": "6",
+      "sustained": "6",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "special": [
+        "Levy"
+      ],
+      "cost": 20
+    },
+    {
+      "id": "at-bodyguard-foot",
+      "name": "British heavy infantry bodyguard",
+      "category": "Infantry",
+      "type": "Heavy infantry",
+      "armament": "Spears & shields",
+      "clash": "7",
+      "sustained": "7",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Elite",
+        "Tough Fighters"
+      ],
+      "cost": 30
+    },
+    {
+      "id": "at-archers",
+      "name": "British light infantry archers",
+      "category": "Infantry",
+      "type": "Light infantry",
+      "armament": "Bows",
+      "clash": "3",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "6+",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 15
+    },
+    {
+      "id": "at-skirmishers",
+      "name": "British skirmishers",
+      "category": "Infantry",
+      "type": "Skirmishers",
+      "armament": "Javelins",
+      "clash": "3",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 11
+    },
+    {
+      "id": "at-skirmishing-archers",
+      "name": "British skirmishing archers",
+      "category": "Infantry",
+      "type": "Skirmishers",
+      "armament": "Bows",
+      "clash": "2",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 12
+    },
+    {
+      "id": "at-heavy-cavalry",
+      "name": "British heavy cavalry",
+      "category": "Cavalry",
+      "type": "Heavy cavalry",
+      "armament": "Spears",
+      "clash": "9",
+      "sustained": "6",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Elite"
+      ],
+      "cost": 33
+    },
+    {
+      "id": "at-bodyguard-horse",
+      "name": "British heavy cavalry bodyguard",
+      "category": "Cavalry",
+      "type": "Heavy cavalry",
+      "armament": "Spears",
+      "clash": "9",
+      "sustained": "6",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Elite",
+        "Tough Fighters"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "at-light-cavalry",
+      "name": "British light cavalry",
+      "category": "Cavalry",
+      "type": "Light cavalry",
+      "armament": "Javelins or spears",
+      "clash": "5",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "4",
+      "special": [
+        "Feigned Flight",
+        "Small"
+      ],
+      "cost": 19
+    },
+    {
+      "id": "sx-commander",
+      "name": "Division Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Saxon heroic commander (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "special": [
+            "Fighting Value 2 (3 as general)"
+          ],
+          "role": "division"
+        },
+        {
+          "label": "Hengist (Leadership 9)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Hengist",
+          "special": [
+            "Fighting Value 4",
+            "The Stallion: his 'Where is your courage?' always succeeds"
+          ],
+          "periods": [
+            "tyrants"
+          ],
+          "role": "division"
+        },
+        {
+          "label": "Horsa (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Horsa",
+          "special": [
+            "Fighting Value 4",
+            "Son of Woden: a unit he joins gains Frenzied Charge"
+          ],
+          "periods": [
+            "tyrants"
+          ],
+          "role": "division"
+        },
+        {
+          "label": "Octa (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Octa",
+          "special": [
+            "Fighting Value 3",
+            "Lust for Cruelty: enemy morale saves -1"
+          ],
+          "periods": [
+            "tyrants"
+          ],
+          "role": "division"
+        },
+        {
+          "label": "Eosa (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Eosa",
+          "special": [
+            "Fighting Value 3",
+            "Headstrong: a unit he joins gains Stubborn"
+          ],
+          "periods": [
+            "tyrants"
+          ],
+          "role": "division"
+        },
+        {
+          "label": "Colgrin (Leadership 9)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Colgrin",
+          "special": [
+            "Fighting Value 4",
+            "Oath of Destruction: a unit he joins gains Fanatic"
+          ],
+          "periods": [
+            "arthur"
+          ],
+          "role": "division"
+        },
+        {
+          "label": "Baldulf (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Baldulf",
+          "special": [
+            "Fighting Value 3",
+            "Night March: on a 4+, his division makes a free move before the game, and isn't fatigued by a forced march"
+          ],
+          "periods": [
+            "arthur"
+          ],
+          "role": "division"
+        },
+        {
+          "label": "Cheldric (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Cheldric",
+          "special": [
+            "Fighting Value 4",
+            "Hatred: against Arthurian British or Welsh, a unit he joins gains Wild Fighters"
+          ],
+          "periods": [
+            "arthur"
+          ],
+          "role": "division"
+        },
+        {
+          "label": "Chelric (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Chelric",
+          "special": [
+            "Fighting Value 4",
+            "German Conscripts: one Saxon warband in his division costs 12 points, not 24"
+          ],
+          "periods": [
+            "arthur"
+          ],
+          "role": "division"
+        },
+        {
+          "label": "Mordred (Leadership 9)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Mordred",
+          "special": [
+            "Fighting Value 3",
+            "Power Hungry: Stubborn",
+            "The Perjurer: in combat with Arthur's unit, he and Arthur must both join in with every attack they can; Mordred is Fanatic there, and his Fighting Value is 4"
+          ],
+          "role": "general",
+          "periods": [
+            "arthur"
+          ]
+        },
+        {
+          "label": "Paschent, son of Vortigern (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Paschent, son of Vortigern",
+          "special": [
+            "Fighting Value 3",
+            "Unlimited Gold: Tough Fighters",
+            "The Avenger: in combat with any British unit, he re-rolls one of his own missed attacks"
+          ],
+          "role": "general",
+          "periods": [
+            "tyrants"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sx-warband",
+      "name": "Saxon warband",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Swords & javelins",
+      "clash": "8",
+      "sustained": "6",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "cost": 24
+    },
+    {
+      "id": "sx-gesith",
+      "name": "Saxon Gesith warband",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Swords & javelins",
+      "clash": "8",
+      "sustained": "6",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "special": [
+        "Shield Wall",
+        "Tough Fighters"
+      ],
+      "cost": 25
+    },
+    {
+      "id": "sx-gesith-heavy",
+      "name": "Saxon Gesith heavy infantry",
+      "category": "Infantry",
+      "type": "Heavy infantry",
+      "armament": "Swords & javelins",
+      "clash": "7",
+      "sustained": "7",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Shield Wall",
+        "Tough Fighters"
+      ],
+      "cost": 27
+    },
+    {
+      "id": "sx-skirmishers",
+      "name": "Skirmishers",
+      "category": "Infantry",
+      "type": "Skirmishers",
+      "armament": "Javelins",
+      "clash": "3",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 11
+    },
+    {
+      "id": "sx-slingers",
+      "name": "Skirmishers with slings",
+      "category": "Infantry",
+      "type": "Skirmishers",
+      "armament": "Slings",
+      "clash": "2",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 12
+    },
+    {
+      "id": "sx-bowmen",
+      "name": "Skirmishers with bows",
+      "category": "Infantry",
+      "type": "Skirmishers",
+      "armament": "Bows",
+      "clash": "2",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 12
+    },
+    {
+      "id": "sx-gesith-medium-cavalry",
+      "name": "Saxon Gesith medium cavalry",
+      "category": "Cavalry",
+      "type": "Medium cavalry",
+      "armament": "Spears or javelins",
+      "clash": "6",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "4",
+      "cost": 19
+    },
+    {
+      "id": "sx-gesith-heavy-cavalry",
+      "name": "Saxon Gesith heavy cavalry",
+      "category": "Cavalry",
+      "type": "Heavy cavalry",
+      "armament": "Spears or javelins",
+      "clash": "7",
+      "sustained": "4",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "4",
+      "cost": 22
+    },
+    {
+      "id": "pi-commander",
+      "name": "Division Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Pict heroic commander (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "special": [
+            "Fighting Value 2 (3 as general)"
+          ],
+          "role": "division"
+        },
+        {
+          "label": "Mordred (Leadership 9)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Mordred",
+          "special": [
+            "Fighting Value 3",
+            "Power Hungry: Stubborn",
+            "The Perjurer: in combat with Arthur's unit, he and Arthur must both join in with every attack they can; Mordred is Fanatic there, and his Fighting Value is 4"
+          ],
+          "role": "general",
+          "periods": [
+            "arthur"
+          ]
+        },
+        {
+          "label": "Paschent, son of Vortigern (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Paschent, son of Vortigern",
+          "special": [
+            "Fighting Value 3",
+            "Unlimited Gold: Tough Fighters",
+            "The Avenger: in combat with any British unit, he re-rolls one of his own missed attacks"
+          ],
+          "role": "general",
+          "periods": [
+            "tyrants"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pi-warband",
+      "name": "Pict warband",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Swords & javelins",
+      "clash": "8",
+      "sustained": "6",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "cost": 24
+    },
+    {
+      "id": "pi-spear-warband",
+      "name": "Pict warband with long spears",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Long spears",
+      "clash": "8",
+      "sustained": "6",
+      "shortRange": "2/0",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "cost": 27
+    },
+    {
+      "id": "pi-attacotti",
+      "name": "Attacotti warband",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Spears",
+      "clash": "8",
+      "sustained": "5",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "6",
+      "special": [
+        "Wild Fighters"
+      ],
+      "cost": 25
+    },
+    {
+      "id": "pi-skirmishers",
+      "name": "Skirmishers",
+      "category": "Infantry",
+      "type": "Skirmishers",
+      "armament": "Javelins",
+      "clash": "3",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 11
+    },
+    {
+      "id": "pi-slingers",
+      "name": "Skirmishers with slings",
+      "category": "Infantry",
+      "type": "Skirmishers",
+      "armament": "Slings",
+      "clash": "2",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 12
+    },
+    {
+      "id": "pi-bowmen",
+      "name": "Skirmishers with bows",
+      "category": "Infantry",
+      "type": "Skirmishers",
+      "armament": "Bows",
+      "clash": "2",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 12
+    },
+    {
+      "id": "pi-crossbowmen",
+      "name": "Skirmishers with crossbows",
+      "category": "Infantry",
+      "type": "Skirmishers",
+      "armament": "Crossbows",
+      "clash": "2",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 12
+    },
+    {
+      "id": "pi-medium-cavalry",
+      "name": "Pict medium cavalry",
+      "category": "Cavalry",
+      "type": "Medium cavalry",
+      "armament": "Spears or javelins",
+      "clash": "8",
+      "sustained": "5",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "cost": 27
+    },
+    {
+      "id": "pi-light-cavalry",
+      "name": "Pict light cavalry",
+      "category": "Cavalry",
+      "type": "Light cavalry",
+      "armament": "Javelins",
+      "clash": "5",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 17
+    },
+    {
+      "id": "si-commander",
+      "name": "Division Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Scots or Irish heroic commander (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "special": [
+            "Fighting Value 4"
+          ],
+          "role": "division"
+        },
+        {
+          "label": "Mordred (Leadership 9)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Mordred",
+          "special": [
+            "Fighting Value 3",
+            "Power Hungry: Stubborn",
+            "The Perjurer: in combat with Arthur's unit, he and Arthur must both join in with every attack they can; Mordred is Fanatic there, and his Fighting Value is 4"
+          ],
+          "role": "general",
+          "periods": [
+            "arthur"
+          ]
+        },
+        {
+          "label": "Paschent, son of Vortigern (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Paschent, son of Vortigern",
+          "special": [
+            "Fighting Value 3",
+            "Unlimited Gold: Tough Fighters",
+            "The Avenger: in combat with any British unit, he re-rolls one of his own missed attacks"
+          ],
+          "role": "general",
+          "periods": [
+            "tyrants"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "si-warband",
+      "name": "Warband",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Swords & javelins",
+      "clash": "9",
+      "sustained": "6",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "cost": 25
+    },
+    {
+      "id": "si-skirmishers",
+      "name": "Skirmishers",
+      "category": "Infantry",
+      "type": "Skirmishers",
+      "armament": "Javelins",
+      "clash": "3",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 11
+    },
+    {
+      "id": "si-slingers",
+      "name": "Skirmishers with slings",
+      "category": "Infantry",
+      "type": "Skirmishers",
+      "armament": "Slings",
+      "clash": "2",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 12
+    },
+    {
+      "id": "si-light-cavalry",
+      "name": "Light cavalry",
+      "category": "Cavalry",
+      "type": "Light cavalry",
+      "armament": "Javelins",
+      "clash": "5",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 17
+    },
+    {
+      "id": "we-commander",
+      "name": "Division Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Welsh heroic commander (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "special": [
+            "Fighting Value 2 (3 as general)"
+          ],
+          "role": "division"
+        },
+        {
+          "label": "Mordred (Leadership 9)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Mordred",
+          "special": [
+            "Fighting Value 3",
+            "Power Hungry: Stubborn",
+            "The Perjurer: in combat with Arthur's unit, he and Arthur must both join in with every attack they can; Mordred is Fanatic there, and his Fighting Value is 4"
+          ],
+          "role": "general",
+          "periods": [
+            "arthur"
+          ]
+        },
+        {
+          "label": "Paschent, son of Vortigern (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Paschent, son of Vortigern",
+          "special": [
+            "Fighting Value 3",
+            "Unlimited Gold: Tough Fighters",
+            "The Avenger: in combat with any British unit, he re-rolls one of his own missed attacks"
+          ],
+          "role": "general",
+          "periods": [
+            "tyrants"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "we-teulu-infantry",
+      "name": "Teulu medium infantry",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Spears",
+      "clash": "6",
+      "sustained": "6",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "special": [
+        "Stubborn",
+        "Tough Fighters"
+      ],
+      "cost": 26
+    },
+    {
+      "id": "we-priodaur",
+      "name": "Priodaur light infantry",
+      "category": "Infantry",
+      "type": "Light infantry",
+      "armament": "Spears & javelins",
+      "clash": "5",
+      "sustained": "5",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "6",
+      "cost": 20
+    },
+    {
+      "id": "we-bonnedig",
+      "name": "Bonnedig light infantry",
+      "category": "Infantry",
+      "type": "Light infantry",
+      "armament": "Javelins",
+      "clash": "3",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 13
+    },
+    {
+      "id": "we-bonnedig-bows",
+      "name": "Bonnedig light infantry with bows",
+      "category": "Infantry",
+      "type": "Light infantry",
+      "armament": "Bows",
+      "clash": "2",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "6+",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 13
+    },
+    {
+      "id": "we-taeog",
+      "name": "Taeog skirmishers",
+      "category": "Infantry",
+      "type": "Skirmishers",
+      "armament": "Javelins",
+      "clash": "3",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 11
+    },
+    {
+      "id": "we-taeog-slings",
+      "name": "Taeog skirmishers with slings",
+      "category": "Infantry",
+      "type": "Skirmishers",
+      "armament": "Slings",
+      "clash": "2",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 12
+    },
+    {
+      "id": "we-teulu-cavalry",
+      "name": "Teulu medium cavalry",
+      "category": "Cavalry",
+      "type": "Medium cavalry",
+      "armament": "Spears",
+      "clash": "8",
+      "sustained": "5",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "special": [
+        "Stubborn",
+        "Tough Fighters"
+      ],
+      "cost": 30
+    },
+    {
+      "id": "ro-commander",
+      "name": "Division Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Roman commander (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "special": [
+            "Fighting Value 2 (3 as general)",
+            "Not a heroic commander"
+          ],
+          "role": "division"
+        },
+        {
+          "label": "Mordred (Leadership 9)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Mordred",
+          "special": [
+            "Fighting Value 3",
+            "Power Hungry: Stubborn",
+            "The Perjurer: in combat with Arthur's unit, he and Arthur must both join in with every attack they can; Mordred is Fanatic there, and his Fighting Value is 4"
+          ],
+          "role": "general",
+          "periods": [
+            "arthur"
+          ]
+        },
+        {
+          "label": "Paschent, son of Vortigern (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Paschent, son of Vortigern",
+          "special": [
+            "Fighting Value 3",
+            "Unlimited Gold: Tough Fighters",
+            "The Avenger: in combat with any British unit, he re-rolls one of his own missed attacks"
+          ],
+          "role": "general",
+          "periods": [
+            "tyrants"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ro-comitatenses",
+      "name": "Comitatenses",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Spears & javelins",
+      "clash": "6",
+      "sustained": "6",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "cost": 23
+    },
+    {
+      "id": "ro-comitatenses-heavy",
+      "name": "Comitatenses, heavy infantry",
+      "category": "Infantry",
+      "type": "Heavy infantry",
+      "armament": "Spears & javelins",
+      "clash": "7",
+      "sustained": "7",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "cost": 26
+    },
+    {
+      "id": "ro-limitanei",
+      "name": "Limitanei",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Spears & javelins",
+      "clash": "6",
+      "sustained": "6",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "special": [
+        "Levy"
+      ],
+      "cost": 20
+    },
+    {
+      "id": "ro-limitanei-heavy",
+      "name": "Limitanei, heavy infantry",
+      "category": "Infantry",
+      "type": "Heavy infantry",
+      "armament": "Spears & javelins",
+      "clash": "7",
+      "sustained": "7",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Levy"
+      ],
+      "cost": 23
+    },
+    {
+      "id": "ro-scholae",
+      "name": "Scholae Palatini",
+      "category": "Infantry",
+      "type": "Heavy infantry",
+      "armament": "Spears & javelins",
+      "clash": "7",
+      "sustained": "7",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Brave",
+        "Drilled",
+        "Elite"
+      ],
+      "cost": 35
+    },
+    {
+      "id": "ro-lanciarii",
+      "name": "Lanciarii",
+      "category": "Infantry",
+      "type": "Light infantry",
+      "armament": "Spears",
+      "clash": "5",
+      "sustained": "5",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "6",
+      "cost": 20
+    },
+    {
+      "id": "ro-lanciarii-small",
+      "name": "Lanciarii (small)",
+      "category": "Infantry",
+      "type": "Light infantry",
+      "armament": "Spears",
+      "clash": "3",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 13
+    },
+    {
+      "id": "ro-archers",
+      "name": "Light infantry archers",
+      "category": "Infantry",
+      "type": "Light infantry",
+      "armament": "Bows",
+      "clash": "4",
+      "sustained": "4",
+      "shortRange": "3",
+      "longRange": "3",
+      "morale": "0",
+      "stamina": "6",
+      "cost": 20
+    },
+    {
+      "id": "ro-archers-armoured",
+      "name": "Armoured light infantry archers",
+      "category": "Infantry",
+      "type": "Light infantry",
+      "armament": "Bows",
+      "clash": "4",
+      "sustained": "4",
+      "shortRange": "3",
+      "longRange": "3",
+      "morale": "6+",
+      "stamina": "6",
+      "cost": 21
+    },
+    {
+      "id": "ro-archers-small",
+      "name": "Light infantry archers (small)",
+      "category": "Infantry",
+      "type": "Light infantry",
+      "armament": "Bows",
+      "clash": "3",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 14
+    },
+    {
+      "id": "ro-skirmishers",
+      "name": "Skirmishers",
+      "category": "Infantry",
+      "type": "Skirmishers",
+      "armament": "Javelins",
+      "clash": "3",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 11
+    },
+    {
+      "id": "ro-skirmishers-missile",
+      "name": "Skirmishers with slings or bows",
+      "category": "Infantry",
+      "type": "Skirmishers",
+      "armament": "Slings or bows",
+      "clash": "2",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 12
+    },
+    {
+      "id": "ro-medium-cavalry",
+      "name": "Medium cavalry",
+      "category": "Cavalry",
+      "type": "Medium cavalry",
+      "armament": "Spears & javelins",
+      "clash": "8",
+      "sustained": "5",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "cost": 27
+    },
+    {
+      "id": "ro-heavy-cavalry",
+      "name": "Heavy cavalry",
+      "category": "Cavalry",
+      "type": "Heavy cavalry",
+      "armament": "Spears & javelins",
+      "clash": "9",
+      "sustained": "6",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "cost": 30
+    },
+    {
+      "id": "ro-cataphracts",
+      "name": "Cataphracts",
+      "category": "Cavalry",
+      "type": "Heavy cavalry",
+      "armament": "Kontos",
+      "clash": "9",
+      "sustained": "6",
+      "shortRange": "3/0",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Kontos"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "ro-light-cavalry",
+      "name": "Light cavalry",
+      "category": "Cavalry",
+      "type": "Light cavalry",
+      "armament": "Javelins",
+      "clash": "5",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "4",
+      "special": [
+        "Feigned Flight",
+        "Small"
+      ],
+      "cost": 19
+    }
+  ],
+  "brigades": [
+    {
+      "id": "ab-division",
+      "name": "Arthurian British division",
+      "min": 0,
+      "max": 20,
+      "commanderUnitId": "ab-commander",
+      "slots": [
+        {
+          "label": "Infantry",
+          "unitIds": [
+            "ab-medium-infantry",
+            "ab-bodyguard-foot",
+            "ab-archers"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Skirmishers",
+          "unitIds": [
+            "ab-skirmishers",
+            "ab-skirmishing-archers"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Cavalry",
+          "unitIds": [
+            "ab-heavy-cavalry",
+            "ab-bodyguard-horse",
+            "ab-light-cavalry"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "maxBattalions": {
+        "max": 99,
+        "min": 4,
+        "countSlotIndices": [
+          0,
+          2
+        ],
+        "noun": "units other than skirmishers"
+      },
+      "atLeastAsMany": {
+        "unitIds": [
+          "ab-medium-infantry",
+          "ab-bodyguard-foot",
+          "ab-archers"
+        ],
+        "asUnitIds": [
+          "ab-skirmishers",
+          "ab-skirmishing-archers"
+        ],
+        "ratio": 2,
+        "label": "Up to half as many skirmishers as other infantry in the division"
+      },
+      "options": [
+        {
+          "id": "ab-levies",
+          "label": "Levies",
+          "appliesTo": [
+            "ab-medium-infantry"
+          ],
+          "cost": -3,
+          "addSpecial": [
+            "Levy"
+          ],
+          "group": "quality",
+          "limit": {
+            "armyWide": true,
+            "share": {
+              "unitIds": [
+                "ab-medium-infantry"
+              ],
+              "fraction": 0.5
+            }
+          }
+        },
+        {
+          "id": "ab-veterans",
+          "label": "Veterans",
+          "appliesTo": [
+            "ab-medium-infantry"
+          ],
+          "swapTo": {
+            "ab-medium-infantry": "ab-veterans"
+          },
+          "group": "quality",
+          "limit": {
+            "max": 1,
+            "armyWide": true,
+            "sharedWith": [
+              "ab-veterans-heavy"
+            ]
+          }
+        },
+        {
+          "id": "ab-veterans-heavy",
+          "label": "Veterans, heavy infantry",
+          "appliesTo": [
+            "ab-medium-infantry"
+          ],
+          "swapTo": {
+            "ab-medium-infantry": "ab-veterans-heavy"
+          },
+          "group": "quality",
+          "limit": {
+            "max": 1,
+            "armyWide": true,
+            "sharedWith": [
+              "ab-veterans"
+            ]
+          }
+        }
+      ],
+      "periods": [
+        "arthur"
+      ]
+    },
+    {
+      "id": "at-division",
+      "name": "Age of Tyrants British division",
+      "min": 0,
+      "max": 20,
+      "commanderUnitId": "at-commander",
+      "slots": [
+        {
+          "label": "Infantry",
+          "unitIds": [
+            "at-medium-infantry",
+            "at-bodyguard-foot",
+            "at-archers"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Skirmishers",
+          "unitIds": [
+            "at-skirmishers",
+            "at-skirmishing-archers"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Cavalry",
+          "unitIds": [
+            "at-heavy-cavalry",
+            "at-bodyguard-horse",
+            "at-light-cavalry"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "maxBattalions": {
+        "max": 99,
+        "min": 4,
+        "countSlotIndices": [
+          0,
+          2
+        ],
+        "noun": "units other than skirmishers"
+      },
+      "atLeastAsMany": {
+        "unitIds": [
+          "at-medium-infantry",
+          "at-bodyguard-foot",
+          "at-archers"
+        ],
+        "asUnitIds": [
+          "at-skirmishers",
+          "at-skirmishing-archers"
+        ],
+        "ratio": 2,
+        "label": "Up to half as many skirmishers as other infantry in the division"
+      },
+      "options": [],
+      "periods": [
+        "tyrants"
+      ]
+    },
+    {
+      "id": "sx-division",
+      "name": "Saxon division",
+      "min": 0,
+      "max": 20,
+      "commanderUnitId": "sx-commander",
+      "slots": [
+        {
+          "label": "Infantry",
+          "unitIds": [
+            "sx-warband",
+            "sx-gesith"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Skirmishers",
+          "unitIds": [
+            "sx-skirmishers",
+            "sx-slingers",
+            "sx-bowmen"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Cavalry",
+          "unitIds": [
+            "sx-gesith-medium-cavalry",
+            "sx-gesith-heavy-cavalry"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "maxBattalions": {
+        "max": 99,
+        "min": 4,
+        "countSlotIndices": [
+          0,
+          2
+        ],
+        "noun": "units other than skirmishers"
+      },
+      "atLeastAsMany": {
+        "unitIds": [
+          "sx-warband",
+          "sx-gesith"
+        ],
+        "asUnitIds": [
+          "sx-skirmishers",
+          "sx-slingers",
+          "sx-bowmen"
+        ],
+        "ratio": 2,
+        "label": "Up to half as many skirmishers as other infantry in the division"
+      },
+      "options": [
+        {
+          "id": "sx-heavy",
+          "label": "Heavy infantry (not a warband)",
+          "appliesTo": [
+            "sx-gesith"
+          ],
+          "swapTo": {
+            "sx-gesith": "sx-gesith-heavy"
+          }
+        },
+        {
+          "id": "sx-pila",
+          "label": "Heavy throwing spears",
+          "appliesTo": [
+            "sx-gesith"
+          ],
+          "cost": 3,
+          "addSpecial": [
+            "Pilum"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pi-division",
+      "name": "Pictish division",
+      "min": 0,
+      "max": 20,
+      "commanderUnitId": "pi-commander",
+      "slots": [
+        {
+          "label": "Infantry",
+          "unitIds": [
+            "pi-warband",
+            "pi-spear-warband",
+            "pi-attacotti"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Skirmishers",
+          "unitIds": [
+            "pi-skirmishers",
+            "pi-slingers",
+            "pi-bowmen",
+            "pi-crossbowmen"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Cavalry",
+          "unitIds": [
+            "pi-medium-cavalry",
+            "pi-light-cavalry"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "maxBattalions": {
+        "max": 99,
+        "min": 4,
+        "countSlotIndices": [
+          0,
+          2
+        ],
+        "noun": "units other than skirmishers"
+      },
+      "atLeastAsMany": {
+        "unitIds": [
+          "pi-warband",
+          "pi-spear-warband",
+          "pi-attacotti"
+        ],
+        "asUnitIds": [
+          "pi-skirmishers",
+          "pi-slingers",
+          "pi-bowmen",
+          "pi-crossbowmen"
+        ],
+        "ratio": 2,
+        "label": "Up to half as many skirmishers as other infantry in the division"
+      },
+      "options": [
+        {
+          "id": "pi-bodyguard",
+          "label": "Cavalry bodyguard",
+          "appliesTo": [
+            "pi-medium-cavalry"
+          ],
+          "cost": 1,
+          "addSpecial": [
+            "Tough Fighters"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "si-division",
+      "name": "Scots or Irish division",
+      "min": 0,
+      "max": 20,
+      "commanderUnitId": "si-commander",
+      "slots": [
+        {
+          "label": "Infantry",
+          "unitIds": [
+            "si-warband"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Skirmishers",
+          "unitIds": [
+            "si-skirmishers",
+            "si-slingers"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Cavalry",
+          "unitIds": [
+            "si-light-cavalry"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "maxBattalions": {
+        "max": 99,
+        "min": 4,
+        "countSlotIndices": [
+          0,
+          2
+        ],
+        "noun": "units other than skirmishers"
+      },
+      "atLeastAsMany": {
+        "unitIds": [
+          "si-warband"
+        ],
+        "asUnitIds": [
+          "si-skirmishers",
+          "si-slingers"
+        ],
+        "ratio": 2,
+        "label": "Up to half as many skirmishers as other infantry in the division"
+      },
+      "options": [
+        {
+          "id": "si-fianna",
+          "label": "Fianna",
+          "appliesTo": [
+            "si-warband"
+          ],
+          "cost": 1,
+          "addSpecial": [
+            "Tough Fighters"
+          ],
+          "limit": {
+            "armyWide": true,
+            "share": {
+              "unitIds": [
+                "si-warband"
+              ],
+              "fraction": 0.5
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "we-division",
+      "name": "Welsh division",
+      "min": 0,
+      "max": 20,
+      "commanderUnitId": "we-commander",
+      "slots": [
+        {
+          "label": "Infantry",
+          "unitIds": [
+            "we-teulu-infantry",
+            "we-priodaur",
+            "we-bonnedig"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Skirmishers",
+          "unitIds": [
+            "we-taeog",
+            "we-taeog-slings"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Cavalry",
+          "unitIds": [
+            "we-teulu-cavalry"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "maxBattalions": {
+        "max": 99,
+        "min": 4,
+        "countSlotIndices": [
+          0,
+          2
+        ],
+        "noun": "units other than skirmishers"
+      },
+      "atLeastAsMany": {
+        "unitIds": [
+          "we-teulu-infantry",
+          "we-priodaur",
+          "we-bonnedig"
+        ],
+        "asUnitIds": [
+          "we-taeog",
+          "we-taeog-slings"
+        ],
+        "ratio": 2,
+        "label": "Up to half as many skirmishers as other infantry in the division"
+      },
+      "options": [
+        {
+          "id": "we-bows",
+          "label": "Bows for javelins",
+          "appliesTo": [
+            "we-bonnedig"
+          ],
+          "swapTo": {
+            "we-bonnedig": "we-bonnedig-bows"
+          },
+          "limit": {
+            "armyWide": true,
+            "share": {
+              "unitIds": [
+                "we-bonnedig"
+              ],
+              "fraction": 0.5
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ro-division",
+      "name": "Roman division",
+      "min": 0,
+      "max": 20,
+      "commanderUnitId": "ro-commander",
+      "slots": [
+        {
+          "label": "Infantry",
+          "unitIds": [
+            "ro-comitatenses",
+            "ro-limitanei",
+            "ro-scholae",
+            "ro-lanciarii",
+            "ro-archers"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Skirmishers",
+          "unitIds": [
+            "ro-skirmishers",
+            "ro-skirmishers-missile"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Cavalry",
+          "unitIds": [
+            "ro-medium-cavalry",
+            "ro-heavy-cavalry",
+            "ro-light-cavalry"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "maxBattalions": {
+        "max": 99,
+        "min": 4,
+        "countSlotIndices": [
+          0,
+          2
+        ],
+        "noun": "units other than skirmishers"
+      },
+      "atLeastAsMany": {
+        "unitIds": [
+          "ro-comitatenses",
+          "ro-limitanei",
+          "ro-scholae",
+          "ro-lanciarii",
+          "ro-archers"
+        ],
+        "asUnitIds": [
+          "ro-skirmishers",
+          "ro-skirmishers-missile"
+        ],
+        "ratio": 2,
+        "label": "Up to half as many skirmishers as other infantry in the division"
+      },
+      "options": [
+        {
+          "id": "ro-heavy-com",
+          "label": "Heavy infantry",
+          "appliesTo": [
+            "ro-comitatenses"
+          ],
+          "swapTo": {
+            "ro-comitatenses": "ro-comitatenses-heavy"
+          }
+        },
+        {
+          "id": "ro-heavy-lim",
+          "label": "Heavy infantry",
+          "appliesTo": [
+            "ro-limitanei"
+          ],
+          "swapTo": {
+            "ro-limitanei": "ro-limitanei-heavy"
+          }
+        },
+        {
+          "id": "ro-pila",
+          "label": "Heavy throwing spears or darts",
+          "appliesTo": [
+            "ro-comitatenses",
+            "ro-limitanei"
+          ],
+          "cost": 3,
+          "addSpecial": [
+            "Pilum"
+          ]
+        },
+        {
+          "id": "ro-drilled-foot",
+          "label": "Drilled",
+          "appliesTo": [
+            "ro-comitatenses"
+          ],
+          "cost": 3,
+          "addSpecial": [
+            "Drilled"
+          ],
+          "group": "training"
+        },
+        {
+          "id": "ro-elite-foot",
+          "label": "Drilled & Elite",
+          "appliesTo": [
+            "ro-comitatenses"
+          ],
+          "cost": 6,
+          "addSpecial": [
+            "Drilled",
+            "Elite"
+          ],
+          "group": "training"
+        },
+        {
+          "id": "ro-small-lanciarii",
+          "label": "Small unit",
+          "appliesTo": [
+            "ro-lanciarii"
+          ],
+          "swapTo": {
+            "ro-lanciarii": "ro-lanciarii-small"
+          }
+        },
+        {
+          "id": "ro-armour",
+          "label": "Body armour",
+          "appliesTo": [
+            "ro-archers"
+          ],
+          "swapTo": {
+            "ro-archers": "ro-archers-armoured"
+          },
+          "group": "archers",
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          }
+        },
+        {
+          "id": "ro-small-archers",
+          "label": "Small unit",
+          "appliesTo": [
+            "ro-archers"
+          ],
+          "swapTo": {
+            "ro-archers": "ro-archers-small"
+          },
+          "group": "archers"
+        },
+        {
+          "id": "ro-cataphracts",
+          "label": "Cataphracts with kontos",
+          "appliesTo": [
+            "ro-heavy-cavalry"
+          ],
+          "swapTo": {
+            "ro-heavy-cavalry": "ro-cataphracts"
+          },
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          }
+        },
+        {
+          "id": "ro-drilled-horse",
+          "label": "Drilled",
+          "appliesTo": [
+            "ro-medium-cavalry",
+            "ro-heavy-cavalry"
+          ],
+          "cost": 3,
+          "addSpecial": [
+            "Drilled"
+          ],
+          "group": "training"
+        },
+        {
+          "id": "ro-elite-horse",
+          "label": "Drilled & Elite",
+          "appliesTo": [
+            "ro-medium-cavalry",
+            "ro-heavy-cavalry"
+          ],
+          "cost": 6,
+          "addSpecial": [
+            "Drilled",
+            "Elite"
+          ],
+          "group": "training"
+        }
+      ]
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "ab-skirmishers",
+        "ab-skirmishing-archers",
+        "ab-heavy-cavalry",
+        "ab-bodyguard-horse",
+        "ab-light-cavalry"
+      ],
+      "perUnitIds": [
+        "ab-medium-infantry",
+        "ab-bodyguard-foot",
+        "ab-archers"
+      ],
+      "ratio": 1,
+      "each": 1,
+      "perLabel": "Arthurian British infantry unit (not skirmishers)",
+      "label": "Arthurian British skirmisher or cavalry unit"
+    },
+    {
+      "capUnitIds": [
+        "at-skirmishers",
+        "at-skirmishing-archers",
+        "at-heavy-cavalry",
+        "at-bodyguard-horse",
+        "at-light-cavalry"
+      ],
+      "perUnitIds": [
+        "at-medium-infantry",
+        "at-bodyguard-foot",
+        "at-archers"
+      ],
+      "ratio": 1,
+      "each": 1,
+      "perLabel": "Age of Tyrants British infantry unit (not skirmishers)",
+      "label": "Age of Tyrants British skirmisher or cavalry unit"
+    },
+    {
+      "capUnitIds": [
+        "at-heavy-cavalry",
+        "at-bodyguard-horse",
+        "at-light-cavalry"
+      ],
+      "perUnitIds": [
+        "at-medium-infantry",
+        "at-bodyguard-foot",
+        "at-archers",
+        "at-skirmishers",
+        "at-skirmishing-archers"
+      ],
+      "ratio": 3,
+      "each": 1,
+      "perLabel": "three other Age of Tyrants British units",
+      "label": "Age of Tyrants British cavalry unit"
+    },
+    {
+      "capUnitIds": [
+        "sx-skirmishers",
+        "sx-slingers",
+        "sx-bowmen",
+        "sx-gesith-medium-cavalry",
+        "sx-gesith-heavy-cavalry"
+      ],
+      "perUnitIds": [
+        "sx-warband",
+        "sx-gesith"
+      ],
+      "ratio": 3,
+      "each": 1,
+      "perLabel": "three Saxon infantry units (not skirmishers)",
+      "label": "Saxon skirmisher or cavalry unit"
+    },
+    {
+      "capUnitIds": [
+        "sx-gesith-medium-cavalry",
+        "sx-gesith-heavy-cavalry"
+      ],
+      "perUnitIds": [
+        "sx-warband",
+        "sx-gesith",
+        "sx-skirmishers",
+        "sx-slingers",
+        "sx-bowmen"
+      ],
+      "ratio": 9,
+      "each": 1,
+      "perLabel": "nine other Saxon units",
+      "label": "Saxon cavalry unit"
+    },
+    {
+      "capUnitIds": [
+        "pi-skirmishers",
+        "pi-slingers",
+        "pi-bowmen",
+        "pi-crossbowmen",
+        "pi-medium-cavalry",
+        "pi-light-cavalry"
+      ],
+      "perUnitIds": [
+        "pi-warband",
+        "pi-spear-warband",
+        "pi-attacotti"
+      ],
+      "ratio": 3,
+      "each": 1,
+      "perLabel": "three Pictish infantry units (not skirmishers)",
+      "label": "Pictish skirmisher or cavalry unit"
+    },
+    {
+      "capUnitIds": [
+        "pi-medium-cavalry",
+        "pi-light-cavalry"
+      ],
+      "perUnitIds": [
+        "pi-warband",
+        "pi-spear-warband",
+        "pi-attacotti",
+        "pi-skirmishers",
+        "pi-slingers",
+        "pi-bowmen",
+        "pi-crossbowmen"
+      ],
+      "ratio": 3,
+      "each": 1,
+      "perLabel": "three other Pictish units",
+      "label": "Pictish cavalry unit"
+    },
+    {
+      "capUnitIds": [
+        "si-skirmishers",
+        "si-slingers",
+        "si-light-cavalry"
+      ],
+      "perUnitIds": [
+        "si-warband"
+      ],
+      "ratio": 1,
+      "each": 1,
+      "perLabel": "Scots or Irish infantry unit (not skirmishers)",
+      "label": "Scots or Irish skirmisher or cavalry unit"
+    },
+    {
+      "capUnitIds": [
+        "si-light-cavalry"
+      ],
+      "perUnitIds": [
+        "si-warband",
+        "si-skirmishers",
+        "si-slingers"
+      ],
+      "ratio": 9,
+      "each": 1,
+      "perLabel": "nine other Scots or Irish units",
+      "label": "Scots or Irish cavalry unit"
+    },
+    {
+      "capUnitIds": [
+        "we-teulu-infantry",
+        "we-bonnedig"
+      ],
+      "perUnitIds": [
+        "we-priodaur"
+      ],
+      "ratio": 1,
+      "each": 1,
+      "perLabel": "Welsh unit of Priodaur",
+      "label": "Welsh other infantry unit (not skirmishers)"
+    },
+    {
+      "capUnitIds": [
+        "ro-skirmishers",
+        "ro-skirmishers-missile",
+        "ro-medium-cavalry",
+        "ro-heavy-cavalry",
+        "ro-light-cavalry"
+      ],
+      "perUnitIds": [
+        "ro-comitatenses",
+        "ro-limitanei",
+        "ro-scholae",
+        "ro-lanciarii",
+        "ro-archers"
+      ],
+      "ratio": 3,
+      "each": 1,
+      "perLabel": "three Roman infantry units (not skirmishers)",
+      "label": "Roman skirmisher or cavalry unit"
+    },
+    {
+      "capUnitIds": [
+        "ro-medium-cavalry",
+        "ro-heavy-cavalry",
+        "ro-light-cavalry"
+      ],
+      "perUnitIds": [
+        "ro-comitatenses",
+        "ro-limitanei",
+        "ro-scholae",
+        "ro-lanciarii",
+        "ro-archers",
+        "ro-skirmishers",
+        "ro-skirmishers-missile"
+      ],
+      "ratio": 3,
+      "each": 1,
+      "perLabel": "three other Roman units",
+      "label": "Roman cavalry unit"
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "ab-bodyguard-foot",
+        "ab-bodyguard-horse"
+      ],
+      "max": 1,
+      "label": "Arthurian British bodyguard unit"
+    },
+    {
+      "unitIds": [
+        "ab-archers"
+      ],
+      "max": 1,
+      "label": "Arthurian British unit of light infantry archers"
+    },
+    {
+      "unitIds": [
+        "at-bodyguard-foot",
+        "at-bodyguard-horse"
+      ],
+      "max": 1,
+      "label": "Age of Tyrants British bodyguard unit"
+    },
+    {
+      "unitIds": [
+        "at-archers"
+      ],
+      "max": 1,
+      "label": "Age of Tyrants British unit of light infantry archers"
+    },
+    {
+      "unitIds": [
+        "sx-slingers"
+      ],
+      "max": 1,
+      "label": "Saxon unit of slingers"
+    },
+    {
+      "unitIds": [
+        "sx-bowmen"
+      ],
+      "max": 1,
+      "label": "Saxon unit of skirmishing bowmen"
+    },
+    {
+      "unitIds": [
+        "pi-crossbowmen"
+      ],
+      "max": 2,
+      "label": "Pictish units of crossbowmen"
+    },
+    {
+      "unitIds": [
+        "pi-medium-cavalry"
+      ],
+      "max": 1,
+      "label": "Pictish unit of medium cavalry"
+    },
+    {
+      "unitIds": [
+        "we-teulu-infantry"
+      ],
+      "max": 1,
+      "label": "Welsh unit of Teulu infantry"
+    },
+    {
+      "unitIds": [
+        "we-teulu-cavalry"
+      ],
+      "max": 1,
+      "label": "Welsh unit of Teulu cavalry"
+    },
+    {
+      "unitIds": [
+        "ro-scholae"
+      ],
+      "max": 1,
+      "label": "Roman unit of Scholae Palatini"
+    }
+  ],
+  "generalDivisionOnly": {
+    "unitIds": [
+      "ab-bodyguard-foot",
+      "ab-bodyguard-horse",
+      "at-bodyguard-foot",
+      "at-bodyguard-horse",
+      "sx-gesith",
+      "sx-gesith-medium-cavalry",
+      "sx-gesith-heavy-cavalry",
+      "we-teulu-infantry",
+      "we-teulu-cavalry"
+    ],
+    "label": "Bodyguards, Gesith and Teulu"
+  },
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ]
+  },
+  "generalLeadsBrigade": true,
+  "upgradesModelled": true,
+  "notes": [
+    "The army is one or more divisions, each picked from one of the book's army lists, with that list's units, upgrades and heroic commanders.",
+    "Each division needs at least four units other than skirmishers, and may hold up to half as many skirmishers as other infantry.",
+    "The army's general is one of the division commanders, and leads his division too; a named hero can lead only once. Named heroes cost nothing.",
+    "Mordred (in the Age of Arthur) or Paschent (in the Age of Tyrants) must be the general, and leads one of the divisions. The divisions don't count as allied divisions.",
+    "Each list's own limits on its units still apply to its divisions: the share of infantry, of cavalry, and units it allows only once.",
+    "Bodyguards, Gesith and Teulu go only in the general's division.",
+    "Other lists' kings who can only be an army's general aren't offered, and nor is Arthur.",
+    "A division keeps its list's religion: Christian or pagan, as that list says."
+  ],
+  "specialRules": [
+    "Heroic Leadership: each commander is attached to a unit of his division and moves with it; he can give 'Follow me' only to that unit. If the general falls, every unit in the army takes a break test; if a division's commander falls, every unit in his division does."
+  ]
+}
