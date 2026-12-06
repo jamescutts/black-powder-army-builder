@@ -199,7 +199,9 @@ class Army:
             nation["flagFiles"] = list(flags)
         nation["unitNouns"] = NOUNS
         if self.periods:
-            nation["periods"] = [{"id": i, "label": l, "years": y} for i, l, y in self.periods]
+            # A period may carry its own flag as a fourth element, shown when the list is built for it
+            nation["periods"] = [{"id": i, "label": l, "years": y, **({"flag": f[0]} if f else {})}
+                                 for i, l, y, *f in self.periods]
             nation["periodRequired"] = True
         nation.update({"units": self.units, "brigades": [battalia]})
         if self.caps:

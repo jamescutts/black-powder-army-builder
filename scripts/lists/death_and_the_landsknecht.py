@@ -13,7 +13,7 @@ the builder only explains it. Upgrades that change a unit's weapons or stats (cr
 javelins) are priced as the book prices them; the builder doesn't change the stats they change.
 
 Flags (public/flags): the French fleurs-de-lis, the Burgundian saltire, St George, the Scottish lion and the Ottoman
-crescent are reused; the Florentine lily, Venice's ducal cap, the Swiss cross, the Imperial eagle and the peasants'
+crescent are reused; the Florentine lily, Milan's biscione, the pales of Aragon for Naples, Venice's ducal cap, the Swiss cross, the Imperial eagle and the peasants'
 Bundschuh are drawn for the site.
 
 Run from the repository root:  python3 scripts/lists/death_and_the_landsknecht.py
@@ -26,6 +26,8 @@ OUT = SUPPLEMENT / "nations"
 
 FLAGS = {
     "italy": "/flags/florence-lily.svg",
+    "milan": "/flags/milan-biscione.svg",
+    "naples": "/flags/aragon-naples.svg",
     "venice": "/flags/venice-corno.svg",
     "france": "/flags/france-bourbon.svg",
     "spain": "/flags/spain-burgundy.svg",
@@ -213,8 +215,8 @@ MERCENARY_NOTE = "No money, no Swiss: the book's mercenaries may desert if unpai
 
 def italian():
     a = Army("italian-states", "Italian States", "dlit-", (INFANTRY,), famous=[VOLPE, UOMO], periods=[
-        ("milan", "Milan", ""), ("florence", "Florence or the Papal States", ""),
-        ("naples", "Naples or another state", "")])
+        ("milan", "Milan", "", FLAGS["milan"]), ("florence", "Florence or the Papal States", "", FLAGS["italy"]),
+        ("naples", "Naples or another state", "", FLAGS["naples"])])
     a.add("famiglia", FAMIGLIA, max={"milan": 2, ("florence", "naples"): 1})
     a.add("condottieri", horse("Condottieri Band and other Heavy Cavalry", "Heavy Cavalry", "Lance, Sword", 8, None,
                                "4+", 4, ["Heavy Cavalry +1"], 48), opts=[MERCENARY])
@@ -233,7 +235,7 @@ def italian():
     return a.build(
         "The armies of Milan, Florence, Naples and the Papacy: condottieri men-at-arms and the dukes' household "
         "cavalry, massed handguns, and the Romagna's red-and-white pikemen.",
-        [FLAGS["italy"]],
+        [FLAGS["milan"], FLAGS["italy"], FLAGS["naples"]],
         ["Choose the state: Milan may field two units of Famiglia di Casa, the others one; only Florence and the "
          "Papal States may field mercenary pikemen.",
          "Up to two Reliable militia units may become sword and buckler men.",

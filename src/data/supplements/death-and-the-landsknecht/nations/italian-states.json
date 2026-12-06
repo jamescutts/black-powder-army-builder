@@ -2,7 +2,11 @@
   "id": "italian-states",
   "name": "Italian States",
   "blurb": "The armies of Milan, Florence, Naples and the Papacy: condottieri men-at-arms and the dukes' household cavalry, massed handguns, and the Romagna's red-and-white pikemen.",
-  "flagFile": "/flags/florence-lily.svg",
+  "flagFiles": [
+    "/flags/milan-biscione.svg",
+    "/flags/florence-lily.svg",
+    "/flags/aragon-naples.svg"
+  ],
   "unitNouns": {
     "Infantry": [
       "unit",
@@ -21,17 +25,20 @@
     {
       "id": "milan",
       "label": "Milan",
-      "years": ""
+      "years": "",
+      "flag": "/flags/milan-biscione.svg"
     },
     {
       "id": "florence",
       "label": "Florence or the Papal States",
-      "years": ""
+      "years": "",
+      "flag": "/flags/florence-lily.svg"
     },
     {
       "id": "naples",
       "label": "Naples or another state",
-      "years": ""
+      "years": "",
+      "flag": "/flags/aragon-naples.svg"
     }
   ],
   "periodRequired": true,
