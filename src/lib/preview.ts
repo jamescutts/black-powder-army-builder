@@ -18,6 +18,8 @@ const PREVIEWS: Record<string, string> = {
 };
 
 const KEY = "army-builder:previews";
+/** Fired on window when a preview is unlocked or locked here, so cloud sync (lib/cloudSync.ts) passes it on */
+export const PREVIEWS_CHANGED_EVENT = "army-builder-previews-changed";
 const SERVER = "\u0000server";
 const CHECKING = "\u0000checking";
 
@@ -49,6 +51,27 @@ async function sha256(text: string): Promise<string> {
 }
 
 const notify = () => listeners.forEach((l) => l());
+const changedHere = () => window.dispatchEvent(new Event(PREVIEWS_CHANGED_EVENT));
+
+/** Whether this is one of the site's previews */
+export const isPreviewId = (id: string) => Object.hasOwn(PREVIEWS, id);
+
+/** The previews unlocked in this browser */
+export function unlockedPreviewIds(): string[] {
+  return parse(stored());
+}
+
+/** Sets which previews are unlocked here, as the signed-in user's account has them (lib/cloudSync.ts) */
+export function setUnlockedPreviews(ids: string[]) {
+  const next = ids.filter(isPreviewId).sort();
+  if (JSON.stringify(next) === JSON.stringify([...unlockedPreviewIds()].sort())) return;
+  try {
+    localStorage.setItem(KEY, JSON.stringify(next));
+  } catch {
+    return;
+  }
+  notify();
+}
 
 /** Once, on first use in the browser: on My armies, a ?preview= code in the address unlocks the preview it's for */
 function checkAddress() {
@@ -67,6 +90,7 @@ function checkAddress() {
       if (id && !ids.includes(id)) {
         localStorage.setItem(KEY, JSON.stringify([...ids, id]));
         justUnlocked = [...justUnlocked, id];
+        changedHere();
       }
     })
     .catch(() => {})
@@ -112,6 +136,7 @@ export function lockPreview(id: string) {
     // Storage unavailable: nothing was unlocked here to lock
   }
   notify();
+  changedHere();
 }
 
 /**

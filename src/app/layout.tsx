@@ -9,6 +9,7 @@ import { SITE_DESCRIPTION, SITE_NAME, SITE_URL, pageMeta } from "@/lib/meta";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { OfflineSupport } from "@/components/OfflineSupport";
+import { CloudSync } from "@/components/CloudSync";
 import { CATCH_INSTALL_PROMPT } from "@/lib/installPrompt";
 import { MARK_APP_MODE } from "@/lib/appMode";
 import { MARK_OFFLINE } from "@/lib/offline";
@@ -55,6 +56,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <SiteFooter />
           </div>
           <OfflineSupport />
+          <CloudSync />
         </MantineProvider>
       </body>
     </html>

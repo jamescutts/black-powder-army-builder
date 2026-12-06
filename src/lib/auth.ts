@@ -9,6 +9,12 @@ import { SITE_NAME } from "@/lib/meta";
 const FROM = { name: SITE_NAME, email: "signin@builder.shakosandsprues.com" };
 const LINK_MINUTES = 15;
 
+/** The accounts database (D1, through Drizzle) for the current request */
+export async function getDb() {
+  const { env } = await getCloudflareContext({ async: true });
+  return drizzle(env.DB, { schema });
+}
+
 /**
  * Better Auth for one request. D1 and the email sender are bindings, which only exist inside a request
  * on the Worker, so it's built per request rather than once at import. Its address is the request's own,
@@ -16,7 +22,7 @@ const LINK_MINUTES = 15;
  */
 export async function getAuth(request: Request) {
   const { env } = await getCloudflareContext({ async: true });
-  const db = drizzle(env.DB, { schema });
+  const db = await getDb();
 
   return betterAuth({
     baseURL: new URL(request.url).origin,

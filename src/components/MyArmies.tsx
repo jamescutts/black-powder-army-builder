@@ -29,6 +29,8 @@ import { deleteList, duplicateList, listHref, listSaved, LISTS_CHANGED_EVENT, ty
 import { rosterTotal, unitCount } from "@/lib/points";
 import { ConfirmModal } from "@/components/ConfirmModal";
 import { edited } from "@/lib/edited";
+import { ListSyncIcon } from "@/components/CloudSync";
+import { useSyncStatus } from "@/lib/cloudSync";
 
 const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
 
@@ -76,6 +78,8 @@ export function MyArmies() {
   const [rulesetFilter, setRulesetFilter] = useState("all");
   // Null on the server and while the page hydrates, so a note that's been closed doesn't flash up before it's hidden
   const savedHereClosed = useSyncExternalStore(subscribeSavedHere, savedHereSnapshot, () => null);
+  // On (someone's signed in), the armies are in their account too (lib/cloudSync.ts)
+  const inAccount = useSyncStatus() !== "off";
 
   useEffect(() => {
     const refresh = () => setLists(listSaved());
@@ -116,7 +120,8 @@ export function MyArmies() {
         }}
         onCancel={() => setDeleting(null)}
       >
-        This deletes {deleting?.roster.armyName.trim() || "this army"} from this browser. It can&apos;t be undone.
+        This deletes {deleting?.roster.armyName.trim() || "this army"} from this browser
+        {inAccount && " and your account"}. It can&apos;t be undone.
       </ConfirmModal>
 
       <Stack gap="lg">
@@ -127,6 +132,7 @@ export function MyArmies() {
             </Title>
             <Text size="sm" c="dimmed">
               Every army you&apos;ve built, most recently changed first.
+              {inAccount && " Saved to your account too, so they’re on every device you sign in on."}
             </Text>
           </Stack>
           <Menu position="bottom-end" shadow="md" width={200}>
@@ -146,13 +152,14 @@ export function MyArmies() {
           </Menu>
         </Group>
 
-        {savedHereClosed === false && (
+        {savedHereClosed === false && !inAccount && (
           <Note icon={IconDeviceDesktop} kicker="Saved in this browser only" tone="amber" onClose={closeSavedHere}>
             <Text size="sm" style={{ lineHeight: 1.55 }}>
               Your armies are kept in this browser, on this device. They won&apos;t appear on your phone, another
               computer or another browser, and clearing this browser&apos;s history and site data deletes them. An
-              installed copy of Army Builder keeps its own armies, separate from the browser&apos;s. To keep an army
-              safe, print it or download it as a PDF.
+              installed copy of Army Builder keeps its own armies, separate from the browser&apos;s.{" "}
+              <Link href="/account">Sign in</Link> to save them to your account as well, and see them wherever you
+              sign in.
             </Text>
           </Note>
         )}
@@ -245,9 +252,12 @@ export function MyArmies() {
                       {plural(unitCount(list.roster), "unit", "units")} ·{" "}
                       {plural(list.roster.brigadeInstances.length, termsFor(nation).brigade, termsFor(nation).brigades)} · {edited(list.updatedAt)}
                     </Text>
-                    <Badge color="brown" variant="filled" size="lg">
-                      {rosterTotal(nation, list.roster)} pts
-                    </Badge>
+                    <Group gap={6} wrap="nowrap">
+                      <ListSyncIcon list={list} label />
+                      <Badge color="brown" variant="filled" size="lg">
+                        {rosterTotal(nation, list.roster)} pts
+                      </Badge>
+                    </Group>
                   </Group>
                 </Card>
               );
@@ -266,6 +276,7 @@ export function MyArmies() {
  */
 function UnlockedPreviews() {
   const unlocked = useUnlockedPreviews();
+  const inAccount = useSyncStatus() !== "off";
   const books = allSupplements.filter((s) => s.preview && unlocked?.has(s.preview));
   if (books.length === 0) return null;
   return (
@@ -278,7 +289,10 @@ function UnlockedPreviews() {
           </Text>
           <Text size="sm" style={{ lineHeight: 1.55 }}>
             You&apos;ve been given an early look at {books.length === 1 ? "this book" : "these books"}, not listed for
-            everyone yet. {books.length === 1 ? "It shows" : "They show"} in this browser only.
+            everyone yet.{" "}
+            {inAccount
+              ? `${books.length === 1 ? "It’s" : "They’re"} saved to your account, so ${books.length === 1 ? "it shows" : "they show"} wherever you sign in.`
+              : `${books.length === 1 ? "It shows" : "They show"} in this browser only.`}
           </Text>
         </Stack>
       </Group>

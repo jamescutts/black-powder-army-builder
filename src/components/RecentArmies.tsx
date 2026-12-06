@@ -6,6 +6,7 @@ import { Button, Stack, Text, Title } from "@mantine/core";
 import { IconChevronRight, IconPlus } from "@tabler/icons-react";
 import { getNation, getSupplement } from "@/data";
 import { useUnlockedPreviews } from "@/lib/preview";
+import { ListSyncIcon } from "@/components/CloudSync";
 import { listHref, listSaved, LISTS_CHANGED_EVENT, type SavedList } from "@/lib/storage";
 import { rosterTotal } from "@/lib/points";
 import { edited } from "@/lib/edited";
@@ -77,7 +78,7 @@ export default function RecentArmies() {
                     {name || "Unnamed army"}
                   </Text>
                   <Text size="xs" c="dimmed" truncate>
-                    {nation.name} · {edited(list.updatedAt)}
+                    {nation.name} · {edited(list.updatedAt)} <ListSyncIcon list={list} size={12} />
                   </Text>
                 </span>
                 <span className="app-list-points">{rosterTotal(nation, list.roster)} pts</span>

@@ -3884,3 +3884,31 @@ a.app-list-row:active {
   color: var(--mantine-color-brown-6);
   opacity: 0.85;
 }
+
+/* Whether a saved army is in the signed-in user's account (components/CloudSync.tsx) */
+.list-sync-icon {
+  display: inline-flex;
+  vertical-align: -2px;
+  color: var(--mantine-color-dimmed);
+  position: relative; /* above a card's full-size link, so its tooltip shows */
+  z-index: 1;
+}
+.list-sync-icon[data-state="synced"] {
+  color: var(--mantine-color-green-7);
+}
+.list-sync-icon[data-state="error"],
+.list-sync-icon[data-state="offline"] {
+  color: var(--mantine-color-orange-7);
+}
+.list-sync-pill {
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px 2px 6px;
+  border-radius: 999px;
+  border: 1px solid currentColor;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.4;
+  white-space: nowrap;
+  vertical-align: middle;
+}

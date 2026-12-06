@@ -1,4 +1,4 @@
-import { integer, sqliteTable, text, index } from "drizzle-orm/sqlite-core";
+import { integer, sqliteTable, text, index, primaryKey } from "drizzle-orm/sqlite-core";
 
 // Better Auth's core tables (user, session, account, verification). Sign-in is by emailed link only, so
 // `account` holds no passwords; it's kept because Better Auth links each user to a sign-in method there.
@@ -74,4 +74,39 @@ export const verification = sqliteTable(
     updatedAt: updatedAt(),
   },
   (t) => [index("verification_identifier_idx").on(t.identifier)]
+);
+
+// ---- What a signed-in user keeps in their account, synced with each browser's own copy (lib/cloudSync.ts)
+
+/**
+ * A saved army list, by the id the browser gave it. Last change wins, by `updatedAt` (the browser's clock). A
+ * deleted list stays as a row with no roster, so the deletion reaches the user's other browsers too.
+ */
+export const savedList = sqliteTable(
+  "saved_list",
+  {
+    userId: text("user_id")
+      .notNull()
+      .references(() => user.id, { onDelete: "cascade" }),
+    id: text("id").notNull(),
+    createdAt: integer("created_at").notNull(),
+    updatedAt: integer("updated_at").notNull(),
+    /** The list's RosterState as JSON; null once deleted */
+    roster: text("roster"),
+    deleted: integer("deleted", { mode: "boolean" }).notNull().default(false),
+  },
+  (t) => [primaryKey({ columns: [t.userId, t.id] })]
+);
+
+/** A private preview the user has unlocked (lib/preview.ts), so it opens in every browser they sign in on */
+export const unlockedPreview = sqliteTable(
+  "unlocked_preview",
+  {
+    userId: text("user_id")
+      .notNull()
+      .references(() => user.id, { onDelete: "cascade" }),
+    previewId: text("preview_id").notNull(),
+    unlockedAt: integer("unlocked_at").notNull(),
+  },
+  (t) => [primaryKey({ columns: [t.userId, t.previewId] })]
 );

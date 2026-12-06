@@ -29,6 +29,10 @@ export interface SavedList {
 
 const keyFor = (id: string) => LIST_PREFIX + id;
 
+// Lists deleted here, by id, with when: kept until the deletion has reached the signed-in user's account
+// (lib/cloudSync.ts), so it isn't brought back from there
+const DELETED_KEY = "army-builder:sync-deleted";
+
 export function newListId(): string {
   return Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
 }
@@ -102,6 +106,12 @@ export function listSaved(): SavedList[] {
     return [];
   }
   return lists.sort((a, b) => b.updatedAt - a.updatedAt);
+}
+
+/** When a saved list last changed, or 0 when it isn't saved */
+export function listUpdatedAt(id: string): number {
+  const store = storage();
+  return (store && parse<SavedList>(store.getItem(keyFor(id)))?.updatedAt) || 0;
 }
 
 /** One nation's saved lists, most recently changed first */
@@ -349,6 +359,7 @@ export function saveList(id: string, roster: RosterState) {
     if (isEmpty(roster)) {
       if (existing) {
         store.removeItem(key);
+        noteDeleted(store, id);
         changed();
       }
       return;
@@ -369,10 +380,56 @@ export function deleteList(id: string) {
   if (!store) return;
   try {
     store.removeItem(keyFor(id));
+    noteDeleted(store, id);
     changed();
   } catch {
     // ignore
   }
+}
+
+function noteDeleted(store: Storage, id: string) {
+  try {
+    const deleted = parse<Record<string, number>>(store.getItem(DELETED_KEY)) ?? {};
+    deleted[id] = Date.now();
+    store.setItem(DELETED_KEY, JSON.stringify(deleted));
+  } catch {
+    // Storage full: the deletion stays on this device only
+  }
+}
+
+/** Lists deleted here and not yet known to be deleted in the account: id → when */
+export function deletedLists(): Record<string, number> {
+  const store = storage();
+  return (store && parse<Record<string, number>>(store.getItem(DELETED_KEY))) ?? {};
+}
+
+/** Forgets deletions the account now has (or never needed) */
+export function forgetDeleted(ids: string[]) {
+  const store = storage();
+  if (!store || ids.length === 0) return;
+  const deleted = deletedLists();
+  for (const id of ids) delete deleted[id];
+  try {
+    store.setItem(DELETED_KEY, JSON.stringify(deleted));
+  } catch {
+    // ignore
+  }
+}
+
+/**
+ * Brings the account's copy of lists into this browser as they are (their own times kept), and removes ones
+ * deleted elsewhere: for cloud sync, which has decided which side is newer
+ */
+export function applySyncedLists(put: SavedList[], remove: string[]) {
+  const store = storage();
+  if (!store || (put.length === 0 && remove.length === 0)) return;
+  try {
+    for (const list of put) store.setItem(keyFor(list.id), JSON.stringify(list));
+    for (const id of remove) store.removeItem(keyFor(id));
+  } catch {
+    // Storage full: they come again at the next sync
+  }
+  changed();
 }
 
 /** Copies a list under a new id, named as a copy. Returns the new id, or null if it couldn't. */

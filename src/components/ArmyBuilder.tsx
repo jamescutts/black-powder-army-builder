@@ -54,6 +54,7 @@ import {
 } from "@/lib/storage";
 import { rosterTotal } from "@/lib/points";
 import { ConfirmModal } from "@/components/ConfirmModal";
+import { ListSavedNote } from "@/components/CloudSync";
 
 function FlagIcon({ src, alt }: { src: string; alt: string }) {
   return (
@@ -529,7 +530,7 @@ export function ArmyBuilder({ nationId, forceId }: { nationId: string; forceId?:
                   onRename={(armyName) => setRoster({ ...roster, armyName })}
                 />
                 <Text size="xs" c="dimmed" mt="xs" ta="center">
-                  Saved as you go, in this browser on this device only.{" "}
+                  {listId ? <ListSavedNote listId={listId} /> : "Saved as you go, in this browser on this device only. "}
                   <Anchor component={Link} href="/armies" inherit c="brown.7">
                     My armies
                   </Anchor>
