@@ -341,6 +341,34 @@ export function RosterPanel({ nation, roster, onRename }: Props) {
               </div>
             )}
 
+            {/* A general who leads a division of his own (the Wars of the Roses') still heads the army, as a
+                separate commander does; his points stay with his division */}
+            {(() => {
+              const key = nation.generalLeadsBrigade ? roster.generalBrigadeKey : undefined;
+              const line = roster.brigadeInstances.find((bi) => bi.key === key)?.commanderLine;
+              const unit = line && nation.units.find((u) => u.id === line.unitId);
+              if (!key || !line || !unit) return null;
+              const sr = getStaffRating(unit, line.variantLabel);
+              const own = line.name?.trim();
+              const who = commanderOf(unit, line.variantLabel).name;
+              return (
+                <div className="roster-group">
+                  <Text size="sm" fw={600}>
+                    {capital(termsFor(nation).armyCommander)} command
+                  </Text>
+                  <Group justify="space-between" wrap="nowrap">
+                    <Text size="xs" c="brown.6" fs="italic" style={{ flex: 1, minWidth: 0 }} truncate>
+                      ★ {own ? `${own} \u00b7 ${who}` : who}
+                      {sr !== undefined ? ` (${termsFor(nation).rating} ${sr})` : ""}
+                    </Text>
+                    <Text size="xs" c="dimmed">
+                      with {brigadeDisplayName(nation, roster, key)}
+                    </Text>
+                  </Group>
+                </div>
+              );
+            })()}
+
             {brigadeTotals.map(({ instance, bt, total }) => {
               const flatLines = instance.slotLines.flat();
               if (!bt) return null;
