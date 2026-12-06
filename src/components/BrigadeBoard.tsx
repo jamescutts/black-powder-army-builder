@@ -692,6 +692,8 @@ export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false,
 
               {commanderUnit && instance.commanderLine && (() => {
                 const famous = commanderOf(commanderUnit, instance.commanderLine.variantLabel);
+                // His rules without the post's own note ("pick which as his rating"), which the rating already settles
+                const famousRules = commanderUnit.variants?.find((v) => v.label === instance.commanderLine!.variantLabel)?.special ?? [];
                 return (
                 // A plain row between rules, rather than a box within the card
                 <div className="commander-row">
@@ -711,6 +713,19 @@ export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false,
                           onChange={(name) => handleCommanderName(instance.key, name)}
                           label={`Name of the ${brigadeLabel(instance, bt.name)} commander`}
                         />
+                        {/* His own rules (Rupert's Headstrong), each kept whole, as on the unit rows */}
+                        {famous.named && famousRules.length > 0 && (
+                          <Text size="xs" c="dimmed" fs="italic" className="unit-row-special" span display="block">
+                            {famousRules.map((rule, i) => (
+                              <span key={rule}>
+                                {i > 0 && " \u2022 "}
+                                <span className="unit-row-rule" data-long={rule.length > 32 || undefined}>
+                                  {rule}
+                                </span>
+                              </span>
+                            ))}
+                          </Text>
+                        )}
                       </Text>
                     </Group>
                     <Group gap={6} wrap="nowrap">

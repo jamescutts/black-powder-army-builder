@@ -170,14 +170,15 @@ export function UnitLineEditor({
             const credit = brigade?.free?.get(line.key) ?? 0;
             const fullCost = (resolved?.cost ?? unitCost(unit, line.variantLabel)) * line.qty;
             const cost = credit ? Math.max(0, fullCost - credit) : fullCost;
-            const special = resolved?.special ?? unit.special ?? [];
+            // A famous general picked as the commander's rating (Fairfax) has his own rules, as the roster gives them
+            const famous = commanderOf(unit, line.variantLabel);
+            const special = famous.named ? famous.special : (resolved?.special ?? unit.special ?? []);
             // Another campaign period's upgrades are hidden, unless this unit already has one (flagged)
             const options = brigade
               ? optionsForUnit(brigade.bt, unit.id).filter((o) => !o.periodBlocked || line.options?.includes(o.id))
               : [];
             const showVariantInName = line.variantLabel && !(maxTotal !== undefined && (unit.variants?.length ?? 0) > 0);
             const name = resolved?.unit.name ?? unit.name;
-            const famous = commanderOf(unit, line.variantLabel);
 
             const chips = brigade && options.length > 0 && (
               <Group gap={4} wrap="wrap" className="unit-row-chips" role="group" aria-label={`${name} upgrades`}>
