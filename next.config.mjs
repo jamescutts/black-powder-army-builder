@@ -5,6 +5,13 @@ const buildVersion = Date.now().toString(36);
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   env: { NEXT_PUBLIC_BUILD_VERSION: buildVersion },
+  // Historical forces moved from under Black Powder to a page of their own; old links and bookmarks follow them
+  async redirects() {
+    return [
+      { source: "/black-powder/historical-forces", destination: "/forces", permanent: true },
+      { source: "/black-powder/historical-forces/:path*", destination: "/forces/:path*", permanent: true },
+    ];
+  },
 };
 
 export default nextConfig;

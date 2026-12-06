@@ -119,7 +119,7 @@ export function rosterFromForce(nation: Nation, force: HistoricalForce): { roste
 }
 
 /** The page listing historical forces: their campaigns, each on a page of its own */
-export const HISTORICAL_FORCES_PATH = "/black-powder/historical-forces";
+export const HISTORICAL_FORCES_PATH = "/forces";
 
 /** A campaign's page, listing its battles and their forces */
 export function campaignHref(campaignId: string): string {

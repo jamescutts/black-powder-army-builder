@@ -5,7 +5,7 @@ import { usePathname, useRouter } from "next/navigation";
 
 /** The main menu's pages, in its order, that a swipe moves between: as on a phone's menu, which has no room for
  * Hail Caesar */
-const SECTIONS = ["/", "/pike-and-shotte", "/black-powder", "/black-powder/historical-forces", "/armies"];
+const SECTIONS = ["/", "/pike-and-shotte", "/black-powder", "/forces", "/armies"];
 
 // A swipe: mostly sideways, far enough and quick enough to mean it, rather than a slow drag or a scroll
 const MIN_DISTANCE = 70;
@@ -21,7 +21,7 @@ const EDGE = 24;
 function sectionOf(pathname: string): number | null {
   if (pathname === "/" || pathname === "/armies") return SECTIONS.indexOf(pathname);
   const parts = pathname.split("/").filter(Boolean);
-  if (parts[0] === "black-powder" && parts[1] === "historical-forces") return SECTIONS.indexOf("/black-powder/historical-forces");
+  if (parts[0] === "forces") return SECTIONS.indexOf("/forces");
   // A rule set's page or one of its books', but not the army builder (/black-powder/builder is Black Powder's old one)
   if (parts.length <= 2 && parts[1] !== "builder" && SECTIONS.includes(`/${parts[0]}`)) return SECTIONS.indexOf(`/${parts[0]}`);
   return null;

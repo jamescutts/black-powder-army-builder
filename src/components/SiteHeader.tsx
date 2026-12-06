@@ -16,7 +16,7 @@ const NAV: { href: string; label: string; short?: string; wide?: boolean }[] = [
   { href: "/hail-caesar", label: "Hail Caesar", wide: true },
   { href: "/pike-and-shotte", label: "Pike & Shotte" },
   { href: "/black-powder", label: "Black Powder" },
-  { href: "/black-powder/historical-forces", label: "Historical forces", short: "Battles" },
+  { href: "/forces", label: "Historical forces", short: "Battles" },
 ];
 
 /**
