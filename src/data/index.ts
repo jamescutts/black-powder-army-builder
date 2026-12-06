@@ -414,7 +414,7 @@ export const upcomingSupplements: Supplement[] = [
     id: "age-of-caesar",
     ruleset: "hail-caesar",
     name: "Age of Caesar",
-    blurb: "Hail Caesar supplement covering Julius Caesar's first campaigns in Gaul, from the Helvetii and Ariovistus's Germans onwards.",
+    blurb: "Hail Caesar supplement covering Julius Caesar's career: Ariovistus and Vercingetorix in Gaul, then the Civil War against Pompey and the last battles in Africa against King Juba of Numidia.",
     year: -58,
     link: { label: "Age of Caesar at Warlord Games", url: "https://store.warlordgames.com/products/age-of-caesar-hail-caesar-supplement" },
   },
