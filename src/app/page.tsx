@@ -1,4 +1,5 @@
 import {
+  byDate,
   supplements,
   nations,
   getNation,
@@ -13,7 +14,11 @@ import {
 import { campaignSummary, campaigns } from "@/data/battles";
 import { RULESETS } from "@/data/rulesets";
 import type { Nation } from "@/data/types";
-import { HomeView, type HomeRuleset, type HomeSupplement } from "@/components/HomeView";
+import {
+  HomeView,
+  type HomeRuleset,
+  type HomeSupplement,
+} from "@/components/HomeView";
 import { AppHome } from "@/components/AppHome";
 import { AppSwitch } from "@/components/AppSwitch";
 import { SITE_DESCRIPTION, pageMeta } from "@/lib/meta";
@@ -41,18 +46,30 @@ export default function HomePage() {
     armies: nations.length,
     unitTypes: nations.reduce((sum, n) => sum + n.units.length, 0),
   };
-  // Each rule set's books, those with army lists first, then the official books still to come, marked as coming
-  const supplementSummaries: HomeSupplement[] = RULESETS.flatMap((r) => [
-    ...supplementsFor(r.id).map((s) => ({
-      id: s.id,
-      name: s.name,
-      blurb: s.blurb,
-      ruleset: r.id,
-      href: supplementHref(s),
-      armies: getNationsForSupplement(s.id).length,
-    })),
-    ...upcomingSupplementsFor(r.id).map((s) => ({ id: s.id, name: s.name, blurb: s.blurb, ruleset: r.id, href: r.href, armies: 0, soon: true })),
-  ]);
+  // Each rule set's books in date order, the official books still to come among them, marked as coming
+  const supplementSummaries: HomeSupplement[] = RULESETS.flatMap((r) =>
+    byDate([
+      ...supplementsFor(r.id).map((s) => ({
+        year: s.year,
+        id: s.id,
+        name: s.name,
+        blurb: s.blurb,
+        ruleset: r.id,
+        href: supplementHref(s),
+        armies: getNationsForSupplement(s.id).length,
+      })),
+      ...upcomingSupplementsFor(r.id).map((s) => ({
+        year: s.year,
+        id: s.id,
+        name: s.name,
+        blurb: s.blurb,
+        ruleset: r.id,
+        href: r.href,
+        armies: 0,
+        soon: true,
+      })),
+    ]).map(({ year: _year, ...s }) => s),
+  );
 
   const rulesets: HomeRuleset[] = RULESETS.map((r) => ({
     id: r.id,
@@ -83,7 +100,14 @@ export default function HomePage() {
   // The installed app opens on its own home page, for getting back to an army; the browser's introduces the site
   return (
     <AppSwitch
-      app={<AppHome rulesets={rulesets} supplements={supplementSummaries} armies={allArmies} campaigns={playable} />}
+      app={
+        <AppHome
+          rulesets={rulesets}
+          supplements={supplementSummaries}
+          armies={allArmies}
+          campaigns={playable}
+        />
+      }
       browser={
         <HomeView
           counts={counts}

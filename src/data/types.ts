@@ -438,6 +438,8 @@ export interface Supplement {
   id: string;
   name: string;
   blurb: string;
+  /** The year its wars begin, to list the books in date order, e.g. 1618 for the Thirty Years War */
+  year?: number;
   /** The rule set it's written for, by id (data/rulesets.ts); Black Powder when left out */
   ruleset?: string;
   /** Fan-made lists rather than an official Warlord Games book, marked as such where supplements are chosen */

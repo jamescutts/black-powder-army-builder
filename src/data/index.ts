@@ -188,44 +188,50 @@ export const upcomingSupplements: Supplement[] = [
     id: "last-argument-of-kings",
     name: "The Last Argument of Kings",
     blurb: "Black Powder supplement covering the wars of the 18th century, 1700-1775: Marlborough and Charles XII, Frederick the Great, the Forty-Five, and the struggle for America and India.",
+    year: 1700,
     link: { label: "The Last Argument of Kings at Warlord Games", url: "https://store.warlordgames.com/products/black-powder-supplement-the-last-argument-of-kings" },
   },
   {
     id: "dark-and-bloody-ground",
     name: "A Dark and Bloody Ground",
     blurb: "Black Powder supplement covering the French and Indian War, 1754-1763: British regulars, provincials and rangers against the French, the Canadian militia and their Indian allies.",
+    year: 1754,
     link: { label: "A Dark and Bloody Ground at Warlord Games", url: "https://store.warlordgames.com/products/dark-and-bloody-ground-black-powder-supplement" },
   },
   {
     id: "rebellion",
     name: "Rebellion!",
     blurb: "Black Powder supplement covering the American War of Independence, 1775-1783: the British, Loyalists and Hessians against the Continentals, militia and their French allies.",
+    year: 1775,
     link: { label: "Rebellion! at Warlord Games", url: "https://store.warlordgames.com/products/digital-rebellion-black-powder-supplement-pdf" },
   },
   {
     id: "into-the-valley-of-death",
     name: "Into the Valley of Death",
     blurb: "Black Powder supplement covering the Crimean War, 1854-1856: the British, French, Ottoman and Sardinian armies against Russia, from the Alma to Sevastopol.",
+    year: 1854,
     link: { label: "Into the Valley of Death at Warlord Games", url: "https://store.warlordgames.com/products/into-the-valley-of-death-the-crimean-war-black-powder-supplement-with-the-trooper-special-miniature" },
   },
   {
     id: "zulu",
     name: "Zulu!",
     blurb: "Black Powder supplement covering the Anglo-Zulu War of 1879, from Isandlwana and Rorke's Drift to Ulundi.",
+    year: 1879,
     link: { label: "Zulu! at Warlord Games", url: "https://store.warlordgames.com/products/zulu-black-powder-supplement" },
   },
   {
     id: "blood-on-the-nile",
     name: "Blood on the Nile",
     blurb: "Black Powder supplement covering Britain's wars in Egypt and the Sudan, 1882-1898, from Tel-el-Kebir to Omdurman.",
+    year: 1882,
     link: { label: "Blood on the Nile at Warlord Games", url: "https://store.warlordgames.com/products/blood-on-the-nile-sudan-black-powder-supplement" },
   },
-  // Pike & Shotte's, in the order of the wars they cover
   {
     id: "death-and-the-landsknecht",
     ruleset: "pike-and-shotte",
     name: "Death & the Landsknecht",
     blurb: "Pike & Shotte supplement covering the Italian Wars of the early 16th century: landsknechts, Swiss pike, French gendarmes and Spanish tercios.",
+    year: 1494,
     link: { label: "Death & the Landsknecht at Warlord Games", url: "https://store.warlordgames.com/products/digital-death-the-landsknecht-pike-shotte-supplement-pdf" },
   },
   {
@@ -233,6 +239,7 @@ export const upcomingSupplements: Supplement[] = [
     ruleset: "pike-and-shotte",
     name: "The Highest Throne",
     blurb: "Pike & Shotte supplement covering the Ottoman Wars: the Ottoman Empire against the Habsburgs and their Christian neighbours.",
+    year: 1593,
     link: { label: "The Highest Throne at Warlord Games", url: "https://store.warlordgames.com/products/digital-the-highest-throne-the-ottoman-wars-pike-shotte-pdf" },
   },
   {
@@ -240,6 +247,7 @@ export const upcomingSupplements: Supplement[] = [
     ruleset: "pike-and-shotte",
     name: "To Kill a King",
     blurb: "Pike & Shotte supplement covering the English Civil Wars, 1642-1651: King and Parliament, with the Scots and the Irish.",
+    year: 1642,
     link: { label: "To Kill a King at Warlord Games", url: "https://store.warlordgames.com/products/to-kill-a-king-english-civil-war-supplement" },
   },
   {
@@ -247,6 +255,7 @@ export const upcomingSupplements: Supplement[] = [
     ruleset: "pike-and-shotte",
     name: "Wars of the Samurai",
     blurb: "Pike & Shotte supplement covering the wars of Japan's Sengoku period: samurai, ashigaru pike and arquebus.",
+    year: 1467,
     link: { label: "Wars of the Samurai at Warlord Games", url: "https://store.warlordgames.com/products/wars-of-the-samurai-pike-shotte-supplement-with-yasuke-the-black-samurai-special-miniature" },
   },
 ];
@@ -273,18 +282,23 @@ export function nationHref(nation: Pick<Nation, "id" | "supplementId">): string 
 }
 
 /** A rule set's supplements, those in preview included */
+/** Books in date order, by the year their wars begin */
+export function byDate<T extends Pick<Supplement, "year">>(books: T[]): T[] {
+  return [...books].sort((a, b) => (a.year ?? 0) - (b.year ?? 0));
+}
+
 export function allSupplementsFor(rulesetId: string): Supplement[] {
-  return allSupplements.filter((s) => rulesetIdOf(s) === rulesetId);
+  return byDate(allSupplements.filter((s) => rulesetIdOf(s) === rulesetId));
 }
 
 /** A rule set's supplements listed for everyone */
 export function supplementsFor(rulesetId: string): Supplement[] {
-  return supplements.filter((s) => rulesetIdOf(s) === rulesetId);
+  return byDate(supplements.filter((s) => rulesetIdOf(s) === rulesetId));
 }
 
 /** A rule set's books still to come */
 export function upcomingSupplementsFor(rulesetId: string): Supplement[] {
-  return upcomingSupplements.filter((s) => rulesetIdOf(s) === rulesetId);
+  return byDate(upcomingSupplements.filter((s) => rulesetIdOf(s) === rulesetId));
 }
 
 /** A rule set's army lists listed for everyone */

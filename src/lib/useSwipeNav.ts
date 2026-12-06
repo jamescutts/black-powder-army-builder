@@ -4,7 +4,7 @@ import { useEffect } from "react";
 import { usePathname, useRouter } from "next/navigation";
 
 /** The main menu's pages, in its order, that a swipe moves between */
-const SECTIONS = ["/", "/black-powder", "/pike-and-shotte", "/black-powder/historical-forces", "/armies"];
+const SECTIONS = ["/", "/pike-and-shotte", "/black-powder", "/black-powder/historical-forces", "/armies"];
 
 // A swipe: mostly sideways, far enough and quick enough to mean it, rather than a slow drag or a scroll
 const MIN_DISTANCE = 70;

@@ -12,8 +12,8 @@ import { useSwipeNav } from "@/lib/useSwipeNav";
 // there, as Home is, where the site's name above goes home
 const NAV: { href: string; label: string; short?: string; wide?: boolean }[] = [
   { href: "/", label: "Home", wide: true },
-  { href: "/black-powder", label: "Black Powder" },
   { href: "/pike-and-shotte", label: "Pike & Shotte" },
+  { href: "/black-powder", label: "Black Powder" },
   { href: "/black-powder/historical-forces", label: "Historical forces", short: "Battles" },
 ];
 

@@ -17,7 +17,7 @@ import {
   Title,
 } from "@mantine/core";
 import { IconArrowRight } from "@tabler/icons-react";
-import { allSupplementsFor, upcomingSupplementsFor, getSupplement, getNationsForSupplement, nationHref, supplementHref } from "@/data";
+import { allSupplementsFor, byDate, upcomingSupplementsFor, getSupplement, getNationsForSupplement, nationHref, supplementHref } from "@/data";
 import { getRuleset } from "@/data/rulesets";
 import { useUnlockedPreviews } from "@/lib/preview";
 import type { Supplement } from "@/data/types";
@@ -41,6 +41,8 @@ export function SupplementNationPicker({
   const unlocked = useUnlockedPreviews();
   const supplements = allSupplementsFor(rulesetId).filter((s) => !s.preview || unlocked?.has(s.preview));
   const upcomingSupplements = upcomingSupplementsFor(rulesetId);
+  // Where each book falls in date order, the books to come among those with lists (as CSS order, in the grid)
+  const dateOrder = new Map(byDate([...supplements, ...upcomingSupplements]).map((s, i) => [s.id, i]));
   const initialSupplement = initialSupplementId ? getSupplement(initialSupplementId) ?? null : null;
   const [selectedSupplement, setSelectedSupplement] = useState<Supplement | null>(initialSupplement);
   const [selectedNation, setSelectedNation] = useState<Nation | null>(null);
@@ -115,6 +117,7 @@ export function SupplementNationPicker({
                     data-selected={isSelected || undefined}
                     aria-pressed={isSelected}
                     onClick={() => handleSupplementSelect(supplement)}
+                    style={{ order: dateOrder.get(supplement.id) }}
                   >
                     <Stack gap={6} align="center">
                       <Text
@@ -136,7 +139,7 @@ export function SupplementNationPicker({
               })}
               {/* The official books still to come, which can't be picked yet */}
               {upcomingSupplements.map((supplement) => (
-                <Card key={supplement.id} withBorder radius="md" padding="lg" className="picker-card" data-soon aria-disabled>
+                <Card key={supplement.id} withBorder radius="md" padding="lg" className="picker-card" data-soon aria-disabled style={{ order: dateOrder.get(supplement.id) }}>
                   <Stack gap={6} align="center">
                     <Text fw={600} fz="md" c="dimmed" ta="center" style={{ lineHeight: 1.3 }}>
                       {supplement.name}
