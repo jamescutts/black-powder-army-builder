@@ -1,6 +1,7 @@
 // Copies every Wikimedia Commons image the site shows into public/ and points the source at the copy,
 // so the site serves its pictures itself rather than hot-linking Wikimedia: commanders' portraits into
-// public/portraits, paintings (battle, campaign and home page art) into public/art. It looks through
+// public/portraits, paintings (battle, campaign and home page art) into public/art, and the battle maps
+// in src/data/battles/plans.ts, whole so the viewer can zoom into them, into public/plans. It looks through
 // every .json, .ts and .tsx file under src. The Commons "page" links, which credit each picture, are
 // left as they are. Run it after adding a battle, portrait or painting; images already copied are
 // skipped, so it's safe to rerun.
@@ -17,7 +18,8 @@ const publicDir = path.join(root, "public");
 // Wikimedia turns away requests without a descriptive User-Agent
 const headers = { "User-Agent": "black-powder-army-builder image copier (Node fetch)" };
 
-/** Widths to take of a full-size original: a portrait shows small, a painting as a card or banner */
+/** Widths to take of a full-size original: a portrait shows small, a painting as a card or banner; a
+ *  battle map is kept whole */
 const WIDTH = { portraits: 250, art: 960 };
 
 const IMAGE = /https:\/\/(?:upload|thumb)\.wikimedia\.org\/wikipedia\/commons\/[^"'\s`]+/g;
@@ -83,7 +85,7 @@ async function copy(src, folder) {
     }
     return `/${folder}/${name}`;
   };
-  const thumb = thumbOf(src, WIDTH[folder]);
+  const thumb = WIDTH[folder] && thumbOf(src, WIDTH[folder]);
   if (thumb) {
     try {
       return await tryFetch(thumb);
@@ -94,8 +96,9 @@ async function copy(src, folder) {
   return tryFetch(src);
 }
 
-/** A portrait if it's in a portraits file, under a "portrait" key, or a thumbnail no wider than 400px */
+/** A battle map if it's in plans.ts; a portrait if it's in a portraits file, under a "portrait" key, or a thumbnail no wider than 400px */
 function folderFor(file, text, index, src) {
+  if (file.endsWith(path.join("battles", "plans.ts"))) return "plans";
   if (/portraits\.json$/.test(file)) return "portraits";
   if (/"?portrait"?\s*:\s*\{[^{}]*$/.test(text.slice(Math.max(0, index - 400), index))) return "portraits";
   const width = Number(src.match(/\/(\d+)px-[^/]+$/)?.[1]);

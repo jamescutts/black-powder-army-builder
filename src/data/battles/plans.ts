@@ -1,8 +1,10 @@
 // Period maps of each battle, shown on its page in a viewer that pans and zooms over the scan. Keyed by battle
 // id, and kept apart from the battles' files so the generators that write those can't overwrite them.
 //
-// Each plan is a public-domain or openly licensed scan on Wikimedia Commons. The viewer shows a lighter copy
-// (`preview`, one of Commons' standard thumbnail widths) until it's zoomed in past it, then the full scan.
+// Each plan is a public-domain or openly licensed scan, most from Wikimedia Commons. The viewer shows a lighter
+// copy (`preview`, one of Commons' standard thumbnail widths) until it's zoomed in past it, then the full scan.
+// The site serves its own copies, from public/plans: give a new plan its Commons addresses and run
+// `npm run localise:images` to copy it there.
 
 export interface BattlePlan {
   /** e.g. "Johnston, 1848", the plan's name on its tab */
@@ -34,13 +36,8 @@ export interface BattlePlan {
   note?: string;
 }
 
-const commons = (path: string) => `https://upload.wikimedia.org/wikipedia/commons/${path}`;
-
-// The Boston Public Library's IIIF image server: a region of a scan, at a width, cut out by the server
-const bpl = (id: string, [x, y, w, h]: [number, number, number, number], width = "full") =>
-  `https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:${id}/${x},${y},${w},${h}/${width === "full" ? "full" : `${width},`}/0/default.jpg`;
-
-// The French campaign sheet no. 1 of 1813, cut to its inset plan of Lützen
+// The French campaign sheet no. 1 of 1813, cut to its inset plan of Lützen by the Boston Public Library's IIIF
+// image server (iiif.digitalcommonwealth.org, scan commonwealth:6w924q51q, region 270,325,1890,1405)
 const LUTZEN_INSET: [number, number, number, number] = [270, 325, 1890, 1405];
 
 // Johnston's one sheet with Großbeeren on its left and Dennewitz on its right, each battle cropped to its half
@@ -50,15 +47,11 @@ const JOHNSTON_GB_DN = {
   collection: "David Rumsey Map Collection",
   page: "https://commons.wikimedia.org/wiki/File:Battle_of_Gross_Beeren,_23_August_1813._Battle_of_Dennewitz,_6_September_1813._A.K._Johnston_F.R.G.S._William_Blackwood_and_(IA_dr_battle-of-gross-beeren-23-august-1813-battle-of-dennewitz-6-september-18-13200099).jpg",
   licence: "Public domain",
-  src: commons(
-    "4/44/Battle_of_Gross_Beeren%2C_23_August_1813._Battle_of_Dennewitz%2C_6_September_1813._A.K._Johnston_F.R.G.S._William_Blackwood_and_%28IA_dr_battle-of-gross-beeren-23-august-1813-battle-of-dennewitz-6-september-18-13200099%29.jpg"
-  ),
+  src: "/plans/battle-of-gross-beeren-23-august-1813-battle-of-dennewitz-6-september-1813-a-k-johnston-f-r-g-s-william-blackwood-and-ia-dr-battle-of-gross-beeren-23-august-1813-battle-of-dennewitz-6-september-18-13200099.jpg",
   width: 6109,
   height: 4826,
   preview: {
-    src: commons(
-      "thumb/4/44/Battle_of_Gross_Beeren%2C_23_August_1813._Battle_of_Dennewitz%2C_6_September_1813._A.K._Johnston_F.R.G.S._William_Blackwood_and_%28IA_dr_battle-of-gross-beeren-23-august-1813-battle-of-dennewitz-6-september-18-13200099%29.jpg/1920px-thumbnail.jpg"
-    ),
+    src: "/plans/battle-of-gross-beeren-23-august-1813-battle-of-dennewitz-6-september-1813-a-k-johnston-f-r-g-s-william-blackwood-and-ia-dr-battle-of-gross-beeren-23-august-1813-battle-of-dennewitz-6-september-18-13200099-1920.jpg",
     width: 1920,
   },
   // Photographed a little askew, less than Bautzen's and Lützen's: the border and the rule between the two plans
@@ -76,11 +69,11 @@ export const battlePlans: Record<string, BattlePlan[]> = {
       collection: "Leibniz-Institut für Länderkunde, Leipzig",
       page: "https://commons.wikimedia.org/wiki/File:Schlacht_bei_Gross-Beeren_Den_23ten_August_1813.jpg",
       licence: "CC0",
-      src: commons("1/1e/Schlacht_bei_Gross-Beeren_Den_23ten_August_1813.jpg"),
+      src: "/plans/schlacht-bei-gross-beeren-den-23ten-august-1813.jpg",
       width: 8093,
       height: 6305,
       preview: {
-        src: commons("thumb/1/1e/Schlacht_bei_Gross-Beeren_Den_23ten_August_1813.jpg/1920px-Schlacht_bei_Gross-Beeren_Den_23ten_August_1813.jpg"),
+        src: "/plans/schlacht-bei-gross-beeren-den-23ten-august-1813-1920.jpg",
         width: 1920,
       },
       crop: [385, 280, 7740, 5980],
@@ -112,10 +105,10 @@ export const battlePlans: Record<string, BattlePlan[]> = {
       collection: "Drawn for Wikipedia",
       page: "https://commons.wikimedia.org/wiki/File:Karte_-_Gefechte_bei_M%C3%B6ckern_(5._April_1813).png",
       licence: "CC BY-SA 3.0",
-      src: commons("b/bf/Karte_-_Gefechte_bei_M%C3%B6ckern_%285._April_1813%29.png"),
+      src: "/plans/karte-gefechte-bei-mockern-5-april-1813.png",
       width: 1582,
       height: 925,
-      preview: { src: commons("b/bf/Karte_-_Gefechte_bei_M%C3%B6ckern_%285._April_1813%29.png"), width: 1582 },
+      preview: { src: "/plans/karte-gefechte-bei-mockern-5-april-1813.png", width: 1582 },
       note: "A modern map: no plan of the April fight from the time is to be found online. The three fights at Dannigkow, Vehlitz and Zeddenick east of Magdeburg; French red, allies blue. North is at the top.",
     },
   ],
@@ -128,15 +121,11 @@ export const battlePlans: Record<string, BattlePlan[]> = {
       collection: "David Rumsey Map Collection",
       page: "https://commons.wikimedia.org/wiki/File:Battle_of_Lutzen,_2_May_1813._A.K._Johnston_F.R.G.S._William_Blackwood_and_Sons,_Edinburgh_and_London._(to_accompany)_Atlas_to_(IA_dr_battle-of-lutzen-2-may-1813-ak-johnston-frgs-william-blackwood-and-13200091).jpg",
       licence: "Public domain",
-      src: commons(
-        "f/fe/Battle_of_Lutzen%2C_2_May_1813._A.K._Johnston_F.R.G.S._William_Blackwood_and_Sons%2C_Edinburgh_and_London._%28to_accompany%29_Atlas_to_%28IA_dr_battle-of-lutzen-2-may-1813-ak-johnston-frgs-william-blackwood-and-13200091%29.jpg"
-      ),
+      src: "/plans/battle-of-lutzen-2-may-1813-a-k-johnston-f-r-g-s-william-blackwood-and-sons-edinburgh-and-london-to-accompany-atlas-to-ia-dr-battle-of-lutzen-2-may-1813-ak-johnston-frgs-william-blackwood-and-13200091.jpg",
       width: 6125,
       height: 4822,
       preview: {
-        src: commons(
-          "thumb/f/fe/Battle_of_Lutzen%2C_2_May_1813._A.K._Johnston_F.R.G.S._William_Blackwood_and_Sons%2C_Edinburgh_and_London._%28to_accompany%29_Atlas_to_%28IA_dr_battle-of-lutzen-2-may-1813-ak-johnston-frgs-william-blackwood-and-13200091%29.jpg/1920px-thumbnail.jpg"
-        ),
+        src: "/plans/battle-of-lutzen-2-may-1813-a-k-johnston-f-r-g-s-william-blackwood-and-sons-edinburgh-and-london-to-accompany-atlas-to-ia-dr-battle-of-lutzen-2-may-1813-ak-johnston-frgs-william-blackwood-and-13200091-1920.jpg",
         width: 1920,
       },
       // Photographed askew like Bautzen's, from the same atlas: the border drops 37px across 3,300
@@ -152,10 +141,10 @@ export const battlePlans: Record<string, BattlePlan[]> = {
       collection: "Norman B. Leventhal Map & Education Center, Boston Public Library",
       page: "https://collections.leventhalmap.org/search/commonwealth:6w924q50f",
       licence: "No known copyright restrictions",
-      src: bpl("6w924q51q", LUTZEN_INSET),
+      src: "/plans/bpl-6w924q51q-lutzen-inset.jpg",
       width: LUTZEN_INSET[2],
       height: LUTZEN_INSET[3],
-      preview: { src: bpl("6w924q51q", LUTZEN_INSET, "1280"), width: 1280 },
+      preview: { src: "/plans/bpl-6w924q51q-lutzen-inset-1280.jpg", width: 1280 },
       crop: [8, 8, 1882, 1397],
       note: "The French view, published the year of the battle, from the inset in the corner of the first sheet of the 1813 campaign: the whole country from Naumburg and Weissenfels to Leipzig, with the armies' marches before and after the battle; French blue, allies green. North is at the top.",
     },
@@ -169,15 +158,11 @@ export const battlePlans: Record<string, BattlePlan[]> = {
       collection: "David Rumsey Map Collection",
       page: "https://commons.wikimedia.org/wiki/File:Battle_of_Bautzen,_20_%26_21_May_1813._A.K._Johnston_F.R.G.S._William_Blackwood_and_Sons,_Edinburgh_and_London._(to_accompany)_Atlas_(IA_dr_battle-of-bautzen-20-21-may-1813-ak-johnston-frgs-william-blackwo-13200092).jpg",
       licence: "Public domain",
-      src: commons(
-        "4/41/Battle_of_Bautzen%2C_20_%26_21_May_1813._A.K._Johnston_F.R.G.S._William_Blackwood_and_Sons%2C_Edinburgh_and_London._%28to_accompany%29_Atlas_%28IA_dr_battle-of-bautzen-20-21-may-1813-ak-johnston-frgs-william-blackwo-13200092%29.jpg"
-      ),
+      src: "/plans/battle-of-bautzen-20-21-may-1813-a-k-johnston-f-r-g-s-william-blackwood-and-sons-edinburgh-and-london-to-accompany-atlas-ia-dr-battle-of-bautzen-20-21-may-1813-ak-johnston-frgs-william-blackwo-13200092.jpg",
       width: 6087,
       height: 4782,
       preview: {
-        src: commons(
-          "thumb/4/41/Battle_of_Bautzen%2C_20_%26_21_May_1813._A.K._Johnston_F.R.G.S._William_Blackwood_and_Sons%2C_Edinburgh_and_London._%28to_accompany%29_Atlas_%28IA_dr_battle-of-bautzen-20-21-may-1813-ak-johnston-frgs-william-blackwo-13200092%29.jpg/1920px-thumbnail.jpg"
-        ),
+        src: "/plans/battle-of-bautzen-20-21-may-1813-a-k-johnston-f-r-g-s-william-blackwood-and-sons-edinburgh-and-london-to-accompany-atlas-ia-dr-battle-of-bautzen-20-21-may-1813-ak-johnston-frgs-william-blackwo-13200092-1920.jpg",
         width: 1920,
       },
       // The page was photographed a little clockwise of square: the map's border drops 36px across 3,300
@@ -193,15 +178,11 @@ export const battlePlans: Record<string, BattlePlan[]> = {
       collection: "Bibliothèque nationale de France",
       page: "https://commons.wikimedia.org/wiki/File:Bataille_de_Wurtchen_et_tableau_des_op%C3%A9rations_militaires_jusqu%27au_mois_d%27octobre_(campagne_de_1813),_n%C2%B0_2_-_btv1b53047128n_(4_of_7).jpg",
       licence: "Public domain",
-      src: commons(
-        "9/9d/Bataille_de_Wurtchen_et_tableau_des_op%C3%A9rations_militaires_jusqu%27au_mois_d%27octobre_%28campagne_de_1813%29%2C_n%C2%B0_2_-_btv1b53047128n_%284_of_7%29.jpg"
-      ),
+      src: "/plans/bataille-de-wurtchen-et-tableau-des-operations-militaires-jusqu-au-mois-d-octobre-campagne-de-1813-n-2-btv1b53047128n-4-of-7.jpg",
       width: 6909,
       height: 5861,
       preview: {
-        src: commons(
-          "thumb/9/9d/Bataille_de_Wurtchen_et_tableau_des_op%C3%A9rations_militaires_jusqu%27au_mois_d%27octobre_%28campagne_de_1813%29%2C_n%C2%B0_2_-_btv1b53047128n_%284_of_7%29.jpg/1920px-Bataille_de_Wurtchen_et_tableau_des_op%C3%A9rations_militaires_jusqu%27au_mois_d%27octobre_%28campagne_de_1813%29%2C_n%C2%B0_2_-_btv1b53047128n_%284_of_7%29.jpg"
-        ),
+        src: "/plans/bataille-de-wurtchen-et-tableau-des-operations-militaires-jusqu-au-mois-d-octobre-campagne-de-1813-n-2-btv1b53047128n-4-of-7-1920.jpg",
         width: 1920,
       },
       crop: [590, 1030, 3160, 3140],
@@ -215,11 +196,11 @@ export const battlePlans: Record<string, BattlePlan[]> = {
       collection: "Leibniz-Institut für Länderkunde, Leipzig",
       page: "https://commons.wikimedia.org/wiki/File:Die_Schlacht_von_Bautzen_den_21ten_May_1813.jpg",
       licence: "CC0",
-      src: commons("3/3c/Die_Schlacht_von_Bautzen_den_21ten_May_1813.jpg"),
+      src: "/plans/die-schlacht-von-bautzen-den-21ten-may-1813.jpg",
       width: 3256,
       height: 7122,
       preview: {
-        src: commons("thumb/3/3c/Die_Schlacht_von_Bautzen_den_21ten_May_1813.jpg/1280px-Die_Schlacht_von_Bautzen_den_21ten_May_1813.jpg"),
+        src: "/plans/die-schlacht-von-bautzen-den-21ten-may-1813-1280.jpg",
         width: 1280,
       },
       crop: [370, 790, 2910, 6930],
