@@ -217,8 +217,10 @@ def build():
     commander = {
         "id": uid("commander"), "name": "Division Commander", "category": "Command", "type": "Command", "armament": "-",
         # Each choice carries its own rules, so a noble's Fighting Value isn't shown beside the generic one's
-        "variants": [{"label": "Rolled Leadership: 7 on 1, 8 on 2-5, 9 on 6", "cost": 0, "staffRating": 8,
-                      "special": ["Fighting Value 2", "Dismiss the Horses!"]}]
+        # Counted at the worst roll, 7, with the roll itself among his rules so the roster and PDF say so
+        "variants": [{"label": "Rolled Leadership: 7 on 1, 8 on 2-5, 9 on 6", "cost": 0, "staffRating": 7,
+                      "special": ["Leadership rolled before the battle: 7 on a 1, 8 on 2-5, 9 on a 6",
+                                  "Fighting Value 2", "Dismiss the Horses!"]}]
         + [{
             "label": f"{name}, {title} ({side}, Leadership {lead})",
             "cost": pts,
@@ -296,7 +298,7 @@ def build():
         "upgradesModelled": True,
         "notes": [
             "Each division needs at least four units and comes with a commander for free. His Leadership is rolled before "
-            "the battle (7 on a 1, 8 on 2-5, 9 on a 6); the builder counts him at 8. Or pick one of the book's nobles as "
+            "the battle (7 on a 1, 8 on 2-5, 9 on a 6); the builder counts him at 7, the lowest, and the roster gives the roll. Or pick one of the book's nobles as "
             "the commander, at his points.",
             "The army's general is one of the division commanders: he commands his own division as well as the army "
             "(Roving Generals).",
