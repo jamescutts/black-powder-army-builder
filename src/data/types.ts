@@ -48,6 +48,11 @@ export interface UnitEntry {
   armament: string;
   handToHand?: string;
   shooting?: string;
+  /** Hail Caesar's combat values, in place of Hand-to-Hand and Shooting: Clash, Sustained, Short and Long Range */
+  clash?: string;
+  sustained?: string;
+  shortRange?: string;
+  longRange?: string;
   morale?: string;
   stamina?: string;
   special?: string[];

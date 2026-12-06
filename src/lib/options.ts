@@ -30,6 +30,11 @@ export interface ResolvedUnit {
   special: string[];
   handToHand?: string;
   shooting?: string;
+  /** Hail Caesar's combat values, as the unit has them (no option changes them) */
+  clash?: string;
+  sustained?: string;
+  shortRange?: string;
+  longRange?: string;
   /** e.g. "5" for a battalion downgraded to Morale 5 */
   morale?: string;
   /** Changed by size: a Large unit has one more than standard, a Small unit one fewer */
@@ -114,6 +119,10 @@ export function resolveLine(nation: Nation, line: RosterUnitLine, ctx: LineConte
     special,
     handToHand: addToStat(unit.handToHand, bonus("handToHand") + 2 * steps),
     shooting: addToStat(unit.shooting, bonus("shooting") + (unit.shooting === "0" ? 0 : steps)),
+    clash: unit.clash,
+    sustained: unit.sustained,
+    shortRange: unit.shortRange,
+    longRange: unit.longRange,
     morale: addToStat(unit.morale, bonus("morale")),
     stamina: addToStat(unit.stamina, steps, 1),
   };

@@ -166,6 +166,8 @@ export function countUnitsInArmy(instances: RosterBrigadeInstance[], unitIds: st
   const idSet = new Set(unitIds);
   let total = 0;
   for (const bi of instances) {
+    // Its commander, for a limit counted by commanders, e.g. Hail Caesar's "one gun per division"
+    if (bi.commanderLine && idSet.has(bi.commanderLine.unitId)) total += 1;
     // Flat slots
     for (const lines of bi.slotLines) {
       for (const line of lines) {

@@ -1,0 +1,1315 @@
+{
+  "id": "wars-of-the-roses",
+  "name": "Wars of the Roses",
+  "blurb": "Lancastrian, Yorkist or Tudor: the book's one list for every side, from the first St Albans in 1455 to Stoke Field in 1487.",
+  "flagFiles": [
+    "/flags/rose-york.svg",
+    "/flags/rose-lancaster.svg"
+  ],
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "piece",
+      "pieces"
+    ]
+  },
+  "units": [
+    {
+      "id": "wr-commander",
+      "name": "Division Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Rolled Leadership: 7 on 1, 8 on 2-5, 9 on 6",
+          "cost": 0,
+          "staffRating": 8,
+          "special": [
+            "Fighting Value 2",
+            "Dismiss the Horses!"
+          ]
+        },
+        {
+          "label": "Richard Plantagenet, Duke of York (Yorkist, Leadership 9)",
+          "cost": 50,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Richard Plantagenet, Duke of York",
+          "special": [
+            "Fighting Value 3",
+            "Dismiss the Horses!",
+            "Veteran Leader: if he fails an order test for a unit, that unit may still make a free move, unless he rolled a blunder"
+          ]
+        },
+        {
+          "label": "Richard Neville, Earl of Salisbury (Yorkist, Leadership 8)",
+          "cost": 30,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Richard Neville, Earl of Salisbury",
+          "special": [
+            "Fighting Value 2",
+            "Dismiss the Horses!",
+            "Feud (Percy): his division's units gain Stubborn in combat with a division commanded by a Percy"
+          ]
+        },
+        {
+          "label": "Richard Neville, Earl of Warwick (Warwick's own, Leadership 8)",
+          "cost": 40,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Richard Neville, Earl of Warwick",
+          "special": [
+            "Fighting Value 2",
+            "Dismiss the Horses!",
+            "Dissembler: +1 to his side's Treachery rolls",
+            "Reassuring: a unit he joins gains Steady"
+          ]
+        },
+        {
+          "label": "Humphrey Stafford, Duke of Buckingham (Lancastrian, Leadership 8)",
+          "cost": 30,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Humphrey Stafford, Duke of Buckingham",
+          "special": [
+            "Fighting Value 2",
+            "Dismiss the Horses!",
+            "Reassuring: a unit he joins gains Steady"
+          ]
+        },
+        {
+          "label": "William Neville, Lord Fauconberg (Yorkist, Leadership 9)",
+          "cost": 40,
+          "staffRating": 9,
+          "famous": true,
+          "name": "William Neville, Lord Fauconberg",
+          "special": [
+            "Fighting Value 2",
+            "Dismiss the Horses!",
+            "Knight of Great Reverence: a unit he joins gains Brave and Drilled"
+          ]
+        },
+        {
+          "label": "John Neville, Marquess Montagu (Yorkist, then a Neville rebel, Leadership 8)",
+          "cost": 40,
+          "staffRating": 8,
+          "famous": true,
+          "name": "John Neville, Marquess Montagu",
+          "special": [
+            "Fighting Value 3",
+            "Dismiss the Horses!",
+            "Acts before he thinks: a unit he's part of re-rolls all its close combat attacks in the first round of a combat, but blunders on 10, 11 or 12"
+          ]
+        },
+        {
+          "label": "John de Mowbray, 3rd Duke of Norfolk (Yorkist, Leadership 8)",
+          "cost": 30,
+          "staffRating": 8,
+          "famous": true,
+          "name": "John de Mowbray, 3rd Duke of Norfolk",
+          "special": [
+            "Fighting Value 2",
+            "Dismiss the Horses!",
+            "Feud (de la Pole): his division's units gain Stubborn in combat with a division commanded by a de la Pole"
+          ]
+        },
+        {
+          "label": "John de Mowbray, 4th Duke of Norfolk (Yorkist, Leadership 8)",
+          "cost": 20,
+          "staffRating": 8,
+          "famous": true,
+          "name": "John de Mowbray, 4th Duke of Norfolk",
+          "special": [
+            "Fighting Value 2",
+            "Dismiss the Horses!",
+            "Unpopular: blunders on 11 or 12"
+          ]
+        },
+        {
+          "label": "John Howard, Duke of Norfolk (Yorkist, Leadership 8)",
+          "cost": 30,
+          "staffRating": 8,
+          "famous": true,
+          "name": "John Howard, Duke of Norfolk",
+          "special": [
+            "Fighting Value 2",
+            "Dismiss the Horses!",
+            "Dependable: may re-roll the first order test of the game that blunders; the second roll stands"
+          ]
+        },
+        {
+          "label": "William Herbert, Earl of Pembroke (Yorkist, Leadership 8)",
+          "cost": 40,
+          "staffRating": 8,
+          "famous": true,
+          "name": "William Herbert, Earl of Pembroke",
+          "special": [
+            "Fighting Value 3",
+            "Dismiss the Horses!",
+            "Constant Campaigning: once a battle, at the start of a turn, a unit he has joined may remove a casualty marker",
+            "Feud (Tudor): his division's units gain Stubborn in combat with Jasper Tudor's division"
+          ]
+        },
+        {
+          "label": "Henry Beaufort, Duke of Somerset (Lancastrian, Leadership 9)",
+          "cost": 60,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Henry Beaufort, Duke of Somerset",
+          "special": [
+            "Fighting Value 3",
+            "Dismiss the Horses!",
+            "Feud (Warwick, York): his division's units gain Stubborn in combat with a division commanded by Warwick or York",
+            "Lancastrian Leader: every unit in his division gains Brave"
+          ]
+        },
+        {
+          "label": "Henry Percy, Earl of Northumberland (Lancastrian, Leadership 8)",
+          "cost": 40,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Henry Percy, Earl of Northumberland",
+          "special": [
+            "Fighting Value 3",
+            "Dismiss the Horses!",
+            "Feud (Neville): his division's units gain Stubborn in combat with a division commanded by a Neville"
+          ]
+        },
+        {
+          "label": "Henry Holland, Duke of Exeter (Lancastrian, Leadership 8)",
+          "cost": 30,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Henry Holland, Duke of Exeter",
+          "special": [
+            "Fighting Value 3",
+            "Dismiss the Horses!",
+            "Bloodthirsty: defeated enemies are at -1 to break tests in hand-to-hand combat, but a unit he's with that wins a combat must follow up or make a sweeping advance"
+          ]
+        },
+        {
+          "label": "James Butler, Earl of Ormond and Wiltshire (Lancastrian, Leadership 8)",
+          "cost": 20,
+          "staffRating": 8,
+          "famous": true,
+          "name": "James Butler, Earl of Ormond and Wiltshire",
+          "special": [
+            "Fighting Value 2",
+            "Dismiss the Horses!",
+            "Coward: -1 to break tests, and Wavering for the rest of the battle once a friendly division is broken (as general, then no 'Where is your courage?' order)"
+          ]
+        },
+        {
+          "label": "William Hastings, Lord Hastings (Yorkist, Leadership 8)",
+          "cost": 30,
+          "staffRating": 8,
+          "famous": true,
+          "name": "William Hastings, Lord Hastings",
+          "special": [
+            "Fighting Value 2",
+            "Dismiss the Horses!",
+            "Wealthy and influential: a unit he joins gets +1 to its Morale saves"
+          ]
+        },
+        {
+          "label": "John de Vere, Earl of Oxford (Lancastrian, Leadership 9)",
+          "cost": 50,
+          "staffRating": 9,
+          "famous": true,
+          "name": "John de Vere, Earl of Oxford",
+          "special": [
+            "Fighting Value 3",
+            "Dismiss the Horses!",
+            "Tenacious: his division's units within 6\" of him may re-roll failed morale tests"
+          ]
+        },
+        {
+          "label": "Jasper Tudor, Earl of Pembroke (Lancastrian, Leadership 8)",
+          "cost": 40,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Jasper Tudor, Earl of Pembroke",
+          "special": [
+            "Fighting Value 3",
+            "Dismiss the Horses!",
+            "Feud (Herbert): his division's units gain Stubborn in combat with William Herbert's division",
+            "Reassuring: a unit he joins gains Steady"
+          ]
+        },
+        {
+          "label": "Thomas Stanley, Lord Stanley (His own side, Leadership 8)",
+          "cost": 10,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Thomas Stanley, Lord Stanley",
+          "special": [
+            "Fighting Value 2",
+            "Dismiss the Horses!",
+            "Wait and See: his division goes on a flank and won't move until a division is broken, then joins the side that broke it (or the side not attacking his units)"
+          ]
+        },
+        {
+          "label": "Edward IV, before Towton (Yorkist, Leadership 8)",
+          "cost": 50,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Edward IV, before Towton",
+          "special": [
+            "Fighting Value 3",
+            "Dismiss the Horses!",
+            "The Sun in Splendour: a unit he's with may re-roll failed attacks in the first round of hand-to-hand combat",
+            "Inspiring: a unit he joins gains Brave"
+          ]
+        },
+        {
+          "label": "Edward IV, Towton onwards (Yorkist, Leadership 9)",
+          "cost": 70,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Edward IV, Towton onwards",
+          "special": [
+            "Fighting Value 4",
+            "Dismiss the Horses!",
+            "The Sun in Splendour: a unit he's with may re-roll failed attacks in the first round of hand-to-hand combat",
+            "Inspiring: a unit he joins gains Brave"
+          ]
+        },
+        {
+          "label": "Richard III, at Barnet and Tewkesbury (Yorkist, Leadership 8)",
+          "cost": 50,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Richard III, at Barnet and Tewkesbury",
+          "special": [
+            "Fighting Value 3",
+            "Dismiss the Horses!",
+            "Warrior Born: grants Brave and Drilled to any division he joins"
+          ]
+        },
+        {
+          "label": "Henry VII, King of England (Tudor, Leadership 7)",
+          "cost": 30,
+          "staffRating": 7,
+          "famous": true,
+          "name": "Henry VII, King of England",
+          "special": [
+            "Fighting Value 2",
+            "Dismiss the Horses!",
+            "Thinker, Not a Fighter: may use the Leadership of another friendly commander within 12\" for order tests"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wr-joint",
+      "name": "Joint commander",
+      "category": "Support",
+      "type": "Command",
+      "armament": "-",
+      "special": [
+        "Joint Commander"
+      ],
+      "cost": 20
+    },
+    {
+      "id": "wr-household",
+      "name": "Household",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Bills & longbows",
+      "clash": "7",
+      "sustained": "7",
+      "shortRange": "3",
+      "longRange": "6",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Arrow Storm",
+        "Longbow",
+        "Point-Blank Range"
+      ],
+      "cost": 35
+    },
+    {
+      "id": "wr-household-small",
+      "name": "Household (small)",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Bills & longbows",
+      "clash": "5",
+      "sustained": "5",
+      "shortRange": "2",
+      "longRange": "4",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Arrow Storm",
+        "Longbow",
+        "Point-Blank Range",
+        "Small"
+      ],
+      "cost": 26
+    },
+    {
+      "id": "wr-billmen",
+      "name": "Billmen",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Bills",
+      "clash": "7",
+      "sustained": "7",
+      "shortRange": "3/0",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "cost": 26
+    },
+    {
+      "id": "wr-billmen-small",
+      "name": "Billmen (small)",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Bills",
+      "clash": "5",
+      "sustained": "5",
+      "shortRange": "2/0",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 20
+    },
+    {
+      "id": "wr-longbowmen",
+      "name": "Longbowmen",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Longbows",
+      "clash": "5",
+      "sustained": "5",
+      "shortRange": "3",
+      "longRange": "6",
+      "morale": "5+",
+      "stamina": "6",
+      "special": [
+        "Arrow Storm",
+        "Point-Blank Range",
+        "Longbow",
+        "Marksmen"
+      ],
+      "cost": 33
+    },
+    {
+      "id": "wr-longbowmen-small",
+      "name": "Longbowmen (small)",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Longbows",
+      "clash": "3",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "4",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Arrow Storm",
+        "Point-Blank Range",
+        "Longbow",
+        "Marksmen",
+        "Small"
+      ],
+      "cost": 25
+    },
+    {
+      "id": "wr-scots-irish-archers",
+      "name": "Scots or Irish archers",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Bows",
+      "clash": "5",
+      "sustained": "5",
+      "shortRange": "3",
+      "longRange": "3",
+      "morale": "5+",
+      "stamina": "6",
+      "special": [
+        "Arrow Storm"
+      ],
+      "cost": 25
+    },
+    {
+      "id": "wr-scots-irish-archers-small",
+      "name": "Scots or Irish archers (small)",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Bows",
+      "clash": "3",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Arrow Storm",
+        "Small"
+      ],
+      "cost": 17
+    },
+    {
+      "id": "wr-light-horse",
+      "name": "Light horse",
+      "category": "Cavalry",
+      "type": "Cavalry",
+      "armament": "Spears",
+      "clash": "5",
+      "sustained": "3",
+      "shortRange": "2/0",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "4",
+      "special": [
+        "Feigned Flight",
+        "Marauders",
+        "Small"
+      ],
+      "cost": 24
+    },
+    {
+      "id": "wr-men-at-arms",
+      "name": "Mounted men-at-arms",
+      "category": "Cavalry",
+      "type": "Cavalry",
+      "armament": "Lance",
+      "clash": "7",
+      "sustained": "4",
+      "shortRange": "2/0",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Lance",
+        "Steady",
+        "Stubborn",
+        "Small"
+      ],
+      "cost": 32
+    },
+    {
+      "id": "wr-crossbowmen",
+      "name": "Crossbowmen",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Crossbows",
+      "clash": "3",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "5+",
+      "stamina": "4",
+      "special": [
+        "Crossbow",
+        "Small"
+      ],
+      "cost": 16
+    },
+    {
+      "id": "wr-handgunners",
+      "name": "Handgunners",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Handguns",
+      "clash": "3",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "5+",
+      "stamina": "4",
+      "special": [
+        "Handgun",
+        "Mercenaries",
+        "Pavise",
+        "Small"
+      ],
+      "cost": 16
+    },
+    {
+      "id": "wr-halberdiers",
+      "name": "Continental halberdiers",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Halberds",
+      "clash": "7",
+      "sustained": "7",
+      "shortRange": "3/0",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Mercenaries"
+      ],
+      "cost": 26
+    },
+    {
+      "id": "wr-halberdiers-small",
+      "name": "Continental halberdiers (small)",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Halberds",
+      "clash": "5",
+      "sustained": "5",
+      "shortRange": "2/0",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Mercenaries",
+        "Small"
+      ],
+      "cost": 19
+    },
+    {
+      "id": "wr-halberdiers-xbow",
+      "name": "Continental halberdiers & crossbowmen",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Halberds & crossbows",
+      "clash": "7",
+      "sustained": "7",
+      "shortRange": "3",
+      "longRange": "3",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Crossbow",
+        "Mercenaries"
+      ],
+      "cost": 29
+    },
+    {
+      "id": "wr-halberdiers-xbow-small",
+      "name": "Continental halberdiers & crossbowmen (small)",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Halberds & crossbows",
+      "clash": "5",
+      "sustained": "5",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Crossbow",
+        "Mercenaries",
+        "Small"
+      ],
+      "cost": 21
+    },
+    {
+      "id": "wr-pikemen",
+      "name": "Continental pikemen",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Pikes",
+      "clash": "7",
+      "sustained": "7",
+      "shortRange": "3/0",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Medieval Pikes",
+        "Mercenaries"
+      ],
+      "cost": 29
+    },
+    {
+      "id": "wr-pikemen-small",
+      "name": "Continental pikemen (small)",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Pikes",
+      "clash": "5",
+      "sustained": "5",
+      "shortRange": "2/0",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Medieval Pikes",
+        "Mercenaries",
+        "Small"
+      ],
+      "cost": 21
+    },
+    {
+      "id": "wr-pikemen-xbow",
+      "name": "Continental pikemen & crossbowmen",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Pikes & crossbows",
+      "clash": "7",
+      "sustained": "7",
+      "shortRange": "3",
+      "longRange": "3",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Medieval Pikes",
+        "Mercenaries",
+        "Crossbow"
+      ],
+      "cost": 32
+    },
+    {
+      "id": "wr-pikemen-xbow-small",
+      "name": "Continental pikemen & crossbowmen (small)",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Pikes & crossbows",
+      "clash": "5",
+      "sustained": "5",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Medieval Pikes",
+        "Mercenaries",
+        "Crossbow",
+        "Small"
+      ],
+      "cost": 23
+    },
+    {
+      "id": "wr-spearmen",
+      "name": "Spearmen",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Long spears",
+      "clash": "7",
+      "sustained": "7",
+      "shortRange": "3/0",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Long Spears"
+      ],
+      "cost": 29
+    },
+    {
+      "id": "wr-spearmen-small",
+      "name": "Spearmen (small)",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Long spears",
+      "clash": "5",
+      "sustained": "5",
+      "shortRange": "2/0",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Long Spears",
+        "Small"
+      ],
+      "cost": 21
+    },
+    {
+      "id": "wr-spearmen-bows",
+      "name": "Spearmen & bowmen",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Spears & bows",
+      "clash": "7",
+      "sustained": "7",
+      "shortRange": "3/0",
+      "longRange": "3",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Long Spears"
+      ],
+      "cost": 31
+    },
+    {
+      "id": "wr-spearmen-bows-small",
+      "name": "Spearmen & bowmen (small)",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Spears & bows",
+      "clash": "5",
+      "sustained": "5",
+      "shortRange": "2/0",
+      "longRange": "2",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Long Spears",
+        "Small"
+      ],
+      "cost": 23
+    },
+    {
+      "id": "wr-kerns",
+      "name": "Kerns",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Swords & bows",
+      "clash": "5",
+      "sustained": "4",
+      "shortRange": "3",
+      "longRange": "2",
+      "morale": "6+",
+      "stamina": "6",
+      "special": [
+        "Mercenaries"
+      ],
+      "cost": 21
+    },
+    {
+      "id": "wr-kerns-small",
+      "name": "Kerns (small)",
+      "category": "Infantry",
+      "type": "Infantry",
+      "armament": "Swords & bows",
+      "clash": "3",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "1",
+      "morale": "6+",
+      "stamina": "4",
+      "special": [
+        "Mercenaries",
+        "Small"
+      ],
+      "cost": 14
+    },
+    {
+      "id": "wr-gun",
+      "name": "Gun (24\" range)",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "Gun",
+      "clash": "1",
+      "sustained": "1",
+      "shortRange": "0/3",
+      "longRange": "2-1",
+      "morale": "6+",
+      "stamina": "3",
+      "cost": 20
+    },
+    {
+      "id": "wr-ribaldequin",
+      "name": "Ribaldequin (18\" range)",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "Ribaldequin",
+      "clash": "1",
+      "sustained": "2",
+      "shortRange": "0/3",
+      "longRange": "3-1",
+      "morale": "6+",
+      "stamina": "3",
+      "cost": 20
+    }
+  ],
+  "brigades": [
+    {
+      "id": "wr-division",
+      "name": "Division",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "wr-commander",
+      "slots": [
+        {
+          "label": "Foot",
+          "unitIds": [
+            "wr-household",
+            "wr-billmen",
+            "wr-longbowmen",
+            "wr-scots-irish-archers",
+            "wr-crossbowmen",
+            "wr-handgunners",
+            "wr-halberdiers",
+            "wr-halberdiers-xbow",
+            "wr-pikemen",
+            "wr-pikemen-xbow",
+            "wr-spearmen",
+            "wr-spearmen-bows",
+            "wr-kerns"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Horse",
+          "unitIds": [
+            "wr-light-horse",
+            "wr-men-at-arms"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Artillery",
+          "unitIds": [
+            "wr-gun",
+            "wr-ribaldequin"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Joint commander (optional)",
+          "unitIds": [
+            "wr-joint"
+          ],
+          "min": 0,
+          "max": 1
+        }
+      ],
+      "maxBattalions": {
+        "max": 99,
+        "min": 4,
+        "countSlotIndices": [
+          0,
+          1,
+          2
+        ],
+        "noun": "units"
+      },
+      "options": [
+        {
+          "id": "small-household",
+          "label": "Small unit",
+          "appliesTo": [
+            "wr-household"
+          ],
+          "swapTo": {
+            "wr-household": "wr-household-small"
+          }
+        },
+        {
+          "id": "garrison-household",
+          "label": "Northern Marches or Calais garrison",
+          "cost": 6,
+          "appliesTo": [
+            "wr-household"
+          ],
+          "group": "quality",
+          "addSpecial": [
+            "Drilled",
+            "Tough Fighters"
+          ]
+        },
+        {
+          "id": "men-at-arms-household",
+          "label": "With men-at-arms",
+          "cost": 6,
+          "appliesTo": [
+            "wr-household"
+          ],
+          "addSpecial": [
+            "Steady",
+            "Stubborn"
+          ]
+        },
+        {
+          "id": "levies-household",
+          "label": "Shire levies",
+          "cost": -3,
+          "appliesTo": [
+            "wr-household"
+          ],
+          "group": "quality",
+          "addSpecial": [
+            "Levy"
+          ]
+        },
+        {
+          "id": "small-billmen",
+          "label": "Small unit",
+          "appliesTo": [
+            "wr-billmen"
+          ],
+          "swapTo": {
+            "wr-billmen": "wr-billmen-small"
+          }
+        },
+        {
+          "id": "men-at-arms-billmen",
+          "label": "With men-at-arms",
+          "cost": 6,
+          "appliesTo": [
+            "wr-billmen"
+          ],
+          "addSpecial": [
+            "Steady",
+            "Stubborn"
+          ]
+        },
+        {
+          "id": "levies-billmen",
+          "label": "Shire levies",
+          "cost": -3,
+          "appliesTo": [
+            "wr-billmen"
+          ],
+          "group": "quality",
+          "addSpecial": [
+            "Levy"
+          ]
+        },
+        {
+          "id": "small-longbowmen",
+          "label": "Small unit",
+          "appliesTo": [
+            "wr-longbowmen"
+          ],
+          "swapTo": {
+            "wr-longbowmen": "wr-longbowmen-small"
+          }
+        },
+        {
+          "id": "levies-longbowmen",
+          "label": "Shire levies",
+          "cost": -6,
+          "appliesTo": [
+            "wr-longbowmen"
+          ],
+          "addSpecial": [
+            "Levy"
+          ],
+          "removeSpecial": [
+            "Marksmen"
+          ]
+        },
+        {
+          "id": "small-scots-irish-archers",
+          "label": "Small unit",
+          "appliesTo": [
+            "wr-scots-irish-archers"
+          ],
+          "swapTo": {
+            "wr-scots-irish-archers": "wr-scots-irish-archers-small"
+          }
+        },
+        {
+          "id": "garrison-light-horse",
+          "label": "Northern Marches or Calais garrison",
+          "cost": 6,
+          "appliesTo": [
+            "wr-light-horse"
+          ],
+          "group": "quality",
+          "addSpecial": [
+            "Drilled",
+            "Tough Fighters"
+          ]
+        },
+        {
+          "id": "levies-light-horse",
+          "label": "Shire levies",
+          "cost": -3,
+          "appliesTo": [
+            "wr-light-horse"
+          ],
+          "group": "quality",
+          "addSpecial": [
+            "Levy"
+          ]
+        },
+        {
+          "id": "continental-crossbowmen",
+          "label": "Continental mercenaries",
+          "cost": 3,
+          "appliesTo": [
+            "wr-crossbowmen"
+          ],
+          "addSpecial": [
+            "Marksmen",
+            "Mercenaries",
+            "Steady"
+          ]
+        },
+        {
+          "id": "small-halberdiers",
+          "label": "Small unit",
+          "appliesTo": [
+            "wr-halberdiers"
+          ],
+          "swapTo": {
+            "wr-halberdiers": "wr-halberdiers-small"
+          }
+        },
+        {
+          "id": "veterans-halberdiers",
+          "label": "Veterans",
+          "cost": 6,
+          "appliesTo": [
+            "wr-halberdiers"
+          ],
+          "addSpecial": [
+            "Drilled",
+            "Steady"
+          ]
+        },
+        {
+          "id": "small-halberdiers-xbow",
+          "label": "Small unit",
+          "appliesTo": [
+            "wr-halberdiers-xbow"
+          ],
+          "swapTo": {
+            "wr-halberdiers-xbow": "wr-halberdiers-xbow-small"
+          }
+        },
+        {
+          "id": "veterans-halberdiers-xbow",
+          "label": "Veterans",
+          "cost": 6,
+          "appliesTo": [
+            "wr-halberdiers-xbow"
+          ],
+          "addSpecial": [
+            "Drilled",
+            "Steady"
+          ]
+        },
+        {
+          "id": "handguns-halberdiers-xbow",
+          "label": "Handguns for crossbows",
+          "cost": 0,
+          "appliesTo": [
+            "wr-halberdiers-xbow"
+          ],
+          "addSpecial": [
+            "Handgun"
+          ],
+          "removeSpecial": [
+            "Crossbow"
+          ]
+        },
+        {
+          "id": "small-pikemen",
+          "label": "Small unit",
+          "appliesTo": [
+            "wr-pikemen"
+          ],
+          "swapTo": {
+            "wr-pikemen": "wr-pikemen-small"
+          }
+        },
+        {
+          "id": "veterans-pikemen",
+          "label": "Veterans",
+          "cost": 6,
+          "appliesTo": [
+            "wr-pikemen"
+          ],
+          "addSpecial": [
+            "Drilled",
+            "Steady"
+          ]
+        },
+        {
+          "id": "small-pikemen-xbow",
+          "label": "Small unit",
+          "appliesTo": [
+            "wr-pikemen-xbow"
+          ],
+          "swapTo": {
+            "wr-pikemen-xbow": "wr-pikemen-xbow-small"
+          }
+        },
+        {
+          "id": "veterans-pikemen-xbow",
+          "label": "Veterans",
+          "cost": 6,
+          "appliesTo": [
+            "wr-pikemen-xbow"
+          ],
+          "addSpecial": [
+            "Drilled",
+            "Steady"
+          ]
+        },
+        {
+          "id": "handguns-pikemen-xbow",
+          "label": "Handguns for crossbows",
+          "cost": 0,
+          "appliesTo": [
+            "wr-pikemen-xbow"
+          ],
+          "addSpecial": [
+            "Handgun"
+          ],
+          "removeSpecial": [
+            "Crossbow"
+          ]
+        },
+        {
+          "id": "small-spearmen",
+          "label": "Small unit",
+          "appliesTo": [
+            "wr-spearmen"
+          ],
+          "swapTo": {
+            "wr-spearmen": "wr-spearmen-small"
+          }
+        },
+        {
+          "id": "small-spearmen-bows",
+          "label": "Small unit",
+          "appliesTo": [
+            "wr-spearmen-bows"
+          ],
+          "swapTo": {
+            "wr-spearmen-bows": "wr-spearmen-bows-small"
+          }
+        },
+        {
+          "id": "small-kerns",
+          "label": "Small unit",
+          "appliesTo": [
+            "wr-kerns"
+          ],
+          "swapTo": {
+            "wr-kerns": "wr-kerns-small"
+          }
+        },
+        {
+          "id": "gallowglass-kerns",
+          "label": "Gallowglass",
+          "cost": 6,
+          "appliesTo": [
+            "wr-kerns"
+          ],
+          "addSpecial": [
+            "Wild Fighters",
+            "Double-Handed Weapons"
+          ]
+        },
+        {
+          "id": "continental-gun",
+          "label": "Continental crew",
+          "cost": 3,
+          "appliesTo": [
+            "wr-gun"
+          ],
+          "addSpecial": [
+            "Marksmen",
+            "Mercenaries"
+          ]
+        },
+        {
+          "id": "continental-ribaldequin",
+          "label": "Continental crew",
+          "cost": 3,
+          "appliesTo": [
+            "wr-ribaldequin"
+          ],
+          "addSpecial": [
+            "Marksmen",
+            "Mercenaries"
+          ]
+        }
+      ]
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "wr-billmen",
+        "wr-scots-irish-archers",
+        "wr-crossbowmen",
+        "wr-handgunners",
+        "wr-halberdiers",
+        "wr-halberdiers-xbow",
+        "wr-pikemen",
+        "wr-pikemen-xbow",
+        "wr-spearmen",
+        "wr-spearmen-bows",
+        "wr-kerns"
+      ],
+      "perUnitIds": [
+        "wr-household",
+        "wr-longbowmen"
+      ],
+      "ratio": 1,
+      "each": 1,
+      "perLabel": "unit of longbowmen (or household with longbows)",
+      "label": "other foot unit"
+    },
+    {
+      "capUnitIds": [
+        "wr-light-horse",
+        "wr-men-at-arms"
+      ],
+      "perUnitIds": [
+        "wr-household",
+        "wr-billmen",
+        "wr-longbowmen",
+        "wr-scots-irish-archers",
+        "wr-crossbowmen",
+        "wr-handgunners",
+        "wr-halberdiers",
+        "wr-halberdiers-xbow",
+        "wr-pikemen",
+        "wr-pikemen-xbow",
+        "wr-spearmen",
+        "wr-spearmen-bows",
+        "wr-kerns",
+        "wr-gun",
+        "wr-ribaldequin"
+      ],
+      "ratio": 9,
+      "each": 1,
+      "perLabel": "nine other units",
+      "label": "cavalry unit"
+    },
+    {
+      "capUnitIds": [
+        "wr-gun",
+        "wr-ribaldequin"
+      ],
+      "perUnitIds": [
+        "wr-commander"
+      ],
+      "ratio": 1,
+      "each": 1,
+      "perLabel": "division",
+      "label": "artillery piece"
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "Each division needs at least four units and comes with a commander for free. His Leadership is rolled before the battle (7 on a 1, 8 on 2-5, 9 on a 6); the builder counts him at 8. Or pick one of the book's nobles as the commander, at his points.",
+    "The army's general is one of the division commanders: he commands his own division as well as the army (Roving Generals).",
+    "A division may add a joint commander for 20 points, who takes over if its commander falls.",
+    "At least half the army's foot must be longbowmen, households with longbows included: the builder allows no more other foot than longbowmen.",
+    "No more than 10% of the army's units may be cavalry, and no more artillery pieces than divisions, though the guns needn't be in separate divisions.",
+    "No more than half the divisions, rounding up, may hold mercenary units: the builder doesn't check this.",
+    "A small unit has its own profile and points in the book: pick the unit, then Small unit."
+  ],
+  "specialRules": [
+    "Arrow Storm: archers have three Arrow tokens and spend one to shoot (closing shots included); once they're gone they can't shoot at long range, but still support in combat.",
+    "Point-Blank Range: Morale saves are no better than 5+ against longbowmen shooting from 6\" or less.",
+    "Dismiss the Horses!: a foot unit joined by a commander adds +1 to its break test from hand-to-hand combat; if it's broken or shattered, roll for the commander (slain on a 1, captured on 2-4).",
+    "Mercenaries: a shaken mercenary unit that fails to rally stays shaken and leaves by its own table edge.",
+    "Artillery misfires on a blunder, and a gun is abandoned when the enemy comes within 12\" (6\" behind barricades or stakes) with no friendly unit within 6\".",
+    "Treachery, Feud, Capture and Escape: optional rules for scenarios and campaigns (pages 43-44)."
+  ]
+}

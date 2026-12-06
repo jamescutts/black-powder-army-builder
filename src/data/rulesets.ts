@@ -12,7 +12,34 @@ export interface Ruleset {
   link: { label: string; url: string };
   /** What its books call things, used wherever the builder, roster and checks name them */
   terms: Terms;
+  /** The unit stats its books give, in their order, as the roster sheet's columns */
+  stats: StatColumn[];
 }
+
+/** A unit stat (its field on a unit), with its short and full names */
+export interface StatColumn {
+  key: StatKey;
+  short: string;
+  long: string;
+}
+
+export type StatKey = "handToHand" | "shooting" | "clash" | "sustained" | "shortRange" | "longRange" | "morale" | "stamina";
+
+const BLACK_POWDER_STATS: StatColumn[] = [
+  { key: "handToHand", short: "H2H", long: "Hand-to-hand" },
+  { key: "shooting", short: "Sh", long: "Shooting" },
+  { key: "morale", short: "Mo", long: "Morale" },
+  { key: "stamina", short: "St", long: "Stamina" },
+];
+
+const HAIL_CAESAR_STATS: StatColumn[] = [
+  { key: "clash", short: "Cl", long: "Clash" },
+  { key: "sustained", short: "Su", long: "Sustained" },
+  { key: "shortRange", short: "SR", long: "Short range" },
+  { key: "longRange", short: "LR", long: "Long range" },
+  { key: "morale", short: "Mo", long: "Morale save" },
+  { key: "stamina", short: "St", long: "Stamina" },
+];
 
 /** A rule set's words for the builder's parts, lower case: the UI capitalises them where they start a sentence */
 export interface Terms {
@@ -44,6 +71,7 @@ export const RULESETS: Ruleset[] = [
     link: { label: "Hail Caesar at Warlord Games", url: "https://store.warlordgames.com/collections/hail-caesar" },
     // A commander leads a division, and the army's general the whole army, each with a Leadership rating
     terms: { brigade: "division", brigades: "divisions", rating: "Leadership", armyCommander: "general" },
+    stats: HAIL_CAESAR_STATS,
   },
   {
     id: "pike-and-shotte",
@@ -55,6 +83,7 @@ export const RULESETS: Ruleset[] = [
     link: { label: "Pike & Shotte at Warlord Games", url: "https://store.warlordgames.com/collections/pike-shotte" },
     // A commander leads a battalia of horse, foot and ordnance (the plural is the same), with a Command Rating
     terms: { brigade: "battalia", brigades: "battalia", rating: "Command Rating", armyCommander: "overall commander" },
+    stats: BLACK_POWDER_STATS,
   },
   {
     id: "black-powder",
@@ -65,6 +94,7 @@ export const RULESETS: Ruleset[] = [
     intro: "Warlord Games' mass-battle rules for horse-and-musket warfare. Choose a supplement, then the army you want to build.",
     link: { label: "Black Powder at Warlord Games", url: "https://store.warlordgames.com/collections/rules-books/black-powder" },
     terms: BLACK_POWDER_TERMS,
+    stats: BLACK_POWDER_STATS,
   },
 ];
 

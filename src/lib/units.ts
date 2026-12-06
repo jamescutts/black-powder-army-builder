@@ -45,7 +45,8 @@ export function commanderOf(unit: UnitEntry, variantLabel?: string): { name: str
   const variant = unit.variants?.find((v) => v.label === variantLabel);
   return variant?.name
     ? { name: variant.name, special: [...(unit.special ?? []), ...(variant.special ?? [])], named: true }
-    : { name: unit.name, special: unit.special ?? [], named: false };
+    : // A choice's own rules too, e.g. Hail Caesar's generic commander's Fighting Value
+      { name: unit.name, special: [...(unit.special ?? []), ...(variant?.special ?? [])], named: false };
 }
 
 /** Why a commander can't be picked in the list's period: every one of his choices belongs to another, or null */

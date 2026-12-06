@@ -3,6 +3,7 @@
 import { Document, Font, Image, Page, Path, StyleSheet, Svg, Text, View, pdf, type Styles } from "@react-pdf/renderer";
 import type { HistoricalArt } from "@/data/types";
 import type { RosterSheet, SheetBrigade, SheetCommander, SheetUnit } from "@/lib/rosterSheet";
+import type { StatColumn } from "@/data/rulesets";
 
 // Cut to the Latin characters the lists use (public/fonts/pdf)
 Font.register({
@@ -123,6 +124,8 @@ const s = StyleSheet.create({
   cName: { flex: 1, paddingRight: 6 },
   cType: { width: 60 },
   cStat: { width: 34, textAlign: "center" },
+  // Hail Caesar's six stats take the room of Black Powder's four
+  cStatNarrow: { width: 24, textAlign: "center" },
   cPts: { width: 28, textAlign: "right" },
   unitName: { fontWeight: 700, fontSize: 9.5 },
   cell: { fontSize: 8.5 },
@@ -220,9 +223,7 @@ function Commander({ c, img, ratingWords }: { c: SheetCommander; img?: string; r
   );
 }
 
-const STATS = ["handToHand", "shooting", "morale", "stamina"] as const;
-
-function Unit({ u, first }: { u: SheetUnit; first: boolean }) {
+function Unit({ u, stats, first }: { u: SheetUnit; stats: StatColumn[]; first: boolean }) {
   return (
     <View style={[s.row, first ? { borderTopWidth: 0 } : {}]} wrap={false}>
       <View style={s.cName}>
@@ -237,9 +238,9 @@ function Unit({ u, first }: { u: SheetUnit; first: boolean }) {
         {u.special.length > 0 && <Text style={s.rules}>{u.special.join(", ")}</Text>}
       </View>
       <Text style={[s.cType, s.cell]}>{u.type}</Text>
-      {STATS.map((k) => (
-        <Text key={k} style={[s.cStat, s.cell]}>
-          {u.stats[k] || "—"}
+      {stats.map(({ key }) => (
+        <Text key={key} style={[stats.length > 4 ? s.cStatNarrow : s.cStat, s.cell]}>
+          {u.stats[key] || "—"}
         </Text>
       ))}
       <Text style={[s.cPts, s.cell]}>{u.points}</Text>
@@ -247,7 +248,17 @@ function Unit({ u, first }: { u: SheetUnit; first: boolean }) {
   );
 }
 
-function Brigade({ b, images, ratingWords }: { b: SheetBrigade; images: SheetImages; ratingWords: [string, string] }) {
+function Brigade({
+  b,
+  stats,
+  images,
+  ratingWords,
+}: {
+  b: SheetBrigade;
+  stats: StatColumn[];
+  images: SheetImages;
+  ratingWords: [string, string];
+}) {
   const count = b.groups.reduce((n, g) => n + g.units.length + (g.label ? 1 : 0), 0);
   return (
     // Kept to one page where it fits; a long one breaks between units, its column heads repeated
@@ -272,9 +283,9 @@ function Brigade({ b, images, ratingWords }: { b: SheetBrigade; images: SheetIma
           <View style={s.th} fixed={count > 22}>
             <Text style={[s.cName, s.thText]}>Unit</Text>
             <Text style={[s.cType, s.thText]}>Type</Text>
-            {["H2H", "Sh", "Mo", "St"].map((h) => (
-              <Text key={h} style={[s.cStat, s.thText]}>
-                {h}
+            {stats.map(({ key, short }) => (
+              <Text key={key} style={[stats.length > 4 ? s.cStatNarrow : s.cStat, s.thText]}>
+                {short}
               </Text>
             ))}
             <Text style={[s.cPts, s.thText]}>Pts</Text>
@@ -289,7 +300,7 @@ function Brigade({ b, images, ratingWords }: { b: SheetBrigade; images: SheetIma
               )}
               <View style={g.label ? s.regimentBlock : {}}>
                 {g.units.map((u, j) => (
-                  <Unit key={j} u={u} first={j === 0} />
+                  <Unit key={j} u={u} stats={stats} first={j === 0} />
                 ))}
               </View>
             </View>
@@ -400,7 +411,7 @@ function RosterDocument({ sheet, images }: { sheet: RosterSheet; images: SheetIm
         )}
 
         {sheet.brigades.map((b) => (
-          <Brigade key={b.key} b={b} images={images} ratingWords={sheet.ratingWords} />
+          <Brigade key={b.key} b={b} stats={sheet.stats} images={images} ratingWords={sheet.ratingWords} />
         ))}
 
         <View style={s.foot} wrap={false}>

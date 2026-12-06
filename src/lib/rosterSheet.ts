@@ -1,7 +1,7 @@
 import type { AlliesRule, HistoricalArt, Nation } from "@/data/types";
 import type { RosterState, RosterUnitLine } from "@/types/army";
 import { getNation, getSupplement, termsFor } from "@/data";
-import { capital } from "@/data/rulesets";
+import { capital, getRuleset, type StatColumn, type StatKey } from "@/data/rulesets";
 import { battleOf, getForce } from "@/data/battles";
 import { commanderOf, commanderRating } from "@/lib/units";
 import { brigadeTotal, lineTotal, rosterTotal } from "@/lib/points";
@@ -31,6 +31,8 @@ export interface RosterSheet {
   commandTitle: string;
   /** What a commander's rating is called, in two words for the badge: ["Staff", "Rating"] or ["Command", "Rating"] */
   ratingWords: [string, string];
+  /** The unit stats to show, as the rule set's books give them (Hail Caesar's six, Black Powder's four) */
+  stats: StatColumn[];
   /** "brigade" and "brigades", or Pike & Shotte's "battalia", for the count of them */
   brigadeWords: [string, string];
   commandPoints: number;
@@ -61,7 +63,7 @@ export interface SheetUnit {
   qty: number;
   /** Infantry, Cavalry, Artillery… */
   type: string;
-  stats: { handToHand?: string; shooting?: string; morale?: string; stamina?: string };
+  stats: Partial<Record<StatKey, string>>;
   special: string[];
   points: number | "free";
   /** "attached to 2nd Infantry Brigade", for an army battery */
@@ -123,6 +125,10 @@ function unitOf(nation: Nation, roster: RosterState, line: RosterUnitLine, ctx: 
     stats: {
       handToHand: resolved.handToHand,
       shooting: resolved.shooting,
+      clash: resolved.clash,
+      sustained: resolved.sustained,
+      shortRange: resolved.shortRange,
+      longRange: resolved.longRange,
       morale: resolved.morale,
       stamina: resolved.stamina,
     },
@@ -216,6 +222,7 @@ export function rosterSheet(nation: Nation, roster: RosterState): RosterSheet {
     commandTitle: `${capital(terms.armyCommander.split(" ")[0])} command`,
     ratingWords: [ratingFirst, ratingRest.join(" ")],
     brigadeWords: [terms.brigade, terms.brigades],
+    stats: getRuleset(supplement?.ruleset).stats,
     subtitle: [nation.name, supplement?.name, period ? periodText(period) : undefined].filter(
       (s): s is string => !!s
     ),

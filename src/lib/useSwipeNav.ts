@@ -3,8 +3,8 @@
 import { useEffect } from "react";
 import { usePathname, useRouter } from "next/navigation";
 
-/** The main menu's pages, in its order, that a swipe moves between: as on a phone's menu, which leaves out Hail Caesar
- * until its army lists are in */
+/** The main menu's pages, in its order, that a swipe moves between: as on a phone's menu, which has no room for
+ * Hail Caesar */
 const SECTIONS = ["/", "/pike-and-shotte", "/black-powder", "/black-powder/historical-forces", "/armies"];
 
 // A swipe: mostly sideways, far enough and quick enough to mean it, rather than a slow drag or a scroll

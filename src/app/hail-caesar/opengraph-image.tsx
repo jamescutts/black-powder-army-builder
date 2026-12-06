@@ -7,5 +7,5 @@ export const size = OG_SIZE;
 export const contentType = "image/png";
 
 export default function Image() {
-  return rulesetImage("hail-caesar", []);
+  return rulesetImage("hail-caesar", ["/flags/rose-york.svg", "/flags/rose-lancaster.svg"]);
 }

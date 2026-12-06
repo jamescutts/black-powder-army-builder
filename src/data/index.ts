@@ -113,6 +113,8 @@ import wsImagawa from "./supplements/wars-of-the-samurai/nations/imagawa.json";
 import wsDate from "./supplements/wars-of-the-samurai/nations/date.json";
 import wsIkkoIkki from "./supplements/wars-of-the-samurai/nations/ikko-ikki.json";
 import wsShinobiOfIga from "./supplements/wars-of-the-samurai/nations/shinobi-of-iga.json";
+import warsOfTheRosesSupplement from "./supplements/the-wars-of-the-roses/supplement.json";
+import wrWarsOfTheRoses from "./supplements/the-wars-of-the-roses/nations/wars-of-the-roses.json";
 
 type NationSource = Omit<Nation, "supplementId">;
 
@@ -142,6 +144,7 @@ export const allSupplements: Supplement[] = [
   devilsPlaygroundSupplement as Supplement,
   toKillAKingSupplement as Supplement,
   warsOfTheSamuraiSupplement as Supplement,
+  warsOfTheRosesSupplement as Supplement,
 ];
 
 /** The supplements listed for everyone: in the picker, on the home page, in search and the sitemap */
@@ -253,6 +256,8 @@ const warsOfTheSamuraiNations = withSupplement("wars-of-the-samurai", [
   wsShinobiOfIga,
 ] as unknown as NationSource[]);
 
+const warsOfTheRosesNations = withSupplement("the-wars-of-the-roses", [wrWarsOfTheRoses] as unknown as NationSource[]);
+
 /** Every army list, those of supplements in preview included */
 export const allNations: Nation[] = [
   ...clashOfEaglesNations,
@@ -263,6 +268,7 @@ export const allNations: Nation[] = [
   ...devilsPlaygroundNations,
   ...toKillAKingNations,
   ...warsOfTheSamuraiNations,
+  ...warsOfTheRosesNations,
 ];
 
 /** The army lists listed for everyone: not those of a supplement in preview */
@@ -369,14 +375,6 @@ export const upcomingSupplements: Supplement[] = [
     blurb: "Hail Caesar supplement covering Arthurian Britain: the Britons against Saxons, Picts, Scots and Irish, from Arthur's twelve battles to Camlann.",
     year: 450,
     link: { label: "Once and Future King at Warlord Games", url: "https://store.warlordgames.com/products/once-and-future-king-hail-caesar-supplement-with-agravain-special-miniature" },
-  },
-  {
-    id: "the-wars-of-the-roses",
-    ruleset: "hail-caesar",
-    name: "The Wars of the Roses",
-    blurb: "Hail Caesar supplement covering the Wars of the Roses, 1455-1487: the houses of Lancaster and York fight for the English crown.",
-    year: 1455,
-    link: { label: "The Wars of the Roses at Warlord Games", url: "https://store.warlordgames.com/products/the-wars-of-the-roses-hail-caesar-supplement-with-richard-iii-king-of-england-special-miniature" },
   },
   {
     id: "last-argument-of-kings",
