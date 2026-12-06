@@ -1,0 +1,573 @@
+{
+  "id": "magna-graecia",
+  "flagFile": "/flags/taras-trident.svg",
+  "name": "Magna Graecia",
+  "blurb": "The Greek cities of southern Italy and Sicily before Rome: Tarentum, Thurii and their neighbours, with citizen hoplites, mercenaries and Campanian horse.",
+  "units": [
+    {
+      "id": "mg-commander",
+      "name": "Division Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Commander (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "special": [
+            "Fighting Value 2, or 3 as the army's general"
+          ]
+        },
+        {
+          "label": "Mercenary Strategos (Leadership 9)",
+          "cost": 25,
+          "staffRating": 9,
+          "role": "general",
+          "special": [
+            "Fighting Value 3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mg-tyrant-guard",
+      "name": "Tyrant Guard hoplite heavy infantry",
+      "category": "Infantry",
+      "type": "Heavy infantry",
+      "armament": "Long spears",
+      "clash": "7",
+      "sustained": "7",
+      "shortRange": "3/0",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Drilled",
+        "Long Spears",
+        "Phalanx"
+      ],
+      "cost": 35
+    },
+    {
+      "id": "mg-citizen-hoplites",
+      "name": "Citizen hoplite medium infantry",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Long spears",
+      "clash": "6",
+      "sustained": "6",
+      "shortRange": "3/0",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "special": [
+        "Long Spears",
+        "Phalanx"
+      ],
+      "cost": 29
+    },
+    {
+      "id": "mg-hoplites",
+      "name": "Greek mercenary hoplites",
+      "category": "Infantry",
+      "type": "Heavy infantry",
+      "armament": "Long spears",
+      "clash": "7",
+      "sustained": "7",
+      "shortRange": "3/0",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Phalanx",
+        "Long Spears"
+      ],
+      "cost": 32
+    },
+    {
+      "id": "mg-campanians",
+      "name": "Campanian medium infantry",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Spears",
+      "clash": "6",
+      "sustained": "6",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "cost": 23
+    },
+    {
+      "id": "mg-campanian-heavy",
+      "name": "Campanian heavy infantry",
+      "category": "Infantry",
+      "type": "Heavy infantry",
+      "armament": "Spears",
+      "clash": "7",
+      "sustained": "7",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "cost": 26
+    },
+    {
+      "id": "mg-levied-citizens",
+      "name": "Levied citizens medium infantry",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Long spears",
+      "clash": "6",
+      "sustained": "6",
+      "shortRange": "3/0",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "special": [
+        "Levy",
+        "Long Spears"
+      ],
+      "cost": 23
+    },
+    {
+      "id": "mg-tarentines",
+      "name": "Tarentine imitation phalangite heavy infantry",
+      "category": "Infantry",
+      "type": "Heavy infantry",
+      "armament": "Pikes",
+      "clash": "6",
+      "sustained": "6",
+      "shortRange": "3/0",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "special": [
+        "Levy",
+        "Phalanx",
+        "Pikes"
+      ],
+      "cost": 26
+    },
+    {
+      "id": "mg-light-infantry",
+      "name": "Light infantry",
+      "category": "Infantry",
+      "type": "Light infantry",
+      "armament": "Javelins",
+      "clash": "5",
+      "sustained": "5",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "6",
+      "cost": 20
+    },
+    {
+      "id": "mg-light-infantry-small",
+      "name": "Light infantry",
+      "category": "Infantry",
+      "type": "Light infantry (small)",
+      "armament": "Javelins",
+      "clash": "3",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 13
+    },
+    {
+      "id": "mg-skirmishers",
+      "name": "Skirmishers",
+      "category": "Infantry",
+      "type": "Skirmishers (small)",
+      "armament": "Javelins",
+      "clash": "3",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 11
+    },
+    {
+      "id": "mg-slingers",
+      "name": "Skirmishers with slings",
+      "category": "Infantry",
+      "type": "Skirmishers (small)",
+      "armament": "Slings",
+      "clash": "2",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Slings",
+        "Small"
+      ],
+      "cost": 12
+    },
+    {
+      "id": "mg-archers",
+      "name": "Skirmishers with bows",
+      "category": "Infantry",
+      "type": "Skirmishers (small)",
+      "armament": "Bows",
+      "clash": "2",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 12
+    },
+    {
+      "id": "mg-light-cavalry",
+      "name": "Greek-style light cavalry",
+      "category": "Cavalry",
+      "type": "Light cavalry (small)",
+      "armament": "Spears & javelins",
+      "clash": "5",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 17
+    },
+    {
+      "id": "mg-campanian-nobles",
+      "name": "Campanian noble medium cavalry",
+      "category": "Cavalry",
+      "type": "Medium cavalry (small)",
+      "armament": "Spears",
+      "clash": "5",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "4",
+      "special": [
+        "Drilled",
+        "Elite",
+        "Feigned Flight",
+        "Small"
+      ],
+      "cost": 23
+    },
+    {
+      "id": "mg-medium-cavalry",
+      "name": "Greek-style medium cavalry",
+      "category": "Cavalry",
+      "type": "Medium cavalry (small)",
+      "armament": "Spears & javelins",
+      "clash": "6",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 19
+    },
+    {
+      "id": "mg-campanian-guard",
+      "name": "Campanian Guard medium cavalry",
+      "category": "Cavalry",
+      "type": "Medium cavalry (small)",
+      "armament": "Spears",
+      "clash": "6",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "4",
+      "special": [
+        "Drilled",
+        "Elite",
+        "Stubborn",
+        "Small"
+      ],
+      "cost": 24
+    }
+  ],
+  "brigades": [
+    {
+      "id": "mg-division",
+      "name": "Division",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "mg-commander",
+      "slots": [
+        {
+          "label": "Infantry",
+          "unitIds": [
+            "mg-tyrant-guard",
+            "mg-citizen-hoplites",
+            "mg-hoplites",
+            "mg-campanians",
+            "mg-campanian-heavy",
+            "mg-levied-citizens",
+            "mg-tarentines",
+            "mg-light-infantry",
+            "mg-light-infantry-small"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Skirmishers",
+          "unitIds": [
+            "mg-skirmishers",
+            "mg-slingers",
+            "mg-archers"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Cavalry",
+          "unitIds": [
+            "mg-light-cavalry",
+            "mg-campanian-nobles",
+            "mg-medium-cavalry"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "maxBattalions": {
+        "max": 99,
+        "min": 4,
+        "countSlotIndices": [
+          0,
+          2
+        ],
+        "noun": "units other than skirmishers"
+      },
+      "atLeastAsMany": {
+        "unitIds": [
+          "mg-tyrant-guard",
+          "mg-citizen-hoplites",
+          "mg-hoplites",
+          "mg-campanians",
+          "mg-campanian-heavy",
+          "mg-levied-citizens",
+          "mg-tarentines",
+          "mg-light-infantry",
+          "mg-light-infantry-small"
+        ],
+        "asUnitIds": [
+          "mg-skirmishers",
+          "mg-slingers",
+          "mg-archers"
+        ],
+        "ratio": 2,
+        "label": "Up to half as many skirmishers as other infantry in the division"
+      },
+      "options": [
+        {
+          "id": "peloponnesians",
+          "label": "Peloponnesian mercenary hoplites",
+          "appliesTo": [
+            "mg-hoplites"
+          ],
+          "cost": 3,
+          "addSpecial": [
+            "Drilled"
+          ]
+        },
+        {
+          "id": "pila",
+          "label": "Pila",
+          "appliesTo": [
+            "mg-campanians"
+          ],
+          "cost": 3,
+          "addSpecial": [
+            "Pilum"
+          ]
+        },
+        {
+          "id": "tarentine-cavalry",
+          "label": "Tarentine light cavalry",
+          "appliesTo": [
+            "mg-light-cavalry"
+          ],
+          "cost": 3,
+          "addSpecial": [
+            "Drilled",
+            "Stubborn"
+          ],
+          "group": "origin"
+        },
+        {
+          "id": "campanian-cavalry",
+          "label": "Campanian light cavalry",
+          "appliesTo": [
+            "mg-light-cavalry"
+          ],
+          "cost": 4,
+          "addSpecial": [
+            "Elite",
+            "Feigned Flight"
+          ],
+          "group": "origin"
+        },
+        {
+          "id": "guard",
+          "label": "Campanian Guard",
+          "appliesTo": [
+            "mg-campanian-nobles"
+          ],
+          "swapTo": {
+            "mg-campanian-nobles": "mg-campanian-guard"
+          }
+        }
+      ]
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "mg-skirmishers",
+        "mg-slingers",
+        "mg-archers",
+        "mg-light-cavalry",
+        "mg-campanian-nobles",
+        "mg-medium-cavalry"
+      ],
+      "perUnitIds": [
+        "mg-tyrant-guard",
+        "mg-citizen-hoplites",
+        "mg-hoplites",
+        "mg-campanians",
+        "mg-campanian-heavy",
+        "mg-levied-citizens",
+        "mg-tarentines",
+        "mg-light-infantry",
+        "mg-light-infantry-small"
+      ],
+      "ratio": 2,
+      "each": 1,
+      "perLabel": "two infantry units (not skirmishers)",
+      "label": "other unit (skirmishers, cavalry, elephants or artillery)"
+    },
+    {
+      "capUnitIds": [
+        "mg-campanians",
+        "mg-campanian-heavy",
+        "mg-levied-citizens",
+        "mg-light-infantry",
+        "mg-light-infantry-small"
+      ],
+      "perUnitIds": [
+        "mg-tyrant-guard",
+        "mg-citizen-hoplites",
+        "mg-hoplites",
+        "mg-tarentines"
+      ],
+      "ratio": 1,
+      "each": 3,
+      "perLabel": "hoplites unit",
+      "label": "infantry units other than hoplites"
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "mg-tyrant-guard"
+      ],
+      "max": 1,
+      "label": "unit of Tyrant Guard hoplite heavy infantry"
+    },
+    {
+      "unitIds": [
+        "mg-archers"
+      ],
+      "max": 1,
+      "label": "unit of Skirmishers with bows"
+    },
+    {
+      "unitIds": [
+        "mg-campanian-nobles"
+      ],
+      "max": 1,
+      "label": "unit of Campanian noble medium cavalry"
+    },
+    {
+      "unitIds": [
+        "mg-light-cavalry",
+        "mg-campanian-nobles",
+        "mg-medium-cavalry"
+      ],
+      "share": {
+        "of": [
+          "mg-tyrant-guard",
+          "mg-citizen-hoplites",
+          "mg-hoplites",
+          "mg-campanians",
+          "mg-campanian-heavy",
+          "mg-levied-citizens",
+          "mg-tarentines",
+          "mg-light-infantry",
+          "mg-light-infantry-small",
+          "mg-skirmishers",
+          "mg-slingers",
+          "mg-archers",
+          "mg-light-cavalry",
+          "mg-campanian-nobles",
+          "mg-medium-cavalry"
+        ],
+        "fraction": 0.3333333333333333,
+        "ofLabel": "units in the army"
+      },
+      "label": "cavalry"
+    }
+  ],
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Support": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "generalLeadsBrigade": true,
+  "upgradesModelled": true,
+  "notes": [
+    "Each division needs at least four units other than skirmishers and a commander (Leadership 8, Fighting Value 2), and may hold up to half as many skirmishers as other infantry.",
+    "One commander is the army's general, with Fighting Value 3; he may be made a Mercenary Strategos, Leadership 9, for 25 points.",
+    "At least three quarters of the army's units must be infantry other than skirmishers, and up to a quarter may be cavalry; Campanian and Tarentine armies may have two thirds infantry and a third cavalry. The builder checks the Campanian and Tarentine shares: keep to the stricter ones for another city.",
+    "At least a quarter of the infantry (not skirmishers) must be hoplites; only Tarentines may count imitation phalangites as hoplites, which the builder allows for any army.",
+    "One unit of Tyrant Guard, one of archers and one of Campanian noble cavalry at most.",
+    "The book's shares of the army are checked as you build: \"at least\" shares as so many other units per unit of that kind, \"up to\" shares as a fraction of the army's units, rounding up."
+  ]
+}

@@ -1,0 +1,857 @@
+{
+  "id": "southern-central-italian",
+  "flagFile": "/flags/samnite-discs.svg",
+  "name": "Southern & Central Italian",
+  "blurb": "The Italian peoples from the Samnite Wars to Pyrrhus: Samnites and their Linen Legion, Oscans, Lucanians, Bruttians and Apulian horsemen.",
+  "units": [
+    {
+      "id": "sc-commander",
+      "name": "Division Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Commander (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "special": [
+            "Fighting Value 2, or 3 as the army's general"
+          ]
+        },
+        {
+          "label": "Samnite general (Leadership 9)",
+          "cost": 25,
+          "staffRating": 9,
+          "role": "general",
+          "special": [
+            "Fighting Value 3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sc-samnites",
+      "name": "Samnite medium infantry",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Spears",
+      "clash": "6",
+      "sustained": "6",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "cost": 23
+    },
+    {
+      "id": "sc-linen-legion",
+      "name": "Samnite Linen Legion medium infantry",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Spears",
+      "clash": "6",
+      "sustained": "6",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "special": [
+        "Stubborn"
+      ],
+      "cost": 24
+    },
+    {
+      "id": "sc-linen-legion-heavy",
+      "name": "Samnite Linen Legion heavy infantry",
+      "category": "Infantry",
+      "type": "Heavy infantry",
+      "armament": "Spears",
+      "clash": "7",
+      "sustained": "7",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Stubborn"
+      ],
+      "cost": 27
+    },
+    {
+      "id": "sc-samnite-light",
+      "name": "Samnite light infantry",
+      "category": "Infantry",
+      "type": "Light infantry",
+      "armament": "Javelins",
+      "clash": "5",
+      "sustained": "5",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "6",
+      "cost": 20
+    },
+    {
+      "id": "sc-samnite-light-small",
+      "name": "Samnite light infantry",
+      "category": "Infantry",
+      "type": "Light infantry (small)",
+      "armament": "Javelins",
+      "clash": "3",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 13
+    },
+    {
+      "id": "sc-samnite-skirmishers",
+      "name": "Samnite skirmishers",
+      "category": "Infantry",
+      "type": "Skirmishers (small)",
+      "armament": "Javelins",
+      "clash": "3",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 11
+    },
+    {
+      "id": "sc-samnite-slingers",
+      "name": "Samnite skirmishers with slings",
+      "category": "Infantry",
+      "type": "Skirmishers (small)",
+      "armament": "Slings",
+      "clash": "2",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Slings",
+        "Small"
+      ],
+      "cost": 12
+    },
+    {
+      "id": "sc-samnite-archers",
+      "name": "Samnite skirmishers with bows",
+      "category": "Infantry",
+      "type": "Skirmishers (small)",
+      "armament": "Bows",
+      "clash": "2",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 12
+    },
+    {
+      "id": "sc-samnite-light-cavalry",
+      "name": "Samnite light cavalry",
+      "category": "Cavalry",
+      "type": "Light cavalry (small)",
+      "armament": "Javelins",
+      "clash": "5",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 17
+    },
+    {
+      "id": "sc-samnite-nobles",
+      "name": "Samnite noble medium cavalry",
+      "category": "Cavalry",
+      "type": "Medium cavalry (small)",
+      "armament": "Javelins",
+      "clash": "6",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "4",
+      "special": [
+        "Drilled",
+        "Tough Fighters",
+        "Small"
+      ],
+      "cost": 22
+    },
+    {
+      "id": "sc-oscans",
+      "name": "Oscan medium infantry",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Spears",
+      "clash": "6",
+      "sustained": "6",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "cost": 23
+    },
+    {
+      "id": "sc-oscan-heavy",
+      "name": "Oscan heavy infantry",
+      "category": "Infantry",
+      "type": "Heavy infantry",
+      "armament": "Pila",
+      "clash": "7",
+      "sustained": "7",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Pilum"
+      ],
+      "cost": 29
+    },
+    {
+      "id": "sc-lucanians",
+      "name": "Lucanian, Apulian or Bruttian medium infantry",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Spears",
+      "clash": "6",
+      "sustained": "6",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "cost": 23
+    },
+    {
+      "id": "sc-lucanians-small",
+      "name": "Lucanian, Apulian or Bruttian medium infantry",
+      "category": "Infantry",
+      "type": "Medium infantry (small)",
+      "armament": "Spears",
+      "clash": "4",
+      "sustained": "4",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 16
+    },
+    {
+      "id": "sc-lucanian-light",
+      "name": "Lucanian, Apulian or Bruttian light infantry",
+      "category": "Infantry",
+      "type": "Light infantry",
+      "armament": "Javelins",
+      "clash": "5",
+      "sustained": "5",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "6",
+      "cost": 20
+    },
+    {
+      "id": "sc-lucanian-light-small",
+      "name": "Lucanian, Apulian or Bruttian light infantry",
+      "category": "Infantry",
+      "type": "Light infantry (small)",
+      "armament": "Javelins",
+      "clash": "3",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 13
+    },
+    {
+      "id": "sc-skirmishers",
+      "name": "Apulian or Bruttian skirmishers",
+      "category": "Infantry",
+      "type": "Skirmishers (small)",
+      "armament": "Javelins",
+      "clash": "3",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 11
+    },
+    {
+      "id": "sc-slingers",
+      "name": "Apulian or Bruttian skirmishers with slings",
+      "category": "Infantry",
+      "type": "Skirmishers (small)",
+      "armament": "Slings",
+      "clash": "2",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Slings",
+        "Small"
+      ],
+      "cost": 12
+    },
+    {
+      "id": "sc-archers",
+      "name": "Apulian or Bruttian skirmishers with bows",
+      "category": "Infantry",
+      "type": "Skirmishers (small)",
+      "armament": "Bows",
+      "clash": "2",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 12
+    },
+    {
+      "id": "sc-lucanian-skirmishers",
+      "name": "Lucanian skirmishers",
+      "category": "Infantry",
+      "type": "Skirmishers (small)",
+      "armament": "Javelins",
+      "clash": "3",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 11
+    },
+    {
+      "id": "sc-lucanian-light-cavalry",
+      "name": "Lucanian light cavalry",
+      "category": "Cavalry",
+      "type": "Light cavalry (small)",
+      "armament": "Javelins",
+      "clash": "5",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "4",
+      "special": [
+        "Feigned Flight",
+        "Small"
+      ],
+      "cost": 19
+    },
+    {
+      "id": "sc-apulian-light-cavalry",
+      "name": "Apulian light cavalry",
+      "category": "Cavalry",
+      "type": "Light cavalry (small)",
+      "armament": "Javelins",
+      "clash": "5",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "4",
+      "special": [
+        "Marauders",
+        "Small"
+      ],
+      "cost": 19
+    },
+    {
+      "id": "sc-apulian-cavalry",
+      "name": "Apulian medium cavalry",
+      "category": "Cavalry",
+      "type": "Medium cavalry (small)",
+      "armament": "Spears",
+      "clash": "6",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 19
+    },
+    {
+      "id": "sc-apulian-nobles",
+      "name": "Apulian noble heavy cavalry",
+      "category": "Cavalry",
+      "type": "Heavy cavalry (small)",
+      "armament": "Spears",
+      "clash": "7",
+      "sustained": "4",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Drilled",
+        "Tough Fighters",
+        "Small"
+      ],
+      "cost": 25
+    },
+    {
+      "id": "sc-oscan-long-spears",
+      "name": "Oscan heavy infantry with long spears",
+      "category": "Infantry",
+      "type": "Heavy infantry",
+      "armament": "Long spears",
+      "clash": "7",
+      "sustained": "7",
+      "shortRange": "3/0",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Long Spears",
+        "Phalanx"
+      ],
+      "cost": 32
+    },
+    {
+      "id": "sc-heavy-skirmishers",
+      "name": "Lucanian heavy skirmishers",
+      "category": "Infantry",
+      "type": "Skirmishers (small)",
+      "armament": "Javelins",
+      "clash": "3",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "4",
+      "special": [
+        "Brave",
+        "Small"
+      ],
+      "cost": 14
+    }
+  ],
+  "brigades": [
+    {
+      "id": "sc-division",
+      "name": "Division",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "sc-commander",
+      "slots": [
+        {
+          "label": "Infantry",
+          "unitIds": [
+            "sc-samnites",
+            "sc-linen-legion",
+            "sc-linen-legion-heavy",
+            "sc-samnite-light",
+            "sc-oscans",
+            "sc-oscan-heavy",
+            "sc-lucanians",
+            "sc-lucanians-small",
+            "sc-lucanian-light",
+            "sc-lucanian-light-small"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Skirmishers",
+          "unitIds": [
+            "sc-samnite-skirmishers",
+            "sc-samnite-slingers",
+            "sc-samnite-archers",
+            "sc-skirmishers",
+            "sc-slingers",
+            "sc-archers",
+            "sc-lucanian-skirmishers"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Cavalry",
+          "unitIds": [
+            "sc-samnite-light-cavalry",
+            "sc-samnite-nobles",
+            "sc-lucanian-light-cavalry",
+            "sc-apulian-light-cavalry",
+            "sc-apulian-cavalry",
+            "sc-apulian-nobles"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "maxBattalions": {
+        "max": 99,
+        "min": 4,
+        "countSlotIndices": [
+          0,
+          2
+        ],
+        "noun": "units other than skirmishers"
+      },
+      "atLeastAsMany": {
+        "unitIds": [
+          "sc-samnites",
+          "sc-linen-legion",
+          "sc-linen-legion-heavy",
+          "sc-samnite-light",
+          "sc-oscans",
+          "sc-oscan-heavy",
+          "sc-lucanians",
+          "sc-lucanians-small",
+          "sc-lucanian-light",
+          "sc-lucanian-light-small"
+        ],
+        "asUnitIds": [
+          "sc-samnite-skirmishers",
+          "sc-samnite-slingers",
+          "sc-samnite-archers",
+          "sc-skirmishers",
+          "sc-slingers",
+          "sc-archers",
+          "sc-lucanian-skirmishers"
+        ],
+        "ratio": 2,
+        "label": "Up to half as many skirmishers as other infantry in the division"
+      },
+      "options": [
+        {
+          "id": "samnite-light-small",
+          "label": "Small unit",
+          "appliesTo": [
+            "sc-samnite-light"
+          ],
+          "swapTo": {
+            "sc-samnite-light": "sc-samnite-light-small"
+          },
+          "group": "size"
+        },
+        {
+          "id": "samnite-pila",
+          "label": "Pila",
+          "appliesTo": [
+            "sc-samnites"
+          ],
+          "cost": 3,
+          "addSpecial": [
+            "Pilum"
+          ],
+          "limit": {
+            "armyWide": true,
+            "share": {
+              "unitIds": [
+                "sc-samnites"
+              ],
+              "fraction": 0.5
+            }
+          }
+        },
+        {
+          "id": "linen-pila",
+          "label": "Pila",
+          "appliesTo": [
+            "sc-linen-legion",
+            "sc-linen-legion-heavy"
+          ],
+          "cost": 3,
+          "addSpecial": [
+            "Pilum"
+          ]
+        },
+        {
+          "id": "light-drilled",
+          "label": "Drilled",
+          "appliesTo": [
+            "sc-samnite-light"
+          ],
+          "cost": 3,
+          "addSpecial": [
+            "Drilled"
+          ]
+        },
+        {
+          "id": "light-tough",
+          "label": "Tough Fighters",
+          "appliesTo": [
+            "sc-samnite-light"
+          ],
+          "cost": 1,
+          "addSpecial": [
+            "Tough Fighters"
+          ]
+        },
+        {
+          "id": "light-pila",
+          "label": "Pila",
+          "appliesTo": [
+            "sc-samnite-light"
+          ],
+          "cost": 3,
+          "addSpecial": [
+            "Pilum"
+          ],
+          "limit": {
+            "armyWide": true,
+            "share": {
+              "unitIds": [
+                "sc-samnite-light"
+              ],
+              "fraction": 0.5
+            }
+          }
+        },
+        {
+          "id": "oscan-pila",
+          "label": "Pila",
+          "appliesTo": [
+            "sc-oscans"
+          ],
+          "cost": 3,
+          "addSpecial": [
+            "Pilum"
+          ]
+        },
+        {
+          "id": "picked-men",
+          "label": "Picked men",
+          "appliesTo": [
+            "sc-oscans"
+          ],
+          "cost": 4,
+          "addSpecial": [
+            "Drilled",
+            "Tough Fighters"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          }
+        },
+        {
+          "id": "long-spears",
+          "label": "Long spears instead of pila",
+          "appliesTo": [
+            "sc-oscan-heavy"
+          ],
+          "swapTo": {
+            "sc-oscan-heavy": "sc-oscan-long-spears"
+          }
+        },
+        {
+          "id": "heavy-skirmishers",
+          "label": "Heavy skirmishers",
+          "appliesTo": [
+            "sc-lucanian-skirmishers"
+          ],
+          "swapTo": {
+            "sc-lucanian-skirmishers": "sc-heavy-skirmishers"
+          },
+          "limit": {
+            "max": 2,
+            "armyWide": true
+          }
+        }
+      ]
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "sc-samnite-skirmishers",
+        "sc-samnite-slingers",
+        "sc-samnite-archers",
+        "sc-skirmishers",
+        "sc-slingers",
+        "sc-archers",
+        "sc-lucanian-skirmishers",
+        "sc-samnite-light-cavalry",
+        "sc-samnite-nobles",
+        "sc-lucanian-light-cavalry",
+        "sc-apulian-light-cavalry",
+        "sc-apulian-cavalry",
+        "sc-apulian-nobles"
+      ],
+      "perUnitIds": [
+        "sc-samnites",
+        "sc-linen-legion",
+        "sc-linen-legion-heavy",
+        "sc-samnite-light",
+        "sc-oscans",
+        "sc-oscan-heavy",
+        "sc-lucanians",
+        "sc-lucanians-small",
+        "sc-lucanian-light",
+        "sc-lucanian-light-small"
+      ],
+      "ratio": 2,
+      "each": 1,
+      "perLabel": "two infantry units (not skirmishers)",
+      "label": "other unit (skirmishers, cavalry, elephants or artillery)"
+    },
+    {
+      "capUnitIds": [
+        "sc-samnites",
+        "sc-linen-legion",
+        "sc-linen-legion-heavy",
+        "sc-oscans",
+        "sc-oscan-heavy",
+        "sc-lucanians",
+        "sc-lucanians-small"
+      ],
+      "perUnitIds": [
+        "sc-samnite-light",
+        "sc-lucanian-light",
+        "sc-lucanian-light-small"
+      ],
+      "ratio": 1,
+      "each": 3,
+      "perLabel": "light infantry unit",
+      "label": "infantry units other than light infantry"
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "sc-samnite-archers"
+      ],
+      "max": 1,
+      "label": "unit of Samnite skirmishers with bows"
+    },
+    {
+      "unitIds": [
+        "sc-samnite-nobles"
+      ],
+      "max": 1,
+      "label": "unit of Samnite noble medium cavalry"
+    },
+    {
+      "unitIds": [
+        "sc-oscan-heavy"
+      ],
+      "max": 1,
+      "label": "unit of Oscan heavy infantry"
+    },
+    {
+      "unitIds": [
+        "sc-archers"
+      ],
+      "max": 1,
+      "label": "unit of Apulian or Bruttian skirmishers with bows"
+    },
+    {
+      "unitIds": [
+        "sc-apulian-nobles"
+      ],
+      "max": 1,
+      "label": "unit of Apulian noble heavy cavalry"
+    },
+    {
+      "unitIds": [
+        "sc-samnite-light-cavalry",
+        "sc-samnite-nobles",
+        "sc-lucanian-light-cavalry",
+        "sc-apulian-light-cavalry",
+        "sc-apulian-cavalry",
+        "sc-apulian-nobles"
+      ],
+      "share": {
+        "of": [
+          "sc-samnites",
+          "sc-linen-legion",
+          "sc-linen-legion-heavy",
+          "sc-samnite-light",
+          "sc-oscans",
+          "sc-oscan-heavy",
+          "sc-lucanians",
+          "sc-lucanians-small",
+          "sc-lucanian-light",
+          "sc-lucanian-light-small",
+          "sc-samnite-skirmishers",
+          "sc-samnite-slingers",
+          "sc-samnite-archers",
+          "sc-skirmishers",
+          "sc-slingers",
+          "sc-archers",
+          "sc-lucanian-skirmishers",
+          "sc-samnite-light-cavalry",
+          "sc-samnite-nobles",
+          "sc-lucanian-light-cavalry",
+          "sc-apulian-light-cavalry",
+          "sc-apulian-cavalry",
+          "sc-apulian-nobles"
+        ],
+        "fraction": 0.3333333333333333,
+        "ofLabel": "units in the army"
+      },
+      "label": "cavalry"
+    }
+  ],
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Support": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "generalLeadsBrigade": true,
+  "upgradesModelled": true,
+  "notes": [
+    "Each division needs at least four units other than skirmishers and a commander (Leadership 8, Fighting Value 2), and may hold up to half as many skirmishers as other infantry.",
+    "One commander is the army's general, with Fighting Value 3. If at least half the army is Samnite units, he may be a Samnite, Leadership 9, for 25 points; the builder leaves that to you.",
+    "At least two thirds of the army's units must be infantry other than skirmishers, and at least a quarter of those light infantry. Up to a third may be cavalry.",
+    "Up to half the Samnite medium infantry and half the Samnite light infantry may take pila; one Oscan unit may be picked men, and up to two units of Lucanian skirmishers heavy skirmishers.",
+    "The book's shares of the army are checked as you build: \"at least\" shares as so many other units per unit of that kind, \"up to\" shares as a fraction of the army's units, rounding up."
+  ]
+}

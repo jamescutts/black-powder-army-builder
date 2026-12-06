@@ -124,6 +124,19 @@ import okScotsIrish from "./supplements/once-and-future-king/nations/scots-irish
 import okWelsh from "./supplements/once-and-future-king/nations/welsh.json";
 import okRomans from "./supplements/once-and-future-king/nations/romans.json";
 import okPerfidiousAlliance from "./supplements/once-and-future-king/nations/perfidious-alliance.json";
+import pyrrhicWarsSupplement from "./supplements/the-pyrrhic-wars/supplement.json";
+import pwMacedonianSuccessors from "./supplements/the-pyrrhic-wars/nations/macedonian-successors.json";
+import pwEarlyEpirote from "./supplements/the-pyrrhic-wars/nations/early-epirote.json";
+import pwSouthernIllyrian from "./supplements/the-pyrrhic-wars/nations/southern-illyrian-kingdoms.json";
+import pwPyrrhusInItaly from "./supplements/the-pyrrhic-wars/nations/pyrrhus-in-italy.json";
+import pwRepublicanRoman from "./supplements/the-pyrrhic-wars/nations/republican-roman.json";
+import pwMagnaGraecia from "./supplements/the-pyrrhic-wars/nations/magna-graecia.json";
+import pwSouthernCentralItalian from "./supplements/the-pyrrhic-wars/nations/southern-central-italian.json";
+import pwSicilianPyrrhic from "./supplements/the-pyrrhic-wars/nations/sicilian-pyrrhic.json";
+import pwCarthaginian from "./supplements/the-pyrrhic-wars/nations/carthaginian.json";
+import pwSyracusan from "./supplements/the-pyrrhic-wars/nations/syracusan.json";
+import pwLatePyrrhic from "./supplements/the-pyrrhic-wars/nations/late-pyrrhic.json";
+import pwAntigonid from "./supplements/the-pyrrhic-wars/nations/antigonid.json";
 
 type NationSource = Omit<Nation, "supplementId">;
 
@@ -155,6 +168,7 @@ export const allSupplements: Supplement[] = [
   warsOfTheSamuraiSupplement as Supplement,
   warsOfTheRosesSupplement as Supplement,
   onceAndFutureKingSupplement as Supplement,
+  pyrrhicWarsSupplement as Supplement,
 ];
 
 /** The supplements listed for everyone: in the picker, on the home page, in search and the sitemap */
@@ -279,6 +293,21 @@ const onceAndFutureKingNations = withSupplement("once-and-future-king", [
   okPerfidiousAlliance,
 ] as unknown as NationSource[]);
 
+const pyrrhicWarsNations = withSupplement("the-pyrrhic-wars", [
+  pwMacedonianSuccessors,
+  pwEarlyEpirote,
+  pwSouthernIllyrian,
+  pwPyrrhusInItaly,
+  pwRepublicanRoman,
+  pwMagnaGraecia,
+  pwSouthernCentralItalian,
+  pwSicilianPyrrhic,
+  pwCarthaginian,
+  pwSyracusan,
+  pwLatePyrrhic,
+  pwAntigonid,
+] as unknown as NationSource[]);
+
 /** Every army list, those of supplements in preview included */
 export const allNations: Nation[] = [
   ...clashOfEaglesNations,
@@ -291,6 +320,7 @@ export const allNations: Nation[] = [
   ...warsOfTheSamuraiNations,
   ...warsOfTheRosesNations,
   ...onceAndFutureKingNations,
+  ...pyrrhicWarsNations,
 ];
 
 /** The army lists listed for everyone: not those of a supplement in preview */
@@ -325,14 +355,6 @@ export const upcomingSupplements: Supplement[] = [
     blurb: "Hail Caesar supplement covering the Peloponnesian War, 431-404 BC: Athens and the Delian League against Sparta and the Peloponnesian League.",
     year: -431,
     link: { label: "The Peloponnesian War at Warlord Games", url: "https://store.warlordgames.com/products/the-peloponnesian-war-hail-caesar-supplement-with-pericles-book-miniature" },
-  },
-  {
-    id: "the-pyrrhic-wars",
-    ruleset: "hail-caesar",
-    name: "The Pyrrhic Wars",
-    blurb: "Hail Caesar supplement covering the campaigns of Pyrrhus of Epirus, 280-275 BC, against the young Roman Republic and his other enemies.",
-    year: -280,
-    link: { label: "The Pyrrhic Wars at Warlord Games", url: "https://store.warlordgames.com/products/the-pyrrhic-wars-hail-caesar-supplement-with-pyrrhus-on-foot-book-miniature" },
   },
   {
     id: "romes-conquest-of-the-east",

@@ -1,0 +1,800 @@
+{
+  "id": "sicilian-pyrrhic",
+  "flagFile": "/flags/epirus-thunderbolt.svg",
+  "name": "Sicilian Pyrrhic",
+  "blurb": "Pyrrhus in Sicily: a small core of his veterans with the Greek cities' hoplites, mercenaries and the Syracusan siege train, against Carthage.",
+  "units": [
+    {
+      "id": "sp-commander",
+      "name": "Division Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Commander (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "special": [
+            "Fighting Value 2, or 3 as the army's general"
+          ]
+        },
+        {
+          "label": "General (Leadership 9)",
+          "cost": 25,
+          "staffRating": 9,
+          "role": "general",
+          "special": [
+            "Fighting Value 3"
+          ]
+        },
+        {
+          "label": "Pyrrhus of Epirus (Leadership 10)",
+          "name": "Pyrrhus of Epirus",
+          "cost": 50,
+          "staffRating": 10,
+          "role": "general",
+          "famous": true,
+          "special": [
+            "Fighting Value 4",
+            "I'll Make Them Brave: once a game he may give a rally order as a division order, without moving to join a unit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sp-macedonian-veterans",
+      "name": "Macedonian veteran phalangites",
+      "category": "Infantry",
+      "type": "Heavy infantry",
+      "armament": "Pikes",
+      "clash": "7",
+      "sustained": "7",
+      "shortRange": "3/0",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Drilled",
+        "Phalanx",
+        "Pikes",
+        "Stubborn"
+      ],
+      "cost": 36
+    },
+    {
+      "id": "sp-epirote-veterans",
+      "name": "Epirote veteran phalangites",
+      "category": "Infantry",
+      "type": "Heavy infantry",
+      "armament": "Pikes",
+      "clash": "7",
+      "sustained": "7",
+      "shortRange": "3/0",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Drilled",
+        "Phalanx",
+        "Pikes"
+      ],
+      "cost": 35
+    },
+    {
+      "id": "sp-phalangites",
+      "name": "Epirote phalangites",
+      "category": "Infantry",
+      "type": "Heavy infantry",
+      "armament": "Pikes",
+      "clash": "7",
+      "sustained": "7",
+      "shortRange": "3/0",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Phalanx",
+        "Pikes"
+      ],
+      "cost": 32
+    },
+    {
+      "id": "sp-tarentines",
+      "name": "Tarentine imitation phalangites",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Pikes",
+      "clash": "6",
+      "sustained": "6",
+      "shortRange": "3/0",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "special": [
+        "Levy",
+        "Phalanx",
+        "Pikes"
+      ],
+      "cost": 26
+    },
+    {
+      "id": "sp-hoplites",
+      "name": "Greek mercenary hoplites",
+      "category": "Infantry",
+      "type": "Heavy infantry",
+      "armament": "Long spears",
+      "clash": "7",
+      "sustained": "7",
+      "shortRange": "3/0",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Phalanx",
+        "Long Spears"
+      ],
+      "cost": 32
+    },
+    {
+      "id": "sp-citizen-hoplites",
+      "name": "Citizen hoplite medium infantry",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Long spears",
+      "clash": "6",
+      "sustained": "6",
+      "shortRange": "3/0",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "special": [
+        "Long Spears",
+        "Phalanx"
+      ],
+      "cost": 29
+    },
+    {
+      "id": "sp-italians",
+      "name": "Italian mercenary medium infantry",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Spears",
+      "clash": "6",
+      "sustained": "6",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "cost": 23
+    },
+    {
+      "id": "sp-syracusans",
+      "name": "Syracusan citizen hoplite medium infantry",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Long spears",
+      "clash": "6",
+      "sustained": "6",
+      "shortRange": "3/0",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Levy",
+        "Long Spears",
+        "Phalanx"
+      ],
+      "cost": 27
+    },
+    {
+      "id": "sp-italian-light",
+      "name": "Italian mercenary light infantry",
+      "category": "Infantry",
+      "type": "Light infantry",
+      "armament": "Javelins",
+      "clash": "5",
+      "sustained": "5",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "6",
+      "cost": 20
+    },
+    {
+      "id": "sp-italian-light-small",
+      "name": "Italian mercenary light infantry",
+      "category": "Infantry",
+      "type": "Light infantry (small)",
+      "armament": "Javelins",
+      "clash": "3",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 13
+    },
+    {
+      "id": "sp-skirmishers",
+      "name": "Skirmishers",
+      "category": "Infantry",
+      "type": "Skirmishers (small)",
+      "armament": "Javelins",
+      "clash": "3",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 11
+    },
+    {
+      "id": "sp-archers",
+      "name": "Skirmishers with bows",
+      "category": "Infantry",
+      "type": "Skirmishers (small)",
+      "armament": "Bows",
+      "clash": "2",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 12
+    },
+    {
+      "id": "sp-slingers",
+      "name": "Skirmishers with slings",
+      "category": "Infantry",
+      "type": "Skirmishers (small)",
+      "armament": "Slings",
+      "clash": "2",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Slings",
+        "Small"
+      ],
+      "cost": 12
+    },
+    {
+      "id": "sp-medium-cavalry",
+      "name": "Epirote medium cavalry",
+      "category": "Cavalry",
+      "type": "Medium cavalry",
+      "armament": "Spears & javelins",
+      "clash": "8",
+      "sustained": "5",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "special": [
+        "Drilled",
+        "Elite"
+      ],
+      "cost": 33
+    },
+    {
+      "id": "sp-heavy-cavalry",
+      "name": "Epirote heavy cavalry",
+      "category": "Cavalry",
+      "type": "Heavy cavalry",
+      "armament": "Spears & javelins",
+      "clash": "9",
+      "sustained": "6",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Drilled",
+        "Elite"
+      ],
+      "cost": 36
+    },
+    {
+      "id": "sp-thessalian-cavalry",
+      "name": "Thessalian medium cavalry",
+      "category": "Cavalry",
+      "type": "Medium cavalry",
+      "armament": "Spears & javelins",
+      "clash": "8",
+      "sustained": "5",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "special": [
+        "Drilled"
+      ],
+      "cost": 30
+    },
+    {
+      "id": "sp-thessalian-light-cavalry",
+      "name": "Thessalian light cavalry",
+      "category": "Cavalry",
+      "type": "Light cavalry (small)",
+      "armament": "Javelins",
+      "clash": "5",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "4",
+      "special": [
+        "Drilled",
+        "Small"
+      ],
+      "cost": 19
+    },
+    {
+      "id": "sp-elephants",
+      "name": "Elephants with javelin-armed crew",
+      "category": "Support",
+      "type": "Elephants",
+      "armament": "Javelins",
+      "clash": "4",
+      "sustained": "3",
+      "shortRange": "1",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Elephant"
+      ],
+      "cost": 23
+    },
+    {
+      "id": "sp-gastraphetes",
+      "name": "Gastraphetes-armed troops (light artillery)",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "Gastraphetes",
+      "clash": "1",
+      "sustained": "1",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "0",
+      "stamina": "3",
+      "cost": 15
+    },
+    {
+      "id": "sp-onagers",
+      "name": "Medium artillery onagers",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "Onagers",
+      "clash": "1",
+      "sustained": "1",
+      "shortRange": "0",
+      "longRange": "3",
+      "morale": "0",
+      "stamina": "3",
+      "cost": 20
+    },
+    {
+      "id": "sp-heavy-cavalry-kontos",
+      "name": "Epirote heavy cavalry with kontos",
+      "category": "Cavalry",
+      "type": "Heavy cavalry",
+      "armament": "Kontos",
+      "clash": "9",
+      "sustained": "6",
+      "shortRange": "3/0",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Drilled",
+        "Elite",
+        "Kontos"
+      ],
+      "cost": 39
+    },
+    {
+      "id": "sp-thessalian-cavalry-kontos",
+      "name": "Thessalian medium cavalry with kontos",
+      "category": "Cavalry",
+      "type": "Medium cavalry",
+      "armament": "Kontos",
+      "clash": "8",
+      "sustained": "5",
+      "shortRange": "3/0",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "special": [
+        "Drilled",
+        "Kontos"
+      ],
+      "cost": 33
+    }
+  ],
+  "brigades": [
+    {
+      "id": "sp-division",
+      "name": "Division",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "sp-commander",
+      "slots": [
+        {
+          "label": "Infantry",
+          "unitIds": [
+            "sp-macedonian-veterans",
+            "sp-epirote-veterans",
+            "sp-phalangites",
+            "sp-tarentines",
+            "sp-hoplites",
+            "sp-citizen-hoplites",
+            "sp-italians",
+            "sp-syracusans",
+            "sp-italian-light"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Skirmishers",
+          "unitIds": [
+            "sp-skirmishers",
+            "sp-archers",
+            "sp-slingers"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Cavalry",
+          "unitIds": [
+            "sp-medium-cavalry",
+            "sp-heavy-cavalry",
+            "sp-thessalian-cavalry",
+            "sp-thessalian-light-cavalry"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Elephants and artillery",
+          "unitIds": [
+            "sp-elephants",
+            "sp-gastraphetes",
+            "sp-onagers"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "maxBattalions": {
+        "max": 99,
+        "min": 4,
+        "countSlotIndices": [
+          0,
+          2,
+          3
+        ],
+        "noun": "units other than skirmishers"
+      },
+      "atLeastAsMany": {
+        "unitIds": [
+          "sp-macedonian-veterans",
+          "sp-epirote-veterans",
+          "sp-phalangites",
+          "sp-tarentines",
+          "sp-hoplites",
+          "sp-citizen-hoplites",
+          "sp-italians",
+          "sp-syracusans",
+          "sp-italian-light"
+        ],
+        "asUnitIds": [
+          "sp-skirmishers",
+          "sp-archers",
+          "sp-slingers"
+        ],
+        "ratio": 2,
+        "label": "Up to half as many skirmishers as other infantry in the division"
+      },
+      "options": [
+        {
+          "id": "italian-light-small",
+          "label": "Small unit",
+          "appliesTo": [
+            "sp-italian-light"
+          ],
+          "swapTo": {
+            "sp-italian-light": "sp-italian-light-small"
+          },
+          "group": "size"
+        },
+        {
+          "id": "peloponnesians",
+          "label": "Peloponnesian mercenary hoplites",
+          "appliesTo": [
+            "sp-hoplites"
+          ],
+          "cost": 3,
+          "addSpecial": [
+            "Drilled"
+          ]
+        },
+        {
+          "id": "samnites",
+          "label": "Samnite mercenaries",
+          "appliesTo": [
+            "sp-italian-light"
+          ],
+          "cost": 1,
+          "addSpecial": [
+            "Tough Fighters"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          }
+        },
+        {
+          "id": "balearics",
+          "label": "Balearic slingers",
+          "appliesTo": [
+            "sp-slingers"
+          ],
+          "cost": 2,
+          "addSpecial": [
+            "Marksmen"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          }
+        },
+        {
+          "id": "kontos",
+          "label": "Kontos",
+          "appliesTo": [
+            "sp-heavy-cavalry",
+            "sp-thessalian-cavalry"
+          ],
+          "swapTo": {
+            "sp-heavy-cavalry": "sp-heavy-cavalry-kontos",
+            "sp-thessalian-cavalry": "sp-thessalian-cavalry-kontos"
+          }
+        }
+      ]
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "sp-skirmishers",
+        "sp-archers",
+        "sp-slingers",
+        "sp-medium-cavalry",
+        "sp-heavy-cavalry",
+        "sp-thessalian-cavalry",
+        "sp-thessalian-light-cavalry",
+        "sp-elephants",
+        "sp-gastraphetes",
+        "sp-onagers"
+      ],
+      "perUnitIds": [
+        "sp-macedonian-veterans",
+        "sp-epirote-veterans",
+        "sp-phalangites",
+        "sp-tarentines",
+        "sp-hoplites",
+        "sp-citizen-hoplites",
+        "sp-italians",
+        "sp-syracusans",
+        "sp-italian-light"
+      ],
+      "ratio": 3,
+      "each": 1,
+      "perLabel": "three infantry units (not skirmishers)",
+      "label": "other unit (skirmishers, cavalry, elephants or artillery)"
+    },
+    {
+      "capUnitIds": [
+        "sp-hoplites",
+        "sp-citizen-hoplites",
+        "sp-italians",
+        "sp-syracusans",
+        "sp-italian-light"
+      ],
+      "perUnitIds": [
+        "sp-macedonian-veterans",
+        "sp-epirote-veterans",
+        "sp-phalangites",
+        "sp-tarentines"
+      ],
+      "ratio": 1,
+      "each": 3,
+      "perLabel": "pike phalanx unit",
+      "label": "infantry units other than pike phalanx"
+    },
+    {
+      "capUnitIds": [
+        "sp-macedonian-veterans",
+        "sp-epirote-veterans",
+        "sp-phalangites",
+        "sp-tarentines",
+        "sp-hoplites",
+        "sp-citizen-hoplites",
+        "sp-italians",
+        "sp-syracusans"
+      ],
+      "perUnitIds": [
+        "sp-italian-light"
+      ],
+      "ratio": 1,
+      "each": 3,
+      "perLabel": "light infantry unit",
+      "label": "infantry units other than light infantry"
+    },
+    {
+      "capUnitIds": [
+        "sp-medium-cavalry",
+        "sp-heavy-cavalry",
+        "sp-thessalian-cavalry"
+      ],
+      "perUnitIds": [
+        "sp-thessalian-light-cavalry"
+      ],
+      "ratio": 1,
+      "each": 1,
+      "perLabel": "light cavalry unit",
+      "label": "cavalry unit other than light cavalry"
+    },
+    {
+      "capUnitIds": [
+        "sp-onagers"
+      ],
+      "perUnitIds": [
+        "sp-gastraphetes"
+      ],
+      "ratio": 1,
+      "each": 1,
+      "perLabel": "light artillery unit",
+      "label": "medium artillery unit"
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "sp-macedonian-veterans"
+      ],
+      "max": 1,
+      "label": "unit of Macedonian veteran phalangites"
+    },
+    {
+      "unitIds": [
+        "sp-epirote-veterans"
+      ],
+      "max": 1,
+      "label": "unit of Epirote veteran phalangites"
+    },
+    {
+      "unitIds": [
+        "sp-archers"
+      ],
+      "max": 1,
+      "label": "unit of Skirmishers with bows"
+    },
+    {
+      "unitIds": [
+        "sp-heavy-cavalry"
+      ],
+      "max": 1,
+      "label": "unit of Epirote heavy cavalry"
+    },
+    {
+      "unitIds": [
+        "sp-medium-cavalry",
+        "sp-heavy-cavalry",
+        "sp-thessalian-cavalry",
+        "sp-thessalian-light-cavalry"
+      ],
+      "share": {
+        "of": [
+          "sp-macedonian-veterans",
+          "sp-epirote-veterans",
+          "sp-phalangites",
+          "sp-tarentines",
+          "sp-hoplites",
+          "sp-citizen-hoplites",
+          "sp-italians",
+          "sp-syracusans",
+          "sp-italian-light",
+          "sp-skirmishers",
+          "sp-archers",
+          "sp-slingers",
+          "sp-medium-cavalry",
+          "sp-heavy-cavalry",
+          "sp-thessalian-cavalry",
+          "sp-thessalian-light-cavalry",
+          "sp-elephants",
+          "sp-gastraphetes",
+          "sp-onagers"
+        ],
+        "fraction": 0.2,
+        "ofLabel": "units in the army"
+      },
+      "label": "cavalry"
+    },
+    {
+      "unitIds": [
+        "sp-elephants"
+      ],
+      "max": 1,
+      "label": "elephant unit"
+    },
+    {
+      "unitIds": [
+        "sp-gastraphetes",
+        "sp-onagers"
+      ],
+      "max": 5,
+      "label": "artillery units"
+    },
+    {
+      "unitIds": [
+        "sp-slingers"
+      ],
+      "share": {
+        "of": [
+          "sp-skirmishers",
+          "sp-slingers",
+          "sp-archers"
+        ],
+        "fraction": 0.5,
+        "ofLabel": "skirmisher units"
+      },
+      "label": "units of skirmishers with slings"
+    }
+  ],
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Support": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "generalLeadsBrigade": true,
+  "upgradesModelled": true,
+  "notes": [
+    "Each division needs at least four units other than skirmishers and a commander (Leadership 8, Fighting Value 2), and may hold up to half as many skirmishers as other infantry.",
+    "One commander is the army's general, with Fighting Value 3; he may be raised to Leadership 9 for 25 points.",
+    "Or the army may be led by Pyrrhus himself, for 50 points (page 17).",
+    "At least three quarters of the army's units must be infantry other than skirmishers; at least a quarter of those pike phalanx, and a quarter light infantry.",
+    "Up to a fifth of the army may be cavalry, at least half of it light cavalry. One elephant unit at most, and up to five artillery units, at least half of them light (gastraphetes).",
+    "One unit each of Macedonian and Epirote veteran phalangites and of Epirote heavy cavalry at most. One skirmisher unit may have bows, and up to half slings (one of them Balearic).",
+    "The Thessalian medium cavalry take the kontos all or none: every unit, or none.",
+    "The book's shares of the army are checked as you build: \"at least\" shares as so many other units per unit of that kind, \"up to\" shares as a fraction of the army's units, rounding up."
+  ]
+}
