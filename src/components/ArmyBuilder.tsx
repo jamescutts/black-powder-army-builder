@@ -40,6 +40,7 @@ import { nationForPeriod, rosterFlag } from "@/lib/periods";
 import { BrigadeBoard } from "@/components/BrigadeBoard";
 import { RosterBar, RosterPanel } from "@/components/RosterPanel";
 import { ForceOrgNotes } from "@/components/ForceOrgNotes";
+import { AlliedContingents } from "@/components/AlliedContingents";
 import {
   deleteList,
   duplicateList,
@@ -508,6 +509,9 @@ export function ArmyBuilder({ nationId, forceId }: { nationId: string; forceId?:
                 startCollapsed={Boolean(forceParam)}
                 missing={sourceForce?.missing}
               />
+              <div className="allies-wrap">
+                <AlliedContingents nation={periodNation} roster={roster} onChange={setRoster} />
+              </div>
             </Grid.Col>
             <Grid.Col span={{ base: 12, md: 5 }}>
               {/* An invisible copy of the "Army command" heading, so on wide screens the roster card's top

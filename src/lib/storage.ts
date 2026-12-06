@@ -3,7 +3,7 @@ import type { BrigadeType, Nation, UnitOption } from "@/data/types";
 import type { RosterRegimentInstance, RosterState, RosterUnitLine } from "@/types/army";
 import { newKey } from "@/lib/id";
 import { getForce } from "@/data/battles";
-import { nationHref } from "@/data";
+import { getNation, nationHref } from "@/data";
 import { regimentOptionsOf, unitOptionsOf } from "@/lib/options";
 
 // Saved army lists, kept in this browser's localStorage. Each list has its own id, so a nation can
@@ -319,13 +319,22 @@ function tidy(nation: Nation, saved: RosterState): RosterState | null {
     if (nation.generalLeadsBrigade && typeof saved.generalBrigadeKey === "string" && keys.has(saved.generalBrigadeKey)) {
       tidied.generalBrigadeKey = saved.generalBrigadeKey;
     }
+    // Its allied contingents, each tidied against its own list, while that list is still in the data
+    const allies = (Array.isArray(saved.allies) ? saved.allies : []).flatMap((c) => {
+      const ally = c && typeof c.nationId === "string" ? getNation(c.nationId) : undefined;
+      if (!ally || typeof c.key !== "string") return [];
+      const own = tidy(ally, { nationId: ally.id, armyName: "", period: c.period, commandItems: [], brigadeInstances: c.brigadeInstances ?? [] });
+      return own ? [{ key: c.key, nationId: ally.id, period: own.period, brigadeInstances: own.brigadeInstances }] : [];
+    });
+    if (allies.length) tidied.allies = allies;
     return tidied;
   } catch {
     return null;
   }
 }
 
-const isEmpty = (r: RosterState) => r.commandItems.length === 0 && r.brigadeInstances.length === 0 && !r.armyName.trim();
+const isEmpty = (r: RosterState) =>
+  r.commandItems.length === 0 && r.brigadeInstances.length === 0 && !r.allies?.length && !r.armyName.trim();
 
 /**
  * Saves the army as list `id`. A list with no units and no name isn't kept, so starting a new list and

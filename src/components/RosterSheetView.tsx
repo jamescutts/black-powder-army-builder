@@ -212,7 +212,7 @@ export function RosterSheetView({ sheet }: { sheet: RosterSheet }) {
         <div className="sheet-total-wrap">
           <span className="sheet-total">{sheet.points} pts</span>
           <span className="sheet-total-count">
-            {sheet.brigades.length} {sheet.brigadeWords[sheet.brigades.length === 1 ? 0 : 1]}
+            {sheet.brigadeCount} {sheet.brigadeWords[sheet.brigadeCount === 1 ? 0 : 1]}
           </span>
         </div>
       </header>
@@ -250,9 +250,22 @@ export function RosterSheetView({ sheet }: { sheet: RosterSheet }) {
         <BrigadeCard key={b.key} b={b} stats={sheet.stats} ratingWords={sheet.ratingWords} />
       ))}
 
+      {sheet.allyContingents.map((c) => (
+        <section key={c.key} className="sheet-allies">
+          <header className="sheet-allies-head">
+            {c.flag && <img src={c.flag} alt="" className="sheet-allies-flag" />}
+            <h3 className="sheet-card-title">{c.name}</h3>
+            <span className="sheet-card-pts">{c.points} pts</span>
+          </header>
+          {c.brigades.map((b) => (
+            <BrigadeCard key={b.key} b={b} stats={sheet.stats} ratingWords={sheet.ratingWords} />
+          ))}
+        </section>
+      ))}
+
       <div className="sheet-foot">
         <span>
-          {sheet.brigades.length} {sheet.brigadeWords[sheet.brigades.length === 1 ? 0 : 1]}
+          {sheet.brigadeCount} {sheet.brigadeWords[sheet.brigadeCount === 1 ? 0 : 1]}
         </span>
         <span className="sheet-foot-total">{sheet.points} pts total</span>
       </div>

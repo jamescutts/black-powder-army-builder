@@ -19,7 +19,8 @@ import {
 import { RosterViewModal } from "@/components/RosterViewModal";
 import { InstallCard } from "@/components/InstallCard";
 import { armyPortrait } from "@/lib/portraits";
-import { termsFor } from "@/data";
+import { getNation, termsFor } from "@/data";
+import { alliesOf } from "@/lib/allies";
 import { capital } from "@/data/rulesets";
 
 interface Props {
@@ -228,6 +229,83 @@ export function RosterBar({ nation, roster }: { nation: Nation; roster: RosterSt
   );
 }
 
+/** A roster's brigades, each with its commander and units: the army's own, or an allied contingent's */
+function RosterBrigades({ nation, roster }: { nation: Nation; roster: RosterState }) {
+  const free = freeLines(nation, roster);
+  const brigadeTotals = roster.brigadeInstances.map((instance) => ({
+    instance,
+    bt: nation.brigades.find((b) => b.id === instance.brigadeTypeId),
+    total: brigadeTotal(nation, instance, free),
+  }));
+  return (
+    <>
+    {brigadeTotals.map(({ instance, bt, total }) => {
+      const flatLines = instance.slotLines.flat();
+      if (!bt) return null;
+      return (
+        <div key={instance.key} className="roster-group">
+          <Group justify="space-between" wrap="nowrap">
+            <Text size="sm" fw={600} style={{ minWidth: 0 }}>
+              {instance.name?.trim() || bt.name}
+              {/* A named brigade still says what type it is */}
+              {instance.name?.trim() && (
+                <Text span size="xs" c="dimmed" fw={400}>
+                  {" "}
+                  · {bt.name}
+                </Text>
+              )}
+              {/* The general's own division, where he leads one */}
+              {nation.generalLeadsBrigade && !roster.asAlly && instance.key === roster.generalBrigadeKey && (
+                <Text span size="xs" c="brown.6" fw={400}>
+                  {" "}
+                  · {capital(termsFor(nation).armyCommander)}
+                </Text>
+              )}
+            </Text>
+            <Text size="xs" c="dimmed">
+              {total} pts
+            </Text>
+          </Group>
+          {instance.commanderLine && (
+            <LineList nation={nation} lines={[instance.commanderLine]} commander />
+          )}
+          {/* Regiment slots */}
+          {bt.slots.map((slot, slotIdx) => {
+            if (!slot.regiment) return null;
+            const regiments = instance.regimentSlots?.[slotIdx] ?? [];
+            if (regiments.length === 0) return null;
+            return regiments.map((reg, regIdx) => {
+              const regLines = reg.slotLines.flat();
+              if (regLines.length === 0) return null;
+              return (
+                <div key={reg.key} className="roster-regiment">
+                  <Text size="xs" fw={600} c="dimmed">
+                    {reg.name?.trim()
+                      ? `${reg.name.trim()} \u00b7 ${slot.regiment!.label} #${regIdx + 1}`
+                      : `${slot.regiment!.label} #${regIdx + 1}`}
+                    {regimentTags(bt, reg.options)}
+                  </Text>
+                  <LineList nation={nation} lines={regLines} ctx={{ bt, regimentOptions: reg.options, free }} />
+                </div>
+              );
+            });
+          })}
+          {/* Flat slot lines */}
+          {flatLines.length > 0 && (
+            <LineList nation={nation} lines={flatLines} ctx={{ bt, free }} roster={roster} />
+          )}
+          {flatLines.length === 0 && (instance.regimentSlots ?? []).every((r) => !r || r.length === 0) && (
+            <Text size="xs" c="dimmed" fs="italic">
+              No units yet
+            </Text>
+          )}
+        </div>
+      );
+    })}
+    </>
+  );
+}
+
 export function RosterPanel({ nation, roster, onRename }: Props) {
   const commandTotal = armyCommandTotal(nation, roster);
 
@@ -238,6 +316,9 @@ export function RosterPanel({ nation, roster, onRename }: Props) {
     total: brigadeTotal(nation, instance, free),
   }));
   const grandTotal = rosterTotal(nation, roster);
+  // The army's brigades, its allies' among them
+  const alliedCount = alliesOf(roster).reduce((n, a) => n + a.roster.brigadeInstances.length, 0);
+  const unitsOfArmy = roster.brigadeInstances.length + alliedCount;
   const period = rosterPeriod(nation, roster);
   const flag = rosterFlag(nation, roster);
   // A named commander's portrait, or the historical force's, with the flag on its corner, as the force cards have
@@ -369,69 +450,22 @@ export function RosterPanel({ nation, roster, onRename }: Props) {
               );
             })()}
 
-            {brigadeTotals.map(({ instance, bt, total }) => {
-              const flatLines = instance.slotLines.flat();
-              if (!bt) return null;
-              return (
-                <div key={instance.key} className="roster-group">
-                  <Group justify="space-between" wrap="nowrap">
-                    <Text size="sm" fw={600} style={{ minWidth: 0 }}>
-                      {instance.name?.trim() || bt.name}
-                      {/* A named brigade still says what type it is */}
-                      {instance.name?.trim() && (
-                        <Text span size="xs" c="dimmed" fw={400}>
-                          {" "}
-                          · {bt.name}
-                        </Text>
-                      )}
-                      {/* The general's own division, where he leads one */}
-                      {nation.generalLeadsBrigade && instance.key === roster.generalBrigadeKey && (
-                        <Text span size="xs" c="brown.6" fw={400}>
-                          {" "}
-                          · {capital(termsFor(nation).armyCommander)}
-                        </Text>
-                      )}
-                    </Text>
-                    <Text size="xs" c="dimmed">
-                      {total} pts
-                    </Text>
-                  </Group>
-                  {instance.commanderLine && (
-                    <LineList nation={nation} lines={[instance.commanderLine]} commander />
-                  )}
-                  {/* Regiment slots */}
-                  {bt.slots.map((slot, slotIdx) => {
-                    if (!slot.regiment) return null;
-                    const regiments = instance.regimentSlots?.[slotIdx] ?? [];
-                    if (regiments.length === 0) return null;
-                    return regiments.map((reg, regIdx) => {
-                      const regLines = reg.slotLines.flat();
-                      if (regLines.length === 0) return null;
-                      return (
-                        <div key={reg.key} className="roster-regiment">
-                          <Text size="xs" fw={600} c="dimmed">
-                            {reg.name?.trim()
-                              ? `${reg.name.trim()} \u00b7 ${slot.regiment!.label} #${regIdx + 1}`
-                              : `${slot.regiment!.label} #${regIdx + 1}`}
-                            {regimentTags(bt, reg.options)}
-                          </Text>
-                          <LineList nation={nation} lines={regLines} ctx={{ bt, regimentOptions: reg.options, free }} />
-                        </div>
-                      );
-                    });
-                  })}
-                  {/* Flat slot lines */}
-                  {flatLines.length > 0 && (
-                    <LineList nation={nation} lines={flatLines} ctx={{ bt, free }} roster={roster} />
-                  )}
-                  {flatLines.length === 0 && (instance.regimentSlots ?? []).every((r) => !r || r.length === 0) && (
-                    <Text size="xs" c="dimmed" fs="italic">
-                      No units yet
-                    </Text>
-                  )}
-                </div>
-              );
-            })}
+            <RosterBrigades nation={nation} roster={roster} />
+            {alliesOf(roster).map(({ contingent, nation: ally, roster: own }) => (
+              <div key={contingent.key} className="roster-allies">
+                <Group justify="space-between" wrap="nowrap">
+                  <Text size="sm" fw={700} c="brown.7">
+                    {getNation(contingent.nationId)?.name ?? ally.name} allies
+                  </Text>
+                  <Text size="xs" c="dimmed">
+                    {rosterTotal(ally, own)} pts
+                  </Text>
+                </Group>
+                <Stack gap="sm" mt={4}>
+                  <RosterBrigades nation={ally} roster={own} />
+                </Stack>
+              </div>
+            ))}
 
             {roster.commandItems.length === 0 && brigadeTotals.length === 0 && (
               <Text c="dimmed" size="sm">
@@ -444,8 +478,9 @@ export function RosterPanel({ nation, roster, onRename }: Props) {
         <Divider my="sm" />
         <Group justify="space-between">
           <Text size="sm" c="dimmed">
-            {roster.brigadeInstances.length}{" "}
-            {roster.brigadeInstances.length === 1 ? termsFor(nation).brigade : termsFor(nation).brigades}
+            {unitsOfArmy}{" "}
+            {unitsOfArmy === 1 ? termsFor(nation).brigade : termsFor(nation).brigades}
+            {alliedCount > 0 && ` (${alliedCount} allied)`}
           </Text>
           <Text fw={700}>{grandTotal} pts total</Text>
         </Group>

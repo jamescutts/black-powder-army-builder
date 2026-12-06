@@ -3794,3 +3794,45 @@ a.app-list-row:active {
 .force-portrait.commander-portrait > img {
   border-width: 1.5px;
 }
+
+/* Allied contingents: below the army's own brigades in the builder, each in a card of its own */
+.allies-wrap {
+  margin-top: var(--mantine-spacing-xl);
+}
+
+.ally-card {
+  border-top: 4px solid var(--mantine-color-brown-4);
+  background: rgba(255, 252, 244, 0.6);
+}
+
+.roster-allies {
+  padding-top: var(--mantine-spacing-xs);
+  border-top: 1px dashed rgba(107, 61, 23, 0.25);
+}
+
+/* On the sheet, a contingent's brigades sit under its own heading */
+.sheet-allies {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sheet-allies-head {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid rgba(107, 61, 23, 0.3);
+}
+
+.sheet-allies-head .sheet-card-pts {
+  margin-left: auto;
+}
+
+.sheet-allies-flag {
+  width: 22px;
+  height: 15px;
+  object-fit: cover;
+  border-radius: 2px;
+  align-self: center;
+}

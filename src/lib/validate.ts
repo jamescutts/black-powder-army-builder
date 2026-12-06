@@ -7,7 +7,8 @@ import type { RosterState, RosterUnitLine } from "@/types/army";
 import { limitInPeriod, unitPeriodBlocked } from "@/lib/periods";
 import { commanderLines, famousOf } from "@/lib/units";
 import { fractionText, shareOf } from "@/lib/fractions";
-import { brigadeTotal, rosterTotal } from "@/lib/points";
+import { brigadeTotal, ownTotal, rosterTotal } from "@/lib/points";
+import { alliesOf, allyChoices, allyRuleFor } from "@/lib/allies";
 import {
   resolveLine,
   attachRule,
@@ -94,7 +95,7 @@ function rulesIssues(nation: Nation, roster: RosterState): ValidationIssue[] {
   );
 
   const commandTotal = roster.commandItems.reduce((s, l) => s + l.qty, 0);
-  if (hasArmyCommandUnits && commandTotal === 0 && !nation.armyCommandOptional) {
+  if (hasArmyCommandUnits && commandTotal === 0 && !nation.armyCommandOptional && !roster.asAlly) {
     issues.push({
       level: "todo",
       message: `${commandLabel(nation)}: an ${termsFor(nation).armyCommander} is required`,
@@ -118,20 +119,23 @@ function rulesIssues(nation: Nation, roster: RosterState): ValidationIssue[] {
       if (!variant?.role) continue;
       const general = bi.key === roster.generalBrigadeKey;
       const who = variant.name ?? variant.label;
+      // An allied contingent's leader, in its first division, may be one (Fergus Mór leading the Scots allies)
       if (variant.role === "general" && !general) {
-        issues.push({ level: "error", brigadeKey: bi.key, message: `${who} can only lead as the ${termsFor(nation).armyCommander}` });
-      } else if (variant.role === "division" && general) {
+        const as = roster.asAlly ? "the allies' leader" : `the ${termsFor(nation).armyCommander}`;
+        issues.push({ level: "error", brigadeKey: bi.key, message: `${who} can only lead as ${as}` });
+      } else if (variant.role === "division" && general && !roster.asAlly) {
         issues.push({ level: "error", brigadeKey: bi.key, message: `"${who}" can't be the ${termsFor(nation).armyCommander}: pick another for him` });
       }
     }
   }
   // A list whose period (the Wars of the Roses' side) is picked before anything else
-  if (nation.periodChosenFirst && !nation.periods?.some((p) => p.id === roster.period)) {
+  if (nation.periodChosenFirst && !roster.asAlly && !nation.periods?.some((p) => p.id === roster.period)) {
     issues.push({ level: "todo", message: `${commandLabel(nation)}: choose a ${nation.periodWord ?? "period"}` });
   }
   // A general who leads a division of his own: which one, once there's a division to choose
   if (
     nation.generalLeadsBrigade &&
+    !roster.asAlly &&
     (!nation.periodChosenFirst || roster.period) &&
     !roster.brigadeInstances.some((b) => b.key === roster.generalBrigadeKey)
   ) {
@@ -736,7 +740,7 @@ function rulesIssues(nation: Nation, roster: RosterState): ValidationIssue[] {
         issues.push({
           level: "error",
           brigadeKey: bi.key,
-          message: `${ownOnly.label} may only be in the general's ${termsFor(nation).brigade} (have ${have})`,
+          message: `${ownOnly.label} may only be in the ${roster.asAlly ? "allies' leading" : "general's"} ${termsFor(nation).brigade} (have ${have})`,
         });
       }
     }
@@ -827,6 +831,77 @@ function rulesIssues(nation: Nation, roster: RosterState): ValidationIssue[] {
     }
   }
 
+  // ─── Allied contingents: each against its own list, and all within the army's allowance ───
+  if (!roster.asAlly) issues.push(...allyIssues(nation, roster));
+
+  return issues;
+}
+
+/**
+ * What an army's allied contingents break: each is checked against its own list (its issues named for the
+ * contingent, as its own cards in the builder show them), and together they're held to the main list's
+ * `alliesRules`, as a share of the army's points or, in Hail Caesar's books, of its divisions
+ */
+function allyIssues(nation: Nation, roster: RosterState): ValidationIssue[] {
+  const issues: ValidationIssue[] = [];
+  const allies = alliesOf(roster);
+  if (allies.length === 0) return issues;
+  const t = termsFor(nation);
+  const allowedIds = new Set(allyChoices(nation).map((n) => n.id));
+
+  for (const ally of allies) {
+    const label = `${ally.nation.name} allies`;
+    if (!allowedIds.has(ally.nation.id)) {
+      issues.push({ level: "error", message: `${label}: the ${nation.name} can't take them as allies` });
+    }
+    if (ally.roster.brigadeInstances.length === 0) {
+      issues.push({ level: "todo", message: `${label}: add a ${termsFor(ally.nation).brigade}` });
+    }
+    for (const issue of validateRoster(ally.nation, ally.roster)) {
+      const bi = issue.brigadeKey && ally.roster.brigadeInstances.find((b) => b.key === issue.brigadeKey);
+      const type = bi ? (ally.nation.brigades.find((b) => b.id === bi.brigadeTypeId)?.name ?? "") : "";
+      const text = bi
+        ? `${brigadeDisplayName(ally.nation, ally.roster, bi.key)}: ${brigadeIssueText(issue.message, type)}`
+        : issue.message;
+      issues.push({ level: issue.level, message: `${label} · ${text}` });
+    }
+  }
+
+  // The allowance, rule by rule: each contingent counts under the rule it joins by
+  const total = rosterTotal(nation, roster);
+  const brigades = roster.brigadeInstances.length + allies.reduce((n, a) => n + a.roster.brigadeInstances.length, 0);
+  for (const rule of nation.alliesRules ?? []) {
+    const under = allies.filter((a) => allyRuleFor(nation, a.nation.id) === rule);
+    if (under.length === 0) continue;
+    const names = [...new Set(under.map((a) => a.nation.name))].join(" and ");
+    const share = rule.maxPercent === 50 ? "half" : `${rule.maxPercent}%`;
+    if (rule.byDivisions) {
+      const allied = under.reduce((n, a) => n + a.roster.brigadeInstances.length, 0);
+      const allowed = Math.floor((brigades * rule.maxPercent) / 100);
+      if (allied > allowed) {
+        issues.push({
+          level: "error",
+          message: `Allies: up to ${share} the army's ${t.brigades} may be allied (${names}: ${allied} of ${brigades}, ${allowed} allowed)`,
+        });
+      }
+    } else {
+      const points = under.reduce((n, a) => n + ownTotal(a.nation, a.roster), 0);
+      const allowed = Math.floor((total * rule.maxPercent) / 100);
+      if (points > allowed) {
+        issues.push({
+          level: "error",
+          message: `Allies: up to ${share} of the army's points (${names}: ${points} of ${total} pts, ${allowed} allowed)`,
+        });
+      }
+    }
+    // A rule open to "any one allied list" takes allies from one list only
+    if (!rule.nationIds?.length && /\b(one|single)\b/.test(rule.note ?? "")) {
+      const lists = new Set(under.map((a) => a.nation.id));
+      if (lists.size > 1) {
+        issues.push({ level: "error", message: `Allies: from one allied list only (have ${names})` });
+      }
+    }
+  }
   return issues;
 }
 

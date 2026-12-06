@@ -325,9 +325,10 @@ def british(p, tyrants):
             *HEROIC,
             *(["Unwilling Warriors: the British foot of this age are levies, unwilling or untrained."] if tyrants else []),
         ],
-        "alliesRules": [{"maxPercent": 50, "byDivisions": True, "note": (
-            "Welsh divisions; with Vortigern as general, Saxons too." if tyrants else
-            "Welsh divisions, or one Scots division led by Fergus Mór")}],
+        "alliesRules": [{"maxPercent": 50, "byDivisions": True,
+                         "nationIds": ["welsh", "saxons"] if tyrants else ["welsh", "scots-irish"],
+                         "note": "Saxons only with Vortigern as general" if tyrants else
+                         "the Scots only as one division, led by Fergus Mór"}],
     }
     return nation
 

@@ -1,4 +1,5 @@
-import type { AlliesRule, HistoricalArt, Nation } from "@/data/types";
+import type { HistoricalArt, Nation } from "@/data/types";
+import { alliesOf, allyRuleText } from "@/lib/allies";
 import type { RosterState, RosterUnitLine } from "@/types/army";
 import { getNation, getSupplement, termsFor } from "@/data";
 import { capital, getRuleset, type StatColumn, type StatKey } from "@/data/rulesets";
@@ -35,8 +36,12 @@ export interface RosterSheet {
   stats: StatColumn[];
   /** "brigade" and "brigades", or Pike & Shotte's "battalia", for the count of them */
   brigadeWords: [string, string];
+  /** How many brigades the army has, its allies' among them */
+  brigadeCount: number;
   commandPoints: number;
   brigades: SheetBrigade[];
+  /** The army's allied contingents, each another list's brigades */
+  allyContingents: { key: string; name: string; flag?: string; points: number; brigades: SheetBrigade[] }[];
   /** What's out of the ordinary, the whole army's */
   issues: { errors: string[]; todos: string[]; historical: string[] };
   specialRules: string[];
@@ -91,18 +96,6 @@ export interface SheetBrigade {
 }
 
 
-function allyText(rule: AlliesRule): string {
-  const names = (rule.nationIds ?? [])
-    .map((id) => getNation(id)?.name)
-    .filter((name): name is string => name !== undefined);
-  const source = names.length > 0 ? names.join(" or ") : rule.note;
-  const extra = names.length > 0 && rule.note ? ` (${rule.note})` : "";
-  const share = rule.byDivisions
-    ? `${rule.maxPercent === 50 ? "half" : `${rule.maxPercent}%`} of the divisions`
-    : `${rule.maxPercent}% of points`;
-  return `Up to ${share} from ${source}${extra}.`;
-}
-
 function commander(nation: Nation, line: RosterUnitLine): SheetCommander | undefined {
   const unit = nation.units.find((u) => u.id === line.unitId);
   if (!unit) return undefined;
@@ -146,18 +139,13 @@ function unitOf(nation: Nation, roster: RosterState, line: RosterUnitLine, ctx: 
   };
 }
 
-export function rosterSheet(nation: Nation, roster: RosterState): RosterSheet {
-  const free = freeLines(nation, roster);
-  const period = rosterPeriod(nation, roster);
-  const supplement = getSupplement(nation.supplementId);
-  const force = roster.sourceForceId ? getForce(roster.sourceForceId) : undefined;
-  const battle = roster.sourceForceId ? battleOf(roster.sourceForceId) : undefined;
-
-  const command = roster.commandItems
-    .map((line) => commander(nation, line))
-    .filter((c): c is SheetCommander => !!c);
-
-  const issues = validateRoster(nation, roster);
+/** A roster's brigades as the sheet shows them: the army's own, or an allied contingent's */
+function sheetBrigades(
+  nation: Nation,
+  roster: RosterState,
+  issues: ReturnType<typeof validateRoster>,
+  free: ReturnType<typeof freeLines>
+): SheetBrigade[] {
   const brigades: SheetBrigade[] = [];
   for (const instance of roster.brigadeInstances) {
     const bt = nation.brigades.find((b) => b.id === instance.brigadeTypeId);
@@ -197,7 +185,7 @@ export function rosterSheet(nation: Nation, roster: RosterState): RosterSheet {
 
     const own = instance.name?.trim();
     // The general, where he leads a division of his own, is named as such over his post there
-    const general = nation.generalLeadsBrigade && instance.key === roster.generalBrigadeKey;
+    const general = nation.generalLeadsBrigade && !roster.asAlly && instance.key === roster.generalBrigadeKey;
     const lead = instance.commanderLine ? commander(nation, instance.commanderLine) : undefined;
     if (lead && general) lead.post = [capital(termsFor(nation).armyCommander), lead.post].filter(Boolean).join(" · ");
     brigades.push({
@@ -212,6 +200,22 @@ export function rosterSheet(nation: Nation, roster: RosterState): RosterSheet {
       groups,
     });
   }
+  return brigades;
+}
+
+export function rosterSheet(nation: Nation, roster: RosterState): RosterSheet {
+  const free = freeLines(nation, roster);
+  const period = rosterPeriod(nation, roster);
+  const supplement = getSupplement(nation.supplementId);
+  const force = roster.sourceForceId ? getForce(roster.sourceForceId) : undefined;
+  const battle = roster.sourceForceId ? battleOf(roster.sourceForceId) : undefined;
+
+  const command = roster.commandItems
+    .map((line) => commander(nation, line))
+    .filter((c): c is SheetCommander => !!c);
+
+  const issues = validateRoster(nation, roster);
+  const brigades = sheetBrigades(nation, roster, issues, free);
 
   // A general who leads a division of his own is still the army's general: he heads the command card as in other
   // lists, with his points left in his division
@@ -249,6 +253,7 @@ export function rosterSheet(nation: Nation, roster: RosterState): RosterSheet {
     commandTitle: `${capital(terms.armyCommander.split(" ")[0])} command`,
     ratingWords: [ratingFirst, ratingRest.join(" ")],
     brigadeWords: [terms.brigade, terms.brigades],
+    brigadeCount: roster.brigadeInstances.length + alliesOf(roster).reduce((n, a) => n + a.roster.brigadeInstances.length, 0),
     stats: getRuleset(supplement?.ruleset).stats,
     subtitle: [nation.name, supplement?.name, period ? periodText(period) : undefined].filter(
       (s): s is string => !!s
@@ -264,9 +269,19 @@ export function rosterSheet(nation: Nation, roster: RosterState): RosterSheet {
     command,
     commandPoints: command.filter((c) => !c.leads).reduce((sum, c) => sum + c.points, 0),
     brigades,
+    allyContingents: alliesOf(roster).map(({ contingent, nation: ally, roster: own }) => {
+      const base = getNation(contingent.nationId);
+      return {
+        key: contingent.key,
+        name: `${base?.name ?? ally.name} allies`,
+        flag: base ? rosterFlag(base, own) : undefined,
+        points: rosterTotal(ally, own),
+        brigades: sheetBrigades(ally, own, validateRoster(ally, own), freeLines(ally, own)),
+      };
+    }),
     issues: { errors: said("error"), todos: said("todo"), historical: said("historical") },
     specialRules: nation.specialRules ?? [],
-    allies: (nation.alliesRules ?? []).map(allyText),
+    allies: (nation.alliesRules ?? []).map(allyRuleText),
     notes: nation.notes,
   };
 }

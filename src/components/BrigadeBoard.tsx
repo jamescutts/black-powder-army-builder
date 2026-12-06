@@ -57,9 +57,11 @@ interface Props {
   startCollapsed?: boolean;
   /** What the historical force the list came from leaves out, shown after its brigades */
   missing?: HistoricalForce["missing"];
+  /** An allied contingent's brigades: no command of its own, its brigades shown from the start */
+  ally?: boolean;
 }
 
-export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false, missing }: Props) {
+export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false, missing, ally = false }: Props) {
   // What the list's rule set calls brigades and ratings (Pike & Shotte's battalia and Command Rating)
   const t = termsFor(nation);
   // Army-level commanders only: exclude any Command unit that's tied to a brigade, either as
@@ -483,6 +485,7 @@ export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false,
 
   return (
     <Stack gap="xl">
+      {!ally && (
       <Stack gap="sm">
         <Title order={2} className="builder-heading">
           {capital(t.armyCommander.split(" ")[0])} command
@@ -532,12 +535,13 @@ export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false,
           )}
         </Paper>
       </Stack>
+      )}
 
       {/* A list whose general leads his own division starts from him, so it has no divisions to show until then */}
-      {!(nation.generalLeadsBrigade && roster.brigadeInstances.length === 0) && (
+      {(ally || !(nation.generalLeadsBrigade && roster.brigadeInstances.length === 0)) && (
       <Stack gap="sm">
         <Group justify="space-between" align="baseline">
-          <Title order={2} className="builder-heading">
+          <Title order={ally ? 3 : 2} className="builder-heading">
             {capital(t.brigades)}{" "}
             {roster.brigadeInstances.length > 0 && (
               <Text span c="dimmed" fz="md" ff="body" fw={400}>
@@ -764,10 +768,17 @@ export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false,
                               );
                               // One only the general may be, or that he may not (Once & Future King's kings)
                               const general = instance.key === roster.generalBrigadeKey;
+                              // In allies, their first division's leader may be one (Fergus Mór), and anyone may lead it
                               const wrongRole =
                                 nation.generalLeadsBrigade &&
-                                ((v.role === "general" && !general) || (v.role === "division" && general));
-                              const roleText = wrongRole ? (general ? "not the general" : "general only") : "";
+                                ((v.role === "general" && !general) || (v.role === "division" && general && !ally));
+                              const roleText = wrongRole
+                                ? general
+                                  ? "not the general"
+                                  : ally
+                                    ? "leading division only"
+                                    : "general only"
+                                : "";
                               // A free commander just shows its rating; "(0 pts)" adds nothing
                               const extra = [v.cost ? `${v.cost} pts` : "", v.periodBlocked ?? "", taken ? "already leading" : "", roleText]
                                 .filter(Boolean)

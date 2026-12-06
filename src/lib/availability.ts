@@ -102,7 +102,7 @@ export function unitBlockedInSlot(place: SlotPlace, slot: BrigadeSlot, lines: Ro
   // Units only the general's own division may hold (Once & Future King's bodyguards, Gesith and Teulu)
   const own = nation.generalDivisionOnly;
   if (nation.generalLeadsBrigade && own?.unitIds.includes(unitId) && instance.key !== roster.generalBrigadeKey) {
-    return `${own.label} only in the general's ${termsFor(nation).brigade}`;
+    return `${own.label} only in the ${roster.asAlly ? "allies' leading" : "general's"} ${termsFor(nation).brigade}`;
   }
 
   // Units limited across the army whichever brigade they're in (the Peninsular Brunswick Light Infantry)

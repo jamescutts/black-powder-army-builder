@@ -84,6 +84,16 @@ const s = StyleSheet.create({
     marginBottom: 10,
   },
   cardHead: { flexDirection: "row", justifyContent: "space-between", alignItems: "center" },
+  alliesHead: {
+    flexDirection: "row",
+    justifyContent: "space-between",
+    alignItems: "baseline",
+    marginTop: 6,
+    marginBottom: 4,
+    paddingBottom: 2,
+    borderBottomWidth: 1,
+    borderBottomColor: "#b9a27f",
+  },
   cardTitle: { fontFamily: "Spectral", fontWeight: 600, fontSize: 12.5, flexShrink: 1 },
   cmd: {
     flexDirection: "row",
@@ -377,7 +387,7 @@ function RosterDocument({ sheet, images }: { sheet: RosterSheet; images: SheetIm
           <View style={{ alignItems: "center" }}>
             <Text style={s.total}>{sheet.points} pts</Text>
             <Text style={[s.dim, { fontSize: 8, marginTop: 3 }]}>
-              {sheet.brigades.length} {sheet.brigadeWords[sheet.brigades.length === 1 ? 0 : 1]}
+              {sheet.brigadeCount} {sheet.brigadeWords[sheet.brigadeCount === 1 ? 0 : 1]}
             </Text>
           </View>
         </View>
@@ -415,9 +425,21 @@ function RosterDocument({ sheet, images }: { sheet: RosterSheet; images: SheetIm
           <Brigade key={b.key} b={b} stats={sheet.stats} images={images} ratingWords={sheet.ratingWords} />
         ))}
 
+        {sheet.allyContingents.map((c) => (
+          <View key={c.key}>
+            <View style={s.alliesHead} minPresenceAhead={60}>
+              <Text style={s.cardTitle}>{c.name}</Text>
+              <Text style={s.dim}>{c.points} pts</Text>
+            </View>
+            {c.brigades.map((b) => (
+              <Brigade key={b.key} b={b} stats={sheet.stats} images={images} ratingWords={sheet.ratingWords} />
+            ))}
+          </View>
+        ))}
+
         <View style={s.foot} wrap={false}>
           <Text style={s.dim}>
-            {sheet.brigades.length} {sheet.brigadeWords[sheet.brigades.length === 1 ? 0 : 1]}
+            {sheet.brigadeCount} {sheet.brigadeWords[sheet.brigadeCount === 1 ? 0 : 1]}
           </Text>
           <Text style={{ fontWeight: 700, fontSize: 12 }}>{sheet.points} pts total</Text>
         </View>
@@ -528,7 +550,11 @@ async function flagPng(src: string, edge: boolean): Promise<string> {
 }
 
 async function sheetImages(sheet: RosterSheet): Promise<SheetImages> {
-  const arts = [sheet.portrait, ...sheet.command.map((c) => c.portrait), ...sheet.brigades.map((b) => b.commander?.portrait)]
+  const arts = [
+    sheet.portrait,
+    ...sheet.command.map((c) => c.portrait),
+    ...[...sheet.brigades, ...sheet.allyContingents.flatMap((c) => c.brigades)].map((b) => b.commander?.portrait),
+  ]
     .filter((a): a is HistoricalArt => !!a)
     .filter((a, i, all) => all.findIndex((b) => b.src === a.src) === i);
   const portraits = new Map<string, string>();

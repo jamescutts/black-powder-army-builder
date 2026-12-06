@@ -16,22 +16,25 @@ export function PeriodPicker({
   nation,
   period,
   onChange,
+  labelId = "period-picker-label",
 }: {
   nation: Nation;
   period: string | undefined;
   onChange: (period: string | undefined) => void;
+  /** Its label's id, for a page with more than one (an allied contingent's own) */
+  labelId?: string;
 }) {
   if (!nation.periods?.length) return null;
   const word = periodWord(nation);
   return (
     <div className="period-picker">
-      <Text size="sm" fw={600} id="period-picker-label">
+      <Text size="sm" fw={600} id={labelId}>
         {nation.periodWord ? capital(word) : "Campaign period"}
       </Text>
       <SegmentedControl
         fullWidth
         color="brown"
-        aria-labelledby="period-picker-label"
+        aria-labelledby={labelId}
         // A list whose period is picked first shows none chosen until it is
         value={period ?? (nation.periodRequired ? nation.periods[0].id : nation.periodChosenFirst ? "" : ANY)}
         onChange={(value) => onChange(value === ANY ? undefined : value)}

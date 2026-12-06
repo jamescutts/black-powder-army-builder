@@ -69,6 +69,27 @@ export interface RosterState {
   /** For a list whose general leads a brigade of his own (`Nation.generalLeadsBrigade`): that brigade's key */
   generalBrigadeKey?: string;
   brigadeInstances: RosterBrigadeInstance[];
+  /**
+   * Allied contingents: brigades built from another army list the book allows as allies (France's Imperial
+   * Guard, Once & Future King's Welsh divisions), each checked against its own list and counted in the army's
+   * points
+   */
+  allies?: RosterAllyContingent[];
+  /**
+   * Set (never saved) on an allied contingent seen as a roster of its own, so its list's army-level needs (an army
+   * commander, a general, a period chosen first) aren't asked of it: the main army has them
+   */
+  asAlly?: boolean;
+}
+
+/** An allied contingent: its own list's brigades, in the army of another */
+export interface RosterAllyContingent {
+  key: string;
+  /** The ally's army list */
+  nationId: string;
+  /** The ally list's period, for a list that has them */
+  period?: string;
+  brigadeInstances: RosterBrigadeInstance[];
 }
 
 export function emptyRoster(nationId: string): RosterState {
