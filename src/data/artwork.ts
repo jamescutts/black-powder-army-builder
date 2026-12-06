@@ -112,10 +112,10 @@ export const ARTWORK: Record<string, Artwork> = {
     page: "https://commons.wikimedia.org/wiki/File:King_John_III_Sobieski_sending_Message_of_Victory_to_the_Pope,_after_the_Battle_of_Vienna_111.png",
   },
   "devils-playground": {
-    src: "/art/gustave-adolphe-at-breitenfeld-johann-walter-f3706497-960.jpg",
-    title: "Gustavus Adolphus at Breitenfeld, 1631",
-    artist: "Johann Walter",
-    page: "https://commons.wikimedia.org/wiki/File:Gustave_Adolphe_at_Breitenfeld-Johann_Walter-f3706497.jpg",
+    src: "/art/jan-van-der-hoecke-the-battle-of-nordlingen-1634-960.jpg",
+    title: "The Battle of Nördlingen, 1634",
+    artist: "Jan van den Hoecke",
+    page: "https://commons.wikimedia.org/wiki/File:Jan_van_der_Hoecke_-_The_Battle_of_N%C3%B6rdlingen,_1634.jpg",
   },
   "to-kill-a-king": {
     src: "/art/charles-landseer-cromwell-battle-of-naseby-960.jpg",
@@ -124,9 +124,9 @@ export const ARTWORK: Record<string, Artwork> = {
     page: "https://commons.wikimedia.org/wiki/File:Charles_Landseer_Cromwell_Battle_of_Naseby.JPG",
   },
   "wars-of-the-samurai": {
-    src: "/art/sekigahara-kassen-byobu-zu-gifu-history-museum-960.jpg",
-    title: "The Battle of Sekigahara, 1600 (folding screen)",
-    artist: "Unknown artist",
-    page: "https://commons.wikimedia.org/wiki/File:Sekigahara_Kassen_By%C5%8Dbu-zu_(Gifu_History_Museum).jpg",
+    src: "/art/bishu-okehazama-gassen-960.jpg",
+    title: "The Battle of Okehazama, 1560",
+    artist: "Utagawa Toyonobu",
+    page: "https://commons.wikimedia.org/wiki/File:Bish%C5%AB_Okehazama-gassen.jpg",
   },
 };
