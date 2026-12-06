@@ -1,4 +1,4 @@
-import type { HistoricalArt, UnitEntry } from "@/data/types";
+import type { HistoricalArt, Nation, UnitEntry } from "@/data/types";
 import type { RosterState, RosterUnitLine } from "@/types/army";
 import { commanderOf } from "@/lib/units";
 import { everyBattle, everyCampaign, getForce } from "@/data/battles";
@@ -12,14 +12,23 @@ const NAMED = named as Record<string, HistoricalArt>;
  * The portrait of an army's commander, for the roster's head: a named commander of the list's, when one leads
  * it, else the commander of the historical force the list was started from, when that force has one.
  */
-export function armyPortrait(roster: RosterState): HistoricalArt | undefined {
+export function armyPortrait(roster: RosterState, nation?: Nation): HistoricalArt | undefined {
   for (const line of roster.commandItems) {
-    const p = NAMED[line.unitId];
+    const p = NAMED[line.unitId] ?? variantPortrait(line, nation?.units.find((u) => u.id === line.unitId));
     if (p) return p;
   }
   const force = roster.sourceForceId ? getForce(roster.sourceForceId)?.portrait : undefined;
-  // Else the general the army commander is named after
-  return force ?? roster.commandItems.map((l) => portraitByName(l.name, roster.nationId)).find(Boolean);
+  // Else the general the army commander is named after, else the commander of the general's own division, or the
+  // first famous division commander picked (the Wars of the Roses' general leads a division of his own)
+  return (
+    force ??
+    roster.commandItems.map((l) => portraitByName(l.name, roster.nationId)).find(Boolean) ??
+    // The general's own division first, where he leads one
+    [...roster.brigadeInstances]
+      .sort((a, b) => Number(b.key === roster.generalBrigadeKey) - Number(a.key === roster.generalBrigadeKey))
+      .map((bi) => bi.commanderLine && variantPortrait(bi.commanderLine, nation?.units.find((u) => u.id === bi.commanderLine!.unitId)))
+      .find((p): p is HistoricalArt => !!p)
+  );
 }
 
 /**
@@ -32,8 +41,15 @@ export function commanderPortrait(
   nationId: string
 ): HistoricalArt | undefined {
   if (unit && NAMED[unit.id]) return NAMED[unit.id];
+  const own = variantPortrait(line, unit);
+  if (own) return own;
   const who = unit ? commanderOf(unit, line.variantLabel) : undefined;
   return portraitByName(line.name?.trim() || (who?.named ? who.name : undefined), nationId);
+}
+
+/** The portrait of the famous general picked as a commander's choice (the Wars of the Roses' nobles) */
+function variantPortrait(line: RosterUnitLine, unit: UnitEntry | undefined): HistoricalArt | undefined {
+  return unit?.variants?.find((v) => v.label === line.variantLabel)?.portrait;
 }
 
 // ---------------------------------------------------------------------------------------------------------------

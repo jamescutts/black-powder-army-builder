@@ -1,0 +1,581 @@
+{
+  "id": "romans",
+  "flagFile": "/flags/labarum-purple.svg",
+  "name": "Romans",
+  "blurb": "The late Roman army of Lucius Hiberius and Frollo, Tribune of Gaul, as Geoffrey of Monmouth imagined it.",
+  "units": [
+    {
+      "id": "ro-commander",
+      "name": "Division Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Roman commander (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "special": [
+            "Fighting Value 2 (3 as general)",
+            "Not a heroic commander"
+          ]
+        },
+        {
+          "label": "Lucius Hiberius, Procurator of the Republic (Leadership 9)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Lucius Hiberius, Procurator of the Republic",
+          "special": [
+            "Fighting Value 3",
+            "The Golden Eagle Standard: passes his Leadership test for a Rally order automatically",
+            "Kings of the Orient: may field the client kingdoms of the East as allies"
+          ],
+          "role": "general"
+        },
+        {
+          "label": "Frollo, Tribune of Gaul (Leadership 9)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Frollo, Tribune of Gaul",
+          "special": [
+            "Fighting Value 4"
+          ],
+          "role": "general"
+        }
+      ]
+    },
+    {
+      "id": "ro-comitatenses",
+      "name": "Comitatenses",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Spears & javelins",
+      "clash": "6",
+      "sustained": "6",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "cost": 23
+    },
+    {
+      "id": "ro-comitatenses-heavy",
+      "name": "Comitatenses, heavy infantry",
+      "category": "Infantry",
+      "type": "Heavy infantry",
+      "armament": "Spears & javelins",
+      "clash": "7",
+      "sustained": "7",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "cost": 26
+    },
+    {
+      "id": "ro-limitanei",
+      "name": "Limitanei",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Spears & javelins",
+      "clash": "6",
+      "sustained": "6",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "special": [
+        "Levy"
+      ],
+      "cost": 20
+    },
+    {
+      "id": "ro-limitanei-heavy",
+      "name": "Limitanei, heavy infantry",
+      "category": "Infantry",
+      "type": "Heavy infantry",
+      "armament": "Spears & javelins",
+      "clash": "7",
+      "sustained": "7",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Levy"
+      ],
+      "cost": 23
+    },
+    {
+      "id": "ro-scholae",
+      "name": "Scholae Palatini",
+      "category": "Infantry",
+      "type": "Heavy infantry",
+      "armament": "Spears & javelins",
+      "clash": "7",
+      "sustained": "7",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Brave",
+        "Drilled",
+        "Elite"
+      ],
+      "cost": 35
+    },
+    {
+      "id": "ro-lanciarii",
+      "name": "Lanciarii",
+      "category": "Infantry",
+      "type": "Light infantry",
+      "armament": "Spears",
+      "clash": "5",
+      "sustained": "5",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "6",
+      "cost": 20
+    },
+    {
+      "id": "ro-lanciarii-small",
+      "name": "Lanciarii (small)",
+      "category": "Infantry",
+      "type": "Light infantry",
+      "armament": "Spears",
+      "clash": "3",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 13
+    },
+    {
+      "id": "ro-archers",
+      "name": "Light infantry archers",
+      "category": "Infantry",
+      "type": "Light infantry",
+      "armament": "Bows",
+      "clash": "4",
+      "sustained": "4",
+      "shortRange": "3",
+      "longRange": "3",
+      "morale": "0",
+      "stamina": "6",
+      "cost": 20
+    },
+    {
+      "id": "ro-archers-armoured",
+      "name": "Armoured light infantry archers",
+      "category": "Infantry",
+      "type": "Light infantry",
+      "armament": "Bows",
+      "clash": "4",
+      "sustained": "4",
+      "shortRange": "3",
+      "longRange": "3",
+      "morale": "6+",
+      "stamina": "6",
+      "cost": 21
+    },
+    {
+      "id": "ro-archers-small",
+      "name": "Light infantry archers (small)",
+      "category": "Infantry",
+      "type": "Light infantry",
+      "armament": "Bows",
+      "clash": "3",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 14
+    },
+    {
+      "id": "ro-skirmishers",
+      "name": "Skirmishers",
+      "category": "Infantry",
+      "type": "Skirmishers",
+      "armament": "Javelins",
+      "clash": "3",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 11
+    },
+    {
+      "id": "ro-skirmishers-missile",
+      "name": "Skirmishers with slings or bows",
+      "category": "Infantry",
+      "type": "Skirmishers",
+      "armament": "Slings or bows",
+      "clash": "2",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 12
+    },
+    {
+      "id": "ro-medium-cavalry",
+      "name": "Medium cavalry",
+      "category": "Cavalry",
+      "type": "Medium cavalry",
+      "armament": "Spears & javelins",
+      "clash": "8",
+      "sustained": "5",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "cost": 27
+    },
+    {
+      "id": "ro-heavy-cavalry",
+      "name": "Heavy cavalry",
+      "category": "Cavalry",
+      "type": "Heavy cavalry",
+      "armament": "Spears & javelins",
+      "clash": "9",
+      "sustained": "6",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "cost": 30
+    },
+    {
+      "id": "ro-cataphracts",
+      "name": "Cataphracts",
+      "category": "Cavalry",
+      "type": "Heavy cavalry",
+      "armament": "Kontos",
+      "clash": "9",
+      "sustained": "6",
+      "shortRange": "3/0",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Kontos"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "ro-light-cavalry",
+      "name": "Light cavalry",
+      "category": "Cavalry",
+      "type": "Light cavalry",
+      "armament": "Javelins",
+      "clash": "5",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "4",
+      "special": [
+        "Feigned Flight",
+        "Small"
+      ],
+      "cost": 19
+    }
+  ],
+  "brigades": [
+    {
+      "id": "ro-division",
+      "name": "Division",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "ro-commander",
+      "slots": [
+        {
+          "label": "Infantry",
+          "unitIds": [
+            "ro-comitatenses",
+            "ro-limitanei",
+            "ro-scholae",
+            "ro-lanciarii",
+            "ro-archers"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Skirmishers",
+          "unitIds": [
+            "ro-skirmishers",
+            "ro-skirmishers-missile"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Cavalry",
+          "unitIds": [
+            "ro-medium-cavalry",
+            "ro-heavy-cavalry",
+            "ro-light-cavalry"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "maxBattalions": {
+        "max": 99,
+        "min": 4,
+        "countSlotIndices": [
+          0,
+          2
+        ],
+        "noun": "units other than skirmishers"
+      },
+      "atLeastAsMany": {
+        "unitIds": [
+          "ro-comitatenses",
+          "ro-limitanei",
+          "ro-scholae",
+          "ro-lanciarii",
+          "ro-archers"
+        ],
+        "asUnitIds": [
+          "ro-skirmishers",
+          "ro-skirmishers-missile"
+        ],
+        "ratio": 2,
+        "label": "Up to half as many skirmishers as other infantry in the division"
+      },
+      "options": [
+        {
+          "id": "heavy-com",
+          "label": "Heavy infantry",
+          "appliesTo": [
+            "ro-comitatenses"
+          ],
+          "swapTo": {
+            "ro-comitatenses": "ro-comitatenses-heavy"
+          }
+        },
+        {
+          "id": "heavy-lim",
+          "label": "Heavy infantry",
+          "appliesTo": [
+            "ro-limitanei"
+          ],
+          "swapTo": {
+            "ro-limitanei": "ro-limitanei-heavy"
+          }
+        },
+        {
+          "id": "pila",
+          "label": "Heavy throwing spears or darts",
+          "appliesTo": [
+            "ro-comitatenses",
+            "ro-limitanei"
+          ],
+          "cost": 3,
+          "addSpecial": [
+            "Pilum"
+          ]
+        },
+        {
+          "id": "drilled-foot",
+          "label": "Drilled",
+          "appliesTo": [
+            "ro-comitatenses"
+          ],
+          "cost": 3,
+          "addSpecial": [
+            "Drilled"
+          ],
+          "group": "training"
+        },
+        {
+          "id": "elite-foot",
+          "label": "Drilled & Elite",
+          "appliesTo": [
+            "ro-comitatenses"
+          ],
+          "cost": 6,
+          "addSpecial": [
+            "Drilled",
+            "Elite"
+          ],
+          "group": "training"
+        },
+        {
+          "id": "small-lanciarii",
+          "label": "Small unit",
+          "appliesTo": [
+            "ro-lanciarii"
+          ],
+          "swapTo": {
+            "ro-lanciarii": "ro-lanciarii-small"
+          }
+        },
+        {
+          "id": "armour",
+          "label": "Body armour",
+          "appliesTo": [
+            "ro-archers"
+          ],
+          "swapTo": {
+            "ro-archers": "ro-archers-armoured"
+          },
+          "group": "archers",
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          }
+        },
+        {
+          "id": "small-archers",
+          "label": "Small unit",
+          "appliesTo": [
+            "ro-archers"
+          ],
+          "swapTo": {
+            "ro-archers": "ro-archers-small"
+          },
+          "group": "archers"
+        },
+        {
+          "id": "cataphracts",
+          "label": "Cataphracts with kontos",
+          "appliesTo": [
+            "ro-heavy-cavalry"
+          ],
+          "swapTo": {
+            "ro-heavy-cavalry": "ro-cataphracts"
+          },
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          }
+        },
+        {
+          "id": "drilled-horse",
+          "label": "Drilled",
+          "appliesTo": [
+            "ro-medium-cavalry",
+            "ro-heavy-cavalry"
+          ],
+          "cost": 3,
+          "addSpecial": [
+            "Drilled"
+          ],
+          "group": "training"
+        },
+        {
+          "id": "elite-horse",
+          "label": "Drilled & Elite",
+          "appliesTo": [
+            "ro-medium-cavalry",
+            "ro-heavy-cavalry"
+          ],
+          "cost": 6,
+          "addSpecial": [
+            "Drilled",
+            "Elite"
+          ],
+          "group": "training"
+        }
+      ]
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "ro-skirmishers",
+        "ro-skirmishers-missile",
+        "ro-medium-cavalry",
+        "ro-heavy-cavalry",
+        "ro-light-cavalry"
+      ],
+      "perUnitIds": [
+        "ro-comitatenses",
+        "ro-limitanei",
+        "ro-scholae",
+        "ro-lanciarii",
+        "ro-archers"
+      ],
+      "ratio": 3,
+      "each": 1,
+      "perLabel": "three infantry units (not skirmishers)",
+      "label": "skirmisher or cavalry unit"
+    },
+    {
+      "capUnitIds": [
+        "ro-medium-cavalry",
+        "ro-heavy-cavalry",
+        "ro-light-cavalry"
+      ],
+      "perUnitIds": [
+        "ro-comitatenses",
+        "ro-limitanei",
+        "ro-scholae",
+        "ro-lanciarii",
+        "ro-archers",
+        "ro-skirmishers",
+        "ro-skirmishers-missile"
+      ],
+      "ratio": 3,
+      "each": 1,
+      "perLabel": "three other units",
+      "label": "cavalry unit"
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "ro-scholae"
+      ],
+      "max": 1,
+      "label": "unit of Scholae Palatini"
+    }
+  ],
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ]
+  },
+  "generalLeadsBrigade": true,
+  "upgradesModelled": true,
+  "notes": [
+    "Each division needs at least four units other than skirmishers, and may hold up to half as many skirmishers as other infantry.",
+    "The army's general is one of the division commanders, and leads his division too; a named hero can lead only once. Named heroes cost nothing.",
+    "At least three-quarters of the army's units must be infantry other than skirmishers, and no more than a quarter cavalry.",
+    "Roman commanders aren't heroic commanders: they don't have to stay with a unit.",
+    "The army may be led by Lucius Hiberius or Frollo. Under Lucius, the Kings of the Orient may join as allies from the Hail Caesar Army Lists books, in as many divisions as the player likes (page 49).",
+    "Allied divisions, no more than half the army's divisions, are built from their own list here and added in; an ally of another religion has its commander's Leadership 1 lower."
+  ],
+  "specialRules": [
+    "Christian: +1 combat attack against a pagan army.",
+    "Holy Icon: one Roman commander carries a holy icon, rolled on the table (page 44); it's lost if the general falls."
+  ]
+}

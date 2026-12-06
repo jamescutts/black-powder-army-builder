@@ -1,0 +1,574 @@
+{
+  "id": "caesars-legions",
+  "flagFile": "/flags/spqr.svg",
+  "name": "Republican Roman",
+  "blurb": "Caesar's legions in Gaul, 58-50 BC: cohorts of veteran and raw legionaries, their bolt throwers, and auxiliaries from Italy, Spain, Gaul, Germany and Numidia.",
+  "units": [
+    {
+      "id": "cgw-ro-commander",
+      "name": "Division Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Commander (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8
+        },
+        {
+          "label": "General (Leadership 9)",
+          "cost": 25,
+          "staffRating": 9,
+          "role": "general"
+        }
+      ]
+    },
+    {
+      "id": "cgw-ro-legionaries",
+      "name": "Legionary heavy infantry",
+      "category": "Infantry",
+      "type": "Heavy infantry",
+      "armament": "Swords & pila",
+      "clash": "7",
+      "sustained": "7",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Drilled",
+        "Elite 4+"
+      ],
+      "cost": 32
+    },
+    {
+      "id": "cgw-ro-raw-legionaries",
+      "name": "Raw legionary heavy infantry",
+      "category": "Infantry",
+      "type": "Heavy infantry",
+      "armament": "Swords & pila",
+      "clash": "6",
+      "sustained": "6",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Drilled"
+      ],
+      "cost": 27
+    },
+    {
+      "id": "cgw-ro-ala",
+      "name": "Ala (legionary cavalry)",
+      "category": "Cavalry",
+      "type": "Light cavalry",
+      "armament": "Spears & javelins",
+      "clash": "7",
+      "sustained": "5",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "6",
+      "cost": 16
+    },
+    {
+      "id": "cgw-ro-scorpion",
+      "name": "Scorpion bolt thrower",
+      "category": "Artillery",
+      "type": "Light artillery",
+      "armament": "Bolt thrower",
+      "clash": "1",
+      "sustained": "1",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "0",
+      "stamina": "3",
+      "cost": 9
+    },
+    {
+      "id": "cgw-ro-ballista",
+      "name": "Ballista bolt thrower",
+      "category": "Artillery",
+      "type": "Medium artillery",
+      "armament": "Bolt thrower",
+      "clash": "1",
+      "sustained": "1",
+      "shortRange": "0",
+      "longRange": "3",
+      "morale": "0",
+      "stamina": "3",
+      "special": [
+        "Counts as light artillery for morale (-1 Morale Save modifier)"
+      ],
+      "cost": 10
+    },
+    {
+      "id": "cgw-ro-onager",
+      "name": "Onager stone thrower",
+      "category": "Artillery",
+      "type": "Medium artillery",
+      "armament": "Stone thrower",
+      "clash": "1",
+      "sustained": "1",
+      "shortRange": "0",
+      "longRange": "2",
+      "morale": "0",
+      "stamina": "3",
+      "special": [
+        "Bombards defences as heavy artillery, adding +1 to its Long Range value"
+      ],
+      "cost": 10
+    },
+    {
+      "id": "cgw-ro-italic-heavy",
+      "name": "Italic heavy infantry",
+      "category": "Infantry",
+      "type": "Heavy infantry",
+      "armament": "Swords & pila",
+      "clash": "7",
+      "sustained": "7",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "cost": 26
+    },
+    {
+      "id": "cgw-ro-italic-medium",
+      "name": "Italic medium infantry",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Swords & pila",
+      "clash": "7",
+      "sustained": "6",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "cost": 24
+    },
+    {
+      "id": "cgw-ro-medium-warband",
+      "name": "Medium infantry warband",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Swords & javelins",
+      "clash": "9",
+      "sustained": "6",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "cost": 25
+    },
+    {
+      "id": "cgw-ro-heavy-warband",
+      "name": "Heavy infantry warband",
+      "category": "Infantry",
+      "type": "Heavy infantry",
+      "armament": "Swords & javelins",
+      "clash": "9",
+      "sustained": "7",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "cost": 27
+    },
+    {
+      "id": "cgw-ro-light-infantry-javelins",
+      "name": "Light infantry with javelins",
+      "category": "Infantry",
+      "type": "Light infantry",
+      "armament": "Javelins",
+      "clash": "5",
+      "sustained": "5",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "6",
+      "cost": 20
+    },
+    {
+      "id": "cgw-ro-light-infantry-slings",
+      "name": "Light infantry with slings",
+      "category": "Infantry",
+      "type": "Light infantry",
+      "armament": "Slings",
+      "clash": "4",
+      "sustained": "4",
+      "shortRange": "3",
+      "longRange": "3",
+      "morale": "6+",
+      "stamina": "6",
+      "cost": 21
+    },
+    {
+      "id": "cgw-ro-light-infantry-bows",
+      "name": "Light infantry with bows",
+      "category": "Infantry",
+      "type": "Light infantry",
+      "armament": "Bows",
+      "clash": "4",
+      "sustained": "4",
+      "shortRange": "3",
+      "longRange": "3",
+      "morale": "6+",
+      "stamina": "6",
+      "cost": 21
+    },
+    {
+      "id": "cgw-ro-gallic-light-cavalry",
+      "name": "Gallic (Celtiberian) light cavalry",
+      "category": "Cavalry",
+      "type": "Light cavalry",
+      "armament": "Javelins",
+      "clash": "7",
+      "sustained": "5",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "6",
+      "cost": 22
+    },
+    {
+      "id": "cgw-ro-gallic-medium-cavalry",
+      "name": "Gallic (Celtiberian) medium cavalry",
+      "category": "Cavalry",
+      "type": "Medium cavalry",
+      "armament": "Spears",
+      "clash": "8",
+      "sustained": "5",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "cost": 24
+    },
+    {
+      "id": "cgw-ro-gallic-heavy-cavalry",
+      "name": "Gallic (Celtiberian) heavy cavalry",
+      "category": "Cavalry",
+      "type": "Heavy cavalry",
+      "armament": "Spears",
+      "clash": "9",
+      "sustained": "6",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "cost": 27
+    },
+    {
+      "id": "cgw-ro-german-light-cavalry",
+      "name": "German light cavalry",
+      "category": "Cavalry",
+      "type": "Light cavalry",
+      "armament": "Javelins",
+      "clash": "7",
+      "sustained": "5",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "6",
+      "special": [
+        "Wild Fighters (3 re-rolls)"
+      ],
+      "cost": 25
+    },
+    {
+      "id": "cgw-ro-german-medium-cavalry",
+      "name": "German medium cavalry",
+      "category": "Cavalry",
+      "type": "Medium cavalry",
+      "armament": "Javelins",
+      "clash": "8",
+      "sustained": "5",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "special": [
+        "Wild Fighters (3 re-rolls)"
+      ],
+      "cost": 27
+    },
+    {
+      "id": "cgw-ro-german-heavy-cavalry",
+      "name": "German heavy cavalry",
+      "category": "Cavalry",
+      "type": "Heavy cavalry",
+      "armament": "Javelins",
+      "clash": "9",
+      "sustained": "6",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Wild Fighters (3 re-rolls)"
+      ],
+      "cost": 30
+    },
+    {
+      "id": "cgw-ro-numidian-light-cavalry",
+      "name": "Numidian light cavalry",
+      "category": "Cavalry",
+      "type": "Light cavalry",
+      "armament": "Javelins",
+      "clash": "7",
+      "sustained": "5",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "6",
+      "special": [
+        "Feigned Flight"
+      ],
+      "cost": 25
+    },
+    {
+      "id": "cgw-ro-wagons",
+      "name": "Wagons and baggage",
+      "category": "Support",
+      "type": "Baggage",
+      "armament": "-",
+      "clash": "3",
+      "sustained": "1",
+      "shortRange": "1",
+      "longRange": "0",
+      "morale": "0",
+      "stamina": "6",
+      "special": [
+        "See the optional baggage rule (page 8)"
+      ],
+      "cost": 11
+    }
+  ],
+  "brigades": [
+    {
+      "id": "cgw-ro-division",
+      "name": "Division",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "cgw-ro-commander",
+      "slots": [
+        {
+          "label": "Infantry",
+          "unitIds": [
+            "cgw-ro-legionaries",
+            "cgw-ro-raw-legionaries",
+            "cgw-ro-italic-heavy",
+            "cgw-ro-italic-medium",
+            "cgw-ro-medium-warband",
+            "cgw-ro-heavy-warband",
+            "cgw-ro-light-infantry-javelins",
+            "cgw-ro-light-infantry-slings",
+            "cgw-ro-light-infantry-bows"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Cavalry",
+          "unitIds": [
+            "cgw-ro-ala",
+            "cgw-ro-gallic-light-cavalry",
+            "cgw-ro-gallic-medium-cavalry",
+            "cgw-ro-gallic-heavy-cavalry",
+            "cgw-ro-german-light-cavalry",
+            "cgw-ro-german-medium-cavalry",
+            "cgw-ro-german-heavy-cavalry",
+            "cgw-ro-numidian-light-cavalry"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Artillery",
+          "unitIds": [
+            "cgw-ro-scorpion",
+            "cgw-ro-ballista",
+            "cgw-ro-onager"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Wagons and baggage",
+          "unitIds": [
+            "cgw-ro-wagons"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ]
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "cgw-ro-ala",
+        "cgw-ro-gallic-light-cavalry",
+        "cgw-ro-gallic-medium-cavalry",
+        "cgw-ro-gallic-heavy-cavalry",
+        "cgw-ro-german-light-cavalry",
+        "cgw-ro-german-medium-cavalry",
+        "cgw-ro-german-heavy-cavalry",
+        "cgw-ro-numidian-light-cavalry",
+        "cgw-ro-scorpion",
+        "cgw-ro-ballista",
+        "cgw-ro-onager"
+      ],
+      "perUnitIds": [
+        "cgw-ro-legionaries",
+        "cgw-ro-raw-legionaries",
+        "cgw-ro-italic-heavy",
+        "cgw-ro-italic-medium",
+        "cgw-ro-medium-warband",
+        "cgw-ro-heavy-warband",
+        "cgw-ro-light-infantry-javelins",
+        "cgw-ro-light-infantry-slings",
+        "cgw-ro-light-infantry-bows"
+      ],
+      "ratio": 3,
+      "each": 1,
+      "perLabel": "three infantry units",
+      "label": "unit other than infantry"
+    },
+    {
+      "capUnitIds": [
+        "cgw-ro-italic-heavy",
+        "cgw-ro-italic-medium",
+        "cgw-ro-medium-warband",
+        "cgw-ro-heavy-warband",
+        "cgw-ro-light-infantry-javelins",
+        "cgw-ro-light-infantry-slings",
+        "cgw-ro-light-infantry-bows"
+      ],
+      "perUnitIds": [
+        "cgw-ro-legionaries",
+        "cgw-ro-raw-legionaries"
+      ],
+      "ratio": 1,
+      "each": 1,
+      "perLabel": "Roman legionary unit",
+      "label": "infantry unit other than legionaries"
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "cgw-ro-ala",
+        "cgw-ro-gallic-light-cavalry",
+        "cgw-ro-gallic-medium-cavalry",
+        "cgw-ro-gallic-heavy-cavalry",
+        "cgw-ro-german-light-cavalry",
+        "cgw-ro-german-medium-cavalry",
+        "cgw-ro-german-heavy-cavalry",
+        "cgw-ro-numidian-light-cavalry"
+      ],
+      "share": {
+        "of": [
+          "cgw-ro-legionaries",
+          "cgw-ro-raw-legionaries",
+          "cgw-ro-italic-heavy",
+          "cgw-ro-italic-medium",
+          "cgw-ro-medium-warband",
+          "cgw-ro-heavy-warband",
+          "cgw-ro-light-infantry-javelins",
+          "cgw-ro-light-infantry-slings",
+          "cgw-ro-light-infantry-bows",
+          "cgw-ro-ala",
+          "cgw-ro-gallic-light-cavalry",
+          "cgw-ro-gallic-medium-cavalry",
+          "cgw-ro-gallic-heavy-cavalry",
+          "cgw-ro-german-light-cavalry",
+          "cgw-ro-german-medium-cavalry",
+          "cgw-ro-german-heavy-cavalry",
+          "cgw-ro-numidian-light-cavalry",
+          "cgw-ro-scorpion",
+          "cgw-ro-ballista",
+          "cgw-ro-onager"
+        ],
+        "fraction": 0.25,
+        "ofLabel": "units in the army"
+      },
+      "label": "cavalry"
+    },
+    {
+      "unitIds": [
+        "cgw-ro-italic-heavy",
+        "cgw-ro-italic-medium",
+        "cgw-ro-medium-warband",
+        "cgw-ro-heavy-warband",
+        "cgw-ro-light-infantry-javelins",
+        "cgw-ro-light-infantry-slings",
+        "cgw-ro-light-infantry-bows",
+        "cgw-ro-gallic-light-cavalry",
+        "cgw-ro-gallic-medium-cavalry",
+        "cgw-ro-gallic-heavy-cavalry",
+        "cgw-ro-german-light-cavalry",
+        "cgw-ro-german-medium-cavalry",
+        "cgw-ro-german-heavy-cavalry",
+        "cgw-ro-numidian-light-cavalry"
+      ],
+      "share": {
+        "of": [
+          "cgw-ro-legionaries",
+          "cgw-ro-raw-legionaries",
+          "cgw-ro-italic-heavy",
+          "cgw-ro-italic-medium",
+          "cgw-ro-medium-warband",
+          "cgw-ro-heavy-warband",
+          "cgw-ro-light-infantry-javelins",
+          "cgw-ro-light-infantry-slings",
+          "cgw-ro-light-infantry-bows",
+          "cgw-ro-ala",
+          "cgw-ro-gallic-light-cavalry",
+          "cgw-ro-gallic-medium-cavalry",
+          "cgw-ro-gallic-heavy-cavalry",
+          "cgw-ro-german-light-cavalry",
+          "cgw-ro-german-medium-cavalry",
+          "cgw-ro-german-heavy-cavalry",
+          "cgw-ro-numidian-light-cavalry",
+          "cgw-ro-scorpion",
+          "cgw-ro-ballista",
+          "cgw-ro-onager"
+        ],
+        "fraction": 0.5,
+        "ofLabel": "units in the army"
+      },
+      "label": "auxiliaries"
+    }
+  ],
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ],
+    "Support": [
+      "wagon",
+      "wagons"
+    ]
+  },
+  "generalLeadsBrigade": true,
+  "upgradesModelled": true,
+  "notes": [
+    "Each division has a commander of Leadership 8, at no cost; the army's general may be raised to Leadership 9 for 25 points.",
+    "At least three quarters of the army's units must be infantry, and at least half the infantry Roman legionaries. Up to a quarter of the units may be cavalry, and up to half auxiliaries (the Italic infantry, warbands, light infantry and the Gallic, German and Numidian cavalry, page 12).",
+    "A legion may be one large unit, nine regular units and a cavalry unit, or a division of four or five units for Caesar's understrength legions (page 10).",
+    "Wagons and baggage are for the optional baggage rule (page 8): units within 6\" of the baggage train add +1 to their Morale Saves, if all the players agree. They aren't counted in the army's shares.",
+    "The book's shares of the army are checked as you build: \"at least\" shares as so many other units per unit of that kind, \"up to\" shares as a fraction of the army's units, rounding up."
+  ]
+}

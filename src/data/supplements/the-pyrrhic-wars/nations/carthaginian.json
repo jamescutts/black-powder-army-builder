@@ -1,0 +1,593 @@
+{
+  "id": "carthaginian",
+  "flagFile": "/flags/tanit.svg",
+  "name": "Carthaginian",
+  "blurb": "Carthage against Pyrrhus and up to the Second Punic War: citizen spearmen and the Sacred Band, Libyans, Spaniards, Gauls and Numidian horse.",
+  "units": [
+    {
+      "id": "ca-commander",
+      "name": "Division Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Commander (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "special": [
+            "Fighting Value 2, or 3 as the army's general"
+          ]
+        },
+        {
+          "label": "Mercenary Strategos (Leadership 9)",
+          "cost": 25,
+          "staffRating": 9,
+          "role": "general",
+          "special": [
+            "Fighting Value 3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ca-citizens",
+      "name": "Carthaginian citizen heavy infantry",
+      "category": "Infantry",
+      "type": "Heavy infantry",
+      "armament": "Long spears",
+      "clash": "7",
+      "sustained": "7",
+      "shortRange": "3/0",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Long Spears"
+      ],
+      "cost": 29
+    },
+    {
+      "id": "ca-sacred-band",
+      "name": "Sacred Band heavy infantry",
+      "category": "Infantry",
+      "type": "Heavy infantry",
+      "armament": "Long spears",
+      "clash": "7",
+      "sustained": "7",
+      "shortRange": "3/0",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Elite",
+        "Long Spears",
+        "Tough Fighters"
+      ],
+      "cost": 33
+    },
+    {
+      "id": "ca-hoplites",
+      "name": "Greek mercenary hoplite heavy infantry",
+      "category": "Infantry",
+      "type": "Heavy infantry",
+      "armament": "Long spears",
+      "clash": "7",
+      "sustained": "7",
+      "shortRange": "3/0",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Phalanx",
+        "Long Spears"
+      ],
+      "cost": 32
+    },
+    {
+      "id": "ca-libyans",
+      "name": "Libyan medium infantry",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Long spears",
+      "clash": "6",
+      "sustained": "6",
+      "shortRange": "3/0",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "special": [
+        "Long Spears"
+      ],
+      "cost": 26
+    },
+    {
+      "id": "ca-scutarii",
+      "name": "Spanish scutarii medium infantry",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Pila",
+      "clash": "6",
+      "sustained": "6",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "special": [
+        "Pilum"
+      ],
+      "cost": 26
+    },
+    {
+      "id": "ca-celtiberians",
+      "name": "Celtiberian medium infantry warband",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Spears",
+      "clash": "8",
+      "sustained": "6",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "special": [
+        "Wild Fighters"
+      ],
+      "cost": 27
+    },
+    {
+      "id": "ca-ligurians",
+      "name": "Ligurian light infantry",
+      "category": "Infantry",
+      "type": "Light infantry",
+      "armament": "Two-handed weapons",
+      "clash": "6",
+      "sustained": "5",
+      "shortRange": "2/0",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "6",
+      "special": [
+        "Double-handed Weapons"
+      ],
+      "cost": 21
+    },
+    {
+      "id": "ca-islanders",
+      "name": "Ligurian, Corsican or Sardinian light infantry",
+      "category": "Infantry",
+      "type": "Light infantry",
+      "armament": "Javelins",
+      "clash": "5",
+      "sustained": "5",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "6",
+      "cost": 20
+    },
+    {
+      "id": "ca-libyan-warband",
+      "name": "Libyan light infantry warband",
+      "category": "Infantry",
+      "type": "Light infantry",
+      "armament": "Spears & javelins",
+      "clash": "7",
+      "sustained": "5",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "6",
+      "cost": 21
+    },
+    {
+      "id": "ca-caetrati",
+      "name": "Spanish caetrati light infantry",
+      "category": "Infantry",
+      "type": "Light infantry (small)",
+      "armament": "Javelins",
+      "clash": "3",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 12
+    },
+    {
+      "id": "ca-skirmishers",
+      "name": "Skirmishers",
+      "category": "Infantry",
+      "type": "Skirmishers (small)",
+      "armament": "Javelins",
+      "clash": "3",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 11
+    },
+    {
+      "id": "ca-slingers",
+      "name": "Spanish Balearic skirmishers",
+      "category": "Infantry",
+      "type": "Skirmishers (small)",
+      "armament": "Slings",
+      "clash": "2",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Slings",
+        "Small"
+      ],
+      "cost": 12
+    },
+    {
+      "id": "ca-archers",
+      "name": "Sardinian skirmishers",
+      "category": "Infantry",
+      "type": "Skirmishers (small)",
+      "armament": "Bows",
+      "clash": "2",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 12
+    },
+    {
+      "id": "ca-spanish-cavalry",
+      "name": "Spanish medium cavalry",
+      "category": "Cavalry",
+      "type": "Medium cavalry",
+      "armament": "Spears & javelins",
+      "clash": "8",
+      "sustained": "5",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "special": [
+        "Drilled"
+      ],
+      "cost": 30
+    },
+    {
+      "id": "ca-italian-cavalry",
+      "name": "Italian mercenary medium cavalry",
+      "category": "Cavalry",
+      "type": "Medium cavalry (small)",
+      "armament": "Spears",
+      "clash": "6",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 19
+    },
+    {
+      "id": "ca-carthaginian-cavalry",
+      "name": "Carthaginian medium cavalry",
+      "category": "Cavalry",
+      "type": "Medium cavalry (small)",
+      "armament": "Spears",
+      "clash": "5",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 18
+    },
+    {
+      "id": "ca-numidians",
+      "name": "Numidian light cavalry",
+      "category": "Cavalry",
+      "type": "Light cavalry (small)",
+      "armament": "Javelins",
+      "clash": "5",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "4",
+      "special": [
+        "Feigned Flight",
+        "Small"
+      ],
+      "cost": 19
+    },
+    {
+      "id": "ca-spanish-light-cavalry",
+      "name": "Spanish light cavalry",
+      "category": "Cavalry",
+      "type": "Light cavalry (small)",
+      "armament": "Javelins",
+      "clash": "5",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "4",
+      "special": [
+        "Marauders",
+        "Small"
+      ],
+      "cost": 19
+    },
+    {
+      "id": "ca-elephants",
+      "name": "Elephants with javelin-armed crew",
+      "category": "Support",
+      "type": "Elephants",
+      "armament": "Javelins",
+      "clash": "4",
+      "sustained": "3",
+      "shortRange": "1",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Elephant"
+      ],
+      "cost": 23
+    }
+  ],
+  "brigades": [
+    {
+      "id": "ca-division",
+      "name": "Division",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "ca-commander",
+      "slots": [
+        {
+          "label": "Infantry",
+          "unitIds": [
+            "ca-citizens",
+            "ca-sacred-band",
+            "ca-hoplites",
+            "ca-libyans",
+            "ca-scutarii",
+            "ca-celtiberians",
+            "ca-ligurians",
+            "ca-islanders",
+            "ca-libyan-warband",
+            "ca-caetrati"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Skirmishers",
+          "unitIds": [
+            "ca-skirmishers",
+            "ca-slingers",
+            "ca-archers"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Cavalry",
+          "unitIds": [
+            "ca-spanish-cavalry",
+            "ca-italian-cavalry",
+            "ca-carthaginian-cavalry",
+            "ca-numidians",
+            "ca-spanish-light-cavalry"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Elephants",
+          "unitIds": [
+            "ca-elephants"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "maxBattalions": {
+        "max": 99,
+        "min": 4,
+        "countSlotIndices": [
+          0,
+          2,
+          3
+        ],
+        "noun": "units other than skirmishers"
+      },
+      "atLeastAsMany": {
+        "unitIds": [
+          "ca-citizens",
+          "ca-sacred-band",
+          "ca-hoplites",
+          "ca-libyans",
+          "ca-scutarii",
+          "ca-celtiberians",
+          "ca-ligurians",
+          "ca-islanders",
+          "ca-libyan-warband",
+          "ca-caetrati"
+        ],
+        "asUnitIds": [
+          "ca-skirmishers",
+          "ca-slingers",
+          "ca-archers"
+        ],
+        "ratio": 2,
+        "label": "Up to half as many skirmishers as other infantry in the division"
+      },
+      "options": [
+        {
+          "id": "phalanx",
+          "label": "Phalanx",
+          "appliesTo": [
+            "ca-citizens",
+            "ca-sacred-band",
+            "ca-libyans"
+          ],
+          "cost": 3,
+          "addSpecial": [
+            "Phalanx"
+          ]
+        }
+      ]
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "ca-skirmishers",
+        "ca-slingers",
+        "ca-archers",
+        "ca-spanish-cavalry",
+        "ca-italian-cavalry",
+        "ca-carthaginian-cavalry",
+        "ca-numidians",
+        "ca-spanish-light-cavalry",
+        "ca-elephants"
+      ],
+      "perUnitIds": [
+        "ca-citizens",
+        "ca-sacred-band",
+        "ca-hoplites",
+        "ca-libyans",
+        "ca-scutarii",
+        "ca-celtiberians",
+        "ca-ligurians",
+        "ca-islanders",
+        "ca-libyan-warband",
+        "ca-caetrati"
+      ],
+      "ratio": 3,
+      "each": 1,
+      "perLabel": "three infantry units (not skirmishers)",
+      "label": "other unit (skirmishers, cavalry, elephants or artillery)"
+    },
+    {
+      "capUnitIds": [
+        "ca-spanish-cavalry",
+        "ca-italian-cavalry",
+        "ca-carthaginian-cavalry"
+      ],
+      "perUnitIds": [
+        "ca-numidians",
+        "ca-spanish-light-cavalry"
+      ],
+      "ratio": 1,
+      "each": 1,
+      "perLabel": "light cavalry unit",
+      "label": "cavalry unit other than light cavalry"
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "ca-sacred-band"
+      ],
+      "max": 1,
+      "label": "unit of Sacred Band heavy infantry"
+    },
+    {
+      "unitIds": [
+        "ca-carthaginian-cavalry"
+      ],
+      "max": 1,
+      "label": "unit of Carthaginian medium cavalry"
+    },
+    {
+      "unitIds": [
+        "ca-spanish-cavalry",
+        "ca-italian-cavalry",
+        "ca-carthaginian-cavalry",
+        "ca-numidians",
+        "ca-spanish-light-cavalry"
+      ],
+      "share": {
+        "of": [
+          "ca-citizens",
+          "ca-sacred-band",
+          "ca-hoplites",
+          "ca-libyans",
+          "ca-scutarii",
+          "ca-celtiberians",
+          "ca-ligurians",
+          "ca-islanders",
+          "ca-libyan-warband",
+          "ca-caetrati",
+          "ca-skirmishers",
+          "ca-slingers",
+          "ca-archers",
+          "ca-spanish-cavalry",
+          "ca-italian-cavalry",
+          "ca-carthaginian-cavalry",
+          "ca-numidians",
+          "ca-spanish-light-cavalry",
+          "ca-elephants"
+        ],
+        "fraction": 0.2,
+        "ofLabel": "units in the army"
+      },
+      "label": "cavalry"
+    },
+    {
+      "unitIds": [
+        "ca-elephants"
+      ],
+      "max": 1,
+      "label": "elephant unit"
+    }
+  ],
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Support": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "generalLeadsBrigade": true,
+  "upgradesModelled": true,
+  "notes": [
+    "Each division needs at least four units other than skirmishers and a commander (Leadership 8, Fighting Value 2), and may hold up to half as many skirmishers as other infantry.",
+    "One commander is the army's general, with Fighting Value 3; he may be made a Mercenary Strategos, Leadership 9, for 25 points.",
+    "At least three quarters of the army's units must be infantry other than skirmishers. Up to a fifth may be cavalry, at least half of it light cavalry. One elephant unit at most.",
+    "One unit each of the Sacred Band and of Carthaginian cavalry at most.",
+    "The book suggests the foreign troops fight in divisions of their own.",
+    "The book's shares of the army are checked as you build: \"at least\" shares as so many other units per unit of that kind, \"up to\" shares as a fraction of the army's units, rounding up."
+  ]
+}

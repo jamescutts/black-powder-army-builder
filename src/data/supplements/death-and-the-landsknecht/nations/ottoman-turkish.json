@@ -1,0 +1,436 @@
+{
+  "id": "ottoman-turkish",
+  "name": "Ottoman Turkish",
+  "blurb": "Suleiman the Magnificent's armies, France's allies against the Emperor: Janissaries and Sipahis at the core, with akincis, Tartars, Balkan voynuks and a great artillery train.",
+  "flagFile": "/flags/ottoman-empire.svg",
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "units": [
+    {
+      "id": "dlot-overall",
+      "name": "Overall Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "cost": 40,
+          "staffRating": 8
+        }
+      ]
+    },
+    {
+      "id": "dlot-commander",
+      "name": "Battalia Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "special": [
+        "Leads infantry, cavalry or artillery"
+      ],
+      "variants": [
+        {
+          "label": "Infantry/Cavalry/Artillery Commander, Command Rating 8",
+          "cost": 40,
+          "staffRating": 8
+        }
+      ]
+    },
+    {
+      "id": "dlot-household",
+      "name": "Qapu Khalqi Household Cavalry",
+      "category": "Cavalry",
+      "type": "Heavy Cavalry",
+      "armament": "Lance, Mace, Sword, Bow",
+      "handToHand": "9",
+      "shooting": "1",
+      "morale": "3+",
+      "stamina": "4",
+      "special": [
+        "Heavy Cavalry +1",
+        "Elite 4+"
+      ],
+      "cost": 62
+    },
+    {
+      "id": "dlot-sipahis",
+      "name": "Timariot Feudal Sipahis and Conullu",
+      "category": "Cavalry",
+      "type": "Heavy Cavalry",
+      "armament": "Lance, Mace, Sword, Bow",
+      "handToHand": "7",
+      "shooting": "1",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "Heavy Cavalry +1"
+      ],
+      "cost": 40
+    },
+    {
+      "id": "dlot-akincis",
+      "name": "Akincis and other Light Horse",
+      "category": "Cavalry",
+      "type": "Light Cavalry Skirmishers",
+      "armament": "Sword, Bow",
+      "handToHand": "6",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "3",
+      "cost": 34
+    },
+    {
+      "id": "dlot-tartars",
+      "name": "Tartars and other Irregular Light Horse",
+      "category": "Cavalry",
+      "type": "Light Cavalry Skirmishers",
+      "armament": "Sword, Bow",
+      "handToHand": "4",
+      "shooting": "1",
+      "morale": "6+",
+      "stamina": "3",
+      "special": [
+        "Marauder"
+      ],
+      "cost": 31
+    },
+    {
+      "id": "dlot-janissaries",
+      "name": "Janissaries",
+      "category": "Infantry",
+      "type": "Infantry Battle Line",
+      "armament": "Bow, Sword",
+      "handToHand": "5",
+      "shooting": "1",
+      "morale": "4+",
+      "stamina": "3",
+      "special": [
+        "Elite 4+"
+      ],
+      "cost": 37
+    },
+    {
+      "id": "dlot-azabs",
+      "name": "Azabs",
+      "category": "Infantry",
+      "type": "Infantry Battle Line",
+      "armament": "Bow, Sword",
+      "handToHand": "3",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "3",
+      "cost": 25
+    },
+    {
+      "id": "dlot-voynuks",
+      "name": "Balkan Voynuks and other Heavy Infantry",
+      "category": "Infantry",
+      "type": "Infantry Block",
+      "armament": "Halberds and other Pole-arms",
+      "handToHand": "6",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Double-Handed Infantry Arms"
+      ],
+      "cost": 36
+    },
+    {
+      "id": "dlot-levies",
+      "name": "Massed Levies",
+      "category": "Infantry",
+      "type": "Warband Infantry",
+      "armament": "Mixed",
+      "handToHand": "2",
+      "shooting": "1",
+      "morale": "6+",
+      "stamina": "2",
+      "special": [
+        "Militia"
+      ],
+      "cost": 12
+    },
+    {
+      "id": "dlot-irregulars",
+      "name": "Irregular Infantry",
+      "category": "Infantry",
+      "type": "Infantry Skirmishers",
+      "armament": "Bow, Sword",
+      "handToHand": "3",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "3",
+      "cost": 25
+    },
+    {
+      "id": "dlot-war-cart",
+      "name": "War Cart",
+      "category": "Artillery",
+      "type": "Mobile Obstacle",
+      "armament": "Light Cannon",
+      "handToHand": "1",
+      "shooting": "3",
+      "morale": "5+",
+      "stamina": "2",
+      "special": [
+        "Small",
+        "War Cart"
+      ],
+      "cost": 40
+    },
+    {
+      "id": "dlot-light-gun",
+      "name": "Light Gun",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Light Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 17
+    },
+    {
+      "id": "dlot-medium-gun",
+      "name": "Medium Gun",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Medium Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 21
+    },
+    {
+      "id": "dlot-heavy-gun",
+      "name": "Heavy Gun",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Heavy Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 25
+    },
+    {
+      "id": "dlot-mortar",
+      "name": "Siege Artillery",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Mortar",
+      "handToHand": "1",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 25
+    }
+  ],
+  "brigades": [
+    {
+      "id": "dlot-battalia",
+      "name": "Battalia",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "dlot-commander",
+      "slots": [
+        {
+          "label": "Horse",
+          "unitIds": [
+            "dlot-household",
+            "dlot-sipahis",
+            "dlot-akincis",
+            "dlot-tartars"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Foot",
+          "unitIds": [
+            "dlot-janissaries",
+            "dlot-azabs",
+            "dlot-voynuks",
+            "dlot-levies",
+            "dlot-irregulars"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Ordnance",
+          "unitIds": [
+            "dlot-war-cart",
+            "dlot-light-gun",
+            "dlot-medium-gun",
+            "dlot-heavy-gun",
+            "dlot-mortar"
+          ],
+          "min": 0,
+          "max": 99,
+          "unitGroupLimits": [
+            {
+              "unitIds": [
+                "dlot-light-gun",
+                "dlot-medium-gun",
+                "dlot-heavy-gun"
+              ],
+              "max": 3,
+              "label": "artillery pieces"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "deli-akincis",
+          "label": "Lance as well (deli or Balkan volunteers, free)",
+          "cost": 0,
+          "appliesTo": [
+            "dlot-akincis"
+          ]
+        },
+        {
+          "id": "fanatics-akincis",
+          "label": "Fanatics",
+          "cost": 5,
+          "appliesTo": [
+            "dlot-akincis"
+          ],
+          "limit": {
+            "max": 2,
+            "armyWide": true
+          },
+          "addSpecial": [
+            "Fanatics"
+          ]
+        },
+        {
+          "id": "fanatics-janissaries",
+          "label": "Fanatics",
+          "cost": 5,
+          "appliesTo": [
+            "dlot-janissaries"
+          ],
+          "addSpecial": [
+            "Fanatics"
+          ]
+        },
+        {
+          "id": "swordsmen-janissaries",
+          "label": "Swordsmen",
+          "cost": 4,
+          "appliesTo": [
+            "dlot-janissaries"
+          ],
+          "addSpecial": [
+            "Swordsmen"
+          ]
+        },
+        {
+          "id": "arquebuses-janissaries",
+          "label": "Arquebuses instead of bows (free)",
+          "cost": 0,
+          "appliesTo": [
+            "dlot-janissaries"
+          ],
+          "group": "weapon"
+        },
+        {
+          "id": "double-handed-janissaries",
+          "label": "Double-handed weapons (free)",
+          "cost": 0,
+          "appliesTo": [
+            "dlot-janissaries"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "group": "weapon",
+          "addSpecial": [
+            "Double-Handed Infantry Arms"
+          ]
+        },
+        {
+          "id": "arquebuses-azabs",
+          "label": "Arquebuses instead of bows (free)",
+          "cost": 0,
+          "appliesTo": [
+            "dlot-azabs"
+          ],
+          "limit": {
+            "max": 3,
+            "armyWide": true
+          }
+        },
+        {
+          "id": "large-levies",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "dlot-levies"
+          ],
+          "group": "size",
+          "size": "large"
+        }
+      ]
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "dlot-household"
+      ],
+      "max": 3,
+      "label": "Qapu Khalqi Household Cavalry"
+    },
+    {
+      "unitIds": [
+        "dlot-voynuks"
+      ],
+      "max": 2,
+      "label": "Balkan Voynuks and other Heavy Infantry"
+    },
+    {
+      "unitIds": [
+        "dlot-war-cart"
+      ],
+      "max": 5,
+      "label": "War Cart"
+    },
+    {
+      "unitIds": [
+        "dlot-mortar"
+      ],
+      "max": 2,
+      "label": "Siege Artillery"
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "A Pike & Shotte army has no set battalia: each battalia commander leads whatever Horse, Foot and Ordnance you give him, so the builder lets every battalia take any number of each, and checks the book's limits across the army.",
+    "The overall commander's Command Rating is rolled before the battle; the builder counts him at the rating he's most likely to roll.",
+    "The dramatis personae may lead the army or a battalia: pick one as the overall commander's or a battalia commander's rating. They cost what the book prices them at, in place of the commander's points.",
+    "Upgrades that change a unit's weapons or stats (arquebuses for crossbows, lances for javelins) are priced as the book prices them; the builder doesn't change the unit's stats.",
+    "Command: Janissaries, Azabs and the cavalry fight in battalias of their own kind; up to three guns in each infantry battalia.",
+    "Up to two units of deli volunteers may be Fanatics, and one unit of Janissaries take double-handed weapons; up to three units of Azabs may take arquebuses."
+  ],
+  "specialRules": [
+    "War carts: a light gun that gives only closing fire and counts as a minor obstacle that cavalry can't cross; deployed once every other unit is placed."
+  ]
+}

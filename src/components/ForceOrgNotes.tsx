@@ -28,7 +28,7 @@ function AllyRuleItem({ rule }: { rule: AlliesRule }) {
 
   return (
     <List.Item>
-      Up to {rule.maxPercent}% of points from{" "}
+      {rule.byDivisions ? `Up to ${rule.maxPercent === 50 ? "half" : `${rule.maxPercent}%`} of the divisions from` : `Up to ${rule.maxPercent}% of points from`}{" "}
       {names.length > 0 ? joinNodes(names, " or ") : rule.note}
       {names.length > 0 && rule.note && <> ({rule.note})</>}.
     </List.Item>
@@ -38,8 +38,12 @@ function AllyRuleItem({ rule }: { rule: AlliesRule }) {
 /** Whether a list's choices are tagged with their campaign periods, so picking one changes what's offered */
 function periodsTagged(nation: Nation): boolean {
   const tagged = (x: { periods?: string[]; periodOverrides?: object }) => !!(x.periods?.length || x.periodOverrides);
-  return nation.brigades.some(
-    (b) => tagged(b) || b.slots.some((s) => tagged(s) || s.unitPeriods) || (b.options ?? []).some(tagged)
+  return (
+    nation.brigades.some(
+      (b) => tagged(b) || b.slots.some((s) => tagged(s) || s.unitPeriods) || (b.options ?? []).some(tagged)
+    ) ||
+    // Commanders' ratings or famous generals offered only in some periods (the Wars of the Roses' nobles, by side)
+    nation.units.some((u) => (u.variants ?? []).some(tagged))
   );
 }
 

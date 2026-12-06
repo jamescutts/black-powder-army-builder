@@ -1,12 +1,13 @@
-import type { AlliesRule, HistoricalArt, Nation } from "@/data/types";
+import type { HistoricalArt, Nation } from "@/data/types";
+import { alliesOf, allyRuleText } from "@/lib/allies";
 import type { RosterState, RosterUnitLine } from "@/types/army";
 import { getNation, getSupplement, termsFor } from "@/data";
-import { capital } from "@/data/rulesets";
+import { capital, getRuleset, type StatColumn, type StatKey } from "@/data/rulesets";
 import { battleOf, getForce } from "@/data/battles";
 import { commanderOf, commanderRating } from "@/lib/units";
 import { brigadeTotal, lineTotal, rosterTotal } from "@/lib/points";
 import { freeLines, resolveLine, type LineContext } from "@/lib/options";
-import { periodText, rosterPeriod } from "@/lib/periods";
+import { periodText, rosterFlag, rosterPeriod } from "@/lib/periods";
 import { attachedText, brigadeDisplayName, brigadeIssueText, validateRoster } from "@/lib/validate";
 import { armyPortrait, commanderPortrait } from "@/lib/portraits";
 
@@ -31,10 +32,16 @@ export interface RosterSheet {
   commandTitle: string;
   /** What a commander's rating is called, in two words for the badge: ["Staff", "Rating"] or ["Command", "Rating"] */
   ratingWords: [string, string];
+  /** The unit stats to show, as the rule set's books give them (Hail Caesar's six, Black Powder's four) */
+  stats: StatColumn[];
   /** "brigade" and "brigades", or Pike & Shotte's "battalia", for the count of them */
   brigadeWords: [string, string];
+  /** How many brigades the army has, its allies' among them */
+  brigadeCount: number;
   commandPoints: number;
   brigades: SheetBrigade[];
+  /** The army's allied contingents, each another list's brigades */
+  allyContingents: { key: string; name: string; flag?: string; points: number; brigades: SheetBrigade[] }[];
   /** What's out of the ordinary, the whole army's */
   issues: { errors: string[]; todos: string[]; historical: string[] };
   specialRules: string[];
@@ -51,6 +58,11 @@ export interface SheetCommander {
   special: string[];
   points: number;
   portrait?: HistoricalArt;
+  /**
+   * For a general who leads a division of his own (the Wars of the Roses'), shown in the army's command too:
+   * that division's name, where his points are counted
+   */
+  leads?: string;
 }
 
 export interface SheetUnit {
@@ -61,7 +73,7 @@ export interface SheetUnit {
   qty: number;
   /** Infantry, Cavalry, Artillery… */
   type: string;
-  stats: { handToHand?: string; shooting?: string; morale?: string; stamina?: string };
+  stats: Partial<Record<StatKey, string>>;
   special: string[];
   points: number | "free";
   /** "attached to 2nd Infantry Brigade", for an army battery */
@@ -83,15 +95,6 @@ export interface SheetBrigade {
   groups: { label?: string; units: SheetUnit[] }[];
 }
 
-
-function allyText(rule: AlliesRule): string {
-  const names = (rule.nationIds ?? [])
-    .map((id) => getNation(id)?.name)
-    .filter((name): name is string => name !== undefined);
-  const source = names.length > 0 ? names.join(" or ") : rule.note;
-  const extra = names.length > 0 && rule.note ? ` (${rule.note})` : "";
-  return `Up to ${rule.maxPercent}% of points from ${source}${extra}.`;
-}
 
 function commander(nation: Nation, line: RosterUnitLine): SheetCommander | undefined {
   const unit = nation.units.find((u) => u.id === line.unitId);
@@ -123,6 +126,10 @@ function unitOf(nation: Nation, roster: RosterState, line: RosterUnitLine, ctx: 
     stats: {
       handToHand: resolved.handToHand,
       shooting: resolved.shooting,
+      clash: resolved.clash,
+      sustained: resolved.sustained,
+      shortRange: resolved.shortRange,
+      longRange: resolved.longRange,
       morale: resolved.morale,
       stamina: resolved.stamina,
     },
@@ -132,18 +139,13 @@ function unitOf(nation: Nation, roster: RosterState, line: RosterUnitLine, ctx: 
   };
 }
 
-export function rosterSheet(nation: Nation, roster: RosterState): RosterSheet {
-  const free = freeLines(nation, roster);
-  const period = rosterPeriod(nation, roster);
-  const supplement = getSupplement(nation.supplementId);
-  const force = roster.sourceForceId ? getForce(roster.sourceForceId) : undefined;
-  const battle = roster.sourceForceId ? battleOf(roster.sourceForceId) : undefined;
-
-  const command = roster.commandItems
-    .map((line) => commander(nation, line))
-    .filter((c): c is SheetCommander => !!c);
-
-  const issues = validateRoster(nation, roster);
+/** A roster's brigades as the sheet shows them: the army's own, or an allied contingent's */
+function sheetBrigades(
+  nation: Nation,
+  roster: RosterState,
+  issues: ReturnType<typeof validateRoster>,
+  free: ReturnType<typeof freeLines>
+): SheetBrigade[] {
   const brigades: SheetBrigade[] = [];
   for (const instance of roster.brigadeInstances) {
     const bt = nation.brigades.find((b) => b.id === instance.brigadeTypeId);
@@ -182,16 +184,51 @@ export function rosterSheet(nation: Nation, roster: RosterState): RosterSheet {
     }
 
     const own = instance.name?.trim();
+    // The general, where he leads a division of his own, is named as such over his post there
+    const general = nation.generalLeadsBrigade && !roster.asAlly && instance.key === roster.generalBrigadeKey;
+    const lead = instance.commanderLine ? commander(nation, instance.commanderLine) : undefined;
+    if (lead && general) lead.post = [capital(termsFor(nation).armyCommander), lead.post].filter(Boolean).join(" · ");
     brigades.push({
       key: instance.key,
       name: own || bt.name,
       type: own ? bt.name : undefined,
       points: brigadeTotal(nation, instance, free),
-      commander: instance.commanderLine ? commander(nation, instance.commanderLine) : undefined,
+      commander: lead,
       historical: issues
         .filter((i) => i.level === "historical" && i.brigadeKey === instance.key)
         .map((i) => brigadeIssueText(i.message, bt.name)),
       groups,
+    });
+  }
+  return brigades;
+}
+
+export function rosterSheet(nation: Nation, roster: RosterState): RosterSheet {
+  const free = freeLines(nation, roster);
+  const period = rosterPeriod(nation, roster);
+  const supplement = getSupplement(nation.supplementId);
+  const force = roster.sourceForceId ? getForce(roster.sourceForceId) : undefined;
+  const battle = roster.sourceForceId ? battleOf(roster.sourceForceId) : undefined;
+
+  const command = roster.commandItems
+    .map((line) => commander(nation, line))
+    .filter((c): c is SheetCommander => !!c);
+
+  const issues = validateRoster(nation, roster);
+  const brigades = sheetBrigades(nation, roster, issues, free);
+
+  // A general who leads a division of his own is still the army's general: he heads the command card as in other
+  // lists, with his points left in his division
+  const generalKey = nation.generalLeadsBrigade ? roster.generalBrigadeKey : undefined;
+  const generalLine = roster.brigadeInstances.find((bi) => bi.key === generalKey)?.commanderLine;
+  const generalOf = generalLine && commander(nation, generalLine);
+  if (generalKey && generalOf) {
+    // His rules are given once, on his division's card
+    command.unshift({
+      ...generalOf,
+      post: capital(termsFor(nation).armyCommander),
+      special: [],
+      leads: brigadeDisplayName(nation, roster, generalKey),
     });
   }
 
@@ -216,23 +253,35 @@ export function rosterSheet(nation: Nation, roster: RosterState): RosterSheet {
     commandTitle: `${capital(terms.armyCommander.split(" ")[0])} command`,
     ratingWords: [ratingFirst, ratingRest.join(" ")],
     brigadeWords: [terms.brigade, terms.brigades],
+    brigadeCount: roster.brigadeInstances.length + alliesOf(roster).reduce((n, a) => n + a.roster.brigadeInstances.length, 0),
+    stats: getRuleset(supplement?.ruleset).stats,
     subtitle: [nation.name, supplement?.name, period ? periodText(period) : undefined].filter(
       (s): s is string => !!s
     ),
     community: supplement?.community ? { author: nation.attribution?.author ?? supplement.author } : undefined,
     points: rosterTotal(nation, roster),
-    flag: nation.flagFile ?? nation.flagFiles?.[0],
-    portrait: armyPortrait(roster),
+    flag: rosterFlag(nation, roster),
+    portrait: armyPortrait(roster, nation),
     origin:
       force && battle
         ? { battle: battle.name, date: battle.date, force: force.name, formation: force.formation, summary: force.summary }
         : undefined,
     command,
-    commandPoints: command.reduce((sum, c) => sum + c.points, 0),
+    commandPoints: command.filter((c) => !c.leads).reduce((sum, c) => sum + c.points, 0),
     brigades,
+    allyContingents: alliesOf(roster).map(({ contingent, nation: ally, roster: own }) => {
+      const base = getNation(contingent.nationId);
+      return {
+        key: contingent.key,
+        name: `${base?.name ?? ally.name} allies`,
+        flag: base ? rosterFlag(base, own) : undefined,
+        points: rosterTotal(ally, own),
+        brigades: sheetBrigades(ally, own, validateRoster(ally, own), freeLines(ally, own)),
+      };
+    }),
     issues: { errors: said("error"), todos: said("todo"), historical: said("historical") },
     specialRules: nation.specialRules ?? [],
-    allies: (nation.alliesRules ?? []).map(allyText),
+    allies: (nation.alliesRules ?? []).map(allyRuleText),
     notes: nation.notes,
   };
 }

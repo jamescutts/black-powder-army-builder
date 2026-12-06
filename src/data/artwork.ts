@@ -94,10 +94,10 @@ export const ARTWORK: Record<string, Artwork> = {
   },
   // Hail Caesar, and its books
   "hail-caesar": {
-    src: "/art/charles-le-brun-le-passage-du-granique-1665-960.jpg",
-    title: "The Passage of the Granicus, 334 BC",
-    artist: "Charles Le Brun",
-    page: "https://commons.wikimedia.org/wiki/File:Charles_Le_Brun,_Le_Passage_du_Granique,_1665.png",
+    src: "/art/lionel-royer-germanicus-devant-les-restes-des-legions-de-varus-960.jpg",
+    title: "Germanicus at the remains of Varus' legions, AD 15",
+    artist: "Lionel Royer",
+    page: "https://commons.wikimedia.org/wiki/File:Lionel_Royer_Germanicus_devant_les_restes_des_l%C3%A9gions_de_Varus.jpg",
   },
   "hail-caesar-army-lists": {
     src: "/art/albrecht-altdorfer-schlacht-bei-issus-alte-pinakothek-munchen-google-art-project-960.jpg",
@@ -176,10 +176,10 @@ export const ARTWORK: Record<string, Artwork> = {
     page: "https://commons.wikimedia.org/wiki/File:Battle_Between_King_Arthur_and_Sir_Mordred_by_William_Hatherell.jpg",
   },
   "the-wars-of-the-roses": {
-    src: "/art/abraham-cooper-battle-of-bosworth-1959-9-dallas-museum-of-art-960.jpg",
+    src: "/art/james-doyle-battle-of-bosworth-960.jpg",
     title: "The Battle of Bosworth, 1485",
-    artist: "Abraham Cooper",
-    page: "https://commons.wikimedia.org/wiki/File:Abraham_Cooper_-_Battle_of_Bosworth_-_1959.9_-_Dallas_Museum_of_Art.jpg",
+    artist: "James William Edmund Doyle",
+    page: "https://commons.wikimedia.org/wiki/File:James_Doyle%27s_Battle_of_Bosworth.jpg",
   },
   // Pike & Shotte, and its books
   "pike-and-shotte": {

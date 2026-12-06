@@ -30,9 +30,9 @@ function Support() {
 
 const LINKS = [
   { href: "/", label: "Home" },
-  { href: "/black-powder", label: "Black Powder" },
-  { href: "/pike-and-shotte", label: "Pike & Shotte" },
-  { href: "/hail-caesar", label: "Hail Caesar" },
+  { href: "/rules/black-powder", label: "Black Powder" },
+  { href: "/rules/pike-and-shotte", label: "Pike & Shotte" },
+  { href: "/rules/hail-caesar", label: "Hail Caesar" },
   { href: "/armies", label: "My armies" },
 ];
 

@@ -3,6 +3,7 @@
 import { Document, Font, Image, Page, Path, StyleSheet, Svg, Text, View, pdf, type Styles } from "@react-pdf/renderer";
 import type { HistoricalArt } from "@/data/types";
 import type { RosterSheet, SheetBrigade, SheetCommander, SheetUnit } from "@/lib/rosterSheet";
+import type { StatColumn } from "@/data/rulesets";
 
 // Cut to the Latin characters the lists use (public/fonts/pdf)
 Font.register({
@@ -34,7 +35,7 @@ const s = StyleSheet.create({
   flag: { width: 54, height: 36, marginRight: 14, borderRadius: 2 },
   title: { fontFamily: "Spectral", fontWeight: 600, fontSize: 20, lineHeight: 1.2 },
   dim: { color: DIM, fontWeight: 400 },
-  // A community list's credit: the builder's green Community badge, outlined
+  // A community list's credit: the builder's green Community-made badge, outlined
   community: { flexDirection: "row", alignItems: "center", marginTop: 3 },
   communityBadge: {
     fontSize: 6.5,
@@ -83,6 +84,16 @@ const s = StyleSheet.create({
     marginBottom: 10,
   },
   cardHead: { flexDirection: "row", justifyContent: "space-between", alignItems: "center" },
+  alliesHead: {
+    flexDirection: "row",
+    justifyContent: "space-between",
+    alignItems: "baseline",
+    marginTop: 6,
+    marginBottom: 4,
+    paddingBottom: 2,
+    borderBottomWidth: 1,
+    borderBottomColor: "#b9a27f",
+  },
   cardTitle: { fontFamily: "Spectral", fontWeight: 600, fontSize: 12.5, flexShrink: 1 },
   cmd: {
     flexDirection: "row",
@@ -123,6 +134,8 @@ const s = StyleSheet.create({
   cName: { flex: 1, paddingRight: 6 },
   cType: { width: 60 },
   cStat: { width: 34, textAlign: "center" },
+  // Hail Caesar's six stats take the room of Black Powder's four
+  cStatNarrow: { width: 24, textAlign: "center" },
   cPts: { width: 28, textAlign: "right" },
   unitName: { fontWeight: 700, fontSize: 9.5 },
   cell: { fontSize: 8.5 },
@@ -215,14 +228,13 @@ function Commander({ c, img, ratingWords }: { c: SheetCommander; img?: string; r
           <Text style={s.srValue}>{c.staffRating}</Text>
         </View>
       )}
-      <Text style={s.pts}>{c.points} pts</Text>
+      {/* A general who leads a division has his points counted there */}
+      <Text style={c.leads ? [s.pts, s.dim, { width: 110, fontWeight: 400 }] : s.pts}>{c.leads ? `with ${c.leads}` : `${c.points} pts`}</Text>
     </View>
   );
 }
 
-const STATS = ["handToHand", "shooting", "morale", "stamina"] as const;
-
-function Unit({ u, first }: { u: SheetUnit; first: boolean }) {
+function Unit({ u, stats, first }: { u: SheetUnit; stats: StatColumn[]; first: boolean }) {
   return (
     <View style={[s.row, first ? { borderTopWidth: 0 } : {}]} wrap={false}>
       <View style={s.cName}>
@@ -237,9 +249,9 @@ function Unit({ u, first }: { u: SheetUnit; first: boolean }) {
         {u.special.length > 0 && <Text style={s.rules}>{u.special.join(", ")}</Text>}
       </View>
       <Text style={[s.cType, s.cell]}>{u.type}</Text>
-      {STATS.map((k) => (
-        <Text key={k} style={[s.cStat, s.cell]}>
-          {u.stats[k] || "—"}
+      {stats.map(({ key }) => (
+        <Text key={key} style={[stats.length > 4 ? s.cStatNarrow : s.cStat, s.cell]}>
+          {u.stats[key] || "—"}
         </Text>
       ))}
       <Text style={[s.cPts, s.cell]}>{u.points}</Text>
@@ -247,7 +259,17 @@ function Unit({ u, first }: { u: SheetUnit; first: boolean }) {
   );
 }
 
-function Brigade({ b, images, ratingWords }: { b: SheetBrigade; images: SheetImages; ratingWords: [string, string] }) {
+function Brigade({
+  b,
+  stats,
+  images,
+  ratingWords,
+}: {
+  b: SheetBrigade;
+  stats: StatColumn[];
+  images: SheetImages;
+  ratingWords: [string, string];
+}) {
   const count = b.groups.reduce((n, g) => n + g.units.length + (g.label ? 1 : 0), 0);
   return (
     // Kept to one page where it fits; a long one breaks between units, its column heads repeated
@@ -272,9 +294,9 @@ function Brigade({ b, images, ratingWords }: { b: SheetBrigade; images: SheetIma
           <View style={s.th} fixed={count > 22}>
             <Text style={[s.cName, s.thText]}>Unit</Text>
             <Text style={[s.cType, s.thText]}>Type</Text>
-            {["H2H", "Sh", "Mo", "St"].map((h) => (
-              <Text key={h} style={[s.cStat, s.thText]}>
-                {h}
+            {stats.map(({ key, short }) => (
+              <Text key={key} style={[stats.length > 4 ? s.cStatNarrow : s.cStat, s.thText]}>
+                {short}
               </Text>
             ))}
             <Text style={[s.cPts, s.thText]}>Pts</Text>
@@ -289,7 +311,7 @@ function Brigade({ b, images, ratingWords }: { b: SheetBrigade; images: SheetIma
               )}
               <View style={g.label ? s.regimentBlock : {}}>
                 {g.units.map((u, j) => (
-                  <Unit key={j} u={u} first={j === 0} />
+                  <Unit key={j} u={u} stats={stats} first={j === 0} />
                 ))}
               </View>
             </View>
@@ -354,7 +376,7 @@ function RosterDocument({ sheet, images }: { sheet: RosterSheet; images: SheetIm
             <Text style={s.dim}>{sheet.subtitle.join(" · ")}</Text>
             {sheet.community && (
               <View style={s.community}>
-                <Text style={s.communityBadge}>COMMUNITY</Text>
+                <Text style={s.communityBadge}>COMMUNITY-MADE</Text>
                 <Text style={[s.dim, { fontSize: 8 }]}>
                   {sheet.community.author ? `List by ${sheet.community.author}` : "A fan-made list"}, not an official
                   Warlord Games list
@@ -365,7 +387,7 @@ function RosterDocument({ sheet, images }: { sheet: RosterSheet; images: SheetIm
           <View style={{ alignItems: "center" }}>
             <Text style={s.total}>{sheet.points} pts</Text>
             <Text style={[s.dim, { fontSize: 8, marginTop: 3 }]}>
-              {sheet.brigades.length} {sheet.brigadeWords[sheet.brigades.length === 1 ? 0 : 1]}
+              {sheet.brigadeCount} {sheet.brigadeWords[sheet.brigadeCount === 1 ? 0 : 1]}
             </Text>
           </View>
         </View>
@@ -391,7 +413,7 @@ function RosterDocument({ sheet, images }: { sheet: RosterSheet; images: SheetIm
           <View style={[s.card, { borderTopColor: BROWN_DARK }]} wrap={false}>
             <View style={s.cardHead}>
               <Text style={s.cardTitle}>{sheet.commandTitle}</Text>
-              <Text style={s.dim}>{sheet.commandPoints} pts</Text>
+              {sheet.command.some((c) => !c.leads) && <Text style={s.dim}>{sheet.commandPoints} pts</Text>}
             </View>
             {sheet.command.map((c, i) => (
               <Commander key={i} c={c} img={c.portrait && images.portraits.get(c.portrait.src)} ratingWords={sheet.ratingWords} />
@@ -400,12 +422,24 @@ function RosterDocument({ sheet, images }: { sheet: RosterSheet; images: SheetIm
         )}
 
         {sheet.brigades.map((b) => (
-          <Brigade key={b.key} b={b} images={images} ratingWords={sheet.ratingWords} />
+          <Brigade key={b.key} b={b} stats={sheet.stats} images={images} ratingWords={sheet.ratingWords} />
+        ))}
+
+        {sheet.allyContingents.map((c) => (
+          <View key={c.key}>
+            <View style={s.alliesHead} minPresenceAhead={60}>
+              <Text style={s.cardTitle}>{c.name}</Text>
+              <Text style={s.dim}>{c.points} pts</Text>
+            </View>
+            {c.brigades.map((b) => (
+              <Brigade key={b.key} b={b} stats={sheet.stats} images={images} ratingWords={sheet.ratingWords} />
+            ))}
+          </View>
         ))}
 
         <View style={s.foot} wrap={false}>
           <Text style={s.dim}>
-            {sheet.brigades.length} {sheet.brigadeWords[sheet.brigades.length === 1 ? 0 : 1]}
+            {sheet.brigadeCount} {sheet.brigadeWords[sheet.brigadeCount === 1 ? 0 : 1]}
           </Text>
           <Text style={{ fontWeight: 700, fontSize: 12 }}>{sheet.points} pts total</Text>
         </View>
@@ -464,13 +498,21 @@ function coverSource(img: HTMLImageElement, w: number, h: number, focus = "50% 5
   return { sx: (img.naturalWidth - sw) * (fx ?? 0.5), sy: (img.naturalHeight - sh) * (fy ?? 0.5), sw, sh };
 }
 
-/** A portrait cut round, with the gold rim the site gives them */
+/** A portrait cut round, with the gold rim the site gives them; a coat of arms whole, as it is on the site */
 async function roundPortrait(art: HistoricalArt): Promise<string> {
   const img = await loadImage(art.src);
   const size = 240;
   const canvas = document.createElement("canvas");
   canvas.width = canvas.height = size;
   const ctx = canvas.getContext("2d")!;
+  // A coat of arms is drawn whole, its shield's own shape, as on the site
+  if (art.arms) {
+    const scale = Math.min(size / img.naturalWidth, size / img.naturalHeight);
+    const w = img.naturalWidth * scale;
+    const h = img.naturalHeight * scale;
+    ctx.drawImage(img, (size - w) / 2, (size - h) / 2, w, h);
+    return canvas.toDataURL("image/png");
+  }
   const { sx, sy, sw, sh } = coverSource(img, size, size, art.focus ?? "50% 20%");
   ctx.save();
   ctx.beginPath();
@@ -508,7 +550,11 @@ async function flagPng(src: string, edge: boolean): Promise<string> {
 }
 
 async function sheetImages(sheet: RosterSheet): Promise<SheetImages> {
-  const arts = [sheet.portrait, ...sheet.command.map((c) => c.portrait), ...sheet.brigades.map((b) => b.commander?.portrait)]
+  const arts = [
+    sheet.portrait,
+    ...sheet.command.map((c) => c.portrait),
+    ...[...sheet.brigades, ...sheet.allyContingents.flatMap((c) => c.brigades)].map((b) => b.commander?.portrait),
+  ]
     .filter((a): a is HistoricalArt => !!a)
     .filter((a, i, all) => all.findIndex((b) => b.src === a.src) === i);
   const portraits = new Map<string, string>();

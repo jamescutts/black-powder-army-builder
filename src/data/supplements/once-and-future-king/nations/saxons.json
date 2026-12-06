@@ -1,0 +1,461 @@
+{
+  "id": "saxons",
+  "flagFile": "/flags/saxon-white-dragon.svg",
+  "name": "Saxons",
+  "blurb": "Pagan warbands of Saxons, Angles and Jutes, first as Vortigern's mercenaries, then as invaders.",
+  "periods": [
+    {
+      "id": "tyrants",
+      "label": "Age of Tyrants",
+      "years": "c.430-490"
+    },
+    {
+      "id": "arthur",
+      "label": "Age of Arthur",
+      "years": "c.490-540"
+    }
+  ],
+  "units": [
+    {
+      "id": "sx-commander",
+      "name": "Division Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Saxon heroic commander (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "special": [
+            "Fighting Value 2 (3 as general)"
+          ]
+        },
+        {
+          "label": "Hengist (Leadership 9)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Hengist",
+          "special": [
+            "Fighting Value 4",
+            "The Stallion: his 'Where is your courage?' always succeeds"
+          ],
+          "periods": [
+            "tyrants"
+          ]
+        },
+        {
+          "label": "Horsa (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Horsa",
+          "special": [
+            "Fighting Value 4",
+            "Son of Woden: a unit he joins gains Frenzied Charge"
+          ],
+          "periods": [
+            "tyrants"
+          ]
+        },
+        {
+          "label": "Octa (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Octa",
+          "special": [
+            "Fighting Value 3",
+            "Lust for Cruelty: enemy morale saves -1"
+          ],
+          "periods": [
+            "tyrants"
+          ]
+        },
+        {
+          "label": "Eosa (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Eosa",
+          "special": [
+            "Fighting Value 3",
+            "Headstrong: a unit he joins gains Stubborn"
+          ],
+          "periods": [
+            "tyrants"
+          ]
+        },
+        {
+          "label": "Colgrin (Leadership 9)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Colgrin",
+          "special": [
+            "Fighting Value 4",
+            "Oath of Destruction: a unit he joins gains Fanatic"
+          ],
+          "periods": [
+            "arthur"
+          ]
+        },
+        {
+          "label": "Baldulf (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Baldulf",
+          "special": [
+            "Fighting Value 3",
+            "Night March: on a 4+, his division makes a free move before the game, and isn't fatigued by a forced march"
+          ],
+          "periods": [
+            "arthur"
+          ]
+        },
+        {
+          "label": "Cheldric (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Cheldric",
+          "special": [
+            "Fighting Value 4",
+            "Hatred: against Arthurian British or Welsh, a unit he joins gains Wild Fighters"
+          ],
+          "periods": [
+            "arthur"
+          ]
+        },
+        {
+          "label": "Chelric (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Chelric",
+          "special": [
+            "Fighting Value 4",
+            "German Conscripts: one Saxon warband in his division costs 12 points, not 24"
+          ],
+          "periods": [
+            "arthur"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sx-warband",
+      "name": "Saxon warband",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Swords & javelins",
+      "clash": "8",
+      "sustained": "6",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "cost": 24
+    },
+    {
+      "id": "sx-gesith",
+      "name": "Saxon Gesith warband",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Swords & javelins",
+      "clash": "8",
+      "sustained": "6",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "special": [
+        "Shield Wall",
+        "Tough Fighters"
+      ],
+      "cost": 25
+    },
+    {
+      "id": "sx-gesith-heavy",
+      "name": "Saxon Gesith heavy infantry",
+      "category": "Infantry",
+      "type": "Heavy infantry",
+      "armament": "Swords & javelins",
+      "clash": "7",
+      "sustained": "7",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Shield Wall",
+        "Tough Fighters"
+      ],
+      "cost": 27
+    },
+    {
+      "id": "sx-skirmishers",
+      "name": "Skirmishers",
+      "category": "Infantry",
+      "type": "Skirmishers",
+      "armament": "Javelins",
+      "clash": "3",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 11
+    },
+    {
+      "id": "sx-slingers",
+      "name": "Skirmishers with slings",
+      "category": "Infantry",
+      "type": "Skirmishers",
+      "armament": "Slings",
+      "clash": "2",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 12
+    },
+    {
+      "id": "sx-bowmen",
+      "name": "Skirmishers with bows",
+      "category": "Infantry",
+      "type": "Skirmishers",
+      "armament": "Bows",
+      "clash": "2",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 12
+    },
+    {
+      "id": "sx-gesith-medium-cavalry",
+      "name": "Saxon Gesith medium cavalry",
+      "category": "Cavalry",
+      "type": "Medium cavalry",
+      "armament": "Spears or javelins",
+      "clash": "6",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "4",
+      "cost": 19
+    },
+    {
+      "id": "sx-gesith-heavy-cavalry",
+      "name": "Saxon Gesith heavy cavalry",
+      "category": "Cavalry",
+      "type": "Heavy cavalry",
+      "armament": "Spears or javelins",
+      "clash": "7",
+      "sustained": "4",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "4",
+      "cost": 22
+    }
+  ],
+  "brigades": [
+    {
+      "id": "sx-division",
+      "name": "Division",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "sx-commander",
+      "slots": [
+        {
+          "label": "Infantry",
+          "unitIds": [
+            "sx-warband",
+            "sx-gesith"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Skirmishers",
+          "unitIds": [
+            "sx-skirmishers",
+            "sx-slingers",
+            "sx-bowmen"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Cavalry",
+          "unitIds": [
+            "sx-gesith-medium-cavalry",
+            "sx-gesith-heavy-cavalry"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "maxBattalions": {
+        "max": 99,
+        "min": 4,
+        "countSlotIndices": [
+          0,
+          2
+        ],
+        "noun": "units other than skirmishers"
+      },
+      "atLeastAsMany": {
+        "unitIds": [
+          "sx-warband",
+          "sx-gesith"
+        ],
+        "asUnitIds": [
+          "sx-skirmishers",
+          "sx-slingers",
+          "sx-bowmen"
+        ],
+        "ratio": 2,
+        "label": "Up to half as many skirmishers as other infantry in the division"
+      },
+      "options": [
+        {
+          "id": "heavy",
+          "label": "Heavy infantry (not a warband)",
+          "appliesTo": [
+            "sx-gesith"
+          ],
+          "swapTo": {
+            "sx-gesith": "sx-gesith-heavy"
+          }
+        },
+        {
+          "id": "pila",
+          "label": "Heavy throwing spears",
+          "appliesTo": [
+            "sx-gesith"
+          ],
+          "cost": 3,
+          "addSpecial": [
+            "Pilum"
+          ]
+        }
+      ]
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "sx-skirmishers",
+        "sx-slingers",
+        "sx-bowmen",
+        "sx-gesith-medium-cavalry",
+        "sx-gesith-heavy-cavalry"
+      ],
+      "perUnitIds": [
+        "sx-warband",
+        "sx-gesith"
+      ],
+      "ratio": 3,
+      "each": 1,
+      "perLabel": "three infantry units (not skirmishers)",
+      "label": "skirmisher or cavalry unit"
+    },
+    {
+      "capUnitIds": [
+        "sx-gesith-medium-cavalry",
+        "sx-gesith-heavy-cavalry"
+      ],
+      "perUnitIds": [
+        "sx-warband",
+        "sx-gesith",
+        "sx-skirmishers",
+        "sx-slingers",
+        "sx-bowmen"
+      ],
+      "ratio": 9,
+      "each": 1,
+      "perLabel": "nine other units",
+      "label": "cavalry unit"
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "sx-slingers"
+      ],
+      "max": 1,
+      "label": "unit of slingers"
+    },
+    {
+      "unitIds": [
+        "sx-bowmen"
+      ],
+      "max": 1,
+      "label": "unit of skirmishing bowmen"
+    }
+  ],
+  "generalDivisionOnly": {
+    "unitIds": [
+      "sx-gesith",
+      "sx-gesith-medium-cavalry",
+      "sx-gesith-heavy-cavalry"
+    ],
+    "label": "Gesith"
+  },
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ]
+  },
+  "generalLeadsBrigade": true,
+  "upgradesModelled": true,
+  "notes": [
+    "Each division needs at least four units other than skirmishers, and may hold up to half as many skirmishers as other infantry.",
+    "The army's general is one of the division commanders, and leads his division too; a named hero can lead only once. Named heroes cost nothing.",
+    "At least three-quarters of the army's units must be infantry other than skirmishers, and no more than one in ten cavalry.",
+    "At least three-quarters of the units other than skirmishers must be warbands: Gesith upgraded to heavy infantry are no longer warbands.",
+    "Gesith, foot and horse, must be in the general's division.",
+    "The Age decides which named heroes may lead: Hengist, Horsa, Octa and Eosa in the Age of Tyrants; Colgrin, Baldulf, Cheldric and Chelric in the Age of Arthur.",
+    "Allied divisions, no more than half the army's divisions, are built from their own list here and added in; an ally of another religion has its commander's Leadership 1 lower."
+  ],
+  "specialRules": [
+    "Pagan: +1 combat attack against a Christian army.",
+    "Heroic Leadership: each commander is attached to a unit of his division and moves with it; he can give 'Follow me' only to that unit. If the general falls, every unit in the army takes a break test; if a division's commander falls, every unit in his division does.",
+    "Pagan Icons: one generic Saxon commander carries a pagan icon, rolled on the table (page 34; +1 for the general's).",
+    "No Retreat: Saxon commanders must be attached to infantry units.",
+    "Shieldwall: Gesith infantry may form a shieldwall (page 35).",
+    "The Oath of Loyalty: a Gesith unit with a commander attached may re-roll a break test."
+  ],
+  "alliesRules": [
+    {
+      "maxPercent": 50,
+      "byDivisions": true,
+      "nationIds": [
+        "picts",
+        "scots-irish"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,421 @@
+{
+  "id": "age-of-tyrants",
+  "flagFile": "/flags/pendragon.svg",
+  "name": "Britons of the Age of Tyrants",
+  "blurb": "The warring British kings before Arthur, from Vortigern and his Saxon mercenaries to Ambrosius and Uther Pendragon.",
+  "units": [
+    {
+      "id": "at-commander",
+      "name": "Division Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Rolled tyrant: Leadership 7 on 1-2, 8 on 3-5, 8 and Feared on 6",
+          "cost": 0,
+          "staffRating": 7,
+          "special": [
+            "Leadership rolled before the battle (Tyrant Qualities): 7 on 1-2, 8 on 3-5, 8 and Feared on a 6",
+            "Fighting Value rolled: 1 on 1-2, 2 on 3-5, 3 on a 6 (+1 as general)"
+          ]
+        },
+        {
+          "label": "Vortigern (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Vortigern",
+          "special": [
+            "Fighting Value 2",
+            "Usurper: can't give a General Advance or 'Where is your courage?' order",
+            "Saxon Mercenaries: may field Saxons as allies"
+          ],
+          "role": "general"
+        },
+        {
+          "label": "Aurelius Ambrosius (Leadership 9)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Aurelius Ambrosius",
+          "special": [
+            "Fighting Value 3",
+            "The Last Roman: Saxons he defeats re-roll one die for break tests",
+            "Motivated: +1 to levy tests"
+          ],
+          "role": "general"
+        },
+        {
+          "label": "Germanus (Leadership 9)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Germanus",
+          "special": [
+            "Fighting Value 1",
+            "Hallelujah!: may cause the enemy to flee uncontrolled"
+          ],
+          "role": "general"
+        },
+        {
+          "label": "Vortimer (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Vortimer",
+          "special": [
+            "Fighting Value 3",
+            "Valorous: a unit he joins gains Valiant"
+          ],
+          "role": "general"
+        },
+        {
+          "label": "Gorlois, Duke of Cornwall (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Gorlois, Duke of Cornwall",
+          "special": [
+            "Fighting Value 3",
+            "Wise Counsel: wins the roll for who goes first"
+          ]
+        },
+        {
+          "label": "Loth, of Lodonesia (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Loth, of Lodonesia",
+          "special": [
+            "Fighting Value 3",
+            "Mature in Wisdom: re-rolls a result when giving orders",
+            "Arrogant Troops: as general, all levies are Freshly Raised"
+          ],
+          "portrait": {
+            "src": "/portraits/ok-loth-250.png",
+            "title": "Attributed arms of Loth",
+            "artist": "Bibar (CC BY-SA 4.0)",
+            "page": "https://commons.wikimedia.org/wiki/File:Blason_imaginaire_Loth_le_Preux.svg",
+            "arms": true
+          }
+        },
+        {
+          "label": "Uther Pendragon (Leadership 9)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Uther Pendragon",
+          "special": [
+            "Fighting Value 3",
+            "Pendragon: passes Rally tests automatically",
+            "Motivated: +1 to levy tests"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "at-medium-infantry",
+      "name": "British levies",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Spears & shields",
+      "clash": "6",
+      "sustained": "6",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "special": [
+        "Levy"
+      ],
+      "cost": 20
+    },
+    {
+      "id": "at-bodyguard-foot",
+      "name": "British heavy infantry bodyguard",
+      "category": "Infantry",
+      "type": "Heavy infantry",
+      "armament": "Spears & shields",
+      "clash": "7",
+      "sustained": "7",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Elite",
+        "Tough Fighters"
+      ],
+      "cost": 30
+    },
+    {
+      "id": "at-archers",
+      "name": "British light infantry archers",
+      "category": "Infantry",
+      "type": "Light infantry",
+      "armament": "Bows",
+      "clash": "3",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "6+",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 15
+    },
+    {
+      "id": "at-skirmishers",
+      "name": "British skirmishers",
+      "category": "Infantry",
+      "type": "Skirmishers",
+      "armament": "Javelins",
+      "clash": "3",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 11
+    },
+    {
+      "id": "at-skirmishing-archers",
+      "name": "British skirmishing archers",
+      "category": "Infantry",
+      "type": "Skirmishers",
+      "armament": "Bows",
+      "clash": "2",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 12
+    },
+    {
+      "id": "at-heavy-cavalry",
+      "name": "British heavy cavalry",
+      "category": "Cavalry",
+      "type": "Heavy cavalry",
+      "armament": "Spears",
+      "clash": "9",
+      "sustained": "6",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Elite"
+      ],
+      "cost": 33
+    },
+    {
+      "id": "at-bodyguard-horse",
+      "name": "British heavy cavalry bodyguard",
+      "category": "Cavalry",
+      "type": "Heavy cavalry",
+      "armament": "Spears",
+      "clash": "9",
+      "sustained": "6",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Elite",
+        "Tough Fighters"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "at-light-cavalry",
+      "name": "British light cavalry",
+      "category": "Cavalry",
+      "type": "Light cavalry",
+      "armament": "Javelins or spears",
+      "clash": "5",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "4",
+      "special": [
+        "Feigned Flight",
+        "Small"
+      ],
+      "cost": 19
+    }
+  ],
+  "brigades": [
+    {
+      "id": "at-division",
+      "name": "Division",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "at-commander",
+      "slots": [
+        {
+          "label": "Infantry",
+          "unitIds": [
+            "at-medium-infantry",
+            "at-bodyguard-foot",
+            "at-archers"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Skirmishers",
+          "unitIds": [
+            "at-skirmishers",
+            "at-skirmishing-archers"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Cavalry",
+          "unitIds": [
+            "at-heavy-cavalry",
+            "at-bodyguard-horse",
+            "at-light-cavalry"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "maxBattalions": {
+        "max": 99,
+        "min": 4,
+        "countSlotIndices": [
+          0,
+          2
+        ],
+        "noun": "units other than skirmishers"
+      },
+      "atLeastAsMany": {
+        "unitIds": [
+          "at-medium-infantry",
+          "at-bodyguard-foot",
+          "at-archers"
+        ],
+        "asUnitIds": [
+          "at-skirmishers",
+          "at-skirmishing-archers"
+        ],
+        "ratio": 2,
+        "label": "Up to half as many skirmishers as other infantry in the division"
+      },
+      "options": []
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "at-skirmishers",
+        "at-skirmishing-archers",
+        "at-heavy-cavalry",
+        "at-bodyguard-horse",
+        "at-light-cavalry"
+      ],
+      "perUnitIds": [
+        "at-medium-infantry",
+        "at-bodyguard-foot",
+        "at-archers"
+      ],
+      "ratio": 1,
+      "each": 1,
+      "perLabel": "infantry unit (not skirmishers)",
+      "label": "skirmisher or cavalry unit"
+    },
+    {
+      "capUnitIds": [
+        "at-heavy-cavalry",
+        "at-bodyguard-horse",
+        "at-light-cavalry"
+      ],
+      "perUnitIds": [
+        "at-medium-infantry",
+        "at-bodyguard-foot",
+        "at-archers",
+        "at-skirmishers",
+        "at-skirmishing-archers"
+      ],
+      "ratio": 3,
+      "each": 1,
+      "perLabel": "three other units",
+      "label": "cavalry unit"
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "at-bodyguard-foot",
+        "at-bodyguard-horse"
+      ],
+      "max": 1,
+      "label": "bodyguard unit"
+    },
+    {
+      "unitIds": [
+        "at-archers"
+      ],
+      "max": 1,
+      "label": "unit of light infantry archers"
+    }
+  ],
+  "generalDivisionOnly": {
+    "unitIds": [
+      "at-bodyguard-foot",
+      "at-bodyguard-horse"
+    ],
+    "label": "The bodyguard"
+  },
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ]
+  },
+  "generalLeadsBrigade": true,
+  "upgradesModelled": true,
+  "notes": [
+    "Each division needs at least four units other than skirmishers, and may hold up to half as many skirmishers as other infantry.",
+    "The army's general is one of the division commanders, and leads his division too; a named hero can lead only once. Named heroes cost nothing.",
+    "At least half the army's units must be infantry other than skirmishers.",
+    "One bodyguard at most, in the general's division and attached to him: on foot for the infantry bodyguard, mounted for the cavalry.",
+    "Every British medium infantry unit must be levies, and none may be veterans.",
+    "No more than a quarter of the army's units may be cavalry (Inferior in Cavalry).",
+    "The general is one of the leaders listed, or a tyrant rolled on the Tyrant Qualities table; the other divisions have rolled tyrants. The builder counts a rolled tyrant at Leadership 7, the lowest. Under Ambrosius, Uther and Gorlois may lead divisions; under Uther, Loth and Gorlois.",
+    "Merlin (in his youth) joins on a 6, if the players agree; the Ladies of Arthur's court can't be used.",
+    "Allied divisions, no more than half the army's divisions, are built from their own list here and added in; an ally of another religion has its commander's Leadership 1 lower."
+  ],
+  "specialRules": [
+    "Christian: +1 combat attack against a pagan army.",
+    "Heroic Leadership: each commander is attached to a unit of his division and moves with it; he can give 'Follow me' only to that unit. If the general falls, every unit in the army takes a break test; if a division's commander falls, every unit in his division does.",
+    "Unwilling Warriors: the British foot of this age are levies, unwilling or untrained."
+  ],
+  "alliesRules": [
+    {
+      "maxPercent": 50,
+      "byDivisions": true,
+      "nationIds": [
+        "welsh",
+        "saxons"
+      ],
+      "note": "Saxons only with Vortigern as general"
+    }
+  ]
+}

@@ -27,7 +27,7 @@ import {
   IconTrash,
 } from "@tabler/icons-react";
 import { supplements, getSupplement, getNation, getNationsForSupplement, nationGroups, nationHref, rulesetIdOf, supplementHref, termsFor } from "@/data";
-import { getRuleset } from "@/data/rulesets";
+import { getRuleset, RULES_PATH } from "@/data/rulesets";
 import { CommunityBadge } from "./CommunityBadge";
 import type { RosterState } from "@/types/army";
 import type { Nation } from "@/data/types";
@@ -36,10 +36,11 @@ import { startingRoster } from "@/lib/newRoster";
 import { battleHref, campaignHref, forceHref, HISTORICAL_FORCES_PATH, rosterFromForce } from "@/lib/forces";
 import { battleOf, forcesFor, getCampaign, getForce } from "@/data/battles";
 import { ForceOrigin } from "@/components/ForceOrigin";
-import { nationForPeriod } from "@/lib/periods";
+import { nationForPeriod, rosterFlag } from "@/lib/periods";
 import { BrigadeBoard } from "@/components/BrigadeBoard";
 import { RosterBar, RosterPanel } from "@/components/RosterPanel";
 import { ForceOrgNotes } from "@/components/ForceOrgNotes";
+import { AlliedContingents } from "@/components/AlliedContingents";
 import {
   deleteList,
   duplicateList,
@@ -305,9 +306,6 @@ export function ArmyBuilder({ nationId, forceId }: { nationId: string; forceId?:
           </Anchor>
           {forceTrail ? (
             <Breadcrumbs separator="›" className="army-crumbs app-hidden">
-              <Anchor component={Link} href={ruleset.href} size="sm" c="brown.7">
-                {ruleset.name}
-              </Anchor>
               <Anchor component={Link} href={HISTORICAL_FORCES_PATH} size="sm" c="brown.7">
                 Historical forces
               </Anchor>
@@ -323,6 +321,9 @@ export function ArmyBuilder({ nationId, forceId }: { nationId: string; forceId?:
             </Breadcrumbs>
           ) : (
             <Breadcrumbs separator="›" className="army-crumbs app-hidden">
+              <Anchor component={Link} href={RULES_PATH} size="sm" c="brown.7">
+                Rules
+              </Anchor>
               <Anchor component={Link} href={ruleset.href} size="sm" c="brown.7">
                 {ruleset.name}
               </Anchor>
@@ -337,9 +338,10 @@ export function ArmyBuilder({ nationId, forceId }: { nationId: string; forceId?:
 
           <Group justify="space-between" align="flex-end" wrap="wrap" gap="md">
             <Group gap="md" wrap="nowrap" align="center" style={{ flex: "1 1 360px", minWidth: 0 }}>
-              {(nation.flagFile ?? nation.flagFiles?.[0]) && (
+              {/* The side's own flag, for a list built for one (the Wars of the Roses' roses) */}
+              {rosterFlag(nation, roster) && (
                 <span className="army-flag">
-                  <img src={(nation.flagFile ?? nation.flagFiles?.[0])} alt="" />
+                  <img src={rosterFlag(nation, roster)} alt="" />
                 </span>
               )}
               <Stack gap={2} style={{ minWidth: 0 }}>
@@ -500,18 +502,23 @@ export function ArmyBuilder({ nationId, forceId }: { nationId: string; forceId?:
           )}
           <Grid gap="lg">
             <Grid.Col span={{ base: 12, md: 7 }}>
-              {/* An Antares army is squads under a selector, not brigades */}
+              {/* An Antares army is squads under a selector, not brigades, and has no allied contingents */}
               {nation.antares && roster.antares ? (
                 <AntaresBoard key={listId} nation={nation} roster={roster} onChange={setRoster} />
               ) : (
-                <BrigadeBoard
-                  key={listId}
-                  nation={periodNation}
-                  roster={roster}
-                  onChange={setRoster}
-                  startCollapsed={Boolean(forceParam)}
-                  missing={sourceForce?.missing}
-                />
+                <>
+                  <BrigadeBoard
+                    key={listId}
+                    nation={periodNation}
+                    roster={roster}
+                    onChange={setRoster}
+                    startCollapsed={Boolean(forceParam)}
+                    missing={sourceForce?.missing}
+                  />
+                  <div className="allies-wrap">
+                    <AlliedContingents nation={periodNation} roster={roster} onChange={setRoster} />
+                  </div>
+                </>
               )}
             </Grid.Col>
             <Grid.Col span={{ base: 12, md: 5 }}>

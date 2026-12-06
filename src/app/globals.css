@@ -156,13 +156,17 @@ body {
   outline-offset: 2px;
 }
 
-/* A book still to come: nothing to open yet, so it stays still on hover */
+/* A book still to come: a paler card with a dashed edge, so it reads as not there yet. Nothing to open, so it
+   stays still on hover */
 .picker-card.picker-card[data-soon] {
   cursor: default;
+  background-color: color-mix(in srgb, var(--mantine-color-white) 45%, transparent);
+  border: 1px dashed color-mix(in srgb, var(--mantine-color-brown-6) 45%, transparent);
+  box-shadow: none;
 }
 
 .picker-card.picker-card[data-soon]:hover {
-  border-color: var(--mantine-color-default-border);
+  border-color: color-mix(in srgb, var(--mantine-color-brown-6) 45%, transparent);
   box-shadow: none;
   transform: none;
 }
@@ -1068,6 +1072,19 @@ button.add-row:focus-visible {
 
 .roster-secondary-button.roster-secondary-button:hover {
   border-color: rgba(138, 79, 28, 0.7);
+}
+
+/* The roster's link to buy the book: a pale wash of Warlord Games' gold with a gold edge, light like the
+   secondary buttons beside it, in brown ink */
+.buy-book-button.buy-book-button {
+  background: #f5e2b0;
+  color: #4d2c11;
+  border: 1px solid rgba(201, 145, 31, 0.75);
+}
+
+.buy-book-button.buy-book-button:hover {
+  background: #efd593;
+  border-color: rgba(176, 123, 20, 0.9);
 }
 
 /* Roster legality, at the foot of the roster card: a solid red panel for what breaks the rules, a calm
@@ -2584,7 +2601,7 @@ a.app-list-row:active {
   color: var(--fleet-ink);
 }
 
-/* "Community" after a fan-made book's name, sitting on the line of text it follows */
+/* "Community-made" after a fan-made book's name, sitting on the line of text it follows */
 .book-community-badge {
   vertical-align: 1px;
   font-style: normal;
@@ -2719,6 +2736,16 @@ a.app-list-row:active {
   border: 2px solid #d9c287;
   box-shadow: 0 1px 4px rgba(33, 20, 10, 0.25);
   background: rgba(107, 61, 23, 0.12);
+}
+
+/* A coat of arms in a portrait's place: the whole shield, its own shape, with no round rim */
+.force-portrait[data-arms] > img {
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: none;
+  object-fit: contain;
+  filter: drop-shadow(0 1px 2px rgba(33, 20, 10, 0.35));
 }
 
 .force-portrait-flag {
@@ -3237,7 +3264,7 @@ a.app-list-row:active {
   color: var(--mantine-color-dimmed);
 }
 
-/* A community list's credit under the subtitle: the builder's green Community badge, outlined so it prints */
+/* A community list's credit under the subtitle: the builder's green Community-made badge, outlined so it prints */
 .sheet-community {
   display: flex;
   flex-wrap: wrap;
@@ -3753,6 +3780,25 @@ a.app-list-row:active {
   .sheet-units .sheet-stat:nth-child(6) {
     grid-area: s4;
   }
+
+  /* Hail Caesar's six stats, in two rows of three */
+  .sheet-units tr[data-stats="6"] {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-areas:
+      "name name pts"
+      "type type type"
+      "s1 s2 s3"
+      "s4 s5 s6";
+    row-gap: 4px;
+  }
+
+  .sheet-units .sheet-stat:nth-child(7) {
+    grid-area: s5;
+  }
+
+  .sheet-units .sheet-stat:nth-child(8) {
+    grid-area: s6;
+  }
 }
 
 /* A commander's portrait beside his name in the builder: the force cards' portrait, smaller */
@@ -3794,4 +3840,77 @@ a.app-list-row:active {
 
 .antares-squad-name input {
   font-weight: 600;
+}
+
+/* Allied contingents: below the army's own brigades in the builder, each in a card of its own */
+.allies-wrap {
+  margin-top: var(--mantine-spacing-xl);
+}
+
+.ally-card {
+  border-top: 4px solid var(--mantine-color-brown-4);
+  background: rgba(255, 252, 244, 0.6);
+}
+
+.roster-allies {
+  padding-top: var(--mantine-spacing-xs);
+  border-top: 1px dashed rgba(107, 61, 23, 0.25);
+}
+
+/* On the sheet, a contingent's brigades sit under its own heading */
+.sheet-allies {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sheet-allies-head {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid rgba(107, 61, 23, 0.3);
+}
+
+.sheet-allies-head .sheet-card-pts {
+  margin-left: auto;
+}
+
+.sheet-allies-flag {
+  width: 22px;
+  height: 15px;
+  object-fit: cover;
+  border-radius: 2px;
+  align-self: center;
+}
+
+/* Error pages (404, 500): the message in the middle of the space between header and footer, under a big code */
+.site-main:has(.error-page) {
+  display: flex;
+  flex-direction: column;
+}
+
+.site-main:has(.error-page) + .site-footer {
+  margin-top: 0;
+}
+
+.error-page.error-page {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* With nothing around it, the page fills the window */
+.error-page.error-page[data-full-screen] {
+  min-height: 100vh;
+}
+
+.error-page-code.error-page-code {
+  font-family: var(--font-heading), serif;
+  font-size: clamp(6rem, 22vw, 11rem);
+  font-weight: 600;
+  line-height: 0.9;
+  color: var(--mantine-color-brown-6);
+  opacity: 0.85;
 }

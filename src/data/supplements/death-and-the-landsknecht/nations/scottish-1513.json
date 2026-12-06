@@ -1,0 +1,440 @@
+{
+  "id": "scottish-1513",
+  "name": "Scottish",
+  "blurb": "James IV's army at Flodden, 1513: Lowland pike drilled in the Swiss manner by French captains, the Highland levies and Border horse, and the Master Gunner's great guns.",
+  "flagFile": "/flags/royal-banner-scotland.svg",
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "units": [
+    {
+      "id": "dlsc-overall",
+      "name": "Overall Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "King James IV of Scotland (Command Rating 9)",
+          "cost": 70,
+          "staffRating": 9,
+          "famous": true,
+          "name": "King James IV of Scotland",
+          "special": [
+            "Lead by Example: he joins the front rank of the largest, best keil, which becomes Stubborn and Valiant."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlsc-commander",
+      "name": "Battalia Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "special": [
+        "An Infantry/Artillery or a Cavalry Commander: pick which as his rating"
+      ],
+      "variants": [
+        {
+          "label": "Infantry/Artillery Commander, Command Rating 8",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Cavalry Commander, Command Rating 7",
+          "cost": 20,
+          "staffRating": 7
+        },
+        {
+          "label": "Robert Borthwick, Master Gunner (Command Rating 9)",
+          "cost": 50,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Robert Borthwick, Master Gunner",
+          "special": [
+            "Leads a battalia of medium and heavy guns, which must work alongside the Lowland foot.",
+            "Steady Aim: each gun under his command may re-roll a miss once a game."
+          ]
+        },
+        {
+          "label": "Alexander Home, 3rd Lord Home (Command Rating 8)",
+          "cost": 50,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Alexander Home, 3rd Lord Home",
+          "special": [
+            "Wylde Charge: Border Horse or Highlanders under his command add 1 to their combat result."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlsc-men-at-arms",
+      "name": "Men-at-Arms",
+      "category": "Cavalry",
+      "type": "Heavy Cavalry",
+      "armament": "Lance, Sword",
+      "handToHand": "6",
+      "morale": "3+",
+      "stamina": "3",
+      "special": [
+        "Heavy Cavalry +1",
+        "Small"
+      ],
+      "cost": 44
+    },
+    {
+      "id": "dlsc-border-horse",
+      "name": "Border Horse",
+      "category": "Cavalry",
+      "type": "Light Cavalry Skirmishers",
+      "armament": "Javelin, Sword, Shield",
+      "handToHand": "6",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Fire and Evade"
+      ],
+      "cost": 35
+    },
+    {
+      "id": "dlsc-pikes",
+      "name": "Lowland Infantry",
+      "category": "Infantry",
+      "type": "Infantry Pike Block",
+      "armament": "Pike",
+      "handToHand": "6",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Hedgehog"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "dlsc-arquebusiers",
+      "name": "Scottish and Contracted Arquebusiers",
+      "category": "Infantry",
+      "type": "Infantry Battle Line",
+      "armament": "Arquebus",
+      "handToHand": "2",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "2",
+      "special": [
+        "Small"
+      ],
+      "cost": 19
+    },
+    {
+      "id": "dlsc-highlanders",
+      "name": "Highland Levies",
+      "category": "Infantry",
+      "type": "Warband Infantry",
+      "armament": "Mixed Hand Weapons, Bow",
+      "handToHand": "6",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Clansman",
+        "Eager",
+        "Swordsman"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "dlsc-bowmen",
+      "name": "Highland Bowmen",
+      "category": "Infantry",
+      "type": "Foot Battle Line",
+      "armament": "Bow",
+      "handToHand": "3",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "3",
+      "cost": 25
+    },
+    {
+      "id": "dlsc-light-gun",
+      "name": "Light Gun",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Light Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 17
+    },
+    {
+      "id": "dlsc-medium-gun",
+      "name": "Medium Gun",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Medium Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 21
+    },
+    {
+      "id": "dlsc-heavy-gun",
+      "name": "Heavy Gun",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Heavy Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 25
+    },
+    {
+      "id": "dlsc-mortar",
+      "name": "Siege Artillery",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Mortar",
+      "handToHand": "1",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 25
+    }
+  ],
+  "brigades": [
+    {
+      "id": "dlsc-battalia",
+      "name": "Battalia",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "dlsc-commander",
+      "slots": [
+        {
+          "label": "Horse",
+          "unitIds": [
+            "dlsc-men-at-arms",
+            "dlsc-border-horse"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Foot",
+          "unitIds": [
+            "dlsc-pikes",
+            "dlsc-arquebusiers",
+            "dlsc-highlanders",
+            "dlsc-bowmen"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Ordnance",
+          "unitIds": [
+            "dlsc-light-gun",
+            "dlsc-medium-gun",
+            "dlsc-heavy-gun",
+            "dlsc-mortar"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "options": [
+        {
+          "id": "crossbows-border-horse",
+          "label": "Crossbows instead of javelins",
+          "cost": 1,
+          "appliesTo": [
+            "dlsc-border-horse"
+          ],
+          "limit": {
+            "max": 2,
+            "armyWide": true
+          },
+          "group": "weapon"
+        },
+        {
+          "id": "lances-border-horse",
+          "label": "Lances instead of javelins (Shooting 0)",
+          "cost": -1,
+          "appliesTo": [
+            "dlsc-border-horse"
+          ],
+          "limit": {
+            "max": 2,
+            "armyWide": true
+          },
+          "group": "weapon"
+        },
+        {
+          "id": "large-pikes",
+          "label": "Large",
+          "cost": 6,
+          "appliesTo": [
+            "dlsc-pikes"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "freshly-raised-pikes",
+          "label": "Freshly Raised",
+          "cost": -3,
+          "appliesTo": [
+            "dlsc-pikes"
+          ],
+          "group": "quality",
+          "addSpecial": [
+            "Freshly Raised"
+          ]
+        },
+        {
+          "id": "reliable-pikes",
+          "label": "Reliable",
+          "cost": 4,
+          "appliesTo": [
+            "dlsc-pikes"
+          ],
+          "group": "quality",
+          "addSpecial": [
+            "Reliable"
+          ]
+        },
+        {
+          "id": "eager-pikes",
+          "label": "Eager",
+          "cost": 3,
+          "appliesTo": [
+            "dlsc-pikes"
+          ],
+          "addSpecial": [
+            "Eager"
+          ]
+        },
+        {
+          "id": "armoured-front-ranks-pikes",
+          "label": "Armoured Front Ranks",
+          "cost": 3,
+          "appliesTo": [
+            "dlsc-pikes"
+          ],
+          "addSpecial": [
+            "Armoured Front Ranks"
+          ]
+        },
+        {
+          "id": "standard-arquebusiers",
+          "label": "Standard size",
+          "cost": 8,
+          "appliesTo": [
+            "dlsc-arquebusiers"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "group": "size",
+          "size": "standard"
+        },
+        {
+          "id": "terrifying-charge-highlanders",
+          "label": "Terrifying Charge",
+          "cost": 5,
+          "appliesTo": [
+            "dlsc-highlanders"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          },
+          "addSpecial": [
+            "Terrifying Charge"
+          ]
+        }
+      ]
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "dlsc-men-at-arms"
+      ],
+      "max": 1,
+      "label": "Men-at-Arms"
+    },
+    {
+      "unitIds": [
+        "dlsc-bowmen"
+      ],
+      "max": 1,
+      "label": "Highland Bowmen"
+    },
+    {
+      "unitIds": [
+        "dlsc-mortar"
+      ],
+      "max": 1,
+      "label": "Siege Artillery"
+    },
+    {
+      "unitIds": [
+        "dlsc-medium-gun",
+        "dlsc-heavy-gun"
+      ],
+      "max": 4,
+      "label": "medium or heavy guns, in the overall commander's battalia"
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "dlsc-arquebusiers"
+      ],
+      "perUnitIds": [
+        "dlsc-pikes"
+      ],
+      "ratio": 2,
+      "each": 1,
+      "perLabel": "two pike blocks",
+      "label": "Scottish and Contracted Arquebusiers"
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "A Pike & Shotte army has no set battalia: each battalia commander leads whatever Horse, Foot and Ordnance you give him, so the builder lets every battalia take any number of each, and checks the book's limits across the army.",
+    "The overall commander's Command Rating is rolled before the battle; the builder counts him at the rating he's most likely to roll.",
+    "The dramatis personae may lead the army or a battalia: pick one as the overall commander's or a battalia commander's rating. They cost what the book prices them at, in place of the commander's points.",
+    "Upgrades that change a unit's weapons or stats (arquebuses for crossbows, lances for javelins) are priced as the book prices them; the builder doesn't change the unit's stats.",
+    "The men-at-arms (one unit) only with the king as overall commander, as his retinue.",
+    "Border horse, Highland levies and Highland bowmen fight only in battalias of their own kinds, each with at most one light gun; up to four other guns, all in the overall commander's battalia.",
+    "One arquebusier unit per two pike blocks; one may be standard-sized. One unit of Highland levies may be Islesmen or Redshanks, with Terrifying Charge.",
+    "Scottish keils have no embedded or attached arquebusiers."
+  ],
+  "specialRules": [
+    "Massed-pike keil: two or more pike blocks of one battalia may form a keil with a formation change, and move and fight as one: a free move if its order fails, +1 morale save against shooting and in combat, casualties spread across its blocks, but +1 to hit it. Keils and separate pike blocks can't be mixed in one army (page 27).",
+    "Armoured Front Ranks (+3): +1 morale save in the first round of combat, and against non-gunpowder missiles from the front, until shaken or disordered."
+  ]
+}

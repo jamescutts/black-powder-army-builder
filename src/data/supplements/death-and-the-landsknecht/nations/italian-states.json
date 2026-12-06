@@ -1,0 +1,525 @@
+{
+  "id": "italian-states",
+  "name": "Italian States",
+  "blurb": "The armies of Milan, Florence, Naples and the Papacy: condottieri men-at-arms and the dukes' household cavalry, massed handguns, and the Romagna's red-and-white pikemen.",
+  "flagFiles": [
+    "/flags/milan-biscione.svg",
+    "/flags/florence-papal.svg",
+    "/flags/aragon-naples.svg"
+  ],
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "periods": [
+    {
+      "id": "milan",
+      "label": "Milan",
+      "years": "",
+      "flag": "/flags/milan-biscione.svg"
+    },
+    {
+      "id": "florence",
+      "label": "Florence or the Papal States",
+      "years": "",
+      "flag": "/flags/florence-papal.svg"
+    },
+    {
+      "id": "naples",
+      "label": "Naples or another state",
+      "years": "",
+      "flag": "/flags/aragon-naples.svg"
+    }
+  ],
+  "periodRequired": true,
+  "units": [
+    {
+      "id": "dlit-overall",
+      "name": "Overall Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "'Il Grande Volpe' (Command Rating 9)",
+          "cost": 70,
+          "staffRating": 9,
+          "famous": true,
+          "name": "'Il Grande Volpe'",
+          "special": [
+            "For the Glory of my Current Employer!: once a game, every unit of a battalia he joins may become Eager and take a free move."
+          ]
+        },
+        {
+          "label": "'Il Grande Uomo di Scienza' (Command Rating 8)",
+          "cost": 50,
+          "staffRating": 8,
+          "famous": true,
+          "name": "'Il Grande Uomo di Scienza'",
+          "special": [
+            "Experienced Gunner: guns he joins may re-roll a miss once a game."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlit-commander",
+      "name": "Battalia Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "special": [
+        "Leads infantry, cavalry or artillery"
+      ],
+      "variants": [
+        {
+          "label": "Infantry/Artillery Commander, Command Rating 8",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "'Il Grande Volpe' (Command Rating 9)",
+          "cost": 70,
+          "staffRating": 9,
+          "famous": true,
+          "name": "'Il Grande Volpe'",
+          "special": [
+            "For the Glory of my Current Employer!: once a game, every unit of a battalia he joins may become Eager and take a free move."
+          ]
+        },
+        {
+          "label": "'Il Grande Uomo di Scienza' (Command Rating 8)",
+          "cost": 50,
+          "staffRating": 8,
+          "famous": true,
+          "name": "'Il Grande Uomo di Scienza'",
+          "special": [
+            "Experienced Gunner: guns he joins may re-roll a miss once a game."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlit-famiglia",
+      "name": "Famiglia di Casa",
+      "category": "Cavalry",
+      "type": "Heavy Cavalry",
+      "armament": "Lance, Mace, Sword",
+      "handToHand": "9",
+      "morale": "3+",
+      "stamina": "4",
+      "special": [
+        "Heavy Cavalry D3",
+        "Elite 4+"
+      ],
+      "cost": 62
+    },
+    {
+      "id": "dlit-condottieri",
+      "name": "Condottieri Band and other Heavy Cavalry",
+      "category": "Cavalry",
+      "type": "Heavy Cavalry",
+      "armament": "Lance, Sword",
+      "handToHand": "8",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Heavy Cavalry +1"
+      ],
+      "cost": 48
+    },
+    {
+      "id": "dlit-light-horse",
+      "name": "Skirmishing Light Horse",
+      "category": "Cavalry",
+      "type": "Light Cavalry Skirmishers",
+      "armament": "Javelin, Sword, Shield",
+      "handToHand": "6",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Fire and Evade"
+      ],
+      "cost": 35
+    },
+    {
+      "id": "dlit-mounted-crossbows",
+      "name": "Mounted Crossbowmen/Arquebusiers",
+      "category": "Cavalry",
+      "type": "Light Cavalry",
+      "armament": "Crossbow",
+      "handToHand": "6",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Mercenary"
+      ],
+      "cost": 31
+    },
+    {
+      "id": "dlit-militia",
+      "name": "Militia",
+      "category": "Infantry",
+      "type": "Infantry Battle Line",
+      "armament": "Halberd, Spear, Sword",
+      "handToHand": "6",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Double-Handed Infantry Arms",
+        "Militia"
+      ],
+      "cost": 33
+    },
+    {
+      "id": "dlit-militia-crossbows",
+      "name": "Militia Crossbowmen/Arquebusiers",
+      "category": "Infantry",
+      "type": "Infantry Battle Line",
+      "armament": "Crossbow",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Crossbows",
+        "Militia"
+      ],
+      "cost": 24
+    },
+    {
+      "id": "dlit-skirmishers",
+      "name": "Skirmishing Militia",
+      "category": "Infantry",
+      "type": "Infantry Skirmishers",
+      "armament": "Bow",
+      "handToHand": "2",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Militia"
+      ],
+      "cost": 21
+    },
+    {
+      "id": "dlit-pikes",
+      "name": "Mercenary Pikemen",
+      "category": "Infantry",
+      "type": "Infantry Pike Block",
+      "armament": "Pike",
+      "handToHand": "6",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Hedgehog",
+        "Mercenary"
+      ],
+      "cost": 31
+    },
+    {
+      "id": "dlit-arquebusiers",
+      "name": "Mercenary Arquebusiers",
+      "category": "Infantry",
+      "type": "Infantry Battle Line",
+      "armament": "Arquebus",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "4",
+      "special": [
+        "Mercenary"
+      ],
+      "cost": 26
+    },
+    {
+      "id": "dlit-light-gun",
+      "name": "Light Gun",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Light Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 17
+    },
+    {
+      "id": "dlit-medium-gun",
+      "name": "Medium Gun",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Medium Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 21
+    },
+    {
+      "id": "dlit-heavy-gun",
+      "name": "Heavy Gun",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Heavy Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 25
+    },
+    {
+      "id": "dlit-mortar",
+      "name": "Siege Artillery",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Mortar",
+      "handToHand": "1",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 25
+    }
+  ],
+  "brigades": [
+    {
+      "id": "dlit-battalia",
+      "name": "Battalia",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "dlit-commander",
+      "slots": [
+        {
+          "label": "Horse",
+          "unitIds": [
+            "dlit-famiglia",
+            "dlit-condottieri",
+            "dlit-light-horse",
+            "dlit-mounted-crossbows"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Foot",
+          "unitIds": [
+            "dlit-militia",
+            "dlit-militia-crossbows",
+            "dlit-skirmishers",
+            "dlit-pikes",
+            "dlit-arquebusiers"
+          ],
+          "min": 0,
+          "max": 99,
+          "unitPeriods": {
+            "dlit-pikes": [
+              "florence"
+            ]
+          }
+        },
+        {
+          "label": "Ordnance",
+          "unitIds": [
+            "dlit-light-gun",
+            "dlit-medium-gun",
+            "dlit-heavy-gun",
+            "dlit-mortar"
+          ],
+          "min": 0,
+          "max": 99,
+          "unitGroupLimits": [
+            {
+              "unitIds": [
+                "dlit-light-gun",
+                "dlit-medium-gun",
+                "dlit-heavy-gun"
+              ],
+              "max": 2,
+              "label": "artillery pieces"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "mercenary-condottieri",
+          "label": "Mercenary (contracted)",
+          "cost": -3,
+          "appliesTo": [
+            "dlit-condottieri"
+          ],
+          "addSpecial": [
+            "Mercenary"
+          ]
+        },
+        {
+          "id": "arquebuses-mounted-crossbows",
+          "label": "Arquebuses instead of crossbows (free)",
+          "cost": 0,
+          "appliesTo": [
+            "dlit-mounted-crossbows"
+          ],
+          "group": "weapon",
+          "removeSpecial": [
+            "Crossbows"
+          ]
+        },
+        {
+          "id": "not-mercenary-mounted-crossbows",
+          "label": "Not Mercenary (state-retained)",
+          "cost": 3,
+          "appliesTo": [
+            "dlit-mounted-crossbows"
+          ],
+          "removeSpecial": [
+            "Mercenary"
+          ]
+        },
+        {
+          "id": "reliable-militia",
+          "label": "Reliable in place of Militia",
+          "cost": 7,
+          "appliesTo": [
+            "dlit-militia"
+          ],
+          "addSpecial": [
+            "Reliable"
+          ],
+          "removeSpecial": [
+            "Militia"
+          ]
+        },
+        {
+          "id": "sword-buckler-militia",
+          "label": "Sword and buckler men (Reliable units only)",
+          "cost": 4,
+          "appliesTo": [
+            "dlit-militia"
+          ],
+          "limit": {
+            "max": 2,
+            "armyWide": true
+          },
+          "addSpecial": [
+            "Swordsmen"
+          ]
+        },
+        {
+          "id": "arquebuses-militia-crossbows",
+          "label": "Arquebuses instead of crossbows (free)",
+          "cost": 0,
+          "appliesTo": [
+            "dlit-militia-crossbows"
+          ],
+          "group": "weapon",
+          "removeSpecial": [
+            "Crossbows"
+          ]
+        },
+        {
+          "id": "reliable-militia-crossbows",
+          "label": "Reliable in place of Militia",
+          "cost": 7,
+          "appliesTo": [
+            "dlit-militia-crossbows"
+          ],
+          "addSpecial": [
+            "Reliable"
+          ],
+          "removeSpecial": [
+            "Militia"
+          ]
+        },
+        {
+          "id": "large-pikes",
+          "label": "Large",
+          "cost": 6,
+          "appliesTo": [
+            "dlit-pikes"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "not-mercenary-pikes",
+          "label": "Not Mercenary (Florence)",
+          "cost": 3,
+          "appliesTo": [
+            "dlit-pikes"
+          ],
+          "removeSpecial": [
+            "Mercenary"
+          ]
+        }
+      ]
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "dlit-famiglia"
+      ],
+      "max": 2,
+      "label": "Famiglia di Casa",
+      "periods": [
+        "milan"
+      ]
+    },
+    {
+      "unitIds": [
+        "dlit-famiglia"
+      ],
+      "max": 1,
+      "label": "Famiglia di Casa",
+      "periods": [
+        "florence",
+        "naples"
+      ]
+    },
+    {
+      "unitIds": [
+        "dlit-skirmishers"
+      ],
+      "max": 2,
+      "label": "Skirmishing Militia"
+    },
+    {
+      "unitIds": [
+        "dlit-mortar"
+      ],
+      "max": 1,
+      "label": "Siege Artillery"
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "A Pike & Shotte army has no set battalia: each battalia commander leads whatever Horse, Foot and Ordnance you give him, so the builder lets every battalia take any number of each, and checks the book's limits across the army.",
+    "The overall commander's Command Rating is rolled before the battle; the builder counts him at the rating he's most likely to roll.",
+    "The dramatis personae may lead the army or a battalia: pick one as the overall commander's or a battalia commander's rating. They cost what the book prices them at, in place of the commander's points.",
+    "Upgrades that change a unit's weapons or stats (arquebuses for crossbows, lances for javelins) are priced as the book prices them; the builder doesn't change the unit's stats.",
+    "Choose the state: Milan may field two units of Famiglia di Casa, the others one; only Florence and the Papal States may field mercenary pikemen.",
+    "Up to two Reliable militia units may become sword and buckler men.",
+    "The book's optional halberdiers, dismounted men-at-arms and infantry skirmishers (page 37), used only where the players agree, aren't in the builder."
+  ],
+  "specialRules": [
+    "Massed-pike keil: two or more pike blocks of one battalia may form a keil with a formation change, and move and fight as one: a free move if its order fails, +1 morale save against shooting and in combat, casualties spread across its blocks, but +1 to hit it. Keils and separate pike blocks can't be mixed in one army (page 27).",
+    "No money, no Swiss: the book's mercenaries may desert if unpaid, as the Mercenary rule says."
+  ]
+}

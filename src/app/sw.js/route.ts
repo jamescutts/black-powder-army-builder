@@ -20,7 +20,7 @@
 // Rosters themselves live in the browser's localStorage (lib/storage.ts), which works offline already.
 
 import { nationHref, nations, supplementHref, supplements } from "@/data";
-import { ALL_RULESETS } from "@/data/rulesets";
+import { ALL_RULESETS, RULES_PATH } from "@/data/rulesets";
 import { battles, campaignsWithBattles } from "@/data/battles";
 import { battleHref, campaignHref, HISTORICAL_FORCES_PATH } from "@/lib/forces";
 
@@ -28,6 +28,7 @@ export const dynamic = "force-static";
 
 const PAGES = [
   "/",
+  RULES_PATH,
   ...ALL_RULESETS.map((r) => r.href),
   "/armies",
   ...supplements.map(supplementHref),
@@ -245,14 +246,20 @@ async function saved(req) {
 }
 
 function offlinePage() {
+  // Like the site's error pages (components/ErrorPage.tsx): a big word over a short message, in the middle
   const html = '<!doctype html><html lang="en"><head><meta charset="utf-8">'
     + '<meta name="viewport" content="width=device-width, initial-scale=1"><title>Offline | Army Builder</title>'
     + '<style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;'
     + 'background:#e8dec4;color:#2b1f14;font-family:Georgia,serif;padding:16px;box-sizing:border-box}'
-    + 'main{max-width:420px;text-align:center}h1{font-size:22px;margin:0 0 8px}'
-    + 'a{color:#33200f}</style></head><body><main><h1>You’re offline</h1>'
-    + '<p>This page hasn’t been saved for offline use yet. Your army lists and saved rosters are still '
-    + 'available.</p><p><a href="/black-powder">Go to the Black Powder army lists</a></p></main></body></html>';
+    + 'main{max-width:520px;text-align:center}'
+    + '.code{font-size:clamp(4rem,18vw,8rem);font-weight:600;line-height:.9;color:#a66526;opacity:.85;margin:0 0 16px}'
+    + 'h1{font-size:28px;margin:0 0 12px;color:#6b3d17}p{line-height:1.55;margin:0 0 20px}'
+    + 'nav{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}'
+    + 'nav a{padding:8px 16px;border-radius:6px;border:1px solid #c9b48f;background:#f6f0e2;color:#33200f;text-decoration:none}'
+    + 'nav a:first-child{background:#a66526;border-color:#a66526;color:#fff}</style></head><body><main>'
+    + '<div class="code" aria-hidden="true">Offline</div><h1>Out of contact</h1>'
+    + '<p>This page hasn’t been saved for offline use yet. Your saved armies and the pages you’ve visited '
+    + 'are still available.</p><nav><a href="/">Home</a><a href="/armies">My armies</a></nav></main></body></html>';
   return new Response(html, { status: 503, headers: { "content-type": "text/html; charset=utf-8" } });
 }
 `;

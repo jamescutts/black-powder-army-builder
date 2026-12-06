@@ -28,7 +28,7 @@ import { PeriodPicker } from "./PeriodPicker";
 import { CommanderPortrait } from "./CommanderPortrait";
 import { commanderPortrait } from "@/lib/portraits";
 import { unitPeriodBlocked } from "@/lib/periods";
-import { commanderOf, commanderPeriodBlocked, commanderRatingText, defaultVariantLabel, unitCost } from "@/lib/units";
+import { commanderOf, commanderPeriodBlocked, commanderRatingText, defaultVariantLabel, famousInUse, famousOf, unitCost } from "@/lib/units";
 import { brigadeTotal, lineTotal, rosterTotal } from "@/lib/points";
 import { newBrigadeInstance } from "@/lib/newRoster";
 import { regimentBlockedReason, slotLockedReason, unitBlockedInRegimentSlot, unitBlockedInSlot } from "@/lib/availability";
@@ -57,9 +57,11 @@ interface Props {
   startCollapsed?: boolean;
   /** What the historical force the list came from leaves out, shown after its brigades */
   missing?: HistoricalForce["missing"];
+  /** An allied contingent's brigades: no command of its own, its brigades shown from the start */
+  ally?: boolean;
 }
 
-export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false, missing }: Props) {
+export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false, missing, ally = false }: Props) {
   // What the list's rule set calls brigades and ratings (Pike & Shotte's battalia and Command Rating)
   const t = termsFor(nation);
   // Army-level commanders only: exclude any Command unit that's tied to a brigade, either as
@@ -291,8 +293,16 @@ export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false,
       // A copy gets the same units but not the same name
       name: undefined,
       // ...nor do its commander, regiments and units
+      // ...and a famous general (Edward IV) can't lead twice, so the copy's commander is the plain one
       commanderLine: source.commanderLine
-        ? { ...source.commanderLine, key: newKey("cmd"), name: undefined }
+        ? {
+            ...source.commanderLine,
+            key: newKey("cmd"),
+            name: undefined,
+            variantLabel: famousOf(nation.units.find((u) => u.id === source.commanderLine!.unitId), source.commanderLine.variantLabel)
+              ? defaultVariantLabel(nation.units.find((u) => u.id === source.commanderLine!.unitId)!)
+              : source.commanderLine.variantLabel,
+          }
         : null,
       slotLines: source.slotLines.map((slot) =>
         slot.map((line) => ({ ...line, key: newKey("unit"), name: undefined }))
@@ -475,6 +485,7 @@ export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false,
 
   return (
     <Stack gap="xl">
+      {!ally && (
       <Stack gap="sm">
         <Title order={2} className="builder-heading">
           {capital(t.armyCommander.split(" ")[0])} command
@@ -515,6 +526,8 @@ export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false,
                 return unit ? commanderPeriodBlocked(unit) : null;
               }}
             />
+          ) : nation.generalLeadsBrigade ? (
+            <GeneralPicker nation={nation} roster={roster} onChange={onChange} />
           ) : (
             <Text size="sm" c="dimmed">
               This army has no separate {t.armyCommander}. Each {t.brigade} below comes with its own.
@@ -522,10 +535,13 @@ export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false,
           )}
         </Paper>
       </Stack>
+      )}
 
+      {/* A list whose general leads his own division starts from him, so it has no divisions to show until then */}
+      {(ally || !(nation.generalLeadsBrigade && roster.brigadeInstances.length === 0)) && (
       <Stack gap="sm">
         <Group justify="space-between" align="baseline">
-          <Title order={2} className="builder-heading">
+          <Title order={ally ? 3 : 2} className="builder-heading">
             {capital(t.brigades)}{" "}
             {roster.brigadeInstances.length > 0 && (
               <Text span c="dimmed" fz="md" ff="body" fw={400}>
@@ -746,9 +762,32 @@ export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false,
                             // Another period's ratings are left out, unless it's the one chosen (flagged)
                             .filter((v) => !v.periodBlocked || v.label === instance.commanderLine!.variantLabel)
                             .map((v) => {
+                              // A famous general already leading another of the army's brigades can't lead this too
+                              const taken = famousInUse(nation, roster, instance.commanderLine!.key).has(
+                                famousOf(commanderUnit, v.label) ?? ""
+                              );
+                              // One only the general may be, or that he may not (Once & Future King's kings)
+                              const general = instance.key === roster.generalBrigadeKey;
+                              // In allies, their first division's leader may be one (Fergus Mór), and anyone may lead it
+                              const wrongRole =
+                                nation.generalLeadsBrigade &&
+                                ((v.role === "general" && !general) || (v.role === "division" && general && !ally));
+                              const roleText = wrongRole
+                                ? general
+                                  ? "not the general"
+                                  : ally
+                                    ? "leading division only"
+                                    : "general only"
+                                : "";
                               // A free commander just shows its rating; "(0 pts)" adds nothing
-                              const extra = [v.cost ? `${v.cost} pts` : "", v.periodBlocked ?? ""].filter(Boolean).join(", ");
-                              return { value: v.label, label: extra ? `${v.label} (${extra})` : v.label };
+                              const extra = [v.cost ? `${v.cost} pts` : "", v.periodBlocked ?? "", taken ? "already leading" : "", roleText]
+                                .filter(Boolean)
+                                .join(", ");
+                              return {
+                                value: v.label,
+                                label: extra ? `${v.label} (${extra})` : v.label,
+                                disabled: (taken || wrongRole) && v.label !== instance.commanderLine!.variantLabel,
+                              };
                             })}
                           value={instance.commanderLine.variantLabel}
                           onChange={(v) => v && handleCommanderVariant(instance.key, v)}
@@ -1039,6 +1078,7 @@ export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false,
           </Group>
         </Paper>
       </Stack>
+      )}
 
       {undo && (
         <div className="undo-toast" role="status">
@@ -1070,5 +1110,118 @@ function RatingText({ text, lead }: { text: string; lead: boolean }) {
       {lead && " \u00b7 "}
       {text}
     </Text>
+  );
+}
+
+/**
+ * For a list whose general leads a division of his own (the Wars of the Roses' Roving Generals): once the side
+ * is chosen, pick the general, which makes his division; after that, which division's commander he is
+ */
+function GeneralPicker({ nation, roster, onChange }: { nation: Nation; roster: RosterState; onChange: (r: RosterState) => void }) {
+  const t = termsFor(nation);
+  // Which kind of division he leads, where there's a choice (the Perfidious Alliance's, one per list)
+  const types = nation.brigades.filter((b) => b.commanderUnitId && !b.periodBlocked);
+  const [typeId, setTypeId] = useState<string | null>(null);
+  const bt = types.find((b) => b.id === typeId) ?? types[0];
+  const commanderUnit = bt && nation.units.find((u) => u.id === bt.commanderUnitId);
+  const hasGeneral = roster.brigadeInstances.some((b) => b.key === roster.generalBrigadeKey);
+
+  // The side comes first: it decides which nobles can lead
+  if (nation.periodChosenFirst && !roster.period) {
+    return (
+      <Text size="sm" c="dimmed">
+        Choose a {nation.periodWord ?? "period"} above, then the {t.armyCommander}: he leads a {t.brigade} of his own as
+        well as the army.
+      </Text>
+    );
+  }
+
+  const who = (bi: RosterBrigadeInstance) => {
+    const line = bi.commanderLine;
+    const unit = line && nation.units.find((u) => u.id === line.unitId);
+    if (!line || !unit) return undefined;
+    return line.name?.trim() || commanderOf(unit, line.variantLabel).name;
+  };
+  const divisions = roster.brigadeInstances.map((bi) => {
+    const name = who(bi);
+    return { value: bi.key, label: `${brigadeDisplayName(nation, roster, bi.key)}${name ? `: ${name}` : ""}` };
+  });
+  // The side's nobles, less any already leading one of the army's divisions
+  const inUse = famousInUse(nation, roster);
+  const generals = (commanderUnit?.variants ?? [])
+    // Not a choice the general may not be (Once & Future King's heroes still to roll)
+    .filter((v) => !v.periodBlocked && v.role !== "division")
+    .map((v) => {
+      const taken = inUse.has(famousOf(commanderUnit, v.label) ?? "");
+      const extra = [v.cost ? `${v.cost} pts` : "", taken ? "already leading" : ""].filter(Boolean).join(", ");
+      return { value: v.label, label: extra ? `${v.label} (${extra})` : v.label, disabled: taken };
+    });
+
+  // Picking the general makes his division, first in the list, with him at its head
+  const appoint = (variantLabel: string) => {
+    if (!bt) return;
+    const bi = newBrigadeInstance(nation, bt);
+    if (bi.commanderLine) bi.commanderLine = { ...bi.commanderLine, variantLabel };
+    onChange({ ...roster, brigadeInstances: [bi, ...roster.brigadeInstances], generalBrigadeKey: bi.key });
+  };
+
+  return (
+    <Stack gap={6}>
+      <Text size="sm" c="dimmed">
+        The {t.armyCommander} leads a {t.brigade} of his own as well as the army.
+        {hasGeneral ? ` Change who he is on his ${t.brigade} below.` : ` Choosing him adds his ${t.brigade}.`}
+      </Text>
+      {hasGeneral ? (
+        <Select
+          size="sm"
+          maw={420}
+          label={capital(t.armyCommander)}
+          data={divisions}
+          value={roster.generalBrigadeKey!}
+          onChange={(v) => v && onChange({ ...roster, generalBrigadeKey: v })}
+          allowDeselect={false}
+          comboboxProps={{ withinPortal: true }}
+        />
+      ) : (
+        <>
+          {types.length > 1 && (
+            <Select
+              size="sm"
+              maw={420}
+              label={`His ${t.brigade}`}
+              data={types.map((b) => ({ value: b.id, label: b.name }))}
+              value={bt?.id ?? null}
+              onChange={setTypeId}
+              allowDeselect={false}
+              comboboxProps={{ withinPortal: true }}
+            />
+          )}
+          <Select
+            size="sm"
+            maw={420}
+            label={capital(t.armyCommander)}
+            placeholder={`Choose the ${t.armyCommander}`}
+            data={generals}
+            value={null}
+            onChange={(v) => v && appoint(v)}
+            searchable
+            comboboxProps={{ withinPortal: true }}
+          />
+          {/* A list from before the general was picked this way: one of its divisions' commanders can be him */}
+          {divisions.length > 0 && (
+            <Select
+              size="sm"
+              maw={420}
+              label={`Or make one of these ${t.brigades}' commanders the ${t.armyCommander}`}
+              placeholder={`Choose his ${t.brigade}`}
+              data={divisions}
+              value={null}
+              onChange={(v) => v && onChange({ ...roster, generalBrigadeKey: v })}
+              comboboxProps={{ withinPortal: true }}
+            />
+          )}
+        </>
+      )}
+    </Stack>
   );
 }

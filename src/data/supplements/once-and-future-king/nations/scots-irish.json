@@ -1,0 +1,292 @@
+{
+  "id": "scots-irish",
+  "flagFile": "/flags/green-harp.svg",
+  "name": "Scots or Irish",
+  "blurb": "Irish raiders and the Scotti of Dál Riata: warbands of fierce, ill-armoured warriors and their fianna.",
+  "periods": [
+    {
+      "id": "tyrants",
+      "label": "Age of Tyrants",
+      "years": "c.430-490"
+    },
+    {
+      "id": "arthur",
+      "label": "Age of Arthur",
+      "years": "c.490-540"
+    }
+  ],
+  "units": [
+    {
+      "id": "si-commander",
+      "name": "Division Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Scots or Irish heroic commander (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "special": [
+            "Fighting Value 4"
+          ]
+        },
+        {
+          "label": "Fergus Mór, King of Dál Riata (Leadership 9)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Fergus Mór, King of Dál Riata",
+          "special": [
+            "Fighting Value 4",
+            "Raider King: every unit in his division gains Marauders"
+          ],
+          "role": "general",
+          "periods": [
+            "arthur"
+          ]
+        },
+        {
+          "label": "Gillomanius, King of Ireland (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Gillomanius, King of Ireland",
+          "special": [
+            "Fighting Value 4",
+            "Spoiling for a Fight: the army's fianna gain Eager"
+          ],
+          "role": "general",
+          "periods": [
+            "tyrants"
+          ]
+        },
+        {
+          "label": "Gilmaurius, King of Ireland (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Gilmaurius, King of Ireland",
+          "special": [
+            "Fighting Value 4",
+            "Numberless Hordes: as general, four Irish warbands may be bought for 50 points, not 100"
+          ],
+          "role": "general",
+          "periods": [
+            "arthur"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "si-warband",
+      "name": "Warband",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Swords & javelins",
+      "clash": "9",
+      "sustained": "6",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "cost": 25
+    },
+    {
+      "id": "si-skirmishers",
+      "name": "Skirmishers",
+      "category": "Infantry",
+      "type": "Skirmishers",
+      "armament": "Javelins",
+      "clash": "3",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 11
+    },
+    {
+      "id": "si-slingers",
+      "name": "Skirmishers with slings",
+      "category": "Infantry",
+      "type": "Skirmishers",
+      "armament": "Slings",
+      "clash": "2",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 12
+    },
+    {
+      "id": "si-light-cavalry",
+      "name": "Light cavalry",
+      "category": "Cavalry",
+      "type": "Light cavalry",
+      "armament": "Javelins",
+      "clash": "5",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 17
+    }
+  ],
+  "brigades": [
+    {
+      "id": "si-division",
+      "name": "Division",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "si-commander",
+      "slots": [
+        {
+          "label": "Infantry",
+          "unitIds": [
+            "si-warband"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Skirmishers",
+          "unitIds": [
+            "si-skirmishers",
+            "si-slingers"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Cavalry",
+          "unitIds": [
+            "si-light-cavalry"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "maxBattalions": {
+        "max": 99,
+        "min": 4,
+        "countSlotIndices": [
+          0,
+          2
+        ],
+        "noun": "units other than skirmishers"
+      },
+      "atLeastAsMany": {
+        "unitIds": [
+          "si-warband"
+        ],
+        "asUnitIds": [
+          "si-skirmishers",
+          "si-slingers"
+        ],
+        "ratio": 2,
+        "label": "Up to half as many skirmishers as other infantry in the division"
+      },
+      "options": [
+        {
+          "id": "fianna",
+          "label": "Fianna",
+          "appliesTo": [
+            "si-warband"
+          ],
+          "cost": 1,
+          "addSpecial": [
+            "Tough Fighters"
+          ],
+          "limit": {
+            "armyWide": true,
+            "share": {
+              "unitIds": [
+                "si-warband"
+              ],
+              "fraction": 0.5
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "si-skirmishers",
+        "si-slingers",
+        "si-light-cavalry"
+      ],
+      "perUnitIds": [
+        "si-warband"
+      ],
+      "ratio": 1,
+      "each": 1,
+      "perLabel": "infantry unit (not skirmishers)",
+      "label": "skirmisher or cavalry unit"
+    },
+    {
+      "capUnitIds": [
+        "si-light-cavalry"
+      ],
+      "perUnitIds": [
+        "si-warband",
+        "si-skirmishers",
+        "si-slingers"
+      ],
+      "ratio": 9,
+      "each": 1,
+      "perLabel": "nine other units",
+      "label": "cavalry unit"
+    }
+  ],
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ]
+  },
+  "generalLeadsBrigade": true,
+  "upgradesModelled": true,
+  "notes": [
+    "Each division needs at least four units other than skirmishers, and may hold up to half as many skirmishers as other infantry.",
+    "The army's general is one of the division commanders, and leads his division too; a named hero can lead only once. Named heroes cost nothing.",
+    "At least half the army's units must be infantry other than skirmishers, and no more than one in ten cavalry.",
+    "Up to half the warbands may be fianna (+1 point, Tough Fighters).",
+    "A Scots army may be led by Fergus Mór, an Irish one by Gillomanius (Age of Tyrants) or Gilmaurius (Age of Arthur). Gilmaurius' Numberless Hordes isn't priced here: take 25 points off for each of four warbands.",
+    "Druids and seers: roll a die; a seer joins on a 3, a druid on a 4, both on a 5 or 6. Each leads a division as a commander of Leadership 8 and Fighting Value 1 (page 40).",
+    "Allied divisions, no more than half the army's divisions, are built from their own list here and added in; an ally of another religion has its commander's Leadership 1 lower."
+  ],
+  "specialRules": [
+    "Pagan: +1 combat attack against a Christian army.",
+    "Heroic Leadership: each commander is attached to a unit of his division and moves with it; he can give 'Follow me' only to that unit. If the general falls, every unit in the army takes a break test; if a division's commander falls, every unit in his division does.",
+    "Druid, The Gods are Watching!: a shaken unit in his division may be ordered to stand fast, and if it succeeds it sheds all but one casualty and may move forward.",
+    "Seer, Curse of the Ancestors: once a battle, an enemy commander testing his Leadership does so at -1."
+  ],
+  "alliesRules": [
+    {
+      "maxPercent": 50,
+      "byDivisions": true,
+      "nationIds": [
+        "saxons",
+        "picts"
+      ]
+    }
+  ]
+}

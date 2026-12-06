@@ -56,7 +56,7 @@ export default function RecentArmies() {
           <Text size="sm" c="dimmed" mb="sm">
             Armies save themselves on this device as you build them, and appear here.
           </Text>
-          <Button component={Link} href="/black-powder" color="brown" leftSection={<IconPlus size={16} />}>
+          <Button component={Link} href="/rules/black-powder" color="brown" leftSection={<IconPlus size={16} />}>
             Start your first army
           </Button>
         </div>

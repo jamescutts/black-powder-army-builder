@@ -1,4 +1,5 @@
-import type { UnitEntry } from "@/data/types";
+import type { Nation, UnitEntry } from "@/data/types";
+import type { RosterState, RosterUnitLine } from "@/types/army";
 
 export function unitCost(unit: UnitEntry, variantLabel?: string): number {
   if (unit.variants && unit.variants.length > 0) {
@@ -45,7 +46,8 @@ export function commanderOf(unit: UnitEntry, variantLabel?: string): { name: str
   const variant = unit.variants?.find((v) => v.label === variantLabel);
   return variant?.name
     ? { name: variant.name, special: [...(unit.special ?? []), ...(variant.special ?? [])], named: true }
-    : { name: unit.name, special: unit.special ?? [], named: false };
+    : // A choice's own rules too, e.g. Hail Caesar's generic commander's Fighting Value
+      { name: unit.name, special: [...(unit.special ?? []), ...(variant?.special ?? [])], named: false };
 }
 
 /** Why a commander can't be picked in the list's period: every one of his choices belongs to another, or null */
@@ -69,4 +71,33 @@ export function commanderRatingText(unit: UnitEntry, variantLabel: string | unde
   if (variant && !variant.famous && variant.label.includes(term)) return variant.label;
   const rating = commanderRating(unit, variantLabel);
   return rating === undefined ? undefined : `${term} ${rating}`;
+}
+
+/**
+ * The real man a commander line is, when it's a famous general (Custer, Edward IV), who can lead only once in an
+ * army: his own name, or for a named commander of the army's (Wellington) the unit's
+ */
+export function famousOf(unit: UnitEntry | undefined, variantLabel?: string): string | undefined {
+  if (!unit) return undefined;
+  const variant = unit.variants?.find((v) => v.label === variantLabel);
+  if (variant?.name) return variant.who ?? variant.name;
+  return unit.category === "Command" && unit.staffRating !== undefined ? unit.name : undefined;
+}
+
+/** Every commander line in the army, the army's own and each brigade's */
+export function commanderLines(roster: RosterState): { line: RosterUnitLine; brigadeKey?: string }[] {
+  return [
+    ...roster.commandItems.map((line) => ({ line })),
+    ...roster.brigadeInstances.flatMap((bi) => (bi.commanderLine ? [{ line: bi.commanderLine, brigadeKey: bi.key }] : [])),
+  ];
+}
+
+/** The famous generals already leading somewhere in the army, other than on the line given */
+export function famousInUse(nation: Nation, roster: RosterState, exceptLineKey?: string): Set<string> {
+  return new Set(
+    commanderLines(roster)
+      .filter(({ line }) => line.key !== exceptLineKey)
+      .map(({ line }) => famousOf(nation.units.find((u) => u.id === line.unitId), line.variantLabel))
+      .filter((who): who is string => !!who)
+  );
 }

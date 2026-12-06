@@ -8,7 +8,7 @@ import { usePathname } from "next/navigation";
 export function SiteDisclaimer() {
   const pathname = usePathname();
   // The home page names the supplements too
-  if (pathname !== "/" && !["/black-powder", "/pike-and-shotte", "/hail-caesar"].some((r) => pathname.startsWith(r))) return null;
+  if (pathname !== "/" && !pathname.startsWith("/rules")) return null;
 
   return (
     <section className="site-disclaimer" aria-label="Disclaimer">

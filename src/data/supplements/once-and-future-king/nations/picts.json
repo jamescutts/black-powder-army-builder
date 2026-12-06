@@ -1,0 +1,352 @@
+{
+  "id": "picts",
+  "flagFile": "/flags/pictish-symbol.svg",
+  "name": "Picts",
+  "blurb": "The painted raiders of the far north, with their Attacotti, war dogs, druids and seers.",
+  "units": [
+    {
+      "id": "pi-commander",
+      "name": "Division Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Pict heroic commander (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "special": [
+            "Fighting Value 2 (3 as general)"
+          ]
+        },
+        {
+          "label": "Drest Gurthinmoch, King of the Picts (Leadership 9)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Drest Gurthinmoch, King of the Picts",
+          "special": [
+            "Fighting Value 3",
+            "Bloodthirsty: a unit he joins gains Eager"
+          ],
+          "role": "general"
+        }
+      ]
+    },
+    {
+      "id": "pi-warband",
+      "name": "Pict warband",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Swords & javelins",
+      "clash": "8",
+      "sustained": "6",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "cost": 24
+    },
+    {
+      "id": "pi-spear-warband",
+      "name": "Pict warband with long spears",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Long spears",
+      "clash": "8",
+      "sustained": "6",
+      "shortRange": "2/0",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "cost": 27
+    },
+    {
+      "id": "pi-attacotti",
+      "name": "Attacotti warband",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Spears",
+      "clash": "8",
+      "sustained": "5",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "6",
+      "special": [
+        "Wild Fighters"
+      ],
+      "cost": 25
+    },
+    {
+      "id": "pi-skirmishers",
+      "name": "Skirmishers",
+      "category": "Infantry",
+      "type": "Skirmishers",
+      "armament": "Javelins",
+      "clash": "3",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 11
+    },
+    {
+      "id": "pi-slingers",
+      "name": "Skirmishers with slings",
+      "category": "Infantry",
+      "type": "Skirmishers",
+      "armament": "Slings",
+      "clash": "2",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 12
+    },
+    {
+      "id": "pi-bowmen",
+      "name": "Skirmishers with bows",
+      "category": "Infantry",
+      "type": "Skirmishers",
+      "armament": "Bows",
+      "clash": "2",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 12
+    },
+    {
+      "id": "pi-crossbowmen",
+      "name": "Skirmishers with crossbows",
+      "category": "Infantry",
+      "type": "Skirmishers",
+      "armament": "Crossbows",
+      "clash": "2",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 12
+    },
+    {
+      "id": "pi-medium-cavalry",
+      "name": "Pict medium cavalry",
+      "category": "Cavalry",
+      "type": "Medium cavalry",
+      "armament": "Spears or javelins",
+      "clash": "8",
+      "sustained": "5",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "cost": 27
+    },
+    {
+      "id": "pi-light-cavalry",
+      "name": "Pict light cavalry",
+      "category": "Cavalry",
+      "type": "Light cavalry",
+      "armament": "Javelins",
+      "clash": "5",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 17
+    }
+  ],
+  "brigades": [
+    {
+      "id": "pi-division",
+      "name": "Division",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "pi-commander",
+      "slots": [
+        {
+          "label": "Infantry",
+          "unitIds": [
+            "pi-warband",
+            "pi-spear-warband",
+            "pi-attacotti"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Skirmishers",
+          "unitIds": [
+            "pi-skirmishers",
+            "pi-slingers",
+            "pi-bowmen",
+            "pi-crossbowmen"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Cavalry",
+          "unitIds": [
+            "pi-medium-cavalry",
+            "pi-light-cavalry"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "maxBattalions": {
+        "max": 99,
+        "min": 4,
+        "countSlotIndices": [
+          0,
+          2
+        ],
+        "noun": "units other than skirmishers"
+      },
+      "atLeastAsMany": {
+        "unitIds": [
+          "pi-warband",
+          "pi-spear-warband",
+          "pi-attacotti"
+        ],
+        "asUnitIds": [
+          "pi-skirmishers",
+          "pi-slingers",
+          "pi-bowmen",
+          "pi-crossbowmen"
+        ],
+        "ratio": 2,
+        "label": "Up to half as many skirmishers as other infantry in the division"
+      },
+      "options": [
+        {
+          "id": "bodyguard",
+          "label": "Cavalry bodyguard",
+          "appliesTo": [
+            "pi-medium-cavalry"
+          ],
+          "cost": 1,
+          "addSpecial": [
+            "Tough Fighters"
+          ]
+        }
+      ]
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "pi-skirmishers",
+        "pi-slingers",
+        "pi-bowmen",
+        "pi-crossbowmen",
+        "pi-medium-cavalry",
+        "pi-light-cavalry"
+      ],
+      "perUnitIds": [
+        "pi-warband",
+        "pi-spear-warband",
+        "pi-attacotti"
+      ],
+      "ratio": 3,
+      "each": 1,
+      "perLabel": "three infantry units (not skirmishers)",
+      "label": "skirmisher or cavalry unit"
+    },
+    {
+      "capUnitIds": [
+        "pi-medium-cavalry",
+        "pi-light-cavalry"
+      ],
+      "perUnitIds": [
+        "pi-warband",
+        "pi-spear-warband",
+        "pi-attacotti",
+        "pi-skirmishers",
+        "pi-slingers",
+        "pi-bowmen",
+        "pi-crossbowmen"
+      ],
+      "ratio": 3,
+      "each": 1,
+      "perLabel": "three other units",
+      "label": "cavalry unit"
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "pi-crossbowmen"
+      ],
+      "max": 2,
+      "label": "units of crossbowmen"
+    },
+    {
+      "unitIds": [
+        "pi-medium-cavalry"
+      ],
+      "max": 1,
+      "label": "unit of medium cavalry"
+    }
+  ],
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ]
+  },
+  "generalLeadsBrigade": true,
+  "upgradesModelled": true,
+  "notes": [
+    "Each division needs at least four units other than skirmishers, and may hold up to half as many skirmishers as other infantry.",
+    "The army's general is one of the division commanders, and leads his division too; a named hero can lead only once. Named heroes cost nothing.",
+    "At least three-quarters of the army's units must be infantry other than skirmishers, and no more than a quarter cavalry.",
+    "Drest Gurthinmoch (or Galan Erilich, or either Drest who followed him) may lead the army as its general.",
+    "Druids and seers: roll a die; a seer joins on a 3, a druid on a 4, both on a 5 or 6. Each leads a division as a commander of Leadership 8 and Fighting Value 1 (page 38).",
+    "Allied divisions, no more than half the army's divisions, are built from their own list here and added in; an ally of another religion has its commander's Leadership 1 lower."
+  ],
+  "specialRules": [
+    "Pagan: +1 combat attack against a Christian army.",
+    "Heroic Leadership: each commander is attached to a unit of his division and moves with it; he can give 'Follow me' only to that unit. If the general falls, every unit in the army takes a break test; if a division's commander falls, every unit in his division does.",
+    "War Dogs: one cavalry and one warband unit may have war dogs, free; released once a game in combat, they make the enemy re-roll one break test.",
+    "Druid, The Gods are Watching!: a shaken unit in his division may be ordered to stand fast, and if it succeeds it sheds all but one casualty and may move forward.",
+    "Seer, Curse of the Ancestors: once a battle, an enemy commander testing his Leadership does so at -1."
+  ],
+  "alliesRules": [
+    {
+      "maxPercent": 50,
+      "byDivisions": true,
+      "nationIds": [
+        "saxons",
+        "scots-irish"
+      ]
+    }
+  ]
+}

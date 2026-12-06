@@ -2,13 +2,14 @@
 
 import { useState } from "react";
 import { Button, Group, Modal, Stack } from "@mantine/core";
-import { IconDownload, IconEye, IconPrinter } from "@tabler/icons-react";
+import { IconDownload, IconExternalLink, IconEye, IconPrinter, IconShoppingCart } from "@tabler/icons-react";
 import { useDisclosure, useMediaQuery } from "@mantine/hooks";
 import type { Nation } from "@/data/types";
 import type { RosterState } from "@/types/army";
 import { rosterSheet } from "@/lib/rosterSheet";
 import { RosterSheetView } from "@/components/RosterSheetView";
 import { loadPdfLibs } from "@/lib/pdfLibs";
+import { getSupplement } from "@/data";
 
 interface Props {
   nation: Nation;
@@ -30,6 +31,9 @@ export function RosterViewModal({ nation, roster }: Props) {
   }
 
   const [pdfLoading, setPdfLoading] = useState(false);
+
+  // Where to buy the list's book: the lists are no use without it
+  const bookLink = getSupplement(nation.supplementId)?.link;
 
   // Real text, built from the same sheet as the view; it needn't be open
   async function handleDownloadPdf() {
@@ -84,6 +88,21 @@ export function RosterViewModal({ nation, roster }: Props) {
             Download PDF
           </Button>
         </Group>
+        {bookLink && (
+          <Button
+            component="a"
+            href={bookLink.url}
+            target="_blank"
+            rel="noopener"
+            title={bookLink.label}
+            className="buy-book-button"
+            leftSection={<IconShoppingCart size={16} />}
+            rightSection={<IconExternalLink size={14} />}
+            fullWidth
+          >
+            {bookLink.url.includes("warlordgames") ? "Buy the book at Warlord Games" : "Get the book"}
+          </Button>
+        )}
       </Stack>
 
       <Modal

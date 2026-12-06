@@ -113,6 +113,49 @@ import wsImagawa from "./supplements/wars-of-the-samurai/nations/imagawa.json";
 import wsDate from "./supplements/wars-of-the-samurai/nations/date.json";
 import wsIkkoIkki from "./supplements/wars-of-the-samurai/nations/ikko-ikki.json";
 import wsShinobiOfIga from "./supplements/wars-of-the-samurai/nations/shinobi-of-iga.json";
+import warsOfTheRosesSupplement from "./supplements/the-wars-of-the-roses/supplement.json";
+import wrWarsOfTheRoses from "./supplements/the-wars-of-the-roses/nations/wars-of-the-roses.json";
+import onceAndFutureKingSupplement from "./supplements/once-and-future-king/supplement.json";
+import okArthurianBritish from "./supplements/once-and-future-king/nations/arthurian-british.json";
+import okAgeOfTyrants from "./supplements/once-and-future-king/nations/age-of-tyrants.json";
+import okSaxons from "./supplements/once-and-future-king/nations/saxons.json";
+import okPicts from "./supplements/once-and-future-king/nations/picts.json";
+import okScotsIrish from "./supplements/once-and-future-king/nations/scots-irish.json";
+import okWelsh from "./supplements/once-and-future-king/nations/welsh.json";
+import okRomans from "./supplements/once-and-future-king/nations/romans.json";
+import okPerfidiousAlliance from "./supplements/once-and-future-king/nations/perfidious-alliance.json";
+import deathAndTheLandsknechtSupplement from "./supplements/death-and-the-landsknecht/supplement.json";
+import dlItalianStates from "./supplements/death-and-the-landsknecht/nations/italian-states.json";
+import dlVenetian from "./supplements/death-and-the-landsknecht/nations/venetian.json";
+import dlVenetianOverseas from "./supplements/death-and-the-landsknecht/nations/venetian-overseas.json";
+import dlFrenchItalianWars from "./supplements/death-and-the-landsknecht/nations/french-italian-wars.json";
+import dlSpanishItalianWars from "./supplements/death-and-the-landsknecht/nations/spanish-italian-wars.json";
+import dlSwissConfederacy from "./supplements/death-and-the-landsknecht/nations/swiss-confederacy.json";
+import dlGermanImperial from "./supplements/death-and-the-landsknecht/nations/german-imperial.json";
+import dlGermanPeasants from "./supplements/death-and-the-landsknecht/nations/german-peasants.json";
+import dlEnglish1513 from "./supplements/death-and-the-landsknecht/nations/english-1513.json";
+import dlScottish1513 from "./supplements/death-and-the-landsknecht/nations/scottish-1513.json";
+import dlOttomanTurkish from "./supplements/death-and-the-landsknecht/nations/ottoman-turkish.json";
+import pyrrhicWarsSupplement from "./supplements/the-pyrrhic-wars/supplement.json";
+import pwMacedonianSuccessors from "./supplements/the-pyrrhic-wars/nations/macedonian-successors.json";
+import pwEarlyEpirote from "./supplements/the-pyrrhic-wars/nations/early-epirote.json";
+import pwSouthernIllyrian from "./supplements/the-pyrrhic-wars/nations/southern-illyrian-kingdoms.json";
+import pwPyrrhusInItaly from "./supplements/the-pyrrhic-wars/nations/pyrrhus-in-italy.json";
+import pwRepublicanRoman from "./supplements/the-pyrrhic-wars/nations/republican-roman.json";
+import pwMagnaGraecia from "./supplements/the-pyrrhic-wars/nations/magna-graecia.json";
+import pwSouthernCentralItalian from "./supplements/the-pyrrhic-wars/nations/southern-central-italian.json";
+import pwSicilianPyrrhic from "./supplements/the-pyrrhic-wars/nations/sicilian-pyrrhic.json";
+import pwCarthaginian from "./supplements/the-pyrrhic-wars/nations/carthaginian.json";
+import pwSyracusan from "./supplements/the-pyrrhic-wars/nations/syracusan.json";
+import pwLatePyrrhic from "./supplements/the-pyrrhic-wars/nations/late-pyrrhic.json";
+import pwAntigonid from "./supplements/the-pyrrhic-wars/nations/antigonid.json";
+import caesarsGallicWarsSupplement from "./supplements/caesars-gallic-wars/supplement.json";
+import cgwRoman from "./supplements/caesars-gallic-wars/nations/caesars-legions.json";
+import cgwHelvetii from "./supplements/caesars-gallic-wars/nations/helvetii.json";
+import cgwGauls from "./supplements/caesars-gallic-wars/nations/gauls.json";
+import cgwBelgae from "./supplements/caesars-gallic-wars/nations/belgae.json";
+import cgwBritons from "./supplements/caesars-gallic-wars/nations/britons.json";
+import cgwGermani from "./supplements/caesars-gallic-wars/nations/germani.json";
 
 // --- Antares 2 Army Lists (Beyond the Gates of Antares) ---
 // Written by scripts/lists/antares_concord.py: change the tables there and run it, rather than editing these
@@ -147,6 +190,11 @@ export const allSupplements: Supplement[] = [
   devilsPlaygroundSupplement as Supplement,
   toKillAKingSupplement as Supplement,
   warsOfTheSamuraiSupplement as Supplement,
+  warsOfTheRosesSupplement as Supplement,
+  onceAndFutureKingSupplement as Supplement,
+  pyrrhicWarsSupplement as Supplement,
+  deathAndTheLandsknechtSupplement as Supplement,
+  caesarsGallicWarsSupplement as Supplement,
   antares2Supplement as Supplement,
 ];
 
@@ -259,6 +307,56 @@ const warsOfTheSamuraiNations = withSupplement("wars-of-the-samurai", [
   wsShinobiOfIga,
 ] as unknown as NationSource[]);
 
+const warsOfTheRosesNations = withSupplement("the-wars-of-the-roses", [wrWarsOfTheRoses] as unknown as NationSource[]);
+
+const onceAndFutureKingNations = withSupplement("once-and-future-king", [
+  okArthurianBritish,
+  okAgeOfTyrants,
+  okSaxons,
+  okPicts,
+  okScotsIrish,
+  okWelsh,
+  okRomans,
+  okPerfidiousAlliance,
+] as unknown as NationSource[]);
+
+const pyrrhicWarsNations = withSupplement("the-pyrrhic-wars", [
+  pwMacedonianSuccessors,
+  pwEarlyEpirote,
+  pwSouthernIllyrian,
+  pwPyrrhusInItaly,
+  pwRepublicanRoman,
+  pwMagnaGraecia,
+  pwSouthernCentralItalian,
+  pwSicilianPyrrhic,
+  pwCarthaginian,
+  pwSyracusan,
+  pwLatePyrrhic,
+  pwAntigonid,
+] as unknown as NationSource[]);
+
+const deathAndTheLandsknechtNations = withSupplement("death-and-the-landsknecht", [
+  dlItalianStates,
+  dlVenetian,
+  dlVenetianOverseas,
+  dlFrenchItalianWars,
+  dlSpanishItalianWars,
+  dlSwissConfederacy,
+  dlGermanImperial,
+  dlGermanPeasants,
+  dlEnglish1513,
+  dlScottish1513,
+  dlOttomanTurkish,
+] as unknown as NationSource[]);
+
+const caesarsGallicWarsNations = withSupplement("caesars-gallic-wars", [
+  cgwRoman,
+  cgwHelvetii,
+  cgwGauls,
+  cgwBelgae,
+  cgwBritons,
+  cgwGermani,
+] as unknown as NationSource[]);
 const antares2Nations = withSupplement("antares-2-army-lists", [anConcord] as unknown as NationSource[]);
 
 /** Every army list, those of supplements in preview included */
@@ -271,6 +369,11 @@ export const allNations: Nation[] = [
   ...devilsPlaygroundNations,
   ...toKillAKingNations,
   ...warsOfTheSamuraiNations,
+  ...warsOfTheRosesNations,
+  ...onceAndFutureKingNations,
+  ...pyrrhicWarsNations,
+  ...deathAndTheLandsknechtNations,
+  ...caesarsGallicWarsNations,
   ...antares2Nations,
 ];
 
@@ -308,14 +411,6 @@ export const upcomingSupplements: Supplement[] = [
     link: { label: "The Peloponnesian War at Warlord Games", url: "https://store.warlordgames.com/products/the-peloponnesian-war-hail-caesar-supplement-with-pericles-book-miniature" },
   },
   {
-    id: "the-pyrrhic-wars",
-    ruleset: "hail-caesar",
-    name: "The Pyrrhic Wars",
-    blurb: "Hail Caesar supplement covering the campaigns of Pyrrhus of Epirus, 280-275 BC, against the young Roman Republic and his other enemies.",
-    year: -280,
-    link: { label: "The Pyrrhic Wars at Warlord Games", url: "https://store.warlordgames.com/products/the-pyrrhic-wars-hail-caesar-supplement-with-pyrrhus-on-foot-book-miniature" },
-  },
-  {
     id: "romes-conquest-of-the-east",
     ruleset: "hail-caesar",
     name: "Rome's Conquest of the East",
@@ -327,17 +422,9 @@ export const upcomingSupplements: Supplement[] = [
     id: "age-of-caesar",
     ruleset: "hail-caesar",
     name: "Age of Caesar",
-    blurb: "Hail Caesar supplement covering Julius Caesar's first campaigns in Gaul, from the Helvetii and Ariovistus's Germans onwards.",
+    blurb: "Hail Caesar supplement covering Julius Caesar's career: Ariovistus and Vercingetorix in Gaul, then the Civil War against Pompey and the last battles in Africa against King Juba of Numidia.",
     year: -58,
     link: { label: "Age of Caesar at Warlord Games", url: "https://store.warlordgames.com/products/age-of-caesar-hail-caesar-supplement" },
-  },
-  {
-    id: "caesars-gallic-wars",
-    ruleset: "hail-caesar",
-    name: "Caesar's Gallic Wars",
-    blurb: "Hail Caesar supplement covering Caesar's conquest of Gaul, 58-50 BC, year by year, from the Helvetii to Alesia.",
-    year: -58,
-    link: { label: "Caesar's Gallic Wars at Warlord Games", url: "https://store.warlordgames.com/products/caesars-gallic-wars-hail-caesar-supplement" },
   },
   {
     id: "germania",
@@ -370,22 +457,6 @@ export const upcomingSupplements: Supplement[] = [
     blurb: "Hail Caesar supplement covering the Dark Ages in the British Isles, around AD 400-1000, from Badon Hill to Brunanburh.",
     year: 400,
     link: { label: "Shield Wall at Warlord Games", url: "https://store.warlordgames.com/products/shieldwall-pdf" },
-  },
-  {
-    id: "once-and-future-king",
-    ruleset: "hail-caesar",
-    name: "Once and Future King",
-    blurb: "Hail Caesar supplement covering Arthurian Britain: the Britons against Saxons, Picts, Scots and Irish, from Arthur's twelve battles to Camlann.",
-    year: 450,
-    link: { label: "Once and Future King at Warlord Games", url: "https://store.warlordgames.com/products/once-and-future-king-hail-caesar-supplement-with-agravain-special-miniature" },
-  },
-  {
-    id: "the-wars-of-the-roses",
-    ruleset: "hail-caesar",
-    name: "The Wars of the Roses",
-    blurb: "Hail Caesar supplement covering the Wars of the Roses, 1455-1487: the houses of Lancaster and York fight for the English crown.",
-    year: 1455,
-    link: { label: "The Wars of the Roses at Warlord Games", url: "https://store.warlordgames.com/products/the-wars-of-the-roses-hail-caesar-supplement-with-richard-iii-king-of-england-special-miniature" },
   },
   {
     id: "last-argument-of-kings",
@@ -430,14 +501,6 @@ export const upcomingSupplements: Supplement[] = [
     link: { label: "Blood on the Nile at Warlord Games", url: "https://store.warlordgames.com/products/blood-on-the-nile-sudan-black-powder-supplement" },
   },
   {
-    id: "death-and-the-landsknecht",
-    ruleset: "pike-and-shotte",
-    name: "Death & the Landsknecht",
-    blurb: "Pike & Shotte supplement covering the Italian Wars of the early 16th century: landsknechts, Swiss pike, French gendarmes and Spanish tercios.",
-    year: 1494,
-    link: { label: "Death & the Landsknecht at Warlord Games", url: "https://store.warlordgames.com/products/digital-death-the-landsknecht-pike-shotte-supplement-pdf" },
-  },
-  {
     id: "the-highest-throne",
     ruleset: "pike-and-shotte",
     name: "The Highest Throne",
@@ -472,15 +535,15 @@ export function nationGroups(nations: Nation[]): { group?: string; nations: Nati
   return groups;
 }
 
-/** A supplement's page, under its rule set's, e.g. /black-powder/clash-of-eagles */
+/** A supplement's page, under its rule set's, e.g. /rules/black-powder/clash-of-eagles */
 export function supplementHref(supplement: Supplement): string {
   return `${getRuleset(supplement.ruleset).href}/${supplement.id}`;
 }
 
-/** An army list's builder page, under its supplement's, e.g. /black-powder/clash-of-eagles/russia */
+/** An army list's builder page, under its supplement's, e.g. /rules/black-powder/clash-of-eagles/russia */
 export function nationHref(nation: Pick<Nation, "id" | "supplementId">): string {
   const supplement = getSupplement(nation.supplementId);
-  return supplement ? `${supplementHref(supplement)}/${nation.id}` : `/${DEFAULT_RULESET_ID}/${nation.supplementId}/${nation.id}`;
+  return supplement ? `${supplementHref(supplement)}/${nation.id}` : `${getRuleset(DEFAULT_RULESET_ID).href}/${nation.supplementId}/${nation.id}`;
 }
 
 /** A rule set's supplements, those in preview included */

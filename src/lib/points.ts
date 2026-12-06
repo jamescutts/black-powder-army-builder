@@ -2,6 +2,7 @@ import type { Nation } from "@/data/types";
 import type { RosterBrigadeInstance, RosterState, RosterUnitLine } from "@/types/army";
 import { unitCost } from "@/lib/units";
 import { brigadeUnitLines, freeLines, resolveLine, type LineContext } from "@/lib/options";
+import { alliesOf } from "@/lib/allies";
 import { antaresTotal } from "@/lib/antares";
 
 /** Points for one line of the roster (a unit with its options, times how many), less any free credit */
@@ -44,14 +45,26 @@ export function commandTotal(nation: Nation, roster: RosterState): number {
   return roster.commandItems.reduce((s, l) => s + commanderTotal(nation, l), 0);
 }
 
-export function rosterTotal(nation: Nation, roster: RosterState): number {
+/** The army's own points, without its allied contingents */
+export function ownTotal(nation: Nation, roster: RosterState): number {
   // An Antares army has squads rather than brigades
   if (nation.antares) return roster.antares ? antaresTotal(nation.antares, roster.antares) : 0;
   const free = freeLines(nation, roster);
   return commandTotal(nation, roster) + roster.brigadeInstances.reduce((s, b) => s + brigadeTotal(nation, b, free), 0);
 }
 
+/** The army's points, its allied contingents' included */
+export function rosterTotal(nation: Nation, roster: RosterState): number {
+  return ownTotal(nation, roster) + alliesTotal(roster);
+}
+
+/** Its allied contingents' points, each priced by its own list */
+export function alliesTotal(roster: RosterState): number {
+  return alliesOf(roster).reduce((s, a) => s + ownTotal(a.nation, a.roster), 0);
+}
+
 /** How many unit lines the army has, command included */
 export function unitCount(roster: RosterState): number {
-  return (roster.antares?.units.length ?? 0) + roster.commandItems.length + roster.brigadeInstances.reduce((s, b) => s + brigadeLines(b).length, 0);
+  const brigades = [...roster.brigadeInstances, ...(roster.allies ?? []).flatMap((a) => a.brigadeInstances)];
+  return (roster.antares?.units.length ?? 0) + roster.commandItems.length + brigades.reduce((s, b) => s + brigadeLines(b).length, 0);
 }

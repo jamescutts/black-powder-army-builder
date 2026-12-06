@@ -6,9 +6,19 @@ export function rosterPeriod(nation: Nation, roster: RosterState): CampaignPerio
   return roster.period ? nation.periods?.find((p) => p.id === roster.period) : undefined;
 }
 
-/** "Middle period (1809-1812)", or just "1863" for a period that is a year */
+/** "Middle period (1809-1812)", or just "1863" for a period that is a year (or "Yorkist", a side) */
 export function periodText(period: CampaignPeriod): string {
   return period.years ? `${period.label} period (${period.years})` : period.label;
+}
+
+/** What the list's periods are called: "period", or "side" for the Wars of the Roses' */
+export function periodWord(nation: Nation): string {
+  return nation.periodWord ?? "period";
+}
+
+/** The list's flag: its period's own (a side's rose), else the nation's */
+export function rosterFlag(nation: Nation, roster: RosterState): string | undefined {
+  return rosterPeriod(nation, roster)?.flag ?? nation.flagFile ?? nation.flagFiles?.[0];
 }
 
 /**
@@ -32,11 +42,11 @@ function periodNames(nation: Nation, periods: string[]): string[] {
   return (nation.periods ?? []).filter((p) => periods.includes(p.id)).map((p) => p.label);
 }
 
-/** "Middle and Late period only", for a choice outside the list's period */
+/** "Middle and Late period only", for a choice outside the list's period ("Lancastrian and Tudor only", a side's) */
 export function periodOnlyText(nation: Nation, periods: string[]): string {
   const labels = periodNames(nation, periods);
   const joined = labels.length > 1 ? `${labels.slice(0, -1).join(", ")} and ${labels[labels.length - 1]}` : labels[0];
-  return `${joined} period only`;
+  return nation.periodWord ? `${joined} only` : `${joined} period only`;
 }
 
 /** An object as it is in one period: its `periodOverrides` for that period merged over it (null removes) */

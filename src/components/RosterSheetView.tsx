@@ -3,11 +3,12 @@
 import { IconAlertTriangle, IconBook2, IconListCheck } from "@tabler/icons-react";
 import type { HistoricalArt } from "@/data/types";
 import type { RosterSheet, SheetBrigade, SheetCommander, SheetUnit } from "@/lib/rosterSheet";
+import type { StatColumn } from "@/data/rulesets";
 
 /** A round portrait, with the army's flag on its corner when given one, as the force cards have */
 function Portrait({ art, flag, size }: { art: HistoricalArt; flag?: string; size: "lg" | "sm" }) {
   return (
-    <span className="force-portrait sheet-portrait" data-size={size} title={`${art.title}, ${art.artist}`}>
+    <span className="force-portrait sheet-portrait" data-size={size} data-arms={art.arms || undefined} title={`${art.title}, ${art.artist}`}>
       <img src={art.src} alt={`${art.title}, ${art.artist}`} style={{ objectPosition: art.focus ?? "50% 20%" }} />
       {flag && (
         <span className="force-portrait-flag">
@@ -47,21 +48,15 @@ function CommanderRow({ c, ratingWords }: { c: SheetCommander; ratingWords: [str
         {c.special.length > 0 && <div className="sheet-rules">{c.special.join(", ")}</div>}
       </div>
       {c.staffRating !== undefined && <StaffRating value={c.staffRating} words={ratingWords} />}
-      <span className="sheet-pts">{c.points} pts</span>
+      {/* A general who leads a division has his points counted there */}
+      <span className="sheet-pts">{c.leads ? <span className="sheet-dim">with {c.leads}</span> : `${c.points} pts`}</span>
     </div>
   );
 }
 
-const STATS = [
-  ["handToHand", "H2H", "Hand-to-hand"],
-  ["shooting", "Sh", "Shooting"],
-  ["morale", "Mo", "Morale"],
-  ["stamina", "St", "Stamina"],
-] as const;
-
-function UnitRow({ u, regiment }: { u: SheetUnit; regiment?: boolean }) {
+function UnitRow({ u, stats, regiment }: { u: SheetUnit; stats: StatColumn[]; regiment?: boolean }) {
   return (
-    <tr className="sheet-unit" data-regiment={regiment || undefined}>
+    <tr className="sheet-unit" data-regiment={regiment || undefined} data-stats={stats.length}>
       <td className="sheet-unit-name">
         <span className="sheet-unit-title">
           {u.qty > 1 ? `${u.qty}× ` : ""}
@@ -72,7 +67,7 @@ function UnitRow({ u, regiment }: { u: SheetUnit; regiment?: boolean }) {
         {u.special.length > 0 && <div className="sheet-rules">{u.special.join(", ")}</div>}
       </td>
       <td className="sheet-unit-type">{u.type}</td>
-      {STATS.map(([key, short, long]) => (
+      {stats.map(({ key, short, long }) => (
         <td key={key} className="sheet-stat" data-label={short} title={long}>
           {u.stats[key] || "—"}
         </td>
@@ -82,7 +77,7 @@ function UnitRow({ u, regiment }: { u: SheetUnit; regiment?: boolean }) {
   );
 }
 
-function BrigadeCard({ b, ratingWords }: { b: SheetBrigade; ratingWords: [string, string] }) {
+function BrigadeCard({ b, stats, ratingWords }: { b: SheetBrigade; stats: StatColumn[]; ratingWords: [string, string] }) {
   const units = b.groups.some((g) => g.units.length > 0);
   const rows = b.groups.reduce((n, g) => n + g.units.length + (g.label ? 1 : 0), 0);
   return (
@@ -106,17 +101,16 @@ function BrigadeCard({ b, ratingWords }: { b: SheetBrigade; ratingWords: [string
           <colgroup>
             <col />
             <col className="sheet-col-type" />
-            <col className="sheet-col-stat" />
-            <col className="sheet-col-stat" />
-            <col className="sheet-col-stat" />
-            <col className="sheet-col-stat" />
+            {stats.map(({ key }) => (
+              <col key={key} className="sheet-col-stat" />
+            ))}
             <col className="sheet-col-pts" />
           </colgroup>
           <thead>
             <tr>
               <th>Unit</th>
               <th>Type</th>
-              {STATS.map(([key, short, long]) => (
+              {stats.map(({ key, short, long }) => (
                 <th key={key} className="sheet-stat" title={long}>
                   {short}
                 </th>
@@ -129,11 +123,11 @@ function BrigadeCard({ b, ratingWords }: { b: SheetBrigade; ratingWords: [string
             <tbody key={i}>
               {g.label && (
                 <tr className="sheet-regiment">
-                  <td colSpan={7}>{g.label}</td>
+                  <td colSpan={stats.length + 3}>{g.label}</td>
                 </tr>
               )}
               {g.units.map((u, j) => (
-                <UnitRow key={j} u={u} regiment={!!g.label} />
+                <UnitRow key={j} u={u} stats={stats} regiment={!!g.label} />
               ))}
             </tbody>
           ))}
@@ -207,7 +201,7 @@ export function RosterSheetView({ sheet }: { sheet: RosterSheet }) {
           <div className="sheet-subtitle">{sheet.subtitle.join(" · ")}</div>
           {sheet.community && (
             <div className="sheet-community">
-              <span className="sheet-community-badge">Community</span>
+              <span className="sheet-community-badge">Community-made</span>
               <span>
                 {sheet.community.author ? `List by ${sheet.community.author}` : "A fan-made list"}, not an official Warlord
                 Games list
@@ -218,7 +212,7 @@ export function RosterSheetView({ sheet }: { sheet: RosterSheet }) {
         <div className="sheet-total-wrap">
           <span className="sheet-total">{sheet.points} pts</span>
           <span className="sheet-total-count">
-            {sheet.brigades.length} {sheet.brigadeWords[sheet.brigades.length === 1 ? 0 : 1]}
+            {sheet.brigadeCount} {sheet.brigadeWords[sheet.brigadeCount === 1 ? 0 : 1]}
           </span>
         </div>
       </header>
@@ -244,7 +238,7 @@ export function RosterSheetView({ sheet }: { sheet: RosterSheet }) {
         <section className="sheet-card sheet-command">
           <header className="sheet-card-head">
             <h3 className="sheet-card-title">{sheet.commandTitle}</h3>
-            <span className="sheet-card-pts">{sheet.commandPoints} pts</span>
+            {sheet.command.some((c) => !c.leads) && <span className="sheet-card-pts">{sheet.commandPoints} pts</span>}
           </header>
           {sheet.command.map((c, i) => (
             <CommanderRow key={i} c={c} ratingWords={sheet.ratingWords} />
@@ -253,12 +247,25 @@ export function RosterSheetView({ sheet }: { sheet: RosterSheet }) {
       )}
 
       {sheet.brigades.map((b) => (
-        <BrigadeCard key={b.key} b={b} ratingWords={sheet.ratingWords} />
+        <BrigadeCard key={b.key} b={b} stats={sheet.stats} ratingWords={sheet.ratingWords} />
+      ))}
+
+      {sheet.allyContingents.map((c) => (
+        <section key={c.key} className="sheet-allies">
+          <header className="sheet-allies-head">
+            {c.flag && <img src={c.flag} alt="" className="sheet-allies-flag" />}
+            <h3 className="sheet-card-title">{c.name}</h3>
+            <span className="sheet-card-pts">{c.points} pts</span>
+          </header>
+          {c.brigades.map((b) => (
+            <BrigadeCard key={b.key} b={b} stats={sheet.stats} ratingWords={sheet.ratingWords} />
+          ))}
+        </section>
       ))}
 
       <div className="sheet-foot">
         <span>
-          {sheet.brigades.length} {sheet.brigadeWords[sheet.brigades.length === 1 ? 0 : 1]}
+          {sheet.brigadeCount} {sheet.brigadeWords[sheet.brigadeCount === 1 ? 0 : 1]}
         </span>
         <span className="sheet-foot-total">{sheet.points} pts total</span>
       </div>

@@ -99,6 +99,12 @@ export function unitBlockedInSlot(place: SlotPlace, slot: BrigadeSlot, lines: Ro
   const full = brigadeFullReason(place, unitId);
   if (full) return full;
 
+  // Units only the general's own division may hold (Once & Future King's bodyguards, Gesith and Teulu)
+  const own = nation.generalDivisionOnly;
+  if (nation.generalLeadsBrigade && own?.unitIds.includes(unitId) && instance.key !== roster.generalBrigadeKey) {
+    return `${own.label} only in the ${roster.asAlly ? "allies' leading" : "general's"} ${termsFor(nation).brigade}`;
+  }
+
   // Units limited across the army whichever brigade they're in (the Peninsular Brunswick Light Infantry)
   const capped = armyUnitCapBlocked(nation, roster, unitId);
   if (capped) return capped;
@@ -113,7 +119,7 @@ export function unitBlockedInSlot(place: SlotPlace, slot: BrigadeSlot, lines: Ro
   // One kind can't outnumber another in the brigade (Austria's Advanced Guard: cavalry ≤ infantry)
   const balance = bt.atLeastAsMany;
   if (balance?.asUnitIds.includes(unitId)) {
-    if (countUnitsInInstance(instance, balance.asUnitIds) + 1 > countUnitsInInstance(instance, balance.unitIds)) {
+    if ((countUnitsInInstance(instance, balance.asUnitIds) + 1) * (balance.ratio ?? 1) > countUnitsInInstance(instance, balance.unitIds)) {
       return balance.label;
     }
   }

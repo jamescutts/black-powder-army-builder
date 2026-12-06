@@ -1,0 +1,390 @@
+{
+  "id": "venetian-overseas",
+  "name": "Venetian Overseas Territories",
+  "blurb": "Venice's garrisons against the Turks, from Dalmatia to Crete and Cyprus: stradiots, city militia and the Scapoli marines of her fleet.",
+  "flagFile": "/flags/venice-corno.svg",
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "units": [
+    {
+      "id": "dlvo-overall",
+      "name": "Overall Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "cost": 40,
+          "staffRating": 8
+        }
+      ]
+    },
+    {
+      "id": "dlvo-commander",
+      "name": "Battalia Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "special": [
+        "An Infantry/Artillery or a Cavalry Commander: pick which as his rating"
+      ],
+      "variants": [
+        {
+          "label": "Infantry/Artillery Commander, Command Rating 8",
+          "cost": 40,
+          "staffRating": 8
+        },
+        {
+          "label": "Cavalry Commander, Command Rating 7",
+          "cost": 20,
+          "staffRating": 7
+        }
+      ]
+    },
+    {
+      "id": "dlvo-cavalleria",
+      "name": "Cavalleria Leggier and Elmeti",
+      "category": "Cavalry",
+      "type": "Heavy Cavalry",
+      "armament": "Lance, Sword",
+      "handToHand": "8",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Heavy Cavalry +1"
+      ],
+      "cost": 48
+    },
+    {
+      "id": "dlvo-stradiots",
+      "name": "Stradiots and other Light Cavalry",
+      "category": "Cavalry",
+      "type": "Light Cavalry Skirmishers",
+      "armament": "Javelin, Sword, Shield",
+      "handToHand": "6",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Fire and Evade"
+      ],
+      "cost": 35
+    },
+    {
+      "id": "dlvo-mounted-crossbows",
+      "name": "Mounted Crossbowmen/Arquebusiers",
+      "category": "Cavalry",
+      "type": "Light Cavalry",
+      "armament": "Crossbow",
+      "handToHand": "6",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "3",
+      "cost": 34
+    },
+    {
+      "id": "dlvo-militia",
+      "name": "City Militia",
+      "category": "Infantry",
+      "type": "Infantry Battle Line",
+      "armament": "Halberd, Shield",
+      "handToHand": "6",
+      "morale": "4+",
+      "stamina": "4",
+      "special": [
+        "Double-Handed Infantry Arms",
+        "Militia"
+      ],
+      "cost": 33
+    },
+    {
+      "id": "dlvo-militia-crossbows",
+      "name": "City Militia and Mercenaries",
+      "category": "Infantry",
+      "type": "Infantry Battle Line",
+      "armament": "Crossbow",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Crossbows",
+        "Militia"
+      ],
+      "cost": 24
+    },
+    {
+      "id": "dlvo-skirmishers",
+      "name": "Skirmishing Militia",
+      "category": "Infantry",
+      "type": "Infantry Skirmishers",
+      "armament": "Bow",
+      "handToHand": "2",
+      "shooting": "1",
+      "morale": "5+",
+      "stamina": "3",
+      "special": [
+        "Militia"
+      ],
+      "cost": 21
+    },
+    {
+      "id": "dlvo-light-gun",
+      "name": "Light Gun",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Light Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 17
+    },
+    {
+      "id": "dlvo-medium-gun",
+      "name": "Medium Gun",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Medium Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 21
+    },
+    {
+      "id": "dlvo-heavy-gun",
+      "name": "Heavy Gun",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Heavy Cannon",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 25
+    },
+    {
+      "id": "dlvo-mortar",
+      "name": "Siege Artillery",
+      "category": "Artillery",
+      "type": "Ordnance",
+      "armament": "Mortar",
+      "handToHand": "1",
+      "shooting": "2",
+      "morale": "5+",
+      "stamina": "2",
+      "cost": 25
+    }
+  ],
+  "brigades": [
+    {
+      "id": "dlvo-battalia",
+      "name": "Battalia",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "dlvo-commander",
+      "slots": [
+        {
+          "label": "Horse",
+          "unitIds": [
+            "dlvo-cavalleria",
+            "dlvo-stradiots",
+            "dlvo-mounted-crossbows"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Foot",
+          "unitIds": [
+            "dlvo-militia",
+            "dlvo-militia-crossbows",
+            "dlvo-skirmishers"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Ordnance",
+          "unitIds": [
+            "dlvo-light-gun",
+            "dlvo-medium-gun",
+            "dlvo-heavy-gun",
+            "dlvo-mortar"
+          ],
+          "min": 0,
+          "max": 99,
+          "unitGroupLimits": [
+            {
+              "unitIds": [
+                "dlvo-light-gun",
+                "dlvo-medium-gun",
+                "dlvo-heavy-gun"
+              ],
+              "max": 2,
+              "label": "artillery pieces"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "lances-stradiots",
+          "label": "Lances instead of javelins (Shooting 0)",
+          "cost": -1,
+          "appliesTo": [
+            "dlvo-stradiots"
+          ],
+          "group": "weapon"
+        },
+        {
+          "id": "bows-stradiots",
+          "label": "Bows instead of javelins",
+          "cost": 1,
+          "appliesTo": [
+            "dlvo-stradiots"
+          ],
+          "group": "weapon"
+        },
+        {
+          "id": "arquebuses-mounted-crossbows",
+          "label": "Arquebuses instead of crossbows (free)",
+          "cost": 0,
+          "appliesTo": [
+            "dlvo-mounted-crossbows"
+          ],
+          "group": "weapon",
+          "removeSpecial": [
+            "Crossbows"
+          ]
+        },
+        {
+          "id": "fire-and-evade-mounted-crossbows",
+          "label": "Fire and Evade",
+          "cost": 2,
+          "appliesTo": [
+            "dlvo-mounted-crossbows"
+          ],
+          "addSpecial": [
+            "Fire and Evade"
+          ]
+        },
+        {
+          "id": "reliable-militia",
+          "label": "Reliable in place of Militia",
+          "cost": 7,
+          "appliesTo": [
+            "dlvo-militia"
+          ],
+          "addSpecial": [
+            "Reliable"
+          ],
+          "removeSpecial": [
+            "Militia"
+          ]
+        },
+        {
+          "id": "scapoli-militia",
+          "label": "Scapoli marines, sword and buckler (Reliable units only)",
+          "cost": 4,
+          "appliesTo": [
+            "dlvo-militia"
+          ],
+          "limit": {
+            "max": 2,
+            "armyWide": true
+          },
+          "addSpecial": [
+            "Swordsmen"
+          ]
+        },
+        {
+          "id": "armoured-front-ranks-militia",
+          "label": "Armoured Front Ranks",
+          "cost": 3,
+          "appliesTo": [
+            "dlvo-militia"
+          ],
+          "addSpecial": [
+            "Armoured Front Ranks"
+          ]
+        },
+        {
+          "id": "arquebuses-militia-crossbows",
+          "label": "Arquebuses instead of crossbows (free)",
+          "cost": 0,
+          "appliesTo": [
+            "dlvo-militia-crossbows"
+          ],
+          "group": "weapon",
+          "removeSpecial": [
+            "Crossbows"
+          ]
+        },
+        {
+          "id": "reliable-militia-crossbows",
+          "label": "Reliable in place of Militia",
+          "cost": 7,
+          "appliesTo": [
+            "dlvo-militia-crossbows"
+          ],
+          "addSpecial": [
+            "Reliable"
+          ],
+          "removeSpecial": [
+            "Militia"
+          ]
+        }
+      ]
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "dlvo-cavalleria"
+      ],
+      "max": 1,
+      "label": "Cavalleria Leggier and Elmeti"
+    },
+    {
+      "unitIds": [
+        "dlvo-skirmishers"
+      ],
+      "max": 2,
+      "label": "Skirmishing Militia"
+    },
+    {
+      "unitIds": [
+        "dlvo-mortar"
+      ],
+      "max": 1,
+      "label": "Siege Artillery"
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "A Pike & Shotte army has no set battalia: each battalia commander leads whatever Horse, Foot and Ordnance you give him, so the builder lets every battalia take any number of each, and checks the book's limits across the army.",
+    "The overall commander's Command Rating is rolled before the battle; the builder counts him at the rating he's most likely to roll.",
+    "The dramatis personae may lead the army or a battalia: pick one as the overall commander's or a battalia commander's rating. They cost what the book prices them at, in place of the commander's points.",
+    "Upgrades that change a unit's weapons or stats (arquebuses for crossbows, lances for javelins) are priced as the book prices them; the builder doesn't change the unit's stats.",
+    "Up to two Reliable militia units may become Scapoli marines, sword and buckler men.",
+    "The book's optional halberdiers, dismounted men-at-arms and infantry skirmishers (page 37), used only where the players agree, aren't in the builder."
+  ],
+  "specialRules": [
+    "Armoured Front Ranks (+3): +1 morale save in the first round of combat, and against non-gunpowder missiles from the front, until shaken or disordered."
+  ]
+}

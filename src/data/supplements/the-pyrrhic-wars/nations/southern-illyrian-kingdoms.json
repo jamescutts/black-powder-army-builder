@@ -1,0 +1,568 @@
+{
+  "id": "southern-illyrian-kingdoms",
+  "flagFile": "/flags/illyrian-star.svg",
+  "name": "Southern Illyrian Kingdoms",
+  "blurb": "The Hellenised Illyrian kingdoms of Dardania and the Taulantii: warrior nobles and tribal spearmen that troubled Macedon and Epirus.",
+  "units": [
+    {
+      "id": "si-commander",
+      "name": "Division Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Commander (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "special": [
+            "Fighting Value 2, or 3 as the army's general"
+          ]
+        },
+        {
+          "label": "General (Leadership 9)",
+          "cost": 25,
+          "staffRating": 9,
+          "role": "general",
+          "special": [
+            "Fighting Value 3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "si-bodyguard",
+      "name": "General's bodyguard heavy infantry",
+      "category": "Infantry",
+      "type": "Heavy infantry",
+      "armament": "Spears",
+      "clash": "7",
+      "sustained": "7",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Stubborn",
+        "Tough Fighters"
+      ],
+      "cost": 28
+    },
+    {
+      "id": "si-nobles",
+      "name": "Medium infantry warrior nobility",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Spears",
+      "clash": "6",
+      "sustained": "6",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "special": [
+        "Tough Fighters"
+      ],
+      "cost": 24
+    },
+    {
+      "id": "si-warriors",
+      "name": "Light infantry tribal warriors",
+      "category": "Infantry",
+      "type": "Light infantry",
+      "armament": "Spears & javelins",
+      "clash": "5",
+      "sustained": "5",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "6",
+      "cost": 20
+    },
+    {
+      "id": "si-light-infantry",
+      "name": "Light infantry",
+      "category": "Infantry",
+      "type": "Light infantry (small)",
+      "armament": "Spears & javelins",
+      "clash": "3",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "4",
+      "special": [
+        "Marauders",
+        "Small"
+      ],
+      "cost": 15
+    },
+    {
+      "id": "si-levy",
+      "name": "Tribal levy light infantry warband",
+      "category": "Infantry",
+      "type": "Light infantry",
+      "armament": "Spears & javelins",
+      "clash": "8",
+      "sustained": "6",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "6",
+      "special": [
+        "Levy"
+      ],
+      "cost": 20
+    },
+    {
+      "id": "si-skirmishers",
+      "name": "Skirmishers",
+      "category": "Infantry",
+      "type": "Skirmishers (small)",
+      "armament": "Javelins",
+      "clash": "3",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 11
+    },
+    {
+      "id": "si-slingers",
+      "name": "Skirmishers with slings",
+      "category": "Infantry",
+      "type": "Skirmishers (small)",
+      "armament": "Slings",
+      "clash": "2",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Slings",
+        "Small"
+      ],
+      "cost": 12
+    },
+    {
+      "id": "si-noble-cavalry",
+      "name": "Noble medium cavalry",
+      "category": "Cavalry",
+      "type": "Medium cavalry (small)",
+      "armament": "Spears",
+      "clash": "6",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "4",
+      "special": [
+        "Tough Fighters",
+        "Small"
+      ],
+      "cost": 20
+    },
+    {
+      "id": "si-light-cavalry",
+      "name": "Light cavalry",
+      "category": "Cavalry",
+      "type": "Light cavalry (small)",
+      "armament": "Spears & javelins",
+      "clash": "5",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 17
+    },
+    {
+      "id": "si-bodyguard-long-spears",
+      "name": "General's bodyguard heavy infantry",
+      "category": "Infantry",
+      "type": "Heavy infantry",
+      "armament": "Long spears",
+      "clash": "7",
+      "sustained": "7",
+      "shortRange": "3/0",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Stubborn",
+        "Tough Fighters",
+        "Long Spears"
+      ],
+      "cost": 31
+    },
+    {
+      "id": "si-nobles-long-spears",
+      "name": "Medium infantry warrior nobility",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Long spears",
+      "clash": "6",
+      "sustained": "6",
+      "shortRange": "3/0",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "special": [
+        "Tough Fighters",
+        "Long Spears"
+      ],
+      "cost": 27
+    },
+    {
+      "id": "si-warriors-long-spears",
+      "name": "Light infantry tribal warriors",
+      "category": "Infantry",
+      "type": "Light infantry",
+      "armament": "Long spears",
+      "clash": "5",
+      "sustained": "5",
+      "shortRange": "3/0",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "6",
+      "special": [
+        "Long Spears"
+      ],
+      "cost": 23
+    },
+    {
+      "id": "si-noble-cavalry-standard",
+      "name": "Noble medium cavalry",
+      "category": "Cavalry",
+      "type": "Medium cavalry",
+      "armament": "Spears",
+      "clash": "8",
+      "sustained": "5",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "special": [
+        "Tough Fighters"
+      ],
+      "cost": 28
+    },
+    {
+      "id": "si-chosen-cavalry",
+      "name": "Chosen noble medium cavalry",
+      "category": "Cavalry",
+      "type": "Medium cavalry",
+      "armament": "Spears",
+      "clash": "8",
+      "sustained": "5",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "special": [
+        "Tough Fighters",
+        "Brave"
+      ],
+      "cost": 31
+    }
+  ],
+  "brigades": [
+    {
+      "id": "si-division",
+      "name": "Division",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "si-commander",
+      "slots": [
+        {
+          "label": "Infantry",
+          "unitIds": [
+            "si-bodyguard",
+            "si-nobles",
+            "si-warriors",
+            "si-light-infantry",
+            "si-levy"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Skirmishers",
+          "unitIds": [
+            "si-skirmishers",
+            "si-slingers"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Cavalry",
+          "unitIds": [
+            "si-noble-cavalry",
+            "si-light-cavalry"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "maxBattalions": {
+        "max": 99,
+        "min": 4,
+        "countSlotIndices": [
+          0,
+          2
+        ],
+        "noun": "units other than skirmishers"
+      },
+      "atLeastAsMany": {
+        "unitIds": [
+          "si-bodyguard",
+          "si-nobles",
+          "si-warriors",
+          "si-light-infantry",
+          "si-levy"
+        ],
+        "asUnitIds": [
+          "si-skirmishers",
+          "si-slingers"
+        ],
+        "ratio": 2,
+        "label": "Up to half as many skirmishers as other infantry in the division"
+      },
+      "options": [
+        {
+          "id": "long-spears",
+          "label": "Long spears",
+          "appliesTo": [
+            "si-bodyguard",
+            "si-nobles"
+          ],
+          "swapTo": {
+            "si-bodyguard": "si-bodyguard-long-spears",
+            "si-nobles": "si-nobles-long-spears"
+          }
+        },
+        {
+          "id": "warriors-long-spears",
+          "label": "Long spears",
+          "appliesTo": [
+            "si-warriors"
+          ],
+          "swapTo": {
+            "si-warriors": "si-warriors-long-spears"
+          },
+          "limit": {
+            "armyWide": true,
+            "share": {
+              "unitIds": [
+                "si-warriors"
+              ],
+              "fraction": 0.5
+            }
+          }
+        },
+        {
+          "id": "warriors-tough",
+          "label": "Tough Fighters",
+          "appliesTo": [
+            "si-warriors"
+          ],
+          "cost": 1,
+          "addSpecial": [
+            "Tough Fighters"
+          ]
+        },
+        {
+          "id": "light-tough",
+          "label": "Tough Fighters",
+          "appliesTo": [
+            "si-light-infantry"
+          ],
+          "cost": 1,
+          "addSpecial": [
+            "Tough Fighters"
+          ],
+          "limit": {
+            "armyWide": true,
+            "share": {
+              "unitIds": [
+                "si-light-infantry"
+              ],
+              "fraction": 0.5
+            }
+          }
+        },
+        {
+          "id": "standard",
+          "label": "Standard-sized unit",
+          "appliesTo": [
+            "si-noble-cavalry"
+          ],
+          "swapTo": {
+            "si-noble-cavalry": "si-noble-cavalry-standard"
+          },
+          "group": "size"
+        },
+        {
+          "id": "chosen",
+          "label": "Standard-sized and chosen",
+          "appliesTo": [
+            "si-noble-cavalry"
+          ],
+          "swapTo": {
+            "si-noble-cavalry": "si-chosen-cavalry"
+          },
+          "group": "size",
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          }
+        },
+        {
+          "id": "marksmen",
+          "label": "Marksmen",
+          "appliesTo": [
+            "si-slingers"
+          ],
+          "cost": 2,
+          "addSpecial": [
+            "Marksmen"
+          ],
+          "limit": {
+            "armyWide": true,
+            "share": {
+              "unitIds": [
+                "si-slingers"
+              ],
+              "fraction": 0.5
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "si-skirmishers",
+        "si-slingers",
+        "si-noble-cavalry",
+        "si-light-cavalry"
+      ],
+      "perUnitIds": [
+        "si-bodyguard",
+        "si-nobles",
+        "si-warriors",
+        "si-light-infantry",
+        "si-levy"
+      ],
+      "ratio": 4,
+      "each": 1,
+      "perLabel": "four infantry units (not skirmishers)",
+      "label": "other unit (skirmishers, cavalry, elephants or artillery)"
+    },
+    {
+      "capUnitIds": [
+        "si-bodyguard",
+        "si-nobles"
+      ],
+      "perUnitIds": [
+        "si-warriors",
+        "si-light-infantry",
+        "si-levy"
+      ],
+      "ratio": 1,
+      "each": 1,
+      "perLabel": "light infantry unit",
+      "label": "infantry unit other than light infantry"
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "si-bodyguard"
+      ],
+      "max": 1,
+      "label": "unit of General's bodyguard heavy infantry"
+    },
+    {
+      "unitIds": [
+        "si-noble-cavalry"
+      ],
+      "max": 2,
+      "label": "units of Noble medium cavalry"
+    },
+    {
+      "unitIds": [
+        "si-noble-cavalry",
+        "si-light-cavalry"
+      ],
+      "share": {
+        "of": [
+          "si-bodyguard",
+          "si-nobles",
+          "si-warriors",
+          "si-light-infantry",
+          "si-levy",
+          "si-skirmishers",
+          "si-slingers",
+          "si-noble-cavalry",
+          "si-light-cavalry"
+        ],
+        "fraction": 0.2,
+        "ofLabel": "units in the army"
+      },
+      "label": "cavalry"
+    },
+    {
+      "unitIds": [
+        "si-slingers"
+      ],
+      "share": {
+        "of": [
+          "si-skirmishers",
+          "si-slingers"
+        ],
+        "fraction": 0.5,
+        "ofLabel": "skirmisher units"
+      },
+      "label": "units of skirmishers with slings"
+    }
+  ],
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Support": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "generalLeadsBrigade": true,
+  "upgradesModelled": true,
+  "notes": [
+    "Each division needs at least four units other than skirmishers and a commander (Leadership 8, Fighting Value 2), and may hold up to half as many skirmishers as other infantry.",
+    "One commander is the army's general, with Fighting Value 3; he may be raised to Leadership 9 for 25 points.",
+    "At least four in five of the army's units must be infantry other than skirmishers, and at least half of those light infantry. Up to a fifth may be cavalry.",
+    "One general's bodyguard at most, and up to two units of noble cavalry; one of those, made standard-sized, may be chosen men (Brave, +3 more).",
+    "Up to half the tribal warriors may take long spears, and up to half the skirmishers have slings (half of those Marksmen).",
+    "The book's shares of the army are checked as you build: \"at least\" shares as so many other units per unit of that kind, \"up to\" shares as a fraction of the army's units, rounding up."
+  ]
+}

@@ -1,0 +1,680 @@
+{
+  "id": "syracusan",
+  "flagFile": "/flags/triskeles.svg",
+  "name": "Syracusan",
+  "blurb": "The Tyrants of Syracuse in the early 3rd century BC: mercenary hoplites from across the Mediterranean beside a declining citizen army.",
+  "units": [
+    {
+      "id": "sy-commander",
+      "name": "Division Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Commander (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "special": [
+            "Fighting Value 2, or 3 as the army's general"
+          ]
+        },
+        {
+          "label": "General (Leadership 9)",
+          "cost": 25,
+          "staffRating": 9,
+          "role": "general",
+          "special": [
+            "Fighting Value 3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sy-hoplites",
+      "name": "Mercenary hoplite heavy infantry",
+      "category": "Infantry",
+      "type": "Heavy infantry",
+      "armament": "Long spears",
+      "clash": "7",
+      "sustained": "7",
+      "shortRange": "3/0",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Phalanx",
+        "Long Spears"
+      ],
+      "cost": 32
+    },
+    {
+      "id": "sy-citizens",
+      "name": "Syracusan citizen hoplites",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Long spears",
+      "clash": "6",
+      "sustained": "6",
+      "shortRange": "3/0",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Levy",
+        "Long Spears",
+        "Phalanx"
+      ],
+      "cost": 27
+    },
+    {
+      "id": "sy-campanian-heavy",
+      "name": "Campanian heavy infantry",
+      "category": "Infantry",
+      "type": "Heavy infantry",
+      "armament": "Spears",
+      "clash": "7",
+      "sustained": "7",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "cost": 26
+    },
+    {
+      "id": "sy-scutarii",
+      "name": "Spanish scutarii medium infantry",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Pila",
+      "clash": "6",
+      "sustained": "6",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "special": [
+        "Pilum"
+      ],
+      "cost": 26
+    },
+    {
+      "id": "sy-samnites",
+      "name": "Samnite medium infantry",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Spears & javelins",
+      "clash": "6",
+      "sustained": "6",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "special": [
+        "Stubborn"
+      ],
+      "cost": 24
+    },
+    {
+      "id": "sy-celtiberians",
+      "name": "Celtiberian medium infantry warband",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Spears",
+      "clash": "8",
+      "sustained": "6",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "special": [
+        "Wild Fighters"
+      ],
+      "cost": 27
+    },
+    {
+      "id": "sy-italian-light",
+      "name": "Italian mercenary light infantry",
+      "category": "Infantry",
+      "type": "Light infantry",
+      "armament": "Javelins",
+      "clash": "5",
+      "sustained": "5",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "6",
+      "cost": 20
+    },
+    {
+      "id": "sy-caetrati",
+      "name": "Spanish caetrati light infantry",
+      "category": "Infantry",
+      "type": "Light infantry (small)",
+      "armament": "Javelins",
+      "clash": "3",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 12
+    },
+    {
+      "id": "sy-skirmishers",
+      "name": "Skirmishers",
+      "category": "Infantry",
+      "type": "Skirmishers (small)",
+      "armament": "Javelins",
+      "clash": "3",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 11
+    },
+    {
+      "id": "sy-archers",
+      "name": "Skirmishers with bows",
+      "category": "Infantry",
+      "type": "Skirmishers (small)",
+      "armament": "Bows",
+      "clash": "2",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 12
+    },
+    {
+      "id": "sy-slingers",
+      "name": "Skirmishers with slings",
+      "category": "Infantry",
+      "type": "Skirmishers (small)",
+      "armament": "Slings",
+      "clash": "2",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Slings",
+        "Small"
+      ],
+      "cost": 12
+    },
+    {
+      "id": "sy-spanish-cavalry",
+      "name": "Spanish medium cavalry",
+      "category": "Cavalry",
+      "type": "Medium cavalry",
+      "armament": "Spears & javelins",
+      "clash": "8",
+      "sustained": "5",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "special": [
+        "Drilled"
+      ],
+      "cost": 30
+    },
+    {
+      "id": "sy-greek-cavalry",
+      "name": "Greek medium cavalry",
+      "category": "Cavalry",
+      "type": "Medium cavalry",
+      "armament": "Spears & javelins",
+      "clash": "8",
+      "sustained": "5",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "cost": 27
+    },
+    {
+      "id": "sy-spanish-light-cavalry",
+      "name": "Spanish light cavalry",
+      "category": "Cavalry",
+      "type": "Light cavalry (small)",
+      "armament": "Javelins",
+      "clash": "5",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "4",
+      "special": [
+        "Marauders",
+        "Small"
+      ],
+      "cost": 19
+    },
+    {
+      "id": "sy-greek-light-cavalry",
+      "name": "Greek light cavalry",
+      "category": "Cavalry",
+      "type": "Light cavalry (small)",
+      "armament": "Javelins",
+      "clash": "5",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 17
+    },
+    {
+      "id": "sy-gastraphetes",
+      "name": "Gastraphetes-armed troops (light artillery)",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "Gastraphetes",
+      "clash": "1",
+      "sustained": "1",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "0",
+      "stamina": "3",
+      "cost": 15
+    },
+    {
+      "id": "sy-onagers",
+      "name": "Medium artillery onagers",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "Onagers",
+      "clash": "1",
+      "sustained": "1",
+      "shortRange": "0",
+      "longRange": "3",
+      "morale": "0",
+      "stamina": "3",
+      "cost": 20
+    }
+  ],
+  "brigades": [
+    {
+      "id": "sy-division",
+      "name": "Division",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "sy-commander",
+      "slots": [
+        {
+          "label": "Infantry",
+          "unitIds": [
+            "sy-hoplites",
+            "sy-citizens",
+            "sy-campanian-heavy",
+            "sy-scutarii",
+            "sy-samnites",
+            "sy-celtiberians",
+            "sy-italian-light",
+            "sy-caetrati"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Skirmishers",
+          "unitIds": [
+            "sy-skirmishers",
+            "sy-archers",
+            "sy-slingers"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Cavalry",
+          "unitIds": [
+            "sy-spanish-cavalry",
+            "sy-greek-cavalry",
+            "sy-spanish-light-cavalry",
+            "sy-greek-light-cavalry"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Elephants and artillery",
+          "unitIds": [
+            "sy-gastraphetes",
+            "sy-onagers"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "maxBattalions": {
+        "max": 99,
+        "min": 4,
+        "countSlotIndices": [
+          0,
+          2,
+          3
+        ],
+        "noun": "units other than skirmishers"
+      },
+      "atLeastAsMany": {
+        "unitIds": [
+          "sy-hoplites",
+          "sy-citizens",
+          "sy-campanian-heavy",
+          "sy-scutarii",
+          "sy-samnites",
+          "sy-celtiberians",
+          "sy-italian-light",
+          "sy-caetrati"
+        ],
+        "asUnitIds": [
+          "sy-skirmishers",
+          "sy-archers",
+          "sy-slingers"
+        ],
+        "ratio": 2,
+        "label": "Up to half as many skirmishers as other infantry in the division"
+      },
+      "options": [
+        {
+          "id": "peloponnesians",
+          "label": "Peloponnesian mercenary hoplites",
+          "appliesTo": [
+            "sy-hoplites"
+          ],
+          "cost": 3,
+          "addSpecial": [
+            "Drilled"
+          ],
+          "group": "quality"
+        },
+        {
+          "id": "tyrant-guard",
+          "label": "Tyrant Guard",
+          "appliesTo": [
+            "sy-hoplites"
+          ],
+          "cost": 6,
+          "addSpecial": [
+            "Drilled",
+            "Elite"
+          ],
+          "group": "quality",
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          }
+        },
+        {
+          "id": "samnite-light",
+          "label": "Samnite mercenaries",
+          "appliesTo": [
+            "sy-italian-light"
+          ],
+          "cost": 1,
+          "addSpecial": [
+            "Tough Fighters"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          }
+        },
+        {
+          "id": "balearics",
+          "label": "Balearic slingers",
+          "appliesTo": [
+            "sy-slingers"
+          ],
+          "cost": 2,
+          "addSpecial": [
+            "Marksmen"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          }
+        },
+        {
+          "id": "thessalians",
+          "label": "Thessalians with kontos",
+          "appliesTo": [
+            "sy-greek-cavalry"
+          ],
+          "cost": 6,
+          "addSpecial": [
+            "Drilled",
+            "Kontos"
+          ],
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          }
+        },
+        {
+          "id": "tarentines",
+          "label": "Tarentines with kontos",
+          "appliesTo": [
+            "sy-greek-light-cavalry"
+          ],
+          "cost": 5,
+          "addSpecial": [
+            "Drilled",
+            "Kontos",
+            "Stubborn"
+          ],
+          "group": "origin"
+        },
+        {
+          "id": "campanians",
+          "label": "Campanian light cavalry",
+          "appliesTo": [
+            "sy-greek-light-cavalry"
+          ],
+          "cost": 4,
+          "addSpecial": [
+            "Elite",
+            "Feigned Flight"
+          ],
+          "group": "origin"
+        }
+      ]
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "sy-skirmishers",
+        "sy-archers",
+        "sy-slingers",
+        "sy-spanish-cavalry",
+        "sy-greek-cavalry",
+        "sy-spanish-light-cavalry",
+        "sy-greek-light-cavalry",
+        "sy-gastraphetes",
+        "sy-onagers"
+      ],
+      "perUnitIds": [
+        "sy-hoplites",
+        "sy-citizens",
+        "sy-campanian-heavy",
+        "sy-scutarii",
+        "sy-samnites",
+        "sy-celtiberians",
+        "sy-italian-light",
+        "sy-caetrati"
+      ],
+      "ratio": 3,
+      "each": 1,
+      "perLabel": "three infantry units (not skirmishers)",
+      "label": "other unit (skirmishers, cavalry, elephants or artillery)"
+    },
+    {
+      "capUnitIds": [
+        "sy-campanian-heavy",
+        "sy-scutarii",
+        "sy-samnites",
+        "sy-celtiberians",
+        "sy-italian-light",
+        "sy-caetrati"
+      ],
+      "perUnitIds": [
+        "sy-hoplites",
+        "sy-citizens"
+      ],
+      "ratio": 1,
+      "each": 3,
+      "perLabel": "hoplites unit",
+      "label": "infantry units other than hoplites"
+    },
+    {
+      "capUnitIds": [
+        "sy-spanish-cavalry",
+        "sy-greek-cavalry"
+      ],
+      "perUnitIds": [
+        "sy-spanish-light-cavalry",
+        "sy-greek-light-cavalry"
+      ],
+      "ratio": 1,
+      "each": 1,
+      "perLabel": "light cavalry unit",
+      "label": "cavalry unit other than light cavalry"
+    },
+    {
+      "capUnitIds": [
+        "sy-onagers"
+      ],
+      "perUnitIds": [
+        "sy-gastraphetes"
+      ],
+      "ratio": 1,
+      "each": 1,
+      "perLabel": "light artillery unit",
+      "label": "medium artillery unit"
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "sy-campanian-heavy"
+      ],
+      "max": 1,
+      "label": "unit of Campanian heavy infantry"
+    },
+    {
+      "unitIds": [
+        "sy-celtiberians"
+      ],
+      "max": 1,
+      "label": "unit of Celtiberian medium infantry warband"
+    },
+    {
+      "unitIds": [
+        "sy-archers"
+      ],
+      "max": 1,
+      "label": "unit of Skirmishers with bows"
+    },
+    {
+      "unitIds": [
+        "sy-spanish-cavalry",
+        "sy-greek-cavalry",
+        "sy-spanish-light-cavalry",
+        "sy-greek-light-cavalry"
+      ],
+      "share": {
+        "of": [
+          "sy-hoplites",
+          "sy-citizens",
+          "sy-campanian-heavy",
+          "sy-scutarii",
+          "sy-samnites",
+          "sy-celtiberians",
+          "sy-italian-light",
+          "sy-caetrati",
+          "sy-skirmishers",
+          "sy-archers",
+          "sy-slingers",
+          "sy-spanish-cavalry",
+          "sy-greek-cavalry",
+          "sy-spanish-light-cavalry",
+          "sy-greek-light-cavalry",
+          "sy-gastraphetes",
+          "sy-onagers"
+        ],
+        "fraction": 0.25,
+        "ofLabel": "units in the army"
+      },
+      "label": "cavalry"
+    },
+    {
+      "unitIds": [
+        "sy-gastraphetes",
+        "sy-onagers"
+      ],
+      "max": 3,
+      "label": "artillery units"
+    },
+    {
+      "unitIds": [
+        "sy-slingers"
+      ],
+      "share": {
+        "of": [
+          "sy-skirmishers",
+          "sy-slingers",
+          "sy-archers"
+        ],
+        "fraction": 0.5,
+        "ofLabel": "skirmisher units"
+      },
+      "label": "units of skirmishers with slings"
+    }
+  ],
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Support": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "generalLeadsBrigade": true,
+  "upgradesModelled": true,
+  "notes": [
+    "Each division needs at least four units other than skirmishers and a commander (Leadership 8, Fighting Value 2), and may hold up to half as many skirmishers as other infantry.",
+    "One commander is the army's general, with Fighting Value 3; he may be raised to Leadership 9 for 25 points.",
+    "At least three quarters of the army's units must be infantry other than skirmishers, and at least a quarter of those hoplites. Up to a quarter may be cavalry, at least half of it light cavalry. Up to three artillery units, at least half of them light (gastraphetes).",
+    "One unit of mercenary hoplites may be Tyrant Guard; one each of Campanian heavy infantry and Celtiberians at most. One skirmisher unit may have bows, and up to half slings (one of them Balearic).",
+    "The book's shares of the army are checked as you build: \"at least\" shares as so many other units per unit of that kind, \"up to\" shares as a fraction of the army's units, rounding up."
+  ]
+}

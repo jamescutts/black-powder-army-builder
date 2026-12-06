@@ -2,10 +2,11 @@
 
 import { Suspense, useEffect } from "react";
 import { useSearchParams, useRouter } from "next/navigation";
-import { getNation } from "@/data";
+import { getNation, nationHref } from "@/data";
+import { getRuleset } from "@/data/rulesets";
 
 // Legacy URL shim: this app originally lived at the site root, with the builder at
-// /builder?nation=X. It now lives under /black-powder/{supplement}/{nation}.
+// /builder?nation=X. It now lives under /rules/black-powder/{supplement}/{nation}.
 export default function LegacyRootBuilderRedirect() {
   return (
     <Suspense>
@@ -21,7 +22,7 @@ function RedirectToNewUrl() {
   useEffect(() => {
     const nationId = searchParams.get("nation");
     const nation = nationId ? getNation(nationId) : undefined;
-    router.replace(nation ? `/black-powder/${nation.supplementId}/${nation.id}` : "/black-powder");
+    router.replace(nation ? nationHref(nation) : getRuleset("black-powder").href);
   }, [searchParams, router]);
 
   return null;

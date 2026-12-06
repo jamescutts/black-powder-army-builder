@@ -1,0 +1,693 @@
+{
+  "id": "late-pyrrhic",
+  "flagFile": "/flags/epirus-thunderbolt.svg",
+  "name": "Late Pyrrhic",
+  "blurb": "Pyrrhus' last campaigns, from the Aous to Sparta and Argos: a smaller phalanx, Galatian mercenaries and the first thureophoroi.",
+  "units": [
+    {
+      "id": "lp-commander",
+      "name": "Division Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Commander (Leadership 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "special": [
+            "Fighting Value 2, or 3 as the army's general"
+          ]
+        },
+        {
+          "label": "General (Leadership 9)",
+          "cost": 25,
+          "staffRating": 9,
+          "role": "general",
+          "special": [
+            "Fighting Value 3"
+          ]
+        },
+        {
+          "label": "Pyrrhus of Epirus (Leadership 10)",
+          "name": "Pyrrhus of Epirus",
+          "cost": 50,
+          "staffRating": 10,
+          "role": "general",
+          "famous": true,
+          "special": [
+            "Fighting Value 4",
+            "I'll Make Them Brave: once a game he may give a rally order as a division order, without moving to join a unit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lp-phalangites",
+      "name": "Epirote phalangites",
+      "category": "Infantry",
+      "type": "Heavy infantry",
+      "armament": "Pikes",
+      "clash": "7",
+      "sustained": "7",
+      "shortRange": "3/0",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Drilled",
+        "Phalanx",
+        "Pikes"
+      ],
+      "cost": 35
+    },
+    {
+      "id": "lp-hoplites",
+      "name": "Greek mercenary hoplites",
+      "category": "Infantry",
+      "type": "Heavy infantry",
+      "armament": "Long spears",
+      "clash": "7",
+      "sustained": "7",
+      "shortRange": "3/0",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Drilled",
+        "Long Spears",
+        "Phalanx"
+      ],
+      "cost": 35
+    },
+    {
+      "id": "lp-thureophoroi",
+      "name": "Aetolian heavy peltasts (thureophoroi)",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Javelins",
+      "clash": "6",
+      "sustained": "6",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "special": [
+        "Tough Fighters"
+      ],
+      "cost": 25
+    },
+    {
+      "id": "lp-galatians",
+      "name": "Galatian medium infantry warband",
+      "category": "Infantry",
+      "type": "Medium infantry",
+      "armament": "Spears & javelins",
+      "clash": "9",
+      "sustained": "6",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "special": [
+        "Wild Fighters"
+      ],
+      "cost": 28
+    },
+    {
+      "id": "lp-peltasts",
+      "name": "Aetolian or Acarnanian light infantry peltasts",
+      "category": "Infantry",
+      "type": "Light infantry",
+      "armament": "Javelins",
+      "clash": "5",
+      "sustained": "5",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "6",
+      "cost": 20
+    },
+    {
+      "id": "lp-peltasts-small",
+      "name": "Aetolian or Acarnanian light infantry peltasts",
+      "category": "Infantry",
+      "type": "Light infantry (small)",
+      "armament": "Javelins",
+      "clash": "3",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 13
+    },
+    {
+      "id": "lp-illyrians",
+      "name": "Illyrian light infantry",
+      "category": "Infantry",
+      "type": "Light infantry",
+      "armament": "Long spears",
+      "clash": "5",
+      "sustained": "5",
+      "shortRange": "3/0",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "6",
+      "special": [
+        "Long Spears"
+      ],
+      "cost": 23
+    },
+    {
+      "id": "lp-illyrian-peltasts",
+      "name": "Illyrian light infantry peltasts",
+      "category": "Infantry",
+      "type": "Light infantry (small)",
+      "armament": "Javelins",
+      "clash": "3",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 13
+    },
+    {
+      "id": "lp-skirmishers",
+      "name": "Skirmishers",
+      "category": "Infantry",
+      "type": "Skirmishers (small)",
+      "armament": "Javelins",
+      "clash": "3",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 11
+    },
+    {
+      "id": "lp-slingers",
+      "name": "Skirmishers with slings",
+      "category": "Infantry",
+      "type": "Skirmishers (small)",
+      "armament": "Slings",
+      "clash": "2",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Slings",
+        "Small"
+      ],
+      "cost": 12
+    },
+    {
+      "id": "lp-archers",
+      "name": "Skirmishers with bows",
+      "category": "Infantry",
+      "type": "Skirmishers (small)",
+      "armament": "Bows",
+      "clash": "2",
+      "sustained": "2",
+      "shortRange": "2",
+      "longRange": "2",
+      "morale": "0",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 12
+    },
+    {
+      "id": "lp-medium-cavalry",
+      "name": "Epirote medium cavalry",
+      "category": "Cavalry",
+      "type": "Medium cavalry",
+      "armament": "Spears",
+      "clash": "8",
+      "sustained": "5",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "special": [
+        "Drilled"
+      ],
+      "cost": 30
+    },
+    {
+      "id": "lp-heavy-cavalry",
+      "name": "Epirote heavy cavalry",
+      "category": "Cavalry",
+      "type": "Heavy cavalry",
+      "armament": "Spears",
+      "clash": "9",
+      "sustained": "6",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Drilled"
+      ],
+      "cost": 33
+    },
+    {
+      "id": "lp-galatian-cavalry",
+      "name": "Galatian medium cavalry",
+      "category": "Cavalry",
+      "type": "Medium cavalry",
+      "armament": "Spears",
+      "clash": "8",
+      "sustained": "5",
+      "shortRange": "3",
+      "longRange": "0",
+      "morale": "5+",
+      "stamina": "6",
+      "special": [
+        "Tough Fighters"
+      ],
+      "cost": 28
+    },
+    {
+      "id": "lp-light-cavalry",
+      "name": "Greek mercenary light cavalry",
+      "category": "Cavalry",
+      "type": "Light cavalry (small)",
+      "armament": "Spears & javelins",
+      "clash": "5",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "4",
+      "special": [
+        "Small"
+      ],
+      "cost": 17
+    },
+    {
+      "id": "lp-thessalian-light-cavalry",
+      "name": "Thessalian light cavalry",
+      "category": "Cavalry",
+      "type": "Light cavalry (small)",
+      "armament": "Kontos",
+      "clash": "5",
+      "sustained": "3",
+      "shortRange": "2",
+      "longRange": "0",
+      "morale": "6+",
+      "stamina": "4",
+      "special": [
+        "Drilled",
+        "Kontos",
+        "Small"
+      ],
+      "cost": 21
+    },
+    {
+      "id": "lp-elephants",
+      "name": "Elephants with javelin-armed crew",
+      "category": "Support",
+      "type": "Elephants",
+      "armament": "Javelins",
+      "clash": "4",
+      "sustained": "3",
+      "shortRange": "1",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Elephant"
+      ],
+      "cost": 23
+    },
+    {
+      "id": "lp-heavy-cavalry-kontos",
+      "name": "Epirote heavy cavalry with kontos",
+      "category": "Cavalry",
+      "type": "Heavy cavalry",
+      "armament": "Kontos",
+      "clash": "9",
+      "sustained": "6",
+      "shortRange": "3/0",
+      "longRange": "0",
+      "morale": "4+",
+      "stamina": "6",
+      "special": [
+        "Drilled",
+        "Kontos"
+      ],
+      "cost": 36
+    }
+  ],
+  "brigades": [
+    {
+      "id": "lp-division",
+      "name": "Division",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "lp-commander",
+      "slots": [
+        {
+          "label": "Infantry",
+          "unitIds": [
+            "lp-phalangites",
+            "lp-hoplites",
+            "lp-thureophoroi",
+            "lp-galatians",
+            "lp-peltasts",
+            "lp-illyrians",
+            "lp-illyrian-peltasts"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Skirmishers",
+          "unitIds": [
+            "lp-skirmishers",
+            "lp-slingers",
+            "lp-archers"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Cavalry",
+          "unitIds": [
+            "lp-medium-cavalry",
+            "lp-heavy-cavalry",
+            "lp-galatian-cavalry",
+            "lp-light-cavalry",
+            "lp-thessalian-light-cavalry"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Elephants",
+          "unitIds": [
+            "lp-elephants"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "maxBattalions": {
+        "max": 99,
+        "min": 4,
+        "countSlotIndices": [
+          0,
+          2,
+          3
+        ],
+        "noun": "units other than skirmishers"
+      },
+      "atLeastAsMany": {
+        "unitIds": [
+          "lp-phalangites",
+          "lp-hoplites",
+          "lp-thureophoroi",
+          "lp-galatians",
+          "lp-peltasts",
+          "lp-illyrians",
+          "lp-illyrian-peltasts"
+        ],
+        "asUnitIds": [
+          "lp-skirmishers",
+          "lp-slingers",
+          "lp-archers"
+        ],
+        "ratio": 2,
+        "label": "Up to half as many skirmishers as other infantry in the division"
+      },
+      "options": [
+        {
+          "id": "peltasts-small",
+          "label": "Small unit",
+          "appliesTo": [
+            "lp-peltasts"
+          ],
+          "swapTo": {
+            "lp-peltasts": "lp-peltasts-small"
+          },
+          "group": "size"
+        },
+        {
+          "id": "veterans",
+          "label": "Veterans",
+          "appliesTo": [
+            "lp-phalangites"
+          ],
+          "cost": 3,
+          "addSpecial": [
+            "Elite"
+          ]
+        },
+        {
+          "id": "tough",
+          "label": "Tough Fighters",
+          "appliesTo": [
+            "lp-peltasts"
+          ],
+          "cost": 1,
+          "addSpecial": [
+            "Tough Fighters"
+          ]
+        },
+        {
+          "id": "rhodians",
+          "label": "Rhodian slingers",
+          "appliesTo": [
+            "lp-slingers"
+          ],
+          "cost": 2,
+          "addSpecial": [
+            "Marksmen"
+          ]
+        },
+        {
+          "id": "cretans",
+          "label": "Cretan archers",
+          "appliesTo": [
+            "lp-archers"
+          ],
+          "cost": 2,
+          "addSpecial": [
+            "Marksmen"
+          ]
+        },
+        {
+          "id": "kontos",
+          "label": "Kontos",
+          "appliesTo": [
+            "lp-heavy-cavalry"
+          ],
+          "swapTo": {
+            "lp-heavy-cavalry": "lp-heavy-cavalry-kontos"
+          }
+        }
+      ]
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "lp-skirmishers",
+        "lp-slingers",
+        "lp-archers",
+        "lp-medium-cavalry",
+        "lp-heavy-cavalry",
+        "lp-galatian-cavalry",
+        "lp-light-cavalry",
+        "lp-thessalian-light-cavalry",
+        "lp-elephants"
+      ],
+      "perUnitIds": [
+        "lp-phalangites",
+        "lp-hoplites",
+        "lp-thureophoroi",
+        "lp-galatians",
+        "lp-peltasts",
+        "lp-illyrians",
+        "lp-illyrian-peltasts"
+      ],
+      "ratio": 3,
+      "each": 1,
+      "perLabel": "three infantry units (not skirmishers)",
+      "label": "other unit (skirmishers, cavalry, elephants or artillery)"
+    },
+    {
+      "capUnitIds": [
+        "lp-hoplites",
+        "lp-thureophoroi",
+        "lp-galatians",
+        "lp-peltasts",
+        "lp-illyrians",
+        "lp-illyrian-peltasts"
+      ],
+      "perUnitIds": [
+        "lp-phalangites"
+      ],
+      "ratio": 1,
+      "each": 3,
+      "perLabel": "pike phalanx unit",
+      "label": "infantry units other than pike phalanx"
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "lp-phalangites"
+      ],
+      "share": {
+        "of": [
+          "lp-phalangites",
+          "lp-hoplites",
+          "lp-thureophoroi",
+          "lp-galatians",
+          "lp-peltasts",
+          "lp-illyrians",
+          "lp-illyrian-peltasts"
+        ],
+        "fraction": 0.5,
+        "ofLabel": "infantry units (not skirmishers)"
+      },
+      "label": "pike phalanx"
+    },
+    {
+      "unitIds": [
+        "lp-phalangites",
+        "lp-hoplites",
+        "lp-thureophoroi",
+        "lp-peltasts",
+        "lp-illyrians",
+        "lp-illyrian-peltasts",
+        "lp-medium-cavalry",
+        "lp-heavy-cavalry",
+        "lp-light-cavalry",
+        "lp-thessalian-light-cavalry",
+        "lp-elephants"
+      ],
+      "share": {
+        "of": [
+          "lp-phalangites",
+          "lp-hoplites",
+          "lp-thureophoroi",
+          "lp-galatians",
+          "lp-peltasts",
+          "lp-illyrians",
+          "lp-illyrian-peltasts",
+          "lp-medium-cavalry",
+          "lp-heavy-cavalry",
+          "lp-galatian-cavalry",
+          "lp-light-cavalry",
+          "lp-thessalian-light-cavalry",
+          "lp-elephants"
+        ],
+        "fraction": 0.8,
+        "ofLabel": "units other than skirmishers"
+      },
+      "label": "units other than Galatians"
+    },
+    {
+      "unitIds": [
+        "lp-medium-cavalry",
+        "lp-heavy-cavalry",
+        "lp-galatian-cavalry",
+        "lp-light-cavalry",
+        "lp-thessalian-light-cavalry"
+      ],
+      "share": {
+        "of": [
+          "lp-phalangites",
+          "lp-hoplites",
+          "lp-thureophoroi",
+          "lp-galatians",
+          "lp-peltasts",
+          "lp-illyrians",
+          "lp-illyrian-peltasts",
+          "lp-skirmishers",
+          "lp-slingers",
+          "lp-archers",
+          "lp-medium-cavalry",
+          "lp-heavy-cavalry",
+          "lp-galatian-cavalry",
+          "lp-light-cavalry",
+          "lp-thessalian-light-cavalry",
+          "lp-elephants"
+        ],
+        "fraction": 0.2,
+        "ofLabel": "units in the army"
+      },
+      "label": "cavalry"
+    },
+    {
+      "unitIds": [
+        "lp-light-cavalry",
+        "lp-thessalian-light-cavalry"
+      ],
+      "share": {
+        "of": [
+          "lp-medium-cavalry",
+          "lp-heavy-cavalry",
+          "lp-galatian-cavalry",
+          "lp-light-cavalry",
+          "lp-thessalian-light-cavalry"
+        ],
+        "fraction": 0.5,
+        "ofLabel": "cavalry units"
+      },
+      "label": "light cavalry"
+    },
+    {
+      "unitIds": [
+        "lp-elephants"
+      ],
+      "max": 2,
+      "label": "elephant units"
+    }
+  ],
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Support": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "generalLeadsBrigade": true,
+  "upgradesModelled": true,
+  "notes": [
+    "Each division needs at least four units other than skirmishers and a commander (Leadership 8, Fighting Value 2), and may hold up to half as many skirmishers as other infantry.",
+    "One commander is the army's general, with Fighting Value 3; he may be raised to Leadership 9 for 25 points.",
+    "Or the army may be led by Pyrrhus himself, for 50 points (page 17).",
+    "At least three quarters of the army's units must be infantry other than skirmishers, and between a quarter and a half of those pike phalanx. At least a fifth of the units other than skirmishers must be Galatians.",
+    "Up to a fifth of the army may be cavalry, no more than half of it light cavalry. Up to two elephant units.",
+    "The book's shares of the army are checked as you build: \"at least\" shares as so many other units per unit of that kind, \"up to\" shares as a fraction of the army's units, rounding up."
+  ]
+}

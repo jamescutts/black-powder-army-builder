@@ -95,7 +95,7 @@ export function DocsContent() {
             data file.
           </Text>
           <Text size="sm">
-            <Anchor component={Link} href="/black-powder">
+            <Anchor component={Link} href="/rules/black-powder">
               ← Back to the army builder
             </Anchor>
           </Text>
@@ -209,7 +209,7 @@ src/data/supplements/
               <Table.Tr>
                 <Table.Td><Code>community</Code></Table.Td>
                 <Table.Td>
-                  <Code>true</Code> for a fan-made book: it&apos;s badged Community in place of Official. See{" "}
+                  <Code>true</Code> for a fan-made book: it&apos;s tagged Community-made in place of Warlord Games. See{" "}
                   <Anchor href="#community-lists" c="brown.7">Community supplements</Anchor>.
                 </Table.Td>
               </Table.Tr>
@@ -924,7 +924,7 @@ src/data/supplements/
           <Text size="sm">
             A fan-made book with lists of its own is a supplement
             like any other, marked <Code>&quot;community&quot;: true</Code> in its <Code>supplement.json</Code>. It&apos;s
-            badged Community in place of Official wherever books are named, and its lists say so in the builder, on
+            tagged Community-made in place of Warlord Games wherever books are named, and its lists say so in the builder, on
             the roster sheet and in its PDF. Each of its nations credits the author with an{" "}
             <Code>attribution</Code>:
           </Text>
