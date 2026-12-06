@@ -2,6 +2,8 @@
 
 import Link from "next/link";
 import { Badge, Card, Container, Group, SimpleGrid, Stack, Text, Title } from "@mantine/core";
+import { ARTWORK } from "@/data/artwork";
+import { artStyle } from "./artStyle";
 
 /** A rule set as its card shows it, counted on the server so the page doesn't send every army list */
 export interface RulesPickerRuleset {
@@ -17,7 +19,7 @@ export interface RulesPickerRuleset {
 
 /**
  * The rule sets, in the supplement picker's style (components/SupplementNationPicker.tsx), each card going
- * straight to its own page of supplements
+ * straight to its own page of supplements, under the same painting as its card on the home page
  */
 export function RulesPicker({ rulesets }: { rulesets: RulesPickerRuleset[] }) {
   return (
@@ -39,8 +41,18 @@ export function RulesPicker({ rulesets }: { rulesets: RulesPickerRuleset[] }) {
           </Title>
           <SimpleGrid cols={{ base: 1, sm: 3 }} spacing="md">
             {rulesets.map((r) => (
-              <Card key={r.id} component={Link} href={r.href} withBorder radius="md" padding="lg" className="picker-card">
-                <Stack gap={6} align="center">
+              <Card key={r.id} component={Link} href={r.href} withBorder radius="md" padding={0} className="picker-card home-card">
+                <div className="home-card-photo" data-empty={!ARTWORK[r.id] || undefined}>
+                  {ARTWORK[r.id] && (
+                    <img
+                      src={ARTWORK[r.id].src}
+                      alt={`${ARTWORK[r.id].title}, ${ARTWORK[r.id].artist}`}
+                      loading="lazy"
+                      style={artStyle(ARTWORK[r.id])}
+                    />
+                  )}
+                </div>
+                <Stack gap={6} align="center" p="lg" style={{ flex: 1 }}>
                   <Text size="xs" c="brown.6" fw={600} tt="uppercase" ta="center" style={{ letterSpacing: "0.06em" }}>
                     {r.era}
                   </Text>
