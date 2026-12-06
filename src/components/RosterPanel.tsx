@@ -240,7 +240,7 @@ export function RosterPanel({ nation, roster, onRename }: Props) {
   const period = rosterPeriod(nation, roster);
   const flag = nation.flagFile ?? nation.flagFiles?.[0];
   // A named commander's portrait, or the historical force's, with the flag on its corner, as the force cards have
-  const portrait = armyPortrait(roster);
+  const portrait = armyPortrait(roster, nation);
 
   const issues = validateRoster(nation, roster);
   const errors = issues.filter((i) => i.level === "error");

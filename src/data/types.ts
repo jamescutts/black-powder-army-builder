@@ -18,6 +18,8 @@ export interface UnitVariant {
   name?: string;
   /** That general's own rules, e.g. "Aggressive: +1 to charge orders" */
   special?: string[];
+  /** That general's portrait (or his arms), for a list where his name alone can't find it (two Richard Nevilles) */
+  portrait?: HistoricalArt;
   /** Optional stat overrides for this variant, merged over the base unit stats */
   handToHand?: string;
   shooting?: string;

@@ -229,7 +229,7 @@ export function rosterSheet(nation: Nation, roster: RosterState): RosterSheet {
     community: supplement?.community ? { author: nation.attribution?.author ?? supplement.author } : undefined,
     points: rosterTotal(nation, roster),
     flag: nation.flagFile ?? nation.flagFiles?.[0],
-    portrait: armyPortrait(roster),
+    portrait: armyPortrait(roster, nation),
     origin:
       force && battle
         ? { battle: battle.name, date: battle.date, force: force.name, formation: force.formation, summary: force.summary }
