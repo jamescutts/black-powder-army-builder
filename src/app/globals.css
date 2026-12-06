@@ -2210,8 +2210,8 @@ a.app-list-row:active {
   padding-left: 1.1em;
 }
 
-/* A rule set's books on the home page: three across, the rest scrolled sideways (two on a tablet, and a bit of the
-   next on a phone, so it's clear there are more) */
+/* A row of cards on the home page (a rule set's books, the campaigns): three across, or four on a wide screen, the
+   rest scrolled sideways (two on a tablet, and a bit of the next on a phone, so it's clear there are more) */
 .home-shelf {
   --shelf-gap: var(--mantine-spacing-md);
   display: grid;
@@ -2242,6 +2242,12 @@ a.app-list-row:active {
 @media (min-width: 62em) {
   .home-shelf {
     grid-auto-columns: calc((100% - 2 * var(--shelf-gap)) / 3);
+  }
+}
+
+@media (min-width: 75em) {
+  .home-shelf[data-across="4"] {
+    grid-auto-columns: calc((100% - 3 * var(--shelf-gap)) / 4);
   }
 }
 

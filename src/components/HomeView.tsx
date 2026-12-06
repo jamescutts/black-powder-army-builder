@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useRef, useState } from "react";
+import { type ReactNode, useEffect, useRef, useState } from "react";
 import { ActionIcon, Anchor, Badge, Box, Button, Card, Container, Grid, Group, SimpleGrid, Stack, Text, Title } from "@mantine/core";
 import { IconArrowRight, IconChevronLeft, IconChevronRight, IconDownload } from "@tabler/icons-react";
 import { ARTWORK } from "@/data/artwork";
@@ -252,10 +252,23 @@ function RulesetCard({ r }: { r: HomeRuleset }) {
 }
 
 /**
- * A rule set's books in one row of three (two on a tablet, one and a bit on a phone), scrolled sideways for the
- * rest, with buttons to step through them when they don't all fit
+ * A row of cards, three across (four with `across={4}`; two on a tablet, one and the edge of the next on a phone),
+ * scrolled sideways for the rest, with buttons beside its heading to step through them when they don't all fit
  */
-function SupplementShelf({ ruleset: r, supplements }: { ruleset: HomeRuleset; supplements: HomeSupplement[] }) {
+function Shelf({
+  heading,
+  link,
+  label,
+  across = 3,
+  children,
+}: {
+  heading: ReactNode;
+  link: ReactNode;
+  /** What the cards are, for the buttons' labels, e.g. "Pike & Shotte supplements" */
+  label: string;
+  across?: 3 | 4;
+  children: ReactNode;
+}) {
   const shelf = useRef<HTMLDivElement>(null);
   const [edges, setEdges] = useState({ start: true, end: true });
 
@@ -284,29 +297,23 @@ function SupplementShelf({ ruleset: r, supplements }: { ruleset: HomeRuleset; su
   return (
     <Stack gap="sm">
       <Group justify="space-between" align="flex-end" gap="sm">
-        <Title order={3} size="h4" c="brown.8">
-          {r.name}
-        </Title>
+        {heading}
         <Group gap="sm" align="center">
-          <Anchor component={Link} href={r.href} size="sm" c="brown.7">
-            {r.supplements > 0 ? "Choose an army →" : "See its books →"}
-          </Anchor>
+          {link}
           {overflows && (
             <Group gap={4} visibleFrom="sm">
-              <ActionIcon variant="default" radius="xl" onClick={() => step(-1)} disabled={edges.start} aria-label={`Earlier ${r.name} supplements`}>
+              <ActionIcon variant="default" radius="xl" onClick={() => step(-1)} disabled={edges.start} aria-label={`Earlier ${label}`}>
                 <IconChevronLeft size={16} />
               </ActionIcon>
-              <ActionIcon variant="default" radius="xl" onClick={() => step(1)} disabled={edges.end} aria-label={`Later ${r.name} supplements`}>
+              <ActionIcon variant="default" radius="xl" onClick={() => step(1)} disabled={edges.end} aria-label={`Later ${label}`}>
                 <IconChevronRight size={16} />
               </ActionIcon>
             </Group>
           )}
         </Group>
       </Group>
-      <div ref={shelf} className="home-shelf">
-        {supplements.map((s) => (
-          <SupplementCard key={s.id} s={s} />
-        ))}
+      <div ref={shelf} className="home-shelf" data-across={across}>
+        {children}
       </div>
     </Stack>
   );
@@ -412,7 +419,26 @@ export function HomeView({
           {/* Each rule set's books under its name */}
           <Stack gap="xl">
             {rulesets.map((r) => (
-              <SupplementShelf key={r.id} ruleset={r} supplements={supplements.filter((s) => s.ruleset === r.id)} />
+              <Shelf
+                key={r.id}
+                label={`${r.name} supplements`}
+                heading={
+                  <Title order={3} size="h4" c="brown.8">
+                    {r.name}
+                  </Title>
+                }
+                link={
+                  <Anchor component={Link} href={r.href} size="sm" c="brown.7">
+                    {r.supplements > 0 ? "Choose an army →" : "See its books →"}
+                  </Anchor>
+                }
+              >
+                {supplements
+                  .filter((s) => s.ruleset === r.id)
+                  .map((s) => (
+                    <SupplementCard key={s.id} s={s} />
+                  ))}
+              </Shelf>
             ))}
           </Stack>
         </FeatureSection>
@@ -420,21 +446,24 @@ export function HomeView({
 
       {campaigns.length > 0 && (
         <Band>
-          <Stack gap="sm">
-            <Group justify="space-between" align="flex-end" gap="sm">
+          <Shelf
+            across={4}
+            label="campaigns"
+            heading={
               <Title order={2} size="h3" c="brown.8">
                 Or start with a historical campaign
               </Title>
+            }
+            link={
               <Anchor component={Link} href={HISTORICAL_FORCES_PATH} size="sm" c="brown.7">
                 All campaigns →
               </Anchor>
-            </Group>
-            <SimpleGrid cols={{ base: 1, sm: 2, lg: 4 }} spacing="md">
-              {campaigns.map((c) => (
-                <CampaignCard key={c.id} c={c} />
-              ))}
-            </SimpleGrid>
-          </Stack>
+            }
+          >
+            {campaigns.map((c) => (
+              <CampaignCard key={c.id} c={c} />
+            ))}
+          </Shelf>
         </Band>
       )}
 
