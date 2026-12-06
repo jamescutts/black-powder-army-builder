@@ -3765,3 +3765,33 @@ a.app-list-row:active {
 .force-portrait.commander-portrait > img {
   border-width: 1.5px;
 }
+
+/* Beyond the Gates of Antares: a unit from the list, with the squads taken of it below */
+.antares-unit[data-taken] {
+  border-color: var(--mantine-color-brown-4);
+}
+
+.antares-unit-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.antares-chevron {
+  color: var(--mantine-color-dimmed);
+  transition: transform 150ms ease;
+}
+
+.antares-chevron[data-open] {
+  transform: rotate(180deg);
+}
+
+.antares-squad {
+  margin-top: 8px;
+  padding: 6px 0 6px 10px;
+  border-left: 3px solid var(--mantine-color-brown-3);
+}
+
+.antares-squad-name input {
+  font-weight: 600;
+}

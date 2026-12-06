@@ -12,6 +12,11 @@ export interface Ruleset {
   link: { label: string; url: string };
   /** What its books call things, used wherever the builder, roster and checks name them */
   terms: Terms;
+  /**
+   * The private preview (lib/preview.ts) it's part of, if it's not listed yet: left out of the home page, search,
+   * the sitemap and My armies' menus, though its pages are built
+   */
+  preview?: string;
 }
 
 /** A rule set's words for the builder's parts, lower case: the UI capitalises them where they start a sentence */
@@ -33,7 +38,7 @@ const BLACK_POWDER_TERMS: Terms = {
 };
 
 // In date order, by the period each covers: the home page, My armies and their menus list them so
-export const RULESETS: Ruleset[] = [
+export const ALL_RULESETS: Ruleset[] = [
   {
     id: "hail-caesar",
     name: "Hail Caesar",
@@ -66,7 +71,22 @@ export const RULESETS: Ruleset[] = [
     link: { label: "Black Powder at Warlord Games", url: "https://store.warlordgames.com/collections/rules-books/black-powder" },
     terms: BLACK_POWDER_TERMS,
   },
+  {
+    id: "gates-of-antares",
+    name: "Beyond the Gates of Antares",
+    blurb: "Rick Priestley's science-fiction skirmish game of the far future, now kept by its players at Antares Nexus.",
+    href: "/gates-of-antares",
+    era: "Science fiction",
+    intro: "Rick Priestley's science-fiction skirmish game, with free army lists from Antares Nexus. Choose a faction, then a selector, and build your force squad by squad.",
+    link: { label: "Beyond the Gates of Antares at Antares Nexus", url: "https://antaresnexus.com/" },
+    // Squads rather than brigades: these are only used where the builder's shared parts name things
+    terms: { brigade: "unit", brigades: "units", rating: "Command", armyCommander: "commander" },
+    preview: "antares",
+  },
 ];
+
+/** The rule sets listed for everyone: not those in a private preview */
+export const RULESETS: Ruleset[] = ALL_RULESETS.filter((r) => !r.preview);
 
 /** The rule set every supplement belongs to unless it says otherwise */
 export const DEFAULT_RULESET_ID = "black-powder";
@@ -75,5 +95,5 @@ export const DEFAULT_RULESET_ID = "black-powder";
 export const capital = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
 export function getRuleset(id: string | undefined): Ruleset {
-  return RULESETS.find((r) => r.id === (id ?? DEFAULT_RULESET_ID)) ?? RULESETS.find((r) => r.id === DEFAULT_RULESET_ID)!;
+  return ALL_RULESETS.find((r) => r.id === (id ?? DEFAULT_RULESET_ID)) ?? ALL_RULESETS.find((r) => r.id === DEFAULT_RULESET_ID)!;
 }

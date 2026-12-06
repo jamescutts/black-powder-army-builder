@@ -15,6 +15,8 @@ import { useMemo, useSyncExternalStore } from "react";
 const PREVIEWS: Record<string, string> = {
   // Tim Richardson's Blood in the Sands, and the campaign in Egypt and Syria built from it
   "blood-in-the-sands": "3c102e92bfed16bf3d3ea82eba91315e6f20ee970eb1c5e02f301be4e482e443",
+  // The Beyond the Gates of Antares prototype: its rule set, the Antares 2 lists and the Concord list
+  antares: "4c14b0808de9cfcfb6d38487aed67f91686ecb05a44339a55620a83b054478ab",
 };
 
 const KEY = "army-builder:previews";

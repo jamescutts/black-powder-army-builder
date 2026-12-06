@@ -53,6 +53,7 @@ import {
 } from "@/lib/storage";
 import { rosterTotal } from "@/lib/points";
 import { ConfirmModal } from "@/components/ConfirmModal";
+import { AntaresBoard, AntaresRosterPanel } from "@/components/AntaresBoard";
 
 function FlagIcon({ src, alt }: { src: string; alt: string }) {
   return (
@@ -212,7 +213,7 @@ export function ArmyBuilder({ nationId, forceId }: { nationId: string; forceId?:
 
   // Clearing or deleting throws the army away, so both ask first. Switching nation doesn't need asking:
   // the list is saved, and is in the Lists menu and My armies.
-  const hasUnits = roster.commandItems.length > 0 || roster.brigadeInstances.length > 0;
+  const hasUnits = roster.commandItems.length > 0 || roster.brigadeInstances.length > 0 || !!roster.antares?.units.length;
   const isSaved = hasUnits || !!roster.armyName.trim();
   const [confirming, setConfirming] = useState<"clear" | "delete" | "reset" | null>(null);
   // This nation's other saved lists, for the Lists menu; read when it opens
@@ -499,14 +500,19 @@ export function ArmyBuilder({ nationId, forceId }: { nationId: string; forceId?:
           )}
           <Grid gap="lg">
             <Grid.Col span={{ base: 12, md: 7 }}>
-              <BrigadeBoard
-                key={listId}
-                nation={periodNation}
-                roster={roster}
-                onChange={setRoster}
-                startCollapsed={Boolean(forceParam)}
-                missing={sourceForce?.missing}
-              />
+              {/* An Antares army is squads under a selector, not brigades */}
+              {nation.antares && roster.antares ? (
+                <AntaresBoard key={listId} nation={nation} roster={roster} onChange={setRoster} />
+              ) : (
+                <BrigadeBoard
+                  key={listId}
+                  nation={periodNation}
+                  roster={roster}
+                  onChange={setRoster}
+                  startCollapsed={Boolean(forceParam)}
+                  missing={sourceForce?.missing}
+                />
+              )}
             </Grid.Col>
             <Grid.Col span={{ base: 12, md: 5 }}>
               {/* An invisible copy of the "Army command" heading, so on wide screens the roster card's top
@@ -518,11 +524,20 @@ export function ArmyBuilder({ nationId, forceId }: { nationId: string; forceId?:
               </div>
               {/* Only the roster follows you down the page; the reference notes sit below the builder */}
               <div ref={stickyRef} style={{ position: "sticky", top: stickyTop }}>
-                <RosterPanel
-                  nation={periodNation}
-                  roster={roster}
-                  onRename={(armyName) => setRoster({ ...roster, armyName })}
-                />
+                {nation.antares && roster.antares ? (
+                  <AntaresRosterPanel
+                    nation={nation}
+                    roster={roster}
+                    onChange={setRoster}
+                    onRename={(armyName) => setRoster({ ...roster, armyName })}
+                  />
+                ) : (
+                  <RosterPanel
+                    nation={periodNation}
+                    roster={roster}
+                    onRename={(armyName) => setRoster({ ...roster, armyName })}
+                  />
+                )}
                 <Text size="xs" c="dimmed" mt="xs" ta="center">
                   Saved as you go, in this browser on this device only.{" "}
                   <Anchor component={Link} href="/armies" inherit c="brown.7">
@@ -536,7 +551,7 @@ export function ArmyBuilder({ nationId, forceId }: { nationId: string; forceId?:
           <div className="list-notes-wrap">
             <ForceOrgNotes nation={nation} />
           </div>
-          <RosterBar nation={periodNation} roster={roster} />
+          {!nation.antares && <RosterBar nation={periodNation} roster={roster} />}
         </Container>
       )}
     </>

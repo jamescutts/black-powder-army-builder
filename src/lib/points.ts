@@ -2,6 +2,7 @@ import type { Nation } from "@/data/types";
 import type { RosterBrigadeInstance, RosterState, RosterUnitLine } from "@/types/army";
 import { unitCost } from "@/lib/units";
 import { brigadeUnitLines, freeLines, resolveLine, type LineContext } from "@/lib/options";
+import { antaresTotal } from "@/lib/antares";
 
 /** Points for one line of the roster (a unit with its options, times how many), less any free credit */
 export function lineTotal(nation: Nation, line: RosterUnitLine, ctx: LineContext = {}): number {
@@ -44,11 +45,13 @@ export function commandTotal(nation: Nation, roster: RosterState): number {
 }
 
 export function rosterTotal(nation: Nation, roster: RosterState): number {
+  // An Antares army has squads rather than brigades
+  if (nation.antares) return roster.antares ? antaresTotal(nation.antares, roster.antares) : 0;
   const free = freeLines(nation, roster);
   return commandTotal(nation, roster) + roster.brigadeInstances.reduce((s, b) => s + brigadeTotal(nation, b, free), 0);
 }
 
 /** How many unit lines the army has, command included */
 export function unitCount(roster: RosterState): number {
-  return roster.commandItems.length + roster.brigadeInstances.reduce((s, b) => s + brigadeLines(b).length, 0);
+  return (roster.antares?.units.length ?? 0) + roster.commandItems.length + roster.brigadeInstances.reduce((s, b) => s + brigadeLines(b).length, 0);
 }

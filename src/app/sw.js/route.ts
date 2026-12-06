@@ -20,7 +20,7 @@
 // Rosters themselves live in the browser's localStorage (lib/storage.ts), which works offline already.
 
 import { nationHref, nations, supplementHref, supplements } from "@/data";
-import { RULESETS } from "@/data/rulesets";
+import { ALL_RULESETS } from "@/data/rulesets";
 import { battles, campaignsWithBattles } from "@/data/battles";
 import { battleHref, campaignHref, HISTORICAL_FORCES_PATH } from "@/lib/forces";
 
@@ -28,7 +28,7 @@ export const dynamic = "force-static";
 
 const PAGES = [
   "/",
-  ...RULESETS.map((r) => r.href),
+  ...ALL_RULESETS.map((r) => r.href),
   "/armies",
   ...supplements.map(supplementHref),
   ...nations.map(nationHref),

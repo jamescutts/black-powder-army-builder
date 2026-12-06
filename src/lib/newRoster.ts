@@ -5,6 +5,7 @@ import { newKey } from "@/lib/id";
 import { defaultVariantLabel } from "@/lib/units";
 import { requirementMet } from "@/lib/brigadeLimits";
 import { defaultPeriod } from "@/lib/periods";
+import { emptyAntares } from "@/lib/antares";
 
 /** A new, empty brigade of a type: its commander (at the cheapest rating) and nothing else yet */
 export function newBrigadeInstance(nation: Nation, bt: BrigadeType): RosterBrigadeInstance {
@@ -25,6 +26,8 @@ export function newBrigadeInstance(nation: Nation, bt: BrigadeType): RosterBriga
  * in the order the army list gives them, so there's no need to go looking for them first.
  */
 export function startingRoster(nation: Nation): RosterState {
+  // An Antares army starts empty, in its faction's first selector
+  if (nation.antares) return { ...emptyRoster(nation.id), antares: emptyAntares(nation.antares) };
   const roster = { ...emptyRoster(nation.id), period: defaultPeriod(nation) };
   for (const bt of nation.brigades) {
     for (let i = 0; i < bt.min; i++) {

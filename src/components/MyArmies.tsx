@@ -21,7 +21,7 @@ import {
 } from "@mantine/core";
 import { IconArrowRight, IconChevronDown, IconCopy, IconDeviceDesktop, IconDots, IconEye, IconPlus, IconTrash } from "@tabler/icons-react";
 import { allSupplements, getNation, getSupplement, rulesetIdOf, supplementsFor, termsFor } from "@/data";
-import { RULESETS } from "@/data/rulesets";
+import { ALL_RULESETS, RULESETS } from "@/data/rulesets";
 import { PreviewBookRow } from "./PreviewBookRow";
 import { PreviewUnlockedModal } from "./PreviewUnlockedModal";
 import { lockPreview, useUnlockedPreviews } from "@/lib/preview";
@@ -99,7 +99,7 @@ export function MyArmies() {
     return nation && supplement ? [{ list, nation, supplement, ruleset: rulesetIdOf(supplement) }] : [];
   });
   // The rule sets the saved armies are for, in the site's order: the filter is only offered for two or more
-  const savedRulesets = RULESETS.filter((r) => shown.some((s) => s.ruleset === r.id));
+  const savedRulesets = ALL_RULESETS.filter((r) => shown.some((s) => s.ruleset === r.id));
   // A filter left on a rule set with no armies (its last one deleted) shows them all again
   const filter = savedRulesets.some((r) => r.id === rulesetFilter) ? rulesetFilter : "all";
   const filtered = filter === "all" ? shown : shown.filter((s) => s.ruleset === filter);
@@ -218,7 +218,7 @@ export function MyArmies() {
                         </Text>
                         <Text size="xs" c="dimmed">
                           {/* The rule set too, once there's more than one to tell apart */}
-                          {savedRulesets.length > 1 && `${RULESETS.find((r) => r.id === ruleset)?.name} · `}
+                          {savedRulesets.length > 1 && `${ALL_RULESETS.find((r) => r.id === ruleset)?.name} · `}
                           {supplement.name}
                         </Text>
                       </Stack>

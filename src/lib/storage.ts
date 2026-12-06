@@ -5,6 +5,7 @@ import { newKey } from "@/lib/id";
 import { getForce } from "@/data/battles";
 import { nationHref } from "@/data";
 import { regimentOptionsOf, unitOptionsOf } from "@/lib/options";
+import { tidyAntares } from "@/lib/antares";
 
 // Saved army lists, kept in this browser's localStorage. Each list has its own id, so a nation can
 // have as many as you like (an 1812 corps and a smaller club-night force, say). The My armies page
@@ -206,6 +207,8 @@ function tidy(nation: Nation, saved: RosterState): RosterState | null {
         typeof saved.sourceForceId === "string" && getForce(saved.sourceForceId)?.nationId === nation.id
           ? saved.sourceForceId
           : undefined,
+      // An Antares army, for a faction that has an Antares list
+      antares: tidyAntares(nation, saved.antares),
       commandItems: keepLines(saved.commandItems),
       brigadeInstances: (saved.brigadeInstances ?? []).flatMap((bi) => {
         const bt = nation.brigades.find((b) => b.id === bi.brigadeTypeId);
@@ -321,7 +324,8 @@ function tidy(nation: Nation, saved: RosterState): RosterState | null {
   }
 }
 
-const isEmpty = (r: RosterState) => r.commandItems.length === 0 && r.brigadeInstances.length === 0 && !r.armyName.trim();
+const isEmpty = (r: RosterState) =>
+  r.commandItems.length === 0 && r.brigadeInstances.length === 0 && !r.antares?.units.length && !r.armyName.trim();
 
 /**
  * Saves the army as list `id`. A list with no units and no name isn't kept, so starting a new list and

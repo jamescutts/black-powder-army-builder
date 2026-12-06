@@ -67,6 +67,27 @@ export interface RosterState {
   /** Free-standing Command category units (Divisional/Brigade Commanders) */
   commandItems: RosterUnitLine[];
   brigadeInstances: RosterBrigadeInstance[];
+  /** A Beyond the Gates of Antares army, for a faction with an Antares list (its brigades stay empty) */
+  antares?: AntaresRoster;
+}
+
+/** One squad in an Antares army, with how many of each upgrade it takes */
+export interface AntaresRosterUnit {
+  key: string;
+  unitId: string;
+  /** The player's own name for it */
+  name?: string;
+  /** Upgrade id → how many taken */
+  upgrades?: Record<string, number>;
+}
+
+/** An Antares army: its selector, the game's size in points (which sets the Force Level), its units and Army Options */
+export interface AntaresRoster {
+  selector: string;
+  size: number;
+  units: AntaresRosterUnit[];
+  /** Army Option id → how many taken */
+  options?: Record<string, number>;
 }
 
 export function emptyRoster(nationId: string): RosterState {

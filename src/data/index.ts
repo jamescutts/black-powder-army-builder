@@ -114,6 +114,11 @@ import wsDate from "./supplements/wars-of-the-samurai/nations/date.json";
 import wsIkkoIkki from "./supplements/wars-of-the-samurai/nations/ikko-ikki.json";
 import wsShinobiOfIga from "./supplements/wars-of-the-samurai/nations/shinobi-of-iga.json";
 
+// --- Antares 2 Army Lists (Beyond the Gates of Antares) ---
+// Written by scripts/lists/antares_concord.py: change the tables there and run it, rather than editing these
+import antares2Supplement from "./supplements/antares-2-army-lists/supplement.json";
+import anConcord from "./supplements/antares-2-army-lists/nations/concord.json";
+
 type NationSource = Omit<Nation, "supplementId">;
 
 function withSupplement(supplementId: string, list: NationSource[]): Nation[] {
@@ -142,6 +147,7 @@ export const allSupplements: Supplement[] = [
   devilsPlaygroundSupplement as Supplement,
   toKillAKingSupplement as Supplement,
   warsOfTheSamuraiSupplement as Supplement,
+  antares2Supplement as Supplement,
 ];
 
 /** The supplements listed for everyone: in the picker, on the home page, in search and the sitemap */
@@ -253,6 +259,8 @@ const warsOfTheSamuraiNations = withSupplement("wars-of-the-samurai", [
   wsShinobiOfIga,
 ] as unknown as NationSource[]);
 
+const antares2Nations = withSupplement("antares-2-army-lists", [anConcord] as unknown as NationSource[]);
+
 /** Every army list, those of supplements in preview included */
 export const allNations: Nation[] = [
   ...clashOfEaglesNations,
@@ -263,6 +271,7 @@ export const allNations: Nation[] = [
   ...devilsPlaygroundNations,
   ...toKillAKingNations,
   ...warsOfTheSamuraiNations,
+  ...antares2Nations,
 ];
 
 /** The army lists listed for everyone: not those of a supplement in preview */

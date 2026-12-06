@@ -631,6 +631,11 @@ export interface Nation {
    * Not currently enforced or buildable in the roster builder — shown for reference only.
    */
   alliesRules?: AlliesRule[];
+  /**
+   * A Beyond the Gates of Antares faction's list, which has no brigades: when it's set, `units` and `brigades` are
+   * empty and the builder builds from this instead
+   */
+  antares?: AntaresList;
 }
 
 /**
@@ -792,4 +797,118 @@ export interface HistoricalBattle {
   fleet?: { url: string };
   /** Forces still to be written, shown under their side as cards saying so (e.g. the Prussians of 1813, until a list fits them) */
   toCome?: { side: string; name: string; formation?: string; summary: string; flag?: string }[];
+}
+
+// --- Beyond the Gates of Antares ---
+// A skirmish game with no brigades: an army is a flat list of squads chosen under one of its faction's
+// selectors (Concord's Strike Force or Drop Force), with limits that scale with the game's Force Level.
+
+/**
+ * A number of units or upgrades in an Antares list, fixed or scaled by the Force Level (FL): "FL", "2FL",
+ * "halfFL" (½×FL, rounded up) or "FL+1"
+ */
+export type FlCount = number | "FL" | "2FL" | "halfFL" | "FL+1";
+
+/** How many of a unit one selector allows, from its "Unit/Force Restrictions" line, e.g. "Strike: FL+" */
+export interface AntaresLimit {
+  /** At least this many; 0 when left out */
+  min?: FlCount;
+  /** At most this many; no limit when left out ("FL+") */
+  max?: FlCount;
+  /** At most one for each unit of these ids in the army, e.g. Krasz "0–1 per Strike Squad" */
+  perUnit?: string[];
+  /** The selector can't take it at all */
+  none?: boolean;
+}
+
+/** One line of a unit's complement: the models it comes with, or (count 0) those an upgrade adds */
+export interface AntaresModel {
+  count: number;
+  name: string;
+  /** Weapons and kit, e.g. "plasma carbine, plasma grenades; hyperlight armour" */
+  gear?: string;
+  /** M, Ag, Acc, Str, Res, Init, Co, as the list prints them, e.g. ["5", "5", "5", "5", "5(7)", "7", "8"] */
+  stats?: string[];
+  special?: string[];
+}
+
+/** One of a unit's upgrade options, e.g. "0–3 Strike Troopers @ 2pts each" */
+export interface AntaresUpgrade {
+  id: string;
+  label: string;
+  /** Points for each one taken; 0 for a free swap */
+  cost: number;
+  /** How many one unit can take; 1 when left out */
+  max?: FlCount;
+  /** Upgrades sharing a group can't be combined, e.g. a drone's alternative main guns */
+  group?: string;
+  /** Only once in the whole army, e.g. "Upgrade one Strike Commander in a force to Strike Marshal" */
+  oncePerArmy?: boolean;
+  /** Only at this Force Level or above, e.g. the T7H's "(FL2+ only)" */
+  minFL?: number;
+  /** Only in these selectors, e.g. Commander Josen's "(Strike force only)" */
+  selectors?: string[];
+  /** Only with this other upgrade, e.g. the M407's turrets */
+  requires?: string;
+  /** Army Options it gives free, e.g. Kamrana Josen's Well Prepared ×2 */
+  grantsOptions?: Record<string, number>;
+}
+
+export interface AntaresUnit {
+  id: string;
+  name: string;
+  /** Its unit type, e.g. "PanHuman Infantry" */
+  type: string;
+  /** The list's heading it comes under, e.g. "Infantry and weapon teams" */
+  section: string;
+  cost: number;
+  models: AntaresModel[];
+  upgrades?: AntaresUpgrade[];
+  /** Keyed by selector id */
+  limits: Record<string, AntaresLimit>;
+  /** Rare units: only 1 in 4 units in the army may be Limited Choice */
+  limitedChoice?: boolean;
+  /** Only one in the army */
+  unique?: boolean;
+  /** Only at this Force Level or above */
+  minFL?: number;
+  /** Army Options it gives free, e.g. a NuHu's IMTel Boost */
+  grantsOptions?: Record<string, number>;
+  /** Its list's notes, e.g. "Dismounts as Strike Squad or Strike Support Team" */
+  notes?: string[];
+}
+
+/** One of a faction's ways of building an army, e.g. Concord's Strike Force */
+export interface AntaresSelector {
+  id: string;
+  name: string;
+  blurb: string;
+  /**
+   * Its core units: at least FL + `extra` units from `unitIds`, e.g. "at least FL×Strike Squads plus two units
+   * from Strike Squad, Strike Command or C3D1 Squad Support Drone"
+   */
+  core: { unitIds: string[]; extra: number };
+}
+
+/** One of a faction's Army Options, e.g. Block! at 1pt */
+export interface AntaresArmyOption {
+  id: string;
+  name: string;
+  /** Points for each `per` taken, e.g. Countershard+2's "2 for 1pt" → cost 1, per 2 */
+  cost: number;
+  per?: number;
+  max: FlCount;
+  summary: string;
+}
+
+/** A faction's army list for Beyond the Gates of Antares */
+export interface AntaresList {
+  /** The list's version, e.g. "2.11 Q" */
+  version: string;
+  sourceUrl: string;
+  /** The list's headings, in order, that units come under */
+  sections: string[];
+  selectors: AntaresSelector[];
+  units: AntaresUnit[];
+  armyOptions: AntaresArmyOption[];
 }

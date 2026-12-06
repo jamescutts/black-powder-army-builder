@@ -1,0 +1,1848 @@
+{
+  "id": "concord",
+  "name": "PanHuman Concord",
+  "blurb": "The Concord Combined Command (C3): hyperlight-armoured Strike and Drop troopers, drones and NuHu, the military shard of the IMTel.",
+  "units": [],
+  "brigades": [],
+  "notes": [
+    "Choose a Strike Force or a Drop Force. The game's size in points sets its Force Level (FL), which sets how many of each unit it may take.",
+    "Force Levels: FL1 30–85 points, FL2 86–135, FL3 136–170, FL4 171–200, and one more for every 50 points after that.",
+    "Only 1 in 4 units in the army may be Limited Choice, and a Unique model or unit can be taken only once.",
+    "Up to 10% of the army's points can be spent on Army Options."
+  ],
+  "specialRules": [
+    "Hyperlight armour: +1 Res against shots within 10\", +2 beyond 10\", and +3 against any blast.",
+    "S-Chutes: M7, +1 Ag, and may treat difficult ground as suspensored vehicles do.",
+    "Subverter matrix: after its unit acts, attacks enemy vehicles, drones, probes and buddies within 15\", destroying probes and contesting order dice."
+  ],
+  "antares": {
+    "version": "2.11 Q",
+    "sourceUrl": "https://antaresnexus.com/wp-content/uploads/2022/11/army-list-concord-2.11-q.pdf",
+    "sections": [
+      "Infantry and weapon teams",
+      "Rapid strike (drop) infantry and skimmers",
+      "Weapon, transport and combat drones",
+      "Probes"
+    ],
+    "selectors": [
+      {
+        "id": "strike",
+        "name": "Strike Force",
+        "blurb": "The IMTel's basic, multi-disciplinary force, built around its adaptable Strike Squads.",
+        "core": {
+          "unitIds": [
+            "strike-squad",
+            "strike-command",
+            "d1-support-drone"
+          ],
+          "extra": 2
+        }
+      },
+      {
+        "id": "drop",
+        "name": "Drop Force",
+        "blurb": "Drop troops: the spearhead of a Concord invasion, or fast raids into enemy territory with pin-point precision.",
+        "core": {
+          "unitIds": [
+            "drop-squad",
+            "drop-command",
+            "interceptor-squad",
+            "d2-medium-drone"
+          ],
+          "extra": 2
+        }
+      }
+    ],
+    "units": [
+      {
+        "id": "nuhu-mandarin",
+        "name": "NuHu Mandarin",
+        "type": "NuHu Infantry Command",
+        "section": "Infantry and weapon teams",
+        "cost": 15,
+        "models": [
+          {
+            "count": 1,
+            "name": "NuHu Mandarin",
+            "gear": "nano-buddy symbiote, plasma pistol, NuHu Stave",
+            "stats": [
+              "6",
+              "5",
+              "6",
+              "4",
+              "4(7)",
+              "9",
+              "9"
+            ],
+            "special": [
+              "Agile",
+              "Army Option (IMTel Boost)",
+              "Command 15\"",
+              "Follow",
+              "Nucleus",
+              "Sacrificial Buddy",
+              "Suspensored",
+              "Tough",
+              "Wound"
+            ]
+          },
+          {
+            "count": 0,
+            "name": "NuHu Mandarin-General",
+            "gear": "nano-buddy symbiote, plasma pistol, NuHu Stave",
+            "stats": [
+              "6",
+              "5",
+              "6",
+              "4",
+              "4(7)",
+              "9",
+              "10"
+            ],
+            "special": [
+              "Agile",
+              "Army Option (IMTel Boost)",
+              "Command 15\"",
+              "Follow",
+              "Hero",
+              "Nucleus",
+              "Sacrificial Buddy",
+              "Suspensored",
+              "Tough 2",
+              "Unique",
+              "Wound 2"
+            ]
+          },
+          {
+            "count": 0,
+            "name": "NuHu Intelligence Mandarin Jai Galeyous",
+            "gear": "nano-buddy symbiote, plasma pistol, NuHu Stave",
+            "stats": [
+              "6",
+              "5",
+              "6",
+              "4",
+              "4(7)",
+              "9",
+              "9"
+            ],
+            "special": [
+              "Agile",
+              "Army Option (IMTel Boost)",
+              "Command 15\"",
+              "Follow",
+              "Nucleus",
+              "Sacrificial Buddy",
+              "Suspensored",
+              "Thorough IMTel",
+              "Tough 2",
+              "Unique",
+              "Wound 2"
+            ]
+          },
+          {
+            "count": 0,
+            "name": "Strike/PanHuman Escort",
+            "gear": "plasma carbine, plasma grenades; hyperlight armour",
+            "stats": [
+              "5",
+              "5",
+              "6",
+              "5",
+              "5(7)",
+              "7",
+              "8"
+            ]
+          },
+          {
+            "count": 0,
+            "name": "Krasz Escort",
+            "gear": "Krasz assault carbine, plasma grenades; hyperlight armour",
+            "stats": [
+              "5",
+              "5",
+              "5",
+              "7",
+              "6(8)",
+              "6",
+              "8"
+            ]
+          },
+          {
+            "count": 2,
+            "name": "Gun buddy with plasma carbine"
+          },
+          {
+            "count": 1,
+            "name": "Batter buddy"
+          },
+          {
+            "count": 1,
+            "name": "Medi-buddy"
+          },
+          {
+            "count": 1,
+            "name": "Spotter buddy"
+          }
+        ],
+        "upgrades": [
+          {
+            "id": "batter",
+            "label": "Additional batter buddy",
+            "cost": 2
+          },
+          {
+            "id": "spotter",
+            "label": "Additional spotter buddy",
+            "cost": 1
+          },
+          {
+            "id": "strike-escort",
+            "label": "Strike/PanHuman Escort",
+            "cost": 2,
+            "max": 3,
+            "group": "escort"
+          },
+          {
+            "id": "krasz-escort",
+            "label": "Krasz Escort",
+            "cost": 2,
+            "max": 3,
+            "group": "escort"
+          },
+          {
+            "id": "jai",
+            "label": "Replace with Jai Galeyous",
+            "cost": 1,
+            "group": "mandarin",
+            "oncePerArmy": true
+          },
+          {
+            "id": "general",
+            "label": "Upgrade to Mandarin-General",
+            "cost": 2,
+            "group": "mandarin",
+            "oncePerArmy": true
+          }
+        ],
+        "limits": {
+          "strike": {
+            "max": "FL"
+          },
+          "drop": {
+            "max": "FL"
+          }
+        },
+        "grantsOptions": {
+          "imtel-boost": 1
+        },
+        "notes": [
+          "A NuHu gives the army one free IMTel Boost Army Option; the army may still have only one, however many NuHu it takes."
+        ]
+      },
+      {
+        "id": "strike-command",
+        "name": "Strike Command",
+        "type": "Infantry Command",
+        "section": "Infantry and weapon teams",
+        "cost": 12,
+        "models": [
+          {
+            "count": 1,
+            "name": "Strike Commander",
+            "gear": "plasma carbine, x-sling with slingnet, plasma grenades; hyperlight armour",
+            "stats": [
+              "5",
+              "5",
+              "6",
+              "5",
+              "5(7)",
+              "8",
+              "9"
+            ],
+            "special": [
+              "Command",
+              "Follow",
+              "Tough 2"
+            ]
+          },
+          {
+            "count": 0,
+            "name": "Commander Josen, Aan Four",
+            "gear": "plasma carbine, x-sling with slingnet, grenade bandolier; hyperlight armour, integrated HL booster",
+            "stats": [
+              "5",
+              "5",
+              "6",
+              "5",
+              "5(8)",
+              "9",
+              "9"
+            ],
+            "special": [
+              "Command",
+              "Follow",
+              "Hero 15\"",
+              "Tough 2",
+              "Unique",
+              "Wound"
+            ]
+          },
+          {
+            "count": 0,
+            "name": "Strike Marshal",
+            "gear": "plasma carbine, x-sling with slingnet, plasma grenades; hyperlight armour",
+            "stats": [
+              "5",
+              "5",
+              "6",
+              "5",
+              "5(7)",
+              "9",
+              "10"
+            ],
+            "special": [
+              "Command",
+              "Follow",
+              "Hero",
+              "Tough 2",
+              "Unique",
+              "Wound"
+            ]
+          },
+          {
+            "count": 0,
+            "name": "Kamrana Josen, CiC XEF",
+            "gear": "plasma pistol, x-sling with slingnet, plasma grenades; hyperlight armour",
+            "stats": [
+              "5",
+              "5",
+              "6",
+              "5",
+              "5(7)",
+              "9",
+              "10"
+            ],
+            "special": [
+              "Army Options (Well Prepared ×2, Get Up ×2, IMTel Boost)",
+              "Command",
+              "Follow",
+              "Hero 15\"",
+              "Tough 2",
+              "Unique",
+              "Wound 2"
+            ]
+          },
+          {
+            "count": 2,
+            "name": "Strike Escort",
+            "gear": "plasma carbine, plasma grenades; hyperlight armour",
+            "stats": [
+              "5",
+              "5",
+              "6",
+              "5",
+              "5(7)",
+              "7",
+              "8"
+            ]
+          },
+          {
+            "count": 1,
+            "name": "Spotter buddy"
+          },
+          {
+            "count": 1,
+            "name": "Medi-buddy"
+          }
+        ],
+        "upgrades": [
+          {
+            "id": "gun-buddy",
+            "label": "Gun buddy with plasma carbine",
+            "cost": 1,
+            "max": 2
+          },
+          {
+            "id": "escort",
+            "label": "Strike Escort",
+            "cost": 2,
+            "max": 2
+          },
+          {
+            "id": "marshal",
+            "label": "Upgrade to Strike Marshal",
+            "cost": 3,
+            "group": "commander",
+            "oncePerArmy": true
+          },
+          {
+            "id": "josen",
+            "label": "Replace with Commander Josen, Aan Four",
+            "cost": 3,
+            "group": "commander",
+            "oncePerArmy": true,
+            "selectors": [
+              "strike"
+            ]
+          },
+          {
+            "id": "kamrana",
+            "label": "Replace with Kamrana Josen, CiC XEF",
+            "cost": 6,
+            "group": "commander",
+            "oncePerArmy": true,
+            "grantsOptions": {
+              "well-prepared": 2,
+              "get-up": 2,
+              "imtel-boost": 1
+            }
+          }
+        ],
+        "limits": {
+          "strike": {
+            "max": "FL"
+          },
+          "drop": {
+            "max": 1
+          }
+        },
+        "limitedChoice": true
+      },
+      {
+        "id": "drone-commander",
+        "name": "Drone Commander",
+        "type": "Drone Command",
+        "section": "Infantry and weapon teams",
+        "cost": 15,
+        "models": [
+          {
+            "count": 1,
+            "name": "C3 Drone Commander",
+            "gear": "tool appendages, x-sling with slingnet, plasma grenades, twin plasma carbines",
+            "stats": [
+              "6",
+              "7",
+              "6",
+              "5",
+              "11",
+              "8",
+              "9"
+            ],
+            "special": [
+              "Ace",
+              "Assault",
+              "Command",
+              "Follow",
+              "Self-Repair",
+              "Suspensored",
+              "Transport Space 3"
+            ]
+          },
+          {
+            "count": 1,
+            "name": "Spotter buddy"
+          },
+          {
+            "count": 2,
+            "name": "Gun buddy with plasma carbine"
+          },
+          {
+            "count": 1,
+            "name": "Batter buddy"
+          }
+        ],
+        "upgrades": [
+          {
+            "id": "batter",
+            "label": "Additional batter buddy",
+            "cost": 2
+          }
+        ],
+        "limits": {
+          "strike": {
+            "max": 1
+          },
+          "drop": {
+            "max": 1
+          }
+        },
+        "limitedChoice": true
+      },
+      {
+        "id": "strike-squad",
+        "name": "Strike Squad",
+        "type": "PanHuman Infantry",
+        "section": "Infantry and weapon teams",
+        "cost": 10,
+        "models": [
+          {
+            "count": 1,
+            "name": "Strike Leader",
+            "gear": "plasma carbine, x-sling with slingnet, plasma grenades; hyperlight armour",
+            "stats": [
+              "5",
+              "5",
+              "5",
+              "5",
+              "5(7)",
+              "7",
+              "8"
+            ],
+            "special": [
+              "Tough"
+            ]
+          },
+          {
+            "count": 3,
+            "name": "Strike Trooper",
+            "gear": "plasma carbine, plasma grenades; hyperlight armour",
+            "stats": [
+              "5",
+              "5",
+              "5",
+              "5",
+              "5(7)",
+              "7",
+              "8"
+            ]
+          },
+          {
+            "count": 1,
+            "name": "Lance Trooper",
+            "gear": "plasma lance, plasma grenades; hyperlight armour",
+            "stats": [
+              "5",
+              "5",
+              "5",
+              "5",
+              "5(7)",
+              "7",
+              "8"
+            ]
+          },
+          {
+            "count": 1,
+            "name": "Spotter buddy"
+          }
+        ],
+        "upgrades": [
+          {
+            "id": "trooper",
+            "label": "Strike Trooper",
+            "cost": 2,
+            "max": 3
+          }
+        ],
+        "limits": {
+          "strike": {
+            "min": "FL"
+          },
+          "drop": {
+            "max": "FL"
+          }
+        }
+      },
+      {
+        "id": "strike-support-team",
+        "name": "Strike Support Team",
+        "type": "PanHuman Weapon Team",
+        "section": "Infantry and weapon teams",
+        "cost": 8,
+        "models": [
+          {
+            "count": 0,
+            "name": "Strike Crew Leader",
+            "gear": "plasma pistol; hyperlight armour",
+            "stats": [
+              "5",
+              "5",
+              "5",
+              "5",
+              "5(7)",
+              "7",
+              "8"
+            ],
+            "special": [
+              "Tough"
+            ]
+          },
+          {
+            "count": 2,
+            "name": "Strike Crew",
+            "gear": "plasma pistol; hyperlight armour",
+            "stats": [
+              "5",
+              "5",
+              "5",
+              "5",
+              "5(7)",
+              "7",
+              "8"
+            ]
+          },
+          {
+            "count": 1,
+            "name": "Spotter buddy"
+          },
+          {
+            "count": 1,
+            "name": "Batter buddy"
+          },
+          {
+            "count": 1,
+            "name": "Plasma Cannon",
+            "stats": [
+              "5",
+              "–",
+              "–",
+              "–",
+              "11",
+              "–",
+              "–"
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "id": "leader",
+            "label": "Strike Crew Leader",
+            "cost": 2
+          },
+          {
+            "id": "spotter",
+            "label": "Additional spotter buddy",
+            "cost": 1
+          },
+          {
+            "id": "x-launcher",
+            "label": "Replace plasma cannon with x-launcher and special munitions",
+            "cost": 2
+          }
+        ],
+        "limits": {
+          "strike": {
+            "max": "FL"
+          },
+          "drop": {
+            "max": "halfFL"
+          }
+        }
+      },
+      {
+        "id": "krasz-assault-squad",
+        "name": "Krasz Assault Squad",
+        "type": "PanHuman Infantry",
+        "section": "Infantry and weapon teams",
+        "cost": 14,
+        "models": [
+          {
+            "count": 1,
+            "name": "Krasz Leader",
+            "gear": "Krasz assault carbine, x-sling with slingnet, plasma grenades; hyperlight armour",
+            "stats": [
+              "5",
+              "5",
+              "5",
+              "7",
+              "6(8)",
+              "6",
+              "8"
+            ],
+            "special": [
+              "Tough 2",
+              "Savage Strike"
+            ]
+          },
+          {
+            "count": 3,
+            "name": "Krasz Trooper",
+            "gear": "Krasz assault carbine, plasma grenades; hyperlight armour",
+            "stats": [
+              "5",
+              "5",
+              "5",
+              "7",
+              "6(8)",
+              "6",
+              "8"
+            ],
+            "special": [
+              "Savage Strike"
+            ]
+          },
+          {
+            "count": 1,
+            "name": "Krasz Lancer",
+            "gear": "Krasz assault lance, plasma grenades; hyperlight armour",
+            "stats": [
+              "5",
+              "5",
+              "5",
+              "7",
+              "6(8)",
+              "6",
+              "8"
+            ],
+            "special": [
+              "Savage Strike"
+            ]
+          },
+          {
+            "count": 1,
+            "name": "Spotter buddy"
+          }
+        ],
+        "upgrades": [
+          {
+            "id": "trooper",
+            "label": "Krasz Trooper",
+            "cost": 2,
+            "max": 3
+          },
+          {
+            "id": "fractal",
+            "label": "Fractal charges for the whole unit",
+            "cost": 1
+          }
+        ],
+        "limits": {
+          "strike": {
+            "perUnit": [
+              "strike-squad"
+            ]
+          },
+          "drop": {
+            "perUnit": [
+              "strike-squad"
+            ]
+          }
+        },
+        "notes": [
+          "Core Strike Squads can be upgraded to Krasz Assault Squads, as long as there's still no more than one Krasz squad per Strike Squad."
+        ]
+      },
+      {
+        "id": "drop-command",
+        "name": "Drop Command",
+        "type": "Infantry Command",
+        "section": "Rapid strike (drop) infantry and skimmers",
+        "cost": 14,
+        "models": [
+          {
+            "count": 1,
+            "name": "Drop Commander",
+            "gear": "plasma carbine and underslung x-sling with slingnet, plasma grenades; hyperlight armour with S-Chute",
+            "stats": [
+              "7",
+              "5(6)",
+              "6",
+              "6",
+              "5(7)",
+              "8",
+              "9"
+            ],
+            "special": [
+              "Command",
+              "Follow",
+              "Suspensored",
+              "Tough 2"
+            ]
+          },
+          {
+            "count": 2,
+            "name": "Drop Escort",
+            "gear": "plasma carbine and underslung x-sling, plasma grenades; hyperlight armour with S-Chute",
+            "stats": [
+              "7",
+              "5(6)",
+              "6",
+              "6",
+              "5(7)",
+              "7",
+              "8"
+            ],
+            "special": [
+              "Suspensored"
+            ]
+          },
+          {
+            "count": 1,
+            "name": "Spotter buddy"
+          },
+          {
+            "count": 1,
+            "name": "Medi-buddy"
+          }
+        ],
+        "upgrades": [
+          {
+            "id": "escort",
+            "label": "Drop Escort",
+            "cost": 2,
+            "max": 2
+          },
+          {
+            "id": "fractal",
+            "label": "Fractal charges for the whole unit",
+            "cost": 1
+          }
+        ],
+        "limits": {
+          "strike": {
+            "max": 1
+          },
+          "drop": {
+            "max": "FL"
+          }
+        },
+        "limitedChoice": true
+      },
+      {
+        "id": "drop-squad",
+        "name": "Drop Squad",
+        "type": "PanHuman Infantry",
+        "section": "Rapid strike (drop) infantry and skimmers",
+        "cost": 14,
+        "models": [
+          {
+            "count": 1,
+            "name": "Drop Leader",
+            "gear": "plasma carbine and underslung x-sling with slingnet, plasma grenades; hyperlight armour with S-Chute",
+            "stats": [
+              "7",
+              "5(6)",
+              "5",
+              "6",
+              "5(7)",
+              "7",
+              "8"
+            ],
+            "special": [
+              "Tough",
+              "Suspensored"
+            ]
+          },
+          {
+            "count": 2,
+            "name": "Drop Trooper",
+            "gear": "plasma carbine and underslung x-sling, plasma grenades; hyperlight armour with S-Chute",
+            "stats": [
+              "7",
+              "5(6)",
+              "5",
+              "6",
+              "5(7)",
+              "7",
+              "8"
+            ],
+            "special": [
+              "Suspensored"
+            ]
+          },
+          {
+            "count": 2,
+            "name": "Drop Lancer",
+            "gear": "plasma lance, plasma grenades; hyperlight armour with S-Chute",
+            "stats": [
+              "7",
+              "5(6)",
+              "5",
+              "6",
+              "5(7)",
+              "7",
+              "8"
+            ],
+            "special": [
+              "Suspensored"
+            ]
+          },
+          {
+            "count": 1,
+            "name": "Spotter buddy"
+          }
+        ],
+        "upgrades": [
+          {
+            "id": "trooper",
+            "label": "Drop Trooper",
+            "cost": 2,
+            "max": 3
+          },
+          {
+            "id": "lancer-carbine",
+            "label": "Drop Lancer's plasma lance for plasma carbine with x-sling",
+            "cost": 0,
+            "max": 2
+          },
+          {
+            "id": "fractal",
+            "label": "Fractal charges for the whole unit",
+            "cost": 1
+          }
+        ],
+        "limits": {
+          "strike": {
+            "max": "FL"
+          },
+          "drop": {
+            "min": "FL"
+          }
+        }
+      },
+      {
+        "id": "interceptor-command",
+        "name": "Interceptor Command Squad",
+        "type": "PanHuman Mounted Command",
+        "section": "Rapid strike (drop) infantry and skimmers",
+        "cost": 15,
+        "models": [
+          {
+            "count": 1,
+            "name": "Interceptor Commander",
+            "gear": "plasma carbine; hyperlight armour; on ST500 Interceptor",
+            "stats": [
+              "10",
+              "5",
+              "5",
+              "5",
+              "5(8)",
+              "7",
+              "9"
+            ],
+            "special": [
+              "Command",
+              "Follow",
+              "Tough 2"
+            ]
+          },
+          {
+            "count": 2,
+            "name": "Interceptor Trooper",
+            "gear": "plasma carbine; hyperlight armour; on ST500 Interceptor",
+            "stats": [
+              "10",
+              "5",
+              "5",
+              "5",
+              "5(8)",
+              "7",
+              "8"
+            ]
+          },
+          {
+            "count": 1,
+            "name": "Compactor buddy"
+          }
+        ],
+        "upgrades": [
+          {
+            "id": "trooper",
+            "label": "Interceptor Trooper",
+            "cost": 3
+          },
+          {
+            "id": "pistol",
+            "label": "Plasma carbine for plasma pistol",
+            "cost": 0,
+            "max": 4
+          },
+          {
+            "id": "cannon",
+            "label": "Spotter buddy and compacted plasma cannon",
+            "cost": 1
+          },
+          {
+            "id": "lance",
+            "label": "ST500's twin plasma carbines for plasma lance",
+            "cost": 0,
+            "max": 4
+          }
+        ],
+        "limits": {
+          "strike": {
+            "max": 1
+          },
+          "drop": {
+            "max": 1
+          }
+        },
+        "limitedChoice": true,
+        "notes": [
+          "Dismounts as Strike Command or Strike Support Team with the Command sub-type.",
+          "Every ST500 Interceptor has an integral HL booster, twin plasma carbines, Suspensored, Hit and Run and Fast, and takes Transport Space 2 plus 1 for its rider."
+        ]
+      },
+      {
+        "id": "interceptor-squad",
+        "name": "Interceptor Squad",
+        "type": "PanHuman Mount",
+        "section": "Rapid strike (drop) infantry and skimmers",
+        "cost": 13,
+        "models": [
+          {
+            "count": 1,
+            "name": "Interceptor Leader",
+            "gear": "plasma carbine; hyperlight armour; on ST500 Interceptor",
+            "stats": [
+              "10",
+              "5",
+              "5",
+              "5",
+              "5(8)",
+              "7",
+              "8"
+            ],
+            "special": [
+              "Tough"
+            ]
+          },
+          {
+            "count": 2,
+            "name": "Interceptor Trooper",
+            "gear": "plasma carbine; hyperlight armour; on ST500 Interceptor",
+            "stats": [
+              "10",
+              "5",
+              "5",
+              "5",
+              "5(8)",
+              "7",
+              "8"
+            ]
+          },
+          {
+            "count": 1,
+            "name": "Compactor buddy"
+          }
+        ],
+        "upgrades": [
+          {
+            "id": "trooper",
+            "label": "Interceptor Trooper",
+            "cost": 3
+          },
+          {
+            "id": "pistol",
+            "label": "Plasma carbine for plasma pistol",
+            "cost": 0,
+            "max": 4
+          },
+          {
+            "id": "cannon",
+            "label": "Spotter buddy and compacted plasma cannon",
+            "cost": 1
+          },
+          {
+            "id": "lance",
+            "label": "ST500's twin plasma carbines for plasma lance",
+            "cost": 0,
+            "max": 4
+          }
+        ],
+        "limits": {
+          "strike": {
+            "max": "FL"
+          },
+          "drop": {
+            "perUnit": [
+              "drop-squad"
+            ]
+          }
+        },
+        "notes": [
+          "Dismounts as Strike Squad or Strike Support Team.",
+          "Every ST500 Interceptor has an integral HL booster, twin plasma carbines, Suspensored, Hit and Run and Fast, and takes Transport Space 2 plus 1 for its rider."
+        ]
+      },
+      {
+        "id": "d1-support-drone",
+        "name": "C3D1 Squad Support Drone",
+        "type": "Drone",
+        "section": "Weapon, transport and combat drones",
+        "cost": 7,
+        "models": [
+          {
+            "count": 1,
+            "name": "D1 Squad Support Drone",
+            "gear": "plasma light support",
+            "stats": [
+              "6",
+              "7",
+              "6",
+              "–",
+              "8",
+              "8",
+              "8"
+            ],
+            "special": [
+              "Self-Repair",
+              "Suspensored",
+              "Transport Space 2"
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "id": "spotter",
+            "label": "Spotter buddy",
+            "cost": 1
+          },
+          {
+            "id": "batter",
+            "label": "Batter buddy",
+            "cost": 2
+          }
+        ],
+        "limits": {
+          "strike": {
+            "perUnit": [
+              "nuhu-mandarin",
+              "strike-command",
+              "strike-squad",
+              "krasz-assault-squad",
+              "drop-command",
+              "drop-squad",
+              "drone-commander"
+            ]
+          },
+          "drop": {
+            "perUnit": [
+              "nuhu-mandarin",
+              "strike-command",
+              "strike-squad",
+              "krasz-assault-squad",
+              "drop-command",
+              "drop-squad",
+              "drone-commander"
+            ]
+          }
+        },
+        "notes": [
+          "One per infantry unit or Drone Commander."
+        ]
+      },
+      {
+        "id": "d2-medium-drone",
+        "name": "C3D2 Medium Drone",
+        "type": "Drone",
+        "section": "Weapon, transport and combat drones",
+        "cost": 10,
+        "models": [
+          {
+            "count": 1,
+            "name": "C3D202 medium drone",
+            "gear": "plasma cannon",
+            "stats": [
+              "6",
+              "7",
+              "6",
+              "–",
+              "10",
+              "8",
+              "8"
+            ],
+            "special": [
+              "Self-Repair",
+              "Suspensored",
+              "Transport Space 3"
+            ]
+          },
+          {
+            "count": 1,
+            "name": "Spotter buddy"
+          },
+          {
+            "count": 1,
+            "name": "Batter buddy"
+          }
+        ],
+        "upgrades": [
+          {
+            "id": "d201",
+            "label": "Plasma light support (D201) for plasma cannon",
+            "cost": 0,
+            "group": "gun"
+          },
+          {
+            "id": "d206",
+            "label": "Fractal cannon (D206) for plasma cannon",
+            "cost": 0,
+            "group": "gun"
+          },
+          {
+            "id": "d204",
+            "label": "Compression cannon (D204) for plasma cannon",
+            "cost": 1,
+            "group": "gun"
+          },
+          {
+            "id": "spotter",
+            "label": "Additional spotter buddy",
+            "cost": 1
+          }
+        ],
+        "limits": {
+          "strike": {
+            "max": "2FL"
+          },
+          "drop": {
+            "max": "2FL"
+          }
+        }
+      },
+      {
+        "id": "heavy-weapons-team",
+        "name": "Strike Heavy Weapons Team",
+        "type": "PanHuman Weapon Team",
+        "section": "Weapon, transport and combat drones",
+        "cost": 10,
+        "models": [
+          {
+            "count": 0,
+            "name": "Strike Crew Leader",
+            "gear": "plasma pistol; hyperlight armour",
+            "stats": [
+              "5",
+              "5",
+              "5",
+              "5",
+              "5(7)",
+              "7",
+              "8"
+            ],
+            "special": [
+              "Tough"
+            ]
+          },
+          {
+            "count": 3,
+            "name": "Strike Crew",
+            "gear": "plasma pistol; hyperlight armour",
+            "stats": [
+              "5",
+              "5",
+              "5",
+              "5",
+              "5(7)",
+              "7",
+              "8"
+            ]
+          },
+          {
+            "count": 1,
+            "name": "Spotter buddy"
+          },
+          {
+            "count": 1,
+            "name": "Batter buddy"
+          },
+          {
+            "count": 1,
+            "name": "Plasma Bombard",
+            "stats": [
+              "4",
+              "–",
+              "–",
+              "–",
+              "13",
+              "–",
+              "–"
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "id": "spotter",
+            "label": "Additional spotter buddy",
+            "cost": 1
+          },
+          {
+            "id": "batter",
+            "label": "Additional batter buddy",
+            "cost": 2
+          },
+          {
+            "id": "leader",
+            "label": "Strike Crew Leader",
+            "cost": 2
+          },
+          {
+            "id": "x-howitzer",
+            "label": "Replace plasma bombard with x-howitzer and special munitions",
+            "cost": 2
+          }
+        ],
+        "limits": {
+          "strike": {
+            "max": "FL"
+          },
+          "drop": {
+            "max": 1
+          }
+        },
+        "minFL": 2
+      },
+      {
+        "id": "t7-transport",
+        "name": "C3T7 Transport Drone",
+        "type": "Vehicle",
+        "section": "Weapon, transport and combat drones",
+        "cost": 18,
+        "models": [
+          {
+            "count": 1,
+            "name": "C3T7L Transport drone",
+            "gear": "plasma light support",
+            "stats": [
+              "5",
+              "5",
+              "6",
+              "–",
+              "11",
+              "7",
+              "7"
+            ],
+            "special": [
+              "Large",
+              "Self-Repair",
+              "MOD2",
+              "Suspensored",
+              "Transport 10"
+            ]
+          },
+          {
+            "count": 0,
+            "name": "C3T7H Transport drone",
+            "gear": "plasma light support",
+            "stats": [
+              "5",
+              "5",
+              "6",
+              "–",
+              "13",
+              "8",
+              "8"
+            ],
+            "special": [
+              "Large",
+              "Self-Repair",
+              "MOD2",
+              "Suspensored",
+              "Transport 10"
+            ]
+          },
+          {
+            "count": 1,
+            "name": "Spotter buddy"
+          },
+          {
+            "count": 1,
+            "name": "Batter buddy"
+          }
+        ],
+        "upgrades": [
+          {
+            "id": "t7h",
+            "label": "Upgrade T7L to T7H with enhanced machine intelligence",
+            "cost": 2,
+            "minFL": 2
+          },
+          {
+            "id": "batter",
+            "label": "Additional batter buddy",
+            "cost": 2
+          }
+        ],
+        "limits": {
+          "strike": {
+            "perUnit": [
+              "nuhu-mandarin",
+              "strike-command",
+              "strike-squad",
+              "krasz-assault-squad",
+              "drop-command",
+              "drop-squad"
+            ]
+          },
+          "drop": {
+            "perUnit": [
+              "nuhu-mandarin",
+              "strike-command",
+              "strike-squad",
+              "krasz-assault-squad",
+              "drop-command",
+              "drop-squad"
+            ]
+          }
+        },
+        "notes": [
+          "One per infantry unit."
+        ]
+      },
+      {
+        "id": "m400-combat-drone",
+        "name": "C3M400 Series Combat Drone",
+        "type": "Vehicle",
+        "section": "Weapon, transport and combat drones",
+        "cost": 22,
+        "models": [
+          {
+            "count": 1,
+            "name": "M4 Pulsar Combat Drone",
+            "gear": "plasma light support and plasma cannon",
+            "stats": [
+              "5",
+              "5",
+              "6",
+              "–",
+              "13",
+              "8",
+              "8"
+            ],
+            "special": [
+              "Large",
+              "MOD2",
+              "Self-Repair",
+              "Suspensored"
+            ]
+          },
+          {
+            "count": 0,
+            "name": "Obsolete M407 Assault Drone",
+            "gear": "plasma light support and 2× twin plasma carbine turrets",
+            "stats": [
+              "5",
+              "5",
+              "5",
+              "–",
+              "12",
+              "7",
+              "8"
+            ],
+            "special": [
+              "Large",
+              "MOD2",
+              "Self-Repair",
+              "Suspensored"
+            ]
+          },
+          {
+            "count": 1,
+            "name": "Spotter buddy"
+          },
+          {
+            "count": 1,
+            "name": "Batter buddy"
+          }
+        ],
+        "upgrades": [
+          {
+            "id": "m402",
+            "label": "M402 Engineering variant: fractal cannon for plasma cannon",
+            "cost": 0,
+            "group": "variant"
+          },
+          {
+            "id": "m404",
+            "label": "M404 variant: compression cannon for plasma cannon",
+            "cost": 1,
+            "group": "variant"
+          },
+          {
+            "id": "m407",
+            "label": "Obsolete M407 Assault variant",
+            "cost": 0,
+            "group": "variant"
+          },
+          {
+            "id": "m407-pls",
+            "label": "M407 twin plasma carbine turret for plasma light support turret",
+            "cost": 2,
+            "max": 2,
+            "requires": "m407"
+          },
+          {
+            "id": "batter",
+            "label": "Additional batter buddy",
+            "cost": 2
+          },
+          {
+            "id": "spotter",
+            "label": "Additional spotter buddy",
+            "cost": 1
+          }
+        ],
+        "limits": {
+          "strike": {
+            "max": "FL+1"
+          },
+          "drop": {
+            "max": "FL+1"
+          }
+        },
+        "minFL": 2
+      },
+      {
+        "id": "m250-heavy-combat-drone",
+        "name": "C3M250 Series Heavy Combat Drone",
+        "type": "Vehicle",
+        "section": "Weapon, transport and combat drones",
+        "cost": 27,
+        "models": [
+          {
+            "count": 1,
+            "name": "M25 Nova Heavy Combat Drone",
+            "gear": "plasma light support and plasma bombard",
+            "stats": [
+              "4",
+              "5",
+              "6",
+              "–",
+              "15",
+              "8",
+              "8"
+            ],
+            "special": [
+              "Extra-Large",
+              "MOD2",
+              "Self-Repair",
+              "Suspensored"
+            ]
+          },
+          {
+            "count": 1,
+            "name": "Spotter buddy"
+          },
+          {
+            "count": 2,
+            "name": "Batter buddy"
+          }
+        ],
+        "upgrades": [
+          {
+            "id": "m502",
+            "label": "M502 Siege variant: fractal disintegrator for plasma bombard",
+            "cost": 0,
+            "group": "variant"
+          },
+          {
+            "id": "m504",
+            "label": "M504 variant: compression bombard for plasma bombard",
+            "cost": 1,
+            "group": "variant"
+          },
+          {
+            "id": "m506",
+            "label": "M506 Artillery Drone: x-howitzer and special munitions for plasma bombard",
+            "cost": 4,
+            "group": "variant"
+          },
+          {
+            "id": "spotter",
+            "label": "Additional spotter buddy",
+            "cost": 1
+          }
+        ],
+        "limits": {
+          "strike": {
+            "max": "halfFL"
+          },
+          "drop": {
+            "max": "halfFL"
+          }
+        },
+        "minFL": 3
+      },
+      {
+        "id": "gp-drone",
+        "name": "C3D1/GP Drone",
+        "type": "Drone",
+        "section": "Weapon, transport and combat drones",
+        "cost": 8,
+        "models": [
+          {
+            "count": 1,
+            "name": "D1/GP drone",
+            "gear": "subverter matrix module and breaching kit",
+            "stats": [
+              "6",
+              "7",
+              "–",
+              "–",
+              "8",
+              "8",
+              "8"
+            ],
+            "special": [
+              "Self-Repair",
+              "Suspensored",
+              "Transport Space 2"
+            ]
+          },
+          {
+            "count": 1,
+            "name": "Batter buddy"
+          }
+        ],
+        "upgrades": [
+          {
+            "id": "spotter",
+            "label": "Spotter buddy",
+            "cost": 1
+          },
+          {
+            "id": "batter",
+            "label": "Additional batter buddy",
+            "cost": 2
+          }
+        ],
+        "limits": {
+          "strike": {
+            "max": "FL"
+          },
+          "drop": {
+            "max": "FL"
+          }
+        },
+        "notes": [
+          "The subverter matrix counts as a weapon for damage table purposes."
+        ]
+      },
+      {
+        "id": "scout-probes",
+        "name": "Scout Probe Shard",
+        "type": "Probe",
+        "section": "Probes",
+        "cost": 3,
+        "models": [
+          {
+            "count": 4,
+            "name": "Scout probes",
+            "stats": [
+              "10",
+              "–",
+              "–",
+              "–",
+              "5",
+              "–",
+              "–"
+            ],
+            "special": [
+              "Probe"
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "id": "probe",
+            "label": "Additional scout probe",
+            "cost": 1,
+            "max": "2FL"
+          }
+        ],
+        "limits": {
+          "strike": {
+            "max": 1
+          },
+          "drop": {
+            "max": 1
+          }
+        },
+        "unique": true
+      },
+      {
+        "id": "targeter-probes",
+        "name": "Targeter Probe Shard",
+        "type": "Probe",
+        "section": "Probes",
+        "cost": 5,
+        "models": [
+          {
+            "count": 4,
+            "name": "Targeter probes",
+            "stats": [
+              "10",
+              "–",
+              "–",
+              "–",
+              "5",
+              "–",
+              "–"
+            ],
+            "special": [
+              "Probe"
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "id": "probe",
+            "label": "Additional targeter probe",
+            "cost": 1,
+            "max": "FL"
+          }
+        ],
+        "limits": {
+          "strike": {
+            "max": 1
+          },
+          "drop": {
+            "max": 1
+          }
+        },
+        "unique": true
+      },
+      {
+        "id": "medi-probes",
+        "name": "Medi-Probe Shard",
+        "type": "Probe",
+        "section": "Probes",
+        "cost": 6,
+        "models": [
+          {
+            "count": 3,
+            "name": "Medi-probes",
+            "stats": [
+              "10",
+              "–",
+              "–",
+              "–",
+              "5",
+              "–",
+              "–"
+            ],
+            "special": [
+              "Probe"
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "id": "probe",
+            "label": "Additional medi-probe",
+            "cost": 1,
+            "max": "FL"
+          }
+        ],
+        "limits": {
+          "strike": {
+            "max": 1
+          },
+          "drop": {
+            "max": 1
+          }
+        },
+        "unique": true
+      },
+      {
+        "id": "hound-probes",
+        "name": "Hound Probe Shard",
+        "type": "Probe",
+        "section": "Probes",
+        "cost": 5,
+        "models": [
+          {
+            "count": 4,
+            "name": "Hound probes",
+            "stats": [
+              "10",
+              "–",
+              "–",
+              "–",
+              "5",
+              "–",
+              "–"
+            ],
+            "special": [
+              "Probe"
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "id": "probe",
+            "label": "Additional hound probe",
+            "cost": 1,
+            "max": "2FL"
+          }
+        ],
+        "limits": {
+          "strike": {
+            "max": 1
+          },
+          "drop": {
+            "max": 1
+          }
+        },
+        "unique": true
+      }
+    ],
+    "armyOptions": [
+      {
+        "id": "block",
+        "name": "Block!",
+        "cost": 1,
+        "max": "2FL",
+        "summary": "Return drawn order dice to the bag"
+      },
+      {
+        "id": "countershard",
+        "name": "Countershard+2",
+        "cost": 1,
+        "per": 2,
+        "max": "2FL",
+        "summary": "Counter the opponent's IMTel dice at +2"
+      },
+      {
+        "id": "extra-shot",
+        "name": "Extra Shot",
+        "cost": 2,
+        "max": "FL",
+        "summary": "A Lucky Hit grants an extra shot"
+      },
+      {
+        "id": "get-up",
+        "name": "Get Up!",
+        "cost": 2,
+        "max": "FL",
+        "summary": "Succeed a Recovery Test on 1–9"
+      },
+      {
+        "id": "imtel-boost",
+        "name": "IMTel Boost",
+        "cost": 2,
+        "max": 1,
+        "summary": "An extra order die that's an IMTel die: add a bonus, recover or bluff"
+      },
+      {
+        "id": "marksman",
+        "name": "Marksman",
+        "cost": 2,
+        "max": 1,
+        "summary": "Re-roll all the dice from one shooting"
+      },
+      {
+        "id": "pull-together",
+        "name": "Pull Yourself Together",
+        "cost": 2,
+        "max": "FL",
+        "summary": "Remove 1 pin at the end of a turn (once a turn)"
+      },
+      {
+        "id": "superior-shard",
+        "name": "Superior Shard",
+        "cost": 2,
+        "max": 1,
+        "summary": "Remove one enemy order die for a turn (once a turn)"
+      },
+      {
+        "id": "well-prepared",
+        "name": "Well Prepared",
+        "cost": 1,
+        "max": "2FL",
+        "summary": "Add +2 to the target number of any single re-roll"
+      }
+    ]
+  }
+}
