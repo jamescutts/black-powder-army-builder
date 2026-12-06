@@ -599,6 +599,12 @@ export interface Nation {
    */
   brigadeCommanderRating?: { maxRating: number; maxShareAbove: number; label: string };
   /**
+   * At most a share of the army's brigades, rounding up, may hold a unit with a rule (its own or an upgrade's),
+   * e.g. the Wars of the Roses' "No more than half the divisions (rounding up) in the army may contain mercenary
+   * units" → { special: "Mercenaries", maxShare: 0.5, label: "mercenary units" }
+   */
+  brigadeSpecialCaps?: { special: string; maxShare: number; label: string }[];
+  /**
    * Across the army there can't be more regiments holding `atMost` units than holding `atLeastAs`
    * units, e.g. Austria's "You cannot have more Hungarian than German regiments"
    */

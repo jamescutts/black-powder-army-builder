@@ -305,11 +305,13 @@ def build():
             "more other foot than longbowmen.",
             "No more than 10% of the army's units may be cavalry, and no more artillery pieces than divisions, though "
             "the guns needn't be in separate divisions.",
-            "No more than half the divisions, rounding up, may hold mercenary units: the builder doesn't check this.",
+            "No more than half the divisions, rounding up, may hold mercenary units.",
             "A small unit has its own profile and points in the book: pick the unit, then Small unit.",
         ],
         # The general is one of the division commanders (Roving Generals): the player picks which
         "generalLeadsBrigade": True,
+        # "No more than half the divisions (rounding up) in the army may contain mercenary units"
+        "brigadeSpecialCaps": [{"special": "Mercenaries", "maxShare": 0.5, "label": "Mercenary units"}],
         "specialRules": [
             "Arrow Storm: archers have three Arrow tokens and spend one to shoot (closing shots included); once they're "
             "gone they can't shoot at long range, but still support in combat.",

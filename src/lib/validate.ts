@@ -9,6 +9,7 @@ import { commanderLines, famousOf } from "@/lib/units";
 import { fractionText, shareOf } from "@/lib/fractions";
 import { brigadeTotal, rosterTotal } from "@/lib/points";
 import {
+  resolveLine,
   attachRule,
   attachTargets,
   batteriesIn,
@@ -748,6 +749,30 @@ function rulesIssues(nation: Nation, roster: RosterState): ValidationIssue[] {
       if (limit.min !== undefined && have < limit.min) {
         issues.push({ level: "todo", message: `Generals: needs at least ${limit.min} of ${termsFor(nation).rating} ${limit.rating} (have ${have})` });
       }
+    }
+  }
+
+  // Only so many brigades may hold units with a rule (the Wars of the Roses' mercenaries, in half the divisions)
+  for (const cap of nation.brigadeSpecialCaps ?? []) {
+    const holding = roster.brigadeInstances.filter((bi) => {
+      const bt = nation.brigades.find((b) => b.id === bi.brigadeTypeId);
+      const lines: { line: RosterUnitLine; regimentOptions?: string[] }[] = [
+        ...bi.slotLines.flat().map((line) => ({ line })),
+        ...(bi.regimentSlots ?? []).flatMap((regs) =>
+          (regs ?? []).flatMap((reg) => reg.slotLines.flat().map((line) => ({ line, regimentOptions: reg.options })))
+        ),
+      ];
+      return lines.some(({ line, regimentOptions }) =>
+        resolveLine(nation, line, { bt, regimentOptions })?.special.some((s) => s === cap.special || s.startsWith(`${cap.special}:`))
+      );
+    });
+    const allowed = Math.ceil(roster.brigadeInstances.length * cap.maxShare);
+    if (holding.length > allowed) {
+      const t = termsFor(nation);
+      issues.push({
+        level: "error",
+        message: `Army: ${cap.label} in at most ${allowed} of the ${roster.brigadeInstances.length} ${t.brigades} (${Math.round(cap.maxShare * 100)}%, rounding up; ${holding.length} have them)`,
+      });
     }
   }
 

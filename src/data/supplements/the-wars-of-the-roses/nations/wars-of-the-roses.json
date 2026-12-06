@@ -1552,10 +1552,17 @@
     "A division may add a joint commander for 20 points, who takes over if its commander falls.",
     "At least half the army's foot must be longbowmen, households with longbows included: the builder allows no more other foot than longbowmen.",
     "No more than 10% of the army's units may be cavalry, and no more artillery pieces than divisions, though the guns needn't be in separate divisions.",
-    "No more than half the divisions, rounding up, may hold mercenary units: the builder doesn't check this.",
+    "No more than half the divisions, rounding up, may hold mercenary units.",
     "A small unit has its own profile and points in the book: pick the unit, then Small unit."
   ],
   "generalLeadsBrigade": true,
+  "brigadeSpecialCaps": [
+    {
+      "special": "Mercenaries",
+      "maxShare": 0.5,
+      "label": "Mercenary units"
+    }
+  ],
   "specialRules": [
     "Arrow Storm: archers have three Arrow tokens and spend one to shoot (closing shots included); once they're gone they can't shoot at long range, but still support in combat.",
     "Point-Blank Range: Morale saves are no better than 5+ against longbowmen shooting from 6\" or less.",
