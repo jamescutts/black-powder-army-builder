@@ -2,9 +2,26 @@
 
 import Link from "next/link";
 import { Fragment, useEffect, useState, useSyncExternalStore } from "react";
-import { ActionIcon, Badge, Button, Card, CloseButton, Container, Divider, Group, Menu, Paper, SimpleGrid, Stack, Text, Title } from "@mantine/core";
-import { IconArrowRight, IconCopy, IconDeviceDesktop, IconDots, IconEye, IconPlus, IconTrash } from "@tabler/icons-react";
-import { allSupplements, getNation, getSupplement } from "@/data";
+import {
+  ActionIcon,
+  Badge,
+  Button,
+  Card,
+  CloseButton,
+  Container,
+  Divider,
+  Group,
+  Menu,
+  Paper,
+  SegmentedControl,
+  SimpleGrid,
+  Stack,
+  Text,
+  Title,
+} from "@mantine/core";
+import { IconArrowRight, IconChevronDown, IconCopy, IconDeviceDesktop, IconDots, IconEye, IconPlus, IconTrash } from "@tabler/icons-react";
+import { allSupplements, getNation, getSupplement, rulesetIdOf, termsFor } from "@/data";
+import { RULESETS } from "@/data/rulesets";
 import { PreviewBookRow } from "./PreviewBookRow";
 import { PreviewUnlockedModal } from "./PreviewUnlockedModal";
 import { lockPreview, useUnlockedPreviews } from "@/lib/preview";
@@ -52,6 +69,8 @@ export function MyArmies() {
   // Null until read from the browser after mount, so the server's page and the first render agree
   const [lists, setLists] = useState<SavedList[] | null>(null);
   const [deleting, setDeleting] = useState<SavedList | null>(null);
+  // The rule set the grid is narrowed to, or "all"
+  const [rulesetFilter, setRulesetFilter] = useState("all");
   // Null on the server and while the page hydrates, so a note that's been closed doesn't flash up before it's hidden
   const savedHereClosed = useSyncExternalStore(subscribeSavedHere, savedHereSnapshot, () => null);
 
@@ -74,8 +93,13 @@ export function MyArmies() {
     const nation = getNation(list.roster.nationId);
     const supplement = nation && getSupplement(nation.supplementId);
     if (supplement?.preview && !unlocked?.has(supplement.preview)) return [];
-    return nation && supplement ? [{ list, nation, supplement }] : [];
+    return nation && supplement ? [{ list, nation, supplement, ruleset: rulesetIdOf(supplement) }] : [];
   });
+  // The rule sets the saved armies are for, in the site's order: the filter is only offered for two or more
+  const savedRulesets = RULESETS.filter((r) => shown.some((s) => s.ruleset === r.id));
+  // A filter left on a rule set with no armies (its last one deleted) shows them all again
+  const filter = savedRulesets.some((r) => r.id === rulesetFilter) ? rulesetFilter : "all";
+  const filtered = filter === "all" ? shown : shown.filter((s) => s.ruleset === filter);
 
   return (
     <Container size="xl" py="lg">
@@ -102,9 +126,21 @@ export function MyArmies() {
               Every army you&apos;ve built, most recently changed first.
             </Text>
           </Stack>
-          <Button component={Link} href="/black-powder" color="brown" leftSection={<IconPlus size={16} />}>
-            New army
-          </Button>
+          <Menu position="bottom-end" shadow="md" width={200}>
+            <Menu.Target>
+              <Button color="brown" leftSection={<IconPlus size={16} />} rightSection={<IconChevronDown size={16} />}>
+                New army
+              </Button>
+            </Menu.Target>
+            <Menu.Dropdown>
+              <Menu.Label>Choose a rule set</Menu.Label>
+              {RULESETS.map((r) => (
+                <Menu.Item key={r.id} component={Link} href={r.href}>
+                  {r.name}
+                </Menu.Item>
+              ))}
+            </Menu.Dropdown>
+          </Menu>
         </Group>
 
         {savedHereClosed === false && (
@@ -130,16 +166,31 @@ export function MyArmies() {
               <Text size="sm" c="dimmed" maw={420}>
                 Armies save themselves as you build them, and appear here.
               </Text>
-              <Button component={Link} href="/black-powder" color="brown" rightSection={<IconArrowRight size={16} />}>
-                Start a Black Powder army
-              </Button>
+              <Group gap="sm" justify="center">
+                {RULESETS.map((r) => (
+                  <Button key={r.id} component={Link} href={r.href} color="brown" variant={r === RULESETS[0] ? "filled" : "light"} rightSection={<IconArrowRight size={16} />}>
+                    Start a {r.name} army
+                  </Button>
+                ))}
+              </Group>
             </Stack>
           </Card>
         )}
 
-        {shown.length > 0 && (
+        {savedRulesets.length > 1 && (
+          <SegmentedControl
+            value={filter}
+            onChange={setRulesetFilter}
+            color="brown"
+            aria-label="Show armies for"
+            style={{ alignSelf: "flex-start" }}
+            data={[{ value: "all", label: "All" }, ...savedRulesets.map((r) => ({ value: r.id, label: r.name }))]}
+          />
+        )}
+
+        {filtered.length > 0 && (
           <SimpleGrid cols={{ base: 1, sm: 2, lg: 3 }} spacing="md">
-            {shown.map(({ list, nation, supplement }) => {
+            {filtered.map(({ list, nation, supplement, ruleset }) => {
               const flag = nation.flagFile ?? nation.flagFiles?.[0];
               const name = list.roster.armyName.trim();
               const href = listHref(supplement.id, nation.id, list.id);
@@ -163,6 +214,8 @@ export function MyArmies() {
                           {nation.name}
                         </Text>
                         <Text size="xs" c="dimmed">
+                          {/* The rule set too, once there's more than one to tell apart */}
+                          {savedRulesets.length > 1 && `${RULESETS.find((r) => r.id === ruleset)?.name} · `}
                           {supplement.name}
                         </Text>
                       </Stack>
@@ -187,7 +240,7 @@ export function MyArmies() {
                   <Group justify="space-between" align="center" mt="md" gap="xs">
                     <Text size="xs" c="dimmed">
                       {plural(unitCount(list.roster), "unit", "units")} ·{" "}
-                      {plural(list.roster.brigadeInstances.length, "brigade", "brigades")} · {edited(list.updatedAt)}
+                      {plural(list.roster.brigadeInstances.length, termsFor(nation).brigade, termsFor(nation).brigades)} · {edited(list.updatedAt)}
                     </Text>
                     <Badge color="brown" variant="filled" size="lg">
                       {rosterTotal(nation, list.roster)} pts
