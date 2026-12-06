@@ -23,8 +23,7 @@ NOUNS = {"Infantry": ["unit", "units"], "Cavalry": ["unit", "units"], "Artillery
 
 COMMON_NOTES = [
     "A Pike & Shotte army has no set battalia: each battalia commander leads whatever Horse, Foot and Ordnance you give him, so the builder lets every battalia take any number of each, and checks the book's limits across the army.",
-    "The overall commander's Command Rating is rolled before the battle; the builder counts him at the lower rating.",
-    "Large and small units are marked as such, but their stats aren't changed: Pike & Shotte's rules for unit sizes apply on the table.",
+    "The overall commander's Command Rating is rolled before the battle; the builder counts him at the rating he's most likely to roll.",
     "The dramatis personae may lead the army or a battalia: pick one as the overall commander's or a battalia commander's rating. They cost what the book prices them at, in place of the commander's points.",
 ]
 
@@ -181,10 +180,10 @@ class Army:
             self.option(f"elite-{key}", "Elite 4+", key, 6, limit, addSpecial=["Elite 4+"])
         if large:
             c, limit = large
-            self.option(f"large-{key}", "Large", key, c, limit, group="size", addSpecial=["Large"])
+            self.option(f"large-{key}", "Large", key, c, limit, group="size", size="large")
         if small:
             c, limit = small
-            self.option(f"small-{key}", "Small", key, c, limit, group="size", addSpecial=["Small"])
+            self.option(f"small-{key}", "Small", key, c, limit, group="size", size="small")
         if petard:
             self.option(f"petard-{key}", "Petard", key, 20, None, addSpecial=["Petard"])
         if tough:
