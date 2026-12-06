@@ -100,7 +100,11 @@ export function RosterViewModal({ nation, roster }: Props) {
             rightSection={<IconExternalLink size={14} />}
             fullWidth
           >
-            {bookLink.url.includes("warlordgames") ? "Buy the book at Warlord Games" : "Get the book"}
+            {bookLink.url.includes("warlordgames")
+              ? "Buy the book at Warlord Games"
+              : bookLink.url.includes("kickstarter")
+                ? "Get the book on Kickstarter"
+                : "Get the book"}
           </Button>
         )}
       </Stack>
