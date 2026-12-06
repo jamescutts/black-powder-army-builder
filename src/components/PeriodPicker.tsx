@@ -32,11 +32,12 @@ export function PeriodPicker({
         fullWidth
         color="brown"
         aria-labelledby="period-picker-label"
-        value={period ?? (nation.periodRequired ? nation.periods[0].id : ANY)}
+        // A list whose period is picked first shows none chosen until it is
+        value={period ?? (nation.periodRequired ? nation.periods[0].id : nation.periodChosenFirst ? "" : ANY)}
         onChange={(value) => onChange(value === ANY ? undefined : value)}
         data={[
           // A list whose periods are each a list of their own (Glory Hallelujah!'s years) has no "Any"
-          ...(nation.periodRequired
+          ...(nation.periodRequired || nation.periodChosenFirst
             ? []
             : [
                 {

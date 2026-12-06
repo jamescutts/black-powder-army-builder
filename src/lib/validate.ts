@@ -98,14 +98,17 @@ function rulesIssues(nation: Nation, roster: RosterState): ValidationIssue[] {
       message: `${commandLabel(nation)}: an ${termsFor(nation).armyCommander} is required`,
     });
   }
+  // A list whose period (the Wars of the Roses' side) is picked before anything else
+  if (nation.periodChosenFirst && !nation.periods?.some((p) => p.id === roster.period)) {
+    issues.push({ level: "todo", message: `${commandLabel(nation)}: choose a ${nation.periodWord ?? "period"}` });
+  }
   // A general who leads a division of his own: which one, once there's a division to choose
   if (
     nation.generalLeadsBrigade &&
-    roster.brigadeInstances.length > 0 &&
+    (!nation.periodChosenFirst || roster.period) &&
     !roster.brigadeInstances.some((b) => b.key === roster.generalBrigadeKey)
   ) {
-    const t = termsFor(nation);
-    issues.push({ level: "todo", message: `${commandLabel(nation)}: choose which ${t.brigade}'s commander is the ${t.armyCommander}` });
+    issues.push({ level: "todo", message: `${commandLabel(nation)}: choose the ${termsFor(nation).armyCommander}` });
   }
   if (commandTotal > 1) {
     issues.push({
@@ -122,7 +125,9 @@ function rulesIssues(nation: Nation, roster: RosterState): ValidationIssue[] {
 
   for (const bt of nation.brigades) {
     const count = countByType(roster.brigadeInstances, bt.id);
-    if (count < bt.min) {
+    // A list whose general's division comes with him asks for the general instead, until he's picked
+    const generalFirst = nation.generalLeadsBrigade && roster.brigadeInstances.length === 0;
+    if (count < bt.min && !generalFirst) {
       issues.push({
         level: "todo",
         message: `${bt.name}: needs at least ${bt.min} (have ${count})`,

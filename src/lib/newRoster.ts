@@ -26,6 +26,8 @@ export function newBrigadeInstance(nation: Nation, bt: BrigadeType): RosterBriga
  */
 export function startingRoster(nation: Nation): RosterState {
   const roster = { ...emptyRoster(nation.id), period: defaultPeriod(nation) };
+  // A general who leads a division of his own gets it when he's picked, so the list starts with none
+  if (nation.generalLeadsBrigade) return roster;
   for (const bt of nation.brigades) {
     for (let i = 0; i < bt.min; i++) {
       // A required brigade that itself needs another first is left for the player to add

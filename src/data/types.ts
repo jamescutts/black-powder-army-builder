@@ -609,6 +609,11 @@ export interface Nation {
    */
   generalLeadsBrigade?: boolean;
   /**
+   * The list's period has no "Any" and no default: the player picks one before anything else, as the Wars of
+   * the Roses' side decides which nobles can lead
+   */
+  periodChosenFirst?: boolean;
+  /**
    * What the list's `periods` are, when they aren't campaign periods: the Wars of the Roses' "side" (Yorkist,
    * Lancastrian, Tudor), each with the nobles who fought for it
    */

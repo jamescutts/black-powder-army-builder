@@ -278,6 +278,8 @@ def build():
         # Its "periods" are the sides: pick one, and only the nobles who fought for it are offered
         "periods": SIDES,
         "periodWord": "side",
+        # Chosen first, with no "Any": the side decides which nobles can be the general and lead the divisions
+        "periodChosenFirst": True,
         "unitNouns": {"Infantry": ["unit", "units"], "Cavalry": ["unit", "units"], "Artillery": ["piece", "pieces"]},
         "units": units,
         "brigades": [division],
