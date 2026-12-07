@@ -42,6 +42,7 @@
         "Swift as the Desert Wind: one brigade of (unarmoured) Mamelukes may outflank, arriving from turn 2 on a hidden die's side, and may not charge the turn it arrives. As C-in-C, his command bands are doubled, so he re-rolls up to 48\" without penalty",
         "Commander of the Hajj: as C-in-C, every Fellaheen unit may re-roll its Freshly Raised roll, keeping the second"
       ],
+      "staffRating": 8,
       "variants": [
         {
           "label": "Staff rating 8",
@@ -384,8 +385,10 @@
           "addSpecial": [
             "Tough Fighter"
           ],
-          "share": {
-            "fraction": 0.5
+          "limit": {
+            "share": {
+              "fraction": 0.5
+            }
           },
           "sizeCost": {
             "large": 8

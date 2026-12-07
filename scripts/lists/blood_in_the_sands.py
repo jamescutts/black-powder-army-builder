@@ -76,6 +76,8 @@ def named(uid, gname, rating, cost, rules):
         "type": "Named Commander",
         "armament": "-",
         "special": list(rules),
+        # His own rating, so the builder knows him for the same man as a brigade commander's famous choice of him
+        "staffRating": rating,
         "variants": [{"label": f"Staff rating {rating}", "cost": cost, "staffRating": rating, "famous": True}],
     }
 
@@ -336,7 +338,7 @@ def army_of_the_beys():
                  unitLimits=[{"unitId": p + "azab-horse", "max": 4}]),
             slot("Light Gun Battery", [p + "light-guns"], 0, 1),
         ], options=[
-            tough(cav, share={"fraction": 0.5}),
+            tough(cav, limit={"share": {"fraction": 0.5}}),
             large(cav),
             small(cav),
             wavering(cav),
