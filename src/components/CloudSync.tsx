@@ -61,6 +61,8 @@ export function ListSyncIcon({
   const synced = useListSync(list);
   const state = synced ?? (showLocal ? "local" : null);
   if (!state) return null;
+  // Signed in, a list kept here from another account that signed in on this browser before
+  const text = synced === "local" ? "Saved in this browser only, not to your account" : LABELS[state];
   const Icon =
     state === "local"
       ? IconDeviceLaptop
@@ -72,8 +74,8 @@ export function ListSyncIcon({
             ? IconCloudOff
             : IconCloudUp;
   return (
-    <Tooltip label={LABELS[state]} withArrow openDelay={200}>
-      <span className={label || badge ? "list-sync-icon list-sync-pill" : "list-sync-icon"} data-state={state} role="img" aria-label={LABELS[state]}>
+    <Tooltip label={text} withArrow openDelay={200}>
+      <span className={label || badge ? "list-sync-icon list-sync-pill" : "list-sync-icon"} data-state={state} role="img" aria-label={text}>
         <Icon size={size} aria-hidden className={state === "syncing" ? "list-sync-spin" : undefined} />
         {label && <span>{SHORT[state]}</span>}
       </span>
@@ -90,7 +92,7 @@ function subscribeLists(listener: () => void) {
 export function ListSavedNote({ listId }: { listId: string }) {
   const updatedAt = useSyncExternalStore(subscribeLists, () => listUpdatedAt(listId), () => 0);
   const state = useListSync({ id: listId, updatedAt });
-  if (!state) return <>Saved as you go, in this browser on this device only. </>;
+  if (!state || state === "local") return <>Saved as you go, in this browser on this device only. </>;
   return (
     <>
       Saved as you go, here and to your account. <ListSyncIcon list={{ id: listId, updatedAt }} size={12} label />{" "}

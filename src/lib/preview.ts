@@ -1,6 +1,9 @@
 "use client";
 
 import { useMemo, useSyncExternalStore } from "react";
+import { isPreviewId, PREVIEWS } from "@/lib/previewCodes";
+
+export { isPreviewId };
 
 /**
  * Private previews: a supplement (with its army lists and historical forces) that isn't listed yet, shown only to
@@ -8,14 +11,10 @@ import { useMemo, useSyncExternalStore } from "react";
  * browser (local storage), and from then on it's listed and its pages open there. A code on any other page does
  * nothing.
  *
- * Each preview is kept here as the SHA-256 of its code, not the code itself, so reading the site's source doesn't give
- * it away. A supplement joins a preview with `"preview": "<id>"` in its supplement.json; its campaigns follow it.
+ * Each preview's code is kept as its SHA-256 (lib/previewCodes.ts), not the code itself, so reading the site's source
+ * doesn't give it away. A supplement joins a preview with `"preview": "<id>"` in its supplement.json; its campaigns follow it.
  * The content itself still ships with the site, so a preview is private, not secret.
  */
-const PREVIEWS: Record<string, string> = {
-  // Tim Richardson's Blood in the Sands, and the campaign in Egypt and Syria built from it
-  "blood-in-the-sands": "3c102e92bfed16bf3d3ea82eba91315e6f20ee970eb1c5e02f301be4e482e443",
-};
 
 const KEY = "army-builder:previews";
 /** Fired on window when a preview is unlocked or locked here, so cloud sync (lib/cloudSync.ts) passes it on */
@@ -53,8 +52,6 @@ async function sha256(text: string): Promise<string> {
 const notify = () => listeners.forEach((l) => l());
 const changedHere = () => window.dispatchEvent(new Event(PREVIEWS_CHANGED_EVENT));
 
-/** Whether this is one of the site's previews */
-export const isPreviewId = (id: string) => Object.hasOwn(PREVIEWS, id);
 
 /** The previews unlocked in this browser */
 export function unlockedPreviewIds(): string[] {

@@ -23,10 +23,27 @@ export async function getDb() {
 export async function getAuth(request: Request) {
   const { env } = await getCloudflareContext({ async: true });
   const db = await getDb();
+  // Without it sessions would be signed with a default anyone could know, so the live site refuses to run
+  if (!env.BETTER_AUTH_SECRET && process.env.NODE_ENV === "production") throw new Error("BETTER_AUTH_SECRET is not set");
 
   return betterAuth({
     baseURL: new URL(request.url).origin,
     secret: env.BETTER_AUTH_SECRET,
+    advanced: {
+      // The visitor's address as Cloudflare saw it: unlike X-Forwarded-For, a visitor can't set it themselves, so
+      // they can't dodge the rate limits below by sending a different one each time
+      ipAddress: { ipAddressHeaders: ["cf-connecting-ip"] },
+    },
+    rateLimit: {
+      // Counted in D1, so the limits hold across all of the Worker's instances, not just the one a request reaches
+      storage: "database",
+      customRules: {
+        // Each request sends an email: a few at a time per address, so the form can't be used to flood an inbox
+        "/sign-in/magic-link": { window: 10 * 60, max: 5 },
+        // Read on every page: counting it would write to D1 on every page view, and it only reads the session
+        "/get-session": false,
+      },
+    },
     database: drizzleAdapter(db, { provider: "sqlite", schema }),
     // From Settings on My account; it needs a recent sign-in (within a day), and its saved armies go with it
     user: { deleteUser: { enabled: true } },

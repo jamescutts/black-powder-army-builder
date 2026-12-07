@@ -9,11 +9,10 @@ export interface SyncedList {
   roster: RosterState | null;
 }
 
-/** What a browser sends: the lists changed or deleted there since it last synced, and previews unlocked or locked */
+/** What a browser sends: the lists changed or deleted there since it last synced, and previews unlocked there */
 export interface SyncRequest {
   lists: SyncedList[];
   previewsAdd: string[];
-  previewsRemove: string[];
 }
 
 /** Everything the account holds */

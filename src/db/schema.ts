@@ -76,6 +76,14 @@ export const verification = sqliteTable(
   (t) => [index("verification_identifier_idx").on(t.identifier)]
 );
 
+/** Better Auth's rate limits (lib/auth.ts), counted per visitor address and path */
+export const rateLimit = sqliteTable("rate_limit", {
+  id: text("id").primaryKey(),
+  key: text("key").notNull().unique(),
+  count: integer("count").notNull(),
+  lastRequest: integer("last_request").notNull(),
+});
+
 // ---- What a signed-in user keeps in their account, synced with each browser's own copy (lib/cloudSync.ts)
 
 /**

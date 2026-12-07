@@ -25,7 +25,7 @@ import type { SyncedList, SyncRequest, SyncResponse } from "@/lib/syncTypes";
 const STATE_KEY = "army-builder:sync";
 const PUSH_DELAY_MS = 1500; // after a change, so typing a name doesn't send every keystroke
 const PULL_EVERY_MS = 5 * 60 * 1000;
-const CHUNK = 200; // lists per request (the server's limit)
+const CHUNK = 50; // lists per request (the server's limit)
 
 interface SyncState {
   userId: string;
@@ -33,10 +33,16 @@ interface SyncState {
   lists: Record<string, number>;
   /** The previews the account has unlocked */
   previews: string[];
+  /**
+   * Lists and previews of other accounts signed in here before. Someone else signing in on this browser (a shared
+   * computer) mustn't copy them into their account, so they stay in this browser only.
+   */
+  others: string[];
+  otherPreviews: string[];
 }
 
 export type SyncStatus = "off" | "idle" | "syncing" | "offline" | "error";
-export type ListSync = "synced" | "pending" | "syncing" | "offline" | "error";
+export type ListSync = "local" | "synced" | "pending" | "syncing" | "offline" | "error";
 
 let userId: string | null = null;
 let status: SyncStatus = "off";
@@ -48,7 +54,9 @@ const listeners = new Set<() => void>();
 function readState(): SyncState | null {
   try {
     const s = JSON.parse(localStorage.getItem(STATE_KEY) ?? "null") as SyncState | null;
-    return s && typeof s.userId === "string" ? { userId: s.userId, lists: s.lists ?? {}, previews: s.previews ?? [] } : null;
+    return s && typeof s.userId === "string"
+      ? { userId: s.userId, lists: s.lists ?? {}, previews: s.previews ?? [], others: s.others ?? [], otherPreviews: s.otherPreviews ?? [] }
+      : null;
   } catch {
     return null;
   }
@@ -99,11 +107,25 @@ async function sync(pull: boolean) {
     return;
   }
   const me = userId;
-  // Someone else's account (or the first sign-in here): everything in this browser goes up to it
-  const state: SyncState = readState()?.userId === me ? readState()! : { userId: me, lists: {}, previews: [] };
+  // The first sign-in here: everything in this browser goes up to the account. Someone else's account: everything
+  // but what the accounts signed in here before had, which stays in this browser only
+  const before = readState();
+  const state: SyncState =
+    before?.userId === me
+      ? before
+      : {
+          userId: me,
+          lists: {},
+          previews: [],
+          others: [...new Set([...(before?.others ?? []), ...Object.keys(before?.lists ?? {})])],
+          otherPreviews: [...new Set([...(before?.otherPreviews ?? []), ...(before?.previews ?? [])])],
+        };
+  const others = new Set(state.others);
 
   const local = listSaved();
-  const changed = local.filter((l) => state.lists[l.id] !== l.updatedAt).map(toSynced);
+  const changed = local
+    .filter((l) => state.lists[l.id] !== l.updatedAt && (l.id in state.lists || !others.has(l.id)))
+    .map(toSynced);
   const deleted = deletedLists();
   const deletions: SyncedList[] = Object.entries(deleted)
     .filter(([id]) => id in state.lists)
@@ -111,12 +133,12 @@ async function sync(pull: boolean) {
   // Deletions of lists the account never had need go nowhere
   forgetDeleted(Object.keys(deleted).filter((id) => !(id in state.lists)));
   const unlocked = unlockedPreviewIds().filter(isPreviewId);
-  const previewsAdd = unlocked.filter((p) => !state.previews.includes(p));
-  // Previews only ever unlock: one missing here (its storage cleared) is brought back from the account, not removed from it
-  const previewsRemove: string[] = [];
+  // Previews only ever unlock: one missing here (its storage cleared) is brought back from the account, not removed
+  // from it. One another account unlocked here isn't passed on.
+  const previewsAdd = unlocked.filter((p) => !state.previews.includes(p) && !state.otherPreviews.includes(p));
 
   const outgoing = [...changed, ...deletions];
-  if (!pull && outgoing.length === 0 && previewsAdd.length === 0 && previewsRemove.length === 0) return;
+  if (!pull && outgoing.length === 0 && previewsAdd.length === 0) return;
 
   if (typeof navigator !== "undefined" && navigator.onLine === false) {
     setStatus("offline");
@@ -132,7 +154,6 @@ async function sync(pull: boolean) {
       res = await post({
         lists: outgoing.slice(i, i + CHUNK),
         previewsAdd: last ? previewsAdd : [],
-        previewsRemove: last ? previewsRemove : [],
       });
       if (res === "signed-out") break;
     }
@@ -160,7 +181,14 @@ async function sync(pull: boolean) {
     }
     // The deletions sent are in the account now
     forgetDeleted(deletions.map((d) => d.id).filter((id) => stillDeleted[id] === deleted[id]));
-    writeState({ userId: me, lists, previews: res.previews });
+    // A list or preview this account has is its own, whoever else had it here before
+    writeState({
+      userId: me,
+      lists,
+      previews: res.previews,
+      others: state.others.filter((id) => !(id in lists)),
+      otherPreviews: state.otherPreviews.filter((p) => !res.previews.includes(p)),
+    });
     applySyncedLists(put, remove);
     setUnlockedPreviews(res.previews);
     setStatus("idle");
@@ -237,5 +265,7 @@ export function useListSync(list: Pick<SavedList, "id" | "updatedAt">): ListSync
   if (s === "off") return null;
   const state = readState();
   if (state?.userId === userId && state.lists[list.id] === list.updatedAt) return "synced";
+  // Another account's, from before: it stays in this browser only
+  if (state?.userId === userId && !(list.id in state.lists) && state.others.includes(list.id)) return "local";
   return s === "idle" ? "pending" : s;
 }
