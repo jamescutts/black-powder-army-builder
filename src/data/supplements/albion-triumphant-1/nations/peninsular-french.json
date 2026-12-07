@@ -113,7 +113,7 @@
     },
     {
       "id": "pf-combined-voltigeurs",
-      "name": "Combined Voltiguers",
+      "name": "Combined Voltigeurs",
       "category": "Infantry",
       "type": "Regular Infantry",
       "armament": "Smoothbore Musket",
@@ -148,21 +148,6 @@
     {
       "id": "pf-guard-grenadier-a-cheval",
       "name": "Guard Grenadier à Cheval",
-      "category": "Cavalry",
-      "type": "Regular Cavalry",
-      "armament": "Sabre",
-      "handToHand": "9",
-      "morale": "3",
-      "stamina": "3",
-      "special": [
-        "Reliable",
-        "Heavy Cavalry D3"
-      ],
-      "cost": 58
-    },
-    {
-      "id": "pf-gendarme-elite",
-      "name": "Gendarme d'Elite",
       "category": "Cavalry",
       "type": "Regular Cavalry",
       "armament": "Sabre",
@@ -415,6 +400,25 @@
               }
             ]
           }
+        },
+        {
+          "label": "Combined Grenadier or Voltigeur Battalion, from the brigade's own companies (optional)",
+          "unitIds": [
+            "pf-combined-grenadier",
+            "pf-combined-voltigeurs"
+          ],
+          "min": 0,
+          "max": 2,
+          "unitLimits": [
+            {
+              "unitId": "pf-combined-grenadier",
+              "max": 1
+            },
+            {
+              "unitId": "pf-combined-voltigeurs",
+              "max": 1
+            }
+          ]
         }
       ],
       "options": [
@@ -452,21 +456,21 @@
           "periodOverrides": {
             "early": {
               "limit": {
-                "per": {
+                "share": {
                   "unitIds": [
                     "pf-line"
                   ],
-                  "ratio": 2
+                  "fraction": 0.5
                 }
               }
             },
             "late": {
               "limit": {
-                "per": {
+                "share": {
                   "unitIds": [
                     "pf-line"
                   ],
-                  "ratio": 2
+                  "fraction": 0.5
                 }
               }
             }
@@ -485,11 +489,11 @@
             "Elite 4+"
           ],
           "limit": {
-            "per": {
+            "share": {
               "unitIds": [
                 "pf-line"
               ],
-              "ratio": 2
+              "fraction": 0.5
             }
           },
           "periods": [
@@ -507,11 +511,11 @@
             "Tough Fighters"
           ],
           "limit": {
-            "per": {
+            "share": {
               "unitIds": [
                 "pf-line"
               ],
-              "ratio": 2
+              "fraction": 0.5
             }
           }
         },
@@ -542,7 +546,9 @@
           "label": "Small",
           "cost": -8,
           "appliesTo": [
-            "pf-line"
+            "pf-line",
+            "pf-combined-grenadier",
+            "pf-combined-voltigeurs"
           ],
           "group": "size",
           "size": "small"
@@ -582,9 +588,10 @@
       "commanderUnitId": "pf-brig-cmd",
       "slots": [
         {
-          "label": "Combined Grenadier, or Conscript Line, Battalion",
+          "label": "Combined Grenadier, Combined Voltigeur, or Conscript Line Battalion",
           "unitIds": [
             "pf-combined-grenadier",
+            "pf-combined-voltigeurs",
             "pf-conscript"
           ],
           "min": 2,
@@ -592,9 +599,10 @@
           "mutuallyExclusiveGroups": [
             {
               "unitIds": [
-                "pf-combined-grenadier"
+                "pf-combined-grenadier",
+                "pf-combined-voltigeurs"
               ],
-              "label": "Combined Grenadiers"
+              "label": "Combined battalions"
             },
             {
               "unitIds": [
@@ -633,6 +641,7 @@
           "cost": -8,
           "appliesTo": [
             "pf-combined-grenadier",
+            "pf-combined-voltigeurs",
             "pf-conscript"
           ],
           "group": "size",
@@ -646,7 +655,6 @@
       "min": 0,
       "max": 1,
       "commanderUnitId": "pf-brig-cmd",
-      "note": "If at least 3 infantry brigades are taken",
       "slots": [
         {
           "label": "Young Guard Infantry Battalion",
@@ -659,7 +667,8 @@
       ],
       "requires": {
         "brigadeTypeIds": [
-          "pf-infantry-brigade"
+          "pf-infantry-brigade",
+          "pf-reserve-infantry-brigade"
         ],
         "min": 3
       },
@@ -685,40 +694,53 @@
       "min": 0,
       "max": 3,
       "commanderUnitId": "pf-brig-cmd",
-      "note": "Up to 1 per 2 Infantry Brigades (one in the Early period)",
+      "note": "The book's two kinds: 2-3 Dragoons, with up to one Chasseur regiment in the Early period; or, in the Middle and Late periods, 2-4 Hussars or Chasseurs, with up to one Dragoon regiment in the Middle period. A Vistula Lancer regiment can join either in the Early and Middle periods. The builder doesn't stop a Middle period Dragoon brigade adding a Chasseur regiment, or an Early one of one Dragoon and one Chasseur regiment.",
       "slots": [
         {
-          "label": "Dragoon, Hussar or Chasseur à Cheval, or Vistula Lancer Regiment",
+          "label": "Dragoon Regiment",
           "unitIds": [
-            "pf-dragoon",
-            "pf-line-light-cav",
-            "pf-vistula-lancer"
+            "pf-dragoon"
           ],
-          "min": 2,
+          "min": 0,
+          "max": 3
+        },
+        {
+          "label": "Hussar or Chasseur à Cheval Regiment",
+          "unitIds": [
+            "pf-line-light-cav"
+          ],
+          "min": 0,
           "max": 4,
-          "unitLimits": [
-            {
-              "unitId": "pf-vistula-lancer",
+          "periodOverrides": {
+            "early": {
               "max": 1
             }
+          }
+        },
+        {
+          "label": "Vistula Lancer Regiment (optional, 1 per army)",
+          "unitIds": [
+            "pf-vistula-lancer"
           ],
+          "min": 0,
+          "max": 1,
           "unitCaps": [
             {
               "unitId": "pf-vistula-lancer",
               "armyMax": 1
             }
           ],
-          "unitPeriods": {
-            "pf-vistula-lancer": [
-              "early",
-              "middle"
-            ]
-          }
+          "periods": [
+            "early",
+            "middle"
+          ]
         }
       ],
       "maxRatio": {
         "brigadeTypeIds": [
-          "pf-infantry-brigade"
+          "pf-infantry-brigade",
+          "pf-reserve-infantry-brigade",
+          "pf-young-guard-brigade"
         ],
         "ratio": 2
       },
@@ -814,6 +836,15 @@
             "maxOthers": 0
           }
         }
+      },
+      "maxBattalions": {
+        "max": 5,
+        "min": 2,
+        "countSlotIndices": [
+          0,
+          1
+        ],
+        "noun": "Dragoon, Hussar or Chasseur regiments"
       }
     },
     {
@@ -822,7 +853,6 @@
       "min": 0,
       "max": 1,
       "commanderUnitId": "pf-brig-cmd",
-      "note": "If at least 3 infantry brigades and 1 cavalry brigade are taken",
       "slots": [
         {
           "label": "Guard Cavalry Regiment",
@@ -857,7 +887,9 @@
       "requires": [
         {
           "brigadeTypeIds": [
-            "pf-infantry-brigade"
+            "pf-infantry-brigade",
+            "pf-reserve-infantry-brigade",
+            "pf-young-guard-brigade"
           ],
           "min": 3
         },
@@ -903,7 +935,6 @@
           "max": 1
         }
       ],
-      "note": "Foot batteries up to one per 6 infantry battalions, Horse batteries up to one per 3 cavalry regiments",
       "options": [
         {
           "id": "veteran",
@@ -935,13 +966,13 @@
   "notes": [
     "Pick the list's campaign period (Early 1807-1808, Middle 1809-1811, Late 1812-1814) at the top of the builder: choices from other periods are hidden, and each period's own limits apply. On Any, every period's choices are offered with their periods in their names.",
     "In the Middle period an Infantry Brigade takes Veteran Elite 5+ on any battalions, or Elite 4+ on up to half, not both; the builder doesn't stop you mixing them.",
-    "The Cavalry Brigade is 2-3 Dragoons with up to one Chasseur regiment (Early), or 2-4 Hussars or Chasseurs with up to one Dragoon regiment (Middle), or with none (Late), plus up to one Vistula Lancer regiment in the army (Early, Middle). The builder checks the mix, but in the Early period doesn't stop a brigade that's mostly light cavalry.",
-    "Combined Grenadiers and Voltigeurs: a brigade's battalions can lose their Grenadier/Carabinier companies (and 1 Hand-to-Hand) or Voltigeur companies (and Mixed Formation). Two battalions' companies make a Tiny unit, three a Small unit, four a standard one; a battalion that loses both becomes Small. Not built here, beyond the Reserve brigade's Combined Grenadier battalions.",
-    "Foreign formations: upgrades and downgrades in the Infantry Brigade can stand for Swiss, Irish, Hanoverian, Nassau, Baden, Hesse-Darmstadt and Legion du Midi troops. Italians use the French stat lines without Pas de Charge, which the book prices at 2 points (p. 98).",
+    "Combined Grenadiers and Voltigeurs (p. 107): a brigade's battalions can lose their Grenadier/Carabinier companies (and 1 Hand-to-Hand) or Voltigeur companies (and Mixed Formation). Two battalions' companies make a Tiny unit, three a Small unit, four a standard one, for any Infantry Brigade or brigaded together in the Reserve; a battalion that loses both becomes Small. The combined battalions can be taken, but the parent battalions' losses and the combined battalion's size aren't worked out for you.",
+    "Foreign formations: upgrades and downgrades in the Infantry Brigade can stand for Swiss, Irish, Hanoverian, Nassau, Baden, Hesse-Darmstadt and Legion du Midi troops. Italians use the French stat lines without Pas de Charge (p. 70), which the book prices at 2 points (p. 98). The chapter also gives the Vistula Legion infantry a line of its own (6/3/4/3, Elite 5+, Tough Fighters, p. 71), and has the Neapolitans use the Spanish Line infantry and Light cavalry (p. 71); the list offers neither.",
     "Dismounted Dragoons (p. 68): a Dragoon regiment can start the game dismounted, as a Small infantry unit (4/2/4/3, Skirmish). The book gives no separate cost, so it keeps the Dragoons' points.",
-    "The chapter gives Combined Grenadiers Shooting 4 (p. 66) and Vistula Lancers Reliable (p. 71); the list's table (p. 106) is followed.",
+    "The chapter gives Combined Grenadiers Shooting 4 (p. 66), Vistula Lancers Reliable (p. 71) and Horse Artillery Marauder (p. 69); the list's table (p. 106) is followed.",
     "Half batteries cost half points, rounded up (Foot 14, Horse 11), with the half battery stat line on p. 107 (2-1-1, Stamina 1).",
-    "Named commanders have no official points cost in this supplement; they're priced here at the Divisional Commander cost for their Staff Rating, so adjust as you agree."
+    "Named commanders have no cost of their own in this supplement; they're priced by the book's rule for Staff Ratings (p. 98): SR 7 free, 25 points for each pip above.",
+    "The Cavalry Brigade's \"1 per 2 Infantry brigades\", and the Guard brigades' \"at least 3 infantry brigades\", count every infantry brigade (Infantry, Reserve and Young Guard)."
   ],
   "unitRatioCaps": [
     {
@@ -988,6 +1019,7 @@
     "Skirmish: only Light infantry can adopt skirmish formation; other troops only to enter terrain they couldn't otherwise, or as part of a mixed formation.",
     "Marauders: French Chasseurs à Cheval ignore the distance penalty when given orders.",
     "Heavy Cavalry D1: Dragoons add one to any combat result, rather than between one and three.",
-    "All French infantry: Pas de Charge, Must Form Square, Mixed Formation, and can form skirmish order in terrain they couldn't normally enter."
+    "All French infantry: Pas de Charge, Must Form Square, Mixed Formation, and can form skirmish order in terrain they couldn't normally enter.",
+    "French Column Tactics (p. 73): infantry may bring as many units into contact with an enemy formation as the rules allow, but only one battalion per facing fights (the owner's choice), the rest supporting. If it wins the first round and the enemy breaks or retires, the others in contact get its post-melee options too; from the second round the column loses its +1 save for the formation."
   ]
 }

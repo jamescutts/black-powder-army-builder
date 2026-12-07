@@ -454,13 +454,14 @@
       "category": "Cavalry",
       "type": "Regular Cavalry",
       "armament": "Sabre",
-      "handToHand": "6",
+      "handToHand": "4",
       "morale": "4",
-      "stamina": "3",
+      "stamina": "2",
       "special": [
-        "Wavering"
+        "Wavering",
+        "Small"
       ],
-      "cost": 30
+      "cost": 22
     },
     {
       "id": "pb-royal-arty",
@@ -644,7 +645,7 @@
           ]
         },
         {
-          "label": "Attached Tiny Company: Rifle, or Brunswick Oels (optional, 1 per army)",
+          "label": "Attached Tiny Company: Rifle, or Brunswick Oels (Oels 1 per army)",
           "unitIds": [
             "pb-rifle-coy",
             "pb-brunswick-oels-coy"
@@ -652,10 +653,6 @@
           "min": 0,
           "max": 1,
           "unitCaps": [
-            {
-              "unitId": "pb-rifle-coy",
-              "armyMax": 1
-            },
             {
               "unitId": "pb-brunswick-oels-coy",
               "armyMax": 1
@@ -736,7 +733,8 @@
             "sharedWith": [
               "chasseurs",
               "chasseurs-plain"
-            ]
+            ],
+            "armyWide": true
           },
           "periodOverrides": {
             "early": {
@@ -810,7 +808,8 @@
             },
             "sharedWith": [
               "highlanders-fc"
-            ]
+            ],
+            "armyWide": true
           },
           "periodOverrides": {
             "early": {
@@ -843,7 +842,8 @@
             },
             "sharedWith": [
               "highlanders"
-            ]
+            ],
+            "armyWide": true
           },
           "periodOverrides": {
             "early": {
@@ -880,7 +880,8 @@
           "label": "Veteran, Elite 5+",
           "cost": 8,
           "appliesTo": [
-            "pb-line"
+            "pb-line",
+            "pb-brunswick-light"
           ],
           "group": "veteran",
           "addSpecial": [
@@ -897,7 +898,8 @@
           "label": "Veteran, Elite 4+",
           "cost": 10,
           "appliesTo": [
-            "pb-line"
+            "pb-line",
+            "pb-brunswick-light"
           ],
           "group": "veteran",
           "addSpecial": [
@@ -913,7 +915,9 @@
           "label": "Large",
           "cost": 8,
           "appliesTo": [
-            "pb-line"
+            "pb-line",
+            "pb-brunswick-light",
+            "pb-portuguese-line"
           ],
           "group": "size",
           "size": "large",
@@ -934,7 +938,8 @@
           "cost": -8,
           "appliesTo": [
             "pb-line",
-            "pb-brunswick-light"
+            "pb-brunswick-light",
+            "pb-portuguese-line"
           ],
           "group": "size",
           "size": "small"
@@ -947,7 +952,6 @@
       "min": 0,
       "max": 1,
       "commanderUnitId": "pb-brig-cmd-8",
-      "note": "If at least 2 other British brigades are taken (Infantry, Light or KGL)",
       "slots": [
         {
           "label": "Foot Guard Battalion",
@@ -1040,6 +1044,10 @@
               "max": 1
             },
             {
+              "unitId": "pb-rifle-coys",
+              "max": 2
+            },
+            {
               "unitId": "pb-portuguese-line",
               "max": 1
             }
@@ -1051,7 +1059,27 @@
           },
           "periodOverrides": {
             "middle": {
-              "max": 1
+              "mutuallyExclusiveGroups": [
+                {
+                  "unitIds": [
+                    "pb-rifle-bn"
+                  ],
+                  "label": "Rifle Battalion",
+                  "maxGroups": 1
+                },
+                {
+                  "unitIds": [
+                    "pb-rifle-coys"
+                  ],
+                  "label": "Small Rifle Companies"
+                },
+                {
+                  "unitIds": [
+                    "pb-portuguese-line"
+                  ],
+                  "label": "Portuguese Line"
+                }
+              ]
             }
           }
         }
@@ -1166,7 +1194,6 @@
       "min": 0,
       "max": 20,
       "commanderUnitId": "pb-brig-cmd-8",
-      "note": "One per 2 British brigades (one in the Early period)",
       "slots": [
         {
           "label": "Portuguese Line Infantry Regiment",
@@ -1208,9 +1235,7 @@
           "label": "Large",
           "cost": 8,
           "appliesTo": [
-            "pb-portuguese-line",
-            "pb-cacadores",
-            "pb-loyal-lusitanian"
+            "pb-portuguese-line"
           ],
           "group": "size",
           "size": "large",
@@ -1271,9 +1296,7 @@
           "label": "Small",
           "cost": -8,
           "appliesTo": [
-            "pb-portuguese-line",
-            "pb-cacadores",
-            "pb-loyal-lusitanian"
+            "pb-portuguese-line"
           ],
           "group": "size",
           "size": "small"
@@ -1292,7 +1315,6 @@
       "min": 0,
       "max": 1,
       "commanderUnitId": "pb-brig-cmd-8",
-      "note": "Or a KGL Light Brigade instead",
       "slots": [
         {
           "label": "KGL Line Battalion",
@@ -1379,6 +1401,9 @@
       "periods": [
         "middle",
         "late"
+      ],
+      "excludesBrigadeTypes": [
+        "pb-kgl-light-brigade"
       ]
     },
     {
@@ -1387,7 +1412,6 @@
       "min": 0,
       "max": 1,
       "commanderUnitId": "pb-brig-cmd-8",
-      "note": "Instead of a KGL Brigade",
       "excludesBrigadeTypes": [
         "pb-kgl-brigade"
       ],
@@ -1481,7 +1505,6 @@
       "min": 0,
       "max": 20,
       "commanderUnitId": "pb-brig-cmd-8",
-      "note": "1 per 3 Infantry Brigades (one in the Early period)",
       "slots": [
         {
           "label": "Light Dragoon or Hussar Regiment",
@@ -1494,7 +1517,12 @@
       ],
       "maxRatio": {
         "brigadeTypeIds": [
-          "pb-infantry-brigade"
+          "pb-infantry-brigade",
+          "pb-guards-brigade",
+          "pb-light-brigade",
+          "pb-portuguese-infantry-brigade",
+          "pb-kgl-brigade",
+          "pb-kgl-light-brigade"
         ],
         "ratio": 3
       },
@@ -1514,7 +1542,10 @@
             "Gallop at Anything"
           ],
           "limit": {
-            "max": 1
+            "max": 1,
+            "sharedWith": [
+              "kgl-veteran"
+            ]
           }
         },
         {
@@ -1536,20 +1567,28 @@
           ]
         },
         {
-          "id": "veteran",
-          "label": "Veteran (KGL Hussars)",
-          "cost": 6,
+          "id": "kgl-veteran",
+          "label": "KGL, Veteran",
+          "cost": 8,
           "appliesTo": [
             "pb-light-dragoon-hussar"
           ],
+          "group": "charge",
           "addSpecial": [
+            "Ferocious Charge",
             "Reliable"
+          ],
+          "removeSpecial": [
+            "Gallop at Anything"
           ],
           "statBonus": {
             "handToHand": 1
           },
           "limit": {
-            "max": 1
+            "max": 1,
+            "sharedWith": [
+              "kgl"
+            ]
           },
           "periods": [
             "late"
@@ -1577,9 +1616,8 @@
       "id": "pb-heavy-cavalry-brigade",
       "name": "Heavy Cavalry Brigade",
       "min": 0,
-      "max": 20,
+      "max": 1,
       "commanderUnitId": "pb-brig-cmd-8",
-      "note": "1 per 3 Infantry Brigades",
       "slots": [
         {
           "label": "Dragoon Regiment",
@@ -1601,17 +1639,33 @@
           ]
         },
         {
-          "label": "Household Cavalry (optional)",
+          "label": "Household Cavalry (optional, Late, up to 3 in the army)",
           "unitIds": [
             "pb-household-cavalry"
           ],
           "min": 0,
-          "max": 3
+          "max": 3,
+          "unitPeriods": {
+            "pb-household-cavalry": [
+              "late"
+            ]
+          },
+          "unitCaps": [
+            {
+              "unitId": "pb-household-cavalry",
+              "armyMax": 3
+            }
+          ]
         }
       ],
       "maxRatio": {
         "brigadeTypeIds": [
-          "pb-infantry-brigade"
+          "pb-infantry-brigade",
+          "pb-guards-brigade",
+          "pb-light-brigade",
+          "pb-portuguese-infantry-brigade",
+          "pb-kgl-brigade",
+          "pb-kgl-light-brigade"
         ],
         "ratio": 3
       },
@@ -1660,7 +1714,7 @@
       "commanderUnitId": "pb-brig-cmd-8",
       "slots": [
         {
-          "label": "Portuguese Cavalry Regiment",
+          "label": "Small Portuguese Cavalry Regiment",
           "unitIds": [
             "pb-portuguese-cavalry"
           ],
@@ -1670,14 +1724,14 @@
       ],
       "options": [
         {
-          "id": "small",
-          "label": "Small",
-          "cost": -8,
+          "id": "regular",
+          "label": "Regular size",
+          "cost": 8,
           "appliesTo": [
             "pb-portuguese-cavalry"
           ],
           "group": "size",
-          "size": "small"
+          "size": "standard"
         },
         {
           "id": "steady",
@@ -1720,7 +1774,7 @@
           ]
         }
       ],
-      "note": "One battery per 6 infantry battalions in the army (5 in the Late period). Royal batteries go with a British brigade and Portuguese ones with a Portuguese brigade, so a Portuguese battery needs a Portuguese Infantry Brigade.",
+      "note": "Royal batteries go with a British brigade and Portuguese ones with a Portuguese brigade, so a Portuguese battery needs a Portuguese Infantry Brigade.",
       "options": [
         {
           "id": "veteran-portuguese",
@@ -1774,7 +1828,7 @@
           "max": 1
         }
       ],
-      "note": "One battery per 4 cavalry regiments in the army, attached to a cavalry brigade",
+      "note": "Each battery is attached to a cavalry brigade.",
       "options": [
         {
           "id": "half-battery",
@@ -1792,10 +1846,11 @@
   "notes": [
     "Pick the list's campaign period (Early 1806-1808, Middle 1809-1812, Late 1813-1814) at the top of the builder: choices from other periods are hidden, and each period's own limits apply. On Any, every period's choices are offered with their periods in their names, and the limits are the Middle and Late ones.",
     "Detached Elite Companies: a brigade's Line battalions can lose their Light companies (and Mixed Formation) and/or Grenadier companies (and 1 Hand-to-Hand). Two battalions' companies make a Tiny unit, three a Small unit, four a standard one, for any infantry brigade; a battalion that loses both becomes Small. Not built here.",
-    "Household Cavalry saw little Peninsular action, so the book leaves them out of the lists, but you can take one to three at the listed cost.",
-    "The chapter (p. 48) makes KGL Light Infantry Reliable, Elite 4+; the list's table (p. 99) is followed.",
     "Half batteries cost what the Options boxes take off (Royal 15, Horse 16, Portuguese 13), with the half battery stat line on p. 101 (2-1-1, Stamina 1).",
-    "Named commanders have no official points cost in this supplement; they're priced here at the Divisional Commander cost for their Staff Rating, so adjust as you agree."
+    "Household Cavalry saw little Peninsular action, so the book leaves them out of its lists, but offers one to three in a Late army at the listed cost (p. 101).",
+    "Where the chapters differ from the list's tables, the tables (pp. 99-100) are followed: the chapters make KGL Light Infantry Reliable, Elite 4+ (p. 48), give Rifle Mixed Formation to KGL Line (p. 48), the Battalion of Detachments (p. 44) and the Brunswick Oels (p. 49), and arm the Royal Horse Artillery with Congreve rockets as an alternative (pp. 46-47), none of which the list offers.",
+    "The Light and Highland upgrades' \"one in four battalions\" (Middle and Late) counts the army's Line battalions, as the Early limits count the army; the cavalry brigades' \"1 per 3 Infantry Brigades\" counts every infantry brigade (Infantry, Guards, Light, Portuguese and KGL).",
+    "Named commanders have no cost of their own in this supplement; they're priced by the book's rule for Staff Ratings (p. 98): SR 7 free, 25 points for each pip above."
   ],
   "unitRatioCaps": [
     {
@@ -1845,7 +1900,12 @@
   ],
   "upgradesModelled": true,
   "specialRules": [
-    "All British, Portuguese and Brunswick infantry: Steady Line, First Fire, Cannot Form Attack Column, Mixed Formation, Must Form Square, and can form skirmish order in terrain they couldn't normally enter.",
+    "All British infantry: Must Form Square, Mixed Formation, Cannot Form Attack Column, and skirmish order to enter terrain they couldn't otherwise. Steady Line and First Fire are on each unit's own line (the Rifles have First Fire but not Steady Line).",
+    "Portuguese infantry: the same formations as the British, with Steady Line but not First Fire (p. 51). Brunswick infantry: Must Form Square, without Steady Line or First Fire (p. 49). The list's blanket line (p. 99) gives all three nations Steady Line and First Fire; each unit follows its own table line.",
+    "Steady Line (p. 39): when charged, a formed unit that isn't disordered or shaken can stand and fire as usual, or fire and counter-charge without the closing fire bonus.",
+    "First Fire (p. 73): a unit in line adds +1 to its shooting dice the first time it shoots.",
+    "Cannot Form Attack Column (p. 39): the unit operates in Line or March Column, but can break into skirmish order to enter terrain it couldn't otherwise, form a mixed formation line, and form Attack Column when fighting in or attacking built-up areas.",
+    "Rifle Mixed Formation (p. 39): as Mixed Formation (Black Powder p. 78), but the skirmishers shoot as rifles.",
     "Skirmish: only the Riflemen, Light infantry and Caçadores can adopt skirmish formation; other troops only to enter terrain they couldn't otherwise, or as part of a mixed formation.",
     "Gallop at Anything: +1 to Charge orders and Ferocious Charge, but the unit must make a breakthrough move if allowed, even off the table; British cavalry suffer +2 to their Command roll when they leave the table like this.",
     "Heavy Cavalry D1: Dragoons add one to any combat result, rather than between one and three.",

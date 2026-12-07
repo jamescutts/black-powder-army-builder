@@ -23,7 +23,7 @@
       "side": "Anglo-Allied",
       "summary": "Opened the battle on the right, storming the heights of La Puebla with Morillo's Spaniards and holding them against Gazan's counter-attacks.",
       "notes": [
-        "Cadogan's brigade had two Highland battalions, the 71st and 92nd, where the list allows one in four, which shows as a historical departure. Cadogan was killed on the heights.",
+        "Cadogan's brigade had two Highland battalions, the 71st and 92nd. Cadogan was killed on the heights.",
         "Each brigade had a company of the 5/60th; one is shown, the list allowing one in an army.",
         "Commanders are at Staff Rating 8, the default for historical forces."
       ],
@@ -531,7 +531,6 @@
       "side": "Anglo-Allied",
       "summary": "Tired of waiting for Dalhousie, Picton led his division over the bridge of Mendoza and into the French centre, carrying the knoll of Ariñez.",
       "notes": [
-        "The list allows one Highland or Light battalion in four, so a brigade of three may have none; where one had a Highland or Light regiment, that shows as a historical departure.",
         "Picton is the book's named commander.",
         "Commanders are at Staff Rating 8, the default for historical forces, except the book's named Major-General Sir Thomas Picton, with his own rating."
       ],
@@ -646,7 +645,7 @@
       "side": "Anglo-Allied",
       "summary": "Came up late through the hills and crossed the Zadorra behind Picton to join the attack on the French centre.",
       "notes": [
-        "Grant's brigade had two Light battalions in four where the list allows one, which shows as a historical departure.",
+        "Grant's two Light battalions and the Chasseurs Britannique, where the list allows one Light battalion in four Line battalions, show as a historical departure.",
         "Commanders are at Staff Rating 8, the default for historical forces."
       ],
       "command": [
@@ -1316,15 +1315,24 @@
           "units": [
             {
               "unit": "pb-portuguese-cavalry",
-              "name": "1st Dragoons"
+              "name": "1st Dragoons",
+              "options": [
+                "regular"
+              ]
             },
             {
               "unit": "pb-portuguese-cavalry",
-              "name": "11th Dragoons"
+              "name": "11th Dragoons",
+              "options": [
+                "regular"
+              ]
             },
             {
               "unit": "pb-portuguese-cavalry",
-              "name": "12th Dragoons"
+              "name": "12th Dragoons",
+              "options": [
+                "regular"
+              ]
             }
           ]
         },
@@ -1831,7 +1839,7 @@
       "side": "French",
       "summary": "Gazan's cavalry, which covered the army's retreat as its infantry broke.",
       "notes": [
-        "Each division's two brigades are shown as one. Cavalry without the infantry brigades it's allowed by shows as a historical departure.",
+        "Each division's two brigades are shown as one, so Tilly's and Digeon's have four Dragoon regiments each, where the list's Cavalry Brigade takes three at most. That and cavalry without the infantry brigades it's allowed by show as historical departures.",
         "Commanders are at Staff Rating 8, the default for historical forces."
       ],
       "command": [
@@ -2382,6 +2390,7 @@
       "summary": "The cavalry of the two northern armies, which covered Reille's withdrawal from the Zadorra.",
       "notes": [
         "Trelliard's and Avy's divisions of the Army of the Centre are left out. Cavalry without the infantry brigades it's allowed by shows as a historical departure.",
+        "Four Dragoon regiments in Boyer's brigade, where the list's Cavalry Brigade takes three at most, show as a historical departure.",
         "Commanders are at Staff Rating 8, the default for historical forces."
       ],
       "command": [

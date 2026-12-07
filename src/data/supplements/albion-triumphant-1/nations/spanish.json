@@ -286,7 +286,7 @@
       "id": "sp-vanguard-brigade",
       "name": "Vanguard Brigade",
       "min": 0,
-      "max": 2,
+      "max": 1,
       "commanderUnitId": "sp-brig-cmd",
       "slots": [
         {
@@ -434,7 +434,7 @@
           "max": 0,
           "regiment": {
             "label": "Line Infantry Regiment",
-            "min": 0,
+            "min": 1,
             "max": 3,
             "slots": [
               {
@@ -446,25 +446,6 @@
                 "max": 3
               }
             ]
-          },
-          "periodOverrides": {
-            "early": {
-              "regiment": {
-                "label": "Line Infantry Regiment",
-                "min": 1,
-                "max": 3,
-                "slots": [
-                  {
-                    "label": "Line Infantry Battalion",
-                    "unitIds": [
-                      "sp-line"
-                    ],
-                    "min": 1,
-                    "max": 3
-                  }
-                ]
-              }
-            }
           }
         },
         {
@@ -473,13 +454,7 @@
             "sp-grenadier"
           ],
           "min": 0,
-          "max": 1,
-          "unitCaps": [
-            {
-              "unitId": "sp-grenadier",
-              "armyMax": 4
-            }
-          ]
+          "max": 1
         },
         {
           "label": "Militia Battalions (optional)",
@@ -516,7 +491,6 @@
           }
         }
       ],
-      "note": "1-3 Line regiments; a Middle or Late period commander can have one brigade of just the additional battalions",
       "options": [
         {
           "id": "hand-to-hand",
@@ -582,6 +556,125 @@
       ]
     },
     {
+      "id": "sp-additional-brigade",
+      "name": "Infantry Brigade of Additional Troops",
+      "min": 0,
+      "max": 1,
+      "commanderUnitId": "sp-brig-cmd-7",
+      "note": "A Middle or Late period army's one Infantry Brigade without Line Infantry regiments, of just the additional battalions (p. 111).",
+      "periods": [
+        "middle",
+        "late"
+      ],
+      "maxBattalions": {
+        "max": 4,
+        "min": 1
+      },
+      "slots": [
+        {
+          "label": "Grenadier Battalion (optional, max 4 in army)",
+          "unitIds": [
+            "sp-grenadier"
+          ],
+          "min": 0,
+          "max": 1
+        },
+        {
+          "label": "Militia Battalions (optional)",
+          "unitIds": [
+            "sp-militia"
+          ],
+          "min": 0,
+          "max": 2,
+          "periods": [
+            "early",
+            "middle"
+          ],
+          "periodOverrides": {
+            "middle": {
+              "max": 1
+            }
+          }
+        },
+        {
+          "label": "Light Battalions (optional)",
+          "unitIds": [
+            "sp-light"
+          ],
+          "min": 0,
+          "max": 2,
+          "periods": [
+            "early",
+            "middle"
+          ],
+          "periodOverrides": {
+            "early": {
+              "max": 1
+            }
+          }
+        }
+      ],
+      "options": [
+        {
+          "id": "hand-to-hand",
+          "label": "+1 Hand-to-Hand",
+          "cost": 2,
+          "appliesTo": [
+            "sp-grenadier",
+            "sp-light"
+          ],
+          "statBonus": {
+            "handToHand": 1
+          }
+        },
+        {
+          "id": "steady",
+          "label": "Not Wavering",
+          "cost": 6,
+          "appliesTo": [
+            "sp-militia"
+          ],
+          "removeSpecial": [
+            "Wavering"
+          ],
+          "periods": [
+            "middle",
+            "late"
+          ]
+        },
+        {
+          "id": "reliable",
+          "label": "Not Unreliable",
+          "cost": 3,
+          "appliesTo": [
+            "sp-grenadier"
+          ],
+          "removeSpecial": [
+            "Unreliable"
+          ],
+          "periods": [
+            "late"
+          ]
+        },
+        {
+          "id": "small",
+          "label": "Small",
+          "cost": -8,
+          "appliesTo": [
+            "sp-grenadier",
+            "sp-militia",
+            "sp-light"
+          ],
+          "group": "size",
+          "size": "small",
+          "periods": [
+            "middle",
+            "late"
+          ]
+        }
+      ]
+    },
+    {
       "id": "sp-guard-infantry-brigade",
       "name": "Guard Infantry Brigade",
       "min": 0,
@@ -632,7 +725,6 @@
       "min": 0,
       "max": 3,
       "commanderUnitId": "sp-brig-cmd-7",
-      "note": "Up to 1 per 3 Infantry Brigades",
       "slots": [
         {
           "label": "Light Cavalry Regiment (optional)",
@@ -661,7 +753,10 @@
       ],
       "maxRatio": {
         "brigadeTypeIds": [
-          "sp-infantry-brigade"
+          "sp-infantry-brigade",
+          "sp-additional-brigade",
+          "sp-vanguard-brigade",
+          "sp-guard-infantry-brigade"
         ],
         "ratio": 3
       },
@@ -741,13 +836,13 @@
             }
           ]
         }
-      ],
-      "note": "Up to two batteries (one per 6 infantry battalions) and one Horse battery (one per 6 cavalry regiments)"
+      ]
     }
   ],
   "notes": [
     "Pick the list's campaign period (Early 1807-1809, Middle 1810-1812, Late 1813-1814) at the top of the builder: choices from other periods are hidden, and each period's own limits apply. On Any, every period's choices are offered with their periods in their names.",
-    "The chapter makes Light Infantry Shooting 2 (p. 56) and Guard Light Cavalry 6/-/4/3 without Elite 5+ (p. 57), and adds Guerrillas, which the list doesn't offer; the list's table (p. 110) is followed."
+    "The chapter makes Light Infantry Shooting 2 (p. 56) and Guard Light Cavalry 6/-/4/3 without Elite 5+ (p. 57), and adds Guerrillas, which the list doesn't offer; the list's table (p. 110) is followed.",
+    "The Cavalry Brigade's \"up to 1 per 3 Infantry Brigades\" counts every infantry brigade (Infantry, Additional Troops, Vanguard and Guard)."
   ],
   "specialRules": [
     "A la Muerte: Spanish batteries that take a break test from shooting casualties only break on a 4 or less.",
@@ -783,5 +878,14 @@
       "label": "Horse Artillery batteries"
     }
   ],
-  "upgradesModelled": true
+  "upgradesModelled": true,
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "sp-grenadier"
+      ],
+      "max": 4,
+      "label": "Grenadier battalions"
+    }
+  ]
 }

@@ -45,6 +45,8 @@ def sp_guns(name, unit="sp-artillery"):
 SP_BRIGADES = "Nafziger lists each division's units without brigades; the brigades here are ours, grouping its regiments as the list builds them."
 SP_CAV = "The Spanish cavalry regiments were mere squadrons, a hundred or so men, so they are Small; a cavalry brigade of them, short of the heavy regiments it needs, shows as a historical departure."
 CAVALRY_ONLY = "Cavalry on its own has no infantry brigades for its brigades to go with, which shows as a historical departure."
+EARLY_LIGHT_CAV = ("{}, where the list's Early Cavalry Brigade is of Dragoons with at most one Chasseur regiment, "
+                   "show as a historical departure.")
 
 
 # ================================================================ Medina de Rioseco, 14 July 1808
@@ -55,7 +57,7 @@ LASALLE = force("medina-lasalle", PF, "Lasalle's Division", "Bessières's Corps 
                  pf_bde("Sabatier's Brigade", "Gén. de Brigade Sabatier", [pf_regiment("17th Provisional", 2), pf_regiment("18th Provisional", 2)]),
                  pf_battery("Foot Battery")],
                 command=[cmd("pf-div-cmd", "Gén. de Division Lasalle")],
-                notes=["After Nafziger. The provisional regiments were raw conscript battalions, soon merged into the 120th Line; mark them Unreliable if you like."])
+                notes=["After Nafziger. The provisional regiments were raw conscript battalions, soon merged into the 120th Line; mark them Unreliable if you like.", EARLY_LIGHT_CAV.format("Lasalle's two Chasseur regiments")])
 
 MERLE = force("medina-merle", PF, "Merle's Division", "Bessières's Corps of the Western Pyrenees", "French",
               "Turned the Spanish left on the Monclin heights and then, with the Guard's fusiliers, drove into the gap between Blake's and Cuesta's armies, breaking Blake's line.",
@@ -74,7 +76,7 @@ MOUTON = force("medina-mouton", PF, "Mouton's Division", "Bessières's Corps of 
                 pf_battery("Foot Battery")],
                command=[cmd("pf-div-cmd", "Gén. de Division Mouton")],
                notes=["After Nafziger, who doesn't give Rey's battalions; one each is shown.",
-                      "The provisional squadron of cuirassiers and carabiniers is shown as the list's Dragoons, as a cavalry brigade of one, below the two regiments it needs; both that and Rey's two Light regiments show as historical departures."])
+                      "The provisional squadron of cuirassiers and carabiniers is shown as the list's Dragoons, as a cavalry brigade of one, below the two regiments it needs, which shows as a historical departure."])
 
 GUARD_BURGOS = force("medina-guard", PF, "The Guard Detachment", "From the garrison of Burgos", "French",
                      "Two battalions of the Imperial Guard's fusiliers with small detachments of Guard cavalry, brought from Burgos. They followed Merle into the gap in the Spanish centre.",
@@ -153,7 +155,7 @@ FRESIA = force("bailen-fresia", PF, "Fresia's Cavalry", "4th Division, Dupont's 
                 pf_cav("Boussart's Brigade", "Gén. de Brigade Boussart", [("6th Provisional", "Dragons"), ("2nd Provisional Cuirassiers,", "Dragons")]),
                 pf_battery("Horse Battery", "pf-horse-arty")],
                command=[cmd("pf-div-cmd", "Gén. de Division Fresia")],
-               notes=["After Nafziger. The 2nd Provisional Cuirassiers, from Gobert's division, fought here and are shown as the list's Dragoons with Boussart.", CAVALRY_ONLY])
+               notes=["After Nafziger. The 2nd Provisional Cuirassiers, from Gobert's division, fought here and are shown as the list's Dragoons with Boussart.", CAVALRY_ONLY, EARLY_LIGHT_CAV.format("Dupré's two Chasseur regiments")])
 
 VEDEL = force("bailen-vedel", PF, "Vedel's Division", "2nd Division, Dupont's Corps", "French",
               "Left behind at La Carolina, it came up on the Spanish rear only in the afternoon, after Dupont had asked for terms, and was included in the capitulation.",
@@ -245,7 +247,7 @@ BUSSACO_AL = [
            pb_battery("6-pdr Battery")],
           command=[cmd("pb-div-cmd", "Lt-Gen Sir Brent Spencer")],
           notes=["After Nafziger, who gives Sherbrooke; Spencer commanded the division at Bussaco.",
-                 "A KGL brigade of four battalions, where the list's has three at most, and Highland battalions in small brigades, show as historical departures."]),
+                 "A KGL brigade of four battalions, where the list's has three at most, shows as a historical departure."]),
     force("bussaco-hill", PB, "Hill's 2nd Division", "Wellington's army", AP,
           "On the far right of the ridge, out of the fighting, until Hill sent battalions north along the crest to help Leith.",
           [pb_bde("Stewart's Brigade", "Maj-Gen William Stewart", [line("1/3rd Foot (Buffs)"), line("2/31st Foot"), line("2/48th Foot"), line("2/66th Foot"), rifles()]),

@@ -666,14 +666,15 @@ function rulesIssues(nation: Nation, roster: RosterState): ValidationIssue[] {
   }
 
   // ─── Brigade types that can't be taken together (Prussia 1815: Cavalry or Landwehr Cavalry) ──
+  // Either type may name the other, so a pair is found from both sides and reported once
+  const taken = (id: string) => roster.brigadeInstances.some((bi) => bi.brigadeTypeId === id);
   for (const bt of nation.brigades) {
-    if (!bt.excludesBrigadeTypes || !roster.brigadeInstances.some((bi) => bi.brigadeTypeId === bt.id)) continue;
-    const clash = nation.brigades.find(
-      (other) => bt.excludesBrigadeTypes!.includes(other.id) && roster.brigadeInstances.some((bi) => bi.brigadeTypeId === other.id)
-    );
-    // Reported once for the pair
-    if (clash && bt.id < clash.id) {
-      issues.push({ level: "error", message: `${bt.name} and ${clash.name} can't be taken together; choose one or the other` });
+    if (!taken(bt.id)) continue;
+    for (const other of nation.brigades) {
+      const excluded = bt.excludesBrigadeTypes?.includes(other.id) || other.excludesBrigadeTypes?.includes(bt.id);
+      if (excluded && bt.id < other.id && taken(other.id)) {
+        issues.push({ level: "error", message: `${bt.name} and ${other.name} can't be taken together; choose one or the other` });
+      }
     }
   }
 

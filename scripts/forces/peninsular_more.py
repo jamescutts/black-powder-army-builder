@@ -78,7 +78,7 @@ CORUNNA = {
                pb_bde("Craufurd's Brigade", "Brig-Gen Catlin Craufurd", [line("1/36th Foot"), highland("1/71st Highlanders"), highland("1/92nd Highlanders")]),
                pb_battery("Wilmot's Battery")],
               command=[cmd("pb-div-cmd", "Lt-Gen the Hon John Hope")],
-              notes=["Craufurd's brigade had two Highland battalions, the 71st and 92nd, where the list allows one in four, which shows as a historical departure."]),
+              notes=[]),
         force("corunna-paget", PB, "Paget's Reserve", "Moore's army", AP,
               "The army's rearguard through the retreat, it came forward round the British right to meet Mermet's flanking brigade and the French cavalry and drove them back.",
               [pb_bde("Anstruther's Brigade", "Brig-Gen Robert Anstruther", [line("20th Foot"), light("1/52nd Light Infantry"), u("pb-rifle-coys", "1/95th Rifles")]),
@@ -112,7 +112,7 @@ CORUNNA = {
                       [("1er", "Hussards"), ("22e", "Chasseurs"), ("Hanoverian", "Chasseurs"), ("8e", "Dragons")]),
                pf_battery("Horse Battery", "pf-horse-arty")],
               command=[cmd("pf-div-cmd", "Gén. de Division Lahoussaye")],
-              notes=["Cavalry without the infantry brigades it's allowed by shows as a historical departure. Lorge's dragoon division, also with the corps, is left out."]),
+              notes=["Cavalry without the infantry brigades it's allowed by shows as a historical departure. Lorge's dragoon division, also with the corps, is left out.", "Four Dragoon regiments in Lahoussaye's division, where the list's Cavalry Brigade takes three at most, show as a historical departure."]),
     ],
 }
 
@@ -272,7 +272,7 @@ SALAMANCA = {
                pt_bde("Collins's Portuguese Brigade", "Col Richard Collins", ["7th Line", "19th Line"], "2nd Caçadores"),
                pb_battery("May's Battery")],
               command=[cmd("pb-div-cmd", "Maj-Gen John Hope")],
-              notes=["De Bernewitz's brigade had two Light battalions in three where the list allows one in four, which shows as a historical departure.", PT2]),
+              notes=["De Bernewitz's two Light battalions and the Chasseurs Britannique, where the list allows one Light battalion in four Line battalions, show as a historical departure.", PT2]),
         force("salamanca-light", PB, "The Light Division", "Wellington's army", AP,
               "On the far left, facing Foy, it pressed the French right as the army broke and harried the retreat.",
               [bde("pb-light-brigade", "Barnard's Brigade", "Lt-Col Andrew Barnard",
@@ -304,7 +304,7 @@ SALAMANCA = {
                    [u("pb-light-dragoon-hussar", "11th Light Dragoons"), u("pb-light-dragoon-hussar", "12th Light Dragoons"), u("pb-light-dragoon-hussar", "16th Light Dragoons")]),
                bde("pb-light-cavalry-brigade", "Alten's Brigade", "Maj-Gen Victor von Alten", [u("pb-light-dragoon-hussar", "14th Light Dragoons"), kgl("1st Hussars KGL")]),
                bde("pb-portuguese-cavalry-brigade", "D'Urban's Portuguese", "Brig-Gen Benjamin D'Urban",
-                   [u("pb-portuguese-cavalry", "1st Dragoons"), u("pb-portuguese-cavalry", "11th Dragoons")]),
+                   [u("pb-portuguese-cavalry", "1st Dragoons", options=["regular"]), u("pb-portuguese-cavalry", "11th Dragoons", options=["regular"])]),
                bde("pb-horse-artillery", "McDonald's Troop RHA", units=[u("pb-royal-horse-arty", "McDonald's Troop RHA")])],
               command=[cmd("pb-div-cmd", "Lt-Gen Sir Stapleton Cotton")],
               notes=["Cavalry on its own has no infantry brigades for its brigades to go with, which shows as a historical departure."]),
@@ -345,7 +345,7 @@ SALAMANCA = {
                pf_cav("Boyer's Dragoons", "Gén. de Brigade Boyer", [("6e", "Dragons"), ("11e", "Dragons"), ("15e", "Dragons"), ("25e", "Dragons")]),
                pf_battery("Horse Battery", "pf-horse-arty")],
               command=[cmd("pf-div-cmd", "Gén. de Brigade Boyer")],
-              notes=["Several of these regiments had only one or two squadrons; the 28th Chasseurs (one squadron) could be Small. Cavalry without the infantry brigades it's allowed by shows as a historical departure."]),
+              notes=["Several of these regiments had only one or two squadrons; the 28th Chasseurs (one squadron) could be Small. Cavalry without the infantry brigades it's allowed by shows as a historical departure.", "Four Dragoon regiments in Boyer's brigade, where the list's Cavalry Brigade takes three at most, show as a historical departure."]),
     ],
 }
 
@@ -365,7 +365,7 @@ VITORIA = {
                pt_bde("Ashworth's Portuguese Brigade", "Brig-Gen Charles Ashworth", ["6th Line", "18th Line"], "6th Caçadores"),
                pb_battery("Maxwell's Battery")],
               command=[cmd("pb-div-cmd", "Lt-Gen Sir William Stewart")],
-              notes=["Cadogan's brigade had two Highland battalions, the 71st and 92nd, where the list allows one in four, which shows as a historical departure. Cadogan was killed on the heights.",
+              notes=["Cadogan's brigade had two Highland battalions, the 71st and 92nd. Cadogan was killed on the heights.",
                      "Each brigade had a company of the 5/60th; one is shown, the list allowing one in an army."]),
         force("vitoria-silveira", PB, "Silveira's Portuguese Division", "Right Column (Hill)", AL,
               "Hill's Portuguese division, following the 2nd Division along the Puebla heights and the valley below.",
@@ -416,7 +416,7 @@ VITORIA = {
                pt_bde("Le Cor's Portuguese Brigade", "Maj-Gen Frederico Le Cor", ["7th Line", "19th Line"], "2nd Caçadores"),
                pb_battery("Cairnes's Battery")],
               command=[cmd("pb-div-cmd", "Lt-Gen the Earl of Dalhousie")],
-              notes=["Grant's brigade had two Light battalions in four where the list allows one, which shows as a historical departure."]),
+              notes=["Grant's two Light battalions and the Chasseurs Britannique, where the list allows one Light battalion in four Line battalions, show as a historical departure."]),
         force("vitoria-howard", PB, "Howard's 1st Division", "Left Column (Graham)", AL,
               "With Graham's column, which came down on the French right and the Bayonne road, their line of retreat, around Gamarra.",
               [bde("pb-guards-brigade", "Stopford's Guards Brigade", "Maj-Gen the Hon Edward Stopford",
@@ -465,7 +465,7 @@ VITORIA = {
                bde("pb-light-cavalry-brigade", "Alten's Brigade", "Maj-Gen Victor von Alten", [u("pb-light-dragoon-hussar", "14th Light Dragoons"), kgl("1st Hussars KGL")]),
                bde("pb-light-cavalry-brigade", "Anson's Brigade", "Maj-Gen George Anson", [u("pb-light-dragoon-hussar", "12th Light Dragoons"), u("pb-light-dragoon-hussar", "16th Light Dragoons")]),
                bde("pb-portuguese-cavalry-brigade", "D'Urban's Portuguese", "Brig-Gen Benjamin D'Urban",
-                   [u("pb-portuguese-cavalry", "1st Dragoons"), u("pb-portuguese-cavalry", "11th Dragoons"), u("pb-portuguese-cavalry", "12th Dragoons")]),
+                   [u("pb-portuguese-cavalry", "1st Dragoons", options=["regular"]), u("pb-portuguese-cavalry", "11th Dragoons", options=["regular"]), u("pb-portuguese-cavalry", "12th Dragoons", options=["regular"])]),
                bde("pb-horse-artillery", "Gardiner's Troop RHA", units=[u("pb-royal-horse-arty", "Gardiner's Troop RHA")])],
               command=[cmd("pb-div-cmd", "Col Colquhoun Grant")],
               notes=["Cavalry on its own has no infantry brigades for its brigades to go with, which shows as a historical departure."]),
@@ -491,7 +491,7 @@ VITORIA = {
                pf_cav("Digeon's Dragoons", "Gén. de Division Digeon", [("5e", "Dragons"), ("12e", "Dragons"), ("16e", "Dragons"), ("21e", "Dragons")]),
                pf_battery("Horse Battery", "pf-horse-arty")],
               command=[cmd("pf-div-cmd", "Gén. de Division Tilly")],
-              notes=["Each division's two brigades are shown as one. Cavalry without the infantry brigades it's allowed by shows as a historical departure."]),
+              notes=["Each division's two brigades are shown as one, so Tilly's and Digeon's have four Dragoon regiments each, where the list's Cavalry Brigade takes three at most. That and cavalry without the infantry brigades it's allowed by show as historical departures."]),
         fr_div("vitoria-darmagnac", "Darmagnac's Division", "1st Division, Army of the Centre (d'Erlon)", "Gén. de Division Darmagnac",
                [("Chassé's Brigade", "Gén. de Brigade Chassé", [R("28e", 2), R("75e", 2)]),
                 ("Neuenstein's German Brigade", "Gén. de Brigade Neuenstein", [R("2nd Nassau", 2, "Infantry"), R("4th Baden", 2, "Infantry"), R("Frankfurt", 1, "Infantry")])],
@@ -513,17 +513,13 @@ VITORIA = {
                pf_cav("Boyer's Dragoons", "Gén. de Brigade Boyer", [("6e", "Dragons"), ("11e", "Dragons"), ("15e", "Dragons"), ("25e", "Dragons")]),
                pf_battery("Horse Battery", "pf-horse-arty")],
               command=[cmd("pf-div-cmd", "Gén. de Division Mermet")],
-              notes=["Trelliard's and Avy's divisions of the Army of the Centre are left out. Cavalry without the infantry brigades it's allowed by shows as a historical departure."]),
+              notes=["Trelliard's and Avy's divisions of the Army of the Centre are left out. Cavalry without the infantry brigades it's allowed by shows as a historical departure.", "Four Dragoon regiments in Boyer's brigade, where the list's Cavalry Brigade takes three at most, show as a historical departure."]),
     ],
 }
 
 # Departures the forces' own notes don't already explain
-SMALL_BRIGADE = ("The list allows one Highland or Light battalion in four, so a brigade of three may have none; "
-                 "where one had a Highland or Light regiment, that shows as a historical departure.")
 HORSE_GUNS = "The list allows horse artillery by the cavalry taken, so a horse troop with an infantry division shows as a historical departure."
 EXTRA_NOTES = {
-    "corunna-baird": [SMALL_BRIGADE], "corunna-paget": [SMALL_BRIGADE], "corunna-fraser": [SMALL_BRIGADE],
-    "salamanca-pakenham": [SMALL_BRIGADE], "vitoria-picton": [SMALL_BRIGADE],
     "talavera-mackenzie": [ARTILLERY], "talavera-campbell": [ARTILLERY],
     "salamanca-light": [HORSE_GUNS], "vitoria-light": [HORSE_GUNS],
 }
