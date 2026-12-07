@@ -6,9 +6,10 @@ import { campaignHref } from "@/lib/forces";
 import { artStyle } from "./artStyle";
 import { CommunityBadge } from "./CommunityBadge";
 
-function CampaignArt({ art }: { art: HistoricalCampaign["art"] }) {
+/** A campaign's painting across the top of its card; `short` for a shallower strip of it, as on the home page */
+export function CampaignArt({ art, short }: { art: HistoricalCampaign["art"]; short?: boolean }) {
   return (
-    <div className="home-card-photo" data-empty={!art || undefined}>
+    <div className="home-card-photo" data-short={short || undefined} data-empty={!art || undefined}>
       {art && (
         <img src={art.src} alt={`${art.title}, ${art.artist}`} loading="lazy" style={artStyle(art)} />
       )}

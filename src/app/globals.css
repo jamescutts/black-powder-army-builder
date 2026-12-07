@@ -2552,6 +2552,11 @@ a.app-list-row:active {
   border-bottom: 1px solid var(--mantine-color-default-border);
 }
 
+/* A shallower strip of the painting, for the home page's compact campaign cards */
+.home-card-photo[data-short] {
+  aspect-ratio: 3 / 1;
+}
+
 .home-card-photo img {
   display: block;
   width: 100%;

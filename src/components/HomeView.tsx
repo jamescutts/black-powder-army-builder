@@ -17,7 +17,7 @@ import { ARTWORK } from "@/data/artwork";
 import { artStyle } from "./artStyle";
 import { useInstallApp } from "@/components/InstallApp";
 import { AppCallout } from "@/components/AppCallout";
-import { CampaignSides } from "@/components/CampaignCard";
+import { CampaignArt, CampaignSides } from "@/components/CampaignCard";
 import type { CampaignSummary } from "@/data/battles";
 import { campaignHref, HISTORICAL_FORCES_PATH } from "@/lib/forces";
 import { listSaved, LISTS_CHANGED_EVENT } from "@/lib/storage";
@@ -376,23 +376,26 @@ function RulesetCard({ r, books }: { r: HomeRuleset; books: HomeSupplement[] }) 
   );
 }
 
-/** A campaign in a line or two: name, dates and sides' flags, opening its page */
+/** A campaign in brief: a strip of its painting, then its name, dates and sides' flags, opening its page */
 function CampaignTile({ c }: { c: CampaignSummary }) {
   return (
-    <Card withBorder radius="md" padding="md" className="picker-card home-card saved-list-card">
-      <Link href={campaignHref(c.id)} className="saved-list-link">
-        <Text ff="heading" fw={600} fz="lg" lh={1.25} c="brown.8">
-          {c.name}
+    <Card withBorder radius="md" padding={0} className="picker-card home-card saved-list-card">
+      <CampaignArt art={c.art} short />
+      <Stack gap={2} p="md" style={{ flex: 1 }}>
+        <Link href={campaignHref(c.id)} className="saved-list-link">
+          <Text ff="heading" fw={600} fz="lg" lh={1.25} c="brown.8">
+            {c.name}
+          </Text>
+        </Link>
+        <Text size="sm" fw={600} c="dimmed">
+          {c.dates}
         </Text>
-      </Link>
-      <Text size="sm" fw={600} c="dimmed">
-        {c.dates}
-      </Text>
-      {c.sides && (
-        <Box mt="sm">
-          <CampaignSides sides={c.sides} />
-        </Box>
-      )}
+        {c.sides && (
+          <Box mt="auto" pt="sm">
+            <CampaignSides sides={c.sides} />
+          </Box>
+        )}
+      </Stack>
     </Card>
   );
 }
