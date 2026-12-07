@@ -523,6 +523,7 @@ body {
   }
 
   .site-header .site-search-button,
+  .site-header .site-account-button,
   .site-header .offline-pill {
     @mixin app {
       order: 1;
@@ -1508,6 +1509,44 @@ button.add-row:focus-visible {
 @media (min-width: 48em) {
   .site-header .site-search-button {
     min-width: 200px;
+  }
+}
+
+/* Sign in, or your account once signed in: a button beside search, matching it */
+.site-header .site-account-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+  height: 34px;
+  padding: 0 10px;
+  border-radius: var(--mantine-radius-md);
+  color: #f2ecd6;
+  border: 1px solid rgba(242, 236, 214, 0.28);
+  background: rgba(242, 236, 214, 0.06);
+  font-size: var(--mantine-font-size-sm);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.site-header .site-account-button:hover,
+.site-header .site-account-button[data-active] {
+  background: rgba(242, 236, 214, 0.14);
+}
+
+.site-header .site-account-button[data-active] {
+  border-color: rgba(242, 236, 214, 0.55);
+}
+
+.site-header .site-account-button:focus-visible {
+  outline: 2px solid #f2ecd6;
+  outline-offset: 2px;
+}
+
+/* On a phone it's the icon alone, as search is */
+@media (max-width: 47.99em) {
+  .site-account-label {
+    display: none;
   }
 }
 

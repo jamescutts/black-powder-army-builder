@@ -20,7 +20,7 @@ const NAV: { href: string; label: string; short?: string; wide?: boolean }[] = [
 
 /**
  * A dark ink band across the top: the site name (the same on every page, in the script face), tagline,
- * an Offline pill while there's no connection, and search, then the main menu below, which shows where you are, with My armies at its far end.
+ * an Offline pill while there's no connection, search and your account, then the main menu below, which shows where you are, with My armies at its far end.
  */
 export function SiteHeader() {
   const pathname = usePathname();
@@ -50,6 +50,18 @@ export function SiteHeader() {
             Offline<span className="offline-pill-more"> · your armies are saved on this device</span>
           </span>
           <SiteSearch />
+          {/* Your account sits with search rather than in the menu: it's about you, not a part of the site */}
+          <Link
+            href={session ? "/account" : "/sign-in"}
+            className="site-account-button"
+            data-active={pathname.startsWith("/account") || undefined}
+            aria-current={pathname === "/account" ? "page" : undefined}
+            aria-label={session ? `Account (${session.user.email})` : "Sign in"}
+            title={session ? session.user.email : undefined}
+          >
+            <IconUserCircle size={18} aria-hidden />
+            <span className="site-account-label">{session ? "Account" : "Sign in"}</span>
+          </Link>
         </div>
 
         <nav aria-label="Main" className="topnav">
@@ -90,17 +102,6 @@ export function SiteHeader() {
                 {savedCount}
               </span>
             )}
-          </Link>
-          <Link
-            href={session ? "/account" : "/sign-in"}
-            className="topnav-link"
-            data-active={pathname.startsWith("/account") || undefined}
-            aria-current={pathname === "/account" ? "page" : undefined}
-            aria-label={session ? `Account (${session.user.email})` : "Sign in"}
-            title={session ? session.user.email : undefined}
-          >
-            <IconUserCircle size={18} aria-hidden style={{ verticalAlign: "-4px" }} />
-            <span className="topnav-label-full"> {session ? "Account" : "Sign in"}</span>
           </Link>
         </nav>
       </div>
