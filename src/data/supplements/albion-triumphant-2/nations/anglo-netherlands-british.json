@@ -494,7 +494,7 @@
       "cost": 25,
       "special": [
         "Headstrong",
-        "+1 combat attack",
+        "+1 combat attack where his force charged",
         "The flower of the Army: when giving an order to a light or rifle battalion, brigade or division, Alten adds +1 to his Staff Rating"
       ],
       "staffRating": 8
@@ -570,7 +570,8 @@
               ],
               "ratio": 4
             },
-            "armyMax": 3
+            "armyMax": 3,
+            "armyWide": true
           }
         },
         {
@@ -593,7 +594,8 @@
             "armyMax": 4,
             "sharedWith": [
               "highlanders-fc"
-            ]
+            ],
+            "armyWide": true
           }
         },
         {
@@ -616,7 +618,8 @@
             "armyMax": 4,
             "sharedWith": [
               "highlanders"
-            ]
+            ],
+            "armyWide": true
           }
         },
         {
@@ -1152,7 +1155,13 @@
             "Elite 4+"
           ]
         }
-      ]
+      ],
+      "attachBatteries": {
+        "batteryUnitIds": [
+          "anb-royal-arty",
+          "anb-hanover-foot-arty"
+        ]
+      }
     },
     {
       "id": "anb-horse-artillery",
@@ -1207,7 +1216,13 @@
             "Elite 4+"
           ]
         }
-      ]
+      ],
+      "attachBatteries": {
+        "batteryUnitIds": [
+          "anb-royal-horse-arty"
+        ]
+      },
+      "note": "Attach the battery to a cavalry brigade."
     },
     {
       "id": "anb-artillery-brigade",
@@ -1262,7 +1277,7 @@
   ],
   "specialRules": [
     "Cannot Form Attack Column: British, KGL and Hanoverian Field infantry can only form Line, Four-Deep Line, Column of Companies, Mixed Formation, March Column or Square. They can still break into skirmish order to enter terrain they couldn't normally, and form Attack Column in built-up areas. Hanoverian Landwehr can form Attack Column.",
-    "Must Form Square: British, KGL and Hanoverian infantry.",
+    "Must Form Square: British, KGL and Hanoverian Field infantry.",
     "Four-Deep Line: three bases wide and two deep; −1 Shooting and −1 Hand-to-Hand, doesn't count as a column (no +1 to be hit by artillery), keeps Steady Line and First Fire and can form Mixed Formation.",
     "Column of Companies: one company wide (four bases deep). +1 Staff Rating to order it; shoots with one die; −2 Hand-to-Hand; counts as an Attack Column when shot at by artillery but gets no Morale bonus for it.",
     "Rifle Mixed Formation: as Mixed Formation (Black Powder p. 78), but the shot counts as from a rifle.",

@@ -213,9 +213,10 @@ export interface BrigadeSlot {
   singleUnitType?: boolean;
   /**
    * Per-unit caps that apply within a single brigade instance (this slot only).
-   * e.g. Russian Light Cavalry Brigade: "up to 2 Dragoon, up to 1 Uhlan" per brigade.
+   * e.g. Russian Light Cavalry Brigade: "up to 2 Dragoon, up to 1 Uhlan" per brigade. `min` asks for at least
+   * that many, e.g. the Dutch/Belgian brigade's "1-3 Line infantry battalions".
    */
-  unitLimits?: { unitId: string; max: number }[];
+  unitLimits?: { unitId: string; max: number; min?: number }[];
   /** The campaign periods this slot is offered in (ids from the nation's `periods`); all when left out */
   periods?: string[];
   /**
@@ -649,6 +650,11 @@ export interface Nation {
     label?: string;
     /** How many each `ratio` of the counted units allow: 1 when left out, e.g. Pike & Shotte's "two per pike block" → 2 */
     each?: number;
+    /**
+     * Options that make a capped unit count as half, e.g. the Dutch horse battery that "can be split into two
+     * half batteries": ["half-battery"]
+     */
+    halfOptionIds?: string[];
     /** What the book counts them by, after "per", e.g. "veteran pike block" or "three light cannon" */
     perLabel?: string;
     /** Changes in one campaign period, e.g. Late "one battery per 5 battalions" → { "late": { "ratio": 5 } } */

@@ -248,7 +248,7 @@ def guiton(battle, summary):
     return force(f"{battle}-guiton", FR, "Kellermann's Cuirassiers", "Guiton's Brigade, 11th Cavalry Division", "French", summary,
                  [fr_cav("fac-heavy-cavalry-brigade", "Guiton's Brigade", "Gén. de Brigade Guiton", [("8e", "Cuirassiers"), ("11e", "Cuirassiers")]),
                   fr_horse("3/2e à Cheval (de Marcillac)")],
-                 command=[cmd("fac-div-cmd", "Gén. de Division Kellermann")],
+                 command=[cmd("fac-cmd-kellermann")],
                  notes=["Only Guiton's brigade of Kellermann's corps reached the field, and Kellermann led its charge himself.", CAV_ALONE])
 
 

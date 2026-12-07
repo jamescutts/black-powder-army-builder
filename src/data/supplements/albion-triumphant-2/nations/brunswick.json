@@ -102,7 +102,9 @@
       "morale": "4",
       "stamina": "2",
       "special": [
+        "Small",
         "Marauder",
+        "Rifle Mixed Formation",
         "Skirmish",
         "Sharpshooter"
       ],
@@ -119,6 +121,7 @@
       "morale": "4",
       "stamina": "2",
       "special": [
+        "Small",
         "Marauder",
         "Skirmish",
         "Sharpshooter"
@@ -381,21 +384,30 @@
       "commanderUnitId": "bw-brig-cmd",
       "slots": [
         {
-          "label": "Hussar Regiment (optional)",
+          "label": "Cavalry Regiment (a Hussar regiment and an Uhlan regiment, the Uhlans historically Small)",
           "unitIds": [
-            "bw-hussar"
-          ],
-          "min": 0,
-          "max": 1
-        },
-        {
-          "label": "Uhlan Regiment (optional, historically Small)",
-          "unitIds": [
+            "bw-hussar",
             "bw-uhlan",
             "bw-uhlan-squadron"
           ],
-          "min": 0,
-          "max": 1
+          "min": 1,
+          "max": 2,
+          "unitLimits": [
+            {
+              "unitId": "bw-hussar",
+              "max": 1
+            }
+          ],
+          "unitGroupLimits": [
+            {
+              "unitIds": [
+                "bw-uhlan",
+                "bw-uhlan-squadron"
+              ],
+              "max": 1,
+              "label": "Uhlan"
+            }
+          ]
         }
       ],
       "options": [
@@ -477,7 +489,13 @@
             "bw-horse-battery": "bw-horse-battery-half"
           }
         }
-      ]
+      ],
+      "attachBatteries": {
+        "batteryUnitIds": [
+          "bw-foot-battery",
+          "bw-horse-battery"
+        ]
+      }
     }
   ],
   "notes": [
@@ -496,7 +514,7 @@
   ],
   "upgradesModelled": true,
   "specialRules": [
-    "All Brunswick infantry: Must Form Square, Mixed Formation, Column of Companies (see the British rules), and can form skirmish order in terrain they couldn't normally enter. Brunswick infantry can use Attack Column.",
+    "All Brunswick infantry: Must Form Square, Mixed Formation (Rifle Mixed Formation for the Vanguard Jägers and Vanguard Battalion), Column of Companies (see the British rules), and can form skirmish order in terrain they couldn't normally enter. Brunswick infantry can use Attack Column.",
     "Brunswick cavalry can form Line, Deep Formation (see the British rules) and March Column."
   ]
 }

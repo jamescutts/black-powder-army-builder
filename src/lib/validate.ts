@@ -35,6 +35,7 @@ import {
   slotUnitCount,
   countUnitsInInstance,
   armyUnitCountRequirementMet,
+  countCappedUnits,
   countUnitsInArmy,
   choicesTaken,
   regimentsHolding,
@@ -462,6 +463,15 @@ function rulesIssues(nation: Nation, roster: RosterState): ValidationIssue[] {
           const unitTotal = lines
             .filter((l) => l.unitId === limit.unitId)
             .reduce((s, l) => s + l.qty, 0);
+          if (limit.min !== undefined && unitTotal < limit.min) {
+            const unitName = nation.units.find((u) => u.id === limit.unitId)?.name ?? limit.unitId;
+            issues.push({
+              level: "todo",
+              shownOnSlot: true,
+              brigadeKey: bi.key,
+              message: `${bt.name} → ${slot.label}: needs at least ${limit.min} ${unitName} (have ${unitTotal})`,
+            });
+          }
           if (unitTotal > limit.max) {
             const unitName = nation.units.find((u) => u.id === limit.unitId)?.name ?? limit.unitId;
             issues.push({
@@ -875,9 +885,10 @@ function rulesIssues(nation: Nation, roster: RosterState): ValidationIssue[] {
   }
 
   for (const cap of nation.unitRatioCaps ?? []) {
-    const capCount = countUnitsInArmy(
+    const capCount = countCappedUnits(
       roster.brigadeInstances.filter((bi) => !cap.brigadeTypeIds || cap.brigadeTypeIds.includes(bi.brigadeTypeId)),
-      cap.capUnitIds
+      cap.capUnitIds,
+      cap.halfOptionIds
     );
     if (capCount === 0) continue;
     const perCount = countUnitsInArmy(roster.brigadeInstances, cap.perUnitIds);

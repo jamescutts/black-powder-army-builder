@@ -552,7 +552,8 @@ src/data/supplements/
           <SubHeading>Per-unit limits</SubHeading>
           <Text size="sm">
             <Code>unitLimits</Code> caps how many of one specific unit id can fill the slot, on
-            top of the slot&apos;s overall min/max:
+            top of the slot&apos;s overall min/max. A <Code>min</Code> as well asks for at least that
+            many, e.g. the Dutch/Belgian brigade&apos;s &quot;1-3 Line infantry battalions&quot;:
           </Text>
           <CodeBlock>{`
 {
@@ -919,6 +920,11 @@ src/data/supplements/
   }
 ]
 `}</CodeBlock>
+          <Text size="sm">
+            <Code>halfOptionIds</Code> counts a capped unit carrying one of those options as half, so a
+            battery the book lets you &quot;split into two half batteries&quot; can be taken as two halves:{" "}
+            <Code>{`"halfOptionIds": ["half-battery"]`}</Code>.
+          </Text>
         </Section>
 
         <Section id="community-lists" title="Community supplements">

@@ -245,6 +245,25 @@ export function countUnitsInArmy(instances: RosterBrigadeInstance[], unitIds: st
 }
 
 /**
+ * The units a `unitRatioCaps` rule caps, as `countUnitsInArmy` counts them, but with a line carrying one of
+ * `halfOptionIds` (a half battery) counted as half, e.g. the Dutch horse battery "split into two half batteries"
+ */
+export function countCappedUnits(instances: RosterBrigadeInstance[], unitIds: string[], halfOptionIds?: string[]): number {
+  const full = countUnitsInArmy(instances, unitIds);
+  if (!halfOptionIds?.length) return full;
+  const idSet = new Set(unitIds);
+  let halves = 0;
+  for (const bi of instances) {
+    for (const lines of bi.slotLines) {
+      for (const line of lines) {
+        if (idSet.has(line.unitId) && line.options?.some((o) => halfOptionIds.includes(o))) halves += line.qty;
+      }
+    }
+  }
+  return full - halves / 2;
+}
+
+/**
  * Whether a slot's `requiresArmyUnitCount` condition is met.
  */
 export function armyUnitCountRequirementMet(

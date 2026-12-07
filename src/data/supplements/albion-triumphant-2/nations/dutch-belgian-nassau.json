@@ -281,7 +281,7 @@
       "special": [
         "Aggressive",
         "High Independence",
-        "+2 combat attacks",
+        "+2 combat attacks where his force charged",
         "Hotly Engaged: despite High Independence, only Blunders on a 12",
         "Can also be used as a French commander during the Peninsular Campaign (Albion Triumphant I)"
       ],
@@ -321,11 +321,13 @@
           "unitLimits": [
             {
               "unitId": "dbn-line",
-              "max": 3
+              "max": 3,
+              "min": 1
             },
             {
               "unitId": "dbn-militia",
-              "max": 3
+              "max": 3,
+              "min": 1
             },
             {
               "unitId": "dbn-jager",
@@ -705,7 +707,13 @@
             "dbn-dutch-horse-battery": "dbn-dutch-horse-battery-half"
           }
         }
-      ]
+      ],
+      "attachBatteries": {
+        "batteryUnitIds": [
+          "dbn-belgian-foot-battery",
+          "dbn-dutch-horse-battery"
+        ]
+      }
     },
     {
       "id": "dbn-horse-artillery-batteries",
@@ -733,13 +741,17 @@
             "dbn-dutch-horse-battery": "dbn-dutch-horse-battery-half"
           }
         }
-      ]
+      ],
+      "attachBatteries": {
+        "batteryUnitIds": [
+          "dbn-dutch-horse-battery"
+        ]
+      },
+      "note": "Attach the battery to a cavalry brigade, or take it as two half batteries for two cavalry brigades."
     }
   ],
   "notes": [
     "Maximums and minimums are per every 1,000 points unless otherwise stated (p. 115). The builder applies them as written, which is right for armies up to 1,000 points; scale them up yourself for larger armies.",
-    "A Dutch/Belgian brigade's 2-5 battalions come from 1-3 Line, 1-3 Militia and 0-2 Jäger; the builder checks the maximums but not that there's a Line and a Militia battalion.",
-    "The Horse Artillery battery can be taken as two half batteries, each with a different cavalry brigade.",
     "Named commanders have no official points cost in this supplement; they're priced here at the Divisional Commander cost for their Staff Rating, so adjust as you agree."
   ],
   "alliesRules": [
@@ -764,7 +776,10 @@
         "dbn-light-dragoon-hussar"
       ],
       "ratio": 3,
-      "label": "Horse Artillery batteries"
+      "label": "Horse Artillery batteries",
+      "halfOptionIds": [
+        "half-battery"
+      ]
     }
   ],
   "upgradesModelled": true,

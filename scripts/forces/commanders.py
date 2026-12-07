@@ -600,7 +600,7 @@ PORTRAITS.update({
 # when the army is led by one. Written to src/data/commander-portraits.json by running this file.
 NAMED_COMMANDERS = {
     "pb-cmd-wellington": "wellington", "anb-cmd-wellington": "wellington", "pb-cmd-picton": "picton",
-    "pf-cmd-junot": "junot", "fac-cmd-napoleon": "napoleon", "dbn-cmd-chasse": "chasse",
+    "pf-cmd-junot": "junot", "fac-cmd-napoleon": "napoleon", "fac-cmd-ney": "ney", "dbn-cmd-chasse": "chasse",
     "pr15-cmd-blucher": "blucher", "pr06-cmd-blucher": "blucher", "pr15-cmd-zieten": "zieten",
     "sax-cmd-thielmann": "thielmann", "fr-cmd-friant": "friant",
     "pf-cmd-massena": "massena", "pf-cmd-sebastiani": "sebastiani", "anb-cmd-kempt": "kempt", "anb-cmd-pack": "pack",
@@ -643,7 +643,11 @@ def write_campaigns():
 def write_named():
     import json
     from pathlib import Path
-    out = {unit: PORTRAITS[key] for unit, key in sorted(NAMED_COMMANDERS.items()) if key in PORTRAITS}
+    import copy
+    import local_images
+    out = {unit: copy.deepcopy(PORTRAITS[key]) for unit, key in sorted(NAMED_COMMANDERS.items()) if key in PORTRAITS}
+    # The site's own copies, where npm run localise:images has made them
+    local_images._walk(out, "portraits")
     path = Path(__file__).resolve().parents[2] / "src" / "data" / "commander-portraits.json"
     path.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n")
     print(f"{len(out)} named commanders with portraits")

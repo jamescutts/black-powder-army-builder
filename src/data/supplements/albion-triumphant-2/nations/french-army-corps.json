@@ -372,6 +372,34 @@
         "Le Petit Tondu: units taking a morale check for supporting a unit that breaks may re-roll their morale roll"
       ],
       "staffRating": 10
+    },
+    {
+      "id": "fac-cmd-ney",
+      "name": "Marshal Michel Ney, Prince de la Moskowa",
+      "category": "Command",
+      "type": "Named Commander",
+      "armament": "-",
+      "cost": 25,
+      "special": [
+        "Headstrong",
+        "+2 combat attacks",
+        "That Man is a Lion: a French army with Ney in command has D3 Valiant units"
+      ],
+      "staffRating": 8
+    },
+    {
+      "id": "fac-cmd-kellermann",
+      "name": "General François Étienne de Kellermann",
+      "category": "Command",
+      "type": "Named Commander",
+      "armament": "-",
+      "cost": 25,
+      "special": [
+        "Aggressive",
+        "+2 combat attacks",
+        "Whenever your name is brought before me, I think of nothing but Marengo: once per game, Kellermann can complete a Follow Me order without rolling for it"
+      ],
+      "staffRating": 8
     }
   ],
   "brigades": [
@@ -997,11 +1025,11 @@
             "fac-foot-arty": "fac-heavy-foot-arty"
           },
           "limit": {
-            "per": {
+            "share": {
               "unitIds": [
                 "fac-foot-arty"
               ],
-              "ratio": 2
+              "fraction": 0.5
             }
           }
         }

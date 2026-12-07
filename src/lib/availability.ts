@@ -6,6 +6,7 @@ import {
   choiceTaken,
   battalionCount,
   choicesTaken,
+  countCappedUnits,
   countUnitsInArmy,
   countUnitsInInstance,
   effectiveUnitCapMax,
@@ -225,9 +226,10 @@ export function unitBlockedInSlot(place: SlotPlace, slot: BrigadeSlot, lines: Ro
   for (const rc of nation.unitRatioCaps ?? []) {
     if (!rc.capUnitIds.includes(unitId)) continue;
     if (rc.brigadeTypeIds && !rc.brigadeTypeIds.includes(bt.id)) continue;
-    const have = countUnitsInArmy(
+    const have = countCappedUnits(
       roster.brigadeInstances.filter((bi) => !rc.brigadeTypeIds || rc.brigadeTypeIds.includes(bi.brigadeTypeId)),
-      rc.capUnitIds
+      rc.capUnitIds,
+      rc.halfOptionIds
     );
     const per = countUnitsInArmy(roster.brigadeInstances, rc.perUnitIds);
     if (have >= Math.floor(per / rc.ratio) * (rc.each ?? 1)) {
