@@ -402,6 +402,11 @@ export interface BrigadeType {
    */
   atLeastAsMany?: { unitIds: string[]; asUnitIds: string[]; label: string; ratio?: number };
   /**
+   * The brigade needs at least `min` of `unitIds` across its slots, e.g. Epic Battles: Revolution!'s "at least three
+   * units, not counting skirmishers"; `label` says so, as "at least three units, not counting skirmishers"
+   */
+  minUnits?: { min: number; unitIds: string[]; label: string };
+  /**
    * Brigade types this one can't be taken alongside, e.g. Prussia 1815's "You may choose between
    * Cavalry Brigades or Landwehr Cavalry Brigades"
    */

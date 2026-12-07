@@ -34,22 +34,22 @@
         {
           "label": "Lieutenant-General Charles, Earl Cornwallis (Staff Rating 9)",
           "cost": 0,
-          "staffRating": 9,
           "famous": true,
           "name": "Lieutenant-General Charles, Earl Cornwallis",
           "special": [
             "Any unit he is in base contact with gains Elite 4+ to recover from disorder"
-          ]
+          ],
+          "staffRating": 9
         },
         {
           "label": "Lieutenant-General Sir William Howe (Staff Rating 9)",
           "cost": 0,
-          "staffRating": 9,
           "famous": true,
           "name": "Lieutenant-General Sir William Howe",
           "special": [
             "Timid: -1 to his Staff Rating when ordering a charge against the enemy, +1 to any order to retreat away from it"
-          ]
+          ],
+          "staffRating": 9
         }
       ]
     },
@@ -83,43 +83,43 @@
         {
           "label": "Lieutenant-General Charles, Earl Cornwallis (Staff Rating 9)",
           "cost": 95,
-          "staffRating": 9,
           "famous": true,
           "name": "Lieutenant-General Charles, Earl Cornwallis",
           "special": [
             "Any unit he is in base contact with gains Elite 4+ to recover from disorder"
-          ]
+          ],
+          "staffRating": 9
         },
         {
           "label": "Lieutenant-General Sir William Howe (Staff Rating 9)",
           "cost": 90,
-          "staffRating": 9,
           "famous": true,
           "name": "Lieutenant-General Sir William Howe",
           "special": [
             "Timid: -1 to his Staff Rating when ordering a charge against the enemy, +1 to any order to retreat away from it"
-          ]
+          ],
+          "staffRating": 9
         },
         {
           "label": "Colonel Banastre Tarleton (Staff Rating 8)",
           "cost": 90,
-          "staffRating": 8,
           "famous": true,
           "name": "Colonel Banastre Tarleton",
           "special": [
             "Staff Rating 9 when giving a charge or 'Follow me!' order",
             "Any unit he leads into melee gains Tough Fighters"
-          ]
+          ],
+          "staffRating": 8
         },
         {
           "label": "Friedrich, Baron von Riedesel (Staff Rating 8)",
           "cost": 95,
-          "staffRating": 8,
           "famous": true,
           "name": "Friedrich, Baron von Riedesel",
           "special": [
             "All infantry units in his brigade gain Superbly Drilled"
-          ]
+          ],
+          "staffRating": 8
         }
       ]
     },
@@ -178,7 +178,7 @@
       "name": "British Light Infantry",
       "category": "Infantry",
       "type": "Regular Infantry",
-      "armament": "Rifled Musket",
+      "armament": "Smoothbore Musket",
       "handToHand": "6",
       "shooting": "3",
       "morale": "4",
@@ -195,7 +195,7 @@
       "name": "British Light Infantry Skirmishers",
       "category": "Infantry",
       "type": "Regular Infantry",
-      "armament": "Rifled Musket",
+      "armament": "Smoothbore Musket",
       "handToHand": "4",
       "shooting": "2",
       "morale": "4",
@@ -818,7 +818,29 @@
             "Ferocious Charge"
           ]
         }
-      ]
+      ],
+      "minUnits": {
+        "min": 3,
+        "unitIds": [
+          "ebb-guards",
+          "ebb-grenadiers",
+          "ebb-line",
+          "ebb-light",
+          "ebb-highlanders",
+          "ebb-loyalist",
+          "ebb-loyalist-militia",
+          "ebb-hessian",
+          "ebb-hessian-grenadiers",
+          "ebb-light-cav",
+          "ebb-light-cav-tiny",
+          "ebb-loyalist-cav",
+          "ebb-mounted-rifles",
+          "ebb-light-art",
+          "ebb-medium-art",
+          "ebb-howitzer"
+        ],
+        "label": "at least three units, not counting skirmishers (in most cases, the book says)"
+      }
     }
   ],
   "armyUnitCaps": [
@@ -966,13 +988,14 @@
   ],
   "upgradesModelled": true,
   "notes": [
-    "Epic Battles scale: standard infantry units are four bases and Small ones three; cavalry units two bases (Tiny cavalry one); artillery batteries three. The roster gives each unit's stands; a Large unit's aren't in the pages the video shows, so they're left blank.",
-    "Infantry may be made Small for -8 points (two Hand-to-Hand dice, one Shooting die and one Stamina fewer) or Large for +8. A Tiny infantry unit costs -16 points and has only two Hand-to-Hand dice, one Shooting die and one Stamina: the builder doesn't offer it, so take Small and adjust.",
+    "In most cases a brigade must have at least three units, not counting skirmishers, and a brigade commander; otherwise an army may have as many brigades as you like.",
     "The army's general is free; each brigade commander costs 10 points for each point of Staff Rating.",
-    "The book suggests games of about 500 points.",
-    "Built from the pages shown in a review video, not the book: a few values the video doesn't show are marked, and the list stays in preview until it's checked against the book.",
-    "The light cavalry's Ferocious Charge upgrade is +5 points as best the video shows it.",
-    "Regular cavalry that fight dismounted use the book's dismounted line: 2 bases, dragoon musket or carbine, 4/2/4+/2, Small."
+    "The lists are meant for armies of three to six brigades of three or four units each, an average force being twelve units in three brigades. 500-600 points a side makes a good evening's game of about three brigades a side; 800 points still finishes in an evening, or adds a player on each side.",
+    "The roster gives each unit's stands (bases), as the book's lists do: standard infantry four, Small three; cavalry two, Tiny one; artillery three. The book doesn't say how many a Large unit has, so it's left blank.",
+    "Infantry may be made Small for -8 points (two Hand-to-Hand dice, one Shooting die and one Stamina fewer) or Large for +8 (as many more). A Tiny infantry unit costs -16 points and has only two Hand-to-Hand dice, one Shooting die and one Stamina: the builder doesn't offer it, so take Small and adjust.",
+    "Regular cavalry that fight dismounted use the book's Dismounted Cavalry line: 2 bases, dragoon musket or carbine, 4/2/4+/2, Small.",
+    "Cornwallis or Howe may be the army's general for free; any of the four Commanders of Note may be bought as a brigade commander.",
+    "British Light Infantry made Small are the Light Infantry Skirmishers, at 31 points."
   ],
   "specialRules": []
 }

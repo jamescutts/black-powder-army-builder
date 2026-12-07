@@ -5,8 +5,8 @@ cost, the "Units in Army" table gives each one's limits across the army, and inf
 or Large (+8). The army's general is free; brigade commanders cost 10 points for each point of Staff Rating. The
 commanders of note (pp. 192-201) may lead the army for free or join it as brigade commanders at their own cost.
 
-Transcribed from a review video of the book (Green Dragon Wargames on YouTube), not the book itself, so the list
-stays in private preview until it's checked against the book. Where the video doesn't show a value it's marked.
+Transcribed from the book's Army Lists chapter (pp. 186-205), first from a review video and then checked against
+the book itself. Each unit's stands are the book's Bases column.
 
 Run from the repository root:  python3 scripts/lists/epic_battles_revolution.py
 """
@@ -23,16 +23,19 @@ MUSKET, RIFLE, SABRE = "Smoothbore Musket", "Rifled Musket", "Sabre"
 REG_INF, IRR_INF, REG_CAV, IRR_CAV = "Regular Infantry", "Irregular Infantry", "Regular Cavalry", "Irregular Cavalry"
 
 COMMON_NOTES = [
-    "Epic Battles scale: standard infantry units are four bases and Small ones three; cavalry units two bases (Tiny "
-    "cavalry one); artillery batteries three. The roster gives each unit's stands; a Large unit's aren't in the "
-    "pages the video shows, so they're left blank.",
-    "Infantry may be made Small for -8 points (two Hand-to-Hand dice, one Shooting die and one Stamina fewer) or "
-    "Large for +8. A Tiny infantry unit costs -16 points and has only two Hand-to-Hand dice, one Shooting die and "
-    "one Stamina: the builder doesn't offer it, so take Small and adjust.",
+    "In most cases a brigade must have at least three units, not counting skirmishers, and a brigade commander; "
+    "otherwise an army may have as many brigades as you like.",
     "The army's general is free; each brigade commander costs 10 points for each point of Staff Rating.",
-    "The book suggests games of about 500 points.",
-    "Built from the pages shown in a review video, not the book: a few values the video doesn't show are marked, and "
-    "the list stays in preview until it's checked against the book.",
+    "The lists are meant for armies of three to six brigades of three or four units each, an average force being "
+    "twelve units in three brigades. 500-600 points a side makes a good evening's game of about three brigades a "
+    "side; 800 points still finishes in an evening, or adds a player on each side.",
+    "The roster gives each unit's stands (bases), as the book's lists do: standard infantry four, Small three; "
+    "cavalry two, Tiny one; artillery three. The book doesn't say how many a Large unit has, so it's left blank.",
+    "Infantry may be made Small for -8 points (two Hand-to-Hand dice, one Shooting die and one Stamina fewer) or "
+    "Large for +8 (as many more). A Tiny infantry unit costs -16 points and has only two Hand-to-Hand dice, one "
+    "Shooting die and one Stamina: the builder doesn't offer it, so take Small and adjust.",
+    "Regular cavalry that fight dismounted use the book's Dismounted Cavalry line: 2 bases, dragoon musket or "
+    "carbine, 4/2/4+/2, Small.",
 ]
 
 
@@ -56,14 +59,14 @@ class Army:
         return self.p + key
 
     def add(self, key, name, cat, kind, arm, h2h, sh, mor, sta, cost, special=(), up=(), *, most=None, least=None,
-            infantry_size=True):
+            infantry_size=True, stands=None):
         u = {"id": self.uid(key), "name": name, "category": cat, "type": kind, "armament": arm,
              "handToHand": str(h2h)}
         if sh is not None:
             u["shooting"] = str(sh)
         u["morale"] = str(mor)
         u["stamina"] = str(sta)
-        u["stands"] = stands_of(cat, special)
+        u["stands"] = stands or stands_of(cat, special)
         if special:
             u["special"] = list(special)
         u["cost"] = cost
@@ -78,7 +81,7 @@ class Army:
         if cat == INF and infantry_size and "Small" not in (special or ()):
             self.options.append({"id": f"large-{key}", "label": "Large", "cost": 8, "appliesTo": [u["id"]],
                                  "group": "size", "size": "large"})
-            # A Large unit's stands aren't in the pages the video shows, so the builder leaves them unknown
+            # The book doesn't say how many stands a Large unit has, so the builder leaves them blank
             self.options.append({"id": f"small-{key}", "label": "Small", "cost": -8, "appliesTo": [u["id"]],
                                  "group": "size", "size": "small", "stands": 3})
         if most is not None or least is not None:
@@ -112,6 +115,11 @@ class Army:
                 "slots": [{"label": cat, "unitIds": ids(cat), "min": 0, "max": ANY} for cat in (INF, CAV, ART)
                           if ids(cat)],
                 "options": self.options,
+                "minUnits": {
+                    "min": 3,
+                    "unitIds": [u["id"] for u in self.units if "Skirmishers" not in u.get("special", [])],
+                    "label": "at least three units, not counting skirmishers (in most cases, the book says)",
+                },
             }],
             "armyUnitCaps": self.caps,
             "upgradesModelled": True,
@@ -131,9 +139,13 @@ def ratings(free=False):
             for r in (8, 9, 7, 6)]
 
 
-def famous(name, rating, cost, rules):
-    return {"label": f"{name} (Staff Rating {rating})", "cost": cost, "staffRating": rating, "famous": True,
-            "name": name, "special": list(rules)}
+def famous(name, rating, cost, rules, label=None):
+    """A Commander of Note; a rating of None (Washington's, rolled at the start of the battle) shows no badge"""
+    v = {"label": label or f"{name} (Staff Rating {rating})", "cost": cost, "famous": True, "name": name,
+         "special": list(rules)}
+    if rating is not None:
+        v["staffRating"] = rating
+    return v
 
 
 def write(nation):
@@ -196,9 +208,9 @@ def british():
           ["Elite 4+", "Tough Fighters"], [("Upgrade to Crack", 3)], most=1)
     a.add("line", "British Line Infantry", INF, REG_INF, MUSKET, 6, 3, 4, 3, 37, ["First Fire"],
           [("Upgrade to Steady", 5)], most=8, least=2)
-    a.add("light", "British Light Infantry", INF, REG_INF, RIFLE, 6, 3, 4, 3, 39,
+    a.add("light", "British Light Infantry", INF, REG_INF, MUSKET, 6, 3, 4, 3, 39,
           ["Sharpshooters", "May skirmish"], [("Upgrade to Elite 4+", 5)], most=1)
-    a.add("light-skirmishers", "British Light Infantry Skirmishers", INF, REG_INF, RIFLE, 4, 2, 4, 2, 31,
+    a.add("light-skirmishers", "British Light Infantry Skirmishers", INF, REG_INF, MUSKET, 4, 2, 4, 2, 31,
           ["Sharpshooters", "Skirmishers", "Small"], most=2)
     a.add("highlanders", "Highlanders", INF, REG_INF, MUSKET, 7, 3, 4, 3, 38, ["Tough Fighters"],
           [("Upgrade to Ferocious Charge", 3)], most=1)
@@ -230,9 +242,9 @@ def british():
         "Loyalist provincials and militia, Indian warbands, light dragoons and the Royal Artillery.",
         "/flags/britain-1707.svg",
         notes=[
-            "The light cavalry's Ferocious Charge upgrade is +5 points as best the video shows it.",
-            "Regular cavalry that fight dismounted use the book's dismounted line: 2 bases, dragoon musket or "
-            "carbine, 4/2/4+/2, Small.",
+            "Cornwallis or Howe may be the army's general for free; any of the four Commanders of Note may be bought "
+            "as a brigade commander.",
+            "British Light Infantry made Small are the Light Infantry Skirmishers, at 31 points.",
         ],
     )
 
@@ -240,23 +252,29 @@ def british():
 def continental():
     a = Army("ebr-continental", "The Continental Army", "ebc-")
     washington = [
-        "If chosen he is always the army's general",
-        "A re-roll he gives a brigade commander uses his own Staff Rating, not the brigade commander's",
-        "Roll three dice at the start of the battle: more than the number of units in the Continental army and his "
-        "Staff Rating is 9, otherwise lower (the video doesn't show the rest; Rebellion! makes it 7)",
+        "If chosen, he is always the army's general",
+        "A re-roll he gives a brigade commander uses his Staff Rating, not the brigade commander's",
+        "Staff Rating rolled at the start of the battle on three dice: 9 if the roll is more than the number of units "
+        "in the Continental army, 8 if equal, 7 if less",
     ]
-    gates = ["Timid (the rest of his rules aren't legible in the video)"]
-    morgan = ["Promoted to Brigadier-General if he is the army's general (his rules aren't shown in the video)"]
+    gates = [
+        "Timid: -1 to his Staff Rating when ordering a charge against the enemy, +1 to any order to retreat away "
+        "from it",
+        "Optional: his subordinates' Staff Ratings may be reduced, as his command style stymied them",
+    ]
+    morgan = ["A militia unit he has joined, or is within 3\" of, may re-roll a failed Break Test"]
     a.chief = [
-        famous("General George Washington", 9, 0, washington),
+        famous("General George Washington", None, 0, washington,
+               label="General George Washington (Staff Rating 7-9, rolled)"),
         famous("Major-General Horatio Gates", 7, 0, gates),
-        famous("Colonel Daniel Morgan", 8, 0, morgan),
+        # Promoted when he leads the army
+        famous("Brigadier-General Daniel Morgan", 9, 0, morgan),
     ]
     a.brigadier = [
         famous("Major-General Horatio Gates", 7, 65, gates),
-        famous("Colonel Daniel Morgan", 8, 90, morgan),
+        famous("Colonel Daniel Morgan", 9, 90, morgan),
         famous("The Marquis de Lafayette", 8, 85, [
-            "He may roll twice on the blunder table and choose which result to apply",
+            "If he blunders he may roll twice on the Blunder table and choose which result to apply",
         ]),
     ]
 
@@ -264,8 +282,9 @@ def continental():
           [("Upgrade to Steady", 5)], most=2)
     a.add("continental", "Continental Infantry", INF, REG_INF, MUSKET, 6, 3, 4, 3, 37, ["First Fire"],
           [("Upgrade to Valiant", 3)], most=8)
+    # The book's table gives these Small skirmishers four bases, not three
     a.add("light", "Continental Light Infantry", INF, REG_INF, RIFLE, 4, 2, 4, 2, 31,
-          ["Sharpshooters", "Skirmishers", "Small"], most=4)
+          ["Sharpshooters", "Skirmishers", "Small"], most=4, stands=4)
     a.add("state", "State Infantry", INF, REG_INF, MUSKET, 6, 3, 5, 3, 32, [],
           [("Upgrade to First Fire", 1)], most=6)
     a.add("militia", "Militia", INF, IRR_INF, MUSKET, 4, 3, 5, 3, 21, ["Unreliable", "Wavering"],
@@ -289,8 +308,8 @@ def continental():
             "Elite Continentals are units such as the Maryland and Delaware regiments at battles such as Chatterton's "
             "Hill.",
             "The army must include at least one unit of militia.",
-            "Regular cavalry that fight dismounted use the book's dismounted line: 2 bases, dragoon musket or "
-            "carbine, 4/2/4+/2, Small.",
+            "Washington, if chosen, is always the army's general. Gates or Morgan may be the general for free (Morgan "
+            "then as a Brigadier-General) or be bought as brigade commanders, as may Lafayette.",
         ],
     )
 

@@ -706,6 +706,13 @@ function rulesIssues(nation: Nation, roster: RosterState): ValidationIssue[] {
         issues.push({ level: "error", brigadeKey: bi.key, message: `${bt.name}: ${bt.atLeastAsMany.label} (have ${have} against ${against})` });
       }
     }
+    if (bt.minUnits) {
+      const have = countUnitsInInstance(bi, bt.minUnits.unitIds);
+      // Still to fill, as a slot's minimum is, not a mistake
+      if (have < bt.minUnits.min) {
+        issues.push({ level: "todo", brigadeKey: bi.key, message: `${bt.name}: needs ${bt.minUnits.label} (has ${have})` });
+      }
+    }
     if (bt.maxChoices) {
       const taken = choicesTaken(bt, bi);
       if (taken > bt.maxChoices.max) {
