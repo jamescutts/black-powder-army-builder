@@ -19,6 +19,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from last_argument_of_kings import ART, CAV, INF, Army, famous, rated  # noqa: E402
+from awi_portraits import PORTRAITS  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "src/data/supplements/rebellion/nations"
@@ -347,6 +348,15 @@ def french():
             "The French fought beside the rebels: field this list as a force of its own alongside a Rebel army.",
         ],
     )
+
+
+# Each commander of note's portrait, where there is one (none of Webster survives on Commons)
+for general, key in ((GAGE, "gage"), (HOWE, "howe"), (CARLETON, "carleton"), (CORNWALLIS, "cornwallis"),
+                     (BURGOYNE, "burgoyne"), (CLINTON, "clinton"), (TARLETON, "tarleton"), (RIEDESEL, "riedesel"),
+                     (WASHINGTON, "washington"), (GATES, "gates"), (GREENE, "greene"), (MORGAN, "morgan"),
+                     (ARNOLD, "arnold"), (STEUBEN, "steuben"), (LAFAYETTE, "lafayette"), (ROCHAMBEAU, "rochambeau"),
+                     (LAUZUN, "lauzun")):
+    general["portrait"] = PORTRAITS[key]
 
 
 if __name__ == "__main__":

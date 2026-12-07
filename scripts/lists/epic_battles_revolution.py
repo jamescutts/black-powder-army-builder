@@ -12,7 +12,11 @@ Run from the repository root:  python3 scripts/lists/epic_battles_revolution.py
 """
 
 import json
+import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from awi_portraits import PORTRAITS  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "src/data/supplements/epic-battles-revolution/nations"
@@ -139,12 +143,19 @@ def ratings(free=False):
             for r in (8, 9, 7, 6)]
 
 
+# Each Commander of Note's portrait, by a word of his name
+PICTURES = {"Cornwallis": "cornwallis", "Howe": "howe", "Tarleton": "tarleton", "Riedesel": "riedesel",
+            "Washington": "washington", "Gates": "gates", "Morgan": "morgan", "Lafayette": "lafayette"}
+
+
 def famous(name, rating, cost, rules, label=None):
     """A Commander of Note; a rating of None (Washington's, rolled at the start of the battle) shows no badge"""
     v = {"label": label or f"{name} (Staff Rating {rating})", "cost": cost, "famous": True, "name": name,
          "special": list(rules)}
     if rating is not None:
         v["staffRating"] = rating
+    key = next(k for word, k in PICTURES.items() if word in name)
+    v["portrait"] = PORTRAITS[key]
     return v
 
 
