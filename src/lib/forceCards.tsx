@@ -74,24 +74,17 @@ export function campaignImage(campaignId: string) {
   });
 }
 
-// Generals from across the eras for the Historical forces page's card, by campaign (the first of each's commanders)
-const FAMOUS = ["peninsular-war", "hundred-days", "american-civil-war"];
-
-/** The Historical forces page's: Waterloo's painting, its span and totals, and a general from each age */
+/** The Historical forces page's: Waterloo's painting, its span of years and its totals (no one's commanders: it's
+ *  every war's) */
 export function forcesImage() {
   const waterloo = getBattle("hundred-days", "waterloo");
   const forces = battles.reduce((n, b) => n + b.forces.length, 0);
   const years = eras.map((e) => e.years);
   const span = `${years[0].split("–")[0]}–${years[years.length - 1].split("–").pop()}`;
-  const commanders = FAMOUS.flatMap((id) => {
-    const c = campaigns.find((c) => c.id === id)?.commanders?.find((c) => c.portrait);
-    return c ? [{ name: c.name, portrait: c.portrait }] : [];
-  });
   return artCard({
     art: firstDrawable(waterloo?.art, ...campaigns.map(campaignArt)),
     kicker: `Orders of battle · ${span}`,
     title: "Historical forces",
     subtitle: `${plural(battles.length, "battle", "battles")} · ${plural(forces, "force", "forces")}`,
-    commanders,
   });
 }

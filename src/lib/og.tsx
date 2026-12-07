@@ -48,12 +48,16 @@ async function render(card: React.ReactElement) {
 /** The image type every card is served as (see render) */
 export const OG_TYPE = "image/jpeg";
 
+/**
+ * sharp, required from the project's own node_modules, by a require neither Turbopack nor OpenNext's esbuild follows,
+ * so it isn't bundled into the Worker
+ */
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+const loadSharp = (): any => createRequire(join(process.cwd(), "package.json"))("sharp");
+
 async function toJpeg(png: Buffer): Promise<Buffer | undefined> {
   try {
-    // Required from the project's own node_modules, by a require neither Turbopack nor OpenNext's esbuild follows,
-    // so sharp isn't bundled into the Worker
-    const sharp = createRequire(join(process.cwd(), "package.json"))("sharp");
-    return await sharp(png).jpeg({ quality: 82, mozjpeg: true }).toBuffer();
+    return await loadSharp()(png).jpeg({ quality: 82, mozjpeg: true }).toBuffer();
   } catch (error) {
     console.warn("Sharing image left as PNG: sharp couldn't make a JPEG of it", error);
     return undefined;
@@ -96,6 +100,29 @@ async function picture(publicPath: string | undefined): Promise<Picture | undefi
   if (!publicPath || !type) return undefined;
   const file = await readPublic(publicPath);
   return { src: `data:${type};base64,${file.toString("base64")}`, ...pixelSize(file) };
+}
+
+/** How a flag looks, small: two flags that look the same give the same (sharp draws it; else its file must match) */
+async function lookOf(pic: Picture): Promise<string> {
+  try {
+    const sharp = loadSharp();
+    const file = Buffer.from(pic.src.split(",")[1], "base64");
+    // An SVG drawn about 96px across first (its own size may be a few pixels, smudging its edges), then made tiny
+    // and its colours coarse, so only what shows is compared
+    const { width = 96 } = await sharp(file).metadata();
+    const drawn = pic.src.startsWith("data:image/svg") ? sharp(file, { density: (72 * 96) / width }) : sharp(file);
+    const pixels: Buffer = await drawn.resize(12, 8, { fit: "fill" }).removeAlpha().raw().toBuffer();
+    return Buffer.from(pixels.map((v) => v >> 5)).toString("base64");
+  } catch {
+    return pic.src;
+  }
+}
+
+/** Flags drawn, each look once: two lists can fly the same flag from files of their own (Poland and the Duchy of Warsaw) */
+async function distinctFlags(paths: string[]): Promise<Picture[]> {
+  const pics = (await Promise.all(paths.map(picture))).filter((p): p is Picture => !!p);
+  const looks = await Promise.all(pics.map(lookOf));
+  return pics.filter((_, i) => looks.indexOf(looks[i]) === i);
 }
 
 /** A painting or portrait as the site's data gives it: its file, and how to frame it (data/types.ts HistoricalArt) */
@@ -423,7 +450,8 @@ export interface CardCommander {
 /**
  * A page's card with a painting: the painting fills the right of the card and fades into the brown, with the site
  * name, a gold label, the title and a line under it on the left. Along the foot go the commanders, each with his
- * portrait and flags, or else the flags alone. Without a painting the flags sit large on the right instead.
+ * portrait and flags, or else the flags alone (each once, as many as fit, then how many more). Without a painting
+ * the flags sit large on the right instead.
  */
 export async function artCard({
   art,
@@ -452,7 +480,11 @@ export async function artCard({
       flagSrcs: (await Promise.all((c.flags ?? []).slice(0, 2).map(picture))).filter((p): p is Picture => !!p),
     }))
   );
-  const flagSrcs = (await Promise.all(flags.map(picture))).filter((p): p is Picture => !!p);
+  const flagSrcs = await distinctFlags(flags);
+  // As many small flags as fit along the foot, the last place given to how many more there are when they don't
+  const FLAG_ROOM = 7;
+  const rowFlags = bigFlags ? flagSrcs.slice(0, 2) : flagSrcs.length > FLAG_ROOM ? flagSrcs.slice(0, FLAG_ROOM - 1) : flagSrcs;
+  const moreFlags = bigFlags ? 0 : flagSrcs.length - rowFlags.length;
 
   const ART_WIDTH = 700;
   const TEXT_WIDTH = painting ? 600 : flagSrcs.length ? 700 : 1000;
@@ -531,9 +563,25 @@ export async function artCard({
           painting &&
           flagSrcs.length > 0 && (
             <div style={{ display: "flex", gap: 14 }}>
-              {flagSrcs.slice(0, bigFlags ? 2 : 6).map((f, i) => (
+              {rowFlags.map((f, i) => (
                 <Flag key={i} src={f.src} width={bigFlags ? 138 : 72} />
               ))}
+              {moreFlags > 0 && (
+                <div
+                  style={{
+                    display: "flex",
+                    alignItems: "center",
+                    justifyContent: "center",
+                    width: 72,
+                    height: 48,
+                    borderRadius: 4,
+                    border: "2px solid rgba(242, 236, 214, 0.55)",
+                    fontSize: 24,
+                  }}
+                >
+                  {`+${moreFlags}`}
+                </div>
+              )}
             </div>
           )
         )}

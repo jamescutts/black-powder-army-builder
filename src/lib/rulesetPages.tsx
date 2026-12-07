@@ -38,12 +38,13 @@ export function rulesetMetadata(rulesetId: string): Metadata {
 /** An army's flags: its own, or the first of each it fought under */
 const flagsOf = (n: { flagFile?: string; flagFiles?: string[] }) => n.flagFiles ?? (n.flagFile ? [n.flagFile] : []);
 
-/** The flags of a set of armies, each once, in order */
-const flagsAcross = (armies: { flagFile?: string; flagFiles?: string[] }[]) => [
-  ...new Set(armies.map((n) => flagsOf(n)[0]).filter((f): f is string => !!f)),
-];
+/** Every flag a set of armies fly, each once, in order (an army with two, York and Lancaster, gives both) */
+const flagsAcross = (armies: { flagFile?: string; flagFiles?: string[] }[]) => [...new Set(armies.flatMap(flagsOf))];
 
-/** The rule set's picker page's sharing image: its painting from the home page, its span of history and its armies' flags */
+/**
+ * The rule set's picker page's sharing image: its painting from the home page, its span of history and what's in it.
+ * No flags: dozens of armies across its books, which a handful would misrepresent.
+ */
 export function rulesetImage(rulesetId: string) {
   const ruleset = getRuleset(rulesetId);
   const books = supplementsFor(rulesetId).length;
@@ -56,7 +57,6 @@ export function rulesetImage(rulesetId: string) {
       books > 0
         ? `${plural(books, "supplement", "supplements")} · ${plural(armies.length, "army list", "army lists")}`
         : `${plural(upcomingSupplementsFor(rulesetId).length, "supplement", "supplements")} coming soon`,
-    flags: flagsAcross(armies),
   });
 }
 
@@ -97,7 +97,8 @@ export function SupplementPage({ rulesetId, id }: { rulesetId: string; id: strin
   );
 }
 
-/** A supplement's sharing image: its painting from the home page (or its rule set's), its name and its armies' flags */
+/** A supplement's sharing image: its painting from the home page (or its rule set's), its name and its armies' flags
+ *  (as many as fit, then how many more) */
 export function supplementImage(rulesetId: string, id: string) {
   const ruleset = getRuleset(rulesetId);
   const supplement = supplementIn(rulesetId, id);
