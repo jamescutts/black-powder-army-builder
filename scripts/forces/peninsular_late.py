@@ -16,7 +16,7 @@ import commanders
 import local_images
 import ratings
 from hundred_days import bde, cmd, force, u
-from peninsular import ART, OUT, PB, PF, ARTILLERY, highland, light, line, pb_battery, pb_bde, pf_battery, pf_bde, pf_cav, pf_regiment
+from peninsular import ART, OUT, PB, PF, ARTILLERY, PT_RATIO, highland, light, line, pb_battery, pb_bde, pf_battery, pf_bde, pf_cav, pf_regiment
 from peninsular_more import AP, R, fr_div, pt_bde, rifles, wiki
 from peninsular_early import naf
 
@@ -61,7 +61,7 @@ FUENTES_AL = [
                   [light("51st Light Infantry"), light("85th Light Infantry"), u("pb-line", "Chasseurs Britanniques", options=["chasseurs"]), u("pb-brunswick-light", "Brunswick Oels (eight companies)")]),
            pt_bde("Doyle's Brigade", "Col John Doyle", ["7th Line", "19th Line"], "2nd Caçadores")],
           command=[cmd("pb-div-cmd", "Maj-Gen John Houston")],
-          notes=["After Nafziger.", PT, "Two Light battalions and the Chasseurs Britannique, where the list allows one Light battalion in four Line battalions, show as a historical departure."]),
+          notes=["After Nafziger.", PT, "Two Light battalions and the Chasseurs Britannique, where the list allows one Light battalion in four Line battalions, show as a historical departure.", PT_RATIO]),
     force("fuentes-light", PB, "Craufurd's Light Division", "Wellington's army", AP,
           "Back with the army that morning, Craufurd took the division out to bring the 7th home, and retired it across two miles of open plain in squares with Montbrun's cavalry riding round them, a march that became famous.",
           [light_bde("Beckwith's Brigade", "Lt-Col Sidney Beckwith", ["1/43rd Light Infantry"], "3rd Caçadores", [u("pb-rifle-coys", "2/95th Rifles (four companies)")]),
@@ -157,7 +157,7 @@ SORAUREN_FR = [
            [("Pinoteau's Brigade", "Gén. de Brigade Pinoteau", [S("17e", 755, "Léger"), S("15e", 886), S("66e", 556)]),
             ("Montfort's Brigade", "Gén. de Brigade Montfort", [S("82e", 478), S("84e", 737)])],
            "Reille's second division, which faced the Spanish and Byng's brigade on the heights across the valley.",
-           [FR_STRENGTH, "Nafziger lists a 36th Line here as well as in Foy's division; it is left out."]),
+           [FR_STRENGTH, "Nafziger lists a 36th Line here as well as in Foy's division; it is left out.", ARTILLERY]),
     fr_div("sorauren-lamartiniere", "Lamartinière's Division", "9th Division, Right Wing (Reille)", "Gén. de Division Lamartinière",
            [("Gauthier's Brigade", "Gén. de Brigade Gauthier", [S("2e", 418, "Léger"), S("118e", 1212), S("119e", 966)]),
             ("Menne's Brigade", "Gén. de Brigade Menne", [S("120e", 1863), S("122e", 1443)])],
@@ -194,7 +194,7 @@ SORAUREN_AL = [
           [pb_bde("Byng's Brigade", "Maj-Gen John Byng", [line("1/3rd Foot (Buffs)"), line("1/57th Foot"), line("1st Provisional Bn (31st and 66th)"), rifles("5/60th Rifles (two companies)")]),
            pt_bde("Campbell's Brigade", "Brig-Gen Archibald Campbell", ["1st Line", "16th Line"], "4th Caçadores")],
           command=[cmd("pb-div-cmd", "Maj-Gen John Byng")],
-          notes=[AL_JAN, PT, "Spanish regiments of O'Donnell's and Morillo's commands also held the ridge; they aren't included."]),
+          notes=[AL_JAN, PT, "Spanish regiments of O'Donnell's and Morillo's commands also held the ridge; they aren't included.", PT_RATIO]),
 ]
 
 SORAUREN = {
@@ -272,7 +272,7 @@ ORTHEZ_AL = [
            bde("pb-horse-artillery", "Ross's Troop RHA", units=[u("pb-royal-horse-arty", "Ross's Troop RHA")])],
           command=[cmd("pb-div-cmd", "Maj-Gen Charles Alten")],
           notes=[AL_JAN, "Nafziger puts the 17th Portuguese and the Caçadores in a brigade of their own; they're shared between the Light brigades, as the list builds them.",
-                 "Two Light Brigades, and a horse troop with an infantry division, show as historical departures."]),
+                 "Two Light Brigades, the 1/95th and 3/95th together in Kempt's where the list's Light Brigade takes one Rifle Battalion, and a horse troop with an infantry division, show as historical departures."]),
     force("orthez-hill", PB, "Stewart's 2nd Division", "Hill's column", AP,
           "With Hill on the right, it forced the fords of the Gave above Orthez and turned the French left, threatening Soult's line of retreat.",
           [pb_bde("Barnes's Brigade", "Maj-Gen Edward Barnes", [line("1/50th Foot"), highland("1/71st Highland Light Infantry"), highland("1/92nd Highlanders"), rifles("5/60th Rifles (two companies)")]),

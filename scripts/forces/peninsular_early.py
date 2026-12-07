@@ -15,7 +15,7 @@ import commanders
 import local_images
 import ratings
 from hundred_days import bde, cmd, force, u
-from peninsular import ART, OUT, PB, PF, SP, ARTILLERY, highland, line, pb_battery, pb_bde, pf_battery, pf_bde, pf_cav, pf_regiment
+from peninsular import ART, OUT, PB, PF, SP, ARTILLERY, PT_RATIO, highland, line, pb_battery, pb_bde, pf_battery, pf_bde, pf_cav, pf_regiment
 from peninsular_more import AP, R, fr_div, kgl, pt_bde, rifles, wiki
 
 
@@ -44,7 +44,9 @@ def sp_guns(name, unit="sp-artillery"):
 
 
 SP_BRIGADES = "Nafziger lists each division's units without brigades; the brigades here are ours, grouping its regiments as the list builds them."
-SP_CAV = "The Spanish cavalry regiments were mere squadrons, a hundred or so men, so they are Small; a cavalry brigade of them, short of the heavy regiments it needs, shows as a historical departure."
+SP_CAV = "The Spanish cavalry regiments were mere squadrons, a hundred or so men, so they are Small."
+SP_CAV_RATIO = "A cavalry brigade with fewer than the three infantry brigades the list asks for each shows as a historical departure."
+SP_EARLY_SMALL = "Small battalions, which the list allows only from 1809, show as a historical departure."
 CAVALRY_ONLY = "Cavalry on its own has no infantry brigades for its brigades to go with, which shows as a historical departure."
 EARLY_LIGHT_CAV = ("{}, where the list's Early Cavalry Brigade is of Dragoons with at most one Chasseur regiment, "
                    "show as a historical departure.")
@@ -58,7 +60,8 @@ LASALLE = force("medina-lasalle", PF, "Lasalle's Division", "Bessières's Corps 
                  pf_bde("Sabatier's Brigade", "Gén. de Brigade Sabatier", [pf_regiment("17th Provisional", 2), pf_regiment("18th Provisional", 2)]),
                  pf_battery("Foot Battery")],
                 command=[cmd("pf-div-cmd", "Gén. de Division Lasalle")],
-                notes=["After Nafziger. The provisional regiments were raw conscript battalions, soon merged into the 120th Line; mark them Unreliable if you like.", EARLY_LIGHT_CAV.format("Lasalle's two Chasseur regiments")])
+                notes=["After Nafziger. The provisional regiments were raw conscript battalions, soon merged into the 120th Line; mark them Unreliable if you like.", EARLY_LIGHT_CAV.format("Lasalle's two Chasseur regiments"),
+                       "A cavalry brigade with fewer than the two infantry brigades the list asks for each shows as a historical departure.", ARTILLERY])
 
 MERLE = force("medina-merle", PF, "Merle's Division", "Bessières's Corps of the Western Pyrenees", "French",
               "Turned the Spanish left on the Monclin heights and then, with the Guard's fusiliers, drove into the gap between Blake's and Cuesta's armies, breaking Blake's line.",
@@ -89,7 +92,7 @@ GUARD_BURGOS = force("medina-guard", PF, "The Guard Detachment", "From the garri
                       pf_battery("Foot Battery")],
                      command=[cmd("pf-div-cmd", "Gén. de Brigade Dorsenne")],
                      notes=["After Nafziger: about 1,900 fusiliers and 290 Guard cavalry in three detachments, so each Small, with ten guns. The Fusiliers are shown as the list's Young Guard.",
-                            "Guard brigades without the infantry and cavalry brigades they need show as historical departures."])
+                            "Guard brigades, which the list has only from 1809, and without the infantry and cavalry brigades they need, show as historical departures.", ARTILLERY])
 
 BLAKE = force("medina-blake", SP, "Blake's Army of Galicia", "Vanguard, 1st and 4th Divisions", "Spanish",
               "Blake's regulars and militia held the low ridge in front of Medina. Merle's attack turned their left on the Monclin heights; Blake's counter-attack was beaten off, and when the French drove between his army and Cuesta's the Galicians broke, losing their guns.",
@@ -108,8 +111,8 @@ BLAKE = force("medina-blake", SP, "Blake's Army of Galicia", "Vanguard, 1st and 
                sp_guns("4th Artillery, Vanguard"), sp_guns("4th Artillery, 1st Division"), sp_guns("4th Artillery, 4th Division")],
               command=[cmd("sp-div-cmd", "Lt-Gen Joaquín Blake")],
               notes=["After Nafziger. Each division is shown as one brigade; the half-battalions of volunteers are Small light battalions.",
-                     "The 1st Division's Militia Grenadiers were two battalions; one is shown. More Militia and Line regiments in a brigade than the list allows show as historical departures.",
-                     SP_CAV, "Three batteries of five or six guns for twenty-odd battalions show as a historical departure."])
+                     "The 1st Division's Militia Grenadiers were two battalions; one is shown. More Militia and Light battalions in a brigade than the list allows show as historical departures.",
+                     SP_EARLY_SMALL, SP_CAV, "Three batteries, where the list takes two in an army, show as a historical departure."])
 
 CUESTA = force("medina-cuesta", SP, "Cuesta's Army of Castile", "1st and 2nd Divisions", "Spanish",
                "Cuesta's half-trained levies, posted apart from Blake's army, came forward too late to save it and were broken in their turn by Mouton's division, the Leon volunteers and the guardsmen of the Garde du Corps fighting hardest.",
@@ -120,7 +123,7 @@ CUESTA = force("medina-cuesta", SP, "Cuesta's Army of Castile", "1st and 2nd Div
                                                  sp("sp-heavy", "Reina Dragoons", options=["small"])])],
                command=[cmd("sp-div-cmd", "Capt-Gen Gregorio de la Cuesta")],
                notes=["After Nafziger: about 10,000 infantry and 560 cavalry, with no guns. The volunteers and tercios, newly raised, are shown as Militia.",
-                      "A brigade of only Militia, without the Line regiment it needs, shows as a historical departure.", SP_CAV])
+                      "A brigade of only Militia, without the Line regiment it needs, shows as a historical departure.", SP_CAV, SP_CAV_RATIO])
 
 MEDINA = {
     "id": "medina-de-rioseco", "name": "Medina de Rioseco", "date": "14 July 1808", "campaign": "peninsular-war",
@@ -147,7 +150,7 @@ FRERE = force("bailen-frere", PF, "Frère's Division", "3rd Division, Dupont's C
               [pf_bde("Schramm's Brigade", "Gén. de Brigade Schramm", [pf_regiment("Reding Swiss", 2), pf_regiment("Preux Swiss", 2), pf_regiment("Marines of the Guard", 1)]),
                pf_battery("Foot Battery")],
               command=[cmd("pf-div-cmd", "Gén. de Division Frère")],
-              notes=["After Nafziger: the Reding and Preux Swiss regiments, four battalions about 2,000 men, shown two each, and the Guard Marines' battalion."])
+              notes=["After Nafziger: the Reding and Preux Swiss regiments, four battalions about 2,000 men, shown two each, and the Guard Marines' battalion.", ARTILLERY])
 
 FRESIA = force("bailen-fresia", PF, "Fresia's Cavalry", "4th Division, Dupont's Corps", "French",
                "Dupont's provisional regiments of dragoons, chasseurs and cuirassiers, which charged the Spanish line repeatedly and once broke into it, taking guns they could not hold.",
@@ -178,7 +181,7 @@ REDING = force("bailen-reding", SP, "Reding's Division", "1st Division, Army of 
                                                  sp("sp-heavy", "Olivenza Dragoons", options=["small"]), sp("sp-lancer", "Utrera Lancers", options=["small"])]),
                 sp_guns("Horse Battery", "sp-horse-artillery"), sp_guns("Foot Battery")],
                command=[cmd("sp-div-cmd", "Lt-Gen Teodoro Reding")],
-               notes=[SP_BRIGADES, SP_CAV, "More cavalry regiments than one brigade holds also shows as a historical departure."])
+               notes=[SP_BRIGADES, SP_EARLY_SMALL, SP_CAV, "More cavalry regiments than one brigade holds show as a historical departure."])
 
 COUPIGNY = force("bailen-coupigny", SP, "Coupigny's Division", "2nd Division, Army of Andalusia (Castaños)", "Spanish",
                  "Beside Reding's, on the left of the line at Bailén, it held off the French attacks and then turned to face Vedel's division as it came up behind.",
@@ -189,7 +192,8 @@ COUPIGNY = force("bailen-coupigny", SP, "Coupigny's Division", "2nd Division, Ar
                   sp_cav("Coupigny's Cavalry", "", [sp("sp-heavy", "Borbón Cavalry"), sp("sp-heavy", "España Cavalry", options=["small"])]),
                   sp_guns("Horse Battery", "sp-horse-artillery")],
                  command=[cmd("sp-div-cmd", "Mariscal de Campo Marqués de Coupigny")],
-                 notes=[SP_BRIGADES, "More Militia battalions in a brigade than the list's two show as historical departures."])
+                 notes=[SP_BRIGADES, "More Militia battalions in a brigade than the list's two show as historical departures.", SP_CAV_RATIO,
+                        "A horse battery with two cavalry regiments, where the list takes one per six, shows as a historical departure."])
 
 LA_PENA = force("bailen-la-pena", SP, "La Peña's and Jones's Divisions", "Reserve and 3rd Divisions, Army of Andalusia (Castaños)", "Spanish",
                 "Castaños's other two divisions, which followed Dupont from Andújar and closed on his rear as the battle ended, sealing the French in between them and Reding.",
@@ -201,8 +205,7 @@ LA_PENA = force("bailen-la-pena", SP, "La Peña's and Jones's Divisions", "Reser
                                                 sp("sp-heavy", "Calatrava Cavalry", options=["small"]), sp("sp-lancer", "Jerez Lancers", options=["small"])]),
                  sp_guns("Reserve Artillery")],
                 command=[cmd("sp-div-cmd", "Lt-Gen Manuel de La Peña")],
-                notes=[SP_BRIGADES, "Jones's division's smaller provincial battalions (Alcázar de San Juan, Guadix, Sevilla, Lorca) and the Santiago and Sagunto cavalry are left out.",
-                       "A cavalry brigade with one full heavy regiment, short of the two it needs, shows as a historical departure."])
+                notes=[SP_BRIGADES, "Jones's division's smaller provincial battalions (Alcázar de San Juan, Guadix, Sevilla, Lorca) and the Santiago and Sagunto cavalry are left out.", SP_CAV_RATIO])
 
 BAILEN = {
     "id": "bailen", "name": "Bailén", "date": "19 July 1808", "campaign": "peninsular-war",
@@ -256,7 +259,7 @@ BUSSACO_AL = [
            pb_bde("Wilson's Brigade", "Col Wilson", [line("2/28th Foot"), line("2/34th Foot"), line("2/39th Foot"), rifles()]),
            pb_battery("Portuguese 6-pdr Battery", "pb-portuguese-arty"), pb_battery("9-pdr Battery")],
           command=[cmd("pb-div-cmd", "Lt-Gen Rowland Hill")],
-          notes=["After Nafziger. " + ARTILLERY]),
+          notes=["After Nafziger. " + ARTILLERY, "The Portuguese battery, with no Portuguese brigade in the division, shows as a historical departure."]),
     force("bussaco-hamilton", PB, "Hamilton's Portuguese Division", "Wellington's army", AP,
           "Portuguese regulars on the right of the line beside Hill, ready to support Leith.",
           [pt_bde("Campbell's Brigade", "Col Archibald Campbell", ["4th Line", "10th Line"]),
@@ -285,7 +288,7 @@ BUSSACO_AL = [
            portuguese_eben := bde("pb-portuguese-infantry-brigade", "Eben's Brigade", "Baron Eben", [u("pb-portuguese-line", "8th Line"), u("pb-loyal-lusitanian", "Loyal Lusitanian Legion")]),
            pb_battery("Portuguese 6-pdr Battery", "pb-portuguese-arty")],
           command=[cmd("pb-div-cmd", "Maj-Gen James Leith")],
-          notes=[PT2, "The Thomar militia battalion is shown as Portuguese Line, a third in Spry's brigade where the list takes two, which shows as a historical departure."]),
+          notes=[PT2, "The Thomar militia battalion is shown as Portuguese Line, a third in Spry's brigade where the list takes two, which shows as a historical departure.", PT_RATIO]),
     force("bussaco-light", PB, "Craufurd's Light Division", "Wellington's army", AP,
           "Lay hidden behind the crest above Sula while Loison's division climbed towards it under the rifles' fire; at fifty yards Craufurd called the 43rd and 52nd forward, and their volley and charge swept the French back down the hill.",
           [bde("pb-light-brigade", "Beckwith's Brigade", "Lt-Col Sidney Beckwith",

@@ -85,6 +85,7 @@ def pf_cav(name, commander, regiments):
 
 # The batteries an order of battle gives a force can be more than the list's "one per six battalions"
 ARTILLERY = "The force had more guns than the list allows for its battalions (one battery per six), which shows as a historical departure."
+PT_RATIO = "More Portuguese brigades than the list's one for every two British brigades show as a historical departure."
 
 # ---------------------------------------------------------------- The Spanish
 
