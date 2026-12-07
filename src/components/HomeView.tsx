@@ -11,8 +11,9 @@ import { AppCallout } from "@/components/AppCallout";
 import type { HistoricalArt } from "@/data/types";
 import { campaignHref, HISTORICAL_FORCES_PATH } from "@/lib/forces";
 import { listSaved, LISTS_CHANGED_EVENT } from "@/lib/storage";
-import { RULES_PATH } from "@/data/rulesets";
+import { PERIODS, RULES_PATH } from "@/data/rulesets";
 import { NEWS, NEWS_FRESH_DAYS, type NewsItem } from "@/data/news";
+import { SAMPLE_ARMY, SAMPLE_COMMANDER, SAMPLE_ISSUE, SAMPLE_ROSTER, SAMPLE_TOTAL } from "@/data/sampleArmy";
 
 export interface HomeRuleset {
   id: string;
@@ -60,14 +61,6 @@ export const HERO = {
 };
 
 const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
-
-// Each rule set's span of history, for the hero's timeline and the rule set cards, by id. Its share of the
-// timeline is rough, so the three read as a line through history without Hail Caesar's millennia swamping it.
-const PERIODS: Record<string, { dates: string; span: number }> = {
-  "hail-caesar": { dates: "3000 BC – AD 1487", span: 2 },
-  "pike-and-shotte": { dates: "1500 – 1700", span: 1 },
-  "black-powder": { dates: "1700 – 1900", span: 1 },
-};
 
 // The newest entry in data/news.ts is shown once for each visitor: remembered here once it has been
 const NEWS_SEEN_KEY = "ab-news-seen";
@@ -263,26 +256,7 @@ function BandHeading({ kicker, title, children, link }: { kicker: string; title:
   );
 }
 
-/* ---- How it works: the steps beside an army as the builder shows it ---- */
-
-// A few lines of a real French 1812 army from A Clash of Eagles, with its units' points from the list (the three
-// line battalions make a regiment, which may take a Regimental Battery), and the issue the builder raises for it:
-// a Heavy Cavalry Brigade with only one Infantry Brigade
-const SAMPLE_ARMY = { name: "Davout's I Corps", list: "The French 1812", flag: "/flags/france.svg" };
-const SAMPLE_ROSTER = [
-  { brigade: "Infantry Brigade", units: [{ name: "French Line Infantry", n: 3, points: 114 }, { name: "French Light Infantry", n: 1, points: 41 }, { name: "Regimental Battery", n: 1, points: 19 }] },
-  { brigade: "Heavy Cavalry Brigade", units: [{ name: "Cuirassier", n: 2, points: 116 }] },
-];
-const SAMPLE_ISSUE = "Heavy Cavalry Brigade: Requires at least 2 × Infantry Brigade (have 1)";
-// Its army commander, as the list has him, with his portrait from the site's own (data/commander-portraits.json)
-const SAMPLE_COMMANDER = {
-  name: "Marshal Davout",
-  rating: "Staff Rating 9",
-  points: 150,
-  portrait: "/portraits/louis-nicolas-davout-250.jpg",
-};
-const SAMPLE_TOTAL =
-  SAMPLE_COMMANDER.points + SAMPLE_ROSTER.flatMap((b) => b.units).reduce((sum, u) => sum + u.points, 0);
+/* ---- How it works: the steps beside an army as the builder shows it (data/sampleArmy.ts) ---- */
 
 const STEPS: { title: string; body: ReactNode }[] = [
   { title: "Pick your rules", body: "Hail Caesar, Pike & Shotte or Black Powder, then the war you want to fight." },

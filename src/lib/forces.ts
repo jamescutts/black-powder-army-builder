@@ -131,6 +131,11 @@ export function battleHref(battle: { id: string; campaign: string }): string {
   return `${campaignHref(battle.campaign)}/${battle.id}`;
 }
 
+/** A battle's sharing image (app/forces/[campaign]/[battle]/opengraph-image.tsx), which its forces' pages share */
+export function battleImageUrl(battle: { id: string; campaign: string }): string {
+  return `${battleHref(battle)}/opengraph-image`;
+}
+
 /** A historical force's own page, under its battle: the builder, starting a new list from the force */
 export function forceHref(battle: { id: string; campaign: string }, force: { id: string }): string {
   return `${battleHref(battle)}/${encodeURIComponent(force.id)}`;

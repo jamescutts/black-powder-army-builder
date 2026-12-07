@@ -110,3 +110,11 @@ export const capital = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 export function getRuleset(id: string | undefined): Ruleset {
   return RULESETS.find((r) => r.id === (id ?? DEFAULT_RULESET_ID)) ?? RULESETS.find((r) => r.id === DEFAULT_RULESET_ID)!;
 }
+
+// Each rule set's span of history, for the hero's timeline and the rule set cards, by id. Its share of the
+// timeline is rough, so the three read as a line through history without Hail Caesar's millennia swamping it.
+export const PERIODS: Record<string, { dates: string; span: number }> = {
+  "hail-caesar": { dates: "3000 BC – AD 1487", span: 2 },
+  "pike-and-shotte": { dates: "1500 – 1700", span: 1 },
+  "black-powder": { dates: "1700 – 1900", span: 1 },
+};

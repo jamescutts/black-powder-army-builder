@@ -6,7 +6,7 @@ import { PreviewGate } from "@/components/PreviewGate";
 import { getNation } from "@/data";
 import { getBattle, getCampaign } from "@/data/battles";
 import type { HistoricalForce } from "@/data/types";
-import { forceHref } from "@/lib/forces";
+import { battleImageUrl, forceHref } from "@/lib/forces";
 import { pageMeta } from "@/lib/meta";
 
 // A historical force's own page: the builder, with the force opened as a new list. It stays here, under its
@@ -34,6 +34,11 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
     description: `${force.name} as it fought at ${battle.name} (${battle.date})${campaign ? `, in ${campaign.name}` : ""}: a Black Powder force built from the ${nation?.name ?? ""} army list. ${force.summary}`,
     path: forceHref(battle, force),
     noindex: !!campaign?.preview,
+    // Too many forces to draw each a card ahead of time, so each shares its battle's
+    image: {
+      url: battleImageUrl(battle),
+      alt: `A painting of ${battle.name}, with each side's commander and flags`,
+    },
   });
 }
 

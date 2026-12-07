@@ -16,9 +16,10 @@ import {
   supplementsFor,
   upcomingSupplementsFor,
 } from "@/data";
-import { getRuleset } from "@/data/rulesets";
+import { getRuleset, PERIODS } from "@/data/rulesets";
+import { ARTWORK } from "@/data/artwork";
 import { pageMeta } from "@/lib/meta";
-import { pageCard } from "@/lib/og";
+import { artCard, previewCard } from "@/lib/og";
 import { SupplementNationPicker } from "@/components/SupplementNationPicker";
 import { PreviewGate } from "@/components/PreviewGate";
 
@@ -34,18 +35,28 @@ export function rulesetMetadata(rulesetId: string): Metadata {
   });
 }
 
-/** The rule set's picker page's sharing image */
-export function rulesetImage(rulesetId: string, flags: string[]) {
+/** An army's flags: its own, or the first of each it fought under */
+const flagsOf = (n: { flagFile?: string; flagFiles?: string[] }) => n.flagFiles ?? (n.flagFile ? [n.flagFile] : []);
+
+/** The flags of a set of armies, each once, in order */
+const flagsAcross = (armies: { flagFile?: string; flagFiles?: string[] }[]) => [
+  ...new Set(armies.map((n) => flagsOf(n)[0]).filter((f): f is string => !!f)),
+];
+
+/** The rule set's picker page's sharing image: its painting from the home page, its span of history and its armies' flags */
+export function rulesetImage(rulesetId: string) {
   const ruleset = getRuleset(rulesetId);
   const books = supplementsFor(rulesetId).length;
-  const armies = nationsFor(rulesetId).length;
-  return pageCard({
-    kicker:
-      books > 0
-        ? `${plural(books, "supplement", "supplements")} · ${plural(armies, "army list", "army lists")}`
-        : `${plural(upcomingSupplementsFor(rulesetId).length, "supplement", "supplements")} coming soon`,
+  const armies = nationsFor(rulesetId);
+  return artCard({
+    art: ARTWORK[rulesetId],
+    kicker: PERIODS[rulesetId]?.dates ?? ruleset.era,
     title: ruleset.name,
-    flags,
+    subtitle:
+      books > 0
+        ? `${plural(books, "supplement", "supplements")} · ${plural(armies.length, "army list", "army lists")}`
+        : `${plural(upcomingSupplementsFor(rulesetId).length, "supplement", "supplements")} coming soon`,
+    flags: flagsAcross(armies),
   });
 }
 
@@ -86,18 +97,19 @@ export function SupplementPage({ rulesetId, id }: { rulesetId: string; id: strin
   );
 }
 
-/** A supplement's sharing image: its name, with the flags of up to two of its armies */
+/** A supplement's sharing image: its painting from the home page (or its rule set's), its name and its armies' flags */
 export function supplementImage(rulesetId: string, id: string) {
   const ruleset = getRuleset(rulesetId);
   const supplement = supplementIn(rulesetId, id);
   // One in private preview isn't named in a link's preview
-  if (supplement?.preview) return pageCard({ kicker: "Army Builder", title: "Private preview" });
-  const armies = supplement ? getNationsForSupplement(supplement.id) : [];
-  const flags = [...new Set(armies.map((n) => n.flagFile ?? n.flagFiles?.[0]).filter((f): f is string => !!f))];
-  return pageCard({
-    kicker: `${ruleset.name} · ${plural(armies.length, "army list", "army lists")}`,
-    title: supplement?.name ?? ruleset.name,
-    flags: flags.slice(0, 2),
+  if (!supplement || supplement.preview) return previewCard();
+  const armies = getNationsForSupplement(supplement.id);
+  return artCard({
+    art: ARTWORK[supplement.id] ?? ARTWORK[rulesetId],
+    kicker: supplement.community ? `${ruleset.name} · Community supplement` : ruleset.name,
+    title: supplement.name,
+    subtitle: plural(armies.length, "army list", "army lists"),
+    flags: flagsAcross(armies),
   });
 }
 
@@ -119,17 +131,19 @@ export function nationMetadata(rulesetId: string, supplementId: string, nationId
   });
 }
 
-/** An army list's sharing image, so a shared list previews as its name, book and flag */
+/** An army list's sharing image, so a shared list previews as its flag, name and book, over the book's painting */
 export function nationImage(rulesetId: string, nationId: string) {
   const ruleset = getRuleset(rulesetId);
   const nation = getNation(nationId);
   const supplement = nation ? supplementIn(rulesetId, nation.supplementId) : undefined;
   // One in private preview isn't named in a link's preview
-  if (supplement?.preview) return pageCard({ kicker: "Army Builder", title: "Private preview" });
-  const flags = nation?.flagFiles ?? (nation?.flagFile ? [nation.flagFile] : []);
-  return pageCard({
-    kicker: supplement ? `${ruleset.name} · ${supplement.name}` : ruleset.name,
-    title: nation?.name ?? "Army list",
-    flags,
+  if (!nation || !supplement || supplement.preview) return previewCard();
+  return artCard({
+    art: ARTWORK[supplement.id] ?? ARTWORK[rulesetId],
+    kicker: `${ruleset.name} army list`,
+    title: nation.name,
+    subtitle: supplement.name,
+    flags: flagsOf(nation),
+    bigFlags: true,
   });
 }
