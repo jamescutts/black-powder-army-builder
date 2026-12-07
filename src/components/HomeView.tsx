@@ -230,11 +230,12 @@ function BandHeading({ kicker, title, children, link }: { kicker: string; title:
 
 /* ---- How it works: the steps beside an army as the builder shows it ---- */
 
-// A few lines of a real French 1812 army from A Clash of Eagles, with its units' points from the list, and the
-// issue the builder raises for it: a Heavy Cavalry Brigade with only one Infantry Brigade
+// A few lines of a real French 1812 army from A Clash of Eagles, with its units' points from the list (the three
+// line battalions make a regiment, which may take a Regimental Battery), and the issue the builder raises for it:
+// a Heavy Cavalry Brigade with only one Infantry Brigade
 const SAMPLE_ARMY = { name: "Davout's I Corps", list: "The French 1812", flag: "/flags/france.svg" };
 const SAMPLE_ROSTER = [
-  { brigade: "Infantry Brigade", units: [{ name: "French Line Infantry", n: 3, points: 114 }, { name: "French Light Infantry", n: 1, points: 41 }] },
+  { brigade: "Infantry Brigade", units: [{ name: "French Line Infantry", n: 3, points: 114 }, { name: "French Light Infantry", n: 1, points: 41 }, { name: "Regimental Battery", n: 1, points: 19 }] },
   { brigade: "Heavy Cavalry Brigade", units: [{ name: "Cuirassier", n: 2, points: 116 }] },
 ];
 const SAMPLE_ISSUE = "Heavy Cavalry Brigade: Requires at least 2 × Infantry Brigade (have 1)";
@@ -342,6 +343,15 @@ function HowItWorks() {
         </ol>
       </div>
       <div className="how-stage">
+        <div className="how-sheet" aria-hidden="true">
+          <b>{SAMPLE_ARMY.name}</b>
+          <small>
+            {SAMPLE_ARMY.list} · {SAMPLE_TOTAL} pts
+          </small>
+          {Array.from({ length: 8 }, (_, i) => (
+            <i key={i} />
+          ))}
+        </div>
         <SampleRoster />
       </div>
     </div>

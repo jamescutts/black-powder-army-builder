@@ -2241,19 +2241,51 @@ a.app-list-row:active {
   max-width: 52ch;
 }
 
-/* The roster lying on a plain parchment mat, a shade darker than the band, as if on the table */
+/* The roster card, with the printed sheet it makes lying behind it: where the army ends up */
 .how-stage {
+  position: relative;
   margin: 0;
   min-height: 460px;
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 48px 32px;
+  padding: 32px 0;
+}
+
+.how-sheet {
+  position: absolute;
+  width: 320px;
+  height: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 22px;
+  background: #fff;
   border: 1px solid rgba(107, 61, 23, 0.18);
-  border-radius: var(--mantine-radius-lg);
-  background:
-    radial-gradient(70% 60% at 50% 45%, rgba(255, 250, 238, 0.55), transparent 75%),
-    rgba(107, 61, 23, 0.1);
+  box-shadow: 0 18px 40px -16px rgba(51, 32, 15, 0.45);
+  transform: translate(-80px, 10px) rotate(-6deg);
+}
+
+.how-sheet b {
+  font-family: var(--font-heading), Georgia, serif;
+  font-size: 18px;
+  font-weight: 600;
+  color: #33200f;
+}
+
+.how-sheet small {
+  margin-bottom: 8px;
+  color: #6b5a44;
+}
+
+.how-sheet i {
+  height: 7px;
+  border-radius: 4px;
+  background: rgba(107, 61, 23, 0.14);
+}
+
+.how-sheet i:nth-of-type(3n) {
+  width: 55%;
 }
 
 .how-roster {
@@ -2263,8 +2295,15 @@ a.app-list-row:active {
   background: #fbf7ec;
   color: #33200f;
   box-shadow: 0 2px 4px rgba(51, 32, 15, 0.1), 0 24px 48px -12px rgba(51, 32, 15, 0.45);
-  transform: rotate(2deg);
+  position: relative;
+  transform: rotate(3deg);
   font-size: 15px;
+}
+
+/* Beside the sheet, the card sits right of centre, kept inside its column */
+.how-stage .how-roster {
+  width: min(calc(100% - 80px), 400px);
+  margin-left: 80px;
 }
 
 .how-roster-head {
@@ -2401,7 +2440,16 @@ a.app-list-row:active {
 @media (max-width: 35.99em) {
   .how-stage {
     min-height: 0;
-    padding: 28px 14px 36px;
+    padding: 8px 0;
+  }
+
+  .how-sheet {
+    display: none;
+  }
+
+  .how-stage .how-roster {
+    width: 100%;
+    margin-left: 0;
   }
 
   .how-roster {
