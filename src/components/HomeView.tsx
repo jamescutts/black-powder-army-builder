@@ -3,16 +3,7 @@
 import Link from "next/link";
 import { type ReactNode, useEffect, useState } from "react";
 import { Anchor, Box, Button, Card, Container, Group, SimpleGrid, Stack, Text, Title } from "@mantine/core";
-import {
-  IconAlertTriangle,
-  IconArrowRight,
-  IconDeviceMobile,
-  IconDownload,
-  IconFileTypePdf,
-  IconInfoCircle,
-  IconPrinter,
-  IconUserCircle,
-} from "@tabler/icons-react";
+import { IconAlertTriangle, IconArrowRight, IconDownload, IconInfoCircle } from "@tabler/icons-react";
 import { ARTWORK } from "@/data/artwork";
 import { artStyle } from "./artStyle";
 import { useInstallApp } from "@/components/InstallApp";
@@ -21,6 +12,7 @@ import { CampaignArt, CampaignSides } from "@/components/CampaignCard";
 import type { CampaignSummary } from "@/data/battles";
 import { campaignHref, HISTORICAL_FORCES_PATH } from "@/lib/forces";
 import { listSaved, LISTS_CHANGED_EVENT } from "@/lib/storage";
+import { RULES_PATH } from "@/data/rulesets";
 
 export interface HomeRuleset {
   id: string;
@@ -69,7 +61,15 @@ export const HERO = {
 
 const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
 
-function Hero({ savedCount }: { savedCount: number }) {
+// Each rule set's span of history, for the hero's timeline and the rule set cards, by id. Its share of the
+// timeline is rough, so the three read as a line through history without Hail Caesar's millennia swamping it.
+const PERIODS: Record<string, { dates: string; span: number }> = {
+  "hail-caesar": { dates: "3000 BC – AD 1487", span: 2 },
+  "pike-and-shotte": { dates: "1500 – 1700", span: 1 },
+  "black-powder": { dates: "1700 – 1900", span: 1 },
+};
+
+function Hero({ savedCount, rulesets }: { savedCount: number; rulesets: HomeRuleset[] }) {
   const [src, setSrc] = useState(HERO.large);
   // Offered beside the main button only where the browser can install the site
   const { mode: installMode, install, help: installHelp } = useInstallApp();
@@ -87,27 +87,22 @@ function Hero({ savedCount }: { savedCount: number }) {
       <div className="home-hero-shade" aria-hidden />
 
       <Container size="xl" className="home-hero-inner">
-        <Stack className="home-hero-body" gap="md">
-          <Text className="home-hero-kicker" fw={600} size="sm" tt="uppercase">
-            Tabletop wargame army lists
-          </Text>
-          <Title order={1} className="home-hero-title">
-            Build your army lists
-          </Title>
-          <Text className="home-hero-lead" size="lg">
-            For Warlord Games&apos; Hail Caesar, Pike &amp; Shotte and Black Powder: pick an army from the books and build
-            your list, checked against their limits as you go.
-          </Text>
-          <Group gap="sm" mt="xs">
-            <Button
-              component={Link}
-              href="#rule-sets"
-              size="md"
-              className="home-hero-primary"
-              rightSection={<IconArrowRight size={18} />}
-            >
-              Choose a rule set
-            </Button>
+        {/* The words on the left, the way in on the right, level with the foot of them */}
+        <div className="home-hero-row">
+          <Stack className="home-hero-body" gap="md">
+            <Text className="home-hero-kicker" fw={600} size="sm" tt="uppercase">
+              Tabletop wargame army lists
+            </Text>
+            <Title order={1} className="home-hero-title">
+              Build your army lists
+            </Title>
+            <Text className="home-hero-lead" size="lg">
+              For Warlord Games&apos; Hail Caesar, Pike &amp; Shotte and Black Powder: pick an army from the books and
+              build your list, checked against their limits as you go.
+            </Text>
+            {installHelp}
+          </Stack>
+          <Group gap="sm" className="home-hero-actions">
             {/* Someone back with armies saved goes straight to them */}
             {savedCount > 0 ? (
               <Button component={Link} href="/armies" size="md" variant="outline" className="home-hero-secondary">
@@ -126,9 +121,33 @@ function Hero({ savedCount }: { savedCount: number }) {
                 </Button>
               )
             )}
+            <Button
+              component={Link}
+              href={RULES_PATH}
+              size="md"
+              className="home-hero-primary"
+              rightSection={<IconArrowRight size={18} />}
+            >
+              Start building
+            </Button>
           </Group>
-          {installHelp}
-        </Stack>
+        </div>
+
+        {/* The rule sets as a line through history, each a way in */}
+        <nav className="home-timeline" aria-label="Rule sets by period">
+          {rulesets.map((r) => (
+            <Link
+              key={r.id}
+              href={r.href}
+              className="home-timeline-era"
+              style={{ flexGrow: PERIODS[r.id]?.span ?? 1 }}
+            >
+              <span className="home-timeline-dates">{PERIODS[r.id]?.dates ?? r.era}</span>
+              <span className="home-timeline-name">{r.name}</span>
+              <span className="home-timeline-count">{plural(r.armies, "army list", "army lists")}</span>
+            </Link>
+          ))}
+        </nav>
       </Container>
 
       <Anchor href={HERO.page} target="_blank" rel="noopener" className="home-hero-credit" size="xs">
@@ -177,202 +196,149 @@ function BandHeading({ kicker, title, children, link }: { kicker: string; title:
   );
 }
 
-/* ---- How it works: four steps, each shown with a small drawing of that part of the site ---- */
-
-function Step({ n, title, children, art }: { n: number; title: string; children: ReactNode; art: ReactNode }) {
-  return (
-    <div className="how-step">
-      <div className="how-art" aria-hidden>
-        {art}
-      </div>
-      {/* The number in a column of its own, so every step's title and text start on the same line */}
-      <div className="how-caption">
-        <span className="how-number">{n}</span>
-        <Text ff="heading" fw={600} fz="lg" lh={1.25} c="brown.8" className="how-title">
-          {title}
-        </Text>
-        <Text c="brown.9" className="how-text">
-          {children}
-        </Text>
-      </div>
-    </div>
-  );
-}
+/* ---- How it works: the steps beside an army as the builder shows it, on a painting of its war ---- */
 
 // A few lines of a real French 1812 army from A Clash of Eagles, with its units' points from the list, and the
 // issue the builder raises for it: a Heavy Cavalry Brigade with only one Infantry Brigade
+const SAMPLE_ARMY = { name: "Davout's I Corps", list: "The French 1812", flag: "/flags/france.svg" };
 const SAMPLE_ROSTER = [
   { brigade: "Infantry Brigade", units: [{ name: "French Line Infantry", n: 3, points: 114 }, { name: "French Light Infantry", n: 1, points: 41 }] },
   { brigade: "Heavy Cavalry Brigade", units: [{ name: "Cuirassier", n: 2, points: 116 }] },
 ];
 const SAMPLE_ISSUE = "Heavy Cavalry Brigade: Requires at least 2 × Infantry Brigade (have 1)";
 const SAMPLE_TOTAL = SAMPLE_ROSTER.flatMap((b) => b.units).reduce((sum, u) => sum + u.points, 0);
+// Its book's painting behind it
+const SAMPLE_ART = ARTWORK["clash-of-eagles"];
 
-function HowItWorks({ rulesets, armies }: { rulesets: HomeRuleset[]; armies: HomeArmy[] }) {
-  const picked = rulesets.find((r) => r.id === "black-powder") ?? rulesets[0];
+const STEPS: { title: string; body: ReactNode }[] = [
+  { title: "Pick your rules", body: "Hail Caesar, Pike & Shotte or Black Powder, then the war you want to fight." },
+  { title: "Choose your army", body: "Every army comes with its own brigades, units and points, ready to pick from." },
+  {
+    title: "Build it, checked as you go",
+    body: "Points add up as you go, and anything that breaks the army's limits is flagged, with why.",
+  },
+  {
+    title: "Print it or take it with you",
+    body: (
+      <>
+        Print your roster or save it as a PDF, or{" "}
+        <Anchor href="#the-app" c="brown.7" inherit>
+          install the app
+        </Anchor>
+        .{" "}
+        <Anchor component={Link} href="/sign-in" c="brown.7" inherit>
+          Sign in
+        </Anchor>{" "}
+        and your armies are kept in your account, on every device you use.
+      </>
+    ),
+  },
+];
+
+/** The roster as the builder shows it, a little tilted, as if picked up off the table. Decorative. */
+function SampleRoster() {
   return (
-    <>
-      <BandHeading kicker="How it works" title="Four steps to an army ready to play">
-        No spreadsheets or sums. Choose your units and Army Builder keeps track of the points and the rules for you.
-      </BandHeading>
-      <div className="how-steps">
-        <Step
-          n={1}
-          title="Pick your rules"
-          art={
-            <div className="how-stack">
-              {rulesets.map((r) => (
-                <div key={r.id} className="how-row" data-active={r.id === picked?.id || undefined}>
-                  <b>{r.name}</b>
-                  <small>{r.era}</small>
-                </div>
-              ))}
-            </div>
-          }
-        >
-          Hail Caesar, Pike &amp; Shotte or Black Powder, then the war you want to fight.
-        </Step>
-        <Step
-          n={2}
-          title="Choose your army"
-          art={
-            <div className="how-stack">
-              {armies.slice(0, 3).map((a, i) => (
-                <div key={a.href} className="how-row how-army" data-active={i === 0 || undefined}>
-                  {a.flags[0] && <img src={a.flags[0]} alt="" />}
-                  <span>
-                    <b>{a.name}</b>
-                    <small>{a.supplement}</small>
-                  </span>
-                </div>
-              ))}
-            </div>
-          }
-        >
-          Every army comes with its own brigades, units and points, ready to pick from.
-        </Step>
-        <Step
-          n={3}
-          title="Build it, checked as you go"
-          art={
-            <div className="how-roster">
-              {SAMPLE_ROSTER.map((b) => (
-                <div key={b.brigade}>
-                  <div className="how-roster-brigade">{b.brigade}</div>
-                  {b.units.map((u) => (
-                    <div key={u.name} className="how-roster-unit">
-                      <span>
-                        {u.name}
-                        {u.n > 1 && <small> ×{u.n}</small>}
-                      </span>
-                      <span>{u.points}</span>
-                    </div>
-                  ))}
-                </div>
-              ))}
-              <div className="how-roster-issue">
-                <IconAlertTriangle size={12} />
-                <span>{SAMPLE_ISSUE}</span>
-              </div>
-              <div className="how-roster-total">
-                <span>Total</span>
-                <span>{SAMPLE_TOTAL} pts</span>
-              </div>
-            </div>
-          }
-        >
-          Points add up as you go, and anything that breaks the army&apos;s limits is flagged, with why.
-        </Step>
-        <Step
-          n={4}
-          title="Print it or take it with you"
-          art={
-            <div className="how-out">
-              <div className="how-sheet">
-                <b>Davout&apos;s I Corps</b>
-                <i />
-                <i />
-                <i />
-                <i className="short" />
-              </div>
-              <div className="how-out-actions">
-                <span>
-                  <IconPrinter size={13} /> Print
-                </span>
-                <span>
-                  <IconFileTypePdf size={13} /> PDF
-                </span>
-                <span>
-                  <IconDeviceMobile size={13} /> App
-                </span>
-                <span>
-                  <IconUserCircle size={13} /> Account
-                </span>
-              </div>
-            </div>
-          }
-        >
-          Print your roster or save it as a PDF, or{" "}
-          <Anchor href="#the-app" c="brown.7" inherit>
-            install the app
-          </Anchor>{" "}
-          and have your armies with you at the table.{" "}
-          <Anchor component={Link} href="/sign-in" c="brown.7" inherit>
-            Sign in
-          </Anchor>{" "}
-          and they&apos;re kept in your account, on every device you use.
-        </Step>
+    <div className="how-roster" aria-hidden>
+      <div className="how-roster-head">
+        <img src={SAMPLE_ARMY.flag} alt="" />
+        <b>{SAMPLE_ARMY.name}</b>
+        <small>{SAMPLE_ARMY.list}</small>
       </div>
-    </>
-  );
-}
-
-/** A painting across the top of a card, or a plain tinted band where there isn't one yet */
-function CardPhoto({ id }: { id: string }) {
-  const art = ARTWORK[id];
-  return (
-    <div className="home-card-photo" data-empty={!art || undefined}>
-      {art && <img src={art.src} alt={`${art.title}, ${art.artist}`} loading="lazy" style={artStyle(art)} />}
+      <div className="how-roster-body">
+        {SAMPLE_ROSTER.map((b) => (
+          <div key={b.brigade}>
+            <div className="how-roster-brigade">{b.brigade}</div>
+            {b.units.map((u) => (
+              <div key={u.name} className="how-roster-unit">
+                <span>
+                  {u.name}
+                  {u.n > 1 && <small> ×{u.n}</small>}
+                </span>
+                <span>{u.points}</span>
+              </div>
+            ))}
+          </div>
+        ))}
+        <div className="how-roster-total">
+          <span>2 brigades</span>
+          <span>{SAMPLE_TOTAL} pts total</span>
+        </div>
+        <div className="how-roster-issue">
+          <b>
+            <IconAlertTriangle size={14} /> 1 thing to fix
+          </b>
+          <span>{SAMPLE_ISSUE}</span>
+        </div>
+      </div>
     </div>
   );
 }
 
-/** A rule set's card: its painting and name, opening its page, then its books with army lists, each opening its own */
-function RulesetCard({ r, books }: { r: HomeRuleset; books: HomeSupplement[] }) {
+function HowItWorks() {
+  return (
+    <div className="how">
+      <div>
+        <BandHeading kicker="How it works" title="Four steps to an army ready to play">
+          No spreadsheets or sums. Choose your units and Army Builder keeps track of the points and the rules for you.
+        </BandHeading>
+        <ol className="how-steps">
+          {STEPS.map((s, i) => (
+            <li key={s.title} className="how-step">
+              <span className="how-number">{i + 1}</span>
+              <Text ff="heading" fw={600} fz="lg" lh={1.25} c="brown.8" className="how-title">
+                {s.title}
+              </Text>
+              <Text c="brown.9" className="how-text">
+                {s.body}
+              </Text>
+            </li>
+          ))}
+        </ol>
+      </div>
+      <figure className="how-stage">
+        {SAMPLE_ART && <img src={SAMPLE_ART.src} alt="" className="how-stage-art" loading="lazy" />}
+        <SampleRoster />
+        {SAMPLE_ART && (
+          <figcaption className="how-stage-credit">
+            {SAMPLE_ART.title}, {SAMPLE_ART.artist}
+          </figcaption>
+        )}
+      </figure>
+    </div>
+  );
+}
+
+/**
+ * A rule set as a door: its painting, tall, with its period, name and army lists over the foot of it, then
+ * its books with army lists, each opening its own page
+ */
+function RulesetDoor({ r, books }: { r: HomeRuleset; books: HomeSupplement[] }) {
+  const art = ARTWORK[r.id];
   const ready = books.filter((b) => !b.soon);
   const soon = books.length - ready.length;
   return (
-    <Card withBorder radius="md" padding={0} className="picker-card home-card saved-list-card">
-      <CardPhoto id={r.id} />
-      <Stack gap={6} p="lg" style={{ flex: 1 }}>
-        <Text size="sm" c="dimmed" fw={600}>
-          {r.era}
-        </Text>
-        {/* The card's link: it covers the whole card (see .saved-list-link); the books' own links sit above it */}
-        <Link href={r.href} className="saved-list-link">
-          <Text ff="heading" fw={600} fz={26} lh={1.2} c="brown.8">
-            {r.name}
-          </Text>
+    <div className="home-door saved-list-card">
+      {art && <img src={art.src} alt={`${art.title}, ${art.artist}`} loading="lazy" style={artStyle(art)} />}
+      <div className="home-door-body">
+        <span className="home-door-era">{PERIODS[r.id]?.dates ?? r.era}</span>
+        {/* The door's link: it covers the whole door (see .saved-list-link); the books' own links sit above it */}
+        <Link href={r.href} className="saved-list-link home-door-name">
+          {r.name}
         </Link>
-        <Text size="sm" c="dimmed" fw={600}>
-          {plural(r.armies, "army list", "army lists")}
-        </Text>
-        <Box component="ul" className="home-card-books">
+        <span className="home-door-count">{plural(r.armies, "army list", "army lists")}</span>
+        <ul className="home-door-books">
           {ready.map((b) => (
             <li key={b.id}>
-              <Anchor component={Link} href={b.href} c="brown.8">
-                {b.name}
-              </Anchor>
+              <Link href={b.href}>{b.name}</Link>
             </li>
           ))}
-        </Box>
-        {soon > 0 && (
-          <Text size="sm" c="dimmed" mt="auto" pt={4}>
-            {plural(soon, "more book", "more books")} coming soon
-          </Text>
-        )}
-      </Stack>
-    </Card>
+        </ul>
+        <span className="home-door-go">
+          Build an army <IconArrowRight size={16} aria-hidden />
+          {soon > 0 && <small>· {plural(soon, "more book", "more books")} coming soon</small>}
+        </span>
+      </div>
+    </div>
   );
 }
 
@@ -428,7 +394,7 @@ export function HomeView({
 }: {
   rulesets: HomeRuleset[];
   supplements: HomeSupplement[];
-  /** A few armies, for the drawings of the builder and the app */
+  /** A few armies, for the app callout's phone preview */
   armies: HomeArmy[];
   /** The campaigns with forces to play, to link to directly */
   campaigns: CampaignSummary[];
@@ -436,19 +402,19 @@ export function HomeView({
   const savedCount = useSavedCount();
   return (
     <Stack gap={0} className="home-bands">
-      <Hero savedCount={savedCount} />
+      <Hero savedCount={savedCount} rulesets={rulesets} />
 
       <Band>
-        <HowItWorks rulesets={rulesets} armies={armies} />
+        <HowItWorks />
       </Band>
 
       <Band id="rule-sets" tone="tint">
-        <BandHeading kicker={plural(rulesets.length, "rule set", "rule sets")} title="Choose a rule set">
+        <BandHeading kicker={plural(rulesets.length, "rule set", "rule sets")} title="Which war are you fighting?">
           Start with the rules you play, or go straight to one of their books.
         </BandHeading>
         <SimpleGrid cols={{ base: 1, sm: rulesets.length }} spacing="md">
           {rulesets.map((r) => (
-            <RulesetCard key={r.id} r={r} books={supplements.filter((s) => s.ruleset === r.id)} />
+            <RulesetDoor key={r.id} r={r} books={supplements.filter((s) => s.ruleset === r.id)} />
           ))}
         </SimpleGrid>
         {/* A word where Warlord Games' rule sets are named, in the red of the app's disclaimer card; the full
