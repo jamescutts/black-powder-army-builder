@@ -2,11 +2,10 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import { Alert, Button, Card, Divider, Group, Stack, Text, TextInput } from "@mantine/core";
+import { Alert, Button, Card, Divider, Group, Modal, Stack, Text, TextInput } from "@mantine/core";
 import { IconDevices, IconLogout, IconTrash } from "@tabler/icons-react";
 import { authClient, signOut, useSession } from "@/lib/authClient";
 import { stop as stopSync } from "@/lib/cloudSync";
-import { ConfirmModal } from "@/components/ConfirmModal";
 import { AccountSection } from "./AccountShell";
 
 /** The account's email, signing out (here or everywhere), and deleting the account */
@@ -20,11 +19,9 @@ export function AccountSettings() {
 
   return (
     <AccountSection title="Settings">
-      <ConfirmModal
+      <DeleteModal
         opened={confirmDelete}
-        title="Delete your account?"
-        confirmLabel="Delete account"
-        cancelLabel="Cancel"
+        onCancel={() => setConfirmDelete(false)}
         onConfirm={async () => {
           setConfirmDelete(false);
           setBusy("delete");
@@ -43,11 +40,7 @@ export function AccountSettings() {
           router.replace("/");
           await refetch();
         }}
-        onCancel={() => setConfirmDelete(false)}
-      >
-        This deletes your account and the armies and previews saved to it, on every device. Armies already in this
-        browser stay here. It can&apos;t be undone.
-      </ConfirmModal>
+      />
 
       {error && (
         <Alert color="red" variant="light">
@@ -119,5 +112,66 @@ export function AccountSettings() {
         </Stack>
       </Card>
     </AccountSection>
+  );
+}
+
+const DELETE_WORD = "DELETE";
+
+/**
+ * Asks before the account is deleted, and only once DELETE has been typed: the Delete account button stays off until
+ * then, so it can't be pressed by mistake
+ */
+function DeleteModal({ opened, onConfirm, onCancel }: { opened: boolean; onConfirm: () => void; onCancel: () => void }) {
+  const [typed, setTyped] = useState("");
+  const ready = typed.trim().toUpperCase() === DELETE_WORD;
+  const close = () => {
+    setTyped("");
+    onCancel();
+  };
+  return (
+    <Modal
+      opened={opened}
+      onClose={close}
+      title="Delete your account?"
+      centered
+      size="sm"
+      styles={{ title: { fontFamily: "var(--font-heading), Georgia, serif", fontWeight: 600, fontSize: "1.15rem" } }}
+    >
+      <form
+        onSubmit={(e) => {
+          e.preventDefault();
+          if (!ready) return;
+          setTyped("");
+          onConfirm();
+        }}
+      >
+        <Stack gap="md">
+          <Text size="sm">
+            This deletes your account and the armies and previews saved to it, on every device. Armies already in this
+            browser stay here. It can&apos;t be undone.
+          </Text>
+          <TextInput
+            label={
+              <>
+                Type <strong>{DELETE_WORD}</strong> to confirm
+              </>
+            }
+            autoComplete="off"
+            spellCheck={false}
+            data-autofocus
+            value={typed}
+            onChange={(e) => setTyped(e.currentTarget.value)}
+          />
+          <Group justify="flex-end" gap="sm">
+            <Button variant="default" onClick={close}>
+              Cancel
+            </Button>
+            <Button type="submit" color="red" leftSection={<IconTrash size={16} />} disabled={!ready}>
+              Delete account
+            </Button>
+          </Group>
+        </Stack>
+      </form>
+    </Modal>
   );
 }
