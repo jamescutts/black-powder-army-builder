@@ -61,9 +61,12 @@ export function unlockedPreviewIds(): string[] {
   return parse(stored());
 }
 
-/** Sets which previews are unlocked here, as the signed-in user's account has them (lib/cloudSync.ts) */
+/**
+ * Adds the previews the signed-in user's account has unlocked (lib/cloudSync.ts). Previews only ever unlock, so one
+ * unlocked here meanwhile is kept.
+ */
 export function setUnlockedPreviews(ids: string[]) {
-  const next = ids.filter(isPreviewId).sort();
+  const next = [...new Set([...ids, ...unlockedPreviewIds()])].filter(isPreviewId).sort();
   if (JSON.stringify(next) === JSON.stringify([...unlockedPreviewIds()].sort())) return;
   try {
     localStorage.setItem(KEY, JSON.stringify(next));
@@ -71,6 +74,28 @@ export function setUnlockedPreviews(ids: string[]) {
     return;
   }
   notify();
+}
+
+/**
+ * Unlocks the preview a code is for, as typed on My account's Unlocked content page. The preview's id, or null when
+ * the code isn't one; `already` when it was unlocked here before.
+ */
+export async function unlockWithCode(code: string): Promise<{ id: string; already: boolean } | null> {
+  const trimmed = code.trim();
+  if (!trimmed || !crypto?.subtle) return null;
+  const hash = await sha256(trimmed);
+  const id = Object.keys(PREVIEWS).find((p) => PREVIEWS[p] === hash);
+  if (!id) return null;
+  const ids = parse(stored());
+  if (ids.includes(id)) return { id, already: true };
+  try {
+    localStorage.setItem(KEY, JSON.stringify([...ids, id]));
+  } catch {
+    return null;
+  }
+  notify();
+  changedHere();
+  return { id, already: false };
 }
 
 /** Once, on first use in the browser: on My armies, a ?preview= code in the address unlocks the preview it's for */
