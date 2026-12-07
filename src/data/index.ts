@@ -156,6 +156,20 @@ import cgwGauls from "./supplements/caesars-gallic-wars/nations/gauls.json";
 import cgwBelgae from "./supplements/caesars-gallic-wars/nations/belgae.json";
 import cgwBritons from "./supplements/caesars-gallic-wars/nations/britons.json";
 import cgwGermani from "./supplements/caesars-gallic-wars/nations/germani.json";
+import lastArgumentOfKingsSupplement from "./supplements/last-argument-of-kings/supplement.json";
+import laokBritish1700 from "./supplements/last-argument-of-kings/nations/british-1700.json";
+import laokFrench1700 from "./supplements/last-argument-of-kings/nations/french-1700.json";
+import laokAustrian1700 from "./supplements/last-argument-of-kings/nations/austrian-1700.json";
+import laokPrussian1740 from "./supplements/last-argument-of-kings/nations/prussian-1740.json";
+import laokRussian1700 from "./supplements/last-argument-of-kings/nations/russian-1700.json";
+import laokSwedish1700 from "./supplements/last-argument-of-kings/nations/swedish-1700.json";
+import laokOttoman1700 from "./supplements/last-argument-of-kings/nations/ottoman-1700.json";
+import laokJacobite1745 from "./supplements/last-argument-of-kings/nations/jacobite-1745.json";
+import laokBritishAmerica1700 from "./supplements/last-argument-of-kings/nations/british-america-1700.json";
+import laokFrenchAmerica1700 from "./supplements/last-argument-of-kings/nations/french-america-1700.json";
+import laokNativeAmerican1700 from "./supplements/last-argument-of-kings/nations/native-american-1700.json";
+import laokColonialIndia1700 from "./supplements/last-argument-of-kings/nations/colonial-india-1700.json";
+import laokNativeIndia1700 from "./supplements/last-argument-of-kings/nations/native-india-1700.json";
 
 type NationSource = Omit<Nation, "supplementId">;
 
@@ -190,6 +204,7 @@ export const allSupplements: Supplement[] = [
   pyrrhicWarsSupplement as Supplement,
   deathAndTheLandsknechtSupplement as Supplement,
   caesarsGallicWarsSupplement as Supplement,
+  lastArgumentOfKingsSupplement as Supplement,
 ];
 
 /** The supplements listed for everyone: in the picker, on the home page, in search and the sitemap */
@@ -352,6 +367,22 @@ const caesarsGallicWarsNations = withSupplement("caesars-gallic-wars", [
   cgwGermani,
 ] as unknown as NationSource[]);
 
+const lastArgumentOfKingsNations = withSupplement("last-argument-of-kings", [
+  laokBritish1700,
+  laokFrench1700,
+  laokAustrian1700,
+  laokPrussian1740,
+  laokRussian1700,
+  laokSwedish1700,
+  laokOttoman1700,
+  laokJacobite1745,
+  laokBritishAmerica1700,
+  laokFrenchAmerica1700,
+  laokNativeAmerican1700,
+  laokColonialIndia1700,
+  laokNativeIndia1700,
+] as unknown as NationSource[]);
+
 /** Every army list, those of supplements in preview included */
 export const allNations: Nation[] = [
   ...clashOfEaglesNations,
@@ -367,6 +398,7 @@ export const allNations: Nation[] = [
   ...pyrrhicWarsNations,
   ...deathAndTheLandsknechtNations,
   ...caesarsGallicWarsNations,
+  ...lastArgumentOfKingsNations,
 ];
 
 /** The army lists listed for everyone: not those of a supplement in preview */
@@ -449,13 +481,6 @@ export const upcomingSupplements: Supplement[] = [
     blurb: "Hail Caesar supplement covering the Dark Ages in the British Isles, around AD 400-1000, from Badon Hill to Brunanburh.",
     year: 400,
     link: { label: "Shield Wall at Warlord Games", url: "https://store.warlordgames.com/products/shieldwall-pdf" },
-  },
-  {
-    id: "last-argument-of-kings",
-    name: "The Last Argument of Kings",
-    blurb: "Black Powder supplement covering the wars of the 18th century, 1700-1775: Marlborough and Charles XII, Frederick the Great, the Forty-Five, and the struggle for America and India.",
-    year: 1700,
-    link: { label: "The Last Argument of Kings at Warlord Games", url: "https://store.warlordgames.com/products/black-powder-supplement-the-last-argument-of-kings" },
   },
   {
     id: "dark-and-bloody-ground",

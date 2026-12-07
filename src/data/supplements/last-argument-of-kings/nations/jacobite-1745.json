@@ -1,0 +1,489 @@
+{
+  "id": "jacobite-1745",
+  "name": "The Highland Army of 1745-46",
+  "blurb": "Bonnie Prince Charlie's Jacobites of the '45: the clans who charged home at Prestonpans and Falkirk, the Lowland regiments, and the Irish and Scots piquets sent from France.",
+  "group": "The Forty-Five",
+  "flagFile": "/flags/royal-banner-scotland.svg",
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "noPoints": true,
+  "units": [
+    {
+      "id": "lkh-cinc",
+      "name": "Commander-in-Chief",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Bonnie Prince Charlie (Staff Rating 7)",
+          "cost": 0,
+          "staffRating": 7,
+          "famous": true,
+          "name": "Bonnie Prince Charlie",
+          "special": [
+            "Too often overruled by his council to be an effective commander"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lkh-commander",
+      "name": "Brigade Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Average Commander (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8
+        },
+        {
+          "label": "Poor Commander (Staff Rating 7)",
+          "cost": 0,
+          "staffRating": 7
+        }
+      ]
+    },
+    {
+      "id": "lkh-clan",
+      "name": "Highland Clan",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "7",
+      "shooting": "2",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "First Fire",
+        "Terrifying Charge (vs. infantry only)"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lkh-clan-warband",
+      "name": "Highland Clan (warband)",
+      "category": "Infantry",
+      "type": "Irregular Infantry",
+      "armament": "Pistol, Broadsword & Targe",
+      "handToHand": "7",
+      "shooting": "1",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Tough Fighters",
+        "Terrifying Charge (vs. infantry only)",
+        "Default formation: Warband"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lkh-lowland",
+      "name": "Lowland Infantry",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "5",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Freshly Raised"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lkh-piquets",
+      "name": "French Piquets",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "First Fire",
+        "Reliable",
+        "Small unit"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lkh-skirmishers",
+      "name": "Highland Skirmishers",
+      "category": "Infantry",
+      "type": "Irregular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Default formation: Skirmish Order"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lkh-horse",
+      "name": "Jacobite Horse",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Sword",
+      "handToHand": "4",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Dragoons",
+        "Small unit"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lkh-artillery",
+      "name": "Jacobite Light Artillery",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "Smoothbore Artillery",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "4",
+      "stamina": "2",
+      "cost": 0
+    }
+  ],
+  "brigades": [
+    {
+      "id": "lkh-brigade",
+      "name": "Brigade",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "lkh-commander",
+      "slots": [
+        {
+          "label": "Infantry",
+          "unitIds": [
+            "lkh-clan",
+            "lkh-clan-warband",
+            "lkh-lowland",
+            "lkh-piquets",
+            "lkh-skirmishers"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Cavalry",
+          "unitIds": [
+            "lkh-horse"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Artillery",
+          "unitIds": [
+            "lkh-artillery"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "options": [
+        {
+          "id": "stubborn-clan",
+          "label": "Stubborn",
+          "cost": 0,
+          "appliesTo": [
+            "lkh-clan"
+          ],
+          "addSpecial": [
+            "Stubborn"
+          ]
+        },
+        {
+          "id": "tough-fighters-clan",
+          "label": "Tough Fighters",
+          "cost": 0,
+          "appliesTo": [
+            "lkh-clan"
+          ],
+          "addSpecial": [
+            "Tough Fighters"
+          ]
+        },
+        {
+          "id": "stubborn-clan-warband",
+          "label": "Stubborn",
+          "cost": 0,
+          "appliesTo": [
+            "lkh-clan-warband"
+          ],
+          "addSpecial": [
+            "Stubborn"
+          ]
+        },
+        {
+          "id": "first-fire-lowland",
+          "label": "First Fire",
+          "cost": 0,
+          "appliesTo": [
+            "lkh-lowland"
+          ],
+          "addSpecial": [
+            "First Fire"
+          ]
+        },
+        {
+          "id": "untested-lowland",
+          "label": "Untested",
+          "cost": 0,
+          "appliesTo": [
+            "lkh-lowland"
+          ],
+          "addSpecial": [
+            "Untested"
+          ]
+        },
+        {
+          "id": "valiant-lowland",
+          "label": "Valiant",
+          "cost": 0,
+          "appliesTo": [
+            "lkh-lowland"
+          ],
+          "addSpecial": [
+            "Valiant"
+          ]
+        },
+        {
+          "id": "valiant-piquets",
+          "label": "Valiant",
+          "cost": 0,
+          "appliesTo": [
+            "lkh-piquets"
+          ],
+          "addSpecial": [
+            "Valiant"
+          ]
+        },
+        {
+          "id": "marauders-skirmishers",
+          "label": "Marauders",
+          "cost": 0,
+          "appliesTo": [
+            "lkh-skirmishers"
+          ],
+          "addSpecial": [
+            "Marauders"
+          ]
+        },
+        {
+          "id": "sharpshooters-skirmishers",
+          "label": "Sharpshooters",
+          "cost": 0,
+          "appliesTo": [
+            "lkh-skirmishers"
+          ],
+          "addSpecial": [
+            "Sharpshooters"
+          ]
+        },
+        {
+          "id": "tough-fighters-horse",
+          "label": "Tough Fighters",
+          "cost": 0,
+          "appliesTo": [
+            "lkh-horse"
+          ],
+          "addSpecial": [
+            "Tough Fighters"
+          ]
+        }
+      ]
+    }
+  ],
+  "commanderRatingLimits": [
+    {
+      "rating": 8,
+      "max": 3,
+      "unitIds": [
+        "lkh-commander"
+      ],
+      "label": "Brigade commanders"
+    },
+    {
+      "rating": 7,
+      "min": 1,
+      "unitIds": [
+        "lkh-commander"
+      ],
+      "label": "Brigade commanders"
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "lkh-clan",
+        "lkh-clan-warband"
+      ],
+      "share": {
+        "of": [
+          "lkh-clan",
+          "lkh-clan-warband",
+          "lkh-lowland",
+          "lkh-piquets",
+          "lkh-skirmishers",
+          "lkh-horse",
+          "lkh-artillery"
+        ],
+        "fraction": 0.5,
+        "ofLabel": "units in the army"
+      },
+      "minShare": {
+        "of": [
+          "lkh-clan",
+          "lkh-clan-warband",
+          "lkh-lowland",
+          "lkh-piquets",
+          "lkh-skirmishers",
+          "lkh-horse",
+          "lkh-artillery"
+        ],
+        "fraction": 0.3,
+        "ofLabel": "units in the army"
+      },
+      "label": "Highland Clans"
+    },
+    {
+      "unitIds": [
+        "lkh-lowland"
+      ],
+      "share": {
+        "of": [
+          "lkh-clan",
+          "lkh-clan-warband",
+          "lkh-lowland",
+          "lkh-piquets",
+          "lkh-skirmishers",
+          "lkh-horse",
+          "lkh-artillery"
+        ],
+        "fraction": 0.5,
+        "ofLabel": "units in the army"
+      },
+      "minShare": {
+        "of": [
+          "lkh-clan",
+          "lkh-clan-warband",
+          "lkh-lowland",
+          "lkh-piquets",
+          "lkh-skirmishers",
+          "lkh-horse",
+          "lkh-artillery"
+        ],
+        "fraction": 0.3,
+        "ofLabel": "units in the army"
+      },
+      "label": "Lowland Infantry"
+    },
+    {
+      "unitIds": [
+        "lkh-piquets"
+      ],
+      "max": 2,
+      "label": "French Piquets"
+    },
+    {
+      "unitIds": [
+        "lkh-skirmishers"
+      ],
+      "share": {
+        "of": [
+          "lkh-clan",
+          "lkh-clan-warband",
+          "lkh-lowland",
+          "lkh-piquets",
+          "lkh-skirmishers",
+          "lkh-horse",
+          "lkh-artillery"
+        ],
+        "fraction": 0.1,
+        "ofLabel": "units in the army"
+      },
+      "label": "Highland Skirmishers"
+    },
+    {
+      "unitIds": [
+        "lkh-horse"
+      ],
+      "share": {
+        "of": [
+          "lkh-clan",
+          "lkh-clan-warband",
+          "lkh-lowland",
+          "lkh-piquets",
+          "lkh-skirmishers",
+          "lkh-horse",
+          "lkh-artillery"
+        ],
+        "fraction": 0.2,
+        "ofLabel": "units in the army"
+      },
+      "label": "Jacobite Horse"
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "lkh-artillery"
+      ],
+      "perUnitIds": [
+        "lkh-clan",
+        "lkh-clan-warband",
+        "lkh-lowland",
+        "lkh-piquets",
+        "lkh-skirmishers"
+      ],
+      "ratio": 5,
+      "each": 1,
+      "perLabel": "five infantry units",
+      "label": "Jacobite Light Artillery"
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "The Last Argument of Kings has no points: each unit type is a share of the army's units, so the builder counts units, not points.",
+    "The book offers its shares as a guide to a balanced game. The builder checks them against the army's units, commanders not counted, rounding up: \"up to 20%\" of a 12-unit army allows 3.",
+    "The book sets no brigade organisation: any brigade can take any of the list's infantry, cavalry and artillery, and the limits are checked across the army.",
+    "Dates in a general's or unit's name (\"1704-1711 only\") are the book's, but the builder doesn't check them.",
+    "Bonnie Prince Charlie leads the army. Of the brigade commanders, no more than three may be Staff Rating 8, and at least one must be Staff Rating 7: the few good Jacobite commanders argued among themselves.",
+    "The two Highland Clan templates are two views of how they fought: in four ranks, a volley then the charge; or the warband of romance. Together they're 30-50% of the army, and about half the clans should take the upgrades.",
+    "The government army of the '45 is the British list (its Highland Infantry, Yeomen and Freshly Raised regulars)."
+  ],
+  "specialRules": [
+    "Formations: no attack column in this period. A march column forms line only by turning left or right, so it presents its flank to do so (only the Prussians of the Seven Years' War may form line on the head of a column).",
+    "Platoon Firing: one extra die when shooting at troops who don't use it; cancelled when both sides have it, and not for Shaken or Disordered units.",
+    "Moving and firing (optional): an infantry unit that has moved more than once can't fire.",
+    "Interpenetration (optional): a unit that interpenetrates, or is interpenetrated by, a friend loses half its move.",
+    "Plug bayonets: a unit may fit bayonets before a charge, or when charged (then one die of closing fire), and can't fire again for the rest of the game; fighting without them, it loses two dice in hand-to-hand.",
+    "Capture the colours: a unit broken in mêlée loses its colours to the victor on a 6, a beaten unit that retires on a double 6. A unit without its colours has -1 on Break tests; in a drawn game, most colours taken wins.",
+    "Dragoons: may dismount at the end of a move without an order, and fire mounted at -1. Remounting needs an order and half a move.",
+    "Cavalry charging infantry: infantry count +1 in combat resolution for each flank secured by terrain against cavalry, and a 6 in closing fire disorders the cavalry and sends it back. Disordered cavalry can't close with steady infantry.",
+    "Artillery: foot artillery, once deployed, may only turn to fire. One battalion gun (a light gun) to every three battalions, rather than more dice."
+  ]
+}

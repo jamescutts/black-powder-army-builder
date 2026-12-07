@@ -29,7 +29,7 @@ import { CommanderPortrait } from "./CommanderPortrait";
 import { commanderPortrait } from "@/lib/portraits";
 import { unitPeriodBlocked } from "@/lib/periods";
 import { commanderOf, commanderPeriodBlocked, commanderRatingText, defaultVariantLabel, famousInUse, famousOf, unitCost } from "@/lib/units";
-import { brigadeTotal, lineTotal, rosterTotal } from "@/lib/points";
+import { brigadeTotal, brigadeUnits, lineTotal, rosterTotal, unitsText } from "@/lib/points";
 import { newBrigadeInstance } from "@/lib/newRoster";
 import { regimentBlockedReason, slotLockedReason, unitBlockedInRegimentSlot, unitBlockedInSlot } from "@/lib/availability";
 import {
@@ -522,6 +522,7 @@ export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false,
               lines={roster.commandItems}
               onChange={(lines) => onChange({ ...roster, commandItems: lines })}
               maxTotal={1}
+              noPoints={nation.noPoints}
               highlightLabel={t.armyCommander.replace(/\b\w/g, (c) => c.toUpperCase())}
               leading={(line) => (
                 <CommanderPortrait art={commanderPortrait(line, nation.units.find((u) => u.id === line.unitId), nation.id)} />
@@ -626,7 +627,7 @@ export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false,
                         <Text span c="dimmed" fz="sm" ff="body" fw={400}>
                           {/* A named brigade still says what type it is */}
                           {instance.name?.trim() ? `${bt.name} · ` : ""}
-                          {brigadePoints(instance)} pts
+                          {nation.noPoints ? unitsText(brigadeUnits(instance)) : `${brigadePoints(instance)} pts`}
                         </Text>
                       </span>
                     </UnstyledButton>
@@ -792,7 +793,7 @@ export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false,
                                     : "general only"
                                 : "";
                               // A free commander just shows its rating; "(0 pts)" adds nothing
-                              const extra = [v.cost ? `${v.cost} pts` : "", v.periodBlocked ?? "", taken ? "already leading" : "", roleText]
+                              const extra = [v.cost && !nation.noPoints ? `${v.cost} pts` : "", v.periodBlocked ?? "", taken ? "already leading" : "", roleText]
                                 .filter(Boolean)
                                 .join(", ");
                               return {
@@ -1165,7 +1166,7 @@ function GeneralPicker({ nation, roster, onChange }: { nation: Nation; roster: R
     .filter((v) => !v.periodBlocked && v.role !== "division")
     .map((v) => {
       const taken = inUse.has(famousOf(commanderUnit, v.label) ?? "");
-      const extra = [v.cost ? `${v.cost} pts` : "", taken ? "already leading" : ""].filter(Boolean).join(", ");
+      const extra = [v.cost && !nation.noPoints ? `${v.cost} pts` : "", taken ? "already leading" : ""].filter(Boolean).join(", ");
       return { value: v.label, label: extra ? `${v.label} (${extra})` : v.label, disabled: taken };
     });
 

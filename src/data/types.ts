@@ -719,6 +719,11 @@ export interface Nation {
    */
   upgradesModelled?: boolean;
   /**
+   * The book has no points: its limits are shares of the army's units, e.g. The Last Argument of Kings' "Prussian
+   * infantry (30-50% per army)". The builder shows the army's size in units and leaves costs out.
+   */
+  noPoints?: boolean;
+  /**
    * Units the army gets for free, e.g. Russia's "one irregular Cossack regiment for free, attached to any
    * cavalry brigade" (and Platov's one more). The first `count` units in the army from `unitIds` (in
    * `brigadeTypeIds`, when given) cost nothing; upgrades bought for them are still paid for. Each entry

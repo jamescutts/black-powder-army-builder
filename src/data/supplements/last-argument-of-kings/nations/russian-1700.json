@@ -1,0 +1,632 @@
+{
+  "id": "russian-1700",
+  "name": "The Russian Army (1700-1775)",
+  "blurb": "Peter the Great's new army, which beat Charles XII at Poltava, and the steady Russian infantry who stood against Frederick at Zorndorf and Kunersdorf.",
+  "group": "The wars in Europe",
+  "flagFile": "/flags/russia.svg",
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "noPoints": true,
+  "units": [
+    {
+      "id": "lkr-cinc",
+      "name": "Commander-in-Chief",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Average Commander (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8
+        },
+        {
+          "label": "Poor Commander (Staff Rating 7)",
+          "cost": 0,
+          "staffRating": 7
+        },
+        {
+          "label": "Idiot Commander (Staff Rating 6)",
+          "cost": 0,
+          "staffRating": 6
+        },
+        {
+          "label": "Peter the Great (Staff Rating 9, 1700-1730 only)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Peter the Great",
+          "special": [
+            "Master Strategist: as commander-in-chief he may place one piece of terrain up to 12\" x 12\" (a hill, a marsh, a village, not a castle or redoubt) anywhere outside the enemy's deployment area"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lkr-commander",
+      "name": "Brigade Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Average Commander (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8
+        },
+        {
+          "label": "Poor Commander (Staff Rating 7)",
+          "cost": 0,
+          "staffRating": 7
+        },
+        {
+          "label": "Idiot Commander (Staff Rating 6)",
+          "cost": 0,
+          "staffRating": 6
+        }
+      ]
+    },
+    {
+      "id": "lkr-guards",
+      "name": "Russian Guards",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "4",
+      "special": [
+        "First Fire",
+        "Brave"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lkr-infantry",
+      "name": "Russian Infantry",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lkr-garrison",
+      "name": "Russian Garrison Regiment",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Untested"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lkr-jaegers",
+      "name": "Russian Jaegers (after 1761)",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Always allowed to skirmish"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lkr-horse-guards",
+      "name": "Russian Horse Guards",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Sword",
+      "handToHand": "8",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Heavy Cavalry +1"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lkr-cuirassiers",
+      "name": "Russian Cuirassiers (after 1730)",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Sword",
+      "handToHand": "9",
+      "morale": "3",
+      "stamina": "3",
+      "special": [
+        "Heavy Cavalry +D3"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lkr-dragoons",
+      "name": "Russian Dragoons",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Sword",
+      "handToHand": "6",
+      "shooting": "2",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Dragoons"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lkr-cossacks",
+      "name": "Cossacks/Hussars",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Sword",
+      "handToHand": "6",
+      "shooting": "1",
+      "morale": "5",
+      "stamina": "3",
+      "special": [
+        "Marauders"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lkr-artillery",
+      "name": "Russian Light Artillery",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "Smoothbore Artillery",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "4",
+      "stamina": "2",
+      "cost": 0
+    }
+  ],
+  "brigades": [
+    {
+      "id": "lkr-brigade",
+      "name": "Brigade",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "lkr-commander",
+      "slots": [
+        {
+          "label": "Infantry",
+          "unitIds": [
+            "lkr-guards",
+            "lkr-infantry",
+            "lkr-garrison",
+            "lkr-jaegers"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Cavalry",
+          "unitIds": [
+            "lkr-horse-guards",
+            "lkr-cuirassiers",
+            "lkr-dragoons",
+            "lkr-cossacks"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Artillery",
+          "unitIds": [
+            "lkr-artillery"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "options": [
+        {
+          "id": "elite-4-guards",
+          "label": "Elite 4+",
+          "cost": 0,
+          "appliesTo": [
+            "lkr-guards"
+          ],
+          "addSpecial": [
+            "Elite 4+"
+          ]
+        },
+        {
+          "id": "stubborn-guards",
+          "label": "Stubborn",
+          "cost": 0,
+          "appliesTo": [
+            "lkr-guards"
+          ],
+          "addSpecial": [
+            "Stubborn"
+          ]
+        },
+        {
+          "id": "valiant-guards",
+          "label": "Valiant",
+          "cost": 0,
+          "appliesTo": [
+            "lkr-guards"
+          ],
+          "addSpecial": [
+            "Valiant"
+          ]
+        },
+        {
+          "id": "steady-infantry",
+          "label": "Steady",
+          "cost": 0,
+          "appliesTo": [
+            "lkr-infantry"
+          ],
+          "addSpecial": [
+            "Steady"
+          ]
+        },
+        {
+          "id": "valiant-infantry",
+          "label": "Valiant",
+          "cost": 0,
+          "appliesTo": [
+            "lkr-infantry"
+          ],
+          "addSpecial": [
+            "Valiant"
+          ]
+        },
+        {
+          "id": "pike-infantry",
+          "label": "Pike (before 1726)",
+          "cost": 0,
+          "appliesTo": [
+            "lkr-infantry"
+          ],
+          "statBonus": {
+            "handToHand": 1,
+            "shooting": -1
+          }
+        },
+        {
+          "id": "wavering-garrison",
+          "label": "Wavering",
+          "cost": 0,
+          "appliesTo": [
+            "lkr-garrison"
+          ],
+          "addSpecial": [
+            "Wavering"
+          ]
+        },
+        {
+          "id": "marauders-jaegers",
+          "label": "Marauders",
+          "cost": 0,
+          "appliesTo": [
+            "lkr-jaegers"
+          ],
+          "addSpecial": [
+            "Marauders"
+          ]
+        },
+        {
+          "id": "sharpshooters-jaegers",
+          "label": "Sharpshooters",
+          "cost": 0,
+          "appliesTo": [
+            "lkr-jaegers"
+          ],
+          "addSpecial": [
+            "Sharpshooters"
+          ]
+        },
+        {
+          "id": "elite-horse-guards",
+          "label": "Elite",
+          "cost": 0,
+          "appliesTo": [
+            "lkr-horse-guards"
+          ],
+          "addSpecial": [
+            "Elite"
+          ]
+        },
+        {
+          "id": "heavy-cavalry-d3-horse-guards",
+          "label": "Heavy Cavalry +D3",
+          "cost": 0,
+          "appliesTo": [
+            "lkr-horse-guards"
+          ],
+          "removeSpecial": [
+            "Heavy Cavalry +1"
+          ],
+          "addSpecial": [
+            "Heavy Cavalry +D3"
+          ]
+        },
+        {
+          "id": "determined-charge-cuirassiers",
+          "label": "Determined Charge",
+          "cost": 0,
+          "appliesTo": [
+            "lkr-cuirassiers"
+          ],
+          "addSpecial": [
+            "Determined Charge"
+          ]
+        }
+      ]
+    }
+  ],
+  "commanderRatingLimits": [
+    {
+      "rating": 8,
+      "max": 2
+    },
+    {
+      "rating": 7,
+      "min": 1
+    },
+    {
+      "rating": 6,
+      "min": 1
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "lkr-guards"
+      ],
+      "share": {
+        "of": [
+          "lkr-guards",
+          "lkr-infantry",
+          "lkr-garrison",
+          "lkr-jaegers",
+          "lkr-horse-guards",
+          "lkr-cuirassiers",
+          "lkr-dragoons",
+          "lkr-cossacks",
+          "lkr-artillery"
+        ],
+        "fraction": 0.1,
+        "ofLabel": "units in the army"
+      },
+      "label": "Russian Guards"
+    },
+    {
+      "unitIds": [
+        "lkr-infantry"
+      ],
+      "share": {
+        "of": [
+          "lkr-guards",
+          "lkr-infantry",
+          "lkr-garrison",
+          "lkr-jaegers",
+          "lkr-horse-guards",
+          "lkr-cuirassiers",
+          "lkr-dragoons",
+          "lkr-cossacks",
+          "lkr-artillery"
+        ],
+        "fraction": 0.5,
+        "ofLabel": "units in the army"
+      },
+      "minShare": {
+        "of": [
+          "lkr-guards",
+          "lkr-infantry",
+          "lkr-garrison",
+          "lkr-jaegers",
+          "lkr-horse-guards",
+          "lkr-cuirassiers",
+          "lkr-dragoons",
+          "lkr-cossacks",
+          "lkr-artillery"
+        ],
+        "fraction": 0.4,
+        "ofLabel": "units in the army"
+      },
+      "label": "Russian Infantry"
+    },
+    {
+      "unitIds": [
+        "lkr-jaegers"
+      ],
+      "max": 1,
+      "label": "Russian Jaegers (after 1761)"
+    },
+    {
+      "unitIds": [
+        "lkr-horse-guards"
+      ],
+      "share": {
+        "of": [
+          "lkr-guards",
+          "lkr-infantry",
+          "lkr-garrison",
+          "lkr-jaegers",
+          "lkr-horse-guards",
+          "lkr-cuirassiers",
+          "lkr-dragoons",
+          "lkr-cossacks",
+          "lkr-artillery"
+        ],
+        "fraction": 0.1,
+        "ofLabel": "units in the army"
+      },
+      "label": "Russian Horse Guards"
+    },
+    {
+      "unitIds": [
+        "lkr-cuirassiers"
+      ],
+      "share": {
+        "of": [
+          "lkr-guards",
+          "lkr-infantry",
+          "lkr-garrison",
+          "lkr-jaegers",
+          "lkr-horse-guards",
+          "lkr-cuirassiers",
+          "lkr-dragoons",
+          "lkr-cossacks",
+          "lkr-artillery"
+        ],
+        "fraction": 0.1,
+        "ofLabel": "units in the army"
+      },
+      "label": "Russian Cuirassiers (after 1730)"
+    },
+    {
+      "unitIds": [
+        "lkr-dragoons"
+      ],
+      "share": {
+        "of": [
+          "lkr-guards",
+          "lkr-infantry",
+          "lkr-garrison",
+          "lkr-jaegers",
+          "lkr-horse-guards",
+          "lkr-cuirassiers",
+          "lkr-dragoons",
+          "lkr-cossacks",
+          "lkr-artillery"
+        ],
+        "fraction": 0.4,
+        "ofLabel": "units in the army"
+      },
+      "label": "Russian Dragoons"
+    },
+    {
+      "unitIds": [
+        "lkr-cossacks"
+      ],
+      "share": {
+        "of": [
+          "lkr-guards",
+          "lkr-infantry",
+          "lkr-garrison",
+          "lkr-jaegers",
+          "lkr-horse-guards",
+          "lkr-cuirassiers",
+          "lkr-dragoons",
+          "lkr-cossacks",
+          "lkr-artillery"
+        ],
+        "fraction": 0.1,
+        "ofLabel": "units in the army"
+      },
+      "label": "Cossacks/Hussars"
+    },
+    {
+      "unitIds": [
+        "lkr-horse-guards",
+        "lkr-cuirassiers",
+        "lkr-dragoons",
+        "lkr-cossacks"
+      ],
+      "share": {
+        "of": [
+          "lkr-guards",
+          "lkr-infantry",
+          "lkr-garrison",
+          "lkr-jaegers",
+          "lkr-horse-guards",
+          "lkr-cuirassiers",
+          "lkr-dragoons",
+          "lkr-cossacks",
+          "lkr-artillery"
+        ],
+        "fraction": 0.5,
+        "ofLabel": "units in the army"
+      },
+      "label": "Cavalry"
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "lkr-horse-guards",
+        "lkr-cuirassiers"
+      ],
+      "perUnitIds": [
+        "lkr-dragoons"
+      ],
+      "ratio": 2,
+      "each": 1,
+      "perLabel": "two dragoon regiments",
+      "label": "Horse Guards and Cuirassiers"
+    },
+    {
+      "capUnitIds": [
+        "lkr-artillery"
+      ],
+      "perUnitIds": [
+        "lkr-guards",
+        "lkr-infantry",
+        "lkr-garrison",
+        "lkr-jaegers"
+      ],
+      "ratio": 3,
+      "each": 1,
+      "perLabel": "three infantry units",
+      "label": "Russian Light Artillery"
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "The Last Argument of Kings has no points: each unit type is a share of the army's units, so the builder counts units, not points.",
+    "The book offers its shares as a guide to a balanced game. The builder checks them against the army's units, commanders not counted, rounding up: \"up to 20%\" of a 12-unit army allows 3.",
+    "The book sets no brigade organisation: any brigade can take any of the list's infantry, cavalry and artillery, and the limits are checked across the army.",
+    "Dates in a general's or unit's name (\"1704-1711 only\") are the book's, but the builder doesn't check them.",
+    "At least one commander must be Staff Rating 7 and one Staff Rating 6, and no more than two Staff Rating 8: the Russian army was not well served by its generals.",
+    "Before 1726 Russian Infantry may trade a Shooting die for a Hand-to-Hand die, for their pikes.",
+    "Horse Guards were only used after 1730, but the template may stand for the horse grenadiers of the Great Northern War. Cuirassiers came after 1730, Jaegers after 1761.",
+    "After 1757 the artillery may include field howitzers, no more than 30% of the guns (not checked)."
+  ],
+  "specialRules": [
+    "Formations: no attack column in this period. A march column forms line only by turning left or right, so it presents its flank to do so (only the Prussians of the Seven Years' War may form line on the head of a column).",
+    "Platoon Firing: one extra die when shooting at troops who don't use it; cancelled when both sides have it, and not for Shaken or Disordered units.",
+    "Moving and firing (optional): an infantry unit that has moved more than once can't fire.",
+    "Interpenetration (optional): a unit that interpenetrates, or is interpenetrated by, a friend loses half its move.",
+    "Plug bayonets: a unit may fit bayonets before a charge, or when charged (then one die of closing fire), and can't fire again for the rest of the game; fighting without them, it loses two dice in hand-to-hand.",
+    "Capture the colours: a unit broken in mêlée loses its colours to the victor on a 6, a beaten unit that retires on a double 6. A unit without its colours has -1 on Break tests; in a drawn game, most colours taken wins.",
+    "Dragoons: may dismount at the end of a move without an order, and fire mounted at -1. Remounting needs an order and half a move.",
+    "Cavalry charging infantry: infantry count +1 in combat resolution for each flank secured by terrain against cavalry, and a 6 in closing fire disorders the cavalry and sends it back. Disordered cavalry can't close with steady infantry.",
+    "Artillery: foot artillery, once deployed, may only turn to fire. One battalion gun (a light gun) to every three battalions, rather than more dice."
+  ]
+}

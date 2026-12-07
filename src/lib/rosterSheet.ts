@@ -5,7 +5,7 @@ import { getNation, getSupplement, termsFor } from "@/data";
 import { capital, getRuleset, type StatColumn, type StatKey } from "@/data/rulesets";
 import { battleOf, getForce } from "@/data/battles";
 import { commanderOf, commanderRating } from "@/lib/units";
-import { brigadeTotal, lineTotal, rosterTotal } from "@/lib/points";
+import { armySizeText, brigadeTotal, brigadeUnits, lineTotal, rosterTotal } from "@/lib/points";
 import { freeLines, resolveLine, type LineContext } from "@/lib/options";
 import { periodText, rosterFlag, rosterPeriod } from "@/lib/periods";
 import { attachedText, brigadeDisplayName, brigadeIssueText, validateRoster } from "@/lib/validate";
@@ -22,6 +22,10 @@ export interface RosterSheet {
   /** Set for a list from a community (fan-made) supplement, credited to its author, so the sheet says it isn't official */
   community?: { author?: string };
   points: number;
+  /** The list has no points (`Nation.noPoints`): the sheet shows no costs, and the army's size in units */
+  noPoints?: boolean;
+  /** The army's size as shown: "1,250 pts", or for a list without points "14 units" */
+  size: string;
   flag?: string;
   /** The army commander's portrait (a named general's, or the historical force's) */
   portrait?: HistoricalArt;
@@ -87,6 +91,8 @@ export interface SheetBrigade {
   /** Its type, when the name above is the player's own */
   type?: string;
   points: number;
+  /** How many units it holds, its commander not counted */
+  units: number;
   commander?: SheetCommander;
   /** Where it breaks the list's rules just as the historical force did ("As it fought") */
   historical: string[];
@@ -193,6 +199,7 @@ function sheetBrigades(
       name: own || bt.name,
       type: own ? bt.name : undefined,
       points: brigadeTotal(nation, instance, free),
+      units: brigadeUnits(instance),
       commander: lead,
       historical: issues
         .filter((i) => i.level === "historical" && i.brigadeKey === instance.key)
@@ -260,6 +267,8 @@ export function rosterSheet(nation: Nation, roster: RosterState): RosterSheet {
     ),
     community: supplement?.community ? { author: nation.attribution?.author ?? supplement.author } : undefined,
     points: rosterTotal(nation, roster),
+    noPoints: nation.noPoints || undefined,
+    size: armySizeText(nation, roster),
     flag: rosterFlag(nation, roster),
     portrait: armyPortrait(roster, nation),
     origin:

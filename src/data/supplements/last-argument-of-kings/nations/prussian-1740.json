@@ -1,0 +1,645 @@
+{
+  "id": "prussian-1740",
+  "name": "The Prussian Army (1740-1772)",
+  "blurb": "Frederick the Great's army of the Silesian wars and the Seven Years' War: the best drilled infantry in Europe, cuirassiers on black horses and dragoons in sky blue.",
+  "group": "The wars in Europe",
+  "flagFile": "/flags/prussia.png",
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "noPoints": true,
+  "units": [
+    {
+      "id": "lkp-cinc",
+      "name": "Commander-in-Chief",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Frederick the Great (Staff Rating 9)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Frederick the Great",
+          "special": [
+            "Always the commander-in-chief of a Prussian army",
+            "Discipline and Obedience: each turn his first order fails only on a blunder (double 6), his second on 11 or more and his third on 10 or more; after that he orders as Staff Rating 9 (the -1 for each 12\" still applies)"
+          ]
+        },
+        {
+          "label": "Average Commander (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8
+        },
+        {
+          "label": "Excellent Commander (Staff Rating 9)",
+          "cost": 0,
+          "staffRating": 9
+        }
+      ]
+    },
+    {
+      "id": "lkp-commander",
+      "name": "Brigade Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Average Commander (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8
+        },
+        {
+          "label": "Excellent Commander (Staff Rating 9)",
+          "cost": 0,
+          "staffRating": 9
+        }
+      ]
+    },
+    {
+      "id": "lkp-guards",
+      "name": "Prussian Guards",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "3",
+      "stamina": "4",
+      "special": [
+        "First Fire",
+        "Superbly Drilled"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lkp-infantry",
+      "name": "Prussian Infantry",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "First Fire",
+        "Superbly Drilled"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lkp-garrison",
+      "name": "Prussian Garrison Infantry",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Untested"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lkp-militia",
+      "name": "Prussian Militia",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "5",
+      "stamina": "3",
+      "special": [
+        "Wavering"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lkp-jaegers",
+      "name": "Prussian Jaegers",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Always allowed to skirmish"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lkp-cuirassiers",
+      "name": "Prussian Cuirassiers",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Sword",
+      "handToHand": "9",
+      "morale": "3",
+      "stamina": "3",
+      "special": [
+        "Heavy Cavalry +D3"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lkp-dragoons",
+      "name": "Prussian Dragoons",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Sword",
+      "handToHand": "8",
+      "shooting": "2",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Dragoons",
+        "Heavy Cavalry +1"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lkp-hussars",
+      "name": "Prussian Hussars",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Sword",
+      "handToHand": "6",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Marauders"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lkp-artillery",
+      "name": "Prussian Artillery",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "Smoothbore Artillery",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Any calibre; howitzers and mortars too"
+      ],
+      "cost": 0
+    }
+  ],
+  "brigades": [
+    {
+      "id": "lkp-brigade",
+      "name": "Brigade",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "lkp-commander",
+      "slots": [
+        {
+          "label": "Infantry",
+          "unitIds": [
+            "lkp-guards",
+            "lkp-infantry",
+            "lkp-garrison",
+            "lkp-militia",
+            "lkp-jaegers"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Cavalry",
+          "unitIds": [
+            "lkp-cuirassiers",
+            "lkp-dragoons",
+            "lkp-hussars"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Artillery",
+          "unitIds": [
+            "lkp-artillery"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "options": [
+        {
+          "id": "elite-4-guards",
+          "label": "Elite 4+",
+          "cost": 0,
+          "appliesTo": [
+            "lkp-guards"
+          ],
+          "addSpecial": [
+            "Elite 4+"
+          ]
+        },
+        {
+          "id": "platoon-firing-guards",
+          "label": "Platoon Firing",
+          "cost": 0,
+          "appliesTo": [
+            "lkp-guards"
+          ],
+          "addSpecial": [
+            "Platoon Firing"
+          ]
+        },
+        {
+          "id": "reliable-guards",
+          "label": "Reliable",
+          "cost": 0,
+          "appliesTo": [
+            "lkp-guards"
+          ],
+          "addSpecial": [
+            "Reliable"
+          ]
+        },
+        {
+          "id": "stubborn-guards",
+          "label": "Stubborn",
+          "cost": 0,
+          "appliesTo": [
+            "lkp-guards"
+          ],
+          "addSpecial": [
+            "Stubborn"
+          ]
+        },
+        {
+          "id": "valiant-guards",
+          "label": "Valiant",
+          "cost": 0,
+          "appliesTo": [
+            "lkp-guards"
+          ],
+          "addSpecial": [
+            "Valiant"
+          ]
+        },
+        {
+          "id": "platoon-firing-infantry",
+          "label": "Platoon Firing",
+          "cost": 0,
+          "appliesTo": [
+            "lkp-infantry"
+          ],
+          "addSpecial": [
+            "Platoon Firing"
+          ]
+        },
+        {
+          "id": "steady-infantry",
+          "label": "Steady",
+          "cost": 0,
+          "appliesTo": [
+            "lkp-infantry"
+          ],
+          "addSpecial": [
+            "Steady"
+          ]
+        },
+        {
+          "id": "crack-infantry",
+          "label": "Crack",
+          "cost": 0,
+          "appliesTo": [
+            "lkp-infantry"
+          ],
+          "addSpecial": [
+            "Crack"
+          ],
+          "limit": {
+            "share": {
+              "fraction": 0.5
+            },
+            "armyWide": true
+          }
+        },
+        {
+          "id": "first-fire-garrison",
+          "label": "First Fire",
+          "cost": 0,
+          "appliesTo": [
+            "lkp-garrison"
+          ],
+          "addSpecial": [
+            "First Fire"
+          ]
+        },
+        {
+          "id": "unreliable-garrison",
+          "label": "Unreliable",
+          "cost": 0,
+          "appliesTo": [
+            "lkp-garrison"
+          ],
+          "addSpecial": [
+            "Unreliable"
+          ]
+        },
+        {
+          "id": "marauders-jaegers",
+          "label": "Marauders",
+          "cost": 0,
+          "appliesTo": [
+            "lkp-jaegers"
+          ],
+          "addSpecial": [
+            "Marauders"
+          ]
+        },
+        {
+          "id": "sharpshooters-jaegers",
+          "label": "Sharpshooters",
+          "cost": 0,
+          "appliesTo": [
+            "lkp-jaegers"
+          ],
+          "addSpecial": [
+            "Sharpshooters"
+          ]
+        },
+        {
+          "id": "superbly-trained-jaegers",
+          "label": "Superbly Trained",
+          "cost": 0,
+          "appliesTo": [
+            "lkp-jaegers"
+          ],
+          "addSpecial": [
+            "Superbly Trained"
+          ]
+        },
+        {
+          "id": "elite-cuirassiers",
+          "label": "Elite",
+          "cost": 0,
+          "appliesTo": [
+            "lkp-cuirassiers"
+          ],
+          "addSpecial": [
+            "Elite"
+          ]
+        },
+        {
+          "id": "reliable-cuirassiers",
+          "label": "Reliable",
+          "cost": 0,
+          "appliesTo": [
+            "lkp-cuirassiers"
+          ],
+          "addSpecial": [
+            "Reliable"
+          ]
+        },
+        {
+          "id": "reliable-dragoons",
+          "label": "Reliable",
+          "cost": 0,
+          "appliesTo": [
+            "lkp-dragoons"
+          ],
+          "addSpecial": [
+            "Reliable"
+          ]
+        },
+        {
+          "id": "bosniaks-hussars",
+          "label": "Bosniaks",
+          "cost": 0,
+          "appliesTo": [
+            "lkp-hussars"
+          ],
+          "addSpecial": [
+            "Lancers"
+          ]
+        }
+      ]
+    }
+  ],
+  "commanderRatingLimits": [
+    {
+      "rating": 9,
+      "max": 1
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "lkp-guards"
+      ],
+      "share": {
+        "of": [
+          "lkp-guards",
+          "lkp-infantry",
+          "lkp-garrison",
+          "lkp-militia",
+          "lkp-jaegers",
+          "lkp-cuirassiers",
+          "lkp-dragoons",
+          "lkp-hussars",
+          "lkp-artillery"
+        ],
+        "fraction": 0.2,
+        "ofLabel": "units in the army"
+      },
+      "label": "Prussian Guards"
+    },
+    {
+      "unitIds": [
+        "lkp-infantry"
+      ],
+      "share": {
+        "of": [
+          "lkp-guards",
+          "lkp-infantry",
+          "lkp-garrison",
+          "lkp-militia",
+          "lkp-jaegers",
+          "lkp-cuirassiers",
+          "lkp-dragoons",
+          "lkp-hussars",
+          "lkp-artillery"
+        ],
+        "fraction": 0.5,
+        "ofLabel": "units in the army"
+      },
+      "minShare": {
+        "of": [
+          "lkp-guards",
+          "lkp-infantry",
+          "lkp-garrison",
+          "lkp-militia",
+          "lkp-jaegers",
+          "lkp-cuirassiers",
+          "lkp-dragoons",
+          "lkp-hussars",
+          "lkp-artillery"
+        ],
+        "fraction": 0.3,
+        "ofLabel": "units in the army"
+      },
+      "label": "Prussian Infantry"
+    },
+    {
+      "unitIds": [
+        "lkp-jaegers"
+      ],
+      "max": 1,
+      "label": "Prussian Jaegers"
+    },
+    {
+      "unitIds": [
+        "lkp-cuirassiers"
+      ],
+      "share": {
+        "of": [
+          "lkp-guards",
+          "lkp-infantry",
+          "lkp-garrison",
+          "lkp-militia",
+          "lkp-jaegers",
+          "lkp-cuirassiers",
+          "lkp-dragoons",
+          "lkp-hussars",
+          "lkp-artillery"
+        ],
+        "fraction": 0.1,
+        "ofLabel": "units in the army"
+      },
+      "label": "Prussian Cuirassiers"
+    },
+    {
+      "unitIds": [
+        "lkp-dragoons"
+      ],
+      "share": {
+        "of": [
+          "lkp-guards",
+          "lkp-infantry",
+          "lkp-garrison",
+          "lkp-militia",
+          "lkp-jaegers",
+          "lkp-cuirassiers",
+          "lkp-dragoons",
+          "lkp-hussars",
+          "lkp-artillery"
+        ],
+        "fraction": 0.3,
+        "ofLabel": "units in the army"
+      },
+      "label": "Prussian Dragoons"
+    },
+    {
+      "unitIds": [
+        "lkp-hussars"
+      ],
+      "share": {
+        "of": [
+          "lkp-guards",
+          "lkp-infantry",
+          "lkp-garrison",
+          "lkp-militia",
+          "lkp-jaegers",
+          "lkp-cuirassiers",
+          "lkp-dragoons",
+          "lkp-hussars",
+          "lkp-artillery"
+        ],
+        "fraction": 0.1,
+        "ofLabel": "units in the army"
+      },
+      "label": "Prussian Hussars"
+    },
+    {
+      "unitIds": [
+        "lkp-cuirassiers",
+        "lkp-dragoons",
+        "lkp-hussars"
+      ],
+      "share": {
+        "of": [
+          "lkp-guards",
+          "lkp-infantry",
+          "lkp-garrison",
+          "lkp-militia",
+          "lkp-jaegers",
+          "lkp-cuirassiers",
+          "lkp-dragoons",
+          "lkp-hussars",
+          "lkp-artillery"
+        ],
+        "fraction": 0.4,
+        "ofLabel": "units in the army"
+      },
+      "label": "Cavalry"
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "lkp-artillery"
+      ],
+      "perUnitIds": [
+        "lkp-guards",
+        "lkp-infantry",
+        "lkp-garrison",
+        "lkp-militia",
+        "lkp-jaegers"
+      ],
+      "ratio": 3,
+      "each": 1,
+      "perLabel": "three infantry units",
+      "label": "Prussian Artillery"
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "The Last Argument of Kings has no points: each unit type is a share of the army's units, so the builder counts units, not points.",
+    "The book offers its shares as a guide to a balanced game. The builder checks them against the army's units, commanders not counted, rounding up: \"up to 20%\" of a 12-unit army allows 3.",
+    "The book sets no brigade organisation: any brigade can take any of the list's infantry, cavalry and artillery, and the limits are checked across the army.",
+    "Dates in a general's or unit's name (\"1704-1711 only\") are the book's, but the builder doesn't check them.",
+    "No more than one Excellent Commander (Staff Rating 9) besides Frederick: he promoted on ability and was well served.",
+    "Up to half the Prussian Infantry may be Crack.",
+    "A unit of Hussars may be Bosniaks, with the Lancers rule.",
+    "One gun to three infantry units is about right for a balanced game; with battalion guns the book allows more (not checked).",
+    "Not every Prussian regiment need have Platoon Firing, garrison and new regiments especially."
+  ],
+  "specialRules": [
+    "Prussians of the Seven Years' War, alone in this period, may form line on the head of a column (p. 18 of the Black Powder rulebook).",
+    "Formations: no attack column in this period. A march column forms line only by turning left or right, so it presents its flank to do so (only the Prussians of the Seven Years' War may form line on the head of a column).",
+    "Platoon Firing: one extra die when shooting at troops who don't use it; cancelled when both sides have it, and not for Shaken or Disordered units.",
+    "Moving and firing (optional): an infantry unit that has moved more than once can't fire.",
+    "Interpenetration (optional): a unit that interpenetrates, or is interpenetrated by, a friend loses half its move.",
+    "Plug bayonets: a unit may fit bayonets before a charge, or when charged (then one die of closing fire), and can't fire again for the rest of the game; fighting without them, it loses two dice in hand-to-hand.",
+    "Capture the colours: a unit broken in mêlée loses its colours to the victor on a 6, a beaten unit that retires on a double 6. A unit without its colours has -1 on Break tests; in a drawn game, most colours taken wins.",
+    "Dragoons: may dismount at the end of a move without an order, and fire mounted at -1. Remounting needs an order and half a move.",
+    "Cavalry charging infantry: infantry count +1 in combat resolution for each flank secured by terrain against cavalry, and a 6 in closing fire disorders the cavalry and sends it back. Disordered cavalry can't close with steady infantry.",
+    "Artillery: foot artillery, once deployed, may only turn to fire. One battalion gun (a light gun) to every three battalions, rather than more dice."
+  ]
+}

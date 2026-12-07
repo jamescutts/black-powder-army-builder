@@ -26,7 +26,7 @@ import { PreviewBookRow } from "./PreviewBookRow";
 import { PreviewUnlockedModal } from "./PreviewUnlockedModal";
 import { useUnlockedPreviews } from "@/lib/preview";
 import { deleteList, duplicateList, listHref, listSaved, LISTS_CHANGED_EVENT, type SavedList } from "@/lib/storage";
-import { rosterTotal, unitCount } from "@/lib/points";
+import { armySizeText, unitCount } from "@/lib/points";
 import { ConfirmModal } from "@/components/ConfirmModal";
 import { edited } from "@/lib/edited";
 import { ListSyncIcon } from "@/components/CloudSync";
@@ -256,7 +256,7 @@ export function MyArmies() {
                     <Group gap={6} wrap="nowrap">
                       <ListSyncIcon list={list} size={16} badge showLocal />
                       <Badge color="brown" variant="filled" size="lg">
-                        {rosterTotal(nation, list.roster)} pts
+                        {armySizeText(nation, list.roster)}
                       </Badge>
                     </Group>
                   </Group>

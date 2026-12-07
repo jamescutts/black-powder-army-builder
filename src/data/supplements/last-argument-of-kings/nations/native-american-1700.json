@@ -1,0 +1,225 @@
+{
+  "id": "native-american-1700",
+  "name": "Native American Armies (1700-1775)",
+  "blurb": "The warriors of the eastern woodlands, allies of the French and British alike, and Pontiac's confederacy that rose against the British in 1763.",
+  "group": "The colonies",
+  "flagFile": "/flags/hiawatha-belt.svg",
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "noPoints": true,
+  "units": [
+    {
+      "id": "lkn-cinc",
+      "name": "Commander-in-Chief",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Chief Pontiac of the Ottawa (Staff Rating 7, 1763-1766 only)",
+          "cost": 0,
+          "staffRating": 7,
+          "famous": true,
+          "name": "Chief Pontiac of the Ottawa",
+          "special": [
+            "The only Native American leader who can command the army as its commander-in-chief"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lkn-commander",
+      "name": "War Chief",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "War Chief (Staff Rating 7)",
+          "cost": 0,
+          "staffRating": 7
+        }
+      ]
+    },
+    {
+      "id": "lkn-skirmishers",
+      "name": "Native American Skirmishers",
+      "category": "Infantry",
+      "type": "Irregular Infantry",
+      "armament": "Smoothbore Musket or Bow",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Marauders",
+        "Default formation: Skirmish Order"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lkn-warband",
+      "name": "Native American Warband",
+      "category": "Infantry",
+      "type": "Irregular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Bloodthirsty",
+        "Default formation: Warband"
+      ],
+      "cost": 0
+    }
+  ],
+  "brigades": [
+    {
+      "id": "lkn-brigade",
+      "name": "War Band",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "lkn-commander",
+      "slots": [
+        {
+          "label": "Warriors",
+          "unitIds": [
+            "lkn-skirmishers",
+            "lkn-warband"
+          ],
+          "min": 3,
+          "max": 99
+        }
+      ],
+      "options": [
+        {
+          "id": "bloodthirsty-skirmishers",
+          "label": "Bloodthirsty",
+          "cost": 0,
+          "appliesTo": [
+            "lkn-skirmishers"
+          ],
+          "addSpecial": [
+            "Bloodthirsty"
+          ]
+        },
+        {
+          "id": "sharpshooters-warband",
+          "label": "Sharpshooters",
+          "cost": 0,
+          "appliesTo": [
+            "lkn-warband"
+          ],
+          "addSpecial": [
+            "Sharpshooters"
+          ]
+        },
+        {
+          "id": "untested-warband",
+          "label": "Untested",
+          "cost": 0,
+          "appliesTo": [
+            "lkn-warband"
+          ],
+          "group": "heart",
+          "addSpecial": [
+            "Untested"
+          ]
+        },
+        {
+          "id": "valiant-warband",
+          "label": "Valiant",
+          "cost": 0,
+          "appliesTo": [
+            "lkn-warband"
+          ],
+          "group": "heart",
+          "addSpecial": [
+            "Valiant"
+          ]
+        }
+      ]
+    }
+  ],
+  "armyCommandOptional": true,
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "lkn-skirmishers"
+      ],
+      "share": {
+        "of": [
+          "lkn-skirmishers",
+          "lkn-warband"
+        ],
+        "fraction": 0.6,
+        "ofLabel": "units in the army"
+      },
+      "minShare": {
+        "of": [
+          "lkn-skirmishers",
+          "lkn-warband"
+        ],
+        "fraction": 0.4,
+        "ofLabel": "units in the army"
+      },
+      "label": "Native American Skirmishers"
+    },
+    {
+      "unitIds": [
+        "lkn-warband"
+      ],
+      "share": {
+        "of": [
+          "lkn-skirmishers",
+          "lkn-warband"
+        ],
+        "fraction": 0.6,
+        "ofLabel": "units in the army"
+      },
+      "minShare": {
+        "of": [
+          "lkn-skirmishers",
+          "lkn-warband"
+        ],
+        "fraction": 0.4,
+        "ofLabel": "units in the army"
+      },
+      "label": "Native American Warband"
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "The Last Argument of Kings has no points: each unit type is a share of the army's units, so the builder counts units, not points.",
+    "The book offers its shares as a guide to a balanced game. The builder checks them against the army's units, commanders not counted, rounding up: \"up to 20%\" of a 12-unit army allows 3.",
+    "The book sets no brigade organisation: any brigade can take any of the list's infantry, cavalry and artillery, and the limits are checked across the army.",
+    "Dates in a general's or unit's name (\"1704-1711 only\") are the book's, but the builder doesn't check them.",
+    "Every war chief must command at least three units, but the army may have as many as it needs.",
+    "Only Pontiac may lead the army as its commander-in-chief; without him, the war chiefs lead on their own.",
+    "Some warbands may be Untested if not committed to the cause, others Valiant."
+  ],
+  "specialRules": [
+    "Formations: no attack column in this period. A march column forms line only by turning left or right, so it presents its flank to do so (only the Prussians of the Seven Years' War may form line on the head of a column).",
+    "Platoon Firing: one extra die when shooting at troops who don't use it; cancelled when both sides have it, and not for Shaken or Disordered units.",
+    "Moving and firing (optional): an infantry unit that has moved more than once can't fire.",
+    "Interpenetration (optional): a unit that interpenetrates, or is interpenetrated by, a friend loses half its move.",
+    "Plug bayonets: a unit may fit bayonets before a charge, or when charged (then one die of closing fire), and can't fire again for the rest of the game; fighting without them, it loses two dice in hand-to-hand.",
+    "Capture the colours: a unit broken in mêlée loses its colours to the victor on a 6, a beaten unit that retires on a double 6. A unit without its colours has -1 on Break tests; in a drawn game, most colours taken wins.",
+    "Dragoons: may dismount at the end of a move without an order, and fire mounted at -1. Remounting needs an order and half a move.",
+    "Cavalry charging infantry: infantry count +1 in combat resolution for each flank secured by terrain against cavalry, and a 6 in closing fire disorders the cavalry and sends it back. Disordered cavalry can't close with steady infantry.",
+    "Artillery: foot artillery, once deployed, may only turn to fire. One battalion gun (a light gun) to every three battalions, rather than more dice."
+  ]
+}

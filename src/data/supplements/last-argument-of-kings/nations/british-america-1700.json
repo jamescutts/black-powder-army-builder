@@ -1,0 +1,891 @@
+{
+  "id": "british-america-1700",
+  "name": "The British Army in America (1700-1775)",
+  "blurb": "Redcoats, rangers and provincials in the forests of North America, from Queen Anne's War to the fall of Quebec and Pontiac's War.",
+  "group": "The colonies",
+  "flagFile": "/flags/britain-1707.svg",
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "noPoints": true,
+  "units": [
+    {
+      "id": "lkba-cinc",
+      "name": "Commander-in-Chief",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Average Commander (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8
+        },
+        {
+          "label": "Excellent Commander (Staff Rating 9)",
+          "cost": 0,
+          "staffRating": 9
+        },
+        {
+          "label": "Poor Commander (Staff Rating 7)",
+          "cost": 0,
+          "staffRating": 7
+        },
+        {
+          "label": "The Duke of Marlborough (Staff Rating 9, 1704-1711 only)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "The Duke of Marlborough",
+          "special": [
+            "Strategic Genius: in the first turn he joins any one brigade, which takes three moves without rolling for its order",
+            "Important Individual: never leads a unit into mêlée or joins one; if he's killed or captured the allies can do no better than a draw"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lkba-commander",
+      "name": "Brigade Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Average Commander (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8
+        },
+        {
+          "label": "Excellent Commander (Staff Rating 9)",
+          "cost": 0,
+          "staffRating": 9
+        },
+        {
+          "label": "Poor Commander (Staff Rating 7)",
+          "cost": 0,
+          "staffRating": 7
+        }
+      ]
+    },
+    {
+      "id": "lkba-guards",
+      "name": "British Guards",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "7",
+      "shooting": "3",
+      "morale": "3",
+      "stamina": "4",
+      "special": [
+        "First Fire",
+        "Platoon Firing"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lkba-infantry",
+      "name": "British Infantry",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "First Fire",
+        "Platoon Firing"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lkba-highlanders",
+      "name": "Highland Infantry",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lkba-yeomen",
+      "name": "British Yeomen",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lkba-light-infantry",
+      "name": "British Light Infantry",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Always allowed to skirmish"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lkba-horse",
+      "name": "British Horse",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Sword",
+      "handToHand": "8",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Heavy Cavalry +1"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lkba-dragoons",
+      "name": "British Dragoons",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Sword",
+      "handToHand": "6",
+      "shooting": "2",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Dragoons"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lkba-artillery",
+      "name": "British Light Artillery",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "Smoothbore Artillery",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Foot artillery"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lkba-colonial-infantry",
+      "name": "Colonial Infantry",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lkba-colonial-militia",
+      "name": "Colonial Militia",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "cost": 0
+    },
+    {
+      "id": "lkba-colonial-light",
+      "name": "Colonial Light Infantry",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Marauders",
+        "May fight formed or in skirmish order"
+      ],
+      "cost": 0
+    }
+  ],
+  "brigades": [
+    {
+      "id": "lkba-brigade",
+      "name": "Brigade",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "lkba-commander",
+      "slots": [
+        {
+          "label": "Infantry",
+          "unitIds": [
+            "lkba-guards",
+            "lkba-infantry",
+            "lkba-highlanders",
+            "lkba-yeomen",
+            "lkba-light-infantry",
+            "lkba-colonial-infantry",
+            "lkba-colonial-militia",
+            "lkba-colonial-light"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Cavalry",
+          "unitIds": [
+            "lkba-horse",
+            "lkba-dragoons"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Artillery",
+          "unitIds": [
+            "lkba-artillery"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "options": [
+        {
+          "id": "crack-guards",
+          "label": "Crack",
+          "cost": 0,
+          "appliesTo": [
+            "lkba-guards"
+          ],
+          "addSpecial": [
+            "Crack"
+          ]
+        },
+        {
+          "id": "elite-4-guards",
+          "label": "Elite 4+",
+          "cost": 0,
+          "appliesTo": [
+            "lkba-guards"
+          ],
+          "addSpecial": [
+            "Elite 4+"
+          ]
+        },
+        {
+          "id": "valiant-guards",
+          "label": "Valiant",
+          "cost": 0,
+          "appliesTo": [
+            "lkba-guards"
+          ],
+          "addSpecial": [
+            "Valiant"
+          ]
+        },
+        {
+          "id": "crack-infantry",
+          "label": "Crack",
+          "cost": 0,
+          "appliesTo": [
+            "lkba-infantry"
+          ],
+          "addSpecial": [
+            "Crack"
+          ]
+        },
+        {
+          "id": "steady-infantry",
+          "label": "Steady",
+          "cost": 0,
+          "appliesTo": [
+            "lkba-infantry"
+          ],
+          "addSpecial": [
+            "Steady"
+          ]
+        },
+        {
+          "id": "freshly-raised-infantry",
+          "label": "Freshly Raised",
+          "cost": 0,
+          "appliesTo": [
+            "lkba-infantry"
+          ],
+          "addSpecial": [
+            "Freshly Raised"
+          ]
+        },
+        {
+          "id": "ferocious-charge-highlanders",
+          "label": "Ferocious Charge",
+          "cost": 0,
+          "appliesTo": [
+            "lkba-highlanders"
+          ],
+          "addSpecial": [
+            "Ferocious Charge"
+          ]
+        },
+        {
+          "id": "freshly-raised-yeomen",
+          "label": "Freshly Raised",
+          "cost": 0,
+          "appliesTo": [
+            "lkba-yeomen"
+          ],
+          "group": "raw",
+          "addSpecial": [
+            "Freshly Raised"
+          ]
+        },
+        {
+          "id": "untested-yeomen",
+          "label": "Untested",
+          "cost": 0,
+          "appliesTo": [
+            "lkba-yeomen"
+          ],
+          "group": "raw",
+          "addSpecial": [
+            "Untested"
+          ]
+        },
+        {
+          "id": "elite-light-infantry",
+          "label": "Elite",
+          "cost": 0,
+          "appliesTo": [
+            "lkba-light-infantry"
+          ],
+          "addSpecial": [
+            "Elite"
+          ]
+        },
+        {
+          "id": "marauders-light-infantry",
+          "label": "Marauders",
+          "cost": 0,
+          "appliesTo": [
+            "lkba-light-infantry"
+          ],
+          "addSpecial": [
+            "Marauders"
+          ]
+        },
+        {
+          "id": "sharpshooters-light-infantry",
+          "label": "Sharpshooters",
+          "cost": 0,
+          "appliesTo": [
+            "lkba-light-infantry"
+          ],
+          "addSpecial": [
+            "Sharpshooters"
+          ]
+        },
+        {
+          "id": "determined-charge-horse",
+          "label": "Determined Charge",
+          "cost": 0,
+          "appliesTo": [
+            "lkba-horse"
+          ],
+          "addSpecial": [
+            "Determined Charge"
+          ]
+        },
+        {
+          "id": "heavy-cavalry-d3-horse",
+          "label": "Heavy Cavalry +D3",
+          "cost": 0,
+          "appliesTo": [
+            "lkba-horse"
+          ],
+          "removeSpecial": [
+            "Heavy Cavalry +1"
+          ],
+          "addSpecial": [
+            "Heavy Cavalry +D3"
+          ]
+        },
+        {
+          "id": "tough-fighters-horse",
+          "label": "Tough Fighters",
+          "cost": 0,
+          "appliesTo": [
+            "lkba-horse"
+          ],
+          "addSpecial": [
+            "Tough Fighters"
+          ]
+        },
+        {
+          "id": "marauders-dragoons",
+          "label": "Marauders",
+          "cost": 0,
+          "appliesTo": [
+            "lkba-dragoons"
+          ],
+          "addSpecial": [
+            "Marauders"
+          ]
+        },
+        {
+          "id": "tough-fighters-dragoons",
+          "label": "Tough Fighters",
+          "cost": 0,
+          "appliesTo": [
+            "lkba-dragoons"
+          ],
+          "addSpecial": [
+            "Tough Fighters"
+          ]
+        },
+        {
+          "id": "freshly-raised-dragoons",
+          "label": "Freshly Raised",
+          "cost": 0,
+          "appliesTo": [
+            "lkba-dragoons"
+          ],
+          "addSpecial": [
+            "Freshly Raised"
+          ]
+        },
+        {
+          "id": "freshly-raised-colonial-infantry",
+          "label": "Freshly Raised",
+          "cost": 0,
+          "appliesTo": [
+            "lkba-colonial-infantry"
+          ],
+          "addSpecial": [
+            "Freshly Raised"
+          ]
+        },
+        {
+          "id": "wavering-colonial-militia",
+          "label": "Wavering",
+          "cost": 0,
+          "appliesTo": [
+            "lkba-colonial-militia"
+          ],
+          "group": "militia",
+          "addSpecial": [
+            "Wavering"
+          ]
+        },
+        {
+          "id": "untested-colonial-militia",
+          "label": "Untested",
+          "cost": 0,
+          "appliesTo": [
+            "lkba-colonial-militia"
+          ],
+          "group": "militia",
+          "addSpecial": [
+            "Untested"
+          ]
+        },
+        {
+          "id": "bloodthirsty-colonial-light",
+          "label": "Bloodthirsty",
+          "cost": 0,
+          "appliesTo": [
+            "lkba-colonial-light"
+          ],
+          "addSpecial": [
+            "Bloodthirsty"
+          ]
+        },
+        {
+          "id": "sharpshooters-colonial-light",
+          "label": "Sharpshooters",
+          "cost": 0,
+          "appliesTo": [
+            "lkba-colonial-light"
+          ],
+          "addSpecial": [
+            "Sharpshooters"
+          ]
+        },
+        {
+          "id": "small-guards",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "lkba-guards"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "small-infantry",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "lkba-infantry"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "small-highlanders",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "lkba-highlanders"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "small-yeomen",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "lkba-yeomen"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "small-light-infantry",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "lkba-light-infantry"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "small-horse",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "lkba-horse"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "small-dragoons",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "lkba-dragoons"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "small-colonial-infantry",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "lkba-colonial-infantry"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "small-colonial-militia",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "lkba-colonial-militia"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "small-colonial-light",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "lkba-colonial-light"
+          ],
+          "group": "size",
+          "size": "small"
+        }
+      ]
+    }
+  ],
+  "commanderRatingLimits": [
+    {
+      "rating": 9,
+      "max": 1
+    },
+    {
+      "rating": 7,
+      "min": 1
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "lkba-guards"
+      ],
+      "max": 3,
+      "label": "British Guards"
+    },
+    {
+      "unitIds": [
+        "lkba-highlanders"
+      ],
+      "max": 2,
+      "label": "Highland Infantry"
+    },
+    {
+      "unitIds": [
+        "lkba-horse"
+      ],
+      "share": {
+        "of": [
+          "lkba-guards",
+          "lkba-infantry",
+          "lkba-highlanders",
+          "lkba-yeomen",
+          "lkba-light-infantry",
+          "lkba-horse",
+          "lkba-dragoons",
+          "lkba-artillery",
+          "lkba-colonial-infantry",
+          "lkba-colonial-militia",
+          "lkba-colonial-light"
+        ],
+        "fraction": 0.2,
+        "ofLabel": "units in the army"
+      },
+      "label": "British Horse"
+    },
+    {
+      "unitIds": [
+        "lkba-dragoons"
+      ],
+      "share": {
+        "of": [
+          "lkba-guards",
+          "lkba-infantry",
+          "lkba-highlanders",
+          "lkba-yeomen",
+          "lkba-light-infantry",
+          "lkba-horse",
+          "lkba-dragoons",
+          "lkba-artillery",
+          "lkba-colonial-infantry",
+          "lkba-colonial-militia",
+          "lkba-colonial-light"
+        ],
+        "fraction": 0.2,
+        "ofLabel": "units in the army"
+      },
+      "label": "British Dragoons"
+    },
+    {
+      "unitIds": [
+        "lkba-colonial-infantry"
+      ],
+      "share": {
+        "of": [
+          "lkba-guards",
+          "lkba-infantry",
+          "lkba-highlanders",
+          "lkba-yeomen",
+          "lkba-light-infantry",
+          "lkba-horse",
+          "lkba-dragoons",
+          "lkba-artillery",
+          "lkba-colonial-infantry",
+          "lkba-colonial-militia",
+          "lkba-colonial-light"
+        ],
+        "fraction": 0.3,
+        "ofLabel": "units in the army"
+      },
+      "label": "Colonial Infantry"
+    },
+    {
+      "unitIds": [
+        "lkba-colonial-militia"
+      ],
+      "share": {
+        "of": [
+          "lkba-guards",
+          "lkba-infantry",
+          "lkba-highlanders",
+          "lkba-yeomen",
+          "lkba-light-infantry",
+          "lkba-horse",
+          "lkba-dragoons",
+          "lkba-artillery",
+          "lkba-colonial-infantry",
+          "lkba-colonial-militia",
+          "lkba-colonial-light"
+        ],
+        "fraction": 0.5,
+        "ofLabel": "units in the army"
+      },
+      "minShare": {
+        "of": [
+          "lkba-guards",
+          "lkba-infantry",
+          "lkba-highlanders",
+          "lkba-yeomen",
+          "lkba-light-infantry",
+          "lkba-horse",
+          "lkba-dragoons",
+          "lkba-artillery",
+          "lkba-colonial-infantry",
+          "lkba-colonial-militia",
+          "lkba-colonial-light"
+        ],
+        "fraction": 0.1,
+        "ofLabel": "units in the army"
+      },
+      "label": "Colonial Militia"
+    },
+    {
+      "unitIds": [
+        "lkba-colonial-light"
+      ],
+      "share": {
+        "of": [
+          "lkba-guards",
+          "lkba-infantry",
+          "lkba-highlanders",
+          "lkba-yeomen",
+          "lkba-light-infantry",
+          "lkba-horse",
+          "lkba-dragoons",
+          "lkba-artillery",
+          "lkba-colonial-infantry",
+          "lkba-colonial-militia",
+          "lkba-colonial-light"
+        ],
+        "fraction": 0.3,
+        "ofLabel": "units in the army"
+      },
+      "label": "Colonial Light Infantry"
+    },
+    {
+      "unitIds": [
+        "lkba-horse",
+        "lkba-dragoons"
+      ],
+      "share": {
+        "of": [
+          "lkba-guards",
+          "lkba-infantry",
+          "lkba-highlanders",
+          "lkba-yeomen",
+          "lkba-light-infantry",
+          "lkba-horse",
+          "lkba-dragoons",
+          "lkba-artillery",
+          "lkba-colonial-infantry",
+          "lkba-colonial-militia",
+          "lkba-colonial-light"
+        ],
+        "fraction": 0.4,
+        "ofLabel": "units in the army"
+      },
+      "label": "Cavalry"
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "lkba-horse"
+      ],
+      "perUnitIds": [
+        "lkba-dragoons"
+      ],
+      "ratio": 1,
+      "each": 1,
+      "perLabel": "dragoon regiment",
+      "label": "British Horse"
+    },
+    {
+      "capUnitIds": [
+        "lkba-artillery"
+      ],
+      "perUnitIds": [
+        "lkba-guards",
+        "lkba-infantry",
+        "lkba-highlanders",
+        "lkba-yeomen",
+        "lkba-light-infantry",
+        "lkba-colonial-infantry",
+        "lkba-colonial-militia",
+        "lkba-colonial-light"
+      ],
+      "ratio": 3,
+      "each": 1,
+      "perLabel": "three infantry units",
+      "label": "British Light Artillery"
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "The Last Argument of Kings has no points: each unit type is a share of the army's units, so the builder counts units, not points.",
+    "The book offers its shares as a guide to a balanced game. The builder checks them against the army's units, commanders not counted, rounding up: \"up to 20%\" of a 12-unit army allows 3.",
+    "The book sets no brigade organisation: any brigade can take any of the list's infantry, cavalry and artillery, and the limits are checked across the army.",
+    "Dates in a general's or unit's name (\"1704-1711 only\") are the book's, but the builder doesn't check them.",
+    "The British list (p. 24) with the colonial templates (p. 93). Colonial Infantry are the regiments raised by the colonies; Colonial Light Infantry the rangers.",
+    "In America the British Infantry and Light Infantry shares are left out, as the army took a high proportion of colonial troops and the book says the light infantry may be many more.",
+    "At least one commander must be Staff Rating 7.",
+    "British militia may be Wavering, or Untested if better trained. Native Americans charging colonial militia may have Terrifying Charge in some battles.",
+    "The book suggests rangers take Bloodthirsty, to get to grips with the enemy.",
+    "Units in America may be Small (one Shooting die and two Hand-to-Hand dice fewer) where they were much smaller than the average on the battlefield: an upgrade for every unit in the builder."
+  ],
+  "specialRules": [
+    "Formations: no attack column in this period. A march column forms line only by turning left or right, so it presents its flank to do so (only the Prussians of the Seven Years' War may form line on the head of a column).",
+    "Platoon Firing: one extra die when shooting at troops who don't use it; cancelled when both sides have it, and not for Shaken or Disordered units.",
+    "Moving and firing (optional): an infantry unit that has moved more than once can't fire.",
+    "Interpenetration (optional): a unit that interpenetrates, or is interpenetrated by, a friend loses half its move.",
+    "Plug bayonets: a unit may fit bayonets before a charge, or when charged (then one die of closing fire), and can't fire again for the rest of the game; fighting without them, it loses two dice in hand-to-hand.",
+    "Capture the colours: a unit broken in mêlée loses its colours to the victor on a 6, a beaten unit that retires on a double 6. A unit without its colours has -1 on Break tests; in a drawn game, most colours taken wins.",
+    "Dragoons: may dismount at the end of a move without an order, and fire mounted at -1. Remounting needs an order and half a move.",
+    "Cavalry charging infantry: infantry count +1 in combat resolution for each flank secured by terrain against cavalry, and a 6 in closing fire disorders the cavalry and sends it back. Disordered cavalry can't close with steady infantry.",
+    "Artillery: foot artillery, once deployed, may only turn to fire. One battalion gun (a light gun) to every three battalions, rather than more dice."
+  ]
+}

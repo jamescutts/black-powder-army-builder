@@ -4,6 +4,7 @@ import { Document, Font, Image, Page, Path, StyleSheet, Svg, Text, View, pdf, ty
 import type { HistoricalArt } from "@/data/types";
 import type { RosterSheet, SheetBrigade, SheetCommander, SheetUnit } from "@/lib/rosterSheet";
 import type { StatColumn } from "@/data/rulesets";
+import { unitsText } from "@/lib/points";
 
 // Cut to the Latin characters the lists use (public/fonts/pdf)
 Font.register({
@@ -202,7 +203,17 @@ function Bullets({ items }: { items: string[] }) {
   );
 }
 
-function Commander({ c, img, ratingWords }: { c: SheetCommander; img?: string; ratingWords: [string, string] }) {
+function Commander({
+  c,
+  img,
+  ratingWords,
+  noPoints,
+}: {
+  c: SheetCommander;
+  img?: string;
+  ratingWords: [string, string];
+  noPoints?: boolean;
+}) {
   // Beside a portrait with no rules under it, his post takes the second line, level with the picture
   const postBelow = !!img && c.special.length === 0 && !!c.post;
   return (
@@ -229,12 +240,12 @@ function Commander({ c, img, ratingWords }: { c: SheetCommander; img?: string; r
         </View>
       )}
       {/* A general who leads a division has his points counted there */}
-      <Text style={c.leads ? [s.pts, s.dim, { width: 110, fontWeight: 400 }] : s.pts}>{c.leads ? `with ${c.leads}` : `${c.points} pts`}</Text>
+      <Text style={c.leads ? [s.pts, s.dim, { width: 110, fontWeight: 400 }] : s.pts}>{c.leads ? `with ${c.leads}` : noPoints ? "" : `${c.points} pts`}</Text>
     </View>
   );
 }
 
-function Unit({ u, stats, first }: { u: SheetUnit; stats: StatColumn[]; first: boolean }) {
+function Unit({ u, stats, first, noPoints }: { u: SheetUnit; stats: StatColumn[]; first: boolean; noPoints?: boolean }) {
   return (
     <View style={[s.row, first ? { borderTopWidth: 0 } : {}]} wrap={false}>
       <View style={s.cName}>
@@ -254,7 +265,7 @@ function Unit({ u, stats, first }: { u: SheetUnit; stats: StatColumn[]; first: b
           {u.stats[key] || "—"}
         </Text>
       ))}
-      <Text style={[s.cPts, s.cell]}>{u.points}</Text>
+      {!noPoints && <Text style={[s.cPts, s.cell]}>{u.points}</Text>}
     </View>
   );
 }
@@ -264,11 +275,13 @@ function Brigade({
   stats,
   images,
   ratingWords,
+  noPoints,
 }: {
   b: SheetBrigade;
   stats: StatColumn[];
   images: SheetImages;
   ratingWords: [string, string];
+  noPoints?: boolean;
 }) {
   const count = b.groups.reduce((n, g) => n + g.units.length + (g.label ? 1 : 0), 0);
   return (
@@ -279,10 +292,15 @@ function Brigade({
           {b.name}
           {b.type && <Text style={[s.dim, { fontFamily: "Garamond", fontSize: 9.5 }]}> · {b.type}</Text>}
         </Text>
-        <Text style={s.dim}>{b.points} pts</Text>
+        <Text style={s.dim}>{noPoints ? unitsText(b.units) : `${b.points} pts`}</Text>
       </View>
       {b.commander && (
-        <Commander c={b.commander} img={b.commander.portrait && images.portraits.get(b.commander.portrait.src)} ratingWords={ratingWords} />
+        <Commander
+          c={b.commander}
+          img={b.commander.portrait && images.portraits.get(b.commander.portrait.src)}
+          ratingWords={ratingWords}
+          noPoints={noPoints}
+        />
       )}
       {b.historical.length > 0 && (
         <Text style={s.historical}>
@@ -299,7 +317,7 @@ function Brigade({
                 {short}
               </Text>
             ))}
-            <Text style={[s.cPts, s.thText]}>Pts</Text>
+            {!noPoints && <Text style={[s.cPts, s.thText]}>Pts</Text>}
           </View>
           {b.groups.map((g, i) => (
             // A regiment's battalions under its heading, its rule carried down beside them
@@ -311,7 +329,7 @@ function Brigade({
               )}
               <View style={g.label ? s.regimentBlock : {}}>
                 {g.units.map((u, j) => (
-                  <Unit key={j} u={u} stats={stats} first={j === 0} />
+                  <Unit key={j} u={u} stats={stats} first={j === 0} noPoints={noPoints} />
                 ))}
               </View>
             </View>
@@ -360,7 +378,7 @@ function RosterDocument({ sheet, images }: { sheet: RosterSheet; images: SheetIm
   ].filter((r) => r.items.length > 0);
 
   return (
-    <Document title={sheet.title} subject={`${sheet.subtitle.join(" · ")} · ${sheet.points} pts`} creator="Army Builder">
+    <Document title={sheet.title} subject={`${sheet.subtitle.join(" · ")} · ${sheet.size}`} creator="Army Builder">
       <Page size="A4" style={s.page}>
         <View style={s.head}>
           {portrait ? (
@@ -385,7 +403,7 @@ function RosterDocument({ sheet, images }: { sheet: RosterSheet; images: SheetIm
             )}
           </View>
           <View style={{ alignItems: "center" }}>
-            <Text style={s.total}>{sheet.points} pts</Text>
+            <Text style={s.total}>{sheet.size}</Text>
             <Text style={[s.dim, { fontSize: 8, marginTop: 3 }]}>
               {sheet.brigadeCount} {sheet.brigadeWords[sheet.brigadeCount === 1 ? 0 : 1]}
             </Text>
@@ -413,16 +431,22 @@ function RosterDocument({ sheet, images }: { sheet: RosterSheet; images: SheetIm
           <View style={[s.card, { borderTopColor: BROWN_DARK }]} wrap={false}>
             <View style={s.cardHead}>
               <Text style={s.cardTitle}>{sheet.commandTitle}</Text>
-              {sheet.command.some((c) => !c.leads) && <Text style={s.dim}>{sheet.commandPoints} pts</Text>}
+              {!sheet.noPoints && sheet.command.some((c) => !c.leads) && <Text style={s.dim}>{sheet.commandPoints} pts</Text>}
             </View>
             {sheet.command.map((c, i) => (
-              <Commander key={i} c={c} img={c.portrait && images.portraits.get(c.portrait.src)} ratingWords={sheet.ratingWords} />
+              <Commander
+                key={i}
+                c={c}
+                img={c.portrait && images.portraits.get(c.portrait.src)}
+                ratingWords={sheet.ratingWords}
+                noPoints={sheet.noPoints}
+              />
             ))}
           </View>
         )}
 
         {sheet.brigades.map((b) => (
-          <Brigade key={b.key} b={b} stats={sheet.stats} images={images} ratingWords={sheet.ratingWords} />
+          <Brigade key={b.key} b={b} stats={sheet.stats} images={images} ratingWords={sheet.ratingWords} noPoints={sheet.noPoints} />
         ))}
 
         {sheet.allyContingents.map((c) => (
@@ -432,7 +456,7 @@ function RosterDocument({ sheet, images }: { sheet: RosterSheet; images: SheetIm
               <Text style={s.dim}>{c.points} pts</Text>
             </View>
             {c.brigades.map((b) => (
-              <Brigade key={b.key} b={b} stats={sheet.stats} images={images} ratingWords={sheet.ratingWords} />
+              <Brigade key={b.key} b={b} stats={sheet.stats} images={images} ratingWords={sheet.ratingWords} noPoints={sheet.noPoints} />
             ))}
           </View>
         ))}
@@ -441,7 +465,7 @@ function RosterDocument({ sheet, images }: { sheet: RosterSheet; images: SheetIm
           <Text style={s.dim}>
             {sheet.brigadeCount} {sheet.brigadeWords[sheet.brigadeCount === 1 ? 0 : 1]}
           </Text>
-          <Text style={{ fontWeight: 700, fontSize: 12 }}>{sheet.points} pts total</Text>
+          <Text style={{ fontWeight: 700, fontSize: 12 }}>{sheet.size} total</Text>
         </View>
 
         {rules.length > 0 && (
@@ -459,7 +483,7 @@ function RosterDocument({ sheet, images }: { sheet: RosterSheet; images: SheetIm
 
         <View style={s.pageFoot} fixed>
           <Text>
-            {sheet.title} · {sheet.points} pts
+            {sheet.title} · {sheet.size}
           </Text>
           <Text render={({ pageNumber, totalPages }) => `${pageNumber} of ${totalPages}`} />
         </View>

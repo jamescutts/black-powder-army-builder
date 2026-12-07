@@ -1,0 +1,697 @@
+{
+  "id": "ottoman-1700",
+  "name": "The Ottoman Army (1700-1775)",
+  "blurb": "The Sultan's armies on the Danube, from Prut to Belgrade: janissaries and sipahis, hosts of irregulars, and more guns than anyone.",
+  "group": "The wars in Europe",
+  "flagFile": "/flags/ottoman-empire.svg",
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "noPoints": true,
+  "units": [
+    {
+      "id": "lko-cinc",
+      "name": "Commander-in-Chief",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Sultan or Pasha (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8
+        }
+      ]
+    },
+    {
+      "id": "lko-commander",
+      "name": "Brigade Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Average Commander (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8
+        },
+        {
+          "label": "Poor Commander (Staff Rating 7)",
+          "cost": 0,
+          "staffRating": 7
+        },
+        {
+          "label": "Idiot Commander (Staff Rating 6)",
+          "cost": 0,
+          "staffRating": 6
+        }
+      ]
+    },
+    {
+      "id": "lko-janissaries",
+      "name": "Janissaries",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Bloodthirsty"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lko-regulars",
+      "name": "Ottoman Regular Infantry",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "2",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lko-irregulars",
+      "name": "Ottoman Irregular Infantry",
+      "category": "Infantry",
+      "type": "Irregular Infantry",
+      "armament": "Mêlée weapons",
+      "handToHand": "6",
+      "shooting": "1",
+      "morale": "5",
+      "stamina": "3",
+      "special": [
+        "Bloodthirsty",
+        "Default formation: Warband"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lko-skirmishers",
+      "name": "Ottoman Skirmishers",
+      "category": "Infantry",
+      "type": "Irregular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Default formation: Skirmish Order"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lko-suvarileri",
+      "name": "Suvarileri",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Sword",
+      "handToHand": "9",
+      "morale": "3",
+      "stamina": "3",
+      "special": [
+        "Heavy Cavalry +D3"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lko-sipahis",
+      "name": "Sipahis",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Sword",
+      "handToHand": "8",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Heavy Cavalry +1"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lko-irregular-cavalry",
+      "name": "Ottoman Irregular Cavalry",
+      "category": "Cavalry",
+      "type": "Irregular Cavalry",
+      "armament": "Sword",
+      "handToHand": "6",
+      "shooting": "2",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Default formation: Skirmish Order"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lko-elephants",
+      "name": "Elephants",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Lance & Bow",
+      "handToHand": "8",
+      "shooting": "2",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Elephants"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lko-artillery",
+      "name": "Ottoman Artillery",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "Smoothbore Artillery",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Any calibre"
+      ],
+      "cost": 0
+    }
+  ],
+  "brigades": [
+    {
+      "id": "lko-brigade",
+      "name": "Brigade",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "lko-commander",
+      "slots": [
+        {
+          "label": "Infantry",
+          "unitIds": [
+            "lko-janissaries",
+            "lko-regulars",
+            "lko-irregulars",
+            "lko-skirmishers"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Cavalry",
+          "unitIds": [
+            "lko-suvarileri",
+            "lko-sipahis",
+            "lko-irregular-cavalry",
+            "lko-elephants"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Artillery",
+          "unitIds": [
+            "lko-artillery"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "options": [
+        {
+          "id": "elite-4-janissaries",
+          "label": "Elite 4+",
+          "cost": 0,
+          "appliesTo": [
+            "lko-janissaries"
+          ],
+          "addSpecial": [
+            "Elite 4+"
+          ]
+        },
+        {
+          "id": "tough-fighters-janissaries",
+          "label": "Tough Fighters",
+          "cost": 0,
+          "appliesTo": [
+            "lko-janissaries"
+          ],
+          "addSpecial": [
+            "Tough Fighters"
+          ]
+        },
+        {
+          "id": "freshly-raised-regulars",
+          "label": "Freshly Raised",
+          "cost": 0,
+          "appliesTo": [
+            "lko-regulars"
+          ],
+          "addSpecial": [
+            "Freshly Raised"
+          ]
+        },
+        {
+          "id": "unreliable-regulars",
+          "label": "Unreliable",
+          "cost": 0,
+          "appliesTo": [
+            "lko-regulars"
+          ],
+          "addSpecial": [
+            "Unreliable"
+          ]
+        },
+        {
+          "id": "nizam-regulars",
+          "label": "Nizam-i-Jedid (Shooting 3)",
+          "cost": 0,
+          "appliesTo": [
+            "lko-regulars"
+          ],
+          "statBonus": {
+            "shooting": 1
+          }
+        },
+        {
+          "id": "freshly-raised-irregulars",
+          "label": "Freshly Raised",
+          "cost": 0,
+          "appliesTo": [
+            "lko-irregulars"
+          ],
+          "addSpecial": [
+            "Freshly Raised"
+          ]
+        },
+        {
+          "id": "untested-irregulars",
+          "label": "Untested",
+          "cost": 0,
+          "appliesTo": [
+            "lko-irregulars"
+          ],
+          "addSpecial": [
+            "Untested"
+          ]
+        },
+        {
+          "id": "wavering-irregulars",
+          "label": "Wavering",
+          "cost": 0,
+          "appliesTo": [
+            "lko-irregulars"
+          ],
+          "addSpecial": [
+            "Wavering"
+          ]
+        },
+        {
+          "id": "fanatics-irregulars",
+          "label": "Fanatics",
+          "cost": 0,
+          "appliesTo": [
+            "lko-irregulars"
+          ],
+          "addSpecial": [
+            "Fanatics"
+          ],
+          "limit": {
+            "max": 2,
+            "armyWide": true
+          }
+        },
+        {
+          "id": "marauders-skirmishers",
+          "label": "Marauders",
+          "cost": 0,
+          "appliesTo": [
+            "lko-skirmishers"
+          ],
+          "addSpecial": [
+            "Marauders"
+          ]
+        },
+        {
+          "id": "sharpshooters-skirmishers",
+          "label": "Sharpshooters",
+          "cost": 0,
+          "appliesTo": [
+            "lko-skirmishers"
+          ],
+          "addSpecial": [
+            "Sharpshooters"
+          ]
+        },
+        {
+          "id": "unreliable-skirmishers",
+          "label": "Unreliable",
+          "cost": 0,
+          "appliesTo": [
+            "lko-skirmishers"
+          ],
+          "addSpecial": [
+            "Unreliable"
+          ]
+        },
+        {
+          "id": "elite-suvarileri",
+          "label": "Elite",
+          "cost": 0,
+          "appliesTo": [
+            "lko-suvarileri"
+          ],
+          "addSpecial": [
+            "Elite"
+          ]
+        },
+        {
+          "id": "reliable-suvarileri",
+          "label": "Reliable",
+          "cost": 0,
+          "appliesTo": [
+            "lko-suvarileri"
+          ],
+          "addSpecial": [
+            "Reliable"
+          ]
+        },
+        {
+          "id": "determined-charge-sipahis",
+          "label": "Determined Charge",
+          "cost": 0,
+          "appliesTo": [
+            "lko-sipahis"
+          ],
+          "addSpecial": [
+            "Determined Charge"
+          ]
+        },
+        {
+          "id": "valiant-sipahis",
+          "label": "Valiant",
+          "cost": 0,
+          "appliesTo": [
+            "lko-sipahis"
+          ],
+          "addSpecial": [
+            "Valiant"
+          ]
+        },
+        {
+          "id": "heavy-cavalry-d3-sipahis",
+          "label": "Heavy Cavalry +D3",
+          "cost": 0,
+          "appliesTo": [
+            "lko-sipahis"
+          ],
+          "group": "shock",
+          "removeSpecial": [
+            "Heavy Cavalry +1"
+          ],
+          "addSpecial": [
+            "Heavy Cavalry +D3"
+          ]
+        },
+        {
+          "id": "lancers-sipahis",
+          "label": "Lancers",
+          "cost": 0,
+          "appliesTo": [
+            "lko-sipahis"
+          ],
+          "group": "shock",
+          "addSpecial": [
+            "Lancers"
+          ]
+        },
+        {
+          "id": "bloodthirsty-irregular-cavalry",
+          "label": "Bloodthirsty",
+          "cost": 0,
+          "appliesTo": [
+            "lko-irregular-cavalry"
+          ],
+          "addSpecial": [
+            "Bloodthirsty"
+          ]
+        },
+        {
+          "id": "marauders-irregular-cavalry",
+          "label": "Marauders",
+          "cost": 0,
+          "appliesTo": [
+            "lko-irregular-cavalry"
+          ],
+          "addSpecial": [
+            "Marauders"
+          ]
+        },
+        {
+          "id": "unreliable-irregular-cavalry",
+          "label": "Unreliable",
+          "cost": 0,
+          "appliesTo": [
+            "lko-irregular-cavalry"
+          ],
+          "group": "nerve",
+          "addSpecial": [
+            "Unreliable"
+          ]
+        },
+        {
+          "id": "wavering-irregular-cavalry",
+          "label": "Wavering",
+          "cost": 0,
+          "appliesTo": [
+            "lko-irregular-cavalry"
+          ],
+          "group": "nerve",
+          "addSpecial": [
+            "Wavering"
+          ]
+        },
+        {
+          "id": "armoured-elephants",
+          "label": "Armoured",
+          "cost": 0,
+          "appliesTo": [
+            "lko-elephants"
+          ],
+          "addSpecial": [
+            "Armoured"
+          ]
+        },
+        {
+          "id": "battalion-gun-elephants",
+          "label": "Battalion gun",
+          "cost": 0,
+          "appliesTo": [
+            "lko-elephants"
+          ],
+          "addSpecial": [
+            "Battalion gun on board (24\", 3-2-1)"
+          ]
+        }
+      ]
+    }
+  ],
+  "commanderRatingLimits": [
+    {
+      "rating": 8,
+      "max": 1,
+      "unitIds": [
+        "lko-commander"
+      ],
+      "label": "Brigade commanders"
+    },
+    {
+      "rating": 6,
+      "min": 1,
+      "unitIds": [
+        "lko-commander"
+      ],
+      "label": "Brigade commanders"
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "lko-janissaries"
+      ],
+      "share": {
+        "of": [
+          "lko-janissaries",
+          "lko-regulars",
+          "lko-irregulars",
+          "lko-skirmishers",
+          "lko-suvarileri",
+          "lko-sipahis",
+          "lko-irregular-cavalry",
+          "lko-elephants",
+          "lko-artillery"
+        ],
+        "fraction": 0.25,
+        "ofLabel": "units in the army"
+      },
+      "label": "Janissaries"
+    },
+    {
+      "unitIds": [
+        "lko-regulars"
+      ],
+      "share": {
+        "of": [
+          "lko-janissaries",
+          "lko-regulars",
+          "lko-irregulars",
+          "lko-skirmishers",
+          "lko-suvarileri",
+          "lko-sipahis",
+          "lko-irregular-cavalry",
+          "lko-elephants",
+          "lko-artillery"
+        ],
+        "fraction": 0.25,
+        "ofLabel": "units in the army"
+      },
+      "label": "Ottoman Regular Infantry"
+    },
+    {
+      "unitIds": [
+        "lko-skirmishers"
+      ],
+      "share": {
+        "of": [
+          "lko-janissaries",
+          "lko-regulars",
+          "lko-irregulars",
+          "lko-skirmishers",
+          "lko-suvarileri",
+          "lko-sipahis",
+          "lko-irregular-cavalry",
+          "lko-elephants",
+          "lko-artillery"
+        ],
+        "fraction": 0.2,
+        "ofLabel": "units in the army"
+      },
+      "label": "Ottoman Skirmishers"
+    },
+    {
+      "unitIds": [
+        "lko-suvarileri"
+      ],
+      "max": 1,
+      "label": "Suvarileri"
+    },
+    {
+      "unitIds": [
+        "lko-sipahis"
+      ],
+      "share": {
+        "of": [
+          "lko-janissaries",
+          "lko-regulars",
+          "lko-irregulars",
+          "lko-skirmishers",
+          "lko-suvarileri",
+          "lko-sipahis",
+          "lko-irregular-cavalry",
+          "lko-elephants",
+          "lko-artillery"
+        ],
+        "fraction": 0.3,
+        "ofLabel": "units in the army"
+      },
+      "label": "Sipahis"
+    },
+    {
+      "unitIds": [
+        "lko-irregular-cavalry"
+      ],
+      "share": {
+        "of": [
+          "lko-janissaries",
+          "lko-regulars",
+          "lko-irregulars",
+          "lko-skirmishers",
+          "lko-suvarileri",
+          "lko-sipahis",
+          "lko-irregular-cavalry",
+          "lko-elephants",
+          "lko-artillery"
+        ],
+        "fraction": 0.3,
+        "ofLabel": "units in the army"
+      },
+      "label": "Ottoman Irregular Cavalry"
+    },
+    {
+      "unitIds": [
+        "lko-elephants"
+      ],
+      "max": 1,
+      "label": "Elephants"
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "lko-artillery"
+      ],
+      "perUnitIds": [
+        "lko-janissaries",
+        "lko-regulars",
+        "lko-irregulars",
+        "lko-skirmishers"
+      ],
+      "ratio": 2,
+      "each": 1,
+      "perLabel": "two infantry regiments",
+      "label": "Ottoman Artillery"
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "The Last Argument of Kings has no points: each unit type is a share of the army's units, so the builder counts units, not points.",
+    "The book offers its shares as a guide to a balanced game. The builder checks them against the army's units, commanders not counted, rounding up: \"up to 20%\" of a 12-unit army allows 3.",
+    "The book sets no brigade organisation: any brigade can take any of the list's infantry, cavalry and artillery, and the limits are checked across the army.",
+    "Dates in a general's or unit's name (\"1704-1711 only\") are the book's, but the builder doesn't check them.",
+    "The army is led by the Sultan or a Pasha, Staff Rating 8. Of his brigade commanders, no more than one may be Staff Rating 8 and at least one must be Staff Rating 6.",
+    "With either of the There Can Be Only One rules, the brigade commanders are instead half Staff Rating 7 and half Staff Rating 8, and none need be 6 (not checked).",
+    "Sipahis may be Heavy Cavalry +D3 or Lancers, not both. They're regulars, so they may deploy in line; they can also stand for Mamluks.",
+    "Up to two units of Irregular Infantry may be Fanatics.",
+    "The book sets no limit on the Ottoman artillery, but suggests no more than one gun for every two infantry regiments; the builder holds to that."
+  ],
+  "specialRules": [
+    "The Flag of the Prophet: carried with the Sultan (or the army commander). Once a turn one unit within 6\" of it may re-roll its Break test, while he lives; no unit more than once a battle.",
+    "Mob Rule: Ottoman infantry may form line to defend an obstacle or position (trained units such as janissaries in the open too), but always charge as a warband; infantry contacted in line lose a mêlée die.",
+    "There Can Be Only One (optional): only the Sultan gives orders, his brigade commanders just Follow Me and Rally; or, less harshly, the commanders give only brigade, Follow Me and Rally orders. If the Sultan is killed or captured, every Ottoman unit takes a Break test.",
+    "Elephants (pp. 18-19): always Heavy Cavalry +D3; cavalry beaten in mêlée by them take -1 on Break tests; a 3+ Morale save against infantry with mêlée weapons only (armoured: one pip better against muskets, not cannon); move as infantry, never more than twice; a broken unit stampedes 24\" away, through anything in its path, and is removed, those it passes through taking a Break test at -1.",
+    "Formations: no attack column in this period. A march column forms line only by turning left or right, so it presents its flank to do so (only the Prussians of the Seven Years' War may form line on the head of a column).",
+    "Platoon Firing: one extra die when shooting at troops who don't use it; cancelled when both sides have it, and not for Shaken or Disordered units.",
+    "Moving and firing (optional): an infantry unit that has moved more than once can't fire.",
+    "Interpenetration (optional): a unit that interpenetrates, or is interpenetrated by, a friend loses half its move.",
+    "Plug bayonets: a unit may fit bayonets before a charge, or when charged (then one die of closing fire), and can't fire again for the rest of the game; fighting without them, it loses two dice in hand-to-hand.",
+    "Capture the colours: a unit broken in mêlée loses its colours to the victor on a 6, a beaten unit that retires on a double 6. A unit without its colours has -1 on Break tests; in a drawn game, most colours taken wins.",
+    "Dragoons: may dismount at the end of a move without an order, and fire mounted at -1. Remounting needs an order and half a move.",
+    "Cavalry charging infantry: infantry count +1 in combat resolution for each flank secured by terrain against cavalry, and a 6 in closing fire disorders the cavalry and sends it back. Disordered cavalry can't close with steady infantry.",
+    "Artillery: foot artillery, once deployed, may only turn to fire. One battalion gun (a light gun) to every three battalions, rather than more dice."
+  ]
+}

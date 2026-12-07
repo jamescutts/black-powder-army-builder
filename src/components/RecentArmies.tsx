@@ -8,7 +8,7 @@ import { getNation, getSupplement } from "@/data";
 import { useUnlockedPreviews } from "@/lib/preview";
 import { ListSyncIcon } from "@/components/CloudSync";
 import { listHref, listSaved, LISTS_CHANGED_EVENT, type SavedList } from "@/lib/storage";
-import { rosterTotal } from "@/lib/points";
+import { armySizeText } from "@/lib/points";
 import { edited } from "@/lib/edited";
 
 const SHOWN = 3;
@@ -81,7 +81,7 @@ export default function RecentArmies() {
                     {nation.name} · {edited(list.updatedAt)} <ListSyncIcon list={list} size={12} />
                   </Text>
                 </span>
-                <span className="app-list-points">{rosterTotal(nation, list.roster)} pts</span>
+                <span className="app-list-points">{armySizeText(nation, list.roster)}</span>
                 <IconChevronRight size={18} className="app-list-chevron" aria-hidden />
               </Link>
             );

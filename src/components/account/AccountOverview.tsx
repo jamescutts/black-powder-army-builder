@@ -8,7 +8,7 @@ import { allSupplements, getNation, getSupplement } from "@/data";
 import { useSyncStatus } from "@/lib/cloudSync";
 import { useUnlockedPreviews } from "@/lib/preview";
 import { listHref, listSaved, LISTS_CHANGED_EVENT, type SavedList } from "@/lib/storage";
-import { rosterTotal } from "@/lib/points";
+import { armySizeText } from "@/lib/points";
 import { edited } from "@/lib/edited";
 import { ListSyncIcon } from "@/components/CloudSync";
 import { AccountSection } from "./AccountShell";
@@ -103,7 +103,7 @@ export function AccountOverview() {
                     </span>
                     <ListSyncIcon list={list} />
                     <Badge color="brown" variant="light">
-                      {rosterTotal(nation, list.roster)} pts
+                      {armySizeText(nation, list.roster)}
                     </Badge>
                   </Link>
                 );

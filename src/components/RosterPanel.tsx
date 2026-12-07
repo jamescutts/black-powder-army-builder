@@ -5,7 +5,7 @@ import { Badge, Divider, Group, List, Paper, Stack, Text, TextInput, UnstyledBut
 import { IconAlertTriangle, IconBook2, IconCircleCheck, IconListCheck } from "@tabler/icons-react";
 import type { BrigadeType, Nation, UnitEntry } from "@/data/types";
 import type { RosterState, RosterUnitLine } from "@/types/army";
-import { brigadeTotal, commandTotal as armyCommandTotal, lineTotal, rosterTotal } from "@/lib/points";
+import { armySizeText, brigadeTotal, brigadeUnits, commandTotal as armyCommandTotal, lineTotal, ptsText, rosterTotal, unitsText } from "@/lib/points";
 import { freeLines, resolveLine, type LineContext } from "@/lib/options";
 import { periodText, rosterFlag, rosterPeriod } from "@/lib/periods";
 import {
@@ -88,9 +88,12 @@ function LineList({
                 </Text>
               )}
             </Text>
-            <Text size="xs" c="dimmed">
-              {commander ? lineTotal(nation, line) : ctx?.free?.has(line.key) && lineTotal(nation, line, ctx) === 0 ? "free" : lineTotal(nation, line, ctx)}
-            </Text>
+            {/* A list without points has no cost to show */}
+            {!nation.noPoints && (
+              <Text size="xs" c="dimmed">
+                {commander ? lineTotal(nation, line) : ctx?.free?.has(line.key) && lineTotal(nation, line, ctx) === 0 ? "free" : lineTotal(nation, line, ctx)}
+              </Text>
+            )}
           </Group>
         );
       })}
@@ -212,7 +215,7 @@ export function RosterBar({ nation, roster }: { nation: Nation; roster: RosterSt
       <div className="roster-bar-spacer" aria-hidden />
       <div className="roster-bar" data-state={errors > 0 ? "error" : todos > 0 ? "todo" : "ok"}>
         <div className="roster-bar-text">
-          <span className="roster-bar-points">{rosterTotal(nation, roster)} pts</span>
+          <span className="roster-bar-points">{armySizeText(nation, roster)}</span>
           <span className="roster-bar-status">
             {errors > 0 ? <IconAlertTriangle size={14} aria-hidden /> : todos === 0 ? <IconCircleCheck size={14} aria-hidden /> : null}
             {status}
@@ -263,7 +266,7 @@ function RosterBrigades({ nation, roster }: { nation: Nation; roster: RosterStat
               )}
             </Text>
             <Text size="xs" c="dimmed">
-              {total} pts
+              {nation.noPoints ? unitsText(brigadeUnits(instance)) : `${total} pts`}
             </Text>
           </Group>
           {instance.commanderLine && (
@@ -401,7 +404,7 @@ export function RosterPanel({ nation, roster, onRename }: Props) {
             </Stack>
           </Group>
           <Badge size="xl" variant="filled" color="brown" style={{ flexShrink: 0 }}>
-            {grandTotal} pts
+            {armySizeText(nation, roster)}
           </Badge>
         </Group>
 
@@ -415,7 +418,7 @@ export function RosterPanel({ nation, roster, onRename }: Props) {
                     Command
                   </Text>
                   <Text size="xs" c="dimmed">
-                    {commandTotal} pts
+                    {ptsText(nation, commandTotal)}
                   </Text>
                 </Group>
                 <LineList nation={nation} lines={roster.commandItems} commander />
@@ -458,7 +461,7 @@ export function RosterPanel({ nation, roster, onRename }: Props) {
                     {getNation(contingent.nationId)?.name ?? ally.name} allies
                   </Text>
                   <Text size="xs" c="dimmed">
-                    {rosterTotal(ally, own)} pts
+                    {armySizeText(ally, own)}
                   </Text>
                 </Group>
                 <Stack gap="sm" mt={4}>
@@ -482,7 +485,7 @@ export function RosterPanel({ nation, roster, onRename }: Props) {
             {unitsOfArmy === 1 ? termsFor(nation).brigade : termsFor(nation).brigades}
             {alliedCount > 0 && ` (${alliedCount} allied)`}
           </Text>
-          <Text fw={700}>{grandTotal} pts total</Text>
+          <Text fw={700}>{armySizeText(nation, roster)} total</Text>
         </Group>
 
         {/* Whether the list is legal, inside the card: what breaks the rules in red, what it still needs

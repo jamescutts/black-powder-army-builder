@@ -65,3 +65,31 @@ export function unitCount(roster: RosterState): number {
   const brigades = [...roster.brigadeInstances, ...(roster.allies ?? []).flatMap((a) => a.brigadeInstances)];
   return roster.commandItems.length + brigades.reduce((s, b) => s + brigadeLines(b).length, 0);
 }
+
+/** How many units a brigade holds, its commander not counted */
+export function brigadeUnits(instance: RosterBrigadeInstance): number {
+  return brigadeUnitLines(instance).reduce((s, { line }) => s + line.qty, 0);
+}
+
+/** How many units the army's brigades hold, its allies' included and its commanders not */
+export function fightingUnits(roster: RosterState): number {
+  const brigades = [...roster.brigadeInstances, ...(roster.allies ?? []).flatMap((a) => a.brigadeInstances)];
+  return brigades.reduce((s, b) => s + brigadeUnits(b), 0);
+}
+
+export function unitsText(n: number): string {
+  return `${n} ${n === 1 ? "unit" : "units"}`;
+}
+
+/**
+ * The army's size as the lists show it: its points, or its units for a list whose book has no points (`Nation.noPoints`,
+ * The Last Argument of Kings)
+ */
+export function armySizeText(nation: Nation, roster: RosterState): string {
+  return nation.noPoints ? unitsText(fightingUnits(roster)) : `${rosterTotal(nation, roster)} pts`;
+}
+
+/** A cost as the builder shows it, e.g. "45 pts"; nothing for a list without points */
+export function ptsText(nation: Nation, points: number): string {
+  return nation.noPoints ? "" : `${points} pts`;
+}

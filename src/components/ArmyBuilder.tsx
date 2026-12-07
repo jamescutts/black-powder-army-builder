@@ -52,7 +52,7 @@ import {
   saveList,
   type SavedList,
 } from "@/lib/storage";
-import { rosterTotal } from "@/lib/points";
+import { armySizeText } from "@/lib/points";
 import { ConfirmModal } from "@/components/ConfirmModal";
 import { ListSavedNote } from "@/components/CloudSync";
 
@@ -453,7 +453,7 @@ export function ArmyBuilder({ nationId, forceId }: { nationId: string; forceId?:
                           onClick={() => openList(l.id)}
                           rightSection={
                             <Text size="xs" c="dimmed">
-                              {rosterTotal(nation, l.roster)} pts
+                              {armySizeText(nation, l.roster)}
                             </Text>
                           }
                         >

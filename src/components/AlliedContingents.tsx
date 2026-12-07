@@ -7,7 +7,7 @@ import type { RosterAllyContingent, RosterState } from "@/types/army";
 import { getNation } from "@/data";
 import { allyChoices, allyNation, allyRoster, allyRuleFor, allyRuleText } from "@/lib/allies";
 import { defaultPeriod, rosterFlag } from "@/lib/periods";
-import { rosterTotal } from "@/lib/points";
+import { armySizeText } from "@/lib/points";
 import { newKey } from "@/lib/id";
 import { BrigadeBoard } from "./BrigadeBoard";
 import { PeriodPicker } from "./PeriodPicker";
@@ -87,7 +87,7 @@ export function AlliedContingents({
                 </Group>
                 <Group gap="xs" wrap="nowrap">
                   <Text size="sm" c="dimmed">
-                    {rosterTotal(ally, own)} pts
+                    {armySizeText(ally, own)}
                   </Text>
                   <Tooltip label={`Remove the ${base.name} allies`}>
                     <ActionIcon

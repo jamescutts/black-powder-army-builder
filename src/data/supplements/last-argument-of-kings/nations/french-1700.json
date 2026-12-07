@@ -1,0 +1,737 @@
+{
+  "id": "french-1700",
+  "name": "The French Army in Europe (1700-1775)",
+  "blurb": "The armies of Louis XIV and Louis XV, from Blenheim to Fontenoy and Minden: the Maison du Roi, the Irish and Swiss regiments, and more cavalry than most.",
+  "group": "The wars in Europe",
+  "flagFile": "/flags/france-bourbon.svg",
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "noPoints": true,
+  "units": [
+    {
+      "id": "lkf-cinc",
+      "name": "Commander-in-Chief",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Average Commander (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8
+        },
+        {
+          "label": "Poor Commander (Staff Rating 7)",
+          "cost": 0,
+          "staffRating": 7
+        },
+        {
+          "label": "Marshal Maurice de Saxe (Staff Rating 9, 1742-1748 only)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Marshal Maurice de Saxe",
+          "special": [
+            "A Redoubtable Foe: as commander-in-chief he may place one redoubt (for a battalion and a gun) for every two brigades, in his deployment zone",
+            "Dropsy: may not join a mêlée or give a Follow Me order"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lkf-commander",
+      "name": "Brigade Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Average Commander (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8
+        },
+        {
+          "label": "Poor Commander (Staff Rating 7)",
+          "cost": 0,
+          "staffRating": 7
+        }
+      ]
+    },
+    {
+      "id": "lkf-guards",
+      "name": "French Guards",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lkf-infantry",
+      "name": "French Infantry",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lkf-foreign",
+      "name": "Foreign Infantry",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "3",
+      "stamina": "3",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lkf-militia",
+      "name": "French Militia",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "4",
+      "shooting": "3",
+      "morale": "5",
+      "stamina": "3",
+      "cost": 0
+    },
+    {
+      "id": "lkf-light-infantry",
+      "name": "French Light Infantry",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "4",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Always allowed to skirmish"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lkf-gendarmerie",
+      "name": "Gendarmerie",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Sword",
+      "handToHand": "8",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Heavy Cavalry +1"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lkf-line-cavalry",
+      "name": "French Line Cavalry",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Sword",
+      "handToHand": "8",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Heavy Cavalry +1"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lkf-cuirassiers-du-roi",
+      "name": "Cuirassiers du Roi",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Sword",
+      "handToHand": "9",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Heavy Cavalry +D3",
+        "Black Powder's Cuirassier template"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lkf-dragoons",
+      "name": "French Dragoons",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Sword",
+      "handToHand": "6",
+      "shooting": "2",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Dragoons"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lkf-hussars",
+      "name": "French Hussars",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Sword",
+      "handToHand": "6",
+      "morale": "4",
+      "stamina": "3",
+      "cost": 0
+    },
+    {
+      "id": "lkf-artillery",
+      "name": "French Artillery",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "Smoothbore Artillery",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Foot artillery"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lkf-horse-artillery",
+      "name": "French Horse Artillery",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "Smoothbore Artillery",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "4",
+      "stamina": "1",
+      "special": [
+        "Light gun (such as a 3-pounder)"
+      ],
+      "cost": 0
+    }
+  ],
+  "brigades": [
+    {
+      "id": "lkf-brigade",
+      "name": "Brigade",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "lkf-commander",
+      "slots": [
+        {
+          "label": "Infantry",
+          "unitIds": [
+            "lkf-guards",
+            "lkf-infantry",
+            "lkf-foreign",
+            "lkf-militia",
+            "lkf-light-infantry"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Cavalry",
+          "unitIds": [
+            "lkf-gendarmerie",
+            "lkf-line-cavalry",
+            "lkf-dragoons",
+            "lkf-hussars"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Artillery",
+          "unitIds": [
+            "lkf-artillery",
+            "lkf-horse-artillery"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "options": [
+        {
+          "id": "crack-guards",
+          "label": "Crack",
+          "cost": 0,
+          "appliesTo": [
+            "lkf-guards"
+          ],
+          "addSpecial": [
+            "Crack"
+          ]
+        },
+        {
+          "id": "superbly-drilled-guards",
+          "label": "Superbly Drilled",
+          "cost": 0,
+          "appliesTo": [
+            "lkf-guards"
+          ],
+          "addSpecial": [
+            "Superbly Drilled"
+          ]
+        },
+        {
+          "id": "morale-3-guards",
+          "label": "Morale 3+ (before 1745)",
+          "cost": 0,
+          "appliesTo": [
+            "lkf-guards"
+          ],
+          "statBonus": {
+            "morale": -1
+          }
+        },
+        {
+          "id": "elite-foreign",
+          "label": "Elite",
+          "cost": 0,
+          "appliesTo": [
+            "lkf-foreign"
+          ],
+          "addSpecial": [
+            "Elite"
+          ]
+        },
+        {
+          "id": "reliable-foreign",
+          "label": "Reliable",
+          "cost": 0,
+          "appliesTo": [
+            "lkf-foreign"
+          ],
+          "addSpecial": [
+            "Reliable"
+          ]
+        },
+        {
+          "id": "tough-fighters-foreign",
+          "label": "Tough Fighters",
+          "cost": 0,
+          "appliesTo": [
+            "lkf-foreign"
+          ],
+          "addSpecial": [
+            "Tough Fighters"
+          ]
+        },
+        {
+          "id": "untested-militia",
+          "label": "Untested",
+          "cost": 0,
+          "appliesTo": [
+            "lkf-militia"
+          ],
+          "addSpecial": [
+            "Untested"
+          ]
+        },
+        {
+          "id": "marauders-light-infantry",
+          "label": "Marauders",
+          "cost": 0,
+          "appliesTo": [
+            "lkf-light-infantry"
+          ],
+          "addSpecial": [
+            "Marauders"
+          ]
+        },
+        {
+          "id": "sharpshooters-light-infantry",
+          "label": "Sharpshooters",
+          "cost": 0,
+          "appliesTo": [
+            "lkf-light-infantry"
+          ],
+          "addSpecial": [
+            "Sharpshooters"
+          ]
+        },
+        {
+          "id": "determined-charge-gendarmerie",
+          "label": "Determined Charge",
+          "cost": 0,
+          "appliesTo": [
+            "lkf-gendarmerie"
+          ],
+          "addSpecial": [
+            "Determined Charge"
+          ]
+        },
+        {
+          "id": "heavy-cavalry-d3-gendarmerie",
+          "label": "Heavy Cavalry +D3",
+          "cost": 0,
+          "appliesTo": [
+            "lkf-gendarmerie"
+          ],
+          "removeSpecial": [
+            "Heavy Cavalry +1"
+          ],
+          "addSpecial": [
+            "Heavy Cavalry +D3"
+          ]
+        },
+        {
+          "id": "valiant-gendarmerie",
+          "label": "Valiant",
+          "cost": 0,
+          "appliesTo": [
+            "lkf-gendarmerie"
+          ],
+          "addSpecial": [
+            "Valiant"
+          ]
+        },
+        {
+          "id": "cuirassiers-du-roi-line-cavalry",
+          "label": "Cuirassiers du Roi",
+          "cost": 0,
+          "appliesTo": [
+            "lkf-line-cavalry"
+          ],
+          "swapTo": {
+            "lkf-line-cavalry": "lkf-cuirassiers-du-roi"
+          },
+          "limit": {
+            "max": 1,
+            "armyWide": true
+          }
+        },
+        {
+          "id": "marauders-dragoons",
+          "label": "Marauders",
+          "cost": 0,
+          "appliesTo": [
+            "lkf-dragoons"
+          ],
+          "addSpecial": [
+            "Marauders"
+          ]
+        },
+        {
+          "id": "marauders-hussars",
+          "label": "Marauders",
+          "cost": 0,
+          "appliesTo": [
+            "lkf-hussars"
+          ],
+          "addSpecial": [
+            "Marauders"
+          ]
+        }
+      ]
+    }
+  ],
+  "commanderRatingLimits": [
+    {
+      "rating": 7,
+      "min": 2
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "lkf-guards"
+      ],
+      "max": 6,
+      "label": "French Guards"
+    },
+    {
+      "unitIds": [
+        "lkf-infantry"
+      ],
+      "share": {
+        "of": [
+          "lkf-guards",
+          "lkf-infantry",
+          "lkf-foreign",
+          "lkf-militia",
+          "lkf-light-infantry",
+          "lkf-gendarmerie",
+          "lkf-line-cavalry",
+          "lkf-cuirassiers-du-roi",
+          "lkf-dragoons",
+          "lkf-hussars",
+          "lkf-artillery",
+          "lkf-horse-artillery"
+        ],
+        "fraction": 0.5,
+        "ofLabel": "units in the army"
+      },
+      "minShare": {
+        "of": [
+          "lkf-guards",
+          "lkf-infantry",
+          "lkf-foreign",
+          "lkf-militia",
+          "lkf-light-infantry",
+          "lkf-gendarmerie",
+          "lkf-line-cavalry",
+          "lkf-cuirassiers-du-roi",
+          "lkf-dragoons",
+          "lkf-hussars",
+          "lkf-artillery",
+          "lkf-horse-artillery"
+        ],
+        "fraction": 0.3,
+        "ofLabel": "units in the army"
+      },
+      "label": "French Infantry"
+    },
+    {
+      "unitIds": [
+        "lkf-foreign"
+      ],
+      "share": {
+        "of": [
+          "lkf-guards",
+          "lkf-infantry",
+          "lkf-foreign",
+          "lkf-militia",
+          "lkf-light-infantry",
+          "lkf-gendarmerie",
+          "lkf-line-cavalry",
+          "lkf-cuirassiers-du-roi",
+          "lkf-dragoons",
+          "lkf-hussars",
+          "lkf-artillery",
+          "lkf-horse-artillery"
+        ],
+        "fraction": 0.2,
+        "ofLabel": "units in the army"
+      },
+      "label": "Foreign Infantry"
+    },
+    {
+      "unitIds": [
+        "lkf-light-infantry"
+      ],
+      "share": {
+        "of": [
+          "lkf-guards",
+          "lkf-infantry",
+          "lkf-foreign",
+          "lkf-militia",
+          "lkf-light-infantry",
+          "lkf-gendarmerie",
+          "lkf-line-cavalry",
+          "lkf-cuirassiers-du-roi",
+          "lkf-dragoons",
+          "lkf-hussars",
+          "lkf-artillery",
+          "lkf-horse-artillery"
+        ],
+        "fraction": 0.1,
+        "ofLabel": "units in the army"
+      },
+      "label": "French Light Infantry"
+    },
+    {
+      "unitIds": [
+        "lkf-gendarmerie"
+      ],
+      "share": {
+        "of": [
+          "lkf-guards",
+          "lkf-infantry",
+          "lkf-foreign",
+          "lkf-militia",
+          "lkf-light-infantry",
+          "lkf-gendarmerie",
+          "lkf-line-cavalry",
+          "lkf-cuirassiers-du-roi",
+          "lkf-dragoons",
+          "lkf-hussars",
+          "lkf-artillery",
+          "lkf-horse-artillery"
+        ],
+        "fraction": 0.2,
+        "ofLabel": "units in the army"
+      },
+      "label": "Gendarmerie"
+    },
+    {
+      "unitIds": [
+        "lkf-line-cavalry"
+      ],
+      "share": {
+        "of": [
+          "lkf-guards",
+          "lkf-infantry",
+          "lkf-foreign",
+          "lkf-militia",
+          "lkf-light-infantry",
+          "lkf-gendarmerie",
+          "lkf-line-cavalry",
+          "lkf-cuirassiers-du-roi",
+          "lkf-dragoons",
+          "lkf-hussars",
+          "lkf-artillery",
+          "lkf-horse-artillery"
+        ],
+        "fraction": 0.4,
+        "ofLabel": "units in the army"
+      },
+      "label": "French Line Cavalry"
+    },
+    {
+      "unitIds": [
+        "lkf-dragoons"
+      ],
+      "share": {
+        "of": [
+          "lkf-guards",
+          "lkf-infantry",
+          "lkf-foreign",
+          "lkf-militia",
+          "lkf-light-infantry",
+          "lkf-gendarmerie",
+          "lkf-line-cavalry",
+          "lkf-cuirassiers-du-roi",
+          "lkf-dragoons",
+          "lkf-hussars",
+          "lkf-artillery",
+          "lkf-horse-artillery"
+        ],
+        "fraction": 0.4,
+        "ofLabel": "units in the army"
+      },
+      "label": "French Dragoons"
+    },
+    {
+      "unitIds": [
+        "lkf-hussars"
+      ],
+      "share": {
+        "of": [
+          "lkf-guards",
+          "lkf-infantry",
+          "lkf-foreign",
+          "lkf-militia",
+          "lkf-light-infantry",
+          "lkf-gendarmerie",
+          "lkf-line-cavalry",
+          "lkf-cuirassiers-du-roi",
+          "lkf-dragoons",
+          "lkf-hussars",
+          "lkf-artillery",
+          "lkf-horse-artillery"
+        ],
+        "fraction": 0.2,
+        "ofLabel": "units in the army"
+      },
+      "label": "French Hussars"
+    },
+    {
+      "unitIds": [
+        "lkf-horse-artillery"
+      ],
+      "max": 1,
+      "label": "French Horse Artillery"
+    },
+    {
+      "unitIds": [
+        "lkf-gendarmerie",
+        "lkf-line-cavalry",
+        "lkf-cuirassiers-du-roi",
+        "lkf-dragoons",
+        "lkf-hussars"
+      ],
+      "share": {
+        "of": [
+          "lkf-guards",
+          "lkf-infantry",
+          "lkf-foreign",
+          "lkf-militia",
+          "lkf-light-infantry",
+          "lkf-gendarmerie",
+          "lkf-line-cavalry",
+          "lkf-cuirassiers-du-roi",
+          "lkf-dragoons",
+          "lkf-hussars",
+          "lkf-artillery",
+          "lkf-horse-artillery"
+        ],
+        "fraction": 0.5,
+        "ofLabel": "units in the army"
+      },
+      "label": "Cavalry"
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "lkf-artillery",
+        "lkf-horse-artillery"
+      ],
+      "perUnitIds": [
+        "lkf-guards",
+        "lkf-infantry",
+        "lkf-foreign",
+        "lkf-militia",
+        "lkf-light-infantry"
+      ],
+      "ratio": 3,
+      "each": 1,
+      "perLabel": "three battalions",
+      "label": "French Artillery"
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "The Last Argument of Kings has no points: each unit type is a share of the army's units, so the builder counts units, not points.",
+    "The book offers its shares as a guide to a balanced game. The builder checks them against the army's units, commanders not counted, rounding up: \"up to 20%\" of a 12-unit army allows 3.",
+    "The book sets no brigade organisation: any brigade can take any of the list's infantry, cavalry and artillery, and the limits are checked across the army.",
+    "Dates in a general's or unit's name (\"1704-1711 only\") are the book's, but the builder doesn't check them.",
+    "At least two commanders must be Staff Rating 7: French generals were chosen for their breeding, not their ability.",
+    "Foreign Infantry are the Swiss, German and Irish regiments. Not every upgrade suits every one: the Irish might be Tough Fighters, the Germans Reliable; only the Swiss Guard may claim all three.",
+    "One unit of Line Cavalry may be the Cuirassiers du Roi, on the rulebook's Cuirassier template: take it as the Line Cavalry's upgrade, not as a unit of its own."
+  ],
+  "specialRules": [
+    "Formations: no attack column in this period. A march column forms line only by turning left or right, so it presents its flank to do so (only the Prussians of the Seven Years' War may form line on the head of a column).",
+    "Platoon Firing: one extra die when shooting at troops who don't use it; cancelled when both sides have it, and not for Shaken or Disordered units.",
+    "Moving and firing (optional): an infantry unit that has moved more than once can't fire.",
+    "Interpenetration (optional): a unit that interpenetrates, or is interpenetrated by, a friend loses half its move.",
+    "Plug bayonets: a unit may fit bayonets before a charge, or when charged (then one die of closing fire), and can't fire again for the rest of the game; fighting without them, it loses two dice in hand-to-hand.",
+    "Capture the colours: a unit broken in mêlée loses its colours to the victor on a 6, a beaten unit that retires on a double 6. A unit without its colours has -1 on Break tests; in a drawn game, most colours taken wins.",
+    "Dragoons: may dismount at the end of a move without an order, and fire mounted at -1. Remounting needs an order and half a move.",
+    "Cavalry charging infantry: infantry count +1 in combat resolution for each flank secured by terrain against cavalry, and a 6 in closing fire disorders the cavalry and sends it back. Disordered cavalry can't close with steady infantry.",
+    "Artillery: foot artillery, once deployed, may only turn to fire. One battalion gun (a light gun) to every three battalions, rather than more dice."
+  ]
+}

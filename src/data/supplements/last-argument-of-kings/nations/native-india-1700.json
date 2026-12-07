@@ -1,0 +1,411 @@
+{
+  "id": "native-india-1700",
+  "name": "Native Armies of India (1700-1775)",
+  "blurb": "The armies of the Mughal successor states, the nawabs and the Marathas: great hosts of horse, matchlock infantry, heavy guns and war elephants.",
+  "group": "The colonies",
+  "flagFile": "/flags/maratha.svg",
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "noPoints": true,
+  "units": [
+    {
+      "id": "lkni-cinc",
+      "name": "Commander-in-Chief",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Commander-in-Chief (Nawab, etc.) (Staff Rating 7, rolled 1-3)",
+          "cost": 0,
+          "staffRating": 7
+        },
+        {
+          "label": "Commander-in-Chief (Nawab, etc.) (Staff Rating 8, rolled 4-6)",
+          "cost": 0,
+          "staffRating": 8
+        }
+      ]
+    },
+    {
+      "id": "lkni-commander",
+      "name": "Brigade Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Average Commander (Staff Rating 8, Treacherous)",
+          "cost": 0,
+          "staffRating": 8
+        },
+        {
+          "label": "Poor Commander (Staff Rating 7, Treacherous)",
+          "cost": 0,
+          "staffRating": 7
+        }
+      ]
+    },
+    {
+      "id": "lkni-infantry",
+      "name": "Native Indian Infantry",
+      "category": "Infantry",
+      "type": "Irregular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "5",
+      "stamina": "3",
+      "special": [
+        "Bloodthirsty",
+        "Default formation: Warband"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lkni-skirmishers",
+      "name": "Native Indian Skirmishers",
+      "category": "Infantry",
+      "type": "Irregular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Default formation: Skirmish Order"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lkni-horse",
+      "name": "Native Indian Horse",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Sword",
+      "handToHand": "6",
+      "morale": "4",
+      "stamina": "3",
+      "cost": 0
+    },
+    {
+      "id": "lkni-elephants",
+      "name": "Native Indian Elephants",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Lance & Bow",
+      "handToHand": "8",
+      "shooting": "2",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Elephants"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lkni-artillery",
+      "name": "Native Indian Artillery",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "Smoothbore Artillery",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Mostly large calibre; no light guns"
+      ],
+      "cost": 0
+    }
+  ],
+  "brigades": [
+    {
+      "id": "lkni-brigade",
+      "name": "Brigade",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "lkni-commander",
+      "slots": [
+        {
+          "label": "Infantry",
+          "unitIds": [
+            "lkni-infantry",
+            "lkni-skirmishers"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Cavalry",
+          "unitIds": [
+            "lkni-horse",
+            "lkni-elephants"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Artillery",
+          "unitIds": [
+            "lkni-artillery"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "options": [
+        {
+          "id": "fanatics-infantry",
+          "label": "Fanatics",
+          "cost": 0,
+          "appliesTo": [
+            "lkni-infantry"
+          ],
+          "addSpecial": [
+            "Fanatics"
+          ]
+        },
+        {
+          "id": "unreliable-infantry",
+          "label": "Unreliable",
+          "cost": 0,
+          "appliesTo": [
+            "lkni-infantry"
+          ],
+          "addSpecial": [
+            "Unreliable"
+          ]
+        },
+        {
+          "id": "untested-infantry",
+          "label": "Untested",
+          "cost": 0,
+          "appliesTo": [
+            "lkni-infantry"
+          ],
+          "addSpecial": [
+            "Untested"
+          ]
+        },
+        {
+          "id": "wavering-infantry",
+          "label": "Wavering",
+          "cost": 0,
+          "appliesTo": [
+            "lkni-infantry"
+          ],
+          "addSpecial": [
+            "Wavering"
+          ]
+        },
+        {
+          "id": "marauders-skirmishers",
+          "label": "Marauders",
+          "cost": 0,
+          "appliesTo": [
+            "lkni-skirmishers"
+          ],
+          "addSpecial": [
+            "Marauders"
+          ]
+        },
+        {
+          "id": "determined-charge-horse",
+          "label": "Determined Charge",
+          "cost": 0,
+          "appliesTo": [
+            "lkni-horse"
+          ],
+          "addSpecial": [
+            "Determined Charge"
+          ]
+        },
+        {
+          "id": "heavy-cavalry-1-horse",
+          "label": "Heavy Cavalry +1",
+          "cost": 0,
+          "appliesTo": [
+            "lkni-horse"
+          ],
+          "addSpecial": [
+            "Heavy Cavalry +1"
+          ]
+        },
+        {
+          "id": "lancers-horse",
+          "label": "Lancers",
+          "cost": 0,
+          "appliesTo": [
+            "lkni-horse"
+          ],
+          "addSpecial": [
+            "Lancers"
+          ]
+        },
+        {
+          "id": "wavering-horse",
+          "label": "Wavering",
+          "cost": 0,
+          "appliesTo": [
+            "lkni-horse"
+          ],
+          "addSpecial": [
+            "Wavering"
+          ]
+        },
+        {
+          "id": "armoured-elephants",
+          "label": "Armoured",
+          "cost": 0,
+          "appliesTo": [
+            "lkni-elephants"
+          ],
+          "addSpecial": [
+            "Armoured"
+          ]
+        },
+        {
+          "id": "battalion-gun-elephants",
+          "label": "Battalion gun",
+          "cost": 0,
+          "appliesTo": [
+            "lkni-elephants"
+          ],
+          "addSpecial": [
+            "Battalion gun on board (24\", 3-2-1)"
+          ]
+        }
+      ]
+    }
+  ],
+  "commanderRatingLimits": [
+    {
+      "rating": 8,
+      "max": 1,
+      "unitIds": [
+        "lkni-commander"
+      ],
+      "label": "Brigade commanders"
+    },
+    {
+      "rating": 7,
+      "min": 1,
+      "unitIds": [
+        "lkni-commander"
+      ],
+      "label": "Brigade commanders"
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "lkni-infantry"
+      ],
+      "minShare": {
+        "of": [
+          "lkni-infantry",
+          "lkni-skirmishers",
+          "lkni-horse",
+          "lkni-elephants",
+          "lkni-artillery"
+        ],
+        "fraction": 0.5,
+        "ofLabel": "units in the army"
+      },
+      "label": "Native Indian Infantry"
+    },
+    {
+      "unitIds": [
+        "lkni-skirmishers"
+      ],
+      "share": {
+        "of": [
+          "lkni-infantry",
+          "lkni-skirmishers",
+          "lkni-horse",
+          "lkni-elephants",
+          "lkni-artillery"
+        ],
+        "fraction": 0.1,
+        "ofLabel": "units in the army"
+      },
+      "label": "Native Indian Skirmishers"
+    },
+    {
+      "unitIds": [
+        "lkni-horse"
+      ],
+      "share": {
+        "of": [
+          "lkni-infantry",
+          "lkni-skirmishers",
+          "lkni-horse",
+          "lkni-elephants",
+          "lkni-artillery"
+        ],
+        "fraction": 0.4,
+        "ofLabel": "units in the army"
+      },
+      "label": "Native Indian Horse"
+    },
+    {
+      "unitIds": [
+        "lkni-elephants"
+      ],
+      "max": 1,
+      "label": "Native Indian Elephants"
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "lkni-artillery"
+      ],
+      "perUnitIds": [
+        "lkni-infantry",
+        "lkni-skirmishers"
+      ],
+      "ratio": 2,
+      "each": 1,
+      "perLabel": "two infantry units",
+      "label": "Native Indian Artillery"
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "The Last Argument of Kings has no points: each unit type is a share of the army's units, so the builder counts units, not points.",
+    "The book offers its shares as a guide to a balanced game. The builder checks them against the army's units, commanders not counted, rounding up: \"up to 20%\" of a 12-unit army allows 3.",
+    "The book sets no brigade organisation: any brigade can take any of the list's infantry, cavalry and artillery, and the limits are checked across the army.",
+    "Dates in a general's or unit's name (\"1704-1711 only\") are the book's, but the builder doesn't check them.",
+    "The commander-in-chief's Staff Rating is rolled before the battle: 7 on 1-3, 8 on 4-6. Pick the one rolled.",
+    "Of the brigade commanders, no more than one may be Staff Rating 8 and at least one must be 7; all are Treacherous.",
+    "Native horse is light horse, its armour mostly ineffective. Upgrade the general's bodyguard or a few special units to Heavy Cavalry or Lancers, but not too many.",
+    "Indian artillery could hardly be moved once deployed."
+  ],
+  "specialRules": [
+    "Treacherous: at the start of the battle roll a die for each such commander. On a 1 he's undecided: his brigade won't move, and fires only when fired on or as closing fire. Each later turn roll again for him: on a 6 he joins the fight, on a 1 he and his brigade leave the field.",
+    "Elephants (pp. 18-19): always Heavy Cavalry +D3; cavalry beaten in mêlée by them take -1 on Break tests; a 3+ Morale save against infantry with mêlée weapons only (armoured: one pip better against muskets, not cannon); move as infantry, never more than twice; a broken unit stampedes 24\" away, through anything in its path, and is removed, those it passes through taking a Break test at -1.",
+    "Formations: no attack column in this period. A march column forms line only by turning left or right, so it presents its flank to do so (only the Prussians of the Seven Years' War may form line on the head of a column).",
+    "Platoon Firing: one extra die when shooting at troops who don't use it; cancelled when both sides have it, and not for Shaken or Disordered units.",
+    "Moving and firing (optional): an infantry unit that has moved more than once can't fire.",
+    "Interpenetration (optional): a unit that interpenetrates, or is interpenetrated by, a friend loses half its move.",
+    "Plug bayonets: a unit may fit bayonets before a charge, or when charged (then one die of closing fire), and can't fire again for the rest of the game; fighting without them, it loses two dice in hand-to-hand.",
+    "Capture the colours: a unit broken in mêlée loses its colours to the victor on a 6, a beaten unit that retires on a double 6. A unit without its colours has -1 on Break tests; in a drawn game, most colours taken wins.",
+    "Dragoons: may dismount at the end of a move without an order, and fire mounted at -1. Remounting needs an order and half a move.",
+    "Cavalry charging infantry: infantry count +1 in combat resolution for each flank secured by terrain against cavalry, and a 6 in closing fire disorders the cavalry and sends it back. Disordered cavalry can't close with steady infantry.",
+    "Artillery: foot artillery, once deployed, may only turn to fire. One battalion gun (a light gun) to every three battalions, rather than more dice."
+  ]
+}

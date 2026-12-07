@@ -1,0 +1,468 @@
+{
+  "id": "swedish-1700",
+  "name": "The Swedish Army (1700-1775)",
+  "blurb": "The army of Charles XII in the Great Northern War, aggressive and well led, charging home with musket and pike; and the Swedes of the Seven Years' War.",
+  "group": "The wars in Europe",
+  "flagFile": "/flags/sweden.svg",
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "noPoints": true,
+  "units": [
+    {
+      "id": "lks-cinc",
+      "name": "Commander-in-Chief",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Average Commander (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8
+        },
+        {
+          "label": "Poor Commander (Staff Rating 7)",
+          "cost": 0,
+          "staffRating": 7
+        },
+        {
+          "label": "King Charles XII (Staff Rating 9, 1700-1718 only)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "King Charles XII",
+          "special": [
+            "Inspirational Bravery: units within 12\" of him get +1 on Break tests; he must join the brigade furthest forward, and its units when they charge, if he can reach them",
+            "Courageous Fighter: +2 combat resolution for a unit he joins"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lks-commander",
+      "name": "Brigade Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Average Commander (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8
+        },
+        {
+          "label": "Poor Commander (Staff Rating 7)",
+          "cost": 0,
+          "staffRating": 7
+        }
+      ]
+    },
+    {
+      "id": "lks-guards",
+      "name": "Swedish Guards",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket & Pike",
+      "handToHand": "7",
+      "shooting": "2",
+      "morale": "3",
+      "stamina": "4",
+      "special": [
+        "First Fire",
+        "Brave"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lks-infantry",
+      "name": "Swedish Infantry",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket & Pike",
+      "handToHand": "7",
+      "shooting": "2",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lks-garrison",
+      "name": "Swedish Garrison Regiment",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "First Fire",
+        "Untested"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lks-horse",
+      "name": "Swedish Horse",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Sword",
+      "handToHand": "8",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Heavy Cavalry +D3"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lks-dragoons",
+      "name": "Swedish Dragoons",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Sword",
+      "handToHand": "8",
+      "shooting": "2",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Dragoons",
+        "Heavy Cavalry +1"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lks-artillery",
+      "name": "Swedish Light Artillery",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "Smoothbore Artillery",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "4",
+      "stamina": "2",
+      "cost": 0
+    }
+  ],
+  "brigades": [
+    {
+      "id": "lks-brigade",
+      "name": "Brigade",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "lks-commander",
+      "slots": [
+        {
+          "label": "Infantry",
+          "unitIds": [
+            "lks-guards",
+            "lks-infantry",
+            "lks-garrison"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Cavalry",
+          "unitIds": [
+            "lks-horse",
+            "lks-dragoons"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Artillery",
+          "unitIds": [
+            "lks-artillery"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "options": [
+        {
+          "id": "elite-4-guards",
+          "label": "Elite 4+",
+          "cost": 0,
+          "appliesTo": [
+            "lks-guards"
+          ],
+          "addSpecial": [
+            "Elite 4+"
+          ]
+        },
+        {
+          "id": "tough-fighters-guards",
+          "label": "Tough Fighters",
+          "cost": 0,
+          "appliesTo": [
+            "lks-guards"
+          ],
+          "addSpecial": [
+            "Tough Fighters"
+          ]
+        },
+        {
+          "id": "terrifying-charge-guards",
+          "label": "Terrifying Charge",
+          "cost": 0,
+          "appliesTo": [
+            "lks-guards"
+          ],
+          "addSpecial": [
+            "Terrifying Charge"
+          ]
+        },
+        {
+          "id": "stubborn-infantry",
+          "label": "Stubborn",
+          "cost": 0,
+          "appliesTo": [
+            "lks-infantry"
+          ],
+          "addSpecial": [
+            "Stubborn"
+          ]
+        },
+        {
+          "id": "ferocious-charge-infantry",
+          "label": "Ferocious Charge",
+          "cost": 0,
+          "appliesTo": [
+            "lks-infantry"
+          ],
+          "addSpecial": [
+            "Ferocious Charge"
+          ]
+        },
+        {
+          "id": "wavering-garrison",
+          "label": "Wavering",
+          "cost": 0,
+          "appliesTo": [
+            "lks-garrison"
+          ],
+          "addSpecial": [
+            "Wavering"
+          ]
+        },
+        {
+          "id": "determined-charge-horse",
+          "label": "Determined Charge",
+          "cost": 0,
+          "appliesTo": [
+            "lks-horse"
+          ],
+          "addSpecial": [
+            "Determined Charge"
+          ]
+        },
+        {
+          "id": "tough-fighters-horse",
+          "label": "Tough Fighters",
+          "cost": 0,
+          "appliesTo": [
+            "lks-horse"
+          ],
+          "group": "fighting",
+          "addSpecial": [
+            "Tough Fighters"
+          ]
+        },
+        {
+          "id": "ferocious-charge-horse",
+          "label": "Ferocious Charge",
+          "cost": 0,
+          "appliesTo": [
+            "lks-horse"
+          ],
+          "group": "fighting",
+          "addSpecial": [
+            "Ferocious Charge"
+          ]
+        },
+        {
+          "id": "ferocious-charge-dragoons",
+          "label": "Ferocious Charge",
+          "cost": 0,
+          "appliesTo": [
+            "lks-dragoons"
+          ],
+          "addSpecial": [
+            "Ferocious Charge"
+          ]
+        }
+      ]
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "lks-guards"
+      ],
+      "share": {
+        "of": [
+          "lks-guards",
+          "lks-infantry",
+          "lks-garrison",
+          "lks-horse",
+          "lks-dragoons",
+          "lks-artillery"
+        ],
+        "fraction": 0.1,
+        "ofLabel": "units in the army"
+      },
+      "label": "Swedish Guards"
+    },
+    {
+      "unitIds": [
+        "lks-infantry"
+      ],
+      "share": {
+        "of": [
+          "lks-guards",
+          "lks-infantry",
+          "lks-garrison",
+          "lks-horse",
+          "lks-dragoons",
+          "lks-artillery"
+        ],
+        "fraction": 0.5,
+        "ofLabel": "units in the army"
+      },
+      "minShare": {
+        "of": [
+          "lks-guards",
+          "lks-infantry",
+          "lks-garrison",
+          "lks-horse",
+          "lks-dragoons",
+          "lks-artillery"
+        ],
+        "fraction": 0.3,
+        "ofLabel": "units in the army"
+      },
+      "label": "Swedish Infantry"
+    },
+    {
+      "unitIds": [
+        "lks-horse"
+      ],
+      "share": {
+        "of": [
+          "lks-guards",
+          "lks-infantry",
+          "lks-garrison",
+          "lks-horse",
+          "lks-dragoons",
+          "lks-artillery"
+        ],
+        "fraction": 0.1,
+        "ofLabel": "units in the army"
+      },
+      "label": "Swedish Horse"
+    },
+    {
+      "unitIds": [
+        "lks-dragoons"
+      ],
+      "share": {
+        "of": [
+          "lks-guards",
+          "lks-infantry",
+          "lks-garrison",
+          "lks-horse",
+          "lks-dragoons",
+          "lks-artillery"
+        ],
+        "fraction": 0.4,
+        "ofLabel": "units in the army"
+      },
+      "label": "Swedish Dragoons"
+    },
+    {
+      "unitIds": [
+        "lks-horse",
+        "lks-dragoons"
+      ],
+      "share": {
+        "of": [
+          "lks-guards",
+          "lks-infantry",
+          "lks-garrison",
+          "lks-horse",
+          "lks-dragoons",
+          "lks-artillery"
+        ],
+        "fraction": 0.5,
+        "ofLabel": "units in the army"
+      },
+      "label": "Cavalry"
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "lks-horse"
+      ],
+      "perUnitIds": [
+        "lks-dragoons"
+      ],
+      "ratio": 2,
+      "each": 1,
+      "perLabel": "two dragoon regiments",
+      "label": "Swedish Horse"
+    },
+    {
+      "capUnitIds": [
+        "lks-artillery"
+      ],
+      "perUnitIds": [
+        "lks-guards",
+        "lks-infantry",
+        "lks-garrison"
+      ],
+      "ratio": 3,
+      "each": 1,
+      "perLabel": "three infantry units",
+      "label": "Swedish Light Artillery"
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "The Last Argument of Kings has no points: each unit type is a share of the army's units, so the builder counts units, not points.",
+    "The book offers its shares as a guide to a balanced game. The builder checks them against the army's units, commanders not counted, rounding up: \"up to 20%\" of a 12-unit army allows 3.",
+    "The book sets no brigade organisation: any brigade can take any of the list's infantry, cavalry and artillery, and the limits are checked across the army.",
+    "Dates in a general's or unit's name (\"1704-1711 only\") are the book's, but the builder doesn't check them.",
+    "After 1718 the army may have no more than two Average Commanders (Staff Rating 8); before then, any number. The builder doesn't check this.",
+    "The Garrison Regiment stands for the infantry raised after Poltava, or any Swedish infantry of the Seven Years' War.",
+    "Only light artillery could keep up with the Swedish advance; any calibre may be used in sieges or defence."
+  ],
+  "specialRules": [
+    "Formations: no attack column in this period. A march column forms line only by turning left or right, so it presents its flank to do so (only the Prussians of the Seven Years' War may form line on the head of a column).",
+    "Platoon Firing: one extra die when shooting at troops who don't use it; cancelled when both sides have it, and not for Shaken or Disordered units.",
+    "Moving and firing (optional): an infantry unit that has moved more than once can't fire.",
+    "Interpenetration (optional): a unit that interpenetrates, or is interpenetrated by, a friend loses half its move.",
+    "Plug bayonets: a unit may fit bayonets before a charge, or when charged (then one die of closing fire), and can't fire again for the rest of the game; fighting without them, it loses two dice in hand-to-hand.",
+    "Capture the colours: a unit broken in mêlée loses its colours to the victor on a 6, a beaten unit that retires on a double 6. A unit without its colours has -1 on Break tests; in a drawn game, most colours taken wins.",
+    "Dragoons: may dismount at the end of a move without an order, and fire mounted at -1. Remounting needs an order and half a move.",
+    "Cavalry charging infantry: infantry count +1 in combat resolution for each flank secured by terrain against cavalry, and a 6 in closing fire disorders the cavalry and sends it back. Disordered cavalry can't close with steady infantry.",
+    "Artillery: foot artillery, once deployed, may only turn to fire. One battalion gun (a light gun) to every three battalions, rather than more dice."
+  ]
+}

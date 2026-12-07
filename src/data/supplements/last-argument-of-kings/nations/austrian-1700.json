@@ -1,0 +1,508 @@
+{
+  "id": "austrian-1700",
+  "name": "The Austrian Army (1700-1775)",
+  "blurb": "The Habsburg army of Prince Eugene and Maria Theresa: grenadiers and cuirassiers, Croats and Hungarian hussars, and a great weight of guns by the end of the Seven Years' War.",
+  "group": "The wars in Europe",
+  "flagFile": "/flags/austria.svg",
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "noPoints": true,
+  "units": [
+    {
+      "id": "lka-cinc",
+      "name": "Commander-in-Chief",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Average Commander (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8
+        },
+        {
+          "label": "Poor Commander (Staff Rating 7)",
+          "cost": 0,
+          "staffRating": 7
+        },
+        {
+          "label": "Prince Eugene of Savoy (Staff Rating 9, 1690-1738 only)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Prince Eugene of Savoy",
+          "special": [
+            "Inspirational: a unit he joins rallies and recovers a casualty without a roll (his last action of the turn)",
+            "Reckless: he joins and leads the charge of any unit within 12\" of him that declares one (+1 combat resolution); if it's destroyed, so is he"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lka-commander",
+      "name": "Brigade Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Average Commander (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8
+        },
+        {
+          "label": "Poor Commander (Staff Rating 7)",
+          "cost": 0,
+          "staffRating": 7
+        }
+      ]
+    },
+    {
+      "id": "lka-grenadiers",
+      "name": "Austrian Grenadiers",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "3",
+      "stamina": "3",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lka-infantry",
+      "name": "Austrian Regular Infantry",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lka-light-infantry",
+      "name": "Austrian Light Infantry",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "4",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Always allowed to skirmish"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lka-cuirassiers",
+      "name": "Austrian Cuirassiers",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Sword",
+      "handToHand": "9",
+      "morale": "3",
+      "stamina": "3",
+      "special": [
+        "Heavy Cavalry +D3"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lka-dragoons",
+      "name": "Austrian Dragoons",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Sword",
+      "handToHand": "8",
+      "shooting": "2",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Heavy Cavalry +1"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lka-hussars",
+      "name": "Hussars",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Sword",
+      "handToHand": "6",
+      "shooting": "2",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Marauders"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "lka-artillery",
+      "name": "Austrian Artillery",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "Smoothbore Artillery",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Any calibre; may include mortars"
+      ],
+      "cost": 0
+    }
+  ],
+  "brigades": [
+    {
+      "id": "lka-brigade",
+      "name": "Brigade",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "lka-commander",
+      "slots": [
+        {
+          "label": "Infantry",
+          "unitIds": [
+            "lka-grenadiers",
+            "lka-infantry",
+            "lka-light-infantry"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Cavalry",
+          "unitIds": [
+            "lka-cuirassiers",
+            "lka-dragoons",
+            "lka-hussars"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Artillery",
+          "unitIds": [
+            "lka-artillery"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "options": [
+        {
+          "id": "elite-4-grenadiers",
+          "label": "Elite 4+",
+          "cost": 0,
+          "appliesTo": [
+            "lka-grenadiers"
+          ],
+          "addSpecial": [
+            "Elite 4+"
+          ]
+        },
+        {
+          "id": "stubborn-grenadiers",
+          "label": "Stubborn",
+          "cost": 0,
+          "appliesTo": [
+            "lka-grenadiers"
+          ],
+          "addSpecial": [
+            "Stubborn"
+          ]
+        },
+        {
+          "id": "reichsarmee-raw-infantry",
+          "label": "Reichsarmee: Freshly Raised",
+          "cost": 0,
+          "appliesTo": [
+            "lka-infantry"
+          ],
+          "group": "reich",
+          "addSpecial": [
+            "Freshly Raised"
+          ]
+        },
+        {
+          "id": "reichsarmee-untested-infantry",
+          "label": "Reichsarmee: Untested",
+          "cost": 0,
+          "appliesTo": [
+            "lka-infantry"
+          ],
+          "group": "reich",
+          "addSpecial": [
+            "Untested"
+          ]
+        },
+        {
+          "id": "marauders-light-infantry",
+          "label": "Marauders",
+          "cost": 0,
+          "appliesTo": [
+            "lka-light-infantry"
+          ],
+          "addSpecial": [
+            "Marauders"
+          ]
+        },
+        {
+          "id": "sharpshooters-light-infantry",
+          "label": "Sharpshooters",
+          "cost": 0,
+          "appliesTo": [
+            "lka-light-infantry"
+          ],
+          "addSpecial": [
+            "Sharpshooters"
+          ]
+        },
+        {
+          "id": "unreliable-light-infantry",
+          "label": "Unreliable",
+          "cost": 0,
+          "appliesTo": [
+            "lka-light-infantry"
+          ],
+          "addSpecial": [
+            "Unreliable"
+          ]
+        },
+        {
+          "id": "elite-cuirassiers",
+          "label": "Elite",
+          "cost": 0,
+          "appliesTo": [
+            "lka-cuirassiers"
+          ],
+          "addSpecial": [
+            "Elite"
+          ]
+        },
+        {
+          "id": "reliable-cuirassiers",
+          "label": "Reliable",
+          "cost": 0,
+          "appliesTo": [
+            "lka-cuirassiers"
+          ],
+          "addSpecial": [
+            "Reliable"
+          ]
+        },
+        {
+          "id": "determined-charge-dragoons",
+          "label": "Determined Charge",
+          "cost": 0,
+          "appliesTo": [
+            "lka-dragoons"
+          ],
+          "addSpecial": [
+            "Determined Charge"
+          ]
+        },
+        {
+          "id": "bloodthirsty-hussars",
+          "label": "Bloodthirsty",
+          "cost": 0,
+          "appliesTo": [
+            "lka-hussars"
+          ],
+          "addSpecial": [
+            "Bloodthirsty"
+          ]
+        },
+        {
+          "id": "superbly-drilled-hussars",
+          "label": "Superbly Drilled",
+          "cost": 0,
+          "appliesTo": [
+            "lka-hussars"
+          ],
+          "addSpecial": [
+            "Superbly Drilled"
+          ]
+        }
+      ]
+    }
+  ],
+  "commanderRatingLimits": [
+    {
+      "rating": 8,
+      "max": 3
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "lka-infantry"
+      ],
+      "share": {
+        "of": [
+          "lka-grenadiers",
+          "lka-infantry",
+          "lka-light-infantry",
+          "lka-cuirassiers",
+          "lka-dragoons",
+          "lka-hussars",
+          "lka-artillery"
+        ],
+        "fraction": 0.5,
+        "ofLabel": "units in the army"
+      },
+      "label": "Austrian Regular Infantry"
+    },
+    {
+      "unitIds": [
+        "lka-light-infantry"
+      ],
+      "share": {
+        "of": [
+          "lka-grenadiers",
+          "lka-infantry",
+          "lka-light-infantry",
+          "lka-cuirassiers",
+          "lka-dragoons",
+          "lka-hussars",
+          "lka-artillery"
+        ],
+        "fraction": 0.3,
+        "ofLabel": "units in the army"
+      },
+      "label": "Austrian Light Infantry"
+    },
+    {
+      "unitIds": [
+        "lka-grenadiers"
+      ],
+      "share": {
+        "of": [
+          "lka-grenadiers",
+          "lka-infantry",
+          "lka-light-infantry"
+        ],
+        "fraction": 0.2,
+        "ofLabel": "infantry units"
+      },
+      "label": "Austrian Grenadiers"
+    },
+    {
+      "unitIds": [
+        "lka-cuirassiers"
+      ],
+      "share": {
+        "of": [
+          "lka-grenadiers",
+          "lka-infantry",
+          "lka-light-infantry",
+          "lka-cuirassiers",
+          "lka-dragoons",
+          "lka-hussars",
+          "lka-artillery"
+        ],
+        "fraction": 0.1,
+        "ofLabel": "units in the army"
+      },
+      "label": "Austrian Cuirassiers"
+    },
+    {
+      "unitIds": [
+        "lka-dragoons"
+      ],
+      "share": {
+        "of": [
+          "lka-grenadiers",
+          "lka-infantry",
+          "lka-light-infantry",
+          "lka-cuirassiers",
+          "lka-dragoons",
+          "lka-hussars",
+          "lka-artillery"
+        ],
+        "fraction": 0.2,
+        "ofLabel": "units in the army"
+      },
+      "label": "Austrian Dragoons"
+    },
+    {
+      "unitIds": [
+        "lka-hussars"
+      ],
+      "share": {
+        "of": [
+          "lka-grenadiers",
+          "lka-infantry",
+          "lka-light-infantry",
+          "lka-cuirassiers",
+          "lka-dragoons",
+          "lka-hussars",
+          "lka-artillery"
+        ],
+        "fraction": 0.2,
+        "ofLabel": "units in the army"
+      },
+      "label": "Hussars"
+    }
+  ],
+  "unitRatioCaps": [
+    {
+      "capUnitIds": [
+        "lka-artillery"
+      ],
+      "perUnitIds": [
+        "lka-grenadiers",
+        "lka-infantry",
+        "lka-light-infantry"
+      ],
+      "ratio": 2,
+      "each": 1,
+      "perLabel": "two infantry regiments",
+      "label": "Austrian Artillery"
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "The Last Argument of Kings has no points: each unit type is a share of the army's units, so the builder counts units, not points.",
+    "The book offers its shares as a guide to a balanced game. The builder checks them against the army's units, commanders not counted, rounding up: \"up to 20%\" of a 12-unit army allows 3.",
+    "The book sets no brigade organisation: any brigade can take any of the list's infantry, cavalry and artillery, and the limits are checked across the army.",
+    "Dates in a general's or unit's name (\"1704-1711 only\") are the book's, but the builder doesn't check them.",
+    "No more than three commanders may be Staff Rating 8: the Austrian army was better in defence than attack.",
+    "Grenadiers may be no more than 20% of the army's infantry.",
+    "Only units of the Reichsarmee may be Freshly Raised or Untested.",
+    "The book suggests giving the hussars Superbly Drilled, for their speed."
+  ],
+  "specialRules": [
+    "Formations: no attack column in this period. A march column forms line only by turning left or right, so it presents its flank to do so (only the Prussians of the Seven Years' War may form line on the head of a column).",
+    "Platoon Firing: one extra die when shooting at troops who don't use it; cancelled when both sides have it, and not for Shaken or Disordered units.",
+    "Moving and firing (optional): an infantry unit that has moved more than once can't fire.",
+    "Interpenetration (optional): a unit that interpenetrates, or is interpenetrated by, a friend loses half its move.",
+    "Plug bayonets: a unit may fit bayonets before a charge, or when charged (then one die of closing fire), and can't fire again for the rest of the game; fighting without them, it loses two dice in hand-to-hand.",
+    "Capture the colours: a unit broken in mêlée loses its colours to the victor on a 6, a beaten unit that retires on a double 6. A unit without its colours has -1 on Break tests; in a drawn game, most colours taken wins.",
+    "Dragoons: may dismount at the end of a move without an order, and fire mounted at -1. Remounting needs an order and half a move.",
+    "Cavalry charging infantry: infantry count +1 in combat resolution for each flank secured by terrain against cavalry, and a 6 in closing fire disorders the cavalry and sends it back. Disordered cavalry can't close with steady infantry.",
+    "Artillery: foot artillery, once deployed, may only turn to fire. One battalion gun (a light gun) to every three battalions, rather than more dice."
+  ]
+}

@@ -242,7 +242,7 @@ const FRANCE = { name: "France", src: "/flags/france.svg" };
  */
 const allCampaigns: HistoricalCampaign[] = [
   // Still to come, from Black Powder's The Last Argument of Kings (and, for the French and Indian War, A Dark and
-  // Bloody Ground): army lists without points, so placeholders until the campaigns' battles are written
+  // Bloody Ground): placeholders until the campaigns' battles are written
   {
     id: "spanish-succession",
     supplements: ["last-argument-of-kings"],

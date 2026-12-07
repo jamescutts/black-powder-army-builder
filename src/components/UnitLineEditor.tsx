@@ -60,6 +60,8 @@ interface Props {
   unitBlocked?: (unitId: string) => string | null;
   /** Why nothing can be added to the slot yet (e.g. it needs 6 battalions first), or null */
   lockedReason?: string | null;
+  /** The list has no points (`Nation.noPoints`): costs aren't shown. A brigade's slot knows from its nation. */
+  noPoints?: boolean;
 }
 
 export function UnitLineEditor({
@@ -78,8 +80,10 @@ export function UnitLineEditor({
   nameSuffix,
   leading,
   unitBlocked,
+  noPoints: noPointsProp,
   lockedReason,
 }: Props) {
+  const noPoints = noPointsProp ?? brigade?.nation.noPoints ?? false;
   const [pickedUnitId, setPickedUnitId] = useState<string | null>(eligibleUnits[0]?.id ?? null);
   const [pickedVariant, setPickedVariant] = useState<string | undefined>(
     eligibleUnits[0] ? defaultVariantLabel(eligibleUnits[0]) : undefined
@@ -297,11 +301,12 @@ export function UnitLineEditor({
                     <VariantSelect
                       w={150}
                       aria-label={`${unit.name} option`}
-                      data={variantSelectData(unit, line.variantLabel)}
+                      data={variantSelectData(unit, line.variantLabel, noPoints)}
                       value={line.variantLabel}
                       onChange={(v) => handleVariant(line.key, v)}
                     />
                   )}
+                  {!noPoints && (
                   <Text size="xs" c="dimmed" w={48} ta="right">
                     {credit > 0 ? (
                       <Tooltip
@@ -314,6 +319,7 @@ export function UnitLineEditor({
                       `${cost} pts`
                     )}
                   </Text>
+                  )}
                   <ActionIcon
                     color="red"
                     variant="subtle"
@@ -390,7 +396,7 @@ export function UnitLineEditor({
                   <VariantSelect
                     w={170}
                     aria-label={`${onlyUnit.name} option`}
-                    data={variantSelectData(onlyUnit)}
+                    data={variantSelectData(onlyUnit, undefined, noPoints)}
                     value={variant}
                     onChange={setPickedVariant}
                   />
@@ -415,7 +421,7 @@ export function UnitLineEditor({
                     <VariantSelect
                       w={150}
                       aria-label={`${pickedUnit.name} option`}
-                      data={variantSelectData(pickedUnit)}
+                      data={variantSelectData(pickedUnit, undefined, noPoints)}
                       value={variant}
                       onChange={(v) => {
                         // Choosing an option for the fallback unit makes it the picked one
