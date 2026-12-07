@@ -43,17 +43,21 @@ export function ListSyncIcon({
   list,
   size = 14,
   label = false,
+  badge = false,
 }: {
   list: Pick<SavedList, "id" | "updatedAt">;
   size?: number;
+  /** A small pill that says it in words too */
   label?: boolean;
+  /** The icon alone in the pill's outline, its words in the tooltip */
+  badge?: boolean;
 }) {
   const state = useListSync(list);
   if (!state) return null;
   const Icon = state === "synced" ? IconCloudCheck : state === "offline" || state === "error" ? IconCloudOff : IconCloudUp;
   return (
     <Tooltip label={LABELS[state]} withArrow openDelay={200}>
-      <span className={label ? "list-sync-icon list-sync-pill" : "list-sync-icon"} data-state={state} role="img" aria-label={LABELS[state]}>
+      <span className={label || badge ? "list-sync-icon list-sync-pill" : "list-sync-icon"} data-state={state} role="img" aria-label={LABELS[state]}>
         <Icon size={size} aria-hidden />
         {label && <span>{SHORT[state]}</span>}
       </span>

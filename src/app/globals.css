@@ -3882,6 +3882,10 @@ a.app-list-row:active {
   white-space: nowrap;
   vertical-align: middle;
 }
+/* The icon alone in the outline (My armies' cards), level with the points badge beside it */
+.list-sync-pill:not(:has(> span)) {
+  padding: 3px 9px;
+}
 
 /* The sign-in page (components/SignIn.tsx): no header or footer, a card in the middle of a painting */
 .sign-in-page {
