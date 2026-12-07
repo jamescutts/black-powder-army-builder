@@ -90,9 +90,6 @@ function Hero({ counts }: { counts: HomeCounts }) {
           </Text>
           <Title order={1} className="home-hero-title">
             Build your army lists
-            <span className="home-hero-asterisk" aria-hidden>
-              *
-            </span>
           </Title>
           <Text className="home-hero-lead" size="lg">
             Pick a rule set and an army, then build your list. Army Builder checks it against the book&apos;s limits,
@@ -388,20 +385,6 @@ export function HomeView({
   return (
     <Stack gap={0} className="home-bands">
       <Hero counts={counts} />
-
-      {/* What the asterisk on the hero title points to */}
-      <Box component="aside" className="home-wip">
-        <Container size="xl">
-          <Text size="sm">
-            <span className="home-wip-mark" aria-hidden>
-              *
-            </span>{" "}
-            Army Builder is a work in progress. Not every supplement or army list is in yet. Unit upgrades and
-            downgrades are in for every official list, though the Peninsular lists&apos; Early, Middle and Late
-            periods aren&apos;t enforced, and allied contingents can&apos;t be built yet.
-          </Text>
-        </Container>
-      </Box>
 
       <Band id="rule-sets">
         <FeatureSection f={rulesetsFeature}>

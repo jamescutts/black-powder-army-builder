@@ -60,7 +60,6 @@ export function AppHome({
               New army
             </Button>
           </div>
-          <p className="app-home-wip">Army Builder is a work in progress: not every book or army list is in yet.</p>
         </section>
 
         {isApp && <RecentArmies />}
