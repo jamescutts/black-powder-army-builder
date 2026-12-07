@@ -2458,6 +2458,365 @@ a.app-list-row:active {
   }
 }
 
+/* Historical forces on the home page: a line on them and their button beside the totals, then the eras as tabs
+   over a row of the chosen era's campaigns that slides sideways (one column on a phone, the totals under the words) */
+.home-forces-top {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: var(--mantine-spacing-xl) 48px;
+  align-items: center;
+  margin-bottom: var(--mantine-spacing-lg);
+}
+
+/* In the middle of the right half, level with the middle of the words */
+.home-forces-stats {
+  display: flex;
+  justify-self: center;
+  margin: 0;
+}
+
+/* Each total: its number over its label (the label first in the markup, as a definition list has it) */
+.home-forces-stats > div {
+  display: flex;
+  flex-direction: column-reverse;
+  padding: 2px 26px;
+}
+
+.home-forces-stats > div + div {
+  border-left: 1px solid rgba(107, 61, 23, 0.22);
+}
+
+.home-forces-stats dt {
+  font-size: var(--mantine-font-size-sm);
+  color: #5e4b33;
+}
+
+.home-forces-stats dd {
+  margin: 0;
+  font-family: var(--font-heading), Georgia, serif;
+  font-size: 2.6rem;
+  font-weight: 600;
+  line-height: 1.05;
+  color: #8f6a1f;
+  font-variant-numeric: lining-nums;
+}
+
+@media (max-width: 61.99em) {
+  .home-forces-top {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .home-forces-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    justify-self: stretch;
+  }
+
+  .home-forces-stats > div:first-child {
+    padding-left: 0;
+  }
+}
+
+@media (max-width: 35.99em) {
+  .home-forces-stats > div {
+    padding: 2px 10px;
+  }
+
+  .home-forces-stats dd {
+    font-size: 1.8rem;
+  }
+
+  .home-forces-stats dt {
+    font-size: 13px;
+  }
+}
+
+/* The eras, as tabs along a rule; they scroll sideways on a phone rather than wrap */
+.home-forces-tabs {
+  display: flex;
+  gap: 4px;
+  margin-bottom: var(--mantine-spacing-md);
+  border-bottom: 1px solid rgba(107, 61, 23, 0.25);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.home-forces-tab {
+  all: unset;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 10px 16px;
+  border-bottom: 3px solid transparent;
+  cursor: pointer;
+}
+
+.home-forces-tab:first-child {
+  padding-left: 0;
+}
+
+.home-forces-tab:focus-visible {
+  outline: 2px solid var(--mantine-color-brown-6);
+  outline-offset: -2px;
+}
+
+.home-forces-tab-name {
+  font-family: var(--font-heading), Georgia, serif;
+  font-size: 17px;
+  font-weight: 600;
+  color: #6b5a44;
+}
+
+.home-forces-tab-years {
+  font-size: 13px;
+  color: #6b5a44;
+}
+
+.home-forces-tab:hover .home-forces-tab-name {
+  color: #33200f;
+}
+
+.home-forces-tab[aria-selected="true"] {
+  border-bottom-color: #8f6a1f;
+}
+
+.home-forces-tab[aria-selected="true"] .home-forces-tab-name {
+  color: #33200f;
+}
+
+/* The row of campaigns, sliding sideways, with an arrow at each end where there's a mouse to click it */
+.home-forces-slider {
+  position: relative;
+}
+
+.home-forces-rail {
+  display: flex;
+  gap: 12px;
+  padding: 4px 2px;
+  margin: -4px -2px;
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  scrollbar-width: none;
+}
+
+.home-forces-rail::-webkit-scrollbar {
+  display: none;
+}
+
+.home-forces-arrow {
+  all: unset;
+  position: absolute;
+  top: 50%;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #fbf7ec;
+  color: #33200f;
+  box-shadow: 0 6px 16px rgba(33, 20, 10, 0.35);
+  transform: translateY(-50%);
+  cursor: pointer;
+  transition: opacity 150ms ease;
+}
+
+.home-forces-arrow[data-side="start"] {
+  left: -16px;
+}
+
+.home-forces-arrow[data-side="end"] {
+  right: -16px;
+}
+
+.home-forces-arrow:disabled {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.home-forces-arrow:focus-visible {
+  outline: 2px solid var(--mantine-color-brown-6);
+  outline-offset: 2px;
+}
+
+@media (hover: none) {
+  .home-forces-arrow {
+    display: none;
+  }
+}
+
+/* A campaign: its painting, and over its foot its dates, name and numbers. Hovered, or tabbed into, it widens
+   to list its biggest battles. */
+.home-forces-card {
+  flex: 0 0 260px;
+  height: 340px;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+  isolation: isolate;
+  border-radius: var(--mantine-radius-md);
+  background: #33200f;
+  color: #fbf6e9;
+  scroll-snap-align: start;
+  transition: flex-basis 350ms ease;
+}
+
+.home-forces-card > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+  transform: scale(var(--art-zoom, 1));
+  transform-origin: var(--art-origin, 50% 50%);
+  transition: filter 350ms ease;
+}
+
+.home-forces-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(0deg, rgba(20, 12, 5, 0.95) 0%, rgba(20, 12, 5, 0.6) 40%, rgba(20, 12, 5, 0.05) 75%);
+}
+
+.home-forces-card[data-soon] > img {
+  filter: grayscale(0.8);
+}
+
+.home-forces-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  width: 100%;
+  padding: 16px;
+}
+
+.home-forces-card-dates {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #e0bf74;
+}
+
+.home-forces-card .home-forces-card-name {
+  font-family: var(--font-heading), Georgia, serif;
+  font-size: 21px;
+  font-weight: 600;
+  line-height: 1.15;
+  color: #fbf6e9;
+}
+
+.home-forces-card-count {
+  font-size: var(--mantine-font-size-sm);
+  color: rgba(247, 241, 225, 0.88);
+}
+
+.home-forces-card[data-soon] .home-forces-card-count {
+  font-style: italic;
+  color: #e0bf74;
+}
+
+/* Its biggest battles, folded away until the card opens, as links above the card's own */
+.home-forces-card-battles {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  font-size: var(--mantine-font-size-sm);
+  transition: max-height 350ms ease, opacity 200ms ease, margin-top 350ms ease;
+}
+
+.home-forces-card-battles li {
+  position: relative;
+  z-index: 1;
+}
+
+.home-forces-card-battles a {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 5px 0;
+  border-bottom: 1px solid rgba(251, 246, 233, 0.18);
+  color: #fbf6e9;
+  text-decoration: none;
+}
+
+.home-forces-card-battles a span {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.home-forces-card-battles small {
+  flex-shrink: 0;
+  font-size: 13px;
+  color: rgba(247, 241, 225, 0.75);
+}
+
+.home-forces-card-battles a:hover span {
+  text-decoration: underline;
+  text-decoration-color: #e0bf74;
+}
+
+.home-forces-card-more a {
+  border-bottom: 0;
+  font-style: italic;
+  color: #e0bf74;
+}
+
+@media (hover: hover) {
+  .home-forces-card[data-opens]:hover,
+  .home-forces-card[data-opens]:focus-within {
+    flex-basis: 420px;
+  }
+
+  /* Darker, so the list and the name above it read over any of the painting */
+  .home-forces-card[data-opens]:hover > img,
+  .home-forces-card[data-opens]:focus-within > img {
+    filter: brightness(0.6);
+  }
+
+  .home-forces-card[data-opens]:hover .home-forces-card-battles,
+  .home-forces-card[data-opens]:focus-within .home-forces-card-battles {
+    max-height: 220px;
+    margin-top: 10px;
+    opacity: 1;
+    transition-delay: 0s, 150ms, 0s;
+  }
+}
+
+/* The last card: the whole era on Historical forces */
+.home-forces-card[data-all] {
+  align-items: center;
+  text-align: center;
+}
+
+.home-forces-card[data-all]::before {
+  display: none;
+}
+
+.home-forces-card-go {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 6px;
+  font-weight: 600;
+  color: #e0bf74;
+}
+
+@media (max-width: 47.99em) {
+  .home-forces-card {
+    flex-basis: 230px;
+    height: 300px;
+  }
+}
+
 /* A rule set as a door: its painting, tall, with its name and books over the foot of it */
 .home-door {
   position: relative;

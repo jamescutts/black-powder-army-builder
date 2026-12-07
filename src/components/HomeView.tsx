@@ -1,15 +1,14 @@
 "use client";
 
 import Link from "next/link";
-import { type ReactNode, useEffect, useState } from "react";
-import { Anchor, Box, Button, Card, Container, Group, SimpleGrid, Stack, Text, Title } from "@mantine/core";
-import { IconAlertTriangle, IconArrowRight, IconDownload, IconInfoCircle } from "@tabler/icons-react";
+import { type ReactNode, useCallback, useEffect, useRef, useState } from "react";
+import { Anchor, Box, Button, Container, Group, SimpleGrid, Stack, Text, Title } from "@mantine/core";
+import { IconAlertTriangle, IconArrowRight, IconChevronLeft, IconChevronRight, IconDownload, IconInfoCircle } from "@tabler/icons-react";
 import { ARTWORK } from "@/data/artwork";
 import { artStyle } from "./artStyle";
 import { useInstallApp } from "@/components/InstallApp";
 import { AppCallout } from "@/components/AppCallout";
-import { CampaignArt, CampaignSides } from "@/components/CampaignCard";
-import type { CampaignSummary } from "@/data/battles";
+import type { HistoricalArt } from "@/data/types";
 import { campaignHref, HISTORICAL_FORCES_PATH } from "@/lib/forces";
 import { listSaved, LISTS_CHANGED_EVENT } from "@/lib/storage";
 import { RULES_PATH } from "@/data/rulesets";
@@ -393,27 +392,223 @@ function RulesetDoor({ r, books }: { r: HomeRuleset; books: HomeSupplement[] }) 
   );
 }
 
-/** A campaign in brief: a strip of its painting, then its name, dates and sides' flags, opening its page */
-function CampaignTile({ c }: { c: CampaignSummary }) {
+/* ---- Historical forces: what there is, then each era's campaigns in a row to slide along ---- */
+
+/** A campaign, as the home page's slider shows it */
+export interface HomeForcesCampaign {
+  id: string;
+  name: string;
+  dates: string;
+  art?: HistoricalArt;
+  /** Battles with forces written so far */
+  battles: number;
+  /** Its biggest few of them, in the order fought, listed when its card opens */
+  highlights: { name: string; date: string; forces: number; href: string }[];
+  forces: number;
+  /** No battles listed yet, so it has no page: its card says it's coming and opens nothing */
+  soon: boolean;
+}
+
+/** An era of Historical forces with its listed campaigns, in order */
+export interface HomeForcesEra {
+  id: string;
+  name: string;
+  years: string;
+  campaigns: HomeForcesCampaign[];
+}
+
+const forcesIn = (era: HomeForcesEra) => era.campaigns.reduce((n, c) => n + c.forces, 0);
+
+/**
+ * A campaign's card in the slider: its painting, dates, name and what there is of it, opening its page. Hovered
+ * (or tabbed into), it widens to list its biggest battles, each opening its own page, above the card's link.
+ */
+function ForcesCampaignCard({ c }: { c: HomeForcesCampaign }) {
+  const ready = c.forces > 0;
+  const more = c.battles - c.highlights.length;
   return (
-    <Card withBorder radius="md" padding={0} className="picker-card home-card saved-list-card">
-      <CampaignArt art={c.art} short />
-      <Stack gap={2} p="md" style={{ flex: 1 }}>
-        <Link href={campaignHref(c.id)} className="saved-list-link">
-          <Text ff="heading" fw={600} fz="lg" lh={1.25} c="brown.8">
+    <div className="home-forces-card saved-list-card" data-soon={!ready || undefined} data-opens={ready || undefined}>
+      {c.art && <img src={c.art.src} alt="" loading="lazy" style={artStyle(c.art)} />}
+      <div className="home-forces-card-body">
+        <span className="home-forces-card-dates">{c.dates}</span>
+        {/* One still to come with no page of its own yet shows, faded, but opens nothing */}
+        {c.soon ? (
+          <span className="home-forces-card-name">{c.name}</span>
+        ) : (
+          <Link href={campaignHref(c.id)} className="home-forces-card-name saved-list-link">
             {c.name}
-          </Text>
-        </Link>
-        <Text size="sm" fw={600} c="dimmed">
-          {c.dates}
-        </Text>
-        {c.sides && (
-          <Box mt="auto" pt="sm">
-            <CampaignSides sides={c.sides} />
-          </Box>
+          </Link>
         )}
-      </Stack>
-    </Card>
+        <span className="home-forces-card-count">
+          {ready ? `${plural(c.battles, "battle", "battles")} · ${plural(c.forces, "force", "forces")}` : "Coming soon"}
+        </span>
+        {c.highlights.length > 0 && (
+          <ul className="home-forces-card-battles">
+            {c.highlights.map((b) => (
+              <li key={b.href}>
+                <Link href={b.href} tabIndex={-1}>
+                  <span>{b.name}</span>
+                  <small>{plural(b.forces, "force", "forces")}</small>
+                </Link>
+              </li>
+            ))}
+            {more > 0 && (
+              <li className="home-forces-card-more">
+                <Link href={campaignHref(c.id)} tabIndex={-1}>
+                  and {plural(more, "more battle", "more battles")}
+                </Link>
+              </li>
+            )}
+          </ul>
+        )}
+      </div>
+    </div>
+  );
+}
+
+/**
+ * Historical forces, as a way in: a line on what they are beside how many there are, then the eras as tabs over
+ * a row of the chosen era's campaigns that slides sideways, ending in a card for the whole era. It starts on the
+ * era with the most forces, and grows by a card a campaign.
+ */
+function HistoricalForcesBand({ eras }: { eras: HomeForcesEra[] }) {
+  const campaigns = eras.flatMap((e) => e.campaigns);
+  const stats = [
+    { value: campaigns.reduce((n, c) => n + c.forces, 0), label: "forces" },
+    { value: campaigns.reduce((n, c) => n + c.battles, 0), label: "battles" },
+    { value: campaigns.length, label: "campaigns" },
+    { value: eras.length, label: "eras" },
+  ];
+  const [shown, setShown] = useState(() => eras.reduce((a, b) => (forcesIn(b) > forcesIn(a) ? b : a)).id);
+  const era = eras.find((e) => e.id === shown) ?? eras[0];
+
+  // The arrows, each greyed out once the row can't slide its way any further
+  const rail = useRef<HTMLDivElement>(null);
+  const tabs = useRef<HTMLDivElement>(null);
+  const [ends, setEnds] = useState({ start: true, end: false });
+  const measure = useCallback(() => {
+    const r = rail.current;
+    if (!r) return;
+    setEnds({ start: r.scrollLeft <= 2, end: r.scrollLeft + r.clientWidth >= r.scrollWidth - 2 });
+  }, []);
+  useEffect(() => {
+    rail.current?.scrollTo({ left: 0 });
+    // On a phone the tabs scroll too: bring the chosen one into sight (moving the tabs only, not the page)
+    const list = tabs.current;
+    const tab = list?.querySelector<HTMLElement>('[aria-selected="true"]');
+    if (list && tab) {
+      const left = tab.getBoundingClientRect().left - list.getBoundingClientRect().left + list.scrollLeft;
+      if (left < list.scrollLeft || left + tab.offsetWidth > list.scrollLeft + list.clientWidth) {
+        list.scrollTo({ left: Math.max(0, left - 16) });
+      }
+    }
+    measure();
+    window.addEventListener("resize", measure);
+    return () => window.removeEventListener("resize", measure);
+  }, [shown, measure]);
+  const slide = (dir: number) => {
+    const r = rail.current;
+    r?.scrollBy({ left: dir * r.clientWidth * 0.8, behavior: "smooth" });
+  };
+
+  return (
+    <>
+      <div className="home-forces-top">
+        <Stack gap={6} align="flex-start">
+          <Text fz={13} fw={700} tt="uppercase" className="home-kicker">
+            Historical forces
+          </Text>
+          <Title order={2} c="brown.8">
+            Take command of their armies
+          </Title>
+          <Text style={{ lineHeight: 1.6 }} maw="60ch">
+            Napoleon&apos;s marshals, Wellington&apos;s generals, Lee&apos;s and Grant&apos;s divisions, as they
+            fought, from real orders of battle. Open any of them as your own army, then change it as you like.
+          </Text>
+          <Button
+            component={Link}
+            href={HISTORICAL_FORCES_PATH}
+            color="brown.8"
+            mt="sm"
+            rightSection={<IconArrowRight size={16} aria-hidden />}
+          >
+            Explore historical forces
+          </Button>
+        </Stack>
+        <dl className="home-forces-stats">
+          {stats.map((s) => (
+            <div key={s.label}>
+              <dt>{s.label}</dt>
+              <dd>{s.value.toLocaleString("en-GB")}</dd>
+            </div>
+          ))}
+        </dl>
+      </div>
+
+      <div ref={tabs} className="home-forces-tabs" role="tablist" aria-label="Eras">
+        {eras.map((e) => (
+          <button
+            key={e.id}
+            type="button"
+            role="tab"
+            id={`home-era-${e.id}`}
+            aria-selected={e.id === era.id}
+            aria-controls="home-era-campaigns"
+            className="home-forces-tab"
+            onClick={() => setShown(e.id)}
+          >
+            <span className="home-forces-tab-name">{e.name}</span>
+            <span className="home-forces-tab-years">{e.years}</span>
+          </button>
+        ))}
+      </div>
+
+      <div className="home-forces-slider">
+        <button
+          type="button"
+          className="home-forces-arrow"
+          data-side="start"
+          aria-label="Earlier campaigns"
+          disabled={ends.start}
+          onClick={() => slide(-1)}
+        >
+          <IconChevronLeft size={22} aria-hidden />
+        </button>
+        <div
+          ref={rail}
+          className="home-forces-rail"
+          role="tabpanel"
+          id="home-era-campaigns"
+          aria-labelledby={`home-era-${era.id}`}
+          onScroll={measure}
+          onTransitionEnd={measure}
+        >
+          {era.campaigns.map((c) => (
+            <ForcesCampaignCard key={c.id} c={c} />
+          ))}
+          <div className="home-forces-card saved-list-card" data-all>
+            <div className="home-forces-card-body">
+              <Link href={`${HISTORICAL_FORCES_PATH}#era-${era.id}`} className="home-forces-card-name saved-list-link">
+                {era.name}
+              </Link>
+              <span className="home-forces-card-go">
+                All its campaigns <IconArrowRight size={16} aria-hidden />
+              </span>
+            </div>
+          </div>
+        </div>
+        <button
+          type="button"
+          className="home-forces-arrow"
+          data-side="end"
+          aria-label="Later campaigns"
+          disabled={ends.end}
+          onClick={() => slide(1)}
+        >
+          <IconChevronRight size={22} aria-hidden />
+        </button>
+      </div>
+    </>
   );
 }
 
@@ -441,14 +636,14 @@ export function HomeView({
   rulesets,
   supplements,
   armies,
-  campaigns,
+  eras,
 }: {
   rulesets: HomeRuleset[];
   supplements: HomeSupplement[];
   /** A few armies, for the app callout's phone preview */
   armies: HomeArmy[];
-  /** The campaigns with forces to play, to link to directly */
-  campaigns: CampaignSummary[];
+  /** Historical forces' eras, each with its campaigns */
+  eras: HomeForcesEra[];
 }) {
   const savedCount = useSavedCount();
   return (
@@ -484,25 +679,9 @@ export function HomeView({
         <AppCallout armies={armies} tone="ink" />
       </Band>
 
-      {campaigns.length > 0 && (
-        <Band>
-          <BandHeading
-            kicker="Historical forces"
-            title="Or start from a historical campaign"
-            link={
-              <Anchor component={Link} href={HISTORICAL_FORCES_PATH} size="sm" c="brown.7" fw={600}>
-                All campaigns →
-              </Anchor>
-            }
-          >
-            Divisions as they fought, from real orders of battle. Open one as a list of your own and change it as you
-            like.
-          </BandHeading>
-          <SimpleGrid cols={{ base: 1, sm: 2, md: 3 }} spacing="md">
-            {campaigns.map((c) => (
-              <CampaignTile key={c.id} c={c} />
-            ))}
-          </SimpleGrid>
+      {eras.length > 0 && (
+        <Band id="historical-forces">
+          <HistoricalForcesBand eras={eras} />
         </Band>
       )}
     </Stack>

@@ -9,16 +9,18 @@ import {
   supplementsFor,
   upcomingSupplementsFor,
 } from "@/data";
-import { campaignSummary, campaigns } from "@/data/battles";
+import { battlesIn, campaignSummary, campaigns, eras } from "@/data/battles";
 import { RULESETS } from "@/data/rulesets";
 import type { Nation } from "@/data/types";
 import {
   HomeView,
+  type HomeForcesEra,
   type HomeRuleset,
   type HomeSupplement,
 } from "@/components/HomeView";
 import { AppHome } from "@/components/AppHome";
 import { AppSwitch } from "@/components/AppSwitch";
+import { battleHref } from "@/lib/forces";
 import { SITE_DESCRIPTION, pageMeta } from "@/lib/meta";
 
 export const metadata = pageMeta({ description: SITE_DESCRIPTION, path: "/" });
@@ -85,6 +87,35 @@ export default function HomePage() {
     .map(toHomeArmy);
   // The campaigns with forces to play, to link to directly, in the app and the browser alike
   const playable = campaigns.map(campaignSummary).filter((c) => c.forces > 0);
+  // Every listed campaign by era, for the browser's slider of them, those still to come included
+  const listed = new Set(campaigns.map((c) => c.id));
+  const forceEras: HomeForcesEra[] = eras
+    .map((e) => ({
+      id: e.id,
+      name: e.name,
+      years: e.years,
+      campaigns: e.campaigns
+        .filter((c) => listed.has(c.id))
+        .map((c) => {
+          const summary = campaignSummary(c);
+          const fought = battlesIn(c.id).filter((b) => b.forces.length > 0);
+          // Its biggest few battles, in the order fought, for its card to list when opened
+          const biggest = new Set([...fought].sort((a, b) => b.forces.length - a.forces.length).slice(0, 5));
+          return {
+            id: c.id,
+            name: c.name,
+            dates: c.dates,
+            art: c.art,
+            battles: fought.length,
+            highlights: fought
+              .filter((b) => biggest.has(b))
+              .map((b) => ({ name: b.name, date: b.date, forces: b.forces.length, href: battleHref(b) })),
+            forces: summary.forces,
+            soon: summary.soon,
+          };
+        }),
+    }))
+    .filter((e) => e.campaigns.length > 0);
   // The app lists every army, book by book, to scroll through
   const allArmies = nations.map(toHomeArmy);
 
@@ -104,7 +135,7 @@ export default function HomePage() {
           rulesets={rulesets}
           supplements={supplementSummaries}
           armies={armies}
-          campaigns={playable}
+          eras={forceEras}
         />
       }
     />
