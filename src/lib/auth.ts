@@ -66,6 +66,8 @@ function signInEmail(url: string): string {
 <h1 style="margin:0 0 16px;font-size:22px">Sign in to ${SITE_NAME}</h1>
 <p style="margin:0 0 24px;font-size:16px;line-height:1.5">Press the button to sign in. The link works once, for the next ${LINK_MINUTES} minutes.</p>
 <p style="margin:0 0 24px"><a href="${href}" style="display:inline-block;background:#33200f;color:#fffaf0;text-decoration:none;padding:12px 20px;border-radius:6px;font-size:16px">Sign in</a></p>
+<p style="margin:0 0 6px;font-size:13px;color:#6b5a44;line-height:1.5">Or open this link:</p>
+<p style="margin:0 0 24px;font-size:13px;line-height:1.5;word-break:break-all"><a href="${href}" style="color:#7a4a1e">${href}</a></p>
 <p style="margin:0;font-size:13px;color:#6b5a44;line-height:1.5">If you didn't ask to sign in, you can ignore this email.</p>
 </td></tr></table></body></html>`;
 }

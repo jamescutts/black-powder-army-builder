@@ -1,7 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import { useRouter } from "next/navigation";
 import { Alert, Button, Card, Divider, Group, Modal, Stack, Text, TextInput } from "@mantine/core";
 import { IconDevices, IconLogout, IconTrash } from "@tabler/icons-react";
 import { authClient, signOut, useSession } from "@/lib/authClient";
@@ -10,7 +9,6 @@ import { AccountSection } from "./AccountShell";
 
 /** The account's email, signing out (here or everywhere), and deleting the account */
 export function AccountSettings() {
-  const router = useRouter();
   const { data: session, refetch } = useSession();
   const [busy, setBusy] = useState<"out" | "everywhere" | "delete" | null>(null);
   const [confirmDelete, setConfirmDelete] = useState(false);
@@ -37,7 +35,7 @@ export function AccountSettings() {
             return;
           }
           stopSync();
-          router.replace("/");
+          // Signed out now, so My account sends them home (components/account/AccountShell.tsx)
           await refetch();
         }}
       />

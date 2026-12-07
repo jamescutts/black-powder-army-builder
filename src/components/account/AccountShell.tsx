@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { usePathname, useRouter } from "next/navigation";
 import { Container, Group, Stack, Text, Title } from "@mantine/core";
 import {
@@ -27,15 +27,19 @@ const SECTIONS = [
 
 /**
  * My account's pages: the title, laid out as My armies, then a side menu beside the section open: its sections
- * (Overview, Unlocked content, Settings), and a link to My armies, whose armies are saved to the account. On a phone the menu runs across the top instead. Signed out, it goes to the
- * sign-in page (components/SignIn.tsx).
+ * (Overview, Unlocked content, Settings), and a link to My armies, whose armies are saved to the account. On a
+ * phone the menu runs across the top instead. Arriving signed out goes to the sign-in page (components/SignIn.tsx);
+ * signing out here (or deleting the account) goes to the home page.
  */
 export function AccountShell({ children }: { children: React.ReactNode }) {
   const router = useRouter();
   const pathname = usePathname().replace(/\/$/, "");
   const { data: session, isPending } = useSession();
+  // Whether someone was signed in on this page: once they sign out, they're done here, so it's home, not sign-in
+  const wasSignedIn = useRef(false);
   useEffect(() => {
-    if (!isPending && !session) router.replace("/sign-in");
+    if (session) wasSignedIn.current = true;
+    else if (!isPending) router.replace(wasSignedIn.current ? "/" : "/sign-in");
   }, [isPending, session, router]);
 
   return (
