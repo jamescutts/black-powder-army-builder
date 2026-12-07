@@ -1025,13 +1025,35 @@
           "max": 1
         },
         {
-          "label": "Foot artillery: a half battery with 1 unit of Sailors, a battery with 2",
+          "label": "Half battery of foot artillery (with 1 unit of Sailors)",
           "unitIds": [
-            "bsb-foot-arty-half",
+            "bsb-foot-arty-half"
+          ],
+          "min": 0,
+          "max": 1,
+          "requiresBrigadeCount": {
+            "unitIds": [
+              "bsb-sailors"
+            ],
+            "min": 1,
+            "max": 1,
+            "noun": "unit of Sailors"
+          }
+        },
+        {
+          "label": "Battery of foot artillery (with 2 units of Sailors)",
+          "unitIds": [
             "bsb-foot-arty"
           ],
           "min": 0,
-          "max": 1
+          "max": 1,
+          "requiresBrigadeCount": {
+            "unitIds": [
+              "bsb-sailors"
+            ],
+            "min": 2,
+            "noun": "units of Sailors"
+          }
         }
       ],
       "requires": {
@@ -1064,6 +1086,7 @@
     "Sepoy brigades may detach their grenadier companies at deployment (every regiment or none) to form Combined Indian Grenadiers (Reliable, Elite 5+), Tiny to Large by how many regiments; their parents lose Reliable. They're formed on the table, so aren't built here.",
     "A Light Infantry regiment's battalion is printed as 'Line infantry' in the box; the builder gives it Light Infantry.",
     "The British Light Cavalry Brigade has no upgrades in the box, so none are offered.",
+    "The Naval Landing Party's half battery has a price (20 points) but no stat line in the book; the builder gives it the Royal Artillery's with lighter shooting (2-1-1).",
     "Named generals cost what the book adds for them (Abercromby +85, Moore +75), since a Staff Rating 7 commander is free."
   ],
   "specialRules": [

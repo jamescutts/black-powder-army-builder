@@ -398,10 +398,16 @@ def army_of_the_beys():
             {"rating": 8, "max": 1, "unitIds": [p + "cav-cmd"], "label": "Beys"},
             {"rating": 7, "max": 1, "unitIds": [p + "arty-cmd"], "label": "Field Artillery Commanders"},
         ],
+        # "At least half the units in the army (rounded up) must be Mamelukes", armoured or not
+        "armyUnitCaps": [{
+            "unitIds": [p + "mameluke", p + "armoured-mameluke"],
+            "label": "Mamelukes",
+            "minShare": {"of": [u["id"] for u in units if u["category"] != "Command"], "fraction": 0.5, "ofLabel": "units"},
+        }],
         "upgradesModelled": True,
         "notes": [
             PER_1000,
-            "At least half the army's units (rounding up) must be Mamelukes, and Light Cavalry Brigades of Mamelukes must outnumber those of Azabs. The builder doesn't check either.",
+            "At least half the army's units, rounding up, must be Mamelukes (armoured or not). Light Cavalry Brigades of Mamelukes must also outnumber those of Azabs; the builder doesn't check that.",
             "Only one Bey may be Staff Rating 8 (Murad Bey, a famous general, aside) and only one Field Artillery Commander Staff Rating 7. The Divisional Commander's Staff Rating 8 isn't limited.",
             "The brigade boxes and the stat table disagree on some points; the builder uses the boxes: Derbents 28 (table 42), Azab cavalry 32 (table 38) and Camelry +4 (table 39), Armoured Mamelukes 36 (table 42).",
             "Murad Bey costs what the book adds for him (+65 points), since a Staff Rating 6 commander is free.",
@@ -448,7 +454,8 @@ def army_of_the_sublime_porte():
     div = commander(p + "div-cmd", "Divisional Commander", {6: 0, 7: 25, 8: 50},
                     ["The Sultan (+25 points): all commanders get +1 to their C-in-C re-rolls, and Solaks and Guard Cavalry may be taken"])
     div["variants"] += [
-        {"label": f"Staff rating {r}, the Sultan", "cost": c + 25, "staffRating": r} for r, c in ((6, 0), (7, 25), (8, 50))
+        {"label": f"Staff rating {r}, the Sultan", "cost": c + 25, "staffRating": r, "tags": ["sultan"]}
+        for r, c in ((6, 0), (7, 25), (8, 50))
     ]
     units = [
         div,
@@ -657,13 +664,42 @@ def army_of_the_sublime_porte():
         "attribution": ATTRIBUTION,
         "units": units,
         "brigades": brigades,
-        "commanderRatingLimits": [{"rating": 8, "max": 1}],
-        "brigadeCommanderRating": {"maxRating": 6, "maxShareAbove": 0.5, "label": "By the Sultan's Command: at least half the commanders must be Staff Rating 6"},
+        # By the Sultan's Command is on every Ottoman commander: the C-in-C and the famous generals count too
+        "commanderRatingLimits": [{"rating": 8, "max": 1, "includeFamous": True}],
+        "brigadeCommanderRating": {
+            "maxRating": 6,
+            "maxShareAbove": 0.5,
+            "label": "By the Sultan's Command: at least half the commanders must be Staff Rating 6",
+            "includeArmyCommander": True,
+        },
+        # 1-4 Janissary Brigades and 1-4 Nizâm-ı Cedîd Brigades, but each needs none once the other is taken
+        "brigadeGroupMins": [{
+            "brigadeTypeIds": [p + "janissary-brigade", p + "nizam-brigade"],
+            "min": 1,
+            "label": "Janissary or Nizâm-ı Cedîd Brigade",
+        }],
+        "commandRules": [
+            {"tag": "sultan", "when": False, "label": "Solaks only in an army led by the Sultan",
+             "slots": [{"brigadeTypeId": p + "guard-janissary-brigade", "slotIndex": 2}]},
+            {"tag": "sultan", "when": False, "label": "Only in an army led by the Sultan",
+             "brigadeTypeIds": [p + "guard-cavalry-brigade"]},
+            # "Benluks are limited a single brigade per three additional Janissary brigades": the Guard brigade is 0-1
+            {"tag": "sultan", "when": False, "label": "Without the Sultan, needs 3 Janissary Brigades",
+             "requires": {"brigadeTypeId": p + "guard-janissary-brigade", "brigadeTypeIds": [p + "janissary-brigade"], "min": 3}},
+            {"tag": "sultan", "when": True, "label": "No Cairo Janissaries in an army led by the Sultan",
+             "slots": [{"brigadeTypeId": p + "sekban-brigade", "slotIndex": 5}]},
+            {"tag": "sultan", "when": True, "label": "Only 1 Mameluke brigade in an army led by the Sultan",
+             "brigadesHolding": {"unitIds": [p + "mameluke", p + "armoured-mameluke"], "max": 1}},
+        ],
         "upgradesModelled": True,
         "notes": [
             PER_1000,
-            "The Sultan is an upgrade to the Divisional Commander (+25 points), picked with his Staff Rating; once a game regardless of points. With him, Solaks and Guard Cavalry may be taken, Cairo Janissaries may not, and only one Mameluke brigade; without him, Benluks are limited to one brigade per three other Janissary brigades. The builder doesn't check these.",
-            "The army needs at least one Janissary or Nizâm-ı Cedîd brigade (each list's minimum drops to 0 when the other is taken); the builder doesn't check it.",
+            "The Sultan is an upgrade to the Divisional Commander (+25 points), picked with his Staff Rating; once a game regardless of points. With him, Solaks and Guard Cavalry may be taken, Cairo Janissaries may not, and only one Mameluke brigade; without him, a Guard Janissary Brigade (of Benluks) needs three Janissary Brigades.",
+            "The army needs at least one Janissary or Nizâm-ı Cedîd Brigade: each list's minimum drops to 0 when the other is taken.",
+            "By the Sultan's Command counts every commander: the C-in-C, and Seid Mustafa or Mohammed Ali, as well as the brigades'.",
+            "The Janissary rule already gives Baktasi and Tough Fighter, yet the brigade boxes sell Baktasi (+6, +9 Large) to any Janissary unit and Tough Fighters (+5) to Djemaat and Coroudjis. The builder offers them as the boxes do.",
+            "Mounted Bashi-bazouks have their own line in the stat table (Irregular Cavalry, Festooned, 6/1/5+/3, Marauder, 44 points), but the Sekban box fields them with the Yorouks' rules for 28; the builder follows the box.",
+            "The stat table has a split Field Battery (30 points) that no brigade box offers, so the builder leaves it out.",
             "The brigade boxes price some units differently from each other and from the table; the builder uses each box's own price. Light Guns cost 27 points in a Janissary or Nizâm-ı Cedîd brigade and 20 in the Divisional Artillery (table 20); Reyas 22 in a Janissary or Nizâm-ı Cedîd brigade and 18 in a Sekban brigade (table 18); Bashi-bazouks 44 in a Janissary brigade and 42 in a Sekban brigade (table 44). The boxes and the table also disagree on Djemaat 36 (table 32), Coroudjis 40 (34), Oglans 34 (30) and Armoured Mamelukes 40 (32).",
             "Arab Camelry cost +6 points in the Deli box; the builder uses the table's 36 (Arab cavalry 30), the same.",
             "A Kazan may be bought by a brigade with at least one Janissary unit; the builder offers it to the Janissary brigades.",
@@ -813,7 +849,10 @@ def abercromby_expedition():
         brigade(p + "naval-brigade", "Naval Landing Party", 0, 1, p + "naval-cmd", [
             slot("Sailors (1-2)", [p + "sailors"], 1, 2),
             slot("Marines", [p + "marines"], 1, 1),
-            slot("Foot artillery: a half battery with 1 unit of Sailors, a battery with 2", [p + "foot-arty-half", p + "foot-arty"], 0, 1),
+            slot("Half battery of foot artillery (with 1 unit of Sailors)", [p + "foot-arty-half"], 0, 1,
+                 requiresBrigadeCount={"unitIds": [p + "sailors"], "min": 1, "max": 1, "noun": "unit of Sailors"}),
+            slot("Battery of foot artillery (with 2 units of Sailors)", [p + "foot-arty"], 0, 1,
+                 requiresBrigadeCount={"unitIds": [p + "sailors"], "min": 2, "noun": "units of Sailors"}),
         ], requires={"brigadeTypeIds": [p + f"{b}-brigade" for b in ("infantry", "guards", "foreign", "light-cavalry", "artillery", "sepoy")], "min": 3},
             note="Only with 3 or more other brigades. 1 or 2 Sailors and a unit of Marines; a half battery of foot artillery with one unit of Sailors, a full battery with two."),
     ]
@@ -835,6 +874,7 @@ def abercromby_expedition():
             "Sepoy brigades may detach their grenadier companies at deployment (every regiment or none) to form Combined Indian Grenadiers (Reliable, Elite 5+), Tiny to Large by how many regiments; their parents lose Reliable. They're formed on the table, so aren't built here.",
             "A Light Infantry regiment's battalion is printed as 'Line infantry' in the box; the builder gives it Light Infantry.",
             "The British Light Cavalry Brigade has no upgrades in the box, so none are offered.",
+            "The Naval Landing Party's half battery has a price (20 points) but no stat line in the book; the builder gives it the Royal Artillery's with lighter shooting (2-1-1).",
             "Named generals cost what the book adds for them (Abercromby +85, Moore +75), since a Staff Rating 7 commander is free.",
         ],
         "specialRules": [

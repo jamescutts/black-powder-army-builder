@@ -47,7 +47,15 @@ import { termsFor } from "@/data";
 import { capital } from "@/data/rulesets";
 import { limitBadge } from "@/lib/limitBadge";
 import { attachedText, brigadeDisplayName, brigadeIssueText, brigadeLabel, REVEAL_BRIGADE_EVENT, validateRoster } from "@/lib/validate";
-import { countByType, effectiveMax, effectiveSlotMax, requirementLabel, requirementMet } from "@/lib/brigadeLimits";
+import {
+  brigadeCommandRule,
+  countByType,
+  effectiveMax,
+  effectiveSlotMax,
+  requirementLabel,
+  requirementMet,
+  unmetCommandRequirement,
+} from "@/lib/brigadeLimits";
 
 interface Props {
   nation: Nation;
@@ -102,12 +110,16 @@ export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false,
         roster.brigadeInstances.some((bi) => bi.brigadeTypeId === other.id)
     );
     const blocked = !requirementMet(bt, roster.brigadeInstances);
+    // Kept out, or waiting on other brigades, by the army commander's choice (Guard Cavalry only with the Sultan)
+    const commandRule = brigadeCommandRule(nation, roster, bt.id) ?? unmetCommandRequirement(nation, roster, bt.id);
     const ratioCapped = bt.maxRatio && max < bt.max;
     const ratioNames = bt.maxRatio?.brigadeTypeIds
       .map((id) => nation.brigades.find((b) => b.id === id)?.name ?? id)
       .join("/");
     const reason = excludedBy
       ? `not with a ${excludedBy.name}`
+      : commandRule
+      ? commandRule.label.charAt(0).toLowerCase() + commandRule.label.slice(1)
       : blocked
       ? requirementLabel(bt, nation.brigades)?.replace(/^Requires/, "needs")
       : atMax

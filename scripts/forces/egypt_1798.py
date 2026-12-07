@@ -213,7 +213,9 @@ def pyramids():
               notes=["The scenario's two Large Positional batteries are Full Field batteries here, the Beys' list having "
                      "no positional guns; with the Large Field battery that's three, one more than the brigade's two.",
                      "The fellaheen and guns had no commanders of their own named; Mohammed Bey commanded the camp.",
-                     "The brigade must deploy in the camp."]),
+                     "The brigade must deploy in the camp.",
+                     "Murad's Mamelukes fought outside the camp, so it has none of the half of the army the Beys' list "
+                     "asks to be Mamelukes; this shows as a historical departure."]),
     ]
     return {
         "id": "pyramids",
@@ -293,7 +295,9 @@ def mount_tabor():
                      "Ahmet Bey's and Oglan Bey's brigades are all Freshly Raised in the scenario; the Deli brigade has no "
                      "such downgrade, so apply it yourself.",
                      "Every commander is Staff Rating 7 in the scenario, so By the Sultan's Command's half at 6 is broken, "
-                     "and the artillery has no three other brigades of its own force behind it; these show as historical departures."]),
+                     "and the artillery has no three other brigades of its own force behind it; these show as historical departures.",
+                     "The cavalry fought apart from the infantry, so it lacks the Janissary or Nizâm-ı Cedîd brigade the "
+                     "list requires; this shows as a historical departure."]),
         force("mount-tabor-camp", o, "The Ottoman Camp", "Ottoman",
               "The infantry and guns holding the Ottoman camp, which Bonaparte's arrival left open to the French; it "
               "was taken and burned.",
@@ -419,6 +423,8 @@ def abukir():
                bde("bso-artillery-brigade", "First Line Batteries", rating=6, units=many(2, "bso-field-full", "Foot battery")),
                bde("bso-artillery-brigade", "First Line Batteries", rating=6, units=[u("bso-field-full", "Foot battery")])],
               notes=["Mustafa Pasha's army at Abukir had almost no cavalry, so it lacks the Sipahi and Deli brigades the list requires; this shows as a historical departure.",
+                     "Its infantry are all Sekban brigades, the army's Janissaries being with the Second Line, so it lacks "
+                     "the Janissary or Nizâm-ı Cedîd brigade the list requires; this shows as a historical departure.",
                      "The scenario gives each brigade its own foot battery; the Ottoman list keeps its guns in artillery "
                      "brigades, so they're there, as Full Field batteries.",
                      "Hassan Bey's four Derbents are more than a Sekban brigade's two, it has no Bashi-bazouks, and "

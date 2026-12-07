@@ -1,5 +1,5 @@
-import type { BrigadeType, BrigadeSlot } from "@/data/types";
-import type { RosterBrigadeInstance, RosterUnitLine } from "@/types/army";
+import type { BrigadeType, BrigadeSlot, CommandRule, Nation } from "@/data/types";
+import type { RosterBrigadeInstance, RosterState, RosterUnitLine } from "@/types/army";
 
 export function countByType(instances: RosterBrigadeInstance[], brigadeTypeId: string): number {
   return instances.filter((bi) => bi.brigadeTypeId === brigadeTypeId).length;
@@ -145,15 +145,70 @@ export function countUnitsInInstance(instance: RosterBrigadeInstance, unitIds: s
 /**
  * Whether a slot's `requiresBrigadeCount` condition is met for a given brigade instance.
  * Counts the qty of the listed unit ids within this brigade instance (all slots, flat and
- * regiment sub-slots) and checks against the minimum.
+ * regiment sub-slots) and checks it against the minimum, and the maximum where there is one.
  */
 export function brigadeCountRequirementMet(
   slot: BrigadeSlot,
   instance: RosterBrigadeInstance
 ): boolean {
   if (!slot.requiresBrigadeCount) return true;
-  const total = countUnitsInInstance(instance, slot.requiresBrigadeCount.unitIds);
-  return total >= slot.requiresBrigadeCount.min;
+  const { unitIds, min, max } = slot.requiresBrigadeCount;
+  const total = countUnitsInInstance(instance, unitIds);
+  return total >= min && (max === undefined || total <= max);
+}
+
+// ─── Rules that turn on the army commander's choices (the Ottoman Sultan) ────────
+
+/** What the army commander's choices bring, as tags on their variants (the Sultan → "sultan") */
+export function commandTags(nation: Nation, roster: RosterState): Set<string> {
+  const tags = new Set<string>();
+  for (const line of roster.commandItems) {
+    const variant = nation.units.find((u) => u.id === line.unitId)?.variants?.find((v) => v.label === line.variantLabel);
+    for (const tag of variant?.tags ?? []) tags.add(tag);
+  }
+  return tags;
+}
+
+/** The list's command rules that hold for the army as it stands */
+export function commandRulesInForce(nation: Nation, roster: RosterState): CommandRule[] {
+  if (!nation.commandRules?.length) return [];
+  const tags = commandTags(nation, roster);
+  return nation.commandRules.filter((r) => tags.has(r.tag) === r.when);
+}
+
+/** The command rule in force that keeps a brigade type out of the army, if any */
+export function brigadeCommandRule(nation: Nation, roster: RosterState, brigadeTypeId: string): CommandRule | undefined {
+  return commandRulesInForce(nation, roster).find((r) => r.brigadeTypeIds?.includes(brigadeTypeId));
+}
+
+/** The command rule in force that keeps a slot empty, if any */
+export function slotCommandRule(
+  nation: Nation,
+  roster: RosterState,
+  brigadeTypeId: string,
+  slotIndex: number
+): CommandRule | undefined {
+  return commandRulesInForce(nation, roster).find((r) =>
+    r.slots?.some((s) => s.brigadeTypeId === brigadeTypeId && s.slotIndex === slotIndex)
+  );
+}
+
+/** The command rule in force a brigade type needs other brigades for, if it doesn't have them yet */
+export function unmetCommandRequirement(
+  nation: Nation,
+  roster: RosterState,
+  brigadeTypeId: string
+): CommandRule | undefined {
+  return commandRulesInForce(nation, roster).find(
+    (r) =>
+      r.requires?.brigadeTypeId === brigadeTypeId &&
+      countByTypes(roster.brigadeInstances, r.requires.brigadeTypeIds) < r.requires.min
+  );
+}
+
+/** The brigades holding any of these units */
+export function brigadesHoldingUnits(instances: RosterBrigadeInstance[], unitIds: string[]): RosterBrigadeInstance[] {
+  return instances.filter((bi) => countUnitsInInstance(bi, unitIds) > 0);
 }
 
 // ─── Army-wide unit count requirement ────────────────────────────────────────

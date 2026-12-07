@@ -1,5 +1,26 @@
 export type UnitCategory = "Command" | "Infantry" | "Cavalry" | "Artillery" | "Support";
 
+/**
+ * A rule that holds when the army commander has (or hasn't) made a choice, e.g. "Solaks may only be included in
+ * an army led by the Sultan himself". Whichever of its parts it has apply.
+ */
+export interface CommandRule {
+  /** The choice, as a tag on the army commander's variant (`UnitVariant.tags`), e.g. "sultan" */
+  tag: string;
+  /** Whether the rule holds when the commander has the tag (true) or when he hasn't (false) */
+  when: boolean;
+  /** The rule as it's shown when it's broken or keeps something out, e.g. "Only in an army led by the Sultan" */
+  label: string;
+  /** Brigade types the army can't take */
+  brigadeTypeIds?: string[];
+  /** Slots that must stay empty, by brigade type and slot index (a regiment slot's regiments included) */
+  slots?: { brigadeTypeId: string; slotIndex: number }[];
+  /** At most `max` brigades may hold any of these units */
+  brigadesHolding?: { unitIds: string[]; max: number };
+  /** A brigade type that needs at least `min` brigades of other types */
+  requires?: { brigadeTypeId: string; brigadeTypeIds: string[]; min: number };
+}
+
 export interface UnitVariant {
   /** Short label shown in a select, e.g. "Musket" or "Staff rating 8" */
   label: string;
@@ -38,6 +59,11 @@ export interface UnitVariant {
   periods?: string[];
   /** Set by the builder (not in the data) when this is outside the list's period: why, e.g. "Late period only" */
   periodBlocked?: string;
+  /**
+   * What the army commander brings by taking this choice, for the list's `commandRules`, e.g. Blood in the
+   * Sands' Ottoman Divisional Commander as the Sultan → ["sultan"]
+   */
+  tags?: string[];
 }
 
 /**
@@ -164,7 +190,14 @@ export interface BrigadeSlot {
    * { unitIds: ["pr-musketeer", "pr-guard-musketeer", "pr-fusilier", "pr-guard-fusilier", "pr-jager"], min: 6 }
    * (a Jäger in the Brigade Support slot counts; a Dragoon/Hussar there does not).
    */
-  requiresBrigadeCount?: { unitIds: string[]; min: number };
+  requiresBrigadeCount?: {
+    unitIds: string[];
+    min: number;
+    /** And no more than this many, e.g. the Naval Landing Party's half battery "with a single unit of sailors" */
+    max?: number;
+    /** What they're called in its messages, where the list's own noun ("battalions") doesn't fit, e.g. "units of Sailors" */
+    noun?: string;
+  };
   /**
    * This slot is only available when the total qty of the listed unit ids across the entire army
    * (all brigade instances, all slots including regiment sub-slots) reaches `min`.
@@ -576,6 +609,11 @@ export interface Nation {
      * doesn't, e.g. "ashigaru"
      */
     share?: { of: string[]; fraction: number; ofLabel?: string };
+    /**
+     * At least a fraction of the units listed in `of`, rounding up, e.g. Blood in the Sands' Mamelukes, "At least
+     * half the units in the army (rounded up) must be Mamelukes" → { of: [<every unit>], fraction: 0.5 }
+     */
+    minShare?: { of: string[]; fraction: number; ofLabel?: string };
     /** The campaign periods it applies in; in every period when left out, and only once a period is chosen when given */
     periods?: string[];
     label: string;
@@ -587,7 +625,16 @@ export interface Nation {
    * commanders (Blood in the Sands' Mameluke Beys, "Staff Rating 8 (max 1 in army)", not the army's own
    * commander), and `label` names them in place of "Generals".
    */
-  commanderRatingLimits?: { rating: number; min?: number; max?: number; periods?: string[]; unitIds?: string[]; label?: string }[];
+  commanderRatingLimits?: {
+    rating: number;
+    min?: number;
+    max?: number;
+    periods?: string[];
+    unitIds?: string[];
+    label?: string;
+    /** Famous generals count too, where the book's limit is on every commander (the Ottomans' one SR8) */
+    includeFamous?: boolean;
+  }[];
   /**
    * What the list calls its units, where the book doesn't call infantry battalions, e.g. Civil War infantry
    * regiments → { Infantry: ["regiment", "regiments"] }
@@ -612,7 +659,24 @@ export interface Nation {
    * Russian Brigade commanders, rounding up, must be Staff Rating 7" →
    * { maxRating: 7, maxShareAbove: 0.5 } (so at most half, rounding down, may be rated 8).
    */
-  brigadeCommanderRating?: { maxRating: number; maxShareAbove: number; label: string };
+  brigadeCommanderRating?: {
+    maxRating: number;
+    maxShareAbove: number;
+    label: string;
+    /** The army's own commander counts too, e.g. Blood in the Sands' Ottomans, "at least half of the Ottoman commanders" */
+    includeArmyCommander?: boolean;
+  };
+  /**
+   * At least `min` brigades among these types, where the list's minimum is for any of them, e.g. Blood in the
+   * Sands' Ottomans: 1-4 Janissary Brigades, but none needed if there's a Nizâm-ı Cedîd Brigade, and the same
+   * the other way round
+   */
+  brigadeGroupMins?: { brigadeTypeIds: string[]; min: number; label: string }[];
+  /**
+   * Rules that turn on a choice the army commander makes (`UnitVariant.tags`), e.g. Blood in the Sands' Sultan:
+   * Solaks and Guard Cavalry only with him, Cairo Janissaries only without him
+   */
+  commandRules?: CommandRule[];
   /**
    * At most a share of the army's brigades, rounding up, may hold a unit with a rule (its own or an upgrade's),
    * e.g. the Wars of the Roses' "No more than half the divisions (rounding up) in the army may contain mercenary

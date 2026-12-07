@@ -12,6 +12,9 @@ import {
   mixedOthers,
   slotUnitCount,
   unitCapRequirementMet,
+  brigadesHoldingUnits,
+  commandRulesInForce,
+  slotCommandRule,
 } from "@/lib/brigadeLimits";
 import { unitNoun } from "@/lib/options";
 import { termsFor } from "@/data";
@@ -40,12 +43,19 @@ export interface SlotPlace {
  * (has 4)", or null when it's open.
  */
 export function slotLockedReason(place: SlotPlace, slot: BrigadeSlot): string | null {
-  const { nation, roster, instance } = place;
+  const { nation, roster, bt, instance, slotIndex } = place;
   if (slot.periodBlocked) return slot.periodBlocked;
+  // Kept empty by the army commander's choice (no Cairo Janissaries with the Sultan)
+  const rule = slotCommandRule(nation, roster, bt.id, slotIndex);
+  if (rule) return rule.label;
   if (slot.requiresBrigadeCount && !brigadeCountRequirementMet(slot, instance)) {
-    const { unitIds, min } = slot.requiresBrigadeCount;
+    const { unitIds, min, max } = slot.requiresBrigadeCount;
     const have = countUnitsInInstance(instance, unitIds);
-    return `Needs ${min} ${unitNoun(nation, unitIds, min)} in this ${termsFor(nation).brigade} first (has ${have})`;
+    const noun = (n: number) => slot.requiresBrigadeCount!.noun ?? unitNoun(nation, unitIds, n);
+    if (max !== undefined && have > max) {
+      return `Only with up to ${max} ${noun(max)} in this ${termsFor(nation).brigade} (has ${have})`;
+    }
+    return `Needs ${min} ${noun(min)} in this ${termsFor(nation).brigade} first (has ${have})`;
   }
   if (slot.requiresArmyUnitCount && !armyUnitCountRequirementMet(slot, roster.brigadeInstances)) {
     const { unitIds, min } = slot.requiresArmyUnitCount;
@@ -127,6 +137,10 @@ export function unitBlockedInSlot(place: SlotPlace, slot: BrigadeSlot, lines: Ro
   // A brigade limited in how many of its choices it takes (Austria's Grenadier Brigade: 2 of 3)
   const choiceReason = choiceBlockedReason(bt, instance, slotIndex, unitId);
   if (choiceReason) return choiceReason;
+
+  // Only so many brigades may hold a kind of unit, by the army commander's choice (one Mameluke brigade with the Sultan)
+  const holding = holdingBlockedReason(nation, roster, instance, unitId);
+  if (holding) return holding;
 
   for (const cap of slot.unitGroupCaps ?? []) {
     if (!cap.unitIds.includes(unitId)) continue;
@@ -238,6 +252,25 @@ export function choiceBlockedReason(bt: BrigadeType, instance: RosterBrigadeInst
   return choicesTaken(bt, instance) >= rule.max ? rule.label : null;
 }
 
+/**
+ * Why a unit can't join a brigade because a command rule in force lets only so many brigades hold its kind, or
+ * null. A brigade that already holds one may take more.
+ */
+export function holdingBlockedReason(
+  nation: Nation,
+  roster: RosterState,
+  instance: RosterBrigadeInstance,
+  unitId: string
+): string | null {
+  for (const rule of commandRulesInForce(nation, roster)) {
+    const cap = rule.brigadesHolding;
+    if (!cap?.unitIds.includes(unitId)) continue;
+    const holding = brigadesHoldingUnits(roster.brigadeInstances, cap.unitIds);
+    if (!holding.some((bi) => bi.key === instance.key) && holding.length >= cap.max) return rule.label;
+  }
+  return null;
+}
+
 /** Why one more of a unit can't be added to a regiment's sub-slot right now, or null if it can */
 export function unitBlockedInRegimentSlot(
   place: SlotPlace,
@@ -263,10 +296,14 @@ export function unitBlockedInRegimentSlot(
  * regiment starts with its minimum battalions).
  */
 export function regimentBlockedReason(place: SlotPlace): string | null {
-  const { roster, bt, instance, slotIndex } = place;
+  const { nation, roster, bt, instance, slotIndex } = place;
   const regDef = bt.slots[slotIndex].regiment!;
   const regiments = instance.regimentSlots?.[slotIndex] ?? [];
   if (regiments.length >= regDef.max) return `Up to ${regDef.max} per brigade`;
+
+  // Kept empty by the army commander's choice (Solaks only with the Sultan)
+  const rule = slotCommandRule(nation, roster, bt.id, slotIndex);
+  if (rule) return rule.label;
 
   const choiceReason = choiceBlockedReason(bt, instance, slotIndex);
   if (choiceReason) return choiceReason;

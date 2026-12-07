@@ -38,6 +38,8 @@ import {
   countUnitsInArmy,
   choicesTaken,
   regimentsHolding,
+  commandRulesInForce,
+  brigadesHoldingUnits,
 } from "@/lib/brigadeLimits";
 
 export interface ValidationIssue {
@@ -193,6 +195,40 @@ function rulesIssues(nation: Nation, roster: RosterState): ValidationIssue[] {
         level: "error",
         message: `${bt.name}: ${label ?? "prerequisite brigade not met"} (have ${count})`,
       });
+    }
+  }
+
+  // A minimum any of several brigade types meets (the Ottomans' Janissary or Nizâm-ı Cedîd Brigades)
+  for (const group of nation.brigadeGroupMins ?? []) {
+    const have = roster.brigadeInstances.filter((bi) => group.brigadeTypeIds.includes(bi.brigadeTypeId)).length;
+    if (have < group.min) {
+      issues.push({ level: "todo", message: `Army: needs at least ${group.min} ${group.label} (have ${have})` });
+    }
+  }
+
+  // Rules that turn on the army commander's choice (the Ottoman Sultan)
+  for (const rule of commandRulesInForce(nation, roster)) {
+    for (const bi of roster.brigadeInstances) {
+      const bt = nation.brigades.find((b) => b.id === bi.brigadeTypeId);
+      if (!bt) continue;
+      if (rule.brigadeTypeIds?.includes(bt.id)) {
+        issues.push({ level: "error", brigadeKey: bi.key, message: `${bt.name}: ${rule.label}` });
+      }
+      for (const { slotIndex } of (rule.slots ?? []).filter((s) => s.brigadeTypeId === bt.id)) {
+        const filled = (bi.regimentSlots?.[slotIndex]?.length ?? 0) > 0 || (bi.slotLines[slotIndex] ?? []).some((l) => l.qty > 0);
+        if (filled) {
+          issues.push({ level: "error", brigadeKey: bi.key, message: `${bt.name} → ${bt.slots[slotIndex]?.label}: ${rule.label}` });
+        }
+      }
+      const req = rule.requires;
+      if (req?.brigadeTypeId === bt.id) {
+        const have = roster.brigadeInstances.filter((b) => req.brigadeTypeIds.includes(b.brigadeTypeId)).length;
+        if (have < req.min) issues.push({ level: "error", brigadeKey: bi.key, message: `${bt.name}: ${rule.label} (have ${have})` });
+      }
+    }
+    if (rule.brigadesHolding) {
+      const have = brigadesHoldingUnits(roster.brigadeInstances, rule.brigadesHolding.unitIds).length;
+      if (have > rule.brigadesHolding.max) issues.push({ level: "error", message: `Army: ${rule.label} (have ${have})` });
     }
   }
 
@@ -491,12 +527,15 @@ function rulesIssues(nation: Nation, roster: RosterState): ValidationIssue[] {
         }
         // Check brigade-level unit count prerequisite (e.g. "artillery only if 6+ battalions in this brigade")
         if (total > 0 && !brigadeCountRequirementMet(slot, bi)) {
-          const needed = slot.requiresBrigadeCount!.min;
+          const { min: needed, max: most } = slot.requiresBrigadeCount!;
           const have = countUnitsInInstance(bi, slot.requiresBrigadeCount!.unitIds);
           issues.push({
             level: "error",
             brigadeKey: bi.key,
-            message: `${bt.name} → ${slot.label}: requires ${needed} qualifying units in this brigade first (have ${have})`,
+            message:
+              most !== undefined && have > most
+                ? `${bt.name} → ${slot.label}: only with up to ${most} ${slot.requiresBrigadeCount!.noun ?? unitNoun(nation, slot.requiresBrigadeCount!.unitIds, most)} in this ${termsFor(nation).brigade} (have ${have})`
+                : `${bt.name} → ${slot.label}: requires ${needed} qualifying units in this brigade first (have ${have})`,
           });
         }
         // Check army-wide unit count prerequisite (e.g. "requires 8+ infantry battalions in the army")
@@ -693,8 +732,12 @@ function rulesIssues(nation: Nation, roster: RosterState): ValidationIssue[] {
   // ─── Brigade commanders' Staff Ratings (e.g. half of Russia's must be 7) ──
   const ratingRule = nation.brigadeCommanderRating;
   if (ratingRule) {
-    const ratings = roster.brigadeInstances.flatMap((bi) => {
-      const line = bi.commanderLine;
+    // The brigades' commanders, and the army's own where the rule is on every commander (the Ottomans')
+    const lines = [
+      ...(ratingRule.includeArmyCommander ? roster.commandItems : []),
+      ...roster.brigadeInstances.map((bi) => bi.commanderLine),
+    ];
+    const ratings = lines.flatMap((line) => {
       const unit = line && nation.units.find((u) => u.id === line.unitId);
       const rating = unit?.staffRating ?? unit?.variants?.find((v) => v.label === line?.variantLabel)?.staffRating;
       return rating === undefined ? [] : [rating];
@@ -702,9 +745,10 @@ function rulesIssues(nation: Nation, roster: RosterState): ValidationIssue[] {
     const above = ratings.filter((r) => r > ratingRule.maxRating).length;
     const allowed = Math.floor(ratings.length * ratingRule.maxShareAbove);
     if (above > allowed) {
+      const who = ratingRule.includeArmyCommander ? "commanders" : "brigade commanders";
       issues.push({
         level: "error",
-        message: `${ratingRule.label}: ${above} of ${ratings.length} brigade commanders are rated above ${ratingRule.maxRating}, only ${allowed} may be`,
+        message: `${ratingRule.label}: ${above} of ${ratings.length} ${who} are rated above ${ratingRule.maxRating}, only ${allowed} may be`,
       });
     }
   }
@@ -755,6 +799,16 @@ function rulesIssues(nation: Nation, roster: RosterState): ValidationIssue[] {
     if (cap.min !== undefined && have < cap.min) {
       issues.push({ level: "todo", message: `Army: needs at least ${cap.min} ${cap.label} (have ${have})` });
     }
+    if (cap.minShare) {
+      const of = countUnitsInArmy(roster.brigadeInstances, cap.minShare.of);
+      const needed = Math.ceil(of * cap.minShare.fraction - 1e-9);
+      if (have < needed) {
+        issues.push({
+          level: "todo",
+          message: `Army: at least ${fractionText(cap.minShare.fraction)} of the ${cap.minShare.ofLabel ?? unitNoun(nation, cap.minShare.of, 2)} must be ${cap.label} (have ${have} of ${of}, needs ${needed})`,
+        });
+      }
+    }
     if (cap.share && have > 0) {
       const of = countUnitsInArmy(roster.brigadeInstances, cap.share.of);
       const allowed = shareOf(of, cap.share.fraction);
@@ -770,17 +824,20 @@ function rulesIssues(nation: Nation, roster: RosterState): ValidationIssue[] {
   // ─── How many generals may (or must) have each Staff Rating (Glory Hallelujah!) ───
   const ratingLimits = (nation.commanderRatingLimits ?? []).filter((l) => limitInPeriod(l.periods, roster.period));
   if (ratingLimits.length) {
-    // Famous generals are their own choice, outside these limits
-    const ratingOf = (line: RosterUnitLine | null | undefined) => {
+    // Famous generals are their own choice, outside these limits, unless the limit is on every commander
+    const ratingOf = (line: RosterUnitLine | null | undefined, includeFamous?: boolean) => {
       const unit = line && nation.units.find((u) => u.id === line.unitId);
       const variant = unit?.variants?.find((v) => v.label === line?.variantLabel);
-      return variant?.famous ? undefined : (unit?.staffRating ?? variant?.staffRating);
+      return variant?.famous && !includeFamous ? undefined : (unit?.staffRating ?? variant?.staffRating);
     };
     const lines = [...roster.commandItems, ...roster.brigadeInstances.map((bi) => bi.commanderLine)];
     for (const limit of ratingLimits) {
       // Only the commanders it names, where it names them
       const have = lines.filter(
-        (line) => line && (!limit.unitIds || limit.unitIds.includes(line.unitId)) && ratingOf(line) === limit.rating
+        (line) =>
+          line &&
+          (!limit.unitIds || limit.unitIds.includes(line.unitId)) &&
+          ratingOf(line, limit.includeFamous) === limit.rating
       ).length;
       const who = limit.label ?? "Generals";
       if (limit.max !== undefined && have > limit.max) {
