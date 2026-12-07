@@ -170,6 +170,10 @@ import laokFrenchAmerica1700 from "./supplements/last-argument-of-kings/nations/
 import laokNativeAmerican1700 from "./supplements/last-argument-of-kings/nations/native-american-1700.json";
 import laokColonialIndia1700 from "./supplements/last-argument-of-kings/nations/colonial-india-1700.json";
 import laokNativeIndia1700 from "./supplements/last-argument-of-kings/nations/native-india-1700.json";
+import rebellionSupplement from "./supplements/rebellion/supplement.json";
+import rebellionCrown from "./supplements/rebellion/nations/rebellion-crown.json";
+import rebellionRebels from "./supplements/rebellion/nations/rebellion-rebels.json";
+import rebellionFrench from "./supplements/rebellion/nations/rebellion-french.json";
 
 type NationSource = Omit<Nation, "supplementId">;
 
@@ -205,6 +209,7 @@ export const allSupplements: Supplement[] = [
   deathAndTheLandsknechtSupplement as Supplement,
   caesarsGallicWarsSupplement as Supplement,
   lastArgumentOfKingsSupplement as Supplement,
+  rebellionSupplement as Supplement,
 ];
 
 /** The supplements listed for everyone: in the picker, on the home page, in search and the sitemap */
@@ -383,6 +388,12 @@ const lastArgumentOfKingsNations = withSupplement("last-argument-of-kings", [
   laokNativeIndia1700,
 ] as unknown as NationSource[]);
 
+const rebellionNations = withSupplement("rebellion", [
+  rebellionCrown,
+  rebellionRebels,
+  rebellionFrench,
+] as unknown as NationSource[]);
+
 /** Every army list, those of supplements in preview included */
 export const allNations: Nation[] = [
   ...clashOfEaglesNations,
@@ -399,6 +410,7 @@ export const allNations: Nation[] = [
   ...deathAndTheLandsknechtNations,
   ...caesarsGallicWarsNations,
   ...lastArgumentOfKingsNations,
+  ...rebellionNations,
 ];
 
 /** The army lists listed for everyone: not those of a supplement in preview */
@@ -488,13 +500,6 @@ export const upcomingSupplements: Supplement[] = [
     blurb: "Black Powder supplement covering the French and Indian War, 1754-1763: British regulars, provincials and rangers against the French, the Canadian militia and their Indian allies.",
     year: 1754,
     link: { label: "A Dark and Bloody Ground at Warlord Games", url: "https://store.warlordgames.com/products/dark-and-bloody-ground-black-powder-supplement" },
-  },
-  {
-    id: "rebellion",
-    name: "Rebellion!",
-    blurb: "Black Powder supplement covering the American War of Independence, 1775-1783: the British, Loyalists and Hessians against the Continentals, militia and their French allies.",
-    year: 1775,
-    link: { label: "Rebellion! at Warlord Games", url: "https://store.warlordgames.com/products/digital-rebellion-black-powder-supplement-pdf" },
   },
   {
     id: "into-the-valley-of-death",

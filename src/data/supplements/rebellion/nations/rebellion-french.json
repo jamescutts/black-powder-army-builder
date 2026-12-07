@@ -1,0 +1,406 @@
+{
+  "id": "rebellion-french",
+  "name": "The French",
+  "blurb": "Rochambeau's expeditionary army and the detachments of d'Estaing's fleet: white-coated regulars in close order, their grenadiers and chasseurs, and the hussars of Lauzun's Legion, at Newport, Savannah and Yorktown.",
+  "flagFile": "/flags/france-bourbon.svg",
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "noPoints": true,
+  "units": [
+    {
+      "id": "rbf-cinc",
+      "name": "Commander-in-Chief",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Average Commander (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8
+        },
+        {
+          "label": "Excellent Commander (Staff Rating 9)",
+          "cost": 0,
+          "staffRating": 9
+        },
+        {
+          "label": "Poor Commander (Staff Rating 7)",
+          "cost": 0,
+          "staffRating": 7
+        },
+        {
+          "label": "Idiot Commander (Staff Rating 6)",
+          "cost": 0,
+          "staffRating": 6
+        },
+        {
+          "label": "Lieutenant-General the Comte de Rochambeau (Staff Rating 8, 1780-1781 only)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Lieutenant-General the Comte de Rochambeau",
+          "special": [
+            "May re-roll a failed order once in each battle",
+            "Commands only French troops: he may serve under Washington, but never commands rebel generals or units"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rbf-commander",
+      "name": "Brigade Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Average Commander (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8
+        },
+        {
+          "label": "Excellent Commander (Staff Rating 9)",
+          "cost": 0,
+          "staffRating": 9
+        },
+        {
+          "label": "Poor Commander (Staff Rating 7)",
+          "cost": 0,
+          "staffRating": 7
+        },
+        {
+          "label": "Idiot Commander (Staff Rating 6)",
+          "cost": 0,
+          "staffRating": 6
+        },
+        {
+          "label": "Colonel Armand-Louis, Duc de Lauzun (Staff Rating 8, 1780-1781 only)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Colonel Armand-Louis, Duc de Lauzun",
+          "special": [
+            "A responsible and skilled officer, his flamboyance no sign of impetuousness"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rbf-fusiliers",
+      "name": "French Fusiliers",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "cost": 0
+    },
+    {
+      "id": "rbf-grenadiers",
+      "name": "French Grenadiers",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "7",
+      "shooting": "3",
+      "morale": "3",
+      "stamina": "3",
+      "special": [
+        "Elite 4+"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "rbf-chasseurs",
+      "name": "French Chasseurs",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Small",
+        "May use skirmish formation"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "rbf-hussars",
+      "name": "Lauzun's Hussars",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Sabre and spear",
+      "handToHand": "6",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Marauders"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "rbf-light-art",
+      "name": "Light Artillery (3- and 4-pounders)",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "Smoothbore Light Artillery",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Range 36\""
+      ],
+      "cost": 0
+    },
+    {
+      "id": "rbf-medium-art",
+      "name": "Medium Artillery (6-pounders)",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "Smoothbore Artillery",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Range 48\""
+      ],
+      "cost": 0
+    },
+    {
+      "id": "rbf-heavy-art",
+      "name": "Heavy Artillery (12-pounders and heavier)",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "Smoothbore Heavy Artillery",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Range 60\""
+      ],
+      "cost": 0
+    },
+    {
+      "id": "rbf-howitzer",
+      "name": "Howitzers",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "Smoothbore Howitzer",
+      "handToHand": "1",
+      "shooting": "2-2-2",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Range 48\""
+      ],
+      "cost": 0
+    }
+  ],
+  "brigades": [
+    {
+      "id": "rbf-brigade",
+      "name": "Brigade",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "rbf-commander",
+      "slots": [
+        {
+          "label": "Infantry",
+          "unitIds": [
+            "rbf-fusiliers",
+            "rbf-grenadiers",
+            "rbf-chasseurs"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Cavalry",
+          "unitIds": [
+            "rbf-hussars"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Artillery",
+          "unitIds": [
+            "rbf-light-art",
+            "rbf-medium-art",
+            "rbf-heavy-art",
+            "rbf-howitzer"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "options": [
+        {
+          "id": "first-fire-fusiliers",
+          "label": "First Fire",
+          "cost": 0,
+          "appliesTo": [
+            "rbf-fusiliers"
+          ],
+          "addSpecial": [
+            "First Fire"
+          ]
+        },
+        {
+          "id": "steady-fusiliers",
+          "label": "Steady",
+          "cost": 0,
+          "appliesTo": [
+            "rbf-fusiliers"
+          ],
+          "addSpecial": [
+            "Steady"
+          ]
+        },
+        {
+          "id": "large-fusiliers",
+          "label": "Large",
+          "cost": 0,
+          "appliesTo": [
+            "rbf-fusiliers"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "small-fusiliers",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "rbf-fusiliers"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "steady-grenadiers",
+          "label": "Steady",
+          "cost": 0,
+          "appliesTo": [
+            "rbf-grenadiers"
+          ],
+          "addSpecial": [
+            "Steady"
+          ]
+        },
+        {
+          "id": "large-grenadiers",
+          "label": "Large",
+          "cost": 0,
+          "appliesTo": [
+            "rbf-grenadiers"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "small-grenadiers",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "rbf-grenadiers"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "small-hussars",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "rbf-hussars"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "marauders-light-art",
+          "label": "Marauders",
+          "cost": 0,
+          "appliesTo": [
+            "rbf-light-art"
+          ],
+          "addSpecial": [
+            "Marauders"
+          ]
+        },
+        {
+          "id": "marauders-medium-art",
+          "label": "Marauders",
+          "cost": 0,
+          "appliesTo": [
+            "rbf-medium-art"
+          ],
+          "addSpecial": [
+            "Marauders"
+          ]
+        },
+        {
+          "id": "marauders-heavy-art",
+          "label": "Marauders",
+          "cost": 0,
+          "appliesTo": [
+            "rbf-heavy-art"
+          ],
+          "addSpecial": [
+            "Marauders"
+          ]
+        },
+        {
+          "id": "marauders-howitzer",
+          "label": "Marauders",
+          "cost": 0,
+          "appliesTo": [
+            "rbf-howitzer"
+          ],
+          "addSpecial": [
+            "Marauders"
+          ]
+        }
+      ]
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "Rebellion! has no army lists or points: its author rates the troops afresh for each battle. These lists are built from its 17 scenarios' stat tables, each unit as the book most often rates it at standard size, so the builder counts units, not points.",
+    "The book sets no shares or brigade organisation: any brigade may take any of the list's units, in any number. Build to a scenario, or agree the forces with your opponent.",
+    "Upgrades and downgrades are the other ratings the book gives the same troops in its battles: pick those that suit the battle, as the author does. Units the book fields Large or Small change size as the core rules say.",
+    "Each famous general's Staff Rating and characteristics are the book's suggestions. The characteristics (Timid, Aggressive, Headstrong and the like) are the core rules' optional personal qualities.",
+    "From the French stat tables at Newport and Gloucester Point. The book's French detachments at Newport were small units; field them Small if you like.",
+    "The French fought few battles in America and kept to three-deep close order (p. 52); for a hypothetical battle the book suggests they may have taken up looser formations. At Newport it limits them to two moves an order.",
+    "The book doesn't use Lancers for Lauzun's hussars, though some carried spears (p. 64).",
+    "The French fought beside the rebels: field this list as a force of its own alongside a Rebel army."
+  ],
+  "specialRules": [
+    "Broken brigades (the author's amendment, p. 62): a brigade is broken only when more than half its units are destroyed or Shaken, as the battles were small.",
+    "Morale saves (the author's amendment, p. 62): however good a unit's save, a roll of 1 or 2 always fails, so that cover and terrain still count against the best troops.",
+    "Formations (p. 65): attack column only where a scenario calls for it, to storm fortifications or a crossing. Square was all but unknown (players may keep it), and there is no mixed formation: skirmishers fought apart from the battle line.",
+    "Woods (p. 65): skirmishers move through woods at full speed and infantry in line at half speed; line of sight in woods is limited battle by battle, as the woods were thick or open.",
+    "Any infantry may take to the trees: in most battles the book lets units use skirmish formation in woods."
+  ]
+}

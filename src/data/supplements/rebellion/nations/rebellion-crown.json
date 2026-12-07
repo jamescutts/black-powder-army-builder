@@ -1,0 +1,1165 @@
+{
+  "id": "rebellion-crown",
+  "name": "The Crown's Forces",
+  "blurb": "The King's army in America: redcoat regulars and their grenadiers and light infantry, the hired regiments of Hesse and Brunswick with their jägers, Loyalist provincials and legions, and Indian allies, from Bunker Hill to Yorktown.",
+  "flagFile": "/flags/britain-1707.svg",
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "noPoints": true,
+  "units": [
+    {
+      "id": "rbc-cinc",
+      "name": "Commander-in-Chief",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Average Commander (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8
+        },
+        {
+          "label": "Excellent Commander (Staff Rating 9)",
+          "cost": 0,
+          "staffRating": 9
+        },
+        {
+          "label": "Poor Commander (Staff Rating 7)",
+          "cost": 0,
+          "staffRating": 7
+        },
+        {
+          "label": "Idiot Commander (Staff Rating 6)",
+          "cost": 0,
+          "staffRating": 6
+        },
+        {
+          "label": "Lieutenant-General Sir William Howe (Staff Rating 9, 1775-1778 only)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Lieutenant-General Sir William Howe",
+          "special": [
+            "An exceptional battlefield commander, he failed to exploit his victories: if using personal qualities, Timid (Low Aggression)"
+          ]
+        },
+        {
+          "label": "Lieutenant-General Charles, Earl Cornwallis (Staff Rating 9)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Lieutenant-General Charles, Earl Cornwallis",
+          "special": [
+            "The most tactically able British commander of the war; if using personal qualities, Aggressive (High Aggression)"
+          ]
+        },
+        {
+          "label": "Lieutenant-General Sir Henry Clinton (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Lieutenant-General Sir Henry Clinton",
+          "special": [
+            "Headstrong as a subordinate. As Commander-in-Chief, the book suggests leaving him off the table and letting his subordinates act on their own"
+          ]
+        },
+        {
+          "label": "Lieutenant-General Sir Guy Carleton (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Lieutenant-General Sir Guy Carleton",
+          "special": [
+            "Competent if unimaginative; his pursuit of the rebels in 1776 lacked vigour: players may make him Timid (Low Aggression)"
+          ]
+        },
+        {
+          "label": "Major-General Sir John Burgoyne (Staff Rating 7, 1777 only)",
+          "cost": 0,
+          "staffRating": 7,
+          "famous": true,
+          "name": "Major-General Sir John Burgoyne",
+          "special": [
+            "Brave and audacious but too much the gambler: Aggressive and Decisive"
+          ]
+        },
+        {
+          "label": "Lieutenant-General Thomas Gage (Staff Rating 6, 1775 only)",
+          "cost": 0,
+          "staffRating": 6,
+          "famous": true,
+          "name": "Lieutenant-General Thomas Gage",
+          "special": [
+            "His British units gain Reliable, but he struggles along with a Staff Rating of 6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rbc-commander",
+      "name": "Brigade Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Average Commander (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8
+        },
+        {
+          "label": "Excellent Commander (Staff Rating 9)",
+          "cost": 0,
+          "staffRating": 9
+        },
+        {
+          "label": "Poor Commander (Staff Rating 7)",
+          "cost": 0,
+          "staffRating": 7
+        },
+        {
+          "label": "Idiot Commander (Staff Rating 6)",
+          "cost": 0,
+          "staffRating": 6
+        },
+        {
+          "label": "Lieutenant-General Charles, Earl Cornwallis (Staff Rating 9)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Lieutenant-General Charles, Earl Cornwallis",
+          "special": [
+            "The most tactically able British commander of the war; if using personal qualities, Aggressive (High Aggression)"
+          ]
+        },
+        {
+          "label": "Lieutenant-General Sir Henry Clinton (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Lieutenant-General Sir Henry Clinton",
+          "special": [
+            "Headstrong as a subordinate. As Commander-in-Chief, the book suggests leaving him off the table and letting his subordinates act on their own"
+          ]
+        },
+        {
+          "label": "Colonel Banastre Tarleton (Staff Rating 8, 1778-1781 only)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Colonel Banastre Tarleton",
+          "special": [
+            "Brave, inspirational and impetuous: Aggressive (High Aggression); Headstrong (High Independence) if he commands the army. The book allows him Staff Rating 9 at his best"
+          ]
+        },
+        {
+          "label": "Colonel James Webster (Staff Rating 9, 1778-1781 only)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Colonel James Webster",
+          "special": [
+            "When a unit he is with is disordered by shooting, roll a die: on 1-3 it ignores the disorder, on a 6 it is disordered and Webster is killed"
+          ]
+        },
+        {
+          "label": "Major-General Friedrich, Baron von Riedesel (Staff Rating 8, 1776-1781 only)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Major-General Friedrich, Baron von Riedesel",
+          "special": [
+            "A professional officer who led his Germans with great skill and bravery; perhaps higher than 8, as the scenario suggests"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rbc-line",
+      "name": "British Line Infantry",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "cost": 0
+    },
+    {
+      "id": "rbc-grenadiers",
+      "name": "British Grenadiers",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "7",
+      "shooting": "3",
+      "morale": "3",
+      "stamina": "3",
+      "special": [
+        "Elite 4+"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "rbc-light",
+      "name": "British Light Infantry",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "3",
+      "stamina": "3",
+      "special": [
+        "Elite 4+",
+        "Marauders",
+        "May use skirmish formation"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "rbc-guards",
+      "name": "Brigade of Guards",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "8",
+      "shooting": "4",
+      "morale": "4",
+      "stamina": "4",
+      "special": [
+        "Large"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "rbc-marksmen",
+      "name": "Marksmen and Scouts",
+      "category": "Infantry",
+      "type": "Irregular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "3",
+      "stamina": "3",
+      "special": [
+        "Sharpshooters",
+        "Must use skirmish formation"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "rbc-light-dragoons",
+      "name": "British Light Dragoons",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Sabre",
+      "handToHand": "6",
+      "morale": "3",
+      "stamina": "3",
+      "special": [
+        "Marauders"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "rbc-foot-dragoons",
+      "name": "Dismounted Dragoons",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Carbine",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Small",
+        "Must use skirmish formation"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "rbc-hessian",
+      "name": "Hessian Musketeers and Fusiliers",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "cost": 0
+    },
+    {
+      "id": "rbc-hessian-grenadiers",
+      "name": "Hessian Grenadiers",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "3",
+      "stamina": "4",
+      "cost": 0
+    },
+    {
+      "id": "rbc-jagers",
+      "name": "Jägers",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Rifled Musket",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "3",
+      "stamina": "3",
+      "special": [
+        "Small",
+        "Sharpshooters",
+        "Marauders",
+        "Must use skirmish formation"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "rbc-loyalists",
+      "name": "Loyalist Infantry",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "cost": 0
+    },
+    {
+      "id": "rbc-loyalist-light",
+      "name": "Loyalist Light Infantry",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Marauders",
+        "May use skirmish formation"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "rbc-loyalist-rifles",
+      "name": "Loyalist Riflemen",
+      "category": "Infantry",
+      "type": "Irregular Infantry",
+      "armament": "Rifled Musket",
+      "handToHand": "1",
+      "shooting": "1",
+      "morale": "4",
+      "stamina": "1",
+      "special": [
+        "Tiny",
+        "Sharpshooters",
+        "Must use skirmish formation"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "rbc-loyalist-cav",
+      "name": "Loyalist Cavalry (Legion Dragoons)",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Sabre",
+      "handToHand": "6",
+      "morale": "4",
+      "stamina": "3",
+      "cost": 0
+    },
+    {
+      "id": "rbc-indians",
+      "name": "Indian Warriors",
+      "category": "Infantry",
+      "type": "Irregular Infantry",
+      "armament": "Muskets and hand weapons",
+      "handToHand": "6",
+      "shooting": "1",
+      "morale": "5",
+      "stamina": "3",
+      "special": [
+        "Wavering",
+        "Unreliable",
+        "Must use skirmish formation"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "rbc-light-art",
+      "name": "Light Artillery (3- and 4-pounders)",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "Smoothbore Light Artillery",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Range 36\""
+      ],
+      "cost": 0
+    },
+    {
+      "id": "rbc-medium-art",
+      "name": "Medium Artillery (6-pounders)",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "Smoothbore Artillery",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Range 48\""
+      ],
+      "cost": 0
+    },
+    {
+      "id": "rbc-heavy-art",
+      "name": "Heavy Artillery (12-pounders and heavier)",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "Smoothbore Heavy Artillery",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Range 60\""
+      ],
+      "cost": 0
+    },
+    {
+      "id": "rbc-howitzer",
+      "name": "Howitzers",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "Smoothbore Howitzer",
+      "handToHand": "1",
+      "shooting": "2-2-2",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Range 48\""
+      ],
+      "cost": 0
+    }
+  ],
+  "brigades": [
+    {
+      "id": "rbc-brigade",
+      "name": "Brigade",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "rbc-commander",
+      "slots": [
+        {
+          "label": "Infantry",
+          "unitIds": [
+            "rbc-line",
+            "rbc-grenadiers",
+            "rbc-light",
+            "rbc-guards",
+            "rbc-marksmen",
+            "rbc-foot-dragoons",
+            "rbc-hessian",
+            "rbc-hessian-grenadiers",
+            "rbc-jagers",
+            "rbc-loyalists",
+            "rbc-loyalist-light",
+            "rbc-loyalist-rifles",
+            "rbc-indians"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Cavalry",
+          "unitIds": [
+            "rbc-light-dragoons",
+            "rbc-loyalist-cav"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Artillery",
+          "unitIds": [
+            "rbc-light-art",
+            "rbc-medium-art",
+            "rbc-heavy-art",
+            "rbc-howitzer"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "options": [
+        {
+          "id": "ferocious-charge-line",
+          "label": "Ferocious Charge",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-line"
+          ],
+          "addSpecial": [
+            "Ferocious Charge"
+          ]
+        },
+        {
+          "id": "crack-line",
+          "label": "Crack",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-line"
+          ],
+          "addSpecial": [
+            "Crack"
+          ]
+        },
+        {
+          "id": "first-fire-line",
+          "label": "First Fire",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-line"
+          ],
+          "addSpecial": [
+            "First Fire"
+          ]
+        },
+        {
+          "id": "steady-line",
+          "label": "Steady",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-line"
+          ],
+          "addSpecial": [
+            "Steady"
+          ]
+        },
+        {
+          "id": "superbly-drilled-line",
+          "label": "Superbly Drilled",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-line"
+          ],
+          "addSpecial": [
+            "Superbly Drilled"
+          ]
+        },
+        {
+          "id": "morale-3-line",
+          "label": "Veteran (Morale 3+)",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-line"
+          ],
+          "group": "morale",
+          "statBonus": {
+            "morale": -1
+          }
+        },
+        {
+          "id": "large-line",
+          "label": "Large",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-line"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "small-line",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-line"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "ferocious-charge-grenadiers",
+          "label": "Ferocious Charge",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-grenadiers"
+          ],
+          "addSpecial": [
+            "Ferocious Charge"
+          ]
+        },
+        {
+          "id": "steady-grenadiers",
+          "label": "Steady",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-grenadiers"
+          ],
+          "addSpecial": [
+            "Steady"
+          ]
+        },
+        {
+          "id": "crack-grenadiers",
+          "label": "Crack",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-grenadiers"
+          ],
+          "addSpecial": [
+            "Crack"
+          ]
+        },
+        {
+          "id": "elite-3-grenadiers",
+          "label": "Elite 3+",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-grenadiers"
+          ],
+          "removeSpecial": [
+            "Elite 4+"
+          ],
+          "addSpecial": [
+            "Elite 3+"
+          ]
+        },
+        {
+          "id": "large-grenadiers",
+          "label": "Large",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-grenadiers"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "small-grenadiers",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-grenadiers"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "ferocious-charge-light",
+          "label": "Ferocious Charge",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-light"
+          ],
+          "addSpecial": [
+            "Ferocious Charge"
+          ]
+        },
+        {
+          "id": "steady-light",
+          "label": "Steady",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-light"
+          ],
+          "addSpecial": [
+            "Steady"
+          ]
+        },
+        {
+          "id": "crack-light",
+          "label": "Crack",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-light"
+          ],
+          "addSpecial": [
+            "Crack"
+          ]
+        },
+        {
+          "id": "elite-3-light",
+          "label": "Elite 3+",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-light"
+          ],
+          "removeSpecial": [
+            "Elite 4+"
+          ],
+          "addSpecial": [
+            "Elite 3+"
+          ]
+        },
+        {
+          "id": "large-light",
+          "label": "Large",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-light"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "small-light",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-light"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "ferocious-charge-guards",
+          "label": "Ferocious Charge",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-guards"
+          ],
+          "addSpecial": [
+            "Ferocious Charge"
+          ]
+        },
+        {
+          "id": "steady-guards",
+          "label": "Steady",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-guards"
+          ],
+          "addSpecial": [
+            "Steady"
+          ]
+        },
+        {
+          "id": "small-guards",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-guards"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "morale-4-marksmen",
+          "label": "Morale 4+",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-marksmen"
+          ],
+          "group": "morale",
+          "statBonus": {
+            "morale": 1
+          }
+        },
+        {
+          "id": "morale-5-marksmen",
+          "label": "Morale 5+",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-marksmen"
+          ],
+          "group": "morale",
+          "statBonus": {
+            "morale": 2
+          }
+        },
+        {
+          "id": "small-marksmen",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-marksmen"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "morale-4-light-dragoons",
+          "label": "Morale 4+",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-light-dragoons"
+          ],
+          "group": "morale",
+          "statBonus": {
+            "morale": 1
+          }
+        },
+        {
+          "id": "small-light-dragoons",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-light-dragoons"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "first-fire-hessian",
+          "label": "First Fire",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-hessian"
+          ],
+          "addSpecial": [
+            "First Fire"
+          ]
+        },
+        {
+          "id": "steady-hessian",
+          "label": "Steady",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-hessian"
+          ],
+          "addSpecial": [
+            "Steady"
+          ]
+        },
+        {
+          "id": "morale-3-hessian",
+          "label": "Veteran (Morale 3+)",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-hessian"
+          ],
+          "group": "morale",
+          "statBonus": {
+            "morale": -1
+          }
+        },
+        {
+          "id": "large-hessian",
+          "label": "Large",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-hessian"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "small-hessian",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-hessian"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "steady-hessian-grenadiers",
+          "label": "Steady",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-hessian-grenadiers"
+          ],
+          "addSpecial": [
+            "Steady"
+          ]
+        },
+        {
+          "id": "ferocious-charge-hessian-grenadiers",
+          "label": "Ferocious Charge",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-hessian-grenadiers"
+          ],
+          "addSpecial": [
+            "Ferocious Charge"
+          ]
+        },
+        {
+          "id": "large-hessian-grenadiers",
+          "label": "Large",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-hessian-grenadiers"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "small-hessian-grenadiers",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-hessian-grenadiers"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "morale-4-jagers",
+          "label": "Morale 4+",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-jagers"
+          ],
+          "group": "morale",
+          "statBonus": {
+            "morale": 1
+          }
+        },
+        {
+          "id": "first-fire-loyalists",
+          "label": "First Fire",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-loyalists"
+          ],
+          "addSpecial": [
+            "First Fire"
+          ]
+        },
+        {
+          "id": "unreliable-loyalists",
+          "label": "Unreliable",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-loyalists"
+          ],
+          "addSpecial": [
+            "Unreliable"
+          ]
+        },
+        {
+          "id": "morale-5-loyalists",
+          "label": "Raw (Morale 5+)",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-loyalists"
+          ],
+          "group": "morale",
+          "statBonus": {
+            "morale": 1
+          }
+        },
+        {
+          "id": "large-loyalists",
+          "label": "Large",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-loyalists"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "small-loyalists",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-loyalists"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "first-fire-loyalist-light",
+          "label": "First Fire",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-loyalist-light"
+          ],
+          "addSpecial": [
+            "First Fire"
+          ]
+        },
+        {
+          "id": "sharpshooters-loyalist-light",
+          "label": "Sharpshooters",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-loyalist-light"
+          ],
+          "addSpecial": [
+            "Sharpshooters"
+          ]
+        },
+        {
+          "id": "large-loyalist-light",
+          "label": "Large",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-loyalist-light"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "small-loyalist-light",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-loyalist-light"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "marauders-loyalist-cav",
+          "label": "Marauders",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-loyalist-cav"
+          ],
+          "addSpecial": [
+            "Marauders"
+          ]
+        },
+        {
+          "id": "morale-5-loyalist-cav",
+          "label": "Morale 5+",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-loyalist-cav"
+          ],
+          "group": "morale",
+          "statBonus": {
+            "morale": 1
+          }
+        },
+        {
+          "id": "large-loyalist-cav",
+          "label": "Large",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-loyalist-cav"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "small-loyalist-cav",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-loyalist-cav"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "bloodthirsty-indians",
+          "label": "Bloodthirsty",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-indians"
+          ],
+          "addSpecial": [
+            "Bloodthirsty"
+          ]
+        },
+        {
+          "id": "small-indians",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-indians"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "marauders-light-art",
+          "label": "Marauders",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-light-art"
+          ],
+          "addSpecial": [
+            "Marauders"
+          ]
+        },
+        {
+          "id": "marauders-medium-art",
+          "label": "Marauders",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-medium-art"
+          ],
+          "addSpecial": [
+            "Marauders"
+          ]
+        },
+        {
+          "id": "marauders-heavy-art",
+          "label": "Marauders",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-heavy-art"
+          ],
+          "addSpecial": [
+            "Marauders"
+          ]
+        },
+        {
+          "id": "marauders-howitzer",
+          "label": "Marauders",
+          "cost": 0,
+          "appliesTo": [
+            "rbc-howitzer"
+          ],
+          "addSpecial": [
+            "Marauders"
+          ]
+        }
+      ]
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "Rebellion! has no army lists or points: its author rates the troops afresh for each battle. These lists are built from its 17 scenarios' stat tables, each unit as the book most often rates it at standard size, so the builder counts units, not points.",
+    "The book sets no shares or brigade organisation: any brigade may take any of the list's units, in any number. Build to a scenario, or agree the forces with your opponent.",
+    "Upgrades and downgrades are the other ratings the book gives the same troops in its battles: pick those that suit the battle, as the author does. Units the book fields Large or Small change size as the core rules say.",
+    "Each famous general's Staff Rating and characteristics are the book's suggestions. The characteristics (Timid, Aggressive, Headstrong and the like) are the core rules' optional personal qualities.",
+    "From the Crown forces' stat tables in the book's scenarios. British line infantry are most often 6/3/4+/3, grenadiers and light infantry 7/3/3+/3 and 6/3/3+/3.",
+    "Hessians fought in close order and moved more slowly than the British (p. 52): at Chatterton's Hill the book limits them to two moves an order.",
+    "Indians fought in the woods and seldom stood in a hard battle: the book makes them Wavering, and gives them Bloodthirsty only when fighting in large numbers in woods (p. 63).",
+    "Loyalist riflemen are Ferguson's corps and the like: a Tiny unit, as the book fields them."
+  ],
+  "specialRules": [
+    "Ferocious Charge (p. 63): the book's favourite way of showing the redcoats' use of the bayonet against rebels who seldom stood to meet it: re-roll misses when charging into hand-to-hand.",
+    "Elite (p. 63): British infantry kept their advance in the face of the enemy's fire: the book usually gives grenadiers and light infantry Elite 4+, sometimes Elite 3+.",
+    "Broken brigades (the author's amendment, p. 62): a brigade is broken only when more than half its units are destroyed or Shaken, as the battles were small.",
+    "Morale saves (the author's amendment, p. 62): however good a unit's save, a roll of 1 or 2 always fails, so that cover and terrain still count against the best troops.",
+    "Formations (p. 65): attack column only where a scenario calls for it, to storm fortifications or a crossing. Square was all but unknown (players may keep it), and there is no mixed formation: skirmishers fought apart from the battle line.",
+    "Woods (p. 65): skirmishers move through woods at full speed and infantry in line at half speed; line of sight in woods is limited battle by battle, as the woods were thick or open.",
+    "Any infantry may take to the trees: in most battles the book lets units use skirmish formation in woods."
+  ]
+}

@@ -1,0 +1,852 @@
+{
+  "id": "rebellion-rebels",
+  "name": "The Rebels",
+  "blurb": "The Continental Army and the militia of the thirteen states: Washington's regulars, drilled by von Steuben into a match for the redcoats, the Maryland and Delaware lines, state levies, frontier riflemen and the militia who stood behind rail fences from Bunker Hill to Cowpens.",
+  "flagFile": "/flags/usa-1777.svg",
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "noPoints": true,
+  "units": [
+    {
+      "id": "rbr-cinc",
+      "name": "Commander-in-Chief",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Average Commander (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8
+        },
+        {
+          "label": "Excellent Commander (Staff Rating 9)",
+          "cost": 0,
+          "staffRating": 9
+        },
+        {
+          "label": "Poor Commander (Staff Rating 7)",
+          "cost": 0,
+          "staffRating": 7
+        },
+        {
+          "label": "Idiot Commander (Staff Rating 6)",
+          "cost": 0,
+          "staffRating": 6
+        },
+        {
+          "label": "General George Washington (Staff Rating 9)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "General George Washington",
+          "special": [
+            "At the start of a battle he commands, roll three dice: if the total is at least the army's number of units his Staff Rating is 9, otherwise 7",
+            "While he commands, every rebel commander blunders on 11 or 12",
+            "A unit he is with may re-roll a failed Break test",
+            "He may never act as another general's subordinate"
+          ]
+        },
+        {
+          "label": "Major-General Nathanael Greene (Staff Rating 8, 1780-1781 only)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Major-General Nathanael Greene",
+          "special": [
+            "An able strategist but less able tactician: no more than 8, and 7 may suit. Reluctant to risk his regulars: Timid when ordering Continental infantry"
+          ]
+        },
+        {
+          "label": "Major-General Horatio Gates (Staff Rating 7, 1777-1780 only)",
+          "cost": 0,
+          "staffRating": 7,
+          "famous": true,
+          "name": "Major-General Horatio Gates",
+          "special": [
+            "Timid (Low Aggression) and Hesitant (Low Decisiveness); players may lower his subordinates' Staff Ratings too"
+          ]
+        },
+        {
+          "label": "Major-General the Marquis de Lafayette (Staff Rating 8, 1777-1781 only)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Major-General the Marquis de Lafayette",
+          "special": [
+            "Aggressive but not reckless. He and any commander under him roll two dice for the effect of a blunder and choose which to use"
+          ]
+        },
+        {
+          "label": "Colonel Daniel Morgan (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Colonel Daniel Morgan",
+          "special": [
+            "A tough fighter who could get the best from the militia: at least 8, and 9 in some battles"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rbr-commander",
+      "name": "Brigade Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Average Commander (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8
+        },
+        {
+          "label": "Excellent Commander (Staff Rating 9)",
+          "cost": 0,
+          "staffRating": 9
+        },
+        {
+          "label": "Poor Commander (Staff Rating 7)",
+          "cost": 0,
+          "staffRating": 7
+        },
+        {
+          "label": "Idiot Commander (Staff Rating 6)",
+          "cost": 0,
+          "staffRating": 6
+        },
+        {
+          "label": "Major-General Benedict Arnold (Staff Rating 8, 1775-1780 only)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Major-General Benedict Arnold",
+          "special": [
+            "Brave and inspiring but independently minded: Aggressive (High Aggression) and Headstrong (High Independence)"
+          ]
+        },
+        {
+          "label": "Colonel Daniel Morgan (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Colonel Daniel Morgan",
+          "special": [
+            "A tough fighter who could get the best from the militia: at least 8, and 9 in some battles"
+          ]
+        },
+        {
+          "label": "Major-General Friedrich, Baron von Steuben (Staff Rating 8, 1778-1781 only)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Major-General Friedrich, Baron von Steuben",
+          "special": [
+            "Professional and competent; his drill is best shown by better Continental infantry from 1778"
+          ]
+        },
+        {
+          "label": "Major-General the Marquis de Lafayette (Staff Rating 8, 1777-1781 only)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Major-General the Marquis de Lafayette",
+          "special": [
+            "Aggressive but not reckless. He and any commander under him roll two dice for the effect of a blunder and choose which to use"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rbr-continentals",
+      "name": "Continental Infantry",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "May use skirmish formation"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "rbr-elite-continentals",
+      "name": "Elite Continentals (Maryland, Delaware and veterans)",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "3",
+      "stamina": "3",
+      "special": [
+        "Steady"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "rbr-continental-light",
+      "name": "Continental Light Infantry",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "May use skirmish formation"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "rbr-state",
+      "name": "State Troops and Levies",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "5",
+      "shooting": "3",
+      "morale": "5",
+      "stamina": "3",
+      "cost": 0
+    },
+    {
+      "id": "rbr-militia",
+      "name": "Militia",
+      "category": "Infantry",
+      "type": "Irregular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "4",
+      "shooting": "3",
+      "morale": "5",
+      "stamina": "3",
+      "special": [
+        "May use skirmish formation"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "rbr-riflemen",
+      "name": "Riflemen",
+      "category": "Infantry",
+      "type": "Irregular Infantry",
+      "armament": "Rifled Musket",
+      "handToHand": "2",
+      "shooting": "2",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Small",
+        "Sharpshooters",
+        "Marauders",
+        "May use skirmish formation"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "rbr-light-dragoons",
+      "name": "Continental Light Dragoons",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Sabre",
+      "handToHand": "6",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Marauders"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "rbr-mounted-militia",
+      "name": "Mounted Militia",
+      "category": "Cavalry",
+      "type": "Irregular Cavalry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "1",
+      "morale": "5",
+      "stamina": "3",
+      "cost": 0
+    },
+    {
+      "id": "rbr-light-art",
+      "name": "Light Artillery (3- and 4-pounders)",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "Smoothbore Light Artillery",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Range 36\""
+      ],
+      "cost": 0
+    },
+    {
+      "id": "rbr-medium-art",
+      "name": "Medium Artillery (6-pounders)",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "Smoothbore Artillery",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Range 48\""
+      ],
+      "cost": 0
+    },
+    {
+      "id": "rbr-heavy-art",
+      "name": "Heavy Artillery (12-pounders and heavier)",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "Smoothbore Heavy Artillery",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Range 60\""
+      ],
+      "cost": 0
+    },
+    {
+      "id": "rbr-howitzer",
+      "name": "Howitzers",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "Smoothbore Howitzer",
+      "handToHand": "1",
+      "shooting": "2-2-2",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Range 48\""
+      ],
+      "cost": 0
+    }
+  ],
+  "brigades": [
+    {
+      "id": "rbr-brigade",
+      "name": "Brigade",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "rbr-commander",
+      "slots": [
+        {
+          "label": "Infantry",
+          "unitIds": [
+            "rbr-continentals",
+            "rbr-elite-continentals",
+            "rbr-continental-light",
+            "rbr-state",
+            "rbr-militia",
+            "rbr-riflemen"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Cavalry",
+          "unitIds": [
+            "rbr-light-dragoons",
+            "rbr-mounted-militia"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Artillery",
+          "unitIds": [
+            "rbr-light-art",
+            "rbr-medium-art",
+            "rbr-heavy-art",
+            "rbr-howitzer"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "options": [
+        {
+          "id": "first-fire-continentals",
+          "label": "First Fire",
+          "cost": 0,
+          "appliesTo": [
+            "rbr-continentals"
+          ],
+          "addSpecial": [
+            "First Fire"
+          ]
+        },
+        {
+          "id": "elite-4-continentals",
+          "label": "Elite 4+",
+          "cost": 0,
+          "appliesTo": [
+            "rbr-continentals"
+          ],
+          "addSpecial": [
+            "Elite 4+"
+          ]
+        },
+        {
+          "id": "steady-continentals",
+          "label": "Steady",
+          "cost": 0,
+          "appliesTo": [
+            "rbr-continentals"
+          ],
+          "addSpecial": [
+            "Steady"
+          ]
+        },
+        {
+          "id": "morale-3-continentals",
+          "label": "Veteran (Morale 3+)",
+          "cost": 0,
+          "appliesTo": [
+            "rbr-continentals"
+          ],
+          "group": "morale",
+          "statBonus": {
+            "morale": -1
+          }
+        },
+        {
+          "id": "large-continentals",
+          "label": "Large",
+          "cost": 0,
+          "appliesTo": [
+            "rbr-continentals"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "small-continentals",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "rbr-continentals"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "first-fire-elite-continentals",
+          "label": "First Fire",
+          "cost": 0,
+          "appliesTo": [
+            "rbr-elite-continentals"
+          ],
+          "addSpecial": [
+            "First Fire"
+          ]
+        },
+        {
+          "id": "bloodthirsty-elite-continentals",
+          "label": "Bloodthirsty",
+          "cost": 0,
+          "appliesTo": [
+            "rbr-elite-continentals"
+          ],
+          "addSpecial": [
+            "Bloodthirsty"
+          ]
+        },
+        {
+          "id": "valiant-elite-continentals",
+          "label": "Valiant",
+          "cost": 0,
+          "appliesTo": [
+            "rbr-elite-continentals"
+          ],
+          "addSpecial": [
+            "Valiant"
+          ]
+        },
+        {
+          "id": "morale-2-elite-continentals",
+          "label": "Morale 2+",
+          "cost": 0,
+          "appliesTo": [
+            "rbr-elite-continentals"
+          ],
+          "group": "morale",
+          "statBonus": {
+            "morale": -1
+          }
+        },
+        {
+          "id": "large-elite-continentals",
+          "label": "Large",
+          "cost": 0,
+          "appliesTo": [
+            "rbr-elite-continentals"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "small-elite-continentals",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "rbr-elite-continentals"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "sharpshooters-continental-light",
+          "label": "Sharpshooters",
+          "cost": 0,
+          "appliesTo": [
+            "rbr-continental-light"
+          ],
+          "addSpecial": [
+            "Sharpshooters"
+          ]
+        },
+        {
+          "id": "first-fire-continental-light",
+          "label": "First Fire",
+          "cost": 0,
+          "appliesTo": [
+            "rbr-continental-light"
+          ],
+          "addSpecial": [
+            "First Fire"
+          ]
+        },
+        {
+          "id": "tough-fighters-continental-light",
+          "label": "Tough Fighters",
+          "cost": 0,
+          "appliesTo": [
+            "rbr-continental-light"
+          ],
+          "addSpecial": [
+            "Tough Fighters"
+          ]
+        },
+        {
+          "id": "morale-3-continental-light",
+          "label": "Veteran (Morale 3+)",
+          "cost": 0,
+          "appliesTo": [
+            "rbr-continental-light"
+          ],
+          "group": "morale",
+          "statBonus": {
+            "morale": -1
+          }
+        },
+        {
+          "id": "large-continental-light",
+          "label": "Large",
+          "cost": 0,
+          "appliesTo": [
+            "rbr-continental-light"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "small-continental-light",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "rbr-continental-light"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "first-fire-state",
+          "label": "First Fire",
+          "cost": 0,
+          "appliesTo": [
+            "rbr-state"
+          ],
+          "addSpecial": [
+            "First Fire"
+          ]
+        },
+        {
+          "id": "morale-4-state",
+          "label": "Morale 4+",
+          "cost": 0,
+          "appliesTo": [
+            "rbr-state"
+          ],
+          "group": "morale",
+          "statBonus": {
+            "morale": -1
+          }
+        },
+        {
+          "id": "large-state",
+          "label": "Large",
+          "cost": 0,
+          "appliesTo": [
+            "rbr-state"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "small-state",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "rbr-state"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "wavering-militia",
+          "label": "Wavering",
+          "cost": 0,
+          "appliesTo": [
+            "rbr-militia"
+          ],
+          "addSpecial": [
+            "Wavering"
+          ]
+        },
+        {
+          "id": "unreliable-militia",
+          "label": "Unreliable",
+          "cost": 0,
+          "appliesTo": [
+            "rbr-militia"
+          ],
+          "addSpecial": [
+            "Unreliable"
+          ]
+        },
+        {
+          "id": "first-fire-militia",
+          "label": "First Fire",
+          "cost": 0,
+          "appliesTo": [
+            "rbr-militia"
+          ],
+          "addSpecial": [
+            "First Fire"
+          ]
+        },
+        {
+          "id": "ferocious-charge-militia",
+          "label": "Ferocious Charge",
+          "cost": 0,
+          "appliesTo": [
+            "rbr-militia"
+          ],
+          "addSpecial": [
+            "Ferocious Charge"
+          ]
+        },
+        {
+          "id": "morale-4-militia",
+          "label": "Veteran (Morale 4+)",
+          "cost": 0,
+          "appliesTo": [
+            "rbr-militia"
+          ],
+          "group": "morale",
+          "statBonus": {
+            "morale": -1
+          }
+        },
+        {
+          "id": "morale-3-militia",
+          "label": "Hardened veterans (Morale 3+)",
+          "cost": 0,
+          "appliesTo": [
+            "rbr-militia"
+          ],
+          "group": "morale",
+          "statBonus": {
+            "morale": -2
+          }
+        },
+        {
+          "id": "large-militia",
+          "label": "Large",
+          "cost": 0,
+          "appliesTo": [
+            "rbr-militia"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "small-militia",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "rbr-militia"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "morale-3-riflemen",
+          "label": "Morale 3+",
+          "cost": 0,
+          "appliesTo": [
+            "rbr-riflemen"
+          ],
+          "group": "morale",
+          "statBonus": {
+            "morale": -1
+          }
+        },
+        {
+          "id": "morale-5-riflemen",
+          "label": "Morale 5+",
+          "cost": 0,
+          "appliesTo": [
+            "rbr-riflemen"
+          ],
+          "group": "morale",
+          "statBonus": {
+            "morale": 1
+          }
+        },
+        {
+          "id": "morale-3-light-dragoons",
+          "label": "Veteran (Morale 3+)",
+          "cost": 0,
+          "appliesTo": [
+            "rbr-light-dragoons"
+          ],
+          "group": "morale",
+          "statBonus": {
+            "morale": -1
+          }
+        },
+        {
+          "id": "small-light-dragoons",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "rbr-light-dragoons"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "wavering-mounted-militia",
+          "label": "Wavering",
+          "cost": 0,
+          "appliesTo": [
+            "rbr-mounted-militia"
+          ],
+          "addSpecial": [
+            "Wavering"
+          ]
+        },
+        {
+          "id": "small-mounted-militia",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "rbr-mounted-militia"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "marauders-light-art",
+          "label": "Marauders",
+          "cost": 0,
+          "appliesTo": [
+            "rbr-light-art"
+          ],
+          "addSpecial": [
+            "Marauders"
+          ]
+        },
+        {
+          "id": "marauders-medium-art",
+          "label": "Marauders",
+          "cost": 0,
+          "appliesTo": [
+            "rbr-medium-art"
+          ],
+          "addSpecial": [
+            "Marauders"
+          ]
+        },
+        {
+          "id": "marauders-heavy-art",
+          "label": "Marauders",
+          "cost": 0,
+          "appliesTo": [
+            "rbr-heavy-art"
+          ],
+          "addSpecial": [
+            "Marauders"
+          ]
+        },
+        {
+          "id": "marauders-howitzer",
+          "label": "Marauders",
+          "cost": 0,
+          "appliesTo": [
+            "rbr-howitzer"
+          ],
+          "addSpecial": [
+            "Marauders"
+          ]
+        }
+      ]
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "Rebellion! has no army lists or points: its author rates the troops afresh for each battle. These lists are built from its 17 scenarios' stat tables, each unit as the book most often rates it at standard size, so the builder counts units, not points.",
+    "The book sets no shares or brigade organisation: any brigade may take any of the list's units, in any number. Build to a scenario, or agree the forces with your opponent.",
+    "Upgrades and downgrades are the other ratings the book gives the same troops in its battles: pick those that suit the battle, as the author does. Units the book fields Large or Small change size as the core rules say.",
+    "Each famous general's Staff Rating and characteristics are the book's suggestions. The characteristics (Timid, Aggressive, Headstrong and the like) are the core rules' optional personal qualities.",
+    "From the rebels' stat tables in the book's scenarios. Continentals are most often 6/3/4+/3, the best of them 3+; militia vary most, from 5+ to 3+ for the veterans at Hanging Rock.",
+    "Militia are given here at 4/3/5+/3, so that a Large unit is the book's usual 6/4/5+/4: the militia had few bayonets and fought poorly hand-to-hand.",
+    "Southern militia ran in several battles: the book makes them Wavering against British regulars, but they were far steadier when ambushing a weaker enemy (p. 65).",
+    "Continental infantry improve from 1778, after von Steuben's drill (p. 52): take Veteran or Elite 4+ for the later battles.",
+    "French troops fought beside the rebels at Newport and Yorktown: field them from The French list as a force of their own under Rochambeau."
+  ],
+  "specialRules": [
+    "Broken brigades (the author's amendment, p. 62): a brigade is broken only when more than half its units are destroyed or Shaken, as the battles were small.",
+    "Morale saves (the author's amendment, p. 62): however good a unit's save, a roll of 1 or 2 always fails, so that cover and terrain still count against the best troops.",
+    "Formations (p. 65): attack column only where a scenario calls for it, to storm fortifications or a crossing. Square was all but unknown (players may keep it), and there is no mixed formation: skirmishers fought apart from the battle line.",
+    "Woods (p. 65): skirmishers move through woods at full speed and infantry in line at half speed; line of sight in woods is limited battle by battle, as the woods were thick or open.",
+    "Any infantry may take to the trees: in most battles the book lets units use skirmish formation in woods."
+  ]
+}

@@ -378,8 +378,7 @@ const allCampaigns: HistoricalCampaign[] = [
     summary:
       "The British and French East India companies fought for the Carnatic through rival princes, with sepoys trained in the European way. Clive held Arcot and beat the Nawab of Bengal at Plassey, and Eyre Coote's victory at Wandiwash ended French hopes in India.",
   },
-  // Still to come, from Rebellion!: the book has no points or army lists for its forces to be built from, only
-  // scenarios with stats of their own
+  // Rebellion!'s lists are built from its scenarios' stats; its battles' forces are still to come
   {
     id: "american-revolution",
     supplements: ["rebellion"],

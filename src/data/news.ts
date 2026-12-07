@@ -28,6 +28,17 @@ export interface NewsItem {
 
 export const NEWS: NewsItem[] = [
   {
+    id: "rebellion",
+    date: "2026-12-07",
+    kind: "New book",
+    title: "Rebellion!",
+    short: "3 lists for the American War of Independence",
+    summary:
+      "Redcoats, Hessians and Loyalists against Washington's Continentals and the militia, with Rochambeau's French: lists built from the book's scenario stats, as it has no army lists or points.",
+    href: "/rules/black-powder/rebellion",
+    art: "/art/the-death-of-general-warren-at-the-battle-of-bunker-s-hill-960.jpg",
+  },
+  {
     id: "last-argument-of-kings",
     date: "2026-12-07",
     kind: "New book",
