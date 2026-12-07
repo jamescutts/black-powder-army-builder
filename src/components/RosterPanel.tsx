@@ -62,6 +62,9 @@ function LineList({
         const unit = nation.units.find((u) => u.id === line.unitId);
         if (!unit) return null;
         const sr = unit.category === "Command" ? getStaffRating(unit, line.variantLabel) : undefined;
+        // A commander's choice can carry its own rules (a Corps Commander's re-rolls), said after his rating
+        const choice = commander ? unit.variants?.find((v) => v.label === line.variantLabel) : undefined;
+        const choiceRules = choice && !choice.name && !choice.famous ? (choice.special ?? []) : [];
         // A famous general picked as a Staff Rating (Custer) by his own name
         const type = commander ? commanderOf(unit, line.variantLabel).name : (resolveLine(nation, line, ctx)?.name ?? unit.name);
         // A named unit or commander by its name, with its type after it
@@ -80,7 +83,7 @@ function LineList({
               {commander ? "★ " : ""}
               {line.qty > 1 ? `${line.qty}× ` : ""}
               {name}
-              {sr !== undefined ? ` (${termsFor(nation).rating} ${sr})` : ""}
+              {sr !== undefined ? ` (${[`${termsFor(nation).rating} ${sr}`, ...choiceRules].join(", ")})` : ""}
               {attached && (
                 <Text span size="xs" c="dimmed" fs="italic">
                   {" "}

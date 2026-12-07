@@ -177,9 +177,10 @@ export function UnitLineEditor({
             const credit = brigade?.free?.get(line.key) ?? 0;
             const fullCost = (resolved?.cost ?? unitCost(unit, line.variantLabel)) * line.qty;
             const cost = credit ? Math.max(0, fullCost - credit) : fullCost;
-            // A famous general picked as the commander's rating (Fairfax) has his own rules, as the roster gives them
+            // A famous general picked as the commander's rating (Fairfax) has his own rules, as the roster gives them,
+            // and so does an army commander's choice (a Corps Commander's re-rolls)
             const famous = commanderOf(unit, line.variantLabel);
-            const special = famous.named ? famous.special : (resolved?.special ?? unit.special ?? []);
+            const special = famous.named || !resolved ? famous.special : (resolved.special ?? unit.special ?? []);
             // Another campaign period's upgrades are hidden, unless this unit already has one (flagged)
             const options = brigade
               ? optionsForUnit(brigade.bt, unit.id).filter((o) => !o.periodBlocked || line.options?.includes(o.id))
@@ -338,10 +339,20 @@ export function UnitLineEditor({
             return (
               // Labelled like the brigade commanders' rows, without a box of its own inside the card
               <Stack key={line.key} gap={4}>
-                <Text size="sm" fw={600}>
-                  {highlightLabel}
+                {/* His own name, typed in place beside his post, as a brigade commander's is */}
+                <Text size="sm">
+                  <Text span size="sm" fw={600}>
+                    {highlightLabel}
+                  </Text>{" "}
+                  <InlineName
+                    value={line.name}
+                    placeholder="Add a name"
+                    tone="hint"
+                    onChange={(n) => handleRename(line.key, n)}
+                    label={`Name of the ${highlightLabel.toLowerCase()}`}
+                  />
                 </Text>
-                <Group gap="sm" wrap="nowrap" align="center">
+                <Group gap="sm" wrap="nowrap" align="flex-start">
                   {leading?.(line)}
                   <div style={{ flex: 1, minWidth: 0 }}>{row}</div>
                 </Group>
