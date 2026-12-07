@@ -360,7 +360,7 @@ def alten(battle, summary, notes=()):
                  command=[{"unit": "anb-cmd-alten"}],
                  notes=["Ompteda's brigade had two KGL Light battalions, where the list allows one in four, so it shows as a historical departure.",
                         *notes,
-                        "Alten is the book's named commander. Brigade Staff Ratings are our judgement, all at 7.",
+                        "Brigade Staff Ratings are our judgement, all at 7.",
                         "Kielmansegge's Feldjäger (two companies) are the list's Jäger Companies."])
 
 
@@ -416,7 +416,7 @@ def uxbridge_heavies(battle, summary):
                       [u("anb-household-cav", "1st Life Guards"), u("anb-household-cav", "2nd Life Guards"),
                        u("anb-household-cav", "Royal Horse Guards (Blues)"), u("anb-dragoons-dragoon-guards", "1st King's Dragoon Guards")])],
                  command=[cmd("anb-div-cmd", "Lt-Gen the Earl of Uxbridge")],
-                 notes=["Two heavy brigades on their own: the list needs British and Hanoverian infantry brigades, and its heavy cavalry comes with them, and the Household Brigade had three Household regiments where it allows two, and support brigades can be at most half an army, so these show as historical departures.",
+                 notes=["Two heavy brigades on their own, without the British and Hanoverian infantry brigades the list needs and its heavy cavalry comes with; support brigades can be at most half an army, and the Household Brigade had three Household regiments where the list allows two. These show as historical departures.",
                         "Uxbridge led the charge in person, as the army's cavalry commander."])
 
 
@@ -468,7 +468,7 @@ def chasse(battle, summary):
                       units=[u("dbn-belgian-foot-battery", "Lux's Foot Battery"), u("dbn-dutch-horse-battery", "Krahmer's Horse Battery")])],
                  command=[{"unit": "dbn-cmd-chasse"}],
                  notes=["Both brigades had six battalions where the list allows five, and Detmers had four Militia battalions where it allows three, so these show as historical departures.",
-                        "Chassé is the book's named commander. Brigade Staff Ratings are our judgement, at 7."])
+                        "Brigade Staff Ratings are our judgement, at 7."])
 
 
 def kruse(battle, summary):
@@ -551,7 +551,7 @@ PR_CORPS = {
     "IV": ("Bülow's IV Corps", [13, 14, 15, 16], cmd("pr15-corps-cmd", "Gen von Bülow")),
 }
 CORPS_RATINGS = {
-    "I": "Zieten is the book's named commander. Brigade Staff Ratings are our judgement, at 8, the list's lowest.",
+    "I": "Brigade Staff Ratings are our judgement, at 8, the list's lowest.",
     "II": "Pirch I commands as the optional Corps Commander (Albion Triumphant p. 79).",
     "III": "Thielemann commands as the optional Corps Commander (Albion Triumphant p. 79).",
     "IV": "Bülow commands as the optional Corps Commander (Albion Triumphant p. 79).",
