@@ -2095,11 +2095,20 @@ a.app-list-row:active {
 .how-step {
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 16px;
+}
+
+/* The number, then the title on its baseline, with the text under the title */
+.how-caption {
+  display: grid;
+  grid-template-columns: 1.6rem 1fr;
+  column-gap: 8px;
+  row-gap: 6px;
+  align-items: baseline;
 }
 
 .how-number {
-  flex-shrink: 0;
+  grid-row: 1;
   font-family: var(--font-heading), Georgia, serif;
   font-size: 1.9rem;
   font-weight: 600;
@@ -2107,11 +2116,22 @@ a.app-list-row:active {
   color: #c99a3c;
 }
 
-/* The drawing: a scrap of the site on a card, the same height in every step */
+.how-title {
+  grid-column: 2;
+}
+
+.how-text {
+  grid-column: 2;
+  line-height: 1.55;
+}
+
+/* The drawing: a scrap of the site on a card, the same height in every step, its contents centred in it */
 .how-art {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
   height: 204px;
-  margin-bottom: 6px;
-  padding: 14px;
+  padding: 16px;
   overflow: hidden;
   border: 1px solid rgba(107, 61, 23, 0.2);
   border-radius: var(--mantine-radius-md);
@@ -2186,7 +2206,6 @@ a.app-list-row:active {
   display: flex;
   flex-direction: column;
   gap: 2px;
-  margin: -2px 0;
 }
 
 .how-roster-brigade {
@@ -2242,15 +2261,17 @@ a.app-list-row:active {
 /* A printed roster, and the ways out: print, PDF and the app */
 .how-out {
   display: flex;
+  align-items: center;
   gap: 14px;
-  height: 100%;
 }
 
 .how-sheet {
   flex: 1;
+  align-self: stretch;
   display: flex;
   flex-direction: column;
   gap: 7px;
+  margin-block: 4px;
   padding: 12px;
   background: #fff;
   border: 1px solid rgba(107, 61, 23, 0.16);

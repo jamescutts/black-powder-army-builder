@@ -185,15 +185,16 @@ function Step({ n, title, children, art }: { n: number; title: string; children:
       <div className="how-art" aria-hidden>
         {art}
       </div>
-      <Group gap="sm" wrap="nowrap" align="baseline">
+      {/* The number in a column of its own, so every step's title and text start on the same line */}
+      <div className="how-caption">
         <span className="how-number">{n}</span>
-        <Text ff="heading" fw={600} fz="lg" lh={1.25} c="brown.8">
+        <Text ff="heading" fw={600} fz="lg" lh={1.25} c="brown.8" className="how-title">
           {title}
         </Text>
-      </Group>
-      <Text size="sm" c="brown.9" style={{ lineHeight: 1.55 }}>
-        {children}
-      </Text>
+        <Text size="sm" c="brown.9" className="how-text">
+          {children}
+        </Text>
+      </div>
     </div>
   );
 }
