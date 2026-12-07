@@ -156,6 +156,7 @@ function DeleteModal({ opened, onConfirm, onCancel }: { opened: boolean; onConfi
                 Type <strong>{DELETE_WORD}</strong> to confirm
               </>
             }
+            aria-label={`Type ${DELETE_WORD} to confirm`}
             autoComplete="off"
             spellCheck={false}
             data-autofocus
