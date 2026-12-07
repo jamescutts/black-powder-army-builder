@@ -13,6 +13,7 @@ import json
 from pathlib import Path
 
 import commanders
+import local_images
 import ratings
 from hundred_days import bde, cmd, force, u
 from peninsular import ART, OUT, PB, PF, ARTILLERY, highland, light, line, pb_battery, pb_bde, pf_battery, pf_bde, pf_cav, pf_regiment
@@ -311,5 +312,5 @@ if __name__ == "__main__":
         commanders.apply(b)
         if b["id"] in ART:
             b["art"] = ART[b["id"]]
-        (OUT / f"{b['id']}.json").write_text(json.dumps(b, ensure_ascii=False, indent=2) + "\n")
+        (OUT / f"{b['id']}.json").write_text(json.dumps(local_images.localise(b), ensure_ascii=False, indent=2) + "\n")
         print(f"{b['name']}: {len(b['forces'])} forces")
