@@ -142,7 +142,7 @@ function Hero({ savedCount, rulesets }: { savedCount: number; rulesets: HomeRule
             {news && (
               <Link href={news.href} className="home-hero-new">
                 <span className="home-hero-new-badge">New</span>
-                {news.title}
+                {news.title}: {news.short}
                 <IconArrowRight size={15} aria-hidden />
               </Link>
             )}
@@ -648,6 +648,60 @@ function HistoricalForcesBand({ eras }: { eras: HomeForcesEra[] }) {
   );
 }
 
+/* ---- The Gazette: what's new, as a period newspaper's front page ---- */
+
+const newsDate = (date: string, long?: boolean) =>
+  new Date(date).toLocaleDateString(
+    "en-GB",
+    long
+      ? { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }
+      : { day: "numeric", month: "short", timeZone: "UTC" }
+  );
+
+/**
+ * What's new (data/news.ts) as a newspaper's front page, set apart from the paintings above it: a masthead dated
+ * to the latest news, the newest entry with a painting as the lead story, and the next few as short despatches.
+ */
+function Gazette() {
+  const lead = NEWS.find((n) => n.art);
+  const briefs = NEWS.filter((n) => n !== lead).slice(0, 4);
+  if (!lead) return null;
+  return (
+    <article className="gazette" aria-labelledby="gazette-title">
+      <header className="gazette-mast">
+        <span>{newsDate(NEWS[0].date, true)}</span>
+        <h2 id="gazette-title" className="gazette-title">
+          The Army Builder Gazette
+        </h2>
+        <span>What&apos;s new, from the front</span>
+      </header>
+      <div className="gazette-body">
+        <Link href={lead.href} className="gazette-lead">
+          <img src={lead.art} alt="" loading="lazy" />
+          <span className="gazette-kind">
+            {lead.kind} · {newsDate(lead.date)}
+          </span>
+          <span className="gazette-headline">{lead.title}</span>
+          <span className="gazette-summary">{lead.summary}</span>
+        </Link>
+        <ul className="gazette-briefs">
+          {briefs.map((n) => (
+            <li key={n.id}>
+              <Link href={n.href}>
+                <span className="gazette-kind">
+                  {n.kind} · {newsDate(n.date)}
+                </span>
+                <span className="gazette-brief-title">{n.title}</span>
+                <span className="gazette-brief-text">{n.short}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </article>
+  );
+}
+
 /** How many armies are saved in this browser, once read after mount */
 function useSavedCount(): number {
   const [count, setCount] = useState(0);
@@ -720,6 +774,11 @@ export function HomeView({
           <HistoricalForcesBand eras={eras} />
         </Band>
       )}
+
+      {/* What's new, after everything else the site does */}
+      <Band id="whats-new" tone="tint">
+        <Gazette />
+      </Band>
     </Stack>
   );
 }

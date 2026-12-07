@@ -2872,6 +2872,177 @@ a.app-list-row:active {
   }
 }
 
+/* The Gazette: what's new as a period newspaper's front page, on a sheet of newsprint */
+.gazette {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 22px 28px 26px;
+  background: #fbf6e6;
+  border: 1px solid rgba(51, 32, 15, 0.35);
+  box-shadow: 0 18px 40px -24px rgba(51, 32, 15, 0.5);
+  color: #33200f;
+}
+
+.gazette-mast {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: end;
+  gap: 16px;
+  padding-bottom: 10px;
+  border-bottom: 3px double rgba(51, 32, 15, 0.6);
+  font-size: var(--mantine-font-size-sm);
+  font-style: italic;
+  color: #5e4b33;
+}
+
+.gazette-mast > span:last-child {
+  text-align: right;
+}
+
+.gazette-title {
+  margin: 0;
+  font-family: var(--font-script), cursive;
+  font-size: 3.6rem;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 1;
+  color: #33200f;
+  text-align: center;
+}
+
+.gazette-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: 28px;
+  padding-top: 18px;
+}
+
+.gazette-lead {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding-right: 28px;
+  border-right: 1px solid rgba(51, 32, 15, 0.3);
+  color: inherit;
+  text-decoration: none;
+}
+
+.gazette-lead img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  margin-bottom: 8px;
+  filter: sepia(0.25);
+}
+
+.gazette-kind {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #7a5a1a;
+}
+
+.gazette-headline {
+  font-family: var(--font-heading), Georgia, serif;
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.gazette-summary {
+  line-height: 1.5;
+  color: #4a3b2a;
+}
+
+.gazette-lead:hover .gazette-headline,
+.gazette-briefs a:hover .gazette-brief-title {
+  text-decoration: underline;
+  text-decoration-color: #c99a3c;
+  text-underline-offset: 3px;
+}
+
+.gazette-briefs {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 22px;
+  align-content: start;
+}
+
+.gazette-briefs a {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 10px 0 12px;
+  border-bottom: 1px solid rgba(51, 32, 15, 0.25);
+  color: inherit;
+  text-decoration: none;
+}
+
+.gazette-brief-title {
+  font-family: var(--font-heading), Georgia, serif;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.gazette-brief-text {
+  font-size: var(--mantine-font-size-sm);
+  line-height: 1.4;
+  color: #4a3b2a;
+}
+
+.gazette a:focus-visible {
+  outline: 2px solid var(--mantine-color-brown-6);
+  outline-offset: 3px;
+}
+
+@media (max-width: 61.99em) {
+  .gazette-body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .gazette-lead {
+    padding-right: 0;
+    padding-bottom: 18px;
+    border-right: 0;
+    border-bottom: 1px solid rgba(51, 32, 15, 0.3);
+  }
+}
+
+@media (max-width: 47.99em) {
+  .gazette {
+    padding: 16px 16px 18px;
+  }
+
+  .gazette-mast {
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    gap: 2px;
+    text-align: center;
+  }
+
+  .gazette-mast > span:last-child {
+    text-align: center;
+  }
+
+  .gazette-title {
+    font-size: 2.7rem;
+    order: -1;
+  }
+
+  .gazette-lead img {
+    height: 180px;
+  }
+
+  .gazette-briefs {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
 /* A rule set as a door: its painting, tall, with its name and books over the foot of it */
 .home-door {
   position: relative;

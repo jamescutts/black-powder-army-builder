@@ -1,35 +1,91 @@
 import { RULES_PATH } from "@/data/rulesets";
+import { campaignHref } from "@/lib/forces";
 
 /**
  * What's new on the site, newest first. The browser's home page shows the newest as a pill over its title, once
- * for each visitor (components/HomeView.tsx), and not at all once it's a few weeks old. Add an entry with anything
- * a returning visitor would want to know about: a rule set, a book or a feature.
+ * for each visitor, and not at all once it's a few weeks old; and the latest few as its Gazette, the newest with
+ * a painting as the lead story (components/HomeView.tsx). Add an entry with anything a returning visitor would
+ * want to know about: a rule set, a book, battles or a feature.
  */
 export interface NewsItem {
-  /** Remembered in the browser once shown, so a new entry needs an id of its own */
+  /** Remembered in the browser once shown as the pill, so a new entry needs an id of its own */
   id: string;
   /** When it went live, as YYYY-MM-DD */
   date: string;
+  /** What sort of news, e.g. "New book" or "Feature" */
+  kind: string;
   /** What's new, in a few words */
   title: string;
+  /** A few more, after the title in the pill and under it in the Gazette */
+  short: string;
+  /** A sentence on it, for the Gazette's lead story */
+  summary: string;
   /** Where to see it */
   href: string;
+  /** A painting for it (a path under /art), so it can lead the Gazette */
+  art?: string;
 }
 
 export const NEWS: NewsItem[] = [
   {
     id: "hail-caesar-and-pike-and-shotte",
     date: "2026-12-06",
-    title: "Hail Caesar and Pike & Shotte: 8 books, 89 army lists",
+    kind: "New rule sets",
+    title: "Hail Caesar and Pike & Shotte",
+    short: "8 books, 89 army lists",
+    summary:
+      "Two more of Warlord Games' rule sets, from Pyrrhus and Caesar's Gaul to Arthur, Bosworth, the Thirty Years War and the samurai.",
     href: RULES_PATH,
+    art: "/art/lionel-royer-germanicus-devant-les-restes-des-legions-de-varus-960.jpg",
   },
   {
     id: "accounts",
     date: "2026-12-06",
-    title: "Accounts: your armies on every device",
+    kind: "Feature",
+    title: "Accounts",
+    short: "Your armies on every device",
+    summary: "Sign in with an emailed link and your armies are kept in your account, on every device you use.",
     href: "/sign-in",
+  },
+  {
+    id: "allied-contingents",
+    date: "2026-12-06",
+    kind: "Feature",
+    title: "Allied contingents",
+    short: "Allies from another list, where the book allows",
+    summary: "An army whose book allows allies can add a contingent built from another list, checked against its own.",
+    href: "/rules/hail-caesar/once-and-future-king",
+  },
+  {
+    id: "civil-war-at-sea",
+    date: "2026-11-29",
+    kind: "Battles",
+    title: "The Civil War at sea",
+    short: "Hampton Roads, Forts Jackson and Mobile Bay",
+    summary: "Three of the war's sea battles, with their ships on the campaign map.",
+    href: campaignHref("american-civil-war"),
+    art: "/art/battle-of-hampton-roads-3g01752u-cropped-960.jpg",
+  },
+  {
+    id: "commander-portraits",
+    date: "2026-11-29",
+    kind: "Feature",
+    title: "Commanders' portraits",
+    short: "Each general's face beside him in the builder",
+    summary: "The builder now shows each commander's portrait beside him, from Napoleon's marshals to Lee's generals.",
+    href: "/rules/black-powder/clash-of-eagles/france",
+  },
+  {
+    id: "glory-hallelujah",
+    date: "2026-11-28",
+    kind: "New book",
+    title: "Glory Hallelujah!",
+    short: "The American Civil War lists",
+    summary: "Black Powder's American Civil War lists, with their famous formations and generals.",
+    href: "/rules/black-powder/glory-hallelujah",
+    art: "/art/thure-de-thulstrup-l-prang-and-co-battle-of-gettysburg-restoration-by-adam-cuerden-960.jpg",
   },
 ];
 
-/** How long the newest entry is shown for, after which the pill goes until there's another */
+/** How long the newest entry is shown for as the pill, after which it goes until there's another */
 export const NEWS_FRESH_DAYS = 45;
