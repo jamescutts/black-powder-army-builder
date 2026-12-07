@@ -6,7 +6,7 @@
 //  - On install, saves every page (home, each rule set's, My armies, each supplement and army list) and the files those
 //    pages use: scripts, styles, fonts, flags and icons. Files the last version already saved are copied
 //    across rather than downloaded again.
-//  - Pages: from the network when it answers within a few seconds (saving the fresh copy), otherwise the
+//  - Pages: from the network (never the browser's own cache) when it answers within a few seconds (saving the fresh copy), otherwise the
 //    saved copy, so a weak signal at the club doesn't leave you staring at a blank screen.
 //  - In-app navigation (Next's RSC requests): when offline, or slow and the page is saved, it fails the
 //    request on purpose. Next then falls back to loading the whole page, which comes from the saved copy.
@@ -186,6 +186,10 @@ self.addEventListener("fetch", (event) => {
   }
 });
 
+// Pages come with stale-while-revalidate, which lets the browser's own cache hand back the last copy it
+// had and only fetch the new one behind it: after a deploy, a page opened in a new tab would be the old
+// one until refreshed. So the worker always asks the server first ("no-cache" revalidates, which is a
+// cheap 304 when nothing's changed); the saved copy is still there for when it doesn't answer.
 const pathKey = (url) => (url.pathname.length > 1 ? url.pathname.replace(/\/$/, "") : url.pathname);
 const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
@@ -194,7 +198,7 @@ async function page(event, url) {
   const cache = await caches.open(PAGE_CACHE);
   const cached = await cache.match(key);
 
-  const network = fetch(event.request).then(async (res) => {
+  const network = fetch(event.request, { cache: "no-cache" }).then(async (res) => {
     report(true);
     if (res.ok && res.type === "basic" && (res.headers.get("content-type") || "").includes("text/html")) {
       await cache.put(key, res.clone());
@@ -209,13 +213,13 @@ async function page(event, url) {
 
 async function inApp(req, url) {
   const isSaved = !!(await (await caches.open(PAGE_CACHE)).match(pathKey(url)));
-  if (!isSaved) return fetch(req);
+  if (!isSaved) return fetch(req, { cache: "no-cache" });
   if (self.navigator.onLine === false) {
     report(false);
     return Response.error();
   }
   return Promise.race([
-    fetch(req).then(
+    fetch(req, { cache: "no-cache" }).then(
       (res) => (report(true), res),
       () => (failed(req), Response.error())
     ),
