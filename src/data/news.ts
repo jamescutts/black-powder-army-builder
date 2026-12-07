@@ -28,6 +28,17 @@ export interface NewsItem {
 
 export const NEWS: NewsItem[] = [
   {
+    id: "last-argument-of-kings",
+    date: "2026-12-07",
+    kind: "New book",
+    title: "The Last Argument of Kings",
+    short: "13 lists for the wars of 1700-1775",
+    summary:
+      "Black Powder's 18th-century armies, from Marlborough and Frederick the Great to the '45, America and India, built to the book's shares of units, as it has no points.",
+    href: "/rules/black-powder/last-argument-of-kings",
+    art: "/art/the-battle-of-fontenoy-11th-may-1745-960.png",
+  },
+  {
     id: "hail-caesar-and-pike-and-shotte",
     date: "2026-12-06",
     kind: "New rule sets",
