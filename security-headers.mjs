@@ -6,6 +6,11 @@
 // there, and the offline worker keeps copies) and the ArcGIS map tiles under the campaign maps
 const IMAGES = ["https://thumb.wikimedia.org", "https://upload.wikimedia.org", "https://server.arcgisonline.com"];
 
+// Cloudflare Web Analytics: Cloudflare adds its beacon script to each page as it serves it, and the beacon reports
+// the visit (cookieless, no personal data) back to Cloudflare
+const ANALYTICS_SCRIPT = "https://static.cloudflareinsights.com";
+const ANALYTICS_REPORT = "https://cloudflareinsights.com";
+
 /**
  * The Content Security Policy. Scripts may run inline ('unsafe-inline'): the pages are prerendered, so they can't
  * carry a fresh nonce per request, and Next and the layout both put small scripts in the page. What it does stop is
@@ -16,11 +21,11 @@ const IMAGES = ["https://thumb.wikimedia.org", "https://upload.wikimedia.org", "
 function contentSecurityPolicy(dev) {
   return [
     "default-src 'self'",
-    `script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'${dev ? " 'unsafe-eval'" : ""}`,
+    `script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' ${ANALYTICS_SCRIPT}${dev ? " 'unsafe-eval'" : ""}`,
     "style-src 'self' 'unsafe-inline'",
     `img-src 'self' data: blob: ${IMAGES.join(" ")}`,
     "font-src 'self' data:",
-    `connect-src 'self' data: blob: ${IMAGES.join(" ")}${dev ? " ws:" : ""}`,
+    `connect-src 'self' data: blob: ${IMAGES.join(" ")} ${ANALYTICS_REPORT}${dev ? " ws:" : ""}`,
     "worker-src 'self' blob:",
     "manifest-src 'self'",
     "frame-src 'none'",
