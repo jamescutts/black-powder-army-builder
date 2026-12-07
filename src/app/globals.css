@@ -2091,6 +2091,61 @@ a.app-list-row:active {
   letter-spacing: 0.06em;
 }
 
+/* What's new (data/news.ts): a pill over the hero's title, shown once for each visitor, fading in */
+.home-hero-new {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 5px 14px 5px 5px;
+  border-radius: 999px;
+  background: rgba(251, 246, 233, 0.14);
+  box-shadow: inset 0 0 0 1px rgba(251, 246, 233, 0.35);
+  backdrop-filter: blur(4px);
+  color: #fbf6e9;
+  font-size: var(--mantine-font-size-sm);
+  text-decoration: none;
+  animation: home-hero-new-in 500ms ease both;
+  transition: background 150ms ease;
+}
+
+.home-hero-new:hover {
+  background: rgba(251, 246, 233, 0.24);
+}
+
+.home-hero-new:focus-visible {
+  outline: 2px solid #f2ecd6;
+  outline-offset: 2px;
+}
+
+.home-hero-new svg {
+  color: #e0bf74;
+}
+
+.home-hero-new-badge {
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: #e0bf74;
+  color: #33200f;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+@keyframes home-hero-new-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-hero-new {
+    animation: none;
+  }
+}
+
 /* The hero's words on the left and its buttons on the right, level with their foot; stacked on a phone */
 .home-hero-row {
   display: flex;

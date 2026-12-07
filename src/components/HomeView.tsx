@@ -12,6 +12,7 @@ import type { HistoricalArt } from "@/data/types";
 import { campaignHref, HISTORICAL_FORCES_PATH } from "@/lib/forces";
 import { listSaved, LISTS_CHANGED_EVENT } from "@/lib/storage";
 import { RULES_PATH } from "@/data/rulesets";
+import { NEWS, NEWS_FRESH_DAYS, type NewsItem } from "@/data/news";
 
 export interface HomeRuleset {
   id: string;
@@ -68,8 +69,36 @@ const PERIODS: Record<string, { dates: string; span: number }> = {
   "black-powder": { dates: "1700 – 1900", span: 1 },
 };
 
+// The newest entry in data/news.ts is shown once for each visitor: remembered here once it has been
+const NEWS_SEEN_KEY = "ab-news-seen";
+
+/**
+ * The newest news, while it's fresh and until this browser has been shown it. It's marked as seen as soon as it
+ * shows, so it's there for this visit and gone on the next; read after mount, so it never flashes up for someone
+ * who's seen it.
+ */
+function useNews(): NewsItem | null {
+  const [item, setItem] = useState<NewsItem | null>(null);
+  useEffect(() => {
+    const latest = NEWS[0];
+    if (!latest || Date.now() - Date.parse(latest.date) > NEWS_FRESH_DAYS * 86_400_000) return;
+    const show = () => {
+      try {
+        if (localStorage.getItem(NEWS_SEEN_KEY) === latest.id) return;
+        localStorage.setItem(NEWS_SEEN_KEY, latest.id);
+      } catch {
+        return;
+      }
+      setItem(latest);
+    };
+    show();
+  }, []);
+  return item;
+}
+
 function Hero({ savedCount, rulesets }: { savedCount: number; rulesets: HomeRuleset[] }) {
   const [src, setSrc] = useState(HERO.large);
+  const news = useNews();
   // The timeline's period under the pointer (or keyboard focus): its painting fades in behind the hero. The
   // paintings are only fetched once the timeline is first reached for, not with the page.
   const [shown, setShown] = useState<string | null>(null);
@@ -110,6 +139,13 @@ function Hero({ savedCount, rulesets }: { savedCount: number; rulesets: HomeRule
         {/* The words on the left, the way in on the right, level with the foot of them */}
         <div className="home-hero-row">
           <Stack className="home-hero-body" gap="md">
+            {news && (
+              <Link href={news.href} className="home-hero-new">
+                <span className="home-hero-new-badge">New</span>
+                {news.title}
+                <IconArrowRight size={15} aria-hidden />
+              </Link>
+            )}
             <Text className="home-hero-kicker" fw={600} size="sm" tt="uppercase">
               Tabletop wargame army lists
             </Text>
