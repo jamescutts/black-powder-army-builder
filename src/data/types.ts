@@ -755,6 +755,11 @@ export interface Nation {
    * Not currently enforced or buildable in the roster builder — shown for reference only.
    */
   alliesRules?: AlliesRule[];
+  /**
+   * Offered as an ally only where another list's rule names it, never under an open "any allied list" rule:
+   * a book's lone enemy list, e.g. Russia in A Clash of Eagles, whose other lists all marched with Napoleon
+   */
+  allyOnlyWhenNamed?: boolean;
 }
 
 /**

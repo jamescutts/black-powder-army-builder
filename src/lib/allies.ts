@@ -9,22 +9,24 @@ import { nationForPeriod } from "@/lib/periods";
  * the main list's `alliesRules` deciding which lists may join and how much of the army they may be.
  */
 
-/** The rule a list joins under: the first naming it, else the first open to any list */
+/** The rule a list joins under: the first naming it, else the first open to any list (unless it must be named) */
 export function allyRuleFor(nation: Nation, allyId: string): AlliesRule | undefined {
   const rules = nation.alliesRules ?? [];
-  return rules.find((r) => r.nationIds?.includes(allyId)) ?? rules.find((r) => !r.nationIds?.length);
+  const named = rules.find((r) => r.nationIds?.includes(allyId));
+  if (named || getNation(allyId)?.allyOnlyWhenNamed) return named;
+  return rules.find((r) => !r.nationIds?.length);
 }
 
 /**
  * The lists the army may take allies from: those its rules name, and, where a rule is open to any list ("any one
- * allied list"), every other list of the same book
+ * allied list"), every other list of the same book but those that join only where named (an enemy list)
  */
 export function allyChoices(nation: Nation): Nation[] {
   const rules = nation.alliesRules ?? [];
   const named = new Set(rules.flatMap((r) => r.nationIds ?? []));
   const open = rules.some((r) => !r.nationIds?.length);
   return nations.filter(
-    (n) => n.id !== nation.id && (named.has(n.id) || (open && n.supplementId === nation.supplementId))
+    (n) => n.id !== nation.id && (named.has(n.id) || (open && n.supplementId === nation.supplementId && !n.allyOnlyWhenNamed))
   );
 }
 
