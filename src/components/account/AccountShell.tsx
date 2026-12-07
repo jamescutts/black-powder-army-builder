@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { usePathname, useRouter } from "next/navigation";
-import { Container, Stack, Text, Title } from "@mantine/core";
+import { Container, Group, Stack, Text, Title } from "@mantine/core";
 import {
   IconArrowUpRight,
   IconLayoutDashboard,
@@ -116,24 +116,30 @@ function ArmiesLink() {
 export function AccountSection({
   title,
   intro,
+  action,
   children,
 }: {
   title: string;
   intro?: React.ReactNode;
+  /** A button across from the title */
+  action?: React.ReactNode;
   children: React.ReactNode;
 }) {
   return (
     <Stack gap="md">
-      <Stack gap={2}>
-        <Title order={2} fz="h3" c="brown.8">
-          {title}
-        </Title>
-        {intro && (
-          <Text size="sm" c="dimmed">
-            {intro}
-          </Text>
-        )}
-      </Stack>
+      <Group justify="space-between" align="flex-start" gap="md" wrap="nowrap">
+        <Stack gap={2}>
+          <Title order={2} fz="h3" c="brown.8">
+            {title}
+          </Title>
+          {intro && (
+            <Text size="sm" c="dimmed">
+              {intro}
+            </Text>
+          )}
+        </Stack>
+        {action}
+      </Group>
       {children}
     </Stack>
   );
