@@ -210,13 +210,13 @@ function HowItWorks({ rulesets, armies }: { rulesets: HomeRuleset[]; armies: Hom
   const picked = rulesets.find((r) => r.id === "black-powder") ?? rulesets[0];
   return (
     <>
-      <BandHeading kicker="How it works" title="From the book to the table">
-        Army Builder holds the army lists from the books, so you pick units rather than add them up.
+      <BandHeading kicker="How it works" title="Four steps to an army ready to play">
+        No spreadsheets or sums. Choose your units and Army Builder keeps track of the points and the rules for you.
       </BandHeading>
       <div className="how-steps">
         <Step
           n={1}
-          title="Pick a rule set and book"
+          title="Pick your rules"
           art={
             <div className="how-stack">
               {rulesets.map((r) => (
@@ -228,7 +228,7 @@ function HowItWorks({ rulesets, armies }: { rulesets: HomeRuleset[]; armies: Hom
             </div>
           }
         >
-          Choose the rules you play, then the supplement your army comes from.
+          Hail Caesar, Pike &amp; Shotte or Black Powder, then the war you want to fight.
         </Step>
         <Step
           n={2}
@@ -247,7 +247,7 @@ function HowItWorks({ rulesets, armies }: { rulesets: HomeRuleset[]; armies: Hom
             </div>
           }
         >
-          Each army list is the book&apos;s own: its brigades, its units and their points.
+          Every army comes with its own brigades, units and points, ready to pick from.
         </Step>
         <Step
           n={3}
@@ -279,7 +279,7 @@ function HowItWorks({ rulesets, armies }: { rulesets: HomeRuleset[]; armies: Hom
             </div>
           }
         >
-          Your points add up as you add units, and anything the book doesn&apos;t allow is flagged, with why.
+          Points add up as you go, and anything that breaks the army&apos;s limits is flagged, with why.
         </Step>
         <Step
           n={4}
