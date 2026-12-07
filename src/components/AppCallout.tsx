@@ -82,12 +82,18 @@ function InstallStepsModal({ opened, onClose }: { opened: boolean; onClose: () =
  * The install button, where the browser can install from the page: one click on Chrome, Edge and the
  * like, the step-by-step guide on Apple's browsers. Nothing elsewhere.
  */
-function InstallButton({ size = "md" }: { size?: "sm" | "md" }) {
+function InstallButton({ size = "md", ink }: { size?: "sm" | "md"; ink?: boolean }) {
   const { mode, install, help } = useInstallApp();
   if (!mode) return null;
   return (
     <>
-      <Button color="brown.7" size={size} leftSection={<IconDownload size={size === "sm" ? 16 : 18} />} onClick={install}>
+      <Button
+        color="brown.7"
+        size={size}
+        className={ink ? "home-hero-primary" : undefined}
+        leftSection={<IconDownload size={size === "sm" ? 16 : 18} />}
+        onClick={install}
+      >
         {mode === "prompt" ? "Install the app" : "Show me how to install"}
       </Button>
       {help}
@@ -149,47 +155,50 @@ function PhonePreview({ armies }: { armies: HomeArmy[] }) {
 /**
  * The browser home page's case for the app, shown rather than described: a phone with the app's home page
  * in it beside three short reasons to install, the install button (where the browser can install from
- * here) and a link to every device's steps.
+ * here) and a link to every device's steps. `tone="ink"` lights its text for a dark band.
  */
-export function AppCallout({ armies }: { armies: HomeArmy[] }) {
+export function AppCallout({ armies, tone }: { armies: HomeArmy[]; tone?: "ink" }) {
   const [stepsOpen, setStepsOpen] = useState(false);
+  const ink = tone === "ink";
+  const heading = ink ? "#fbf6e9" : "brown.8";
+  const muted = ink ? "rgba(247, 241, 225, 0.72)" : "dimmed";
   return (
-    <Grid gap="xl" align="center">
+    <Grid gap="xl" align="center" className="app-callout" data-tone={tone}>
       <Grid.Col span={{ base: 12, sm: 5 }} order={{ base: 2, sm: 1 }}>
         <PhonePreview armies={armies} />
       </Grid.Col>
       <Grid.Col span={{ base: 12, sm: 7 }} order={{ base: 1, sm: 2 }}>
         <Stack gap="md">
           <Stack gap={6}>
-            <Text size="xs" c="dimmed" fw={600} tt="uppercase">
+            <Text size="xs" c={ink ? "#e0bf74" : "dimmed"} fw={600} tt="uppercase">
               The app
             </Text>
-            <Title order={2} c="brown.8">
+            <Title order={2} c={heading}>
               Take it to the table
             </Title>
-            <Text style={{ lineHeight: 1.6 }} maw="52ch">
+            <Text style={{ lineHeight: 1.6 }} maw="52ch" c={ink ? "rgba(247, 241, 225, 0.88)" : undefined}>
               Install Army Builder and your armies are on your phone, tablet or computer, signal or not.
             </Text>
           </Stack>
           <Stack gap={10}>
             {FEATURES.map((f) => (
               <Group key={f.title} gap="sm" wrap="nowrap">
-                <ThemeIcon variant="light" color="brown" size={30} radius="xl">
+                <ThemeIcon variant="light" color={ink ? "#e0bf74" : "brown"} size={30} radius="xl">
                   {f.icon}
                 </ThemeIcon>
-                <Text fw={600} c="brown.8">
+                <Text fw={600} c={heading}>
                   {f.title}
                 </Text>
               </Group>
             ))}
           </Stack>
           <Group gap="md" align="center">
-            <InstallButton />
-            <Anchor component="button" type="button" c="brown.7" size="sm" onClick={() => setStepsOpen(true)}>
+            <InstallButton ink={ink} />
+            <Anchor component="button" type="button" c={ink ? "#e0bf74" : "brown.7"} size="sm" onClick={() => setStepsOpen(true)}>
               How to install on your device
             </Anchor>
           </Group>
-          <Text size="sm" c="dimmed" maw="52ch" className="app-callout-no-store">
+          <Text size="sm" c={muted} maw="52ch" className="app-callout-no-store">
             <IconWorld size={16} aria-hidden />
             {NO_STORE_NOTE}
           </Text>

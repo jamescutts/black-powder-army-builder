@@ -1,5 +1,4 @@
 import {
-  supplements,
   nations,
   getNation,
   getNationsForSupplement,
@@ -39,12 +38,6 @@ const FEATURED_ARMIES = [
 // Counts and supplement summaries are worked out here, on the server, so the home page
 // doesn't send every army list to the browser.
 export default function HomePage() {
-  const counts = {
-    rulesets: RULESETS.length,
-    supplements: supplements.length,
-    armies: nations.length,
-    unitTypes: nations.reduce((sum, n) => sum + n.units.length, 0),
-  };
   // Each rule set's books with army lists first, in date order, then the official books still to come, in date
   // order too, marked as coming
   const supplementSummaries: HomeSupplement[] = RULESETS.flatMap((r) =>
@@ -108,7 +101,6 @@ export default function HomePage() {
       }
       browser={
         <HomeView
-          counts={counts}
           rulesets={rulesets}
           supplements={supplementSummaries}
           armies={armies}

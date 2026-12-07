@@ -79,7 +79,7 @@ export function CampaignCard({ c }: { c: CampaignSummary }) {
 }
 
 /** A campaign's two sides, as rows of their nations' flags with "against" between them */
-function CampaignSides({ sides }: { sides: NonNullable<HistoricalCampaign["sides"]> }) {
+export function CampaignSides({ sides }: { sides: NonNullable<HistoricalCampaign["sides"]> }) {
   return (
     <div className="campaign-sides">
       {sides.map((side, i) => (
