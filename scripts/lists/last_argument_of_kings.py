@@ -249,14 +249,32 @@ class Army:
         return nation
 
 
+def portrait(file, title, artist, date=None, focus="50% 20%"):
+    """A public-domain portrait from Wikimedia Commons, by its file's name, served from public/portraits at 250px
+    under the name scripts/localise-images.mjs gives it; `page` credits it"""
+    import re
+    import unicodedata
+    from urllib.parse import quote
+    stem = unicodedata.normalize("NFKD", file.rsplit(".", 1)[0])
+    stem = re.sub(r"[^a-z0-9]+", "-", "".join(c for c in stem if not unicodedata.combining(c)).lower()).strip("-")
+    p = {"src": f"/portraits/{stem}-250.jpg", "title": title, "artist": artist,
+         "page": "https://commons.wikimedia.org/wiki/File:" + quote(file.replace(" ", "_")), "focus": focus}
+    if date:
+        p["date"] = date
+    return p
+
+
 def rated(label, rating, note=None):
     return {"label": f"{label} (Staff Rating {rating}{f', {note}' if note else ''})", "cost": 0, "staffRating": rating}
 
 
-def famous(name, rating, rules, dates=None):
+def famous(name, rating, rules, dates=None, picture=None):
     when = f", {dates} only" if dates else ""
-    return {"label": f"{name} (Staff Rating {rating}{when})", "cost": 0, "staffRating": rating, "famous": True,
-            "name": name, "special": list(rules)}
+    v = {"label": f"{name} (Staff Rating {rating}{when})", "cost": 0, "staffRating": rating, "famous": True,
+         "name": name, "special": list(rules)}
+    if picture:
+        v["portrait"] = picture
+    return v
 
 
 EXCELLENT = lambda: rated("Excellent Commander", 9)
@@ -281,32 +299,33 @@ BRITAIN, FRANCE = "/flags/britain-1707.svg", "/flags/france-bourbon.svg"
 MARLBOROUGH = famous("The Duke of Marlborough", 9, [
     "Strategic Genius: in the first turn he joins any one brigade, which takes three moves without rolling for its order",
     "Important Individual: never leads a unit into mêlée or joins one; if he's killed or captured the allies can do no better than a draw",
-], "1704-1711")
+], "1704-1711", portrait("1st Duke of Marlborough.jpg", "John Churchill, 1st Duke of Marlborough", "Godfrey Kneller", "1702", "50% 14%"))
 CHARLES_XII = famous("King Charles XII", 9, [
     "Inspirational Bravery: units within 12\" of him get +1 on Break tests; he must join the brigade furthest forward, and its units when they charge, if he can reach them",
     "Courageous Fighter: +2 combat resolution for a unit he joins",
-], "1700-1718")
+], "1700-1718", portrait("David von Krafft - King Charles XII of Sweden.jpg", "Charles XII of Sweden", "David von Krafft", focus="50% 22%"))
 PETER = famous("Peter the Great", 9, [
     "Master Strategist: as commander-in-chief he may place one piece of terrain up to 12\" x 12\" (a hill, a marsh, a village, not a castle or redoubt) anywhere outside the enemy's deployment area",
-], "1700-1730")
+], "1700-1730", portrait("D'après J.-M. Nattier, Portrait de Pierre Ier (1717–1725, château de Versailles).jpg", "Peter the Great", "workshop of Jean-Marc Nattier", "1717", "50% 26%"))
 EUGENE = famous("Prince Eugene of Savoy", 9, [
     "Inspirational: a unit he joins rallies and recovers a casualty without a roll (his last action of the turn)",
     "Reckless: he joins and leads the charge of any unit within 12\" of him that declares one (+1 combat resolution); if it's destroyed, so is he",
-], "1690-1738")
+], "1690-1738", portrait("Prince Eugene of Savoy - Kupetzky.jpg", "Prince Eugene of Savoy", "Jan Kupecký", "1717", "50% 18%"))
 SAXE = famous("Marshal Maurice de Saxe", 9, [
     "A Redoubtable Foe: as commander-in-chief he may place one redoubt (for a battalion and a gun) for every two brigades, in his deployment zone",
     "Dropsy: may not join a mêlée or give a Follow Me order",
-], "1742-1748")
+], "1742-1748", portrait("Maurice de Saxe (1696-1750) 1.jpg", "Maurice de Saxe, Marshal of France", "after Jean-Étienne Liotard", focus="50% 14%"))
 FREDERICK = famous("Frederick the Great", 9, [
     "Always the commander-in-chief of a Prussian army",
     "Discipline and Obedience: each turn his first order fails only on a blunder (double 6), his second on 11 or more and his third on 10 or more; after that he orders as Staff Rating 9 (the -1 for each 12\" still applies)",
-])
+], picture=portrait("Friedrich Zweite Alt.jpg", "Frederick the Great", "Anton Graff", "1781", "50% 18%"))
 CHARLIE = famous("Bonnie Prince Charlie", 7, [
     "Too often overruled by his council to be an effective commander",
-])
+], picture=portrait("Allan Ramsay - Prince Charles Edward Stuart, 1720 - 1788. Eldest Son of Prince James Francis Edward Stuart - PG 3762 - National Galleries of Scotland.jpg",
+                    "Prince Charles Edward Stuart", "Allan Ramsay", "1745", "50% 22%"))
 PONTIAC = famous("Chief Pontiac of the Ottawa", 7, [
     "The only Native American leader who can command the army as its commander-in-chief",
-], "1763-1766")
+], "1763-1766", portrait("Pontiac-chief-artist-impression-414px.jpg", "Pontiac (an artist's impression: no portrait of him from life survives)", "unknown artist", focus="50% 30%"))
 
 HOLCROFT_BLOOD = ("Colonel Holcroft Blood (1704-1711): a gun or battery of light guns in base contact with him may always "
                   "move, whatever is rolled for its brigade, and cross the Nebel or other rough going (at half pace, and "
