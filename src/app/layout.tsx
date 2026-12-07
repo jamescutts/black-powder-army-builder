@@ -30,6 +30,12 @@ export const metadata: Metadata = {
   openGraph: { ...siteOpenGraph, url: undefined },
 };
 
+// Cloudflare Web Analytics' site token for builder.shakosandsprues.com (public: it's in every page). The beacon
+// counts visits without cookies or personal data; security-headers.mjs lets it load and report. Only in a
+// production build, so `next dev` visits aren't counted.
+const ANALYTICS_TOKEN = "c3f403d4724b4a42b27ac4071a251d66";
+const ANALYTICS = process.env.NODE_ENV === "production";
+
 // Browser chrome on phones matches the header band
 export const viewport: Viewport = {
   themeColor: "#33200f",
@@ -47,6 +53,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script dangerouslySetInnerHTML={{ __html: MARK_APP_MODE }} />
         <script dangerouslySetInnerHTML={{ __html: MARK_OFFLINE }} />
         <script dangerouslySetInnerHTML={{ __html: CATCH_INSTALL_PROMPT }} />
+        {ANALYTICS && (
+          <script
+            type="module"
+            defer
+            src="https://static.cloudflareinsights.com/beacon.min.js"
+            data-cf-beacon={JSON.stringify({ token: ANALYTICS_TOKEN })}
+          />
+        )}
       </head>
       <body>
         <MantineProvider theme={theme} defaultColorScheme="light" forceColorScheme="light">
