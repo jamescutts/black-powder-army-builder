@@ -1512,30 +1512,29 @@ button.add-row:focus-visible {
   }
 }
 
-/* Sign in, or your account once signed in: a button beside search, matching it */
+/* Sign in, or your account once signed in: a button beside search, filled in the header's cream so it
+   stands apart from search's outline */
 .site-header .site-account-button {
   display: inline-flex;
   align-items: center;
   gap: 6px;
   flex-shrink: 0;
   height: 34px;
-  padding: 0 10px;
+  padding: 0 12px;
   border-radius: var(--mantine-radius-md);
-  color: #f2ecd6;
-  border: 1px solid rgba(242, 236, 214, 0.28);
-  background: rgba(242, 236, 214, 0.06);
+  color: #33200f;
+  border: 1px solid #f2ecd6;
+  background: #f2ecd6;
   font-size: var(--mantine-font-size-sm);
+  font-weight: 600;
   text-decoration: none;
   white-space: nowrap;
 }
 
 .site-header .site-account-button:hover,
 .site-header .site-account-button[data-active] {
-  background: rgba(242, 236, 214, 0.14);
-}
-
-.site-header .site-account-button[data-active] {
-  border-color: rgba(242, 236, 214, 0.55);
+  background: #fffaf0;
+  border-color: #fffaf0;
 }
 
 .site-header .site-account-button:focus-visible {
