@@ -2294,15 +2294,23 @@ a.app-list-row:active {
   white-space: nowrap;
 }
 
-/* The not-affiliated line under the rule set cards */
+/* The not-affiliated line under the rule set cards: the app's red disclaimer card (.app-fan-card), on one line */
 .home-unofficial {
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 10px;
+  margin-top: var(--mantine-spacing-lg);
+  padding: 10px 14px;
 }
 
 .home-unofficial svg {
   flex-shrink: 0;
+  color: #7a2318;
+}
+
+.home-unofficial b {
+  color: #7a2318;
+  font-family: var(--font-heading), Georgia, serif;
 }
 
 /* A rule set card's books, as links above the card's own (see .saved-list-link) */

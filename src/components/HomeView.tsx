@@ -447,14 +447,15 @@ export function HomeView({
             <RulesetCard key={r.id} r={r} books={supplements.filter((s) => s.ruleset === r.id)} />
           ))}
         </SimpleGrid>
-        {/* A word where Warlord Games' rule sets are named; the full disclaimer is in the footer */}
-        <Text size="sm" c="dimmed" mt="lg" className="home-unofficial">
-          <IconInfoCircle size={16} aria-hidden />
-          <span>
-            Army Builder is an unofficial fan tool, not affiliated with Warlord Games. You&apos;ll still need the books to
-            play.
-          </span>
-        </Text>
+        {/* A word where Warlord Games' rule sets are named, in the red of the app's disclaimer card; the full
+            disclaimer is in the footer */}
+        <div className="app-fan-card home-unofficial">
+          <IconInfoCircle size={18} aria-hidden />
+          <p className="app-fan-card-text">
+            <b>Unofficial fan tool.</b> Army Builder isn&apos;t affiliated with Warlord Games, and you&apos;ll still need
+            the books to play.
+          </p>
+        </div>
       </Band>
 
       {/* What the installed app gets you, and how to install it */}
