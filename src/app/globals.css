@@ -2377,6 +2377,11 @@ a.app-list-row:active {
   color: var(--mantine-color-brown-6);
 }
 
+/* On the home page's dark band, in the band's gold, as the brown would be lost in the ink */
+.app-callout[data-tone="ink"] .app-callout-no-store svg {
+  color: #e0bf74;
+}
+
 /* The note under every device's steps in the app callout's How to install pop-up */
 .app-callout-note {
   border-top: 1px solid #e6dcc4;
