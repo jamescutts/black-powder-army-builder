@@ -2241,45 +2241,19 @@ a.app-list-row:active {
   max-width: 52ch;
 }
 
-/* The painting, with the roster lying across it */
+/* The roster lying on a plain parchment mat, a shade darker than the band, as if on the table */
 .how-stage {
-  position: relative;
-  isolation: isolate;
   margin: 0;
   min-height: 460px;
   display: flex;
   align-items: center;
   justify-content: center;
   padding: 48px 32px;
+  border: 1px solid rgba(107, 61, 23, 0.18);
   border-radius: var(--mantine-radius-lg);
-  overflow: hidden;
-  background: #33200f;
-  box-shadow: 0 24px 50px -24px rgba(51, 32, 15, 0.6);
-}
-
-.how-stage-art {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  z-index: -2;
-}
-
-.how-stage::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  background: linear-gradient(160deg, rgba(33, 20, 10, 0.25) 0%, rgba(33, 20, 10, 0.65) 100%);
-}
-
-.how-stage-credit {
-  position: absolute;
-  right: 12px;
-  bottom: 8px;
-  font-size: 12px;
-  color: rgba(247, 241, 225, 0.7);
+  background:
+    radial-gradient(70% 60% at 50% 45%, rgba(255, 250, 238, 0.55), transparent 75%),
+    rgba(107, 61, 23, 0.1);
 }
 
 .how-roster {
@@ -2288,7 +2262,7 @@ a.app-list-row:active {
   border-radius: 10px;
   background: #fbf7ec;
   color: #33200f;
-  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.5);
+  box-shadow: 0 2px 4px rgba(51, 32, 15, 0.1), 0 24px 48px -12px rgba(51, 32, 15, 0.45);
   transform: rotate(2deg);
   font-size: 15px;
 }
@@ -2323,6 +2297,48 @@ a.app-list-row:active {
 
 .how-roster-body {
   padding: 6px 16px 16px;
+}
+
+/* The army commander, with his portrait, as the builder lists him */
+.how-roster-commander {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(107, 61, 23, 0.25);
+}
+
+.how-roster-commander img {
+  flex-shrink: 0;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: 50% 20%;
+  box-shadow: 0 0 0 2px #c99a3c;
+}
+
+.how-roster-commander span:nth-child(2) {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.how-roster-commander b {
+  font-family: var(--font-heading), Georgia, serif;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.how-roster-commander small {
+  font-size: 13px;
+  color: #6b5a44;
+}
+
+.how-roster-points {
+  font-variant-numeric: tabular-nums;
 }
 
 .how-roster-brigade {

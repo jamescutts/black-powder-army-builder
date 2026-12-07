@@ -228,7 +228,7 @@ function BandHeading({ kicker, title, children, link }: { kicker: string; title:
   );
 }
 
-/* ---- How it works: the steps beside an army as the builder shows it, on a painting of its war ---- */
+/* ---- How it works: the steps beside an army as the builder shows it ---- */
 
 // A few lines of a real French 1812 army from A Clash of Eagles, with its units' points from the list, and the
 // issue the builder raises for it: a Heavy Cavalry Brigade with only one Infantry Brigade
@@ -238,9 +238,15 @@ const SAMPLE_ROSTER = [
   { brigade: "Heavy Cavalry Brigade", units: [{ name: "Cuirassier", n: 2, points: 116 }] },
 ];
 const SAMPLE_ISSUE = "Heavy Cavalry Brigade: Requires at least 2 × Infantry Brigade (have 1)";
-const SAMPLE_TOTAL = SAMPLE_ROSTER.flatMap((b) => b.units).reduce((sum, u) => sum + u.points, 0);
-// Its book's painting behind it
-const SAMPLE_ART = ARTWORK["clash-of-eagles"];
+// Its army commander, as the list has him, with his portrait from the site's own (data/commander-portraits.json)
+const SAMPLE_COMMANDER = {
+  name: "Marshal Davout",
+  rating: "Staff Rating 9",
+  points: 150,
+  portrait: "/portraits/louis-nicolas-davout-250.jpg",
+};
+const SAMPLE_TOTAL =
+  SAMPLE_COMMANDER.points + SAMPLE_ROSTER.flatMap((b) => b.units).reduce((sum, u) => sum + u.points, 0);
 
 const STEPS: { title: string; body: ReactNode }[] = [
   { title: "Pick your rules", body: "Hail Caesar, Pike & Shotte or Black Powder, then the war you want to fight." },
@@ -277,6 +283,14 @@ function SampleRoster() {
         <small>{SAMPLE_ARMY.list}</small>
       </div>
       <div className="how-roster-body">
+        <div className="how-roster-commander">
+          <img src={SAMPLE_COMMANDER.portrait} alt="" />
+          <span>
+            <b>{SAMPLE_COMMANDER.name}</b>
+            <small>Army commander · {SAMPLE_COMMANDER.rating}</small>
+          </span>
+          <span className="how-roster-points">{SAMPLE_COMMANDER.points}</span>
+        </div>
         {SAMPLE_ROSTER.map((b) => (
           <div key={b.brigade}>
             <div className="how-roster-brigade">{b.brigade}</div>
@@ -327,15 +341,9 @@ function HowItWorks() {
           ))}
         </ol>
       </div>
-      <figure className="how-stage">
-        {SAMPLE_ART && <img src={SAMPLE_ART.src} alt="" className="how-stage-art" loading="lazy" />}
+      <div className="how-stage">
         <SampleRoster />
-        {SAMPLE_ART && (
-          <figcaption className="how-stage-credit">
-            {SAMPLE_ART.title}, {SAMPLE_ART.artist}
-          </figcaption>
-        )}
-      </figure>
+      </div>
     </div>
   );
 }
