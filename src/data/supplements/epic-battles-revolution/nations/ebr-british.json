@@ -1,0 +1,949 @@
+{
+  "id": "ebr-british",
+  "name": "The British Army",
+  "blurb": "The King's army at Epic scale: Guards, grenadiers, redcoats and Highlanders, Hessians and their jägers, Loyalist provincials and militia, Indian warbands, light dragoons and the Royal Artillery.",
+  "flagFile": "/flags/britain-1707.svg",
+  "units": [
+    {
+      "id": "ebb-cinc",
+      "name": "Commander-in-Chief",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Average Commander (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8
+        },
+        {
+          "label": "Excellent Commander (Staff Rating 9)",
+          "cost": 0,
+          "staffRating": 9
+        },
+        {
+          "label": "Poor Commander (Staff Rating 7)",
+          "cost": 0,
+          "staffRating": 7
+        },
+        {
+          "label": "Idiot Commander (Staff Rating 6)",
+          "cost": 0,
+          "staffRating": 6
+        },
+        {
+          "label": "Lieutenant-General Charles, Earl Cornwallis (Staff Rating 9)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Lieutenant-General Charles, Earl Cornwallis",
+          "special": [
+            "Any unit he is in base contact with gains Elite 4+ to recover from disorder"
+          ]
+        },
+        {
+          "label": "Lieutenant-General Sir William Howe (Staff Rating 9)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Lieutenant-General Sir William Howe",
+          "special": [
+            "Timid: -1 to his Staff Rating when ordering a charge against the enemy, +1 to any order to retreat away from it"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ebb-commander",
+      "name": "Brigade Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Average Commander (Staff Rating 8)",
+          "cost": 80,
+          "staffRating": 8
+        },
+        {
+          "label": "Excellent Commander (Staff Rating 9)",
+          "cost": 90,
+          "staffRating": 9
+        },
+        {
+          "label": "Poor Commander (Staff Rating 7)",
+          "cost": 70,
+          "staffRating": 7
+        },
+        {
+          "label": "Idiot Commander (Staff Rating 6)",
+          "cost": 60,
+          "staffRating": 6
+        },
+        {
+          "label": "Lieutenant-General Charles, Earl Cornwallis (Staff Rating 9)",
+          "cost": 95,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Lieutenant-General Charles, Earl Cornwallis",
+          "special": [
+            "Any unit he is in base contact with gains Elite 4+ to recover from disorder"
+          ]
+        },
+        {
+          "label": "Lieutenant-General Sir William Howe (Staff Rating 9)",
+          "cost": 90,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Lieutenant-General Sir William Howe",
+          "special": [
+            "Timid: -1 to his Staff Rating when ordering a charge against the enemy, +1 to any order to retreat away from it"
+          ]
+        },
+        {
+          "label": "Colonel Banastre Tarleton (Staff Rating 8)",
+          "cost": 90,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Colonel Banastre Tarleton",
+          "special": [
+            "Staff Rating 9 when giving a charge or 'Follow me!' order",
+            "Any unit he leads into melee gains Tough Fighters"
+          ]
+        },
+        {
+          "label": "Friedrich, Baron von Riedesel (Staff Rating 8)",
+          "cost": 95,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Friedrich, Baron von Riedesel",
+          "special": [
+            "All infantry units in his brigade gain Superbly Drilled"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ebb-guards",
+      "name": "British Guards",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "7",
+      "shooting": "3",
+      "morale": "3",
+      "stamina": "3",
+      "special": [
+        "Elite 4+",
+        "Ferocious Charge"
+      ],
+      "cost": 50
+    },
+    {
+      "id": "ebb-grenadiers",
+      "name": "British Grenadiers",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "7",
+      "shooting": "3",
+      "morale": "3",
+      "stamina": "3",
+      "special": [
+        "Elite 4+",
+        "Tough Fighters"
+      ],
+      "cost": 47
+    },
+    {
+      "id": "ebb-line",
+      "name": "British Line Infantry",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 37
+    },
+    {
+      "id": "ebb-light",
+      "name": "British Light Infantry",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Rifled Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Sharpshooters",
+        "May skirmish"
+      ],
+      "cost": 39
+    },
+    {
+      "id": "ebb-light-skirmishers",
+      "name": "British Light Infantry Skirmishers",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Rifled Musket",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Sharpshooters",
+        "Skirmishers",
+        "Small"
+      ],
+      "cost": 31
+    },
+    {
+      "id": "ebb-highlanders",
+      "name": "Highlanders",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "7",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Tough Fighters"
+      ],
+      "cost": 38
+    },
+    {
+      "id": "ebb-loyalist",
+      "name": "Loyalist Infantry",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "5",
+      "stamina": "3",
+      "cost": 32
+    },
+    {
+      "id": "ebb-loyalist-rifles",
+      "name": "Loyalist Riflemen",
+      "category": "Infantry",
+      "type": "Irregular Infantry",
+      "armament": "Rifled Musket",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Skirmishers",
+        "Small"
+      ],
+      "cost": 28
+    },
+    {
+      "id": "ebb-loyalist-militia",
+      "name": "Loyalist Militia",
+      "category": "Infantry",
+      "type": "Irregular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "4",
+      "shooting": "3",
+      "morale": "5",
+      "stamina": "3",
+      "special": [
+        "Unreliable",
+        "Wavering"
+      ],
+      "cost": 21
+    },
+    {
+      "id": "ebb-hessian",
+      "name": "Hessian Infantry",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "First Fire",
+        "Reliable"
+      ],
+      "cost": 41
+    },
+    {
+      "id": "ebb-hessian-grenadiers",
+      "name": "Hessian Grenadiers",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "7",
+      "shooting": "3",
+      "morale": "3",
+      "stamina": "3",
+      "special": [
+        "Elite 4+",
+        "Tough Fighters"
+      ],
+      "cost": 48
+    },
+    {
+      "id": "ebb-jagers",
+      "name": "Hessian Jägers",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Rifled Musket",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Sharpshooters",
+        "Skirmishers",
+        "Small"
+      ],
+      "cost": 31
+    },
+    {
+      "id": "ebb-indians",
+      "name": "Indian Warband",
+      "category": "Infantry",
+      "type": "Irregular Infantry",
+      "armament": "Musket & Tomahawk",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Sharpshooters",
+        "Skirmishers",
+        "Small"
+      ],
+      "cost": 25
+    },
+    {
+      "id": "ebb-light-cav",
+      "name": "Regular Light Cavalry",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Sabre",
+      "handToHand": "4",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Marauders",
+        "Small"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "ebb-light-cav-tiny",
+      "name": "Regular Light Cavalry (Tiny)",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Sabre",
+      "handToHand": "3",
+      "morale": "4",
+      "stamina": "1",
+      "special": [
+        "Marauders",
+        "Tiny"
+      ],
+      "cost": 22
+    },
+    {
+      "id": "ebb-loyalist-cav",
+      "name": "Loyalist Light Cavalry",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Sabre",
+      "handToHand": "4",
+      "morale": "5",
+      "stamina": "2",
+      "special": [
+        "Marauders",
+        "Small"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "ebb-mounted-rifles",
+      "name": "Mounted Riflemen",
+      "category": "Cavalry",
+      "type": "Irregular Cavalry",
+      "armament": "Rifled Musket",
+      "handToHand": "2",
+      "shooting": "2",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Marauders",
+        "Mounted Infantry",
+        "Small",
+        "Must dismount to fire"
+      ],
+      "cost": 36
+    },
+    {
+      "id": "ebb-light-art",
+      "name": "Light Artillery Battery",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "Light Smoothbore Artillery",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Range 18\""
+      ],
+      "cost": 23
+    },
+    {
+      "id": "ebb-medium-art",
+      "name": "Medium Artillery Battery",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "Medium Smoothbore Artillery",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Range 24\""
+      ],
+      "cost": 27
+    },
+    {
+      "id": "ebb-howitzer",
+      "name": "Howitzer Battery",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "Howitzer",
+      "handToHand": "1",
+      "shooting": "2-2-2",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Range 18\""
+      ],
+      "cost": 25
+    }
+  ],
+  "brigades": [
+    {
+      "id": "ebb-brigade",
+      "name": "Brigade",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "ebb-commander",
+      "slots": [
+        {
+          "label": "Infantry",
+          "unitIds": [
+            "ebb-guards",
+            "ebb-grenadiers",
+            "ebb-line",
+            "ebb-light",
+            "ebb-light-skirmishers",
+            "ebb-highlanders",
+            "ebb-loyalist",
+            "ebb-loyalist-rifles",
+            "ebb-loyalist-militia",
+            "ebb-hessian",
+            "ebb-hessian-grenadiers",
+            "ebb-jagers",
+            "ebb-indians"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Cavalry",
+          "unitIds": [
+            "ebb-light-cav",
+            "ebb-light-cav-tiny",
+            "ebb-loyalist-cav",
+            "ebb-mounted-rifles"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Artillery",
+          "unitIds": [
+            "ebb-light-art",
+            "ebb-medium-art",
+            "ebb-howitzer"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "options": [
+        {
+          "id": "large-guards",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "ebb-guards"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "small-guards",
+          "label": "Small",
+          "cost": -8,
+          "appliesTo": [
+            "ebb-guards"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "upgrade-to-crack-grenadiers",
+          "label": "Upgrade to Crack",
+          "cost": 3,
+          "appliesTo": [
+            "ebb-grenadiers"
+          ],
+          "addSpecial": [
+            "Crack"
+          ]
+        },
+        {
+          "id": "large-grenadiers",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "ebb-grenadiers"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "small-grenadiers",
+          "label": "Small",
+          "cost": -8,
+          "appliesTo": [
+            "ebb-grenadiers"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "upgrade-to-steady-line",
+          "label": "Upgrade to Steady",
+          "cost": 5,
+          "appliesTo": [
+            "ebb-line"
+          ],
+          "addSpecial": [
+            "Steady"
+          ]
+        },
+        {
+          "id": "large-line",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "ebb-line"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "small-line",
+          "label": "Small",
+          "cost": -8,
+          "appliesTo": [
+            "ebb-line"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "upgrade-to-elite-4-light",
+          "label": "Upgrade to Elite 4+",
+          "cost": 5,
+          "appliesTo": [
+            "ebb-light"
+          ],
+          "addSpecial": [
+            "Elite 4+"
+          ]
+        },
+        {
+          "id": "large-light",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "ebb-light"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "small-light",
+          "label": "Small",
+          "cost": -8,
+          "appliesTo": [
+            "ebb-light"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "upgrade-to-ferocious-charge-highlanders",
+          "label": "Upgrade to Ferocious Charge",
+          "cost": 3,
+          "appliesTo": [
+            "ebb-highlanders"
+          ],
+          "addSpecial": [
+            "Ferocious Charge"
+          ]
+        },
+        {
+          "id": "large-highlanders",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "ebb-highlanders"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "small-highlanders",
+          "label": "Small",
+          "cost": -8,
+          "appliesTo": [
+            "ebb-highlanders"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "upgrade-to-first-fire-loyalist",
+          "label": "Upgrade to First Fire",
+          "cost": 1,
+          "appliesTo": [
+            "ebb-loyalist"
+          ],
+          "addSpecial": [
+            "First Fire"
+          ]
+        },
+        {
+          "id": "large-loyalist",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "ebb-loyalist"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "small-loyalist",
+          "label": "Small",
+          "cost": -8,
+          "appliesTo": [
+            "ebb-loyalist"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "upgrade-to-sharpshooters-loyalist-rifles",
+          "label": "Upgrade to Sharpshooters",
+          "cost": 3,
+          "appliesTo": [
+            "ebb-loyalist-rifles"
+          ],
+          "addSpecial": [
+            "Sharpshooters"
+          ]
+        },
+        {
+          "id": "remove-wavering-loyalist-militia",
+          "label": "Remove Wavering",
+          "cost": 6,
+          "appliesTo": [
+            "ebb-loyalist-militia"
+          ],
+          "removeSpecial": [
+            "Wavering"
+          ]
+        },
+        {
+          "id": "large-loyalist-militia",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "ebb-loyalist-militia"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "small-loyalist-militia",
+          "label": "Small",
+          "cost": -8,
+          "appliesTo": [
+            "ebb-loyalist-militia"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "large-hessian",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "ebb-hessian"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "small-hessian",
+          "label": "Small",
+          "cost": -8,
+          "appliesTo": [
+            "ebb-hessian"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "upgrade-to-steady-hessian-grenadiers",
+          "label": "Upgrade to Steady",
+          "cost": 5,
+          "appliesTo": [
+            "ebb-hessian-grenadiers"
+          ],
+          "addSpecial": [
+            "Steady"
+          ]
+        },
+        {
+          "id": "large-hessian-grenadiers",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "ebb-hessian-grenadiers"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "small-hessian-grenadiers",
+          "label": "Small",
+          "cost": -8,
+          "appliesTo": [
+            "ebb-hessian-grenadiers"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "upgrade-to-elite-4-jagers",
+          "label": "Upgrade to Elite 4+",
+          "cost": 6,
+          "appliesTo": [
+            "ebb-jagers"
+          ],
+          "addSpecial": [
+            "Elite 4+"
+          ]
+        },
+        {
+          "id": "upgrade-to-tough-fighters-indians",
+          "label": "Upgrade to Tough Fighters",
+          "cost": 1,
+          "appliesTo": [
+            "ebb-indians"
+          ],
+          "addSpecial": [
+            "Tough Fighters"
+          ]
+        },
+        {
+          "id": "upgrade-to-ferocious-charge-light-cav",
+          "label": "Upgrade to Ferocious Charge",
+          "cost": 5,
+          "appliesTo": [
+            "ebb-light-cav"
+          ],
+          "addSpecial": [
+            "Ferocious Charge"
+          ]
+        }
+      ]
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "ebb-guards"
+      ],
+      "label": "British Guards",
+      "max": 1
+    },
+    {
+      "unitIds": [
+        "ebb-grenadiers"
+      ],
+      "label": "British Grenadiers",
+      "max": 1
+    },
+    {
+      "unitIds": [
+        "ebb-line"
+      ],
+      "label": "British Line Infantry",
+      "max": 8,
+      "min": 2
+    },
+    {
+      "unitIds": [
+        "ebb-light"
+      ],
+      "label": "British Light Infantry",
+      "max": 1
+    },
+    {
+      "unitIds": [
+        "ebb-light-skirmishers"
+      ],
+      "label": "British Light Infantry Skirmishers",
+      "max": 2
+    },
+    {
+      "unitIds": [
+        "ebb-highlanders"
+      ],
+      "label": "Highlanders",
+      "max": 1
+    },
+    {
+      "unitIds": [
+        "ebb-loyalist"
+      ],
+      "label": "Loyalist Infantry",
+      "max": 4
+    },
+    {
+      "unitIds": [
+        "ebb-loyalist-rifles"
+      ],
+      "label": "Loyalist Riflemen",
+      "max": 1
+    },
+    {
+      "unitIds": [
+        "ebb-loyalist-militia"
+      ],
+      "label": "Loyalist Militia",
+      "max": 4
+    },
+    {
+      "unitIds": [
+        "ebb-hessian"
+      ],
+      "label": "Hessian Infantry",
+      "max": 4
+    },
+    {
+      "unitIds": [
+        "ebb-hessian-grenadiers"
+      ],
+      "label": "Hessian Grenadiers",
+      "max": 1
+    },
+    {
+      "unitIds": [
+        "ebb-jagers"
+      ],
+      "label": "Hessian Jägers",
+      "max": 1
+    },
+    {
+      "unitIds": [
+        "ebb-indians"
+      ],
+      "label": "Indian Warband",
+      "max": 2
+    },
+    {
+      "unitIds": [
+        "ebb-light-cav"
+      ],
+      "label": "Regular Light Cavalry",
+      "max": 2
+    },
+    {
+      "unitIds": [
+        "ebb-light-cav-tiny"
+      ],
+      "label": "Regular Light Cavalry (Tiny)",
+      "max": 2
+    },
+    {
+      "unitIds": [
+        "ebb-loyalist-cav"
+      ],
+      "label": "Loyalist Light Cavalry",
+      "max": 2
+    },
+    {
+      "unitIds": [
+        "ebb-mounted-rifles"
+      ],
+      "label": "Mounted Riflemen",
+      "max": 1
+    },
+    {
+      "unitIds": [
+        "ebb-light-art"
+      ],
+      "label": "Light Artillery Battery",
+      "max": 3
+    },
+    {
+      "unitIds": [
+        "ebb-medium-art"
+      ],
+      "label": "Medium Artillery Battery",
+      "max": 3
+    },
+    {
+      "unitIds": [
+        "ebb-howitzer"
+      ],
+      "label": "Howitzer Battery",
+      "max": 1
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "Epic Battles scale: standard infantry units are four bases and Small ones three; cavalry units two bases (Tiny cavalry one); artillery batteries three.",
+    "Infantry may be made Small for -8 points (two Hand-to-Hand dice, one Shooting die and one Stamina fewer) or Large for +8. A Tiny infantry unit costs -16 points and has only two Hand-to-Hand dice, one Shooting die and one Stamina: the builder doesn't offer it, so take Small and adjust.",
+    "The army's general is free; each brigade commander costs 10 points for each point of Staff Rating.",
+    "The book suggests games of about 500 points.",
+    "Built from the pages shown in a review video, not the book: a few values the video doesn't show are marked, and the list stays in preview until it's checked against the book.",
+    "The light cavalry's Ferocious Charge upgrade is +5 points as best the video shows it.",
+    "Regular cavalry that fight dismounted use the book's dismounted line: 2 bases, dragoon musket or carbine, 4/2/4+/2, Small."
+  ],
+  "specialRules": []
+}

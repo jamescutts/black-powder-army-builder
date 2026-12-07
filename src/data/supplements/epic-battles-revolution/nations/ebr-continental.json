@@ -1,0 +1,605 @@
+{
+  "id": "ebr-continental",
+  "name": "The Continental Army",
+  "blurb": "Washington's army at Epic scale: the Maryland and Delaware regiments and the Continental line, light infantry, state troops, militia and riflemen, light dragoons and mounted militia.",
+  "flagFile": "/flags/usa-1777.svg",
+  "units": [
+    {
+      "id": "ebc-cinc",
+      "name": "Commander-in-Chief",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Average Commander (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8
+        },
+        {
+          "label": "Excellent Commander (Staff Rating 9)",
+          "cost": 0,
+          "staffRating": 9
+        },
+        {
+          "label": "Poor Commander (Staff Rating 7)",
+          "cost": 0,
+          "staffRating": 7
+        },
+        {
+          "label": "Idiot Commander (Staff Rating 6)",
+          "cost": 0,
+          "staffRating": 6
+        },
+        {
+          "label": "General George Washington (Staff Rating 9)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "General George Washington",
+          "special": [
+            "If chosen he is always the army's general",
+            "A re-roll he gives a brigade commander uses his own Staff Rating, not the brigade commander's",
+            "Roll three dice at the start of the battle: more than the number of units in the Continental army and his Staff Rating is 9, otherwise lower (the video doesn't show the rest; Rebellion! makes it 7)"
+          ]
+        },
+        {
+          "label": "Major-General Horatio Gates (Staff Rating 7)",
+          "cost": 0,
+          "staffRating": 7,
+          "famous": true,
+          "name": "Major-General Horatio Gates",
+          "special": [
+            "Timid (the rest of his rules aren't legible in the video)"
+          ]
+        },
+        {
+          "label": "Colonel Daniel Morgan (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Colonel Daniel Morgan",
+          "special": [
+            "Promoted to Brigadier-General if he is the army's general (his rules aren't shown in the video)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ebc-commander",
+      "name": "Brigade Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Average Commander (Staff Rating 8)",
+          "cost": 80,
+          "staffRating": 8
+        },
+        {
+          "label": "Excellent Commander (Staff Rating 9)",
+          "cost": 90,
+          "staffRating": 9
+        },
+        {
+          "label": "Poor Commander (Staff Rating 7)",
+          "cost": 70,
+          "staffRating": 7
+        },
+        {
+          "label": "Idiot Commander (Staff Rating 6)",
+          "cost": 60,
+          "staffRating": 6
+        },
+        {
+          "label": "Major-General Horatio Gates (Staff Rating 7)",
+          "cost": 65,
+          "staffRating": 7,
+          "famous": true,
+          "name": "Major-General Horatio Gates",
+          "special": [
+            "Timid (the rest of his rules aren't legible in the video)"
+          ]
+        },
+        {
+          "label": "Colonel Daniel Morgan (Staff Rating 8)",
+          "cost": 90,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Colonel Daniel Morgan",
+          "special": [
+            "Promoted to Brigadier-General if he is the army's general (his rules aren't shown in the video)"
+          ]
+        },
+        {
+          "label": "The Marquis de Lafayette (Staff Rating 8)",
+          "cost": 85,
+          "staffRating": 8,
+          "famous": true,
+          "name": "The Marquis de Lafayette",
+          "special": [
+            "He may roll twice on the blunder table and choose which result to apply"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ebc-elite",
+      "name": "Elite Continentals",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "3",
+      "stamina": "3",
+      "special": [
+        "Elite 4+",
+        "First Fire"
+      ],
+      "cost": 47
+    },
+    {
+      "id": "ebc-continental",
+      "name": "Continental Infantry",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "First Fire"
+      ],
+      "cost": 37
+    },
+    {
+      "id": "ebc-light",
+      "name": "Continental Light Infantry",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Rifled Musket",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Sharpshooters",
+        "Skirmishers",
+        "Small"
+      ],
+      "cost": 31
+    },
+    {
+      "id": "ebc-state",
+      "name": "State Infantry",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "5",
+      "stamina": "3",
+      "cost": 32
+    },
+    {
+      "id": "ebc-militia",
+      "name": "Militia",
+      "category": "Infantry",
+      "type": "Irregular Infantry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "4",
+      "shooting": "3",
+      "morale": "5",
+      "stamina": "3",
+      "special": [
+        "Unreliable",
+        "Wavering"
+      ],
+      "cost": 21
+    },
+    {
+      "id": "ebc-riflemen",
+      "name": "Riflemen",
+      "category": "Infantry",
+      "type": "Irregular Infantry",
+      "armament": "Rifled Musket",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Skirmishers",
+        "Small"
+      ],
+      "cost": 28
+    },
+    {
+      "id": "ebc-indians",
+      "name": "Indian Warband",
+      "category": "Infantry",
+      "type": "Irregular Infantry",
+      "armament": "Musket & Tomahawk",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Sharpshooters",
+        "Skirmishers",
+        "Small"
+      ],
+      "cost": 25
+    },
+    {
+      "id": "ebc-light-cav",
+      "name": "Regular Light Cavalry",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Sabre",
+      "handToHand": "4",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Marauders",
+        "Small"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "ebc-light-cav-tiny",
+      "name": "Regular Light Cavalry (Tiny)",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Sabre",
+      "handToHand": "3",
+      "morale": "4",
+      "stamina": "1",
+      "special": [
+        "Marauders",
+        "Tiny"
+      ],
+      "cost": 22
+    },
+    {
+      "id": "ebc-mounted-militia",
+      "name": "Mounted Militia",
+      "category": "Cavalry",
+      "type": "Irregular Cavalry",
+      "armament": "Smoothbore Musket",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "5",
+      "stamina": "2",
+      "special": [
+        "Marauders",
+        "Mounted Infantry",
+        "Small",
+        "Must dismount to fire"
+      ],
+      "cost": 34
+    },
+    {
+      "id": "ebc-light-art",
+      "name": "Light Artillery Battery",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "Light Smoothbore Artillery",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Range 18\""
+      ],
+      "cost": 23
+    },
+    {
+      "id": "ebc-medium-art",
+      "name": "Medium Artillery Battery",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "Medium Smoothbore Artillery",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Range 24\""
+      ],
+      "cost": 27
+    }
+  ],
+  "brigades": [
+    {
+      "id": "ebc-brigade",
+      "name": "Brigade",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "ebc-commander",
+      "slots": [
+        {
+          "label": "Infantry",
+          "unitIds": [
+            "ebc-elite",
+            "ebc-continental",
+            "ebc-light",
+            "ebc-state",
+            "ebc-militia",
+            "ebc-riflemen",
+            "ebc-indians"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Cavalry",
+          "unitIds": [
+            "ebc-light-cav",
+            "ebc-light-cav-tiny",
+            "ebc-mounted-militia"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Artillery",
+          "unitIds": [
+            "ebc-light-art",
+            "ebc-medium-art"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "options": [
+        {
+          "id": "upgrade-to-steady-elite",
+          "label": "Upgrade to Steady",
+          "cost": 5,
+          "appliesTo": [
+            "ebc-elite"
+          ],
+          "addSpecial": [
+            "Steady"
+          ]
+        },
+        {
+          "id": "large-elite",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "ebc-elite"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "small-elite",
+          "label": "Small",
+          "cost": -8,
+          "appliesTo": [
+            "ebc-elite"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "upgrade-to-valiant-continental",
+          "label": "Upgrade to Valiant",
+          "cost": 3,
+          "appliesTo": [
+            "ebc-continental"
+          ],
+          "addSpecial": [
+            "Valiant"
+          ]
+        },
+        {
+          "id": "large-continental",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "ebc-continental"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "small-continental",
+          "label": "Small",
+          "cost": -8,
+          "appliesTo": [
+            "ebc-continental"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "upgrade-to-first-fire-state",
+          "label": "Upgrade to First Fire",
+          "cost": 1,
+          "appliesTo": [
+            "ebc-state"
+          ],
+          "addSpecial": [
+            "First Fire"
+          ]
+        },
+        {
+          "id": "large-state",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "ebc-state"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "small-state",
+          "label": "Small",
+          "cost": -8,
+          "appliesTo": [
+            "ebc-state"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "remove-wavering-militia",
+          "label": "Remove Wavering",
+          "cost": 6,
+          "appliesTo": [
+            "ebc-militia"
+          ],
+          "removeSpecial": [
+            "Wavering"
+          ]
+        },
+        {
+          "id": "large-militia",
+          "label": "Large",
+          "cost": 8,
+          "appliesTo": [
+            "ebc-militia"
+          ],
+          "group": "size",
+          "size": "large"
+        },
+        {
+          "id": "small-militia",
+          "label": "Small",
+          "cost": -8,
+          "appliesTo": [
+            "ebc-militia"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "upgrade-to-sharpshooters-riflemen",
+          "label": "Upgrade to Sharpshooters",
+          "cost": 3,
+          "appliesTo": [
+            "ebc-riflemen"
+          ],
+          "addSpecial": [
+            "Sharpshooters"
+          ]
+        },
+        {
+          "id": "upgrade-to-tough-fighters-indians",
+          "label": "Upgrade to Tough Fighters",
+          "cost": 1,
+          "appliesTo": [
+            "ebc-indians"
+          ],
+          "addSpecial": [
+            "Tough Fighters"
+          ]
+        }
+      ]
+    }
+  ],
+  "armyUnitCaps": [
+    {
+      "unitIds": [
+        "ebc-elite"
+      ],
+      "label": "Elite Continentals",
+      "max": 2
+    },
+    {
+      "unitIds": [
+        "ebc-continental"
+      ],
+      "label": "Continental Infantry",
+      "max": 8
+    },
+    {
+      "unitIds": [
+        "ebc-light"
+      ],
+      "label": "Continental Light Infantry",
+      "max": 4
+    },
+    {
+      "unitIds": [
+        "ebc-state"
+      ],
+      "label": "State Infantry",
+      "max": 6
+    },
+    {
+      "unitIds": [
+        "ebc-militia"
+      ],
+      "label": "Militia",
+      "min": 1
+    },
+    {
+      "unitIds": [
+        "ebc-riflemen"
+      ],
+      "label": "Riflemen",
+      "max": 4
+    },
+    {
+      "unitIds": [
+        "ebc-indians"
+      ],
+      "label": "Indian Warband",
+      "max": 2
+    },
+    {
+      "unitIds": [
+        "ebc-light-cav"
+      ],
+      "label": "Regular Light Cavalry",
+      "max": 2
+    },
+    {
+      "unitIds": [
+        "ebc-light-cav-tiny"
+      ],
+      "label": "Regular Light Cavalry (Tiny)",
+      "max": 2
+    },
+    {
+      "unitIds": [
+        "ebc-mounted-militia"
+      ],
+      "label": "Mounted Militia",
+      "max": 2
+    },
+    {
+      "unitIds": [
+        "ebc-light-art"
+      ],
+      "label": "Light Artillery Battery",
+      "max": 3
+    },
+    {
+      "unitIds": [
+        "ebc-medium-art"
+      ],
+      "label": "Medium Artillery Battery",
+      "max": 3
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "Epic Battles scale: standard infantry units are four bases and Small ones three; cavalry units two bases (Tiny cavalry one); artillery batteries three.",
+    "Infantry may be made Small for -8 points (two Hand-to-Hand dice, one Shooting die and one Stamina fewer) or Large for +8. A Tiny infantry unit costs -16 points and has only two Hand-to-Hand dice, one Shooting die and one Stamina: the builder doesn't offer it, so take Small and adjust.",
+    "The army's general is free; each brigade commander costs 10 points for each point of Staff Rating.",
+    "The book suggests games of about 500 points.",
+    "Built from the pages shown in a review video, not the book: a few values the video doesn't show are marked, and the list stays in preview until it's checked against the book.",
+    "Elite Continentals are units such as the Maryland and Delaware regiments at battles such as Chatterton's Hill.",
+    "The army must include at least one unit of militia.",
+    "Regular cavalry that fight dismounted use the book's dismounted line: 2 bases, dragoon musket or carbine, 4/2/4+/2, Small."
+  ],
+  "specialRules": []
+}

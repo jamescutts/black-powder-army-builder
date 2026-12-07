@@ -174,6 +174,9 @@ import rebellionSupplement from "./supplements/rebellion/supplement.json";
 import rebellionCrown from "./supplements/rebellion/nations/rebellion-crown.json";
 import rebellionRebels from "./supplements/rebellion/nations/rebellion-rebels.json";
 import rebellionFrench from "./supplements/rebellion/nations/rebellion-french.json";
+import epicRevolutionSupplement from "./supplements/epic-battles-revolution/supplement.json";
+import epicRevolutionBritish from "./supplements/epic-battles-revolution/nations/ebr-british.json";
+import epicRevolutionContinental from "./supplements/epic-battles-revolution/nations/ebr-continental.json";
 
 type NationSource = Omit<Nation, "supplementId">;
 
@@ -210,6 +213,7 @@ export const allSupplements: Supplement[] = [
   caesarsGallicWarsSupplement as Supplement,
   lastArgumentOfKingsSupplement as Supplement,
   rebellionSupplement as Supplement,
+  epicRevolutionSupplement as Supplement,
 ];
 
 /** The supplements listed for everyone: in the picker, on the home page, in search and the sitemap */
@@ -394,6 +398,11 @@ const rebellionNations = withSupplement("rebellion", [
   rebellionFrench,
 ] as unknown as NationSource[]);
 
+const epicRevolutionNations = withSupplement("epic-battles-revolution", [
+  epicRevolutionBritish,
+  epicRevolutionContinental,
+] as unknown as NationSource[]);
+
 /** Every army list, those of supplements in preview included */
 export const allNations: Nation[] = [
   ...clashOfEaglesNations,
@@ -411,6 +420,7 @@ export const allNations: Nation[] = [
   ...caesarsGallicWarsNations,
   ...lastArgumentOfKingsNations,
   ...rebellionNations,
+  ...epicRevolutionNations,
 ];
 
 /** The army lists listed for everyone: not those of a supplement in preview */
