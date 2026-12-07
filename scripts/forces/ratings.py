@@ -53,7 +53,8 @@ RATING_TEXT = re.compile(r"Staff Rating|our judgement|is rated|at Staff|rated \d
 def _drop_rating_text(notes: list[str]) -> list[str]:
     kept = []
     for note in notes:
-        sentences = re.split(r"(?<=[.;])\s+", note)
+        # Not after "p." or "pp.", whose page number belongs to the same sentence
+        sentences = re.split(r"(?<!\bp\.)(?<!\bpp\.)(?<=[.;])\s+", note)
         rest = " ".join(s for s in sentences if not RATING_TEXT.search(s)).strip()
         if rest:
             kept.append(rest)

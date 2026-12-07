@@ -44,7 +44,7 @@ def _walk(node, folder=None):
             _walk(item, folder)
     elif isinstance(node, dict):
         src = node.get("src")
-        if folder and isinstance(src, str) and src.startswith("https://upload.wikimedia.org/"):
+        if folder and isinstance(src, str) and re.match(r"https://(?:upload|thumb)\.wikimedia\.org/", src):
             # An original narrower than the folder's width was copied whole, a wider one at that width
             thumb = thumb_of(src, WIDTH[folder])
             for url in filter(None, (src, thumb)):

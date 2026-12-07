@@ -13,6 +13,7 @@ import json
 from pathlib import Path
 
 import commanders
+import local_images
 import ratings
 
 OUT = Path(__file__).resolve().parents[2] / "src" / "data" / "battles"
@@ -551,9 +552,9 @@ PR_CORPS = {
 }
 CORPS_RATINGS = {
     "I": "Zieten is the book's named commander. Brigade Staff Ratings are our judgement, at 8, the list's lowest.",
-    "II": "Pirch I commands as the optional Corps Commander (Albion Triumphant p. 78), at Staff Rating 7; his brigade commanders at 8, the list's lowest. Our judgement.",
-    "III": "Thielemann commands as the optional Corps Commander (Albion Triumphant p. 78), at Staff Rating 8; his brigade commanders at 8, the list's lowest. Our judgement.",
-    "IV": "Bülow commands as the optional Corps Commander (Albion Triumphant p. 78), at Staff Rating 8; his brigade commanders at 8, the list's lowest. Our judgement.",
+    "II": "Pirch I commands as the optional Corps Commander (Albion Triumphant p. 79).",
+    "III": "Thielemann commands as the optional Corps Commander (Albion Triumphant p. 79).",
+    "IV": "Bülow commands as the optional Corps Commander (Albion Triumphant p. 79).",
 }
 
 
@@ -649,7 +650,7 @@ def write(b):
     commanders.apply(b)
     if b["id"] in ART:
         b["art"] = ART[b["id"]]
-    (OUT / f"{b['id']}.json").write_text(json.dumps(b, ensure_ascii=False, indent=2) + "\n")
+    (OUT / f"{b['id']}.json").write_text(json.dumps(local_images.localise(b), ensure_ascii=False, indent=2) + "\n")
 
 
 LIGNY = battle(
