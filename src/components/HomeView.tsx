@@ -372,10 +372,11 @@ function RulesetDoor({ r, books }: { r: HomeRuleset; books: HomeSupplement[] }) 
               <Link href={b.href}>{b.name}</Link>
             </li>
           ))}
+          {/* The books still to come, as the last of the list, so the button below stands alone */}
+          {soon > 0 && <li className="home-door-soon">{plural(soon, "more book", "more books")} coming soon</li>}
         </ul>
         <span className="home-door-go">
           Build an army <IconArrowRight size={16} aria-hidden />
-          {soon > 0 && <small>· {plural(soon, "more book", "more books")} coming soon</small>}
         </span>
       </div>
     </div>

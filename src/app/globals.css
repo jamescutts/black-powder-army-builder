@@ -2534,10 +2534,15 @@ a.app-list-row:active {
   color: #e0bf74;
 }
 
-.home-door-go small {
-  font-weight: 400;
+/* "N more books coming soon", quieter than the books, with a plus for its marker */
+.home-door-books li.home-door-soon {
   font-size: var(--mantine-font-size-sm);
+  font-style: italic;
   color: rgba(247, 241, 225, 0.75);
+}
+
+.home-door-books li.home-door-soon::before {
+  content: "+";
 }
 
 /* The not-affiliated line under the rule set doors: the app's red disclaimer card (.app-fan-card), on one line */
