@@ -26,20 +26,16 @@ INF, CAV, ART = "Infantry", "Cavalry", "Artillery"
 MUSKET, RIFLE, SABRE = "Smoothbore Musket", "Rifled Musket", "Sabre"
 REG_INF, IRR_INF, REG_CAV, IRR_CAV = "Regular Infantry", "Irregular Infantry", "Regular Cavalry", "Irregular Cavalry"
 
+# Only what the builder doesn't check or offer: brigade sizes, commanders' costs, Small and Large, the Units in Army
+# limits and each unit's stands it handles itself
 COMMON_NOTES = [
-    "In most cases a brigade must have at least three units, not counting skirmishers, and a brigade commander; "
-    "otherwise an army may have as many brigades as you like.",
-    "The army's general is free; each brigade commander costs 10 points for each point of Staff Rating.",
-    "The lists are meant for armies of three to six brigades of three or four units each, an average force being "
-    "twelve units in three brigades. 500-600 points a side makes a good evening's game of about three brigades a "
-    "side; 800 points still finishes in an evening, or adds a player on each side.",
-    "The roster gives each unit's stands (bases), as the book's lists do: standard infantry four, Small three; "
-    "cavalry two, Tiny one; artillery three. The book doesn't say how many a Large unit has, so it's left blank.",
-    "Infantry may be made Small for -8 points (two Hand-to-Hand dice, one Shooting die and one Stamina fewer) or "
-    "Large for +8 (as many more). A Tiny infantry unit costs -16 points and has only two Hand-to-Hand dice, one "
-    "Shooting die and one Stamina: the builder doesn't offer it, so take Small and adjust.",
-    "Regular cavalry that fight dismounted use the book's Dismounted Cavalry line: 2 bases, dragoon musket or "
-    "carbine, 4/2/4+/2, Small.",
+    "The book suggests 500-600 points a side, about three brigades each, for an evening's game, or 800 points for a "
+    "bigger one.",
+    "Tiny infantry (-16 points: two Hand-to-Hand dice, one Shooting die, Stamina 1) isn't offered: take Small and "
+    "adjust.",
+    "Regular cavalry may fight dismounted, as the book's Dismounted Cavalry: 2 stands, dragoon musket or carbine, "
+    "4/2/4+/2, Small.",
+    "The book doesn't say how many stands a Large unit has, so the roster leaves it blank.",
 ]
 
 
@@ -253,9 +249,7 @@ def british():
         "Loyalist provincials and militia, Indian warbands, light dragoons and the Royal Artillery.",
         "/flags/britain-1707.svg",
         notes=[
-            "Cornwallis or Howe may be the army's general for free; any of the four Commanders of Note may be bought "
-            "as a brigade commander.",
-            "British Light Infantry made Small are the Light Infantry Skirmishers, at 31 points.",
+            "British Light Infantry reduced to a Small unit are the Light Infantry Skirmishers (31 points).",
         ],
     )
 
@@ -316,11 +310,7 @@ def continental():
         "infantry, state troops, militia and riflemen, light dragoons and mounted militia.",
         "/flags/usa-1777.svg",
         notes=[
-            "Elite Continentals are units such as the Maryland and Delaware regiments at battles such as Chatterton's "
-            "Hill.",
-            "The army must include at least one unit of militia.",
-            "Washington, if chosen, is always the army's general. Gates or Morgan may be the general for free (Morgan "
-            "then as a Brigadier-General) or be bought as brigade commanders, as may Lafayette.",
+            "Elite Continentals are regiments such as Maryland's and Delaware's at Chatterton's Hill.",
         ],
     )
 

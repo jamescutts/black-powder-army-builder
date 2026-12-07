@@ -1,7 +1,7 @@
 import { Badge, Tooltip, type BadgeProps } from "@mantine/core";
 
 /** What the badge means, on hover, focus or a tap */
-const MEANING = "An Epic Battles book, for small-scale figures on stands: each unit says how many stands it is";
+const MEANING = "An Epic Battles book, for small-scale figures on stands: the roster gives each unit's stands";
 
 /** Marks an Epic Battles book (Revolution!), beside its "Warlord Games" badge or name */
 export function EpicBadge({ size = "sm", ...props }: Omit<BadgeProps, "color" | "variant" | "children">) {

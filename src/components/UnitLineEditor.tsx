@@ -307,12 +307,6 @@ export function UnitLineEditor({
                       onChange={(v) => handleVariant(line.key, v)}
                     />
                   )}
-                  {/* An Epic Battles unit's stands: how many to put on the table */}
-                  {resolved?.stands !== undefined && (
-                    <Text size="xs" c="dimmed" className="unit-row-stands" title="Stands (bases)">
-                      {resolved.stands} {resolved.stands === 1 ? "stand" : "stands"}
-                    </Text>
-                  )}
                   {!noPoints && (
                   <Text size="xs" c="dimmed" w={48} ta="right">
                     {credit > 0 ? (
