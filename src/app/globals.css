@@ -2354,6 +2354,14 @@ a.app-list-row:active {
   color: #2b1f14;
 }
 
+/* On the home page's dark band its frame would vanish into the ink: a darker frame with a pale rim picks it out */
+.app-callout[data-tone="ink"] .app-phone {
+  border-color: #1a1008;
+  box-shadow:
+    0 0 0 2px rgba(242, 236, 214, 0.3),
+    0 24px 60px rgba(0, 0, 0, 0.45);
+}
+
 .app-phone-header {
   padding: 14px 12px 8px;
   background: #33200f;
