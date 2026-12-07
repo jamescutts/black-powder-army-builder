@@ -1512,8 +1512,8 @@ button.add-row:focus-visible {
   }
 }
 
-/* Sign in, or your account once signed in: a button beside search, filled in the header's cream so it
-   stands apart from search's outline */
+/* Sign in, or your account once signed in: a button beside search, filled in a muted parchment so it
+   stands apart from search's outline without glaring against the dark band */
 .site-header .site-account-button {
   display: inline-flex;
   align-items: center;
@@ -1523,8 +1523,8 @@ button.add-row:focus-visible {
   padding: 0 12px;
   border-radius: var(--mantine-radius-md);
   color: #33200f;
-  border: 1px solid #f2ecd6;
-  background: #f2ecd6;
+  border: 1px solid #cbbd9c;
+  background: #cbbd9c;
   font-size: var(--mantine-font-size-sm);
   font-weight: 600;
   text-decoration: none;
@@ -1533,8 +1533,8 @@ button.add-row:focus-visible {
 
 .site-header .site-account-button:hover,
 .site-header .site-account-button[data-active] {
-  background: #fffaf0;
-  border-color: #fffaf0;
+  background: #ddd1b4;
+  border-color: #ddd1b4;
 }
 
 .site-header .site-account-button:focus-visible {
