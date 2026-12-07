@@ -86,7 +86,7 @@ export function CampaignSides({ sides }: { sides: NonNullable<HistoricalCampaign
       {sides.map((side, i) => (
         <Group key={side.name} gap={6} wrap="nowrap" className="campaign-side">
           {i > 0 && (
-            <Text span size="xs" fs="italic" c="brown.8" mr={2}>
+            <Text span fz={13} fs="italic" c="brown.8" mr={2}>
               against
             </Text>
           )}

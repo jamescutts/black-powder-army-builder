@@ -160,7 +160,7 @@ function BandHeading({ kicker, title, children, link }: { kicker: string; title:
   return (
     <Group justify="space-between" align="flex-end" gap="md" mb="xl">
       <Stack gap={6}>
-        <Text size="xs" fw={600} tt="uppercase" className="home-kicker">
+        <Text fz={13} fw={700} tt="uppercase" className="home-kicker">
           {kicker}
         </Text>
         <Title order={2} c="brown.8">
@@ -191,7 +191,7 @@ function Step({ n, title, children, art }: { n: number; title: string; children:
         <Text ff="heading" fw={600} fz="lg" lh={1.25} c="brown.8" className="how-title">
           {title}
         </Text>
-        <Text size="sm" c="brown.9" className="how-text">
+        <Text c="brown.9" className="how-text">
           {children}
         </Text>
       </div>
@@ -345,7 +345,7 @@ function RulesetCard({ r, books }: { r: HomeRuleset; books: HomeSupplement[] }) 
     <Card withBorder radius="md" padding={0} className="picker-card home-card saved-list-card">
       <CardPhoto id={r.id} />
       <Stack gap={6} p="lg" style={{ flex: 1 }}>
-        <Text size="xs" c="dimmed" fw={600}>
+        <Text size="sm" c="dimmed" fw={600}>
           {r.era}
         </Text>
         {/* The card's link: it covers the whole card (see .saved-list-link); the books' own links sit above it */}
@@ -360,14 +360,14 @@ function RulesetCard({ r, books }: { r: HomeRuleset; books: HomeSupplement[] }) 
         <Box component="ul" className="home-card-books">
           {ready.map((b) => (
             <li key={b.id}>
-              <Anchor component={Link} href={b.href} size="sm" c="brown.8">
+              <Anchor component={Link} href={b.href} c="brown.8">
                 {b.name}
               </Anchor>
             </li>
           ))}
         </Box>
         {soon > 0 && (
-          <Text size="xs" c="dimmed" mt="auto" pt={4}>
+          <Text size="sm" c="dimmed" mt="auto" pt={4}>
             {plural(soon, "more book", "more books")} coming soon
           </Text>
         )}

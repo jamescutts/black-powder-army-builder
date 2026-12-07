@@ -170,7 +170,7 @@ export function AppCallout({ armies, tone }: { armies: HomeArmy[]; tone?: "ink" 
       <Grid.Col span={{ base: 12, sm: 7 }} order={{ base: 1, sm: 2 }}>
         <Stack gap="md">
           <Stack gap={6}>
-            <Text size="xs" c={ink ? "#e0bf74" : "dimmed"} fw={600} tt="uppercase">
+            <Text fz={ink ? 13 : "xs"} c={ink ? "#e0bf74" : "dimmed"} fw={ink ? 700 : 600} tt="uppercase" lts={ink ? "0.06em" : undefined}>
               The app
             </Text>
             <Title order={2} c={heading}>
