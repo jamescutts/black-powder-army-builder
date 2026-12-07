@@ -9,6 +9,7 @@ import {
   IconDeviceMobile,
   IconDownload,
   IconFileTypePdf,
+  IconInfoCircle,
   IconPrinter,
   IconUserCircle,
 } from "@tabler/icons-react";
@@ -446,6 +447,14 @@ export function HomeView({
             <RulesetCard key={r.id} r={r} books={supplements.filter((s) => s.ruleset === r.id)} />
           ))}
         </SimpleGrid>
+        {/* A word where Warlord Games' rule sets are named; the full disclaimer is in the footer */}
+        <Text size="sm" c="dimmed" mt="lg" className="home-unofficial">
+          <IconInfoCircle size={16} aria-hidden />
+          <span>
+            Army Builder is an unofficial fan tool, not affiliated with Warlord Games. You&apos;ll still need the books to
+            play.
+          </span>
+        </Text>
       </Band>
 
       {/* What the installed app gets you, and how to install it */}

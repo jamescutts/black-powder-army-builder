@@ -2294,6 +2294,17 @@ a.app-list-row:active {
   white-space: nowrap;
 }
 
+/* The not-affiliated line under the rule set cards */
+.home-unofficial {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.home-unofficial svg {
+  flex-shrink: 0;
+}
+
 /* A rule set card's books, as links above the card's own (see .saved-list-link) */
 .home-card-books {
   margin: 4px 0 0;
