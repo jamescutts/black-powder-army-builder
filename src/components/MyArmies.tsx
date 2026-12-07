@@ -254,7 +254,7 @@ export function MyArmies() {
                       {plural(list.roster.brigadeInstances.length, termsFor(nation).brigade, termsFor(nation).brigades)} · {edited(list.updatedAt)}
                     </Text>
                     <Group gap={6} wrap="nowrap">
-                      <ListSyncIcon list={list} label />
+                      <ListSyncIcon list={list} size={18} />
                       <Badge color="brown" variant="filled" size="lg">
                         {rosterTotal(nation, list.roster)} pts
                       </Badge>
