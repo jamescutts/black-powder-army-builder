@@ -4059,3 +4059,21 @@ a.app-list-row:active {
   color: var(--mantine-color-brown-7);
   border-bottom: 0;
 }
+
+/* While an army is going up to the account */
+.list-sync-spin {
+  animation: list-sync-spin 0.9s linear infinite;
+}
+@keyframes list-sync-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .list-sync-spin {
+    animation: none;
+  }
+}
+.list-sync-icon[data-state="local"] {
+  color: var(--mantine-color-brown-6);
+}

@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { Badge, Button, Card, Group, SimpleGrid, Stack, Text } from "@mantine/core";
-import { IconArrowRight, IconCloudCheck, IconCloudOff, IconCloudUp, IconLockOpen, IconSwords } from "@tabler/icons-react";
+import { IconArrowRight, IconCloudCheck, IconCloudOff, IconLoader2, IconLockOpen, IconSwords } from "@tabler/icons-react";
 import { allSupplements, getNation, getSupplement } from "@/data";
 import { useSyncStatus } from "@/lib/cloudSync";
 import { useUnlockedPreviews } from "@/lib/preview";
@@ -38,7 +38,7 @@ export function AccountOverview() {
 
   const [SyncIcon, syncLine, syncState] =
     status === "syncing"
-      ? [IconCloudUp, "Saving to your account…", "syncing"]
+      ? [IconLoader2, "Saving to your account…", "syncing"]
       : status === "offline"
         ? [IconCloudOff, "You’re offline: changes save to your account when you’re back online.", "offline"]
         : status === "error"
@@ -61,7 +61,7 @@ export function AccountOverview() {
               </Text>
               <Group gap={6} wrap="nowrap">
                 <span className="list-sync-icon" data-state={syncState} aria-hidden>
-                  <SyncIcon size={16} />
+                  <SyncIcon size={16} className={syncState === "syncing" ? "list-sync-spin" : undefined} />
                 </span>
                 <Text size="sm" c="dimmed">
                   {syncLine}

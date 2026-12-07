@@ -2,7 +2,7 @@
 
 import { useEffect, useSyncExternalStore } from "react";
 import { Tooltip } from "@mantine/core";
-import { IconCloudCheck, IconCloudOff, IconCloudUp } from "@tabler/icons-react";
+import { IconCloudCheck, IconCloudOff, IconCloudUp, IconDeviceLaptop, IconLoader2 } from "@tabler/icons-react";
 import { useSession } from "@/lib/authClient";
 import { start, stop, useListSync } from "@/lib/cloudSync";
 import { listUpdatedAt, LISTS_CHANGED_EVENT, type SavedList } from "@/lib/storage";
@@ -20,6 +20,7 @@ export function CloudSync() {
 }
 
 const LABELS = {
+  local: "Saved in this browser only: sign in to save it to your account",
   synced: "Saved to your account",
   pending: "Waiting to save to your account",
   syncing: "Saving to your account…",
@@ -28,6 +29,7 @@ const LABELS = {
 } as const;
 
 const SHORT = {
+  local: "This browser only",
   synced: "In your account",
   pending: "Saving to account…",
   syncing: "Saving to account…",
@@ -37,13 +39,15 @@ const SHORT = {
 
 /**
  * A cloud beside a saved list, when someone's signed in, for whether it's saved to their account yet: a tick once it
- * is. With `label`, a small pill that says so in words too.
+ * is, and a spinner while it's going up. With `label`, a small pill that says so in words too. Signed out, nothing,
+ * or with `showLocal` a laptop for "saved in this browser only".
  */
 export function ListSyncIcon({
   list,
   size = 14,
   label = false,
   badge = false,
+  showLocal = false,
 }: {
   list: Pick<SavedList, "id" | "updatedAt">;
   size?: number;
@@ -51,14 +55,26 @@ export function ListSyncIcon({
   label?: boolean;
   /** The icon alone in the pill's outline, its words in the tooltip */
   badge?: boolean;
+  /** Signed out, a laptop for "saved in this browser only" rather than nothing */
+  showLocal?: boolean;
 }) {
-  const state = useListSync(list);
+  const synced = useListSync(list);
+  const state = synced ?? (showLocal ? "local" : null);
   if (!state) return null;
-  const Icon = state === "synced" ? IconCloudCheck : state === "offline" || state === "error" ? IconCloudOff : IconCloudUp;
+  const Icon =
+    state === "local"
+      ? IconDeviceLaptop
+      : state === "synced"
+        ? IconCloudCheck
+        : state === "syncing"
+          ? IconLoader2
+          : state === "offline" || state === "error"
+            ? IconCloudOff
+            : IconCloudUp;
   return (
     <Tooltip label={LABELS[state]} withArrow openDelay={200}>
       <span className={label || badge ? "list-sync-icon list-sync-pill" : "list-sync-icon"} data-state={state} role="img" aria-label={LABELS[state]}>
-        <Icon size={size} aria-hidden />
+        <Icon size={size} aria-hidden className={state === "syncing" ? "list-sync-spin" : undefined} />
         {label && <span>{SHORT[state]}</span>}
       </span>
     </Tooltip>
