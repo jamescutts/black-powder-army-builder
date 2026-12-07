@@ -28,31 +28,19 @@ const LABELS = {
   error: "Couldn’t save to your account; it’ll try again",
 } as const;
 
-const SHORT = {
-  local: "This browser only",
-  synced: "In your account",
-  pending: "Saving to account…",
-  syncing: "Saving to account…",
-  offline: "Not in account yet",
-  error: "Not in account yet",
-} as const;
-
 /**
  * A cloud beside a saved list, when someone's signed in, for whether it's saved to their account yet: a tick once it
- * is, and a spinner while it's going up. With `label`, a small pill that says so in words too. Signed out, nothing,
- * or with `showLocal` a laptop for "saved in this browser only".
+ * is, and a spinner while it's going up. With `badge`, in a pill's outline. Signed out, nothing, or with
+ * `showLocal` a laptop for "saved in this browser only".
  */
 export function ListSyncIcon({
   list,
   size = 14,
-  label = false,
   badge = false,
   showLocal = false,
 }: {
   list: Pick<SavedList, "id" | "updatedAt">;
   size?: number;
-  /** A small pill that says it in words too */
-  label?: boolean;
   /** The icon alone in the pill's outline, its words in the tooltip */
   badge?: boolean;
   /** Signed out, a laptop for "saved in this browser only" rather than nothing */
@@ -75,9 +63,8 @@ export function ListSyncIcon({
             : IconCloudUp;
   return (
     <Tooltip label={text} withArrow openDelay={200}>
-      <span className={label || badge ? "list-sync-icon list-sync-pill" : "list-sync-icon"} data-state={state} role="img" aria-label={text}>
+      <span className={badge ? "list-sync-icon list-sync-pill" : "list-sync-icon"} data-state={state} role="img" aria-label={text}>
         <Icon size={size} aria-hidden className={state === "syncing" ? "list-sync-spin" : undefined} />
-        {label && <span>{SHORT[state]}</span>}
       </span>
     </Tooltip>
   );
@@ -88,14 +75,17 @@ function subscribeLists(listener: () => void) {
   return () => window.removeEventListener(LISTS_CHANGED_EVENT, listener);
 }
 
-/** The builder's note under the roster: where the list it has open is saved */
+/**
+ * The builder's note under the roster: where the list it has open is saved, after the cloud (or, signed out, the
+ * laptop) that says how saving to the account is going, in its colour and tooltip
+ */
 export function ListSavedNote({ listId }: { listId: string }) {
   const updatedAt = useSyncExternalStore(subscribeLists, () => listUpdatedAt(listId), () => 0);
   const state = useListSync({ id: listId, updatedAt });
-  if (!state || state === "local") return <>Saved as you go, in this browser on this device only. </>;
   return (
     <>
-      Saved as you go, here and to your account. <ListSyncIcon list={{ id: listId, updatedAt }} size={12} label />{" "}
+      <ListSyncIcon list={{ id: listId, updatedAt }} size={14} showLocal />
+      {!state || state === "local" ? "Saved as you go, in this browser only" : "Saved as you go to your account"}
     </>
   );
 }

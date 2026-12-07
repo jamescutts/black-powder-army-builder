@@ -529,8 +529,9 @@ export function ArmyBuilder({ nationId, forceId }: { nationId: string; forceId?:
                   roster={roster}
                   onRename={(armyName) => setRoster({ ...roster, armyName })}
                 />
-                <Text size="xs" c="dimmed" mt="xs" ta="center">
-                  {listId ? <ListSavedNote listId={listId} /> : "Saved as you go, in this browser on this device only. "}
+                <Text size="xs" c="dimmed" mt="xs" className="roster-saved-note">
+                  {listId ? <ListSavedNote listId={listId} /> : "Saved as you go, in this browser only"}
+                  <span aria-hidden>·</span>
                   <Anchor component={Link} href="/armies" inherit c="brown.7">
                     My armies
                   </Anchor>

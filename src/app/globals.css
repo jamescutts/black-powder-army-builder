@@ -5015,7 +5015,7 @@ a.app-list-row:active {
 .list-sync-pill {
   align-items: center;
   gap: 4px;
-  padding: 2px 8px 2px 6px;
+  padding: 3px 9px;
   border-radius: 999px;
   border: 1px solid currentColor;
   font-size: 11px;
@@ -5023,10 +5023,6 @@ a.app-list-row:active {
   line-height: 1.4;
   white-space: nowrap;
   vertical-align: middle;
-}
-/* The icon alone in the outline (My armies' cards), level with the points badge beside it */
-.list-sync-pill:not(:has(> span)) {
-  padding: 3px 9px;
 }
 
 /* The sign-in page (components/SignIn.tsx): no header or footer, a card in the middle of a painting */
@@ -5218,4 +5214,16 @@ a.app-list-row:active {
 }
 .list-sync-icon[data-state="local"] {
   color: var(--mantine-color-brown-6);
+}
+
+/* Under the builder's roster: the cloud, where the list is saved, and a link to My armies, on one centred line */
+.roster-saved-note {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 2px 6px;
+}
+.roster-saved-note .list-sync-icon {
+  vertical-align: 0;
 }
