@@ -392,11 +392,17 @@ def army_of_the_beys():
         "attribution": ATTRIBUTION,
         "units": units,
         "brigades": brigades,
+        # A Bey at Staff Rating 8 "(max 1 in army)": the cavalry Beys, the only ones offered it, not the
+        # Divisional Commander, whose 8 has no such limit; and "only 1 Field Artillery Commander can be SR:7"
+        "commanderRatingLimits": [
+            {"rating": 8, "max": 1, "unitIds": [p + "cav-cmd"], "label": "Beys"},
+            {"rating": 7, "max": 1, "unitIds": [p + "arty-cmd"], "label": "Field Artillery Commanders"},
+        ],
         "upgradesModelled": True,
         "notes": [
             PER_1000,
             "At least half the army's units (rounding up) must be Mamelukes, and Light Cavalry Brigades of Mamelukes must outnumber those of Azabs. The builder doesn't check either.",
-            "Only one Bey in the army may be Staff Rating 8, and only one Field Artillery Commander Staff Rating 7. The builder doesn't check these.",
+            "Only one Bey may be Staff Rating 8 (Murad Bey, a famous general, aside) and only one Field Artillery Commander Staff Rating 7. The Divisional Commander's Staff Rating 8 isn't limited.",
             "The brigade boxes and the stat table disagree on some points; the builder uses the boxes: Derbents 28 (table 42), Azab cavalry 32 (table 38) and Camelry +4 (table 39), Armoured Mamelukes 36 (table 42).",
             "Murad Bey costs what the book adds for him (+65 points), since a Staff Rating 6 commander is free.",
         ],

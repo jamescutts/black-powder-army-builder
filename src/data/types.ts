@@ -583,9 +583,11 @@ export interface Nation {
   /**
    * How many of the army's generals, its commander and the brigades' together, may (or must) have a Staff
    * Rating, e.g. Glory Hallelujah!'s Union 1861 "Staff Rating 6: must have at least 1", "Staff Rating 9: may
-   * have up to 1". Period-tagged limits apply only once that period is chosen.
+   * have up to 1". Period-tagged limits apply only once that period is chosen. `unitIds` counts only those
+   * commanders (Blood in the Sands' Mameluke Beys, "Staff Rating 8 (max 1 in army)", not the army's own
+   * commander), and `label` names them in place of "Generals".
    */
-  commanderRatingLimits?: { rating: number; min?: number; max?: number; periods?: string[] }[];
+  commanderRatingLimits?: { rating: number; min?: number; max?: number; periods?: string[]; unitIds?: string[]; label?: string }[];
   /**
    * What the list calls its units, where the book doesn't call infantry battalions, e.g. Civil War infantry
    * regiments → { Infantry: ["regiment", "regiments"] }

@@ -772,11 +772,29 @@
       "note": "1 or 2 batteries: up to 1 full and up to 2 split. No more Field Artillery Brigades than Mameluke brigades; only one Field Artillery Commander may be Staff Rating 7."
     }
   ],
+  "commanderRatingLimits": [
+    {
+      "rating": 8,
+      "max": 1,
+      "unitIds": [
+        "bsm-cav-cmd"
+      ],
+      "label": "Beys"
+    },
+    {
+      "rating": 7,
+      "max": 1,
+      "unitIds": [
+        "bsm-arty-cmd"
+      ],
+      "label": "Field Artillery Commanders"
+    }
+  ],
   "upgradesModelled": true,
   "notes": [
     "Maximums and minimums are per every 1,000 points unless otherwise stated. The builder applies them as written, which is right for armies up to 1,000 points; scale them up yourself for larger armies.",
     "At least half the army's units (rounding up) must be Mamelukes, and Light Cavalry Brigades of Mamelukes must outnumber those of Azabs. The builder doesn't check either.",
-    "Only one Bey in the army may be Staff Rating 8, and only one Field Artillery Commander Staff Rating 7. The builder doesn't check these.",
+    "Only one Bey may be Staff Rating 8 (Murad Bey, a famous general, aside) and only one Field Artillery Commander Staff Rating 7. The Divisional Commander's Staff Rating 8 isn't limited.",
     "The brigade boxes and the stat table disagree on some points; the builder uses the boxes: Derbents 28 (table 42), Azab cavalry 32 (table 38) and Camelry +4 (table 39), Armoured Mamelukes 36 (table 42).",
     "Murad Bey costs what the book adds for him (+65 points), since a Staff Rating 6 commander is free."
   ],

@@ -776,14 +776,18 @@ function rulesIssues(nation: Nation, roster: RosterState): ValidationIssue[] {
       const variant = unit?.variants?.find((v) => v.label === line?.variantLabel);
       return variant?.famous ? undefined : (unit?.staffRating ?? variant?.staffRating);
     };
-    const ratings = [...roster.commandItems, ...roster.brigadeInstances.map((bi) => bi.commanderLine)].map(ratingOf);
+    const lines = [...roster.commandItems, ...roster.brigadeInstances.map((bi) => bi.commanderLine)];
     for (const limit of ratingLimits) {
-      const have = ratings.filter((r) => r === limit.rating).length;
+      // Only the commanders it names, where it names them
+      const have = lines.filter(
+        (line) => line && (!limit.unitIds || limit.unitIds.includes(line.unitId)) && ratingOf(line) === limit.rating
+      ).length;
+      const who = limit.label ?? "Generals";
       if (limit.max !== undefined && have > limit.max) {
-        issues.push({ level: "error", message: `Generals: up to ${limit.max} of ${termsFor(nation).rating} ${limit.rating} (have ${have})` });
+        issues.push({ level: "error", message: `${who}: up to ${limit.max} of ${termsFor(nation).rating} ${limit.rating} (have ${have})` });
       }
       if (limit.min !== undefined && have < limit.min) {
-        issues.push({ level: "todo", message: `Generals: needs at least ${limit.min} of ${termsFor(nation).rating} ${limit.rating} (have ${have})` });
+        issues.push({ level: "todo", message: `${who}: needs at least ${limit.min} of ${termsFor(nation).rating} ${limit.rating} (have ${have})` });
       }
     }
   }
