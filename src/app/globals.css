@@ -1611,6 +1611,23 @@ button.add-row:focus-visible {
   z-index: -2;
 }
 
+/* A rule set's painting, faded in over the hero's own while its period on the timeline is hovered or focused */
+.home-hero-era-image {
+  object-position: 50% 50%;
+  opacity: 0;
+  transition: opacity 500ms ease;
+}
+
+.home-hero-era-image[data-shown] {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-hero-era-image {
+    transition: none;
+  }
+}
+
 .home-hero-shade {
   position: absolute;
   inset: 0;

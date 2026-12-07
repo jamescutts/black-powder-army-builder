@@ -71,6 +71,11 @@ const PERIODS: Record<string, { dates: string; span: number }> = {
 
 function Hero({ savedCount, rulesets }: { savedCount: number; rulesets: HomeRuleset[] }) {
   const [src, setSrc] = useState(HERO.large);
+  // The timeline's period under the pointer (or keyboard focus): its painting fades in behind the hero. The
+  // paintings are only fetched once the timeline is first reached for, not with the page.
+  const [shown, setShown] = useState<string | null>(null);
+  const [armed, setArmed] = useState(false);
+  const shownArt = shown ? ARTWORK[shown] : undefined;
   // Offered beside the main button only where the browser can install the site
   const { mode: installMode, install, help: installHelp } = useInstallApp();
 
@@ -84,6 +89,22 @@ function Hero({ savedCount, rulesets }: { savedCount: number; rulesets: HomeRule
         fetchPriority="high"
         onError={() => src !== HERO.small && setSrc(HERO.small)}
       />
+      {armed &&
+        rulesets.map((r) => {
+          const art = ARTWORK[r.id];
+          return (
+            art && (
+              <img
+                key={r.id}
+                src={art.src}
+                alt=""
+                className="home-hero-image home-hero-era-image"
+                data-shown={shown === r.id || undefined}
+                style={artStyle(art)}
+              />
+            )
+          );
+        })}
       <div className="home-hero-shade" aria-hidden />
 
       <Container size="xl" className="home-hero-inner">
@@ -134,13 +155,22 @@ function Hero({ savedCount, rulesets }: { savedCount: number; rulesets: HomeRule
         </div>
 
         {/* The rule sets as a line through history, each a way in */}
-        <nav className="home-timeline" aria-label="Rule sets by period">
+        <nav
+          className="home-timeline"
+          aria-label="Rule sets by period"
+          onPointerEnter={() => setArmed(true)}
+          onFocus={() => setArmed(true)}
+        >
           {rulesets.map((r) => (
             <Link
               key={r.id}
               href={r.href}
               className="home-timeline-era"
               style={{ flexGrow: PERIODS[r.id]?.span ?? 1 }}
+              onPointerEnter={() => setShown(r.id)}
+              onPointerLeave={() => setShown(null)}
+              onFocus={() => setShown(r.id)}
+              onBlur={() => setShown(null)}
             >
               <span className="home-timeline-dates">{PERIODS[r.id]?.dates ?? r.era}</span>
               <span className="home-timeline-name">{r.name}</span>
@@ -150,8 +180,10 @@ function Hero({ savedCount, rulesets }: { savedCount: number; rulesets: HomeRule
         </nav>
       </Container>
 
-      <Anchor href={HERO.page} target="_blank" rel="noopener" className="home-hero-credit" size="xs">
-        Blücher Crossing the Rhine at Kaub, Wilhelm Camphausen · public domain
+      {/* Whichever painting is showing */}
+      <Anchor href={shownArt?.page ?? HERO.page} target="_blank" rel="noopener" className="home-hero-credit" size="xs">
+        {shownArt ? `${shownArt.title}, ${shownArt.artist}` : "Blücher Crossing the Rhine at Kaub, Wilhelm Camphausen"} · public
+        domain
       </Anchor>
     </Box>
   );
