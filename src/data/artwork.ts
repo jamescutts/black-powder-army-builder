@@ -74,6 +74,14 @@ export const ARTWORK: Record<string, Artwork> = {
     // Trim the gilt frame's edge
     crop: [1.5, 1.5, 1.5, 1.5],
   },
+  "epic-battles-revolution": {
+    src: "/art/the-death-of-general-mercer-at-the-battle-of-princeton-january-3-1777-960.jpg",
+    title: "The Death of General Mercer at the Battle of Princeton",
+    artist: "John Trumbull",
+    page: "https://commons.wikimedia.org/wiki/File:The_Death_of_General_Mercer_at_the_Battle_of_Princeton_January_3_1777.jpeg",
+    // Washington, on his horse, in the middle
+    focus: "45% 40%",
+  },
   zulu: {
     src: "/art/charles-edwin-fripp-1854-1906-the-battle-of-isandlwana-22-january-1879-nam-1960-11-182-national-army-museum-960.jpg",
     title: "The Battle of Isandlwana",

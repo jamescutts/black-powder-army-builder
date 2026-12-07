@@ -28,6 +28,17 @@ export interface NewsItem {
 
 export const NEWS: NewsItem[] = [
   {
+    id: "epic-battles-revolution",
+    date: "2026-12-07",
+    kind: "New book",
+    title: "Epic Battles: Revolution!",
+    short: "British and Continental points lists at Epic scale",
+    summary:
+      "The British Army, with its Hessians, Loyalists and Indian allies, against Washington's Continentals and militia: the book's points lists and commanders of note, with each unit's stands on the roster.",
+    href: "/rules/black-powder/epic-battles-revolution",
+    art: "/art/the-death-of-general-mercer-at-the-battle-of-princeton-january-3-1777-960.jpg",
+  },
+  {
     id: "rebellion",
     date: "2026-12-07",
     kind: "New book",
