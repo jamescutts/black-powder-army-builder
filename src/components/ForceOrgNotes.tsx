@@ -143,8 +143,8 @@ export function ForceOrgNotes({ nation }: { nation: Nation }) {
                     ))}
                   </List>
                   <Text size="sm" c="dimmed">
-                    Allied brigades can&rsquo;t be added here yet. Build the
-                    allied part as its own list and add the totals together.
+                    Add them under Allies, below your brigades. Each is built from
+                    its own list and checked against these limits.
                   </Text>
                 </NoteCard>
               )}

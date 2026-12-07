@@ -751,8 +751,8 @@ export interface Nation {
    */
   specialRules?: string[];
   /**
-   * Allied-contingent allowances, e.g. "up to 25% of points from the Imperial Guard list".
-   * Not currently enforced or buildable in the roster builder — shown for reference only.
+   * Allied-contingent allowances, e.g. "up to 25% of points from the Imperial Guard list". The builder offers
+   * these lists under Allies, builds each contingent from its own list and checks it against these limits.
    */
   alliesRules?: AlliesRule[];
   /**

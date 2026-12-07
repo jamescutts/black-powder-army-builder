@@ -446,9 +446,10 @@ src/data/supplements/
 ]
 `}</CodeBlock>
           <Text size="sm" c="dimmed">
-            The roster builder doesn&apos;t support actually adding allied brigades to a list yet —{" "}
-            <Code>alliesRules</Code> is reference information only, shown in its own &quot;Allied
-            Contingents&quot; section alongside the special rules and force-org notes.
+            The builder offers these lists under Allies, below the brigades: each contingent is built
+            from its own list and checked against these limits. A rule with no{" "}
+            <Code>nationIds</Code> is open to every other list in the same book, except a list marked{" "}
+            <Code>allyOnlyWhenNamed</Code>, which joins only where a rule names it.
           </Text>
         </Section>
 
