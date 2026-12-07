@@ -10,6 +10,7 @@ import {
   IconDownload,
   IconFileTypePdf,
   IconPrinter,
+  IconUserCircle,
 } from "@tabler/icons-react";
 import { ARTWORK } from "@/data/artwork";
 import { artStyle } from "./artStyle";
@@ -302,6 +303,9 @@ function HowItWorks({ rulesets, armies }: { rulesets: HomeRuleset[]; armies: Hom
                 <span>
                   <IconDeviceMobile size={13} /> App
                 </span>
+                <span>
+                  <IconUserCircle size={13} /> Account
+                </span>
               </div>
             </div>
           }
@@ -310,7 +314,11 @@ function HowItWorks({ rulesets, armies }: { rulesets: HomeRuleset[]; armies: Hom
           <Anchor href="#the-app" c="brown.7" inherit>
             install the app
           </Anchor>{" "}
-          and have your armies with you at the table.
+          and have your armies with you at the table.{" "}
+          <Anchor component={Link} href="/sign-in" c="brown.7" inherit>
+            Sign in
+          </Anchor>{" "}
+          and they&apos;re kept in your account, on every device you use.
         </Step>
       </div>
     </>
