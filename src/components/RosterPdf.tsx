@@ -261,7 +261,7 @@ function Unit({ u, stats, first, noPoints }: { u: SheetUnit; stats: StatColumn[]
       </View>
       <Text style={[s.cType, s.cell]}>{u.type}</Text>
       {stats.map(({ key }) => (
-        <Text key={key} style={[stats.length > 4 ? s.cStatNarrow : s.cStat, s.cell]}>
+        <Text key={key} style={[stats.length > 5 ? s.cStatNarrow : s.cStat, s.cell]}>
           {u.stats[key] || "—"}
         </Text>
       ))}
@@ -313,7 +313,7 @@ function Brigade({
             <Text style={[s.cName, s.thText]}>Unit</Text>
             <Text style={[s.cType, s.thText]}>Type</Text>
             {stats.map(({ key, short }) => (
-              <Text key={key} style={[stats.length > 4 ? s.cStatNarrow : s.cStat, s.thText]}>
+              <Text key={key} style={[stats.length > 5 ? s.cStatNarrow : s.cStat, s.thText]}>
                 {short}
               </Text>
             ))}

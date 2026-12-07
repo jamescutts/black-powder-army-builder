@@ -2,7 +2,7 @@ import type { HistoricalArt, Nation } from "@/data/types";
 import { alliesOf, allyRuleText } from "@/lib/allies";
 import type { RosterState, RosterUnitLine } from "@/types/army";
 import { getNation, getSupplement, termsFor } from "@/data";
-import { capital, getRuleset, type StatColumn, type StatKey } from "@/data/rulesets";
+import { capital, getRuleset, STANDS_STAT, type StatColumn, type StatKey } from "@/data/rulesets";
 import { battleOf, getForce } from "@/data/battles";
 import { commanderOf, commanderRating } from "@/lib/units";
 import { armySizeText, brigadeTotal, brigadeUnits, lineTotal, rosterTotal } from "@/lib/points";
@@ -138,6 +138,7 @@ function unitOf(nation: Nation, roster: RosterState, line: RosterUnitLine, ctx: 
       longRange: resolved.longRange,
       morale: resolved.morale,
       stamina: resolved.stamina,
+      stands: resolved.stands?.toString(),
     },
     special: resolved.special,
     points: ctx.free?.has(line.key) && cost === 0 ? "free" : cost,
@@ -261,7 +262,8 @@ export function rosterSheet(nation: Nation, roster: RosterState): RosterSheet {
     ratingWords: [ratingFirst, ratingRest.join(" ")],
     brigadeWords: [terms.brigade, terms.brigades],
     brigadeCount: roster.brigadeInstances.length + alliesOf(roster).reduce((n, a) => n + a.roster.brigadeInstances.length, 0),
-    stats: getRuleset(supplement?.ruleset).stats,
+    // An Epic Battles book's units say how many stands they are, after the rule set's stats
+    stats: [...getRuleset(supplement?.ruleset).stats, ...(supplement?.epic ? [STANDS_STAT] : [])],
     subtitle: [nation.name, supplement?.name, period ? periodText(period) : undefined].filter(
       (s): s is string => !!s
     ),

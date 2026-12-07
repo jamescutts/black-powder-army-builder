@@ -21,6 +21,7 @@ import { allSupplementsFor, byDate, upcomingSupplementsFor, getSupplement, getNa
 import { getRuleset } from "@/data/rulesets";
 import { useUnlockedPreviews } from "@/lib/preview";
 import type { Supplement } from "@/data/types";
+import { EpicBadge } from "@/components/EpicBadge";
 import { CommunityBadge } from "./CommunityBadge";
 import type { Nation } from "@/data/types";
 
@@ -132,7 +133,7 @@ export function SupplementNationPicker({
                       <Text size="xs" c="dimmed" ta="center" style={{ lineHeight: 1.5 }}>
                         {supplement.blurb}
                       </Text>
-                      <SupplementKind community={supplement.community} />
+                      <SupplementKind community={supplement.community} epic={supplement.epic} />
                     </Stack>
                   </Card>
                 );
@@ -295,7 +296,7 @@ function revealSection(el: HTMLElement | null) {
 }
 
 /** Whether a supplement is an official Warlord Games book or fan-made, or one of Warlord's still to come */
-function SupplementKind({ community, soon }: { community?: boolean; soon?: boolean }) {
+function SupplementKind({ community, soon, epic }: { community?: boolean; soon?: boolean; epic?: boolean }) {
   return (
     <Group gap={6} justify="center" mt={4}>
       {/* A book to come is only ever an official one: its one tag says it's not here yet */}
@@ -310,6 +311,7 @@ function SupplementKind({ community, soon }: { community?: boolean; soon?: boole
           Warlord Games
         </Badge>
       )}
+      {epic && !soon && <EpicBadge />}
     </Group>
   );
 }

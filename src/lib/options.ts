@@ -39,6 +39,8 @@ export interface ResolvedUnit {
   morale?: string;
   /** Changed by size: a Large unit has one more than standard, a Small unit one fewer */
   stamina?: string;
+  /** Its stands, for an Epic Battles book's unit: an option's own (a Small battalion's 3), else the unit's */
+  stands?: number;
 }
 
 export const unitOptionsOf = (bt: BrigadeType | undefined) => (bt?.options ?? []).filter((o) => o.scope !== "regiment");
@@ -125,6 +127,8 @@ export function resolveLine(nation: Nation, line: RosterUnitLine, ctx: LineConte
     longRange: unit.longRange,
     morale: addToStat(unit.morale, bonus("morale")),
     stamina: addToStat(unit.stamina, steps, 1),
+    // A resize that doesn't say how many stands leaves them unknown rather than the standard unit's
+    stands: [...modifiers].reverse().find((o) => o.stands !== undefined)?.stands ?? (steps !== 0 ? undefined : unit.stands),
   };
 }
 

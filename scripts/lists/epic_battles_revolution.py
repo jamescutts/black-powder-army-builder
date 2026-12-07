@@ -24,7 +24,8 @@ REG_INF, IRR_INF, REG_CAV, IRR_CAV = "Regular Infantry", "Irregular Infantry", "
 
 COMMON_NOTES = [
     "Epic Battles scale: standard infantry units are four bases and Small ones three; cavalry units two bases (Tiny "
-    "cavalry one); artillery batteries three.",
+    "cavalry one); artillery batteries three. The roster gives each unit's stands; a Large unit's aren't in the "
+    "pages the video shows, so they're left blank.",
     "Infantry may be made Small for -8 points (two Hand-to-Hand dice, one Shooting die and one Stamina fewer) or "
     "Large for +8. A Tiny infantry unit costs -16 points and has only two Hand-to-Hand dice, one Shooting die and "
     "one Stamina: the builder doesn't offer it, so take Small and adjust.",
@@ -33,6 +34,16 @@ COMMON_NOTES = [
     "Built from the pages shown in a review video, not the book: a few values the video doesn't show are marked, and "
     "the list stays in preview until it's checked against the book.",
 ]
+
+
+def stands_of(cat, special):
+    """A unit's Epic Battles stands: infantry four (Small three), cavalry two (Tiny one), artillery three"""
+    special = special or ()
+    if cat == INF:
+        return 3 if "Small" in special else 4
+    if cat == CAV:
+        return 1 if "Tiny" in special else 2
+    return 3
 
 
 class Army:
@@ -52,6 +63,7 @@ class Army:
             u["shooting"] = str(sh)
         u["morale"] = str(mor)
         u["stamina"] = str(sta)
+        u["stands"] = stands_of(cat, special)
         if special:
             u["special"] = list(special)
         u["cost"] = cost
@@ -66,8 +78,9 @@ class Army:
         if cat == INF and infantry_size and "Small" not in (special or ()):
             self.options.append({"id": f"large-{key}", "label": "Large", "cost": 8, "appliesTo": [u["id"]],
                                  "group": "size", "size": "large"})
+            # A Large unit's stands aren't in the pages the video shows, so the builder leaves them unknown
             self.options.append({"id": f"small-{key}", "label": "Small", "cost": -8, "appliesTo": [u["id"]],
-                                 "group": "size", "size": "small"})
+                                 "group": "size", "size": "small", "stands": 3})
         if most is not None or least is not None:
             c = {"unitIds": [u["id"]], "label": name}
             if most is not None:

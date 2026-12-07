@@ -28,6 +28,7 @@ import {
 } from "@tabler/icons-react";
 import { supplements, getSupplement, getNation, getNationsForSupplement, nationGroups, nationHref, rulesetIdOf, supplementHref, termsFor } from "@/data";
 import { getRuleset, RULES_PATH } from "@/data/rulesets";
+import { EpicBadge } from "@/components/EpicBadge";
 import { CommunityBadge } from "./CommunityBadge";
 import type { RosterState } from "@/types/army";
 import type { Nation } from "@/data/types";
@@ -350,6 +351,7 @@ export function ArmyBuilder({ nationId, forceId }: { nationId: string; forceId?:
                     {nation.name}
                   </Title>
                   {supplement.community && <CommunityBadge size="md" />}
+                  {supplement.epic && <EpicBadge size="md" />}
                 </Group>
                 <Text size="sm" c="dimmed" className={nation.attribution ? undefined : "app-hidden"}>
                   <span className="app-hidden">{nation.blurb}</span>

@@ -96,6 +96,8 @@ export interface UnitEntry {
   longRange?: string;
   morale?: string;
   stamina?: string;
+  /** How many stands (bases) it's made of, for an Epic Battles book's units: 4 for a standard battalion */
+  stands?: number;
   special?: string[];
   /** Staff rating for named commanders with a fixed rating, e.g. 8 or 9 */
   staffRating?: number;
@@ -345,6 +347,11 @@ export interface UnitOption {
    * points come from `cost` as usual.
    */
   size?: "large" | "standard" | "small";
+  /**
+   * How many stands the unit has with this option, for an Epic Battles book: 3 for a Small battalion. A size option
+   * without it leaves the unit's stands unknown, shown as "—"
+   */
+  stands?: number;
   /** Special rules the unit gains, e.g. ["Reliable", "Elite 5+"] */
   addSpecial?: string[];
   /** Special rules the unit loses, e.g. ["Large"] when the Westphalian Guard is downgraded to standard size */
@@ -500,6 +507,11 @@ export interface Supplement {
   ruleset?: string;
   /** Fan-made lists rather than an official Warlord Games book, marked as such where supplements are chosen */
   community?: boolean;
+  /**
+   * An Epic Battles book, played with its small-scale stands: its units say how many stands they are, a column of the
+   * roster sheet
+   */
+  epic?: boolean;
   /** Who wrote a community supplement, credited in the header of a campaign written from it */
   author?: string;
   /**

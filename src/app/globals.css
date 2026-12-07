@@ -4893,6 +4893,15 @@ a.app-list-row:active {
     grid-area: s4;
   }
 
+  /* Black Powder's four and an Epic Battles book's stands, in one row of five */
+  .sheet-units tr[data-stats="5"] {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    grid-template-areas:
+      "name name name name pts"
+      "type type type type type"
+      "s1 s2 s3 s4 s5";
+  }
+
   /* Hail Caesar's six stats, in two rows of three */
   .sheet-units tr[data-stats="6"] {
     grid-template-columns: repeat(3, minmax(0, 1fr));

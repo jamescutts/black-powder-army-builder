@@ -23,7 +23,19 @@ export interface StatColumn {
   long: string;
 }
 
-export type StatKey = "handToHand" | "shooting" | "clash" | "sustained" | "shortRange" | "longRange" | "morale" | "stamina";
+export type StatKey =
+  | "handToHand"
+  | "shooting"
+  | "clash"
+  | "sustained"
+  | "shortRange"
+  | "longRange"
+  | "morale"
+  | "stamina"
+  | "stands";
+
+/** An Epic Battles book's units' stands, after the rule set's stats */
+export const STANDS_STAT: StatColumn = { key: "stands", short: "Stands", long: "Stands (bases)" };
 
 const BLACK_POWDER_STATS: StatColumn[] = [
   { key: "handToHand", short: "H2H", long: "Hand-to-hand" },
