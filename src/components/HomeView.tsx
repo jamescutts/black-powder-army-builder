@@ -634,11 +634,12 @@ const newsDate = (date: string, long?: boolean) =>
 
 /**
  * What's new (data/news.ts) as a newspaper's front page, set apart from the paintings above it: a masthead dated
- * to the latest news, the newest entry with a painting as the lead story, and the next few as short despatches.
+ * to the latest news, the newest entry with a painting as the lead story, and the next six as short despatches,
+ * enough to fill the column beside it.
  */
 function Gazette() {
   const lead = NEWS.find((n) => n.art);
-  const briefs = NEWS.filter((n) => n !== lead).slice(0, 4);
+  const briefs = NEWS.filter((n) => n !== lead).slice(0, 6);
   if (!lead) return null;
   return (
     <article className="gazette" aria-labelledby="gazette-title">
