@@ -186,7 +186,7 @@ general("rawdon", CROWN, "Francis Rawdon, first Marquis of Hastings (NYPL Hades-
         "unknown engraver", "1792", crop=(0.59, 0.16, 0.26))
 
 RANKS = {"general", "major", "brigadier", "brigadiers", "lieutenant", "colonel", "captain", "en", "second", "sir",
-         "the", "lord", "earl", "of", "baron", "comte", "generals"}
+         "the", "lord", "earl", "of", "baron", "comte", "generals", "commandant", "chief", "brevet", "prince"}
 PARTICLES = {"von", "de", "du", "van"}
 
 
@@ -199,14 +199,36 @@ def _key(name):
     return (words[-1], words[0][0] if len(words) > 1 else "") if words else None
 
 
-def key_for(name):
+def key_for(name, portraits=None):
     """The portrait of the general a force or side names, if exactly one fits his surname and first initial"""
     k = _key(name) if name else None
     if not k:
         return None
-    found = [key for key, p in PORTRAITS.items()
+    found = [key for key, p in (PORTRAITS if portraits is None else portraits).items()
              if (pk := _key(p["title"])) and pk[0] == k[0] and (not k[1] or not pk[1] or pk[1] == k[1])]
     return found[0] if len(found) == 1 else None
+
+
+def fetch(file, out, crop=None, width=None):
+    """Saves a Commons file at out as a 250px JPEG: whole, or the square `crop` cuts from it (from `width`px
+    across, 500 if not given; wider for a face that's small in a picture of several)"""
+    url = ("https://commons.wikimedia.org/wiki/Special:FilePath/" + urllib.parse.quote(file.replace(" ", "_"))
+           + f"?width={width or (500 if crop else 250)}")
+    data = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "black-powder-army-builder image copier"})).read()
+    with tempfile.NamedTemporaryFile() as tmp:
+        tmp.write(data)
+        tmp.flush()
+        if crop:
+            # The head, as a square, at 250px
+            fx, fy, side = crop
+            w, h = map(int, subprocess.check_output(["magick", "identify", "-format", "%w %h", tmp.name + "[0]"]).split())
+            s = int(side * w)
+            x, y = max(0, int(fx * w - s / 2)), max(0, int(fy * h - s * 0.45))
+            ops = ["-crop", f"{s}x{s}+{x}+{y}", "+repage", "-resize", "250x250"]
+        else:
+            ops = ["-resize", "250x>"]
+        subprocess.run(["magick", tmp.name + "[0]", "-colorspace", "sRGB", *ops, "-strip", "-quality", "88",
+                        str(out)], check=True)
 
 
 if __name__ == "__main__":
@@ -215,22 +237,6 @@ if __name__ == "__main__":
         out = PUBLIC / PORTRAITS[key]["src"].rsplit("/", 1)[1]
         if out.exists():
             continue
-        url = ("https://commons.wikimedia.org/wiki/Special:FilePath/" + urllib.parse.quote(file.replace(" ", "_"))
-               + f"?width={500 if crop else 250}")
-        data = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "black-powder-army-builder image copier"})).read()
-        with tempfile.NamedTemporaryFile() as tmp:
-            tmp.write(data)
-            tmp.flush()
-            if crop:
-                # The head, as a square, at 250px
-                fx, fy, side = crop
-                w, h = map(int, subprocess.check_output(["magick", "identify", "-format", "%w %h", tmp.name + "[0]"]).split())
-                s = int(side * w)
-                x, y = max(0, int(fx * w - s / 2)), max(0, int(fy * h - s * 0.45))
-                ops = ["-crop", f"{s}x{s}+{x}+{y}", "+repage", "-resize", "250x250"]
-            else:
-                ops = ["-resize", "250x>"]
-            subprocess.run(["magick", tmp.name + "[0]", "-colorspace", "sRGB", *ops, "-strip", "-quality", "88",
-                            str(out)], check=True)
+        fetch(file, out, crop)
         print("fetched", out.name)
         time.sleep(6)

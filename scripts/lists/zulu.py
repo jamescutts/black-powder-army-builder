@@ -19,6 +19,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from last_argument_of_kings import ART, CAV, INF, Army, famous, rated  # noqa: E402
+from zulu_portraits import PORTRAITS  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "src/data/supplements/zulu/nations"
@@ -316,6 +317,12 @@ def zulus():
         ],
         special_rules=ZULU_RULES,
     )
+
+
+# Each famous general's portrait, where there is one (scripts/lists/zulu_portraits.py)
+for general, key in ((WOOD, "wood"), (BULLER, "buller"), (CHARD, "chard"), (BROMHEAD, "bromhead"),
+                     (RUSSELL, "russell"), (DABULAMANZI, "dabulamanzi")):
+    general["portrait"] = PORTRAITS[key]
 
 
 if __name__ == "__main__":

@@ -19,6 +19,9 @@ import json
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "lists"))
+from zulu_portraits import PORTRAITS, key_for  # noqa: E402
+
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "src/data/battles"
 
@@ -127,6 +130,10 @@ def general(L, name, r):
 def force(fid, L, name, side, summary, command, brigades, notes=(), base=NOTES, missing=()):
     d = {"id": fid, "nationId": L.nation, "name": name, "side": side, "summary": summary,
          "notes": [*base, *notes]}
+    # The general's portrait, where we have one of the man the force's command names
+    portrait = key_for(command[0].get("name") if command else None)
+    if portrait:
+        d["portrait"] = PORTRAITS[portrait]
     if missing:
         d["missing"] = [{"name": n, "reason": r} for n, r in missing]
     d["command"] = command
@@ -134,9 +141,16 @@ def force(fid, L, name, side, summary, command, brigades, notes=(), base=NOTES, 
     return d
 
 
+def side(commander):
+    d = {"commander": commander}
+    if portrait := key_for(commander):
+        d["portrait"] = PORTRAITS[portrait]
+    return d
+
+
 def battle(bid, name, date, summary, scenario, wiki, forces, sides, art):
     return {"id": bid, "name": name, "date": date, "campaign": CAMPAIGN, **({"art": art} if art else {}),
-            "sides": {k: {"commander": v} for k, v in sides.items() if v}, "summary": summary,
+            "sides": {k: side(v) for k, v in sides.items() if v}, "summary": summary,
             "sources": [*([{"label": f"{BOOK}, {scenario}"}] if scenario else []),
                         *({"label": f"{w} (Wikipedia)", "url": "https://en.wikipedia.org/wiki/" + w.replace(" ", "_")}
                           for w in ([wiki] if isinstance(wiki, str) else wiki))],
@@ -325,10 +339,10 @@ def hlobane():
              u(B.horse, "Kaffrarian Vanguard"),
              u(B.woods, "1st Battalion, Wood's Irregulars"),
          ]),
-         bde(B, "Woodforce", "Major Charles Knox-Leet", 8, [u(B.woods, "2nd Battalion, Wood's Irregulars")]),
+         bde(B, "Woodforce", "Major William Knox Leet", 8, [u(B.woods, "2nd Battalion, Wood's Irregulars")]),
          bde(B, "Renegade Zulus", None, HAMU, [u(B.renegades, "Hamu's warriors")])],
         notes=["The scenario is for four players, with no overall commander: Wood leads Woodforce himself. Here "
-               "he is the commander-in-chief, and Knox-Leet, who led the 2nd Battalion, commands Woodforce.",
+               "he is the commander-in-chief, and Knox Leet, who led the 2nd Battalion, commands Woodforce.",
                "The book doesn't say how many units Hamu's renegade Zulus make: one here.",
                "Each side has its own mission: Hamu's is to survive, whatever becomes of the British."])
     zulus = force(

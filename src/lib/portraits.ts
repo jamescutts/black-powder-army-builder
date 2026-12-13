@@ -63,6 +63,7 @@ const NOT_NAMES = new Set(
     "colonel", "fml", "fzm", "gdk", "gm", "marshal", "maréchal", "mariscal", "campo", "field", "sir", "lord", "hon",
     "prince", "crown", "archduke", "duke", "count", "graf", "baron", "freiherr", "earl", "capt", "captain", "oberst",
     "generalmajor", "generalleutnant", "feldmarschall", "admiral", "the", "of", "and", "with", "under", "jr", "sr",
+    "lieutenant", "commandant", "chief", "brevet",
   ]
 );
 // Particles that belong to a surname but differ between writers ("von Kleist", "Kleist")

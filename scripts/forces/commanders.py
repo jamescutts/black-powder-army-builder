@@ -1298,6 +1298,9 @@ def write_generals():
     sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "lists"))
     import awi_portraits
     out += [{"nations": nations, "portrait": awi_portraits.PORTRAITS[key]} for key, nations in awi_portraits.AWI_GENERALS.items()]
+    # The Anglo-Zulu War's (scripts/lists/zulu_portraits.py)
+    import zulu_portraits
+    out += [{"nations": nations, "portrait": zulu_portraits.PORTRAITS[key]} for key, nations in zulu_portraits.ZULU_GENERALS.items()]
     path = Path(__file__).resolve().parents[2] / "src" / "data" / "general-portraits.json"
     path.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n")
     print(f"{len(out)} brigade generals' portraits")
