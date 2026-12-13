@@ -35,6 +35,15 @@ PORTRAIT_FILES = {
                                            "50% 20%"),
     "Maurice de Saxe": ("Maurice de Saxe (1696-1750) 1.jpg", "Maurice de Saxe, Marshal of France",
                         "after Jean-Étienne Liotard", None, "50% 14%"),
+    "George II": ("George II by Thomas Hudson.jpg", "George II, King of Great Britain and Elector of Hanover",
+                  "Thomas Hudson", "1744", "50% 14%"),
+    "Duc de Noailles": ("Féron - Adrien Maurice de Noailles (1678-1766) - MV 1082.jpg",
+                        "Adrien Maurice, Duc de Noailles, Marshal of France", "Éloi Firmin Féron, after François de Troy",
+                        "1834", "50% 18%"),
+    "Prince Charles of Lorraine": ("Martin van Meytens 007.jpg", "Prince Charles Alexander of Lorraine",
+                                   "Martin van Meytens", "1743", "50% 18%"),
+    "Sir John Ligonier": ("Field Marshal Jean Louis Ligonier (Later Lord Ligonier), 1755 (c).jpg",
+                          "Field Marshal Jean Louis Ligonier", None, "c. 1755", "50% 18%"),
 }
 PORTRAITS = {name: portrait(file, title, artist, date, focus)
              for name, (file, title, artist, date, focus) in PORTRAIT_FILES.items()}
@@ -112,21 +121,42 @@ def force(fid, L, name, side, summary, command, brigades, troops, notes=(), miss
     return d
 
 
-def battle(bid, name, date, summary, wiki, forces, sides, book=None, more=()):
+def coming(side, name, summary, flag=None):
+    """A contingent no source to hand gives unit by unit: a card saying it is still to come"""
+    return {"side": side, "name": name, "summary": summary, **({"flag": flag} if flag else {})}
+
+
+def battle(bid, name, date, summary, wiki, forces, sides, book=None, more=(), to_come=()):
     return {"id": bid, "name": name, "date": date, "campaign": CAMPAIGN, **({"art": ART[bid]} if bid in ART else {}),
             "sides": {k: {"commander": v, **({"portrait": PORTRAITS[v]} if v in PORTRAITS else {})}
                       for k, v in sides.items() if v}, "summary": summary,
             "sources": [*([{"label": f"{BOOK}, {book}"}] if book else []),
                         *({"label": f"{w} (Wikipedia)", "url": "https://en.wikipedia.org/wiki/" + w.replace(" ", "_")}
                           for w in ([wiki] if isinstance(wiki, str) else wiki)), *more],
-            "forces": forces}
+            "forces": forces, **({"toCome": list(to_come)} if to_come else {})}
 
 
 ART = {
     "fontenoy": art("/art/pierre-lenfant-la-bataille-de-fontenoy-le-11-mai-1745-chateau-de-versailles-960.jpg",
                     "La Bataille de Fontenoy, le 11 mai 1745", "Pierre Lenfant", "c. 1760",
                     C + "Pierre_Lenfant_-_La_Bataille_de_Fontenoy,_le_11_mai_1745_(Château_de_Versailles).jpg"),
+    "dettingen": art("/art/george-ii-at-the-battle-of-dettingen-960.jpg",
+                     "George II at the Battle of Dettingen, with the Duke of Cumberland and the Earl of Holderness",
+                     "John Wootton", "1743",
+                     C + "John_Wootton_(c.1682-1764)_-_George_II_at_the_Battle_of_Dettingen,_with_the_Duke_of_"
+                         "Cumberland_and_Robert,_4th_Earl_of_Holderness,_27_June_1743_-_NAM._1961-07-116_-_"
+                         "National_Army_Museum.jpg", focus="50% 40%"),
+    "rocoux": art("/art/rocoux-painting-blarenberghe-960.jpg", "The Battle of Rocoux, 11 October 1746",
+                  "Louis-Nicolas van Blarenberghe", "1784", C + "Rocoux_painting_Blarenberghe.png", focus="50% 50%"),
+    "lauffeld": art("/art/bataille-de-lawfeld-2-juillet-1747-960.jpeg", "Bataille de Lawfeld, 2 juillet 1747",
+                    "Auguste Couder", "1836", C + "Bataille_de_Lawfeld,_2_juillet_1747.jpeg", focus="50% 40%"),
 }
+
+BB = "https://www.britishbattles.com/king-georges-war-austrian-succession/"
+BRITISH_NOTE = ("British Battles names the British regiments at the battle, without their brigades or battalions: one "
+                "unit to each regiment, and the brigades here are ours.")
+FRANCE, AUSTRIA, DUTCH, HESSE = "/flags/france-bourbon.svg", "/flags/austria.svg", "/flags/netherlands.svg", \
+    "/flags/hesse.svg"
 
 
 # ─── Fontenoy, 11 May 1745 (pp. 58-61) ────────────────────────────────────────────────────────────────────────
@@ -434,6 +464,290 @@ def fontenoy():
                "url": "https://fr.wikipedia.org/wiki/Bataille_de_Fontenoy"}])
 
 
+# ─── Dettingen, 27 June 1743 ─────────────────────────────────────────────────────────────────────────────────
+
+def dettingen():
+    british = force(
+        "dettingen-british", B, "The King's British", ALLIED,
+        "The British of the Pragmatic Army, caught on the march between the Main and the Spessart hills with the French "
+        "across their road at Dettingen and their guns across the river. The foot formed under fire, rode out the "
+        "Maison du Roi's charge and the Gardes Françaises' rush, and broke them with their volleys; the cavalry, "
+        "green and badly mounted, fared worse.",
+        general(B, "George II", 8),
+        [bde(B, "The First Brigade of Foot", None, 8, [
+            u(B.infantry, "Howard's Buffs (3rd Foot)"),
+            u(B.infantry, "Barrell's (4th Foot)"),
+            u(B.infantry, "11th Foot"),
+            u(B.infantry, "12th Foot"),
+        ]),
+         bde(B, "The Second Brigade of Foot", None, 8, [
+             u(B.infantry, "13th Foot"),
+             u(B.infantry, "20th Foot"),
+             u(B.infantry, "Royal Scots Fusiliers (21st Foot)"),
+             u(B.infantry, "Royal Welch Fusiliers (23rd Foot)"),
+         ]),
+         bde(B, "The Third Brigade of Foot", None, 8, [
+             u(B.infantry, "31st Foot"),
+             u(B.infantry, "32nd Foot"),
+             u(B.infantry, "33rd Foot"),
+             u(B.infantry, "37th Foot"),
+         ]),
+         bde(B, "The Household and the Horse", None, 7, [
+             u(B.horse, "Horse Guards (3rd and 4th Troops) and Horse Grenadier Guards (2nd Troop)"),
+             u(B.horse, "Royal Regiment of Horse, the Blues"),
+             u(B.horse, "King's Horse"),
+             u(B.horse, "7th Horse"),
+         ]),
+         bde(B, "The Dragoons", None, 8, [
+             u(B.dragoons, "Royal Dragoons"),
+             u(B.dragoons, "Royal Scots Greys"),
+             u(B.dragoons, "Bland's King's Own Dragoons"),
+             u(B.dragoons, "4th Dragoons"),
+             u(B.dragoons, "6th Dragoons (Inniskilling)"),
+             u(B.dragoons, "7th Dragoons"),
+         ])],
+        ALLIED_TROOPS,
+        notes=[BRITISH_NOTE,
+               "George II led them in person, the last British king to do so; Stair had the nominal command. The "
+               "household and horse are rated 7: British Battles has the King's Horse and the Blues bolting "
+               "through their own foot.",
+               "The sources name no British guns; the Hanoverian battery that fired into the French foot at close "
+               "range was with Ilten's Hanoverians."],
+        missing=[("The 1st, 2nd and 3rd Foot Guards", "sent back with the Hanoverian Foot Guards to hold Aschaffenburg "
+                                                     "when Noailles crossed into the army's rear")])
+    french = force(
+        "dettingen-french", F, "Gramont's Corps", FRENCH,
+        "The French who crossed the Main to bar the road at Dettingen, under Noailles' nephew the Duc de Gramont. Told "
+        "to hold the village and the marshy brook before it, they came out instead: the Maison du Roi charged, the "
+        "Gardes Françaises followed pell-mell, masking Vallière's guns over the river, and when they broke they ran "
+        "for the bridges of boats, one of which gave way.",
+        general(F, "Duc de Noailles", 8),
+        [bde(F, "Gramont's Foot", "Duc de Gramont", 7, [
+            u(F.guards, "Gardes Françaises"),
+            u(F.infantry, "Régiment de Noailles"),
+            u(F.infantry, "Régiment de Chartres"),
+            u(F.infantry, "Régiment du Roi"),
+        ]),
+         bde(F, "The Maison du Roi", "Duc d'Harcourt", 8, [
+             u(F.gendarmerie, "Maison du Roi"),
+             u(F.gendarmerie, "Chevau-légers de la Garde"),
+         ]),
+         bde(F, "Vallière's Batteries, across the Main", "Florent-Jean de Vallière", 8, [
+             *many(2, F.artillery, "Vallière's guns"),
+         ])],
+        FRENCH_TROOPS,
+        notes=["Wikipedia names only these regiments: the Gardes Françaises (Gramont's own), Noailles' and "
+               "Chartres' (French Wikipedia), the Maison du Roi with its Chevau-légers, and the Régiment du Roi, "
+               "in which Vauvenargues served there. One unit to each here; the brigades are ours.",
+               "Noailles commanded from across the Main; Gramont, his nephew, disobeyed him and attacked, and is rated "
+               "7. British Battles has some 50 French guns firing across the river: two units here."],
+        missing=[("The four other brigades that followed Gramont", "French Wikipedia doesn't name them"),
+                 ("The 12,000 men Noailles sent over at Aschaffenburg", "they never came into action")])
+    return battle(
+        "dettingen", "Dettingen", "27 June 1743",
+        "The Pragmatic Army of British, Hanoverians and Austrians, with George II at its head, was starving at "
+        "Aschaffenburg on the Main, and set off down the north bank for Hanau. Noailles, across the river, sent "
+        "Gramont over to bar the road at Dettingen and more troops to cross behind them, and lined the south bank with "
+        "guns. The allies were trapped; but Gramont came out of his position to attack, the Maison du Roi charge "
+        "broke through the allied horse and was shot to pieces by the foot, and the French infantry that followed "
+        "were thrown back in rout over the Main. The King led on foot after his horse bolted.",
+        "Battle of Dettingen", [british, french], {ALLIED: "George II", FRENCH: "Duc de Noailles"},
+        more=[{"label": "British Battles: the Battle of Dettingen (the British regiments)",
+               "url": BB + "battle-of-dettingen/"},
+              {"label": "Bataille de Dettingen (French Wikipedia)",
+               "url": "https://fr.wikipedia.org/wiki/Bataille_de_Dettingen"}],
+        to_come=[coming(ALLIED, "Ilten's Hanoverians",
+                        "General von Ilten's Hanoverian foot, horse and guns, whose battery fired into the French foot "
+                        "at close range. The sources to hand don't list their regiments."),
+                 coming(ALLIED, "Arenberg's Austrians",
+                        "The Duc d'Arenberg's and Neipperg's Austrians, whose brigade took the French foot in the "
+                        "flank and won Arenberg most of the credit. The sources to hand don't list their regiments.",
+                        AUSTRIA)])
+
+
+# ─── Rocoux, 11 October 1746 ─────────────────────────────────────────────────────────────────────────────────
+
+def rocoux():
+    french = force(
+        "rocoux-french", F, "Saxe's Army", FRENCH,
+        "Saxe's army before Liège, half as large again as the allies. While a screen held the Austrians on the allied "
+        "right, three columns went in against the Dutch at Ans and the British and Germans in the fortified "
+        "villages of Rocoux, Varoux and Liers, and carried them by evening.",
+        general(F, "Maurice de Saxe", SAXE),
+        [bde(F, "The First Brigade of Foot", None, 8, [
+            u(F.guards, "Gardes Françaises"),
+            u(F.infantry, "Régiment de Picardie"),
+            u(F.infantry, "Régiment de Navarre"),
+            u(F.infantry, "Régiment d'Auvergne"),
+            u(F.infantry, "Régiment de Dauphiné"),
+            u(F.infantry, "Régiment de Rouergue"),
+            u(F.infantry, "Régiment d'Aunis"),
+            u(F.light, "Fusiliers de La Morlière"),
+        ]),
+         bde(F, "The Second Brigade of Foot", None, 8, [
+             u(F.infantry, "Régiment de Bigorre"),
+             u(F.infantry, "Régiment de Bresse"),
+             u(F.infantry, "Régiment de Cambrésis"),
+             u(F.infantry, "Régiment d'Enghien"),
+             u(F.infantry, "Régiment de Fleury"),
+             u(F.infantry, "Régiment de Gondrin"),
+             u(F.infantry, "Régiment de Guise"),
+         ]),
+         bde(F, "The Third Brigade of Foot", None, 8, [
+             u(F.infantry, "Régiment de Limousin"),
+             u(F.infantry, "Régiment de Lorraine"),
+             u(F.infantry, "Régiment de Mailly"),
+             u(F.infantry, "Régiment de Monaco"),
+             u(F.infantry, "Régiment de Montboissier"),
+             u(F.infantry, "Régiment de Montmorin"),
+             u(F.infantry, "Régiment de Nice"),
+         ]),
+         bde(F, "The Fourth Brigade of Foot", None, 8, [
+             u(F.infantry, "Régiment de Nivernais"),
+             u(F.infantry, "Régiment de Rohan-Rochefort"),
+             u(F.infantry, "Régiment de La Tour d'Auvergne"),
+             u(F.infantry, "Régiment du Vexin"),
+             u(F.foreign, "Régiment de La Marck (German)"),
+             u(F.foreign, "Régiment de Nassau-Saarbrück (German)"),
+             u(F.foreign, "Régiment de Wittmer (Swiss)"),
+         ]),
+         bde(F, "The Irish", None, 8, [
+             u(F.foreign, "Régiment de Clare"),
+             u(F.foreign, "Régiment de Dillon"),
+             *many(3, F.artillery, "French guns"),
+         ]),
+         bde(F, "The Horse", None, 8, [
+             u(F.horse, "Carabiniers"),
+             u(F.horse, "Berry Cavalerie"),
+             u(F.horse, "Mestre de Camp Général Cavalerie"),
+             u(F.dragoons, "Colonel-Général Dragons"),
+             u(F.hussars, "Berchény Hussards"),
+             u(F.hussars, "Beausobre Hussards"),
+             u(F.hussars, "Polleretzky Hussards"),
+         ])],
+        FRENCH_TROOPS,
+        notes=["French Wikipedia lists the regiments at the battle without their battalions, brigades or columns: one "
+               "unit to each regiment here, and the brigades are ours. Saxe had 110,000 to 120,000 men; most of "
+               "them are not in the list.",
+               "Clermont-Tonnerre and Löwendahl led the two columns of the frontal attack, Contades the third, "
+               "through Liège round the Dutch flank. The sources give no French guns; the three units here are ours."])
+    british = force(
+        "rocoux-british", B, "Ligonier's British", ALLIED,
+        "The British in the allied centre, under Ligonier, fortified in the villages of Rocoux, Varoux and Liers with "
+        "the Hanoverians and Hessians. Driven out of Rocoux and Varoux, they fell back in order towards the Meuse, "
+        "the 13th and 26th, arriving as the battle began, forming the rearguard.",
+        general(B, "Sir John Ligonier", 8),
+        [bde(B, "The British Foot", None, 8, [
+            u(B.infantry, "8th Foot"),
+            u(B.infantry, "19th Foot"),
+            u(B.infantry, "33rd Foot"),
+            u(B.infantry, "43rd Foot"),
+        ]),
+         bde(B, "The Rearguard", None, 8, [
+             u(B.infantry, "13th Foot"),
+             u(B.infantry, "26th Foot"),
+         ]),
+         bde(B, "The British Dragoons", None, 8, [
+             u(B.dragoons, "Royal Scots Greys (2nd Dragoons)"),
+             u(B.dragoons, "6th Dragoons (Inniskilling)"),
+             u(B.dragoons, "7th Dragoons"),
+         ])],
+        ALLIED_TROOPS,
+        notes=[BRITISH_NOTE,
+               "Most of the British army had gone home to fight the Jacobites: these few regiments are all British "
+               "Battles has at Rocoux. The 13th and 26th arrive as the battle starts."])
+    return battle(
+        "rocoux", "Rocoux", "11 October 1746",
+        "With the British army mostly called home against the Jacobites, Saxe overran the Austrian Netherlands. The "
+        "allies under Charles of Lorraine stood to cover Liège, the Dutch on the left, the British and Germans in the "
+        "fortified villages of the centre, the Austrians on the right behind ravines that kept them out of the fight. "
+        "Saxe screened the Austrians and threw three columns at the left and centre: the Dutch held Ance for two "
+        "hours before giving way, the British and Germans were driven from Rocoux and Varoux, and the allies crossed "
+        "the Meuse in the dark, losing 8,000 to 10,000 men to the French 3,000 to 4,000.",
+        ["Battle of Rocoux"], [french, british], {FRENCH: "Maurice de Saxe", ALLIED: "Prince Charles of Lorraine"},
+        more=[{"label": "Bataille de Rocourt (French Wikipedia): the French regiments",
+               "url": "https://fr.wikipedia.org/wiki/Bataille_de_Rocourt"},
+              {"label": "British Battles: the Battle of Rocoux (the British regiments)", "url": BB + "battle-of-roucoux/"}],
+        to_come=[coming(ALLIED, "Waldeck's Dutch",
+                        "The Dutch on the allied left by Ans, who held Ance for two hours against Saxe's columns and "
+                        "fell back under cover of their cavalry. The sources to hand don't list their regiments.", DUTCH),
+                 coming(ALLIED, "Zastrow's Hanoverians and the Hessians",
+                        "The Germans who held the fortified villages beside the British, Zastrow keeping Liers to the "
+                        "end. The sources to hand don't list their regiments."),
+                 coming(ALLIED, "The Austrians",
+                        "The largest part of the allied army, on the right behind the ravines of the Jeker, which "
+                        "played little part and covered the retreat. The sources to hand don't list their regiments.",
+                        AUSTRIA)])
+
+
+# ─── Lauffeld, 2 July 1747 ───────────────────────────────────────────────────────────────────────────────────
+
+def lauffeld():
+    british = force(
+        "lauffeld-british", B, "Cumberland's British", ALLIED,
+        "The British on the allied left by Lauffeld, back from Culloden. Cumberland pulled them out of the burning "
+        "villages, then sent them back in; Lauffeld changed hands four or five times before the French held it, and "
+        "Ligonier's charge with the cavalry saved the army as it fell back on Maastricht.",
+        general(B, "Prince William, Duke of Cumberland", 7),
+        [bde(B, "The Guards", None, 8, [
+            u(B.guards, "1st Foot Guards"),
+            u(B.guards, "3rd Foot Guards"),
+        ]),
+         bde(B, "The First Brigade of Foot", None, 8, [
+             u(B.infantry, "Howard's Old Buffs (3rd Foot)"),
+             u(B.infantry, "Barrell's (4th Foot)"),
+             u(B.infantry, "13th Foot"),
+             u(B.infantry, "Howard's (19th Foot)"),
+             u(B.infantry, "Campbell's Royal Scots Fusiliers (21st Foot)"),
+             u(B.infantry, "Royal Welch Fusiliers (23rd Foot)"),
+         ]),
+         bde(B, "The Second Brigade of Foot", None, 8, [
+             u(B.infantry, "Sempill's (25th Foot)"),
+             u(B.infantry, "32nd Foot"),
+             u(B.infantry, "33rd Foot"),
+             u(B.infantry, "36th Foot"),
+             u(B.infantry, "37th Foot"),
+             u(B.infantry, "Conway's (48th Foot)"),
+         ]),
+         bde(B, "Ligonier's Dragoons", "Sir John Ligonier", 9, [
+             u(B.dragoons, "Royal Scots Greys (2nd Dragoons)"),
+             u(B.dragoons, "4th Dragoons"),
+             u(B.dragoons, "6th Dragoons (Inniskilling)"),
+             u(B.dragoons, "7th Dragoons"),
+             u(B.dragoons, "The Duke of Cumberland's Dragoons"),
+         ])],
+        ALLIED_TROOPS,
+        notes=[BRITISH_NOTE,
+               "Cumberland is rated 7 for pulling his foot out of the villages and then changing his mind; Ligonier "
+               "9 for the charge Saxe said alone saved the allies. He was taken in the second, and the Greys lost "
+               "nearly two-fifths of their men."])
+    return battle(
+        "lauffeld", "Lauffeld", "2 July 1747",
+        "Cumberland, back from Culloden, came to cover Maastricht and met Saxe's army on the ridge west of the Meuse, "
+        "with the Austrians on his right, the Dutch in the centre and the British, Hanoverians and Hessians in the "
+        "villages of Vlytingen and Lauffeld on the left. He pulled his foot out of the villages and set them alight, "
+        "then sent them back; the French found Lauffeld held, and it changed hands four or five times before they "
+        "took it. When a Dutch cavalry regiment broke and the allied line gave way, Ligonier charged with sixty "
+        "squadrons into the French horse massing round Wilre, and again with three regiments, and was taken; but the "
+        "army got back to Maastricht.",
+        ["Battle of Lauffeld"], [british], {FRENCH: "Maurice de Saxe", ALLIED: "Prince William, Duke of Cumberland"},
+        more=[{"label": "British Battles: the Battle of Lauffeldt (the British regiments)",
+               "url": BB + "battle-of-lauffeldt/"}],
+        to_come=[coming(FRENCH, "Saxe's Army",
+                        "Saxe's French, with Louis XV watching, whose foot stormed Lauffeld again and again, the Irish "
+                        "Brigade losing more than 1,400 men there, and whose 150 squadrons were massing round Wilre "
+                        "when Ligonier struck them. The sources to hand don't list their regiments.", FRANCE),
+                 coming(ALLIED, "Frederick of Hesse-Kassel's Hessians and the Hanoverians",
+                        "The Germans of the allied left, whose Hessians re-occupied Lauffeld before the French came. "
+                        "The sources to hand don't list their regiments.", HESSE),
+                 coming(ALLIED, "Waldeck's Dutch",
+                        "The Dutch in the allied centre, who made two attacks that the French guns threw back. The "
+                        "sources to hand don't list their regiments.", DUTCH),
+                 coming(ALLIED, "Batthyány's Austrians",
+                        "The Austrians on the allied right behind a ravine at the Spouwens, who covered the retreat. "
+                        "The sources to hand don't list their regiments.", AUSTRIA)])
+
+
 if __name__ == "__main__":
     PUBLIC.mkdir(parents=True, exist_ok=True)
     for file, *_ in {v[0]: v for v in PORTRAIT_FILES.values()}.values():
@@ -442,5 +756,5 @@ if __name__ == "__main__":
             fetch(file, out)
             print("fetched", out.name)
             time.sleep(6)
-    for b in (fontenoy(),):
+    for b in (dettingen(), fontenoy(), rocoux(), lauffeld()):
         write(b)

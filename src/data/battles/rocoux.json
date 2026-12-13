@@ -1,0 +1,415 @@
+{
+  "id": "rocoux",
+  "name": "Rocoux",
+  "date": "11 October 1746",
+  "campaign": "austrian-succession",
+  "art": {
+    "src": "/art/rocoux-painting-blarenberghe-960.jpg",
+    "title": "The Battle of Rocoux, 11 October 1746",
+    "artist": "Louis-Nicolas van Blarenberghe",
+    "date": "1784",
+    "page": "https://commons.wikimedia.org/wiki/File:Rocoux_painting_Blarenberghe.png",
+    "focus": "50% 50%"
+  },
+  "sides": {
+    "French": {
+      "commander": "Maurice de Saxe",
+      "portrait": {
+        "src": "/portraits/maurice-de-saxe-1696-1750-1-250.jpg",
+        "title": "Maurice de Saxe, Marshal of France",
+        "artist": "after Jean-Étienne Liotard",
+        "page": "https://commons.wikimedia.org/wiki/File:Maurice_de_Saxe_%281696-1750%29_1.jpg",
+        "focus": "50% 14%"
+      }
+    },
+    "Allied": {
+      "commander": "Prince Charles of Lorraine",
+      "portrait": {
+        "src": "/portraits/martin-van-meytens-007-250.jpg",
+        "title": "Prince Charles Alexander of Lorraine",
+        "artist": "Martin van Meytens",
+        "page": "https://commons.wikimedia.org/wiki/File:Martin_van_Meytens_007.jpg",
+        "focus": "50% 18%",
+        "date": "1743"
+      }
+    }
+  },
+  "summary": "With the British army mostly called home against the Jacobites, Saxe overran the Austrian Netherlands. The allies under Charles of Lorraine stood to cover Liège, the Dutch on the left, the British and Germans in the fortified villages of the centre, the Austrians on the right behind ravines that kept them out of the fight. Saxe screened the Austrians and threw three columns at the left and centre: the Dutch held Ance for two hours before giving way, the British and Germans were driven from Rocoux and Varoux, and the allies crossed the Meuse in the dark, losing 8,000 to 10,000 men to the French 3,000 to 4,000.",
+  "sources": [
+    {
+      "label": "Battle of Rocoux (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Rocoux"
+    },
+    {
+      "label": "Bataille de Rocourt (French Wikipedia): the French regiments",
+      "url": "https://fr.wikipedia.org/wiki/Bataille_de_Rocourt"
+    },
+    {
+      "label": "British Battles: the Battle of Rocoux (the British regiments)",
+      "url": "https://www.britishbattles.com/king-georges-war-austrian-succession/battle-of-roucoux/"
+    }
+  ],
+  "forces": [
+    {
+      "id": "rocoux-french",
+      "nationId": "french-1700",
+      "name": "Saxe's Army",
+      "side": "French",
+      "summary": "Saxe's army before Liège, half as large again as the allies. While a screen held the Austrians on the allied right, three columns went in against the Dutch at Ans and the British and Germans in the fortified villages of Rocoux, Varoux and Liers, and carried them by evening.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle or account of the battle, one unit to each battalion, or each cavalry regiment of three or four squadrons.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Swiss, German and Irish regiments are Foreign Infantry; the Arquebusiers de Grassin French Light Infantry. The Maison du Roi and Gendarmerie are Gendarmerie, the other regiments of horse French Line Cavalry.",
+        "French Wikipedia lists the regiments at the battle without their battalions, brigades or columns: one unit to each regiment here, and the brigades are ours. Saxe had 110,000 to 120,000 men; most of them are not in the list.",
+        "Clermont-Tonnerre and Löwendahl led the two columns of the frontal attack, Contades the third, through Liège round the Dutch flank. The sources give no French guns; the three units here are ours."
+      ],
+      "portrait": {
+        "src": "/portraits/maurice-de-saxe-1696-1750-1-250.jpg",
+        "title": "Maurice de Saxe, Marshal of France",
+        "artist": "after Jean-Étienne Liotard",
+        "page": "https://commons.wikimedia.org/wiki/File:Maurice_de_Saxe_%281696-1750%29_1.jpg",
+        "focus": "50% 14%"
+      },
+      "command": [
+        {
+          "unit": "lkf-cinc",
+          "variant": "Marshal Maurice de Saxe (Staff Rating 9, 1742-1748 only)",
+          "name": "Maurice de Saxe"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkf-brigade",
+          "name": "The First Brigade of Foot",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkf-guards",
+              "name": "Gardes Françaises"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de Picardie"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de Navarre"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment d'Auvergne"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de Dauphiné"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de Rouergue"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment d'Aunis"
+            },
+            {
+              "unit": "lkf-light-infantry",
+              "name": "Fusiliers de La Morlière"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The Second Brigade of Foot",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de Bigorre"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de Bresse"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de Cambrésis"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment d'Enghien"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de Fleury"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de Gondrin"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de Guise"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The Third Brigade of Foot",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de Limousin"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de Lorraine"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de Mailly"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de Monaco"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de Montboissier"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de Montmorin"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de Nice"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The Fourth Brigade of Foot",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de Nivernais"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de Rohan-Rochefort"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de La Tour d'Auvergne"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment du Vexin"
+            },
+            {
+              "unit": "lkf-foreign",
+              "name": "Régiment de La Marck (German)"
+            },
+            {
+              "unit": "lkf-foreign",
+              "name": "Régiment de Nassau-Saarbrück (German)"
+            },
+            {
+              "unit": "lkf-foreign",
+              "name": "Régiment de Wittmer (Swiss)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The Irish",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkf-foreign",
+              "name": "Régiment de Clare"
+            },
+            {
+              "unit": "lkf-foreign",
+              "name": "Régiment de Dillon"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "French guns (1)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "French guns (2)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "French guns (3)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The Horse",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Carabiniers"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Berry Cavalerie"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Mestre de Camp Général Cavalerie"
+            },
+            {
+              "unit": "lkf-dragoons",
+              "name": "Colonel-Général Dragons"
+            },
+            {
+              "unit": "lkf-hussars",
+              "name": "Berchény Hussards"
+            },
+            {
+              "unit": "lkf-hussars",
+              "name": "Beausobre Hussards"
+            },
+            {
+              "unit": "lkf-hussars",
+              "name": "Polleretzky Hussards"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rocoux-british",
+      "nationId": "british-1700",
+      "name": "Ligonier's British",
+      "side": "Allied",
+      "summary": "The British in the allied centre, under Ligonier, fortified in the villages of Rocoux, Varoux and Liers with the Hanoverians and Hessians. Driven out of Rocoux and Varoux, they fell back in order towards the Meuse, the 13th and 26th, arriving as the battle began, forming the rearguard.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle or account of the battle, one unit to each battalion, or each cavalry regiment of three or four squadrons.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The book has Allied Infantry and Dragoons stand for the Dutch, Hessians and Hanoverians (p. 25): the Dutch of this war may be Freshly Raised or Untested, left here to the player; only grenadier battalions take the Grenadiers upgrade. Allied Dragoons stand for all their horse, which the list has no other template for.",
+        "British Battles names the British regiments at the battle, without their brigades or battalions: one unit to each regiment, and the brigades here are ours.",
+        "Most of the British army had gone home to fight the Jacobites: these few regiments are all British Battles has at Rocoux. The 13th and 26th arrive as the battle starts."
+      ],
+      "portrait": {
+        "src": "/portraits/field-marshal-jean-louis-ligonier-later-lord-ligonier-1755-c-250.jpg",
+        "title": "Field Marshal Jean Louis Ligonier",
+        "artist": null,
+        "page": "https://commons.wikimedia.org/wiki/File:Field_Marshal_Jean_Louis_Ligonier_%28Later_Lord_Ligonier%29%2C_1755_%28c%29.jpg",
+        "focus": "50% 18%",
+        "date": "c. 1755"
+      },
+      "command": [
+        {
+          "unit": "lkb-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Sir John Ligonier"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkb-brigade",
+          "name": "The British Foot",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkb-infantry",
+              "name": "8th Foot"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "19th Foot"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "33rd Foot"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "43rd Foot"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "The Rearguard",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkb-infantry",
+              "name": "13th Foot"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "26th Foot"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "The British Dragoons",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkb-dragoons",
+              "name": "Royal Scots Greys (2nd Dragoons)"
+            },
+            {
+              "unit": "lkb-dragoons",
+              "name": "6th Dragoons (Inniskilling)"
+            },
+            {
+              "unit": "lkb-dragoons",
+              "name": "7th Dragoons"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "toCome": [
+    {
+      "side": "Allied",
+      "name": "Waldeck's Dutch",
+      "summary": "The Dutch on the allied left by Ans, who held Ance for two hours against Saxe's columns and fell back under cover of their cavalry. The sources to hand don't list their regiments.",
+      "flag": "/flags/netherlands.svg"
+    },
+    {
+      "side": "Allied",
+      "name": "Zastrow's Hanoverians and the Hessians",
+      "summary": "The Germans who held the fortified villages beside the British, Zastrow keeping Liers to the end. The sources to hand don't list their regiments."
+    },
+    {
+      "side": "Allied",
+      "name": "The Austrians",
+      "summary": "The largest part of the allied army, on the right behind the ravines of the Jeker, which played little part and covered the retreat. The sources to hand don't list their regiments.",
+      "flag": "/flags/austria.svg"
+    }
+  ]
+}

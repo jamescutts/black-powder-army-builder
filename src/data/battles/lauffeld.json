@@ -1,0 +1,220 @@
+{
+  "id": "lauffeld",
+  "name": "Lauffeld",
+  "date": "2 July 1747",
+  "campaign": "austrian-succession",
+  "art": {
+    "src": "/art/bataille-de-lawfeld-2-juillet-1747-960.jpeg",
+    "title": "Bataille de Lawfeld, 2 juillet 1747",
+    "artist": "Auguste Couder",
+    "date": "1836",
+    "page": "https://commons.wikimedia.org/wiki/File:Bataille_de_Lawfeld,_2_juillet_1747.jpeg",
+    "focus": "50% 40%"
+  },
+  "sides": {
+    "French": {
+      "commander": "Maurice de Saxe",
+      "portrait": {
+        "src": "/portraits/maurice-de-saxe-1696-1750-1-250.jpg",
+        "title": "Maurice de Saxe, Marshal of France",
+        "artist": "after Jean-Étienne Liotard",
+        "page": "https://commons.wikimedia.org/wiki/File:Maurice_de_Saxe_%281696-1750%29_1.jpg",
+        "focus": "50% 14%"
+      }
+    },
+    "Allied": {
+      "commander": "Prince William, Duke of Cumberland",
+      "portrait": {
+        "src": "/portraits/william-augustus-duke-of-cumberland-by-sir-joshua-reynolds-250.jpg",
+        "title": "Prince William, Duke of Cumberland",
+        "artist": "Joshua Reynolds",
+        "page": "https://commons.wikimedia.org/wiki/File:William_Augustus%2C_Duke_of_Cumberland_by_Sir_Joshua_Reynolds.jpg",
+        "focus": "50% 20%",
+        "date": "c. 1759"
+      }
+    }
+  },
+  "summary": "Cumberland, back from Culloden, came to cover Maastricht and met Saxe's army on the ridge west of the Meuse, with the Austrians on his right, the Dutch in the centre and the British, Hanoverians and Hessians in the villages of Vlytingen and Lauffeld on the left. He pulled his foot out of the villages and set them alight, then sent them back; the French found Lauffeld held, and it changed hands four or five times before they took it. When a Dutch cavalry regiment broke and the allied line gave way, Ligonier charged with sixty squadrons into the French horse massing round Wilre, and again with three regiments, and was taken; but the army got back to Maastricht.",
+  "sources": [
+    {
+      "label": "Battle of Lauffeld (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Lauffeld"
+    },
+    {
+      "label": "British Battles: the Battle of Lauffeldt (the British regiments)",
+      "url": "https://www.britishbattles.com/king-georges-war-austrian-succession/battle-of-lauffeldt/"
+    }
+  ],
+  "forces": [
+    {
+      "id": "lauffeld-british",
+      "nationId": "british-1700",
+      "name": "Cumberland's British",
+      "side": "Allied",
+      "summary": "The British on the allied left by Lauffeld, back from Culloden. Cumberland pulled them out of the burning villages, then sent them back in; Lauffeld changed hands four or five times before the French held it, and Ligonier's charge with the cavalry saved the army as it fell back on Maastricht.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle or account of the battle, one unit to each battalion, or each cavalry regiment of three or four squadrons.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The book has Allied Infantry and Dragoons stand for the Dutch, Hessians and Hanoverians (p. 25): the Dutch of this war may be Freshly Raised or Untested, left here to the player; only grenadier battalions take the Grenadiers upgrade. Allied Dragoons stand for all their horse, which the list has no other template for.",
+        "British Battles names the British regiments at the battle, without their brigades or battalions: one unit to each regiment, and the brigades here are ours.",
+        "Cumberland is rated 7 for pulling his foot out of the villages and then changing his mind; Ligonier 9 for the charge Saxe said alone saved the allies. He was taken in the second, and the Greys lost nearly two-fifths of their men."
+      ],
+      "portrait": {
+        "src": "/portraits/william-augustus-duke-of-cumberland-by-sir-joshua-reynolds-250.jpg",
+        "title": "Prince William, Duke of Cumberland",
+        "artist": "Joshua Reynolds",
+        "page": "https://commons.wikimedia.org/wiki/File:William_Augustus%2C_Duke_of_Cumberland_by_Sir_Joshua_Reynolds.jpg",
+        "focus": "50% 20%",
+        "date": "c. 1759"
+      },
+      "command": [
+        {
+          "unit": "lkb-cinc",
+          "variant": "Poor Commander (Staff Rating 7)",
+          "name": "Prince William, Duke of Cumberland"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkb-brigade",
+          "name": "The Guards",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkb-guards",
+              "name": "1st Foot Guards"
+            },
+            {
+              "unit": "lkb-guards",
+              "name": "3rd Foot Guards"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "The First Brigade of Foot",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkb-infantry",
+              "name": "Howard's Old Buffs (3rd Foot)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "Barrell's (4th Foot)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "13th Foot"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "Howard's (19th Foot)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "Campbell's Royal Scots Fusiliers (21st Foot)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "Royal Welch Fusiliers (23rd Foot)"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "The Second Brigade of Foot",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkb-infantry",
+              "name": "Sempill's (25th Foot)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "32nd Foot"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "33rd Foot"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "36th Foot"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "37th Foot"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "Conway's (48th Foot)"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "Ligonier's Dragoons",
+          "commander": {
+            "variant": "Excellent Commander (Staff Rating 9)",
+            "name": "Sir John Ligonier"
+          },
+          "units": [
+            {
+              "unit": "lkb-dragoons",
+              "name": "Royal Scots Greys (2nd Dragoons)"
+            },
+            {
+              "unit": "lkb-dragoons",
+              "name": "4th Dragoons"
+            },
+            {
+              "unit": "lkb-dragoons",
+              "name": "6th Dragoons (Inniskilling)"
+            },
+            {
+              "unit": "lkb-dragoons",
+              "name": "7th Dragoons"
+            },
+            {
+              "unit": "lkb-dragoons",
+              "name": "The Duke of Cumberland's Dragoons"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "toCome": [
+    {
+      "side": "French",
+      "name": "Saxe's Army",
+      "summary": "Saxe's French, with Louis XV watching, whose foot stormed Lauffeld again and again, the Irish Brigade losing more than 1,400 men there, and whose 150 squadrons were massing round Wilre when Ligonier struck them. The sources to hand don't list their regiments.",
+      "flag": "/flags/france-bourbon.svg"
+    },
+    {
+      "side": "Allied",
+      "name": "Frederick of Hesse-Kassel's Hessians and the Hanoverians",
+      "summary": "The Germans of the allied left, whose Hessians re-occupied Lauffeld before the French came. The sources to hand don't list their regiments.",
+      "flag": "/flags/hesse.svg"
+    },
+    {
+      "side": "Allied",
+      "name": "Waldeck's Dutch",
+      "summary": "The Dutch in the allied centre, who made two attacks that the French guns threw back. The sources to hand don't list their regiments.",
+      "flag": "/flags/netherlands.svg"
+    },
+    {
+      "side": "Allied",
+      "name": "Batthyány's Austrians",
+      "summary": "The Austrians on the allied right behind a ravine at the Spouwens, who covered the retreat. The sources to hand don't list their regiments.",
+      "flag": "/flags/austria.svg"
+    }
+  ]
+}

@@ -37,7 +37,10 @@ import freemansFarm from "./freemans-farm.json";
 import kingsMountain from "./kings-mountain.json";
 import yorktownRedoubts from "./yorktown-redoubts.json";
 // The War of the Austrian Succession, on The Last Argument of Kings' lists (scripts/forces/austrian_succession.py)
+import dettingen from "./dettingen.json";
 import fontenoy from "./fontenoy.json";
+import rocoux from "./rocoux.json";
+import lauffeld from "./lauffeld.json";
 // The Jacobite Rising, on The Last Argument of Kings' lists (scripts/forces/jacobite.py)
 import prestonpans from "./prestonpans.json";
 import cliftonMoor from "./clifton-moor.json";
@@ -781,7 +784,10 @@ export const eras: (HistoricalEra & { campaigns: HistoricalCampaign[] })[] = all
 // Every battle, in the order fought: those with forces written, and those still to come (planned.ts)
 const allBattles: HistoricalBattle[] = [
   // The War of the Austrian Succession
+  dettingen as HistoricalBattle,
   fontenoy as HistoricalBattle,
+  rocoux as HistoricalBattle,
+  lauffeld as HistoricalBattle,
   // The Jacobite Rising
   ruthven1745,
   prestonpans as HistoricalBattle,

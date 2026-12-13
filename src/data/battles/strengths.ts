@@ -19,9 +19,21 @@ export interface SideStrength {
 
 export const battleStrengths: Record<string, SideStrength[]> = {
   // The War of the Austrian Succession
+  dettingen: [
+    { label: "Allied", men: "35,000" },
+    { label: "French", men: "23,000" },
+  ],
   fontenoy: [
     { label: "French", men: "c. 50,000", guns: "100–110" },
     { label: "Allied", men: "c. 50,000", guns: "80–101" },
+  ],
+  rocoux: [
+    { label: "French", men: "100,000–120,000" },
+    { label: "Allied", men: "70,000–100,000" },
+  ],
+  lauffeld: [
+    { label: "French", men: "90,000–100,000", guns: "200" },
+    { label: "Allied", men: "80,000", guns: "up to 170" },
   ],
   // The Jacobite Rising
   prestonpans: [

@@ -11,7 +11,10 @@ const draw = (outcome = "Inconclusive", detail?: string): BattleResult => (detai
 
 export const battleResults: Record<string, BattleResult> = {
   // The War of the Austrian Succession
+  dettingen: win("Allied"),
   fontenoy: win("French"),
+  rocoux: win("French"),
+  lauffeld: win("French"),
   // The Jacobite Rising
   prestonpans: win("Jacobite"),
   "clifton-moor": draw(),
