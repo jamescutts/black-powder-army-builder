@@ -1,0 +1,255 @@
+{
+  "id": "rorkes-drift",
+  "name": "Rorke's Drift",
+  "date": "22–23 January 1879",
+  "campaign": "anglo-zulu-war",
+  "art": {
+    "src": "/art/elizabeth-southerden-butler-lady-butler-1846-1933-the-defence-of-rorke-s-drift-rcin-405897-royal-collection-960.jpg",
+    "title": "The Defence of Rorke's Drift",
+    "artist": "Elizabeth Thompson",
+    "date": "1880",
+    "page": "https://commons.wikimedia.org/wiki/File:Elizabeth_Southerden_Butler,_Lady_Butler_(1846-1933)_-_The_Defence_of_Rorke%27s_Drift_-_RCIN_405897_-_Royal_Collection.jpg"
+  },
+  "sides": {
+    "British": {
+      "commander": "John Chard"
+    },
+    "Zulu": {
+      "commander": "Prince Dabulamanzi kaMpande"
+    }
+  },
+  "summary": "Barely 150 men, most of them B Company, 2/24th, walled the mission station at Rorke's Drift with mealie bags and biscuit boxes when they heard of Isandlwana. Some 4,000 Zulus of the reserve attacked them from late afternoon through the night, set the hospital alight and fought room to room, but the garrison held its last ring of boxes until the Zulus drew off at dawn. Eleven Victoria Crosses were awarded.",
+  "sources": [
+    {
+      "label": "Black Powder: Zulu! (Warlord Games), \"Like Rats in a Trap\": The Defence of Rorke's Drift"
+    },
+    {
+      "label": "Battle of Rorke's Drift (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Rorke's_Drift"
+    }
+  ],
+  "forces": [
+    {
+      "id": "rorkes-drift-british",
+      "nationId": "zulu-british",
+      "name": "The Garrison of Rorke's Drift",
+      "side": "British",
+      "summary": "B Company, 2nd Battalion, 24th Foot and the few others at the mission station, behind their walls of mealie bags and biscuit boxes, who held the hospital and the storehouse through the night.",
+      "notes": [
+        "Zulu! rates its troops afresh for each battle: each unit is the list's nearest troop type, with the scenario's ratings where the list offers them. The scenario's stat table gives the exact values.",
+        "Staff Ratings are the scenario's; where it gives none, 8.",
+        "The book represents about three defenders to a model, in twelve squads of four, each named for one of the garrison.",
+        "Chard and Bromhead command as equals, with no brigades: either may order any squad, though a squad takes orders from only one of them a turn.",
+        "Every unit in the compound counts as a Marauder, and squads in the buildings fight as defending buildings: +3 in combat as standard units, and a 2+ save in most cases."
+      ],
+      "command": [
+        {
+          "unit": "zub-cinc",
+          "variant": "Lieutenant John Chard, Royal Engineers (Staff Rating 10)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "zub-brigade",
+          "name": "The Garrison",
+          "commander": {
+            "variant": "Lieutenant Gonville Bromhead, 24th Regiment (Staff Rating 10)"
+          },
+          "units": [
+            {
+              "unit": "zub-rorkes-drift",
+              "name": "Allan's squad"
+            },
+            {
+              "unit": "zub-rorkes-drift",
+              "name": "Fagan's squad"
+            },
+            {
+              "unit": "zub-rorkes-drift",
+              "name": "Harrigan's squad"
+            },
+            {
+              "unit": "zub-rorkes-drift",
+              "name": "Hayden's squad"
+            },
+            {
+              "unit": "zub-rorkes-drift",
+              "name": "Hunter's squad"
+            },
+            {
+              "unit": "zub-rorkes-drift",
+              "name": "Hitch's squad"
+            },
+            {
+              "unit": "zub-rorkes-drift",
+              "name": "Hook's squad"
+            },
+            {
+              "unit": "zub-rorkes-drift",
+              "name": "Robert Jones's squad"
+            },
+            {
+              "unit": "zub-rorkes-drift",
+              "name": "William Jones's squad"
+            },
+            {
+              "unit": "zub-rorkes-drift",
+              "name": "Maxfield's squad"
+            },
+            {
+              "unit": "zub-rorkes-drift",
+              "name": "Schliess's squad"
+            },
+            {
+              "unit": "zub-rorkes-drift",
+              "name": "Williams's squad"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rorkes-drift-zulu",
+      "nationId": "zulu-kingdom",
+      "name": "The Undi Reserve",
+      "side": "Zulu",
+      "summary": "The uThulwana, uDloko, iNdlondlo and iNdluyengwe, the regiments of the reserve that crossed the Buffalo after Isandlwana and attacked the mission station through the night.",
+      "notes": [
+        "Zulu! rates its troops afresh for each battle: each unit is the list's nearest troop type, with the scenario's ratings where the list offers them. The scenario's stat table gives the exact values.",
+        "Staff Ratings are the scenario's; where it gives none, 8.",
+        "Every Zulu unit has some firearms here, counted as smoothbore muskets (range 18\", 1 shot).",
+        "Zulu morale is 3+ for the first two turns and 4+ after that: take Battle-fury for those turns.",
+        "The book rates Mehlokazulu 7 here, below the list's 8 for him."
+      ],
+      "command": [
+        {
+          "unit": "zuz-cinc",
+          "variant": "Prince Dabulamanzi kaMpande (Staff Rating 7)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "zuz-brigade",
+          "name": "uThulwana",
+          "commander": {
+            "variant": "Zibhebhu kaMaphitha (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "zuz-warband",
+              "name": "uThulwana (1)",
+              "options": [
+                "firearms-warband"
+              ]
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "uThulwana (2)",
+              "options": [
+                "firearms-warband"
+              ]
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "uThulwana (3)",
+              "options": [
+                "firearms-warband"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "zuz-brigade",
+          "name": "uDloko",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Mehlokazulu kaSihayo"
+          },
+          "units": [
+            {
+              "unit": "zuz-warband",
+              "name": "uDloko (1)",
+              "options": [
+                "firearms-warband"
+              ]
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "uDloko (2)",
+              "options": [
+                "firearms-warband"
+              ]
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "uDloko (3)",
+              "options": [
+                "firearms-warband"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "zuz-brigade",
+          "name": "iNdlondlo",
+          "commander": {
+            "variant": "Sithole (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "zuz-warband",
+              "name": "iNdlondlo (1)",
+              "options": [
+                "firearms-warband"
+              ]
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "iNdlondlo (2)",
+              "options": [
+                "firearms-warband"
+              ]
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "iNdlondlo (3)",
+              "options": [
+                "firearms-warband"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "zuz-brigade",
+          "name": "iNdluyengwe",
+          "commander": {
+            "variant": "Mbete (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "zuz-warband",
+              "name": "iNdluyengwe (1)",
+              "options": [
+                "firearms-warband"
+              ]
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "iNdluyengwe (2)",
+              "options": [
+                "firearms-warband"
+              ]
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "iNdluyengwe (3)",
+              "options": [
+                "firearms-warband"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

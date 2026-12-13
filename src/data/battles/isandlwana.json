@@ -1,0 +1,226 @@
+{
+  "id": "isandlwana",
+  "name": "Isandlwana",
+  "date": "22 January 1879",
+  "campaign": "anglo-zulu-war",
+  "art": {
+    "src": "/art/charles-edwin-fripp-1854-1906-the-battle-of-isandlwana-22-january-1879-nam-1960-11-182-national-army-museum-960.jpg",
+    "title": "The Battle of Isandlwana",
+    "artist": "Charles Edwin Fripp",
+    "date": "1885",
+    "page": "https://commons.wikimedia.org/wiki/File:Charles_Edwin_Fripp_(1854-1906)_-_The_Battle_of_Isandlwana,_22_January_1879_-_NAM._1960-11-182_-_National_Army_Museum.jpg"
+  },
+  "sides": {
+    "British": {
+      "commander": "Henry Pulleine"
+    },
+    "Zulu": {
+      "commander": "Ntshingwayo kaMahole"
+    }
+  },
+  "summary": "While Chelmsford was away with half his column, some 20,000 Zulus fell on the camp below Isandlwana hill. The 24th Foot and its supports held a long firing line out in front of the tents until their fire slackened and the horns of the impi closed round them; the line fell back, broke, and was overrun, and almost all of the 24th's men in the camp were killed: one of the worst defeats of Britain's colonial wars.",
+  "sources": [
+    {
+      "label": "Black Powder: Zulu! (Warlord Games), \"Eat 'em up!\": The Stunning Victory at Isandlwana"
+    },
+    {
+      "label": "Battle of Isandlwana (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Isandlwana"
+    }
+  ],
+  "forces": [
+    {
+      "id": "isandlwana-british",
+      "nationId": "zulu-british",
+      "name": "The 24th's Firing Line",
+      "side": "British",
+      "summary": "The companies of the 1st and 2nd Battalions, 24th Foot, strung out in a long line before the camp, in the moments before it collapsed and they tried to fall back on the tents.",
+      "notes": [
+        "Zulu! rates its troops afresh for each battle: each unit is the list's nearest troop type, with the scenario's ratings where the list offers them. The scenario's stat table gives the exact values.",
+        "Staff Ratings are the scenario's; where it gives none, 8.",
+        "The scenario gives each player a company to bring back to the camp, with no one in overall command: each company is its own brigade here, its captain its commander, and Pulleine stands in as commander-in-chief.",
+        "The book plays with four to six companies, from left to right C, F, E, A, H and G; with four players it left out E and G.",
+        "A company scores a victory point for reaching the camp under orders, not in rout, and one for each turn it spends on the table."
+      ],
+      "command": [
+        {
+          "unit": "zub-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Lieutenant-Colonel Henry Pulleine"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "zub-brigade",
+          "name": "C Company",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Captain Reginald Younghusband"
+          },
+          "units": [
+            {
+              "unit": "zub-line",
+              "name": "C Company, 1st Battalion, 24th Foot"
+            }
+          ]
+        },
+        {
+          "type": "zub-brigade",
+          "name": "F Company",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Captain William Mostyn"
+          },
+          "units": [
+            {
+              "unit": "zub-line",
+              "name": "F Company, 1st Battalion, 24th Foot"
+            }
+          ]
+        },
+        {
+          "type": "zub-brigade",
+          "name": "E Company",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant Charles Cavaye"
+          },
+          "units": [
+            {
+              "unit": "zub-line",
+              "name": "E Company, 1st Battalion, 24th Foot"
+            }
+          ]
+        },
+        {
+          "type": "zub-brigade",
+          "name": "A Company",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Captain William Degacher"
+          },
+          "units": [
+            {
+              "unit": "zub-line",
+              "name": "A Company, 1st Battalion, 24th Foot"
+            }
+          ]
+        },
+        {
+          "type": "zub-brigade",
+          "name": "H Company",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Captain George Wardell"
+          },
+          "units": [
+            {
+              "unit": "zub-line",
+              "name": "H Company, 1st Battalion, 24th Foot"
+            }
+          ]
+        },
+        {
+          "type": "zub-brigade",
+          "name": "G Company",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant Charles Pope"
+          },
+          "units": [
+            {
+              "unit": "zub-line",
+              "name": "G Company, 2nd Battalion, 24th Foot"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isandlwana-zulu",
+      "nationId": "zulu-kingdom",
+      "name": "The Chest of the Impi",
+      "side": "Zulu",
+      "summary": "The uMbonambi, uMcijo and uNokhenke regiments of the Zulu chest, who closed on the 24th's line as its fire slackened and broke into the camp.",
+      "notes": [
+        "Zulu! rates its troops afresh for each battle: each unit is the list's nearest troop type, with the scenario's ratings where the list offers them. The scenario's stat table gives the exact values.",
+        "Staff Ratings are the scenario's; where it gives none, 8.",
+        "The umpire plays the Zulus, with as many regiments as he likes: a regiment driven off the table comes back on.",
+        "Up to half the Zulu units may have firearms (range 18\"); the rest have assegais (range 6\")."
+      ],
+      "command": [
+        {
+          "unit": "zuz-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Ntshingwayo kaMahole"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "zuz-brigade",
+          "name": "uMbonambi",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "zuz-warband",
+              "name": "uMbonambi (1)",
+              "options": [
+                "firearms-warband"
+              ]
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "uMbonambi (2)"
+            }
+          ]
+        },
+        {
+          "type": "zuz-brigade",
+          "name": "uMcijo",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "zuz-warband",
+              "name": "uMcijo (1)",
+              "options": [
+                "firearms-warband"
+              ]
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "uMcijo (2)"
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "uMcijo (3)"
+            }
+          ]
+        },
+        {
+          "type": "zuz-brigade",
+          "name": "uNokhenke",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "zuz-warband",
+              "name": "uNokhenke (1)",
+              "options": [
+                "firearms-warband"
+              ]
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "uNokhenke (2)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

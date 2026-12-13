@@ -36,6 +36,13 @@ import trenton from "./trenton.json";
 import freemansFarm from "./freemans-farm.json";
 import kingsMountain from "./kings-mountain.json";
 import yorktownRedoubts from "./yorktown-redoubts.json";
+// The Anglo-Zulu War, from Zulu!'s scenarios (scripts/forces/zulu.py)
+import nyezane from "./nyezane.json";
+import isandlwana from "./isandlwana.json";
+import rorkesDrift from "./rorkes-drift.json";
+import hlobane from "./hlobane.json";
+import khambula from "./khambula.json";
+import gingindlovu from "./gingindlovu.json";
 import bailen from "./bailen.json";
 import berezina from "./berezina.json";
 import borodino from "./borodino.json";
@@ -215,14 +222,8 @@ import {
   franklin,
   nashville,
   bentonville,
-  nyezane,
-  isandlwana,
-  rorkesDrift,
   eshowe,
   intombe,
-  hlobane,
-  khambula,
-  gingindlovu,
   ulundi,
   telElKebir,
   shaikan,
@@ -628,7 +629,7 @@ const allCampaigns: HistoricalCampaign[] = [
     summary:
       "The Southern states left the Union and for four years the Federal and Confederate armies fought across the continent: in the East between Washington and Richmond, from First Manassas through Antietam and Gettysburg to Appomattox, and in the West along the great rivers, from Shiloh and Vicksburg to Chattanooga and Sherman's march through Georgia.",
   },
-  // Zulu!'s lists are built from its scenarios' stats; its battles' forces are still to come
+  // Zulu!'s scenarios' forces are on its lists, built from those scenarios' stats
   {
     id: "anglo-zulu-war",
     supplements: ["zulu"],
@@ -985,14 +986,14 @@ const allBattles: HistoricalBattle[] = [
   chernaya,
   malakoff,
   // The Anglo-Zulu War
-  nyezane,
-  isandlwana,
-  rorkesDrift,
+  nyezane as HistoricalBattle,
+  isandlwana as HistoricalBattle,
+  rorkesDrift as HistoricalBattle,
   eshowe,
   intombe,
-  hlobane,
-  khambula,
-  gingindlovu,
+  hlobane as HistoricalBattle,
+  khambula as HistoricalBattle,
+  gingindlovu as HistoricalBattle,
   ulundi,
   // Egypt and the Sudan
   telElKebir,

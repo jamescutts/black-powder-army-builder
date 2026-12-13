@@ -155,4 +155,11 @@ export const battleResults: Record<string, BattleResult> = {
   "five-forks": win("Union"),
   "sailors-creek": win("Union"),
   appomattox: win("Union"),
+  // The Anglo-Zulu War
+  nyezane: win("British"),
+  isandlwana: win("Zulu"),
+  "rorkes-drift": win("British"),
+  hlobane: win("Zulu"),
+  khambula: win("British"),
+  gingindlovu: win("British"),
 };

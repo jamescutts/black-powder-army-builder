@@ -1,0 +1,254 @@
+{
+  "id": "hlobane",
+  "name": "Hlobane",
+  "date": "28 March 1879",
+  "campaign": "anglo-zulu-war",
+  "art": {
+    "src": "/art/battle-of-hlobane01-960.jpg",
+    "title": "Captain Campbell's Rush on the Cave at Hlobane",
+    "artist": "unknown artist",
+    "date": "c. 1879",
+    "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Hlobane01.jpg",
+    "crop": [
+      1,
+      1,
+      1,
+      4.5
+    ],
+    "focus": "50% 12%"
+  },
+  "sides": {
+    "British": {
+      "commander": "Evelyn Wood"
+    },
+    "Zulu": {
+      "commander": "Ntshingwayo kaMahole"
+    }
+  },
+  "summary": "Wood sent his mounted men up the flat-topped mountain of Hlobane to drive off the abaQulusi's cattle. They had taken the plateau when they saw the main Zulu army, marching on Khambula, arriving below. The abaQulusi turned on them, and the British and their allies fled down the steep Devil's Pass in a costly rout; Piet Uys was among the dead.",
+  "sources": [
+    {
+      "label": "Black Powder: Zulu! (Warlord Games), \"Mountain Trap\": The Battle of Hlobane"
+    },
+    {
+      "label": "Battle of Hlobane (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Hlobane"
+    }
+  ],
+  "forces": [
+    {
+      "id": "hlobane-british",
+      "nationId": "zulu-british",
+      "name": "Wood's Mounted Force",
+      "side": "British",
+      "summary": "Wood's mounted volunteers, burghers and irregulars, caught on top of the Hlobane plateau by the arrival of the main Zulu army and racing to get off it.",
+      "notes": [
+        "Zulu! rates its troops afresh for each battle: each unit is the list's nearest troop type, with the scenario's ratings where the list offers them. The scenario's stat table gives the exact values.",
+        "Staff Ratings are the scenario's; where it gives none, 8.",
+        "The scenario is for four players, with no overall commander: Wood leads Woodforce himself. Here he is the commander-in-chief, and Knox-Leet, who led the 2nd Battalion, commands Woodforce.",
+        "The book doesn't say how many units Hamu's renegade Zulus make: one here.",
+        "Each side has its own mission: Hamu's is to survive, whatever becomes of the British."
+      ],
+      "command": [
+        {
+          "unit": "zub-cinc",
+          "variant": "Colonel Evelyn Wood (Staff Rating 10)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "zub-brigade",
+          "name": "Bullerforce",
+          "commander": {
+            "variant": "Brevet-Colonel Redvers Buller (Staff Rating 10)"
+          },
+          "units": [
+            {
+              "unit": "zub-rockets",
+              "name": "Royal Artillery Rocket Battery (mule-mounted)"
+            },
+            {
+              "unit": "zub-volunteer-horse",
+              "name": "Frontier Light Horse"
+            },
+            {
+              "unit": "zub-volunteer-horse",
+              "name": "Transvaal Rangers"
+            },
+            {
+              "unit": "zub-volunteer-horse",
+              "name": "Border Lancers"
+            },
+            {
+              "unit": "zub-volunteer-horse",
+              "name": "Baker's Horse"
+            }
+          ]
+        },
+        {
+          "type": "zub-brigade",
+          "name": "Burgher Force",
+          "commander": {
+            "variant": "Piet Uys (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "zub-volunteer-horse",
+              "name": "The Burgher Force"
+            }
+          ]
+        },
+        {
+          "type": "zub-brigade",
+          "name": "Russellforce",
+          "commander": {
+            "variant": "Lieutenant-Colonel Cecil Russell (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "zub-rockets",
+              "name": "Royal Artillery Rocket Battery (mule-mounted)"
+            },
+            {
+              "unit": "zub-mounted-infantry",
+              "name": "1st Squadron, Mounted Infantry",
+              "options": [
+                "skirmish-mounted-infantry",
+                "marauders-mounted-infantry"
+              ]
+            },
+            {
+              "unit": "zub-native-horse",
+              "name": "Natal Native Horse (Edendale Troop)",
+              "options": [
+                "hlobane-native-horse"
+              ]
+            },
+            {
+              "unit": "zub-volunteer-horse",
+              "name": "Kaffrarian Vanguard"
+            },
+            {
+              "unit": "zub-woods-irregulars",
+              "name": "1st Battalion, Wood's Irregulars"
+            }
+          ]
+        },
+        {
+          "type": "zub-brigade",
+          "name": "Woodforce",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major Charles Knox-Leet"
+          },
+          "units": [
+            {
+              "unit": "zub-woods-irregulars",
+              "name": "2nd Battalion, Wood's Irregulars"
+            }
+          ]
+        },
+        {
+          "type": "zub-brigade",
+          "name": "Renegade Zulus",
+          "commander": {
+            "variant": "Prince Hamu kaNzibe (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "zub-renegade-zulus",
+              "name": "Hamu's warriors"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hlobane-zulu",
+      "nationId": "zulu-kingdom",
+      "name": "The Main Impi and the abaQulusi",
+      "side": "Zulu",
+      "summary": "The abaQulusi defending their cattle on Hlobane, and the main Zulu army on its way to Khambula, whose regiments arrived to cut the British off the mountain.",
+      "notes": [
+        "Zulu! rates its troops afresh for each battle: each unit is the list's nearest troop type, with the scenario's ratings where the list offers them. The scenario's stat table gives the exact values.",
+        "Staff Ratings are the scenario's; where it gives none, 8.",
+        "The main impi arrives a regiment a turn, on a 6 from turn 2, then a 5 and so on, and the turn after the British cross the middle of the table; more regiments may follow if they're needed.",
+        "Up to half the Zulu units may have firearms (range 18\"); the rest have assegais (range 6\"). Each abaQulusi unit is a Warband or Skirmishers, chosen at the start: two of each here.",
+        "The scenario leaves the impi's commander-in-chief off the table: Ntshingwayo, who led it, stands in here."
+      ],
+      "command": [
+        {
+          "unit": "zuz-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Ntshingwayo kaMahole"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "zuz-brigade",
+          "name": "iNgobamakhosi",
+          "commander": {
+            "variant": "Mehlokazulu kaSihayo (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "zuz-warband",
+              "name": "iNgobamakhosi (1)",
+              "options": [
+                "firearms-warband"
+              ]
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "iNgobamakhosi (2)",
+              "options": [
+                "firearms-warband"
+              ]
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "iNgobamakhosi (3)"
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "iNgobamakhosi (4)"
+            }
+          ]
+        },
+        {
+          "type": "zuz-brigade",
+          "name": "abaQulusi",
+          "commander": {
+            "variant": "Mnyamana Buthelezi (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "zuz-abaqulusi",
+              "name": "abaQulusi (1)",
+              "options": [
+                "firearms-abaqulusi",
+                "skirmish-abaqulusi"
+              ]
+            },
+            {
+              "unit": "zuz-abaqulusi",
+              "name": "abaQulusi (2)",
+              "options": [
+                "firearms-abaqulusi",
+                "skirmish-abaqulusi"
+              ]
+            },
+            {
+              "unit": "zuz-abaqulusi",
+              "name": "abaQulusi (3)"
+            },
+            {
+              "unit": "zuz-abaqulusi",
+              "name": "abaQulusi (4)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

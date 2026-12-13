@@ -1,0 +1,307 @@
+{
+  "id": "gingindlovu",
+  "name": "Gingindlovu",
+  "date": "2 April 1879",
+  "campaign": "anglo-zulu-war",
+  "art": {
+    "src": "/art/the-final-repulse-of-the-zulus-at-ginghilovo-iln-1879-960.jpg",
+    "title": "The Final Repulse of the Zulus at Gingindlovu",
+    "artist": "The Illustrated London News",
+    "date": "1879",
+    "page": "https://commons.wikimedia.org/wiki/File:The_final_repulse_of_the_Zulus_at_Ginghilovo_-_ILN_1879.jpg"
+  },
+  "sides": {
+    "British": {
+      "commander": "Lord Chelmsford"
+    },
+    "Zulu": {
+      "commander": "Somopho kaZikhali"
+    }
+  },
+  "summary": "Chelmsford's column marching to relieve Eshowe formed a square laager near the ruins of Gingindlovu. At dawn the Zulus attacked it from three sides, confident after Isandlwana, but the volleys of the Martini-Henrys, the Gatlings and the rockets stopped them short of the wagons, and the mounted men pursued them from the field. The column relieved Eshowe the next day.",
+  "sources": [
+    {
+      "label": "Black Powder: Zulu! (Warlord Games), \"Ginginiloveyou!\": The Battle of Gingindlovu"
+    },
+    {
+      "label": "Battle of Gingindlovu (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Gingindlovu"
+    }
+  ],
+  "forces": [
+    {
+      "id": "gingindlovu-british",
+      "nationId": "zulu-british",
+      "name": "The Eshowe Relief Column",
+      "side": "British",
+      "summary": "Chelmsford's relief column in its square laager by the Nyezane: the Naval Brigade, the 57th, 60th, 91st and 99th, two battalions of the Natal Native Contingent, with Gatlings and rockets at the corners.",
+      "notes": [
+        "Zulu! rates its troops afresh for each battle: each unit is the list's nearest troop type, with the scenario's ratings where the list offers them. The scenario's stat table gives the exact values.",
+        "Staff Ratings are the scenario's; where it gives none, 8.",
+        "The umpire plays the British, who begin formed in their square: the 60th on the north face, the 91st on the east, the 57th on the south and the 99th on the west. The 3rd's two companies, beside the 99th in the battle report, aren't in the scenario's forces.",
+        "No one plays Chelmsford, so the book gives him no Staff Rating."
+      ],
+      "command": [
+        {
+          "unit": "zub-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Lord Chelmsford"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "zub-brigade",
+          "name": "Advance Division",
+          "commander": {
+            "variant": "Lieutenant-Colonel Francis Law (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "zub-naval-brigade",
+              "name": "Naval Brigade"
+            },
+            {
+              "unit": "zub-naval-brigade",
+              "name": "57th Regiment, advance company"
+            },
+            {
+              "unit": "zub-line",
+              "name": "99th Regiment"
+            },
+            {
+              "unit": "zub-line",
+              "name": "91st Highlanders"
+            },
+            {
+              "unit": "zub-nnc",
+              "name": "4th Battalion, Natal Native Contingent"
+            },
+            {
+              "unit": "zub-rockets",
+              "name": "Rocket tube (1)",
+              "options": [
+                "stubborn-rockets"
+              ]
+            },
+            {
+              "unit": "zub-rockets",
+              "name": "Rocket tube (2)",
+              "options": [
+                "stubborn-rockets"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "zub-brigade",
+          "name": "Rear Division",
+          "commander": {
+            "variant": "Lieutenant-Colonel Wykeham Pemberton, 60th Rifles (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "zub-line",
+              "name": "3rd Battalion, 60th Rifles"
+            },
+            {
+              "unit": "zub-naval-brigade",
+              "name": "Naval Brigade and Royal Marines"
+            },
+            {
+              "unit": "zub-line",
+              "name": "57th Regiment"
+            },
+            {
+              "unit": "zub-nnc",
+              "name": "5th Battalion, Natal Native Contingent"
+            },
+            {
+              "unit": "zub-gatling",
+              "name": "Gatling gun"
+            },
+            {
+              "unit": "zub-nine-pounder",
+              "name": "Royal Artillery 9-pounder"
+            }
+          ]
+        },
+        {
+          "type": "zub-brigade",
+          "name": "Mounted Brigade",
+          "commander": {
+            "variant": "Major Percy Barrow, 19th Hussars (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "zub-mounted-infantry",
+              "name": "Mounted Infantry"
+            },
+            {
+              "unit": "zub-native-horse",
+              "name": "Natal Native Horse"
+            },
+            {
+              "unit": "zub-native-horse",
+              "name": "Native Foot Scouts"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gingindlovu-zulu",
+      "nationId": "zulu-kingdom",
+      "name": "Somopho's Impi",
+      "side": "Zulu",
+      "summary": "The regiments sent to stop the relief of Eshowe, full of confidence after Isandlwana, who attacked the square from three sides and were cut down by its fire.",
+      "notes": [
+        "Zulu! rates its troops afresh for each battle: each unit is the list's nearest troop type, with the scenario's ratings where the list offers them. The scenario's stat table gives the exact values.",
+        "Staff Ratings are the scenario's; where it gives none, 8.",
+        "Zulu morale ran high: every unit is Stubborn, and every one has some firearms, counted as smoothbore muskets (range 18\").",
+        "Each regiment scores its own victory points, for the first to hit the British, the first into mêlée, breaking the square, capturing a Gatling or rocket tube, or killing Chelmsford.",
+        "The scenario doesn't rate Somopho, the commander-in-chief."
+      ],
+      "command": [
+        {
+          "unit": "zuz-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Chief Somopho kaZikhali"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "zuz-brigade",
+          "name": "uMcijo",
+          "commander": {
+            "variant": "Chief Mbilwane kaMahlanganisa (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "zuz-warband",
+              "name": "uMcijo (1)",
+              "options": [
+                "firearms-warband",
+                "stubborn-warband"
+              ]
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "uMcijo (2)",
+              "options": [
+                "firearms-warband",
+                "stubborn-warband"
+              ]
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "uMcijo (3)",
+              "options": [
+                "firearms-warband",
+                "stubborn-warband"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "zuz-brigade",
+          "name": "uMbonambi",
+          "commander": {
+            "variant": "Prince Dabulamanzi kaMpande (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "zuz-warband",
+              "name": "uMbonambi (1)",
+              "options": [
+                "firearms-warband",
+                "stubborn-warband"
+              ]
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "uMbonambi (2)",
+              "options": [
+                "firearms-warband",
+                "stubborn-warband"
+              ]
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "uMbonambi (3)",
+              "options": [
+                "firearms-warband",
+                "stubborn-warband"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "zuz-brigade",
+          "name": "uMhlanga",
+          "commander": {
+            "variant": "Chief Masegwane kaSopigwasi (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "zuz-warband",
+              "name": "uMhlanga (1)",
+              "options": [
+                "firearms-warband",
+                "stubborn-warband"
+              ]
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "uMhlanga (2)",
+              "options": [
+                "firearms-warband",
+                "stubborn-warband"
+              ]
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "uMhlanga (3)",
+              "options": [
+                "firearms-warband",
+                "stubborn-warband"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "zuz-brigade",
+          "name": "uThulwana and iNgobamakhosi",
+          "commander": {
+            "variant": "Chief Sigcwelegcwele kaMhlekehleke (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "zuz-warband",
+              "name": "uThulwana",
+              "options": [
+                "firearms-warband",
+                "stubborn-warband"
+              ]
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "iNgobamakhosi (1)",
+              "options": [
+                "firearms-warband",
+                "stubborn-warband"
+              ]
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "iNgobamakhosi (2)",
+              "options": [
+                "firearms-warband",
+                "stubborn-warband"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

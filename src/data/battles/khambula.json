@@ -1,0 +1,222 @@
+{
+  "id": "khambula",
+  "name": "Khambula",
+  "date": "29 March 1879",
+  "campaign": "anglo-zulu-war",
+  "art": {
+    "src": "/art/kambula-1-960.jpg",
+    "title": "The Battle of Khambula",
+    "artist": "Charles Robinson, after Melton Prior",
+    "date": "1879",
+    "page": "https://commons.wikimedia.org/wiki/File:Kambula_1.jpg"
+  },
+  "sides": {
+    "British": {
+      "commander": "Evelyn Wood"
+    },
+    "Zulu": {
+      "commander": "Mnyamana Buthelezi"
+    }
+  },
+  "summary": "The day after Hlobane the main Zulu army attacked Wood's camp at Khambula: a laager of wagons, a cattle kraal and a redoubt on a ridge. Wood's mounted men rode out to provoke the right horn into attacking before the rest of the impi was ready, and the regiments came on piecemeal against the British fire. After four hours the Zulus broke and were pursued from the field. It was the turning point of the war.",
+  "sources": [
+    {
+      "label": "Black Powder: Zulu! (Warlord Games), \"On the Horns of a Dilemma\": The Battle of Khambula"
+    },
+    {
+      "label": "Battle of Kambula (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Kambula"
+    }
+  ],
+  "forces": [
+    {
+      "id": "khambula-british",
+      "nationId": "zulu-british",
+      "name": "The Defenders of the Cattle Kraal",
+      "side": "British",
+      "summary": "The companies of the 13th and 90th Light Infantry who held the cattle kraal below Wood's laager and redoubt, and the guns that fired in support.",
+      "notes": [
+        "Zulu! rates its troops afresh for each battle: each unit is the list's nearest troop type, with the scenario's ratings where the list offers them. The scenario's stat table gives the exact values.",
+        "Staff Ratings are the scenario's; where it gives none, 8.",
+        "The battle is fought for the cattle kraal in four stages: Cox's company holds it from the start, Paterson's come on in stage 2 and Wilkins's in stage 4.",
+        "The guns are off the table to the north-west and fire only in a stage that starts with a 5 or 6, never indirectly.",
+        "The scenario rates neither Wood nor the captains."
+      ],
+      "command": [
+        {
+          "unit": "zub-cinc",
+          "variant": "Colonel Evelyn Wood (Staff Rating 10)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "zub-brigade",
+          "name": "Captain Cox",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Captain Cox"
+          },
+          "units": [
+            {
+              "unit": "zub-line",
+              "name": "Company, 13th Light Infantry"
+            }
+          ]
+        },
+        {
+          "type": "zub-brigade",
+          "name": "Captain Paterson",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Captain Paterson"
+          },
+          "units": [
+            {
+              "unit": "zub-line",
+              "name": "Company, 90th Light Infantry (1)"
+            },
+            {
+              "unit": "zub-line",
+              "name": "Company, 90th Light Infantry (2)"
+            }
+          ]
+        },
+        {
+          "type": "zub-brigade",
+          "name": "Captain Wilkins",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Captain Wilkins"
+          },
+          "units": [
+            {
+              "unit": "zub-line",
+              "name": "Company, 13th Light Infantry"
+            }
+          ]
+        },
+        {
+          "type": "zub-brigade",
+          "name": "The Guns",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "zub-seven-pounder",
+              "name": "Royal Artillery 7-pounder (1)",
+              "options": [
+                "morale-3-seven-pounder"
+              ]
+            },
+            {
+              "unit": "zub-seven-pounder",
+              "name": "Royal Artillery 7-pounder (2)",
+              "options": [
+                "morale-3-seven-pounder"
+              ]
+            },
+            {
+              "unit": "zub-seven-pounder",
+              "name": "Royal Artillery 7-pounder (3)",
+              "options": [
+                "morale-3-seven-pounder"
+              ]
+            },
+            {
+              "unit": "zub-seven-pounder",
+              "name": "Royal Artillery 7-pounder (4)",
+              "options": [
+                "morale-3-seven-pounder"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "khambula-zulu",
+      "nationId": "zulu-kingdom",
+      "name": "The Right Horn",
+      "side": "Zulu",
+      "summary": "The iNgobamakhosi and uVe of the Zulu right horn, who attacked ahead of the rest of the impi and fought for the cattle kraal and the dunghill below the laager.",
+      "notes": [
+        "Zulu! rates its troops afresh for each battle: each unit is the list's nearest troop type, with the scenario's ratings where the list offers them. The scenario's stat table gives the exact values.",
+        "Staff Ratings are the scenario's; where it gives none, 8.",
+        "The book rates the Zulus 6/2/4+/2 here, all with firearms: Morale 3+ in stage 1 (Battle-fury) and 5+ in stage 4 (Flagging).",
+        "The iNgobamakhosi's three units come on in stage 1, the uVe in stage 3; the unit on the dunghill is there all game and can't leave it. Zulu units must try to reach the enemy.",
+        "Mnyamana led the impi with Ntshingwayo; the scenario rates neither, nor Somopho and Mbilini."
+      ],
+      "command": [
+        {
+          "unit": "zuz-cinc",
+          "variant": "Mnyamana Buthelezi (Staff Rating 8)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "zuz-brigade",
+          "name": "iNgobamakhosi",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Somopho"
+          },
+          "units": [
+            {
+              "unit": "zuz-warband",
+              "name": "iNgobamakhosi (1)",
+              "options": [
+                "khambula-warband"
+              ]
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "iNgobamakhosi (2)",
+              "options": [
+                "khambula-warband"
+              ]
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "iNgobamakhosi (3)",
+              "options": [
+                "khambula-warband"
+              ]
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "iNgobamakhosi on the dunghill",
+              "options": [
+                "khambula-warband"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "zuz-brigade",
+          "name": "uVe",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Mbilini waMswati"
+          },
+          "units": [
+            {
+              "unit": "zuz-warband",
+              "name": "uVe (1)",
+              "options": [
+                "khambula-warband"
+              ]
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "uVe (2)",
+              "options": [
+                "khambula-warband"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

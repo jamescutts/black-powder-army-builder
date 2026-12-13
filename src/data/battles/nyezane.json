@@ -1,0 +1,240 @@
+{
+  "id": "nyezane",
+  "name": "Nyezane",
+  "date": "22 January 1879",
+  "campaign": "anglo-zulu-war",
+  "art": {
+    "src": "/art/the-zulu-war-the-naval-brigade-landed-from-hms-active-a-sketch-at-the-lower-tugela-drift-the-graphic-1879-960.jpg",
+    "title": "The Naval Brigade from HMS Active at the Lower Tugela Drift, before it marched with Pearson's column",
+    "artist": "The Graphic",
+    "date": "1879",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Zulu_War,_the_Naval_Brigade_landed_from_HMS_%27Active%27,_a_Sketch_at_the_Lower_Tugela_Drift_-_The_Graphic_1879.jpg",
+    "crop": [
+      2,
+      3,
+      2,
+      10
+    ]
+  },
+  "sides": {
+    "British": {
+      "commander": "Charles Pearson"
+    },
+    "Zulu": {
+      "commander": "Godide kaNdlela"
+    }
+  },
+  "summary": "Pearson's coastal column, marching on Eshowe, was crossing the Nyezane when its scouts flushed the Zulus waiting on the hills above. The column deployed in haste; its guns, rockets and Gatling and the volleys of the Buffs and the 99th stopped the chest, and the horns never closed. The Zulus were driven off the hills on the same morning that the main impi destroyed the camp at Isandlwana.",
+  "sources": [
+    {
+      "label": "Black Powder: Zulu! (Warlord Games), \"Battle in Earnest\": the Missed Opportunity at Nyezane"
+    },
+    {
+      "label": "Battle of Inyezane (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Inyezane"
+    }
+  ],
+  "forces": [
+    {
+      "id": "nyezane-british",
+      "nationId": "zulu-british",
+      "name": "Pearson's Column",
+      "side": "British",
+      "summary": "No. 1 Column on the march to Eshowe: the Buffs and the 99th, the Naval Brigade with its guns and Gatling, mounted infantry and volunteers, and two battalions of the Natal Native Contingent.",
+      "notes": [
+        "Zulu! rates its troops afresh for each battle: each unit is the list's nearest troop type, with the scenario's ratings where the list offers them. The scenario's stat table gives the exact values.",
+        "Staff Ratings are the scenario's; where it gives none, 8.",
+        "The book fields the mounted infantry and mounted rifles dismounted here, as Small infantry 3/2/4+/2, Stubborn.",
+        "The 7-pounders are Steady, Morale 4+; the Gatling shoots as Special.",
+        "No more than a third of the column may start across the river."
+      ],
+      "command": [
+        {
+          "unit": "zub-cinc",
+          "variant": "Colonel Charles Pearson (Staff Rating 8)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "zub-brigade",
+          "name": "Pearson's Command",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "zub-seven-pounder",
+              "name": "Royal Artillery 7-pounder"
+            },
+            {
+              "unit": "zub-engineers",
+              "name": "No. 2 Company, Royal Engineers"
+            },
+            {
+              "unit": "zub-line",
+              "name": "2nd Battalion, 3rd Regiment (the Buffs)"
+            },
+            {
+              "unit": "zub-line",
+              "name": "99th Regiment"
+            }
+          ]
+        },
+        {
+          "type": "zub-brigade",
+          "name": "Naval Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "zub-seven-pounder",
+              "name": "Naval Brigade 7-pounder"
+            },
+            {
+              "unit": "zub-gatling",
+              "name": "Naval Brigade Gatling"
+            },
+            {
+              "unit": "zub-mounted-infantry",
+              "name": "No. 2 Squadron, Mounted Infantry"
+            },
+            {
+              "unit": "zub-mounted-infantry",
+              "name": "Stanger and Victoria Mounted Rifles"
+            }
+          ]
+        },
+        {
+          "type": "zub-brigade",
+          "name": "Natal Native Contingent Brigade",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "zub-volunteer-horse",
+              "name": "Natal Hussars",
+              "options": [
+                "natal-hussars-volunteer-horse"
+              ]
+            },
+            {
+              "unit": "zub-nnc",
+              "name": "1st Battalion, 2nd Regiment NNC",
+              "options": [
+                "rifles-nnc"
+              ]
+            },
+            {
+              "unit": "zub-nnc",
+              "name": "2nd Battalion, 2nd Regiment NNC",
+              "options": [
+                "rifles-nnc"
+              ]
+            },
+            {
+              "unit": "zub-pioneers",
+              "name": "No. 2 Company, Natal Native Pioneers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nyezane-zulu",
+      "nationId": "zulu-kingdom",
+      "name": "Godide's Impi",
+      "side": "Zulu",
+      "summary": "Some 6,000 warriors of the coastal regiments, who lay in wait on the spurs above the Nyezane to catch the column as it crossed.",
+      "notes": [
+        "Zulu! rates its troops afresh for each battle: each unit is the list's nearest troop type, with the scenario's ratings where the list offers them. The scenario's stat table gives the exact values.",
+        "Staff Ratings are the scenario's; where it gives none, 8.",
+        "The scenario gives commanders (8) to the izinGulube and the iQhwa only: the iQhwa's leads the rest here.",
+        "Up to half the Zulu units may have firearms (range 18\"); the rest have assegais (range 6\").",
+        "The chest and horns each enter on an odd roll."
+      ],
+      "command": [
+        {
+          "unit": "zuz-cinc",
+          "variant": "Godide kaNdlela (Staff Rating 8)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "zuz-brigade",
+          "name": "The Left Horn",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "zuz-warband",
+              "name": "izinGulube (1)",
+              "options": [
+                "firearms-warband"
+              ]
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "izinGulube (2)"
+            }
+          ]
+        },
+        {
+          "type": "zuz-brigade",
+          "name": "The Chest and Right Horn",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "zuz-warband",
+              "name": "iQhwa (1)",
+              "options": [
+                "firearms-warband"
+              ]
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "iQhwa (2)"
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "Mxhapho (1)",
+              "options": [
+                "firearms-warband"
+              ]
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "Mxhapho (2)"
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "iNgwegwe (1)",
+              "options": [
+                "firearms-warband"
+              ]
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "iNgwegwe (2)"
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "inSukamgeni (1)",
+              "options": [
+                "firearms-warband"
+              ]
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "inSukamgeni (2)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

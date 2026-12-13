@@ -457,4 +457,29 @@ export const battleStrengths: Record<string, SideStrength[]> = {
     { label: "French", men: "32,000–33,000", guns: "80" },
     { label: "Prussian", men: "17,000–24,000", guns: "48" },
   ],
+  // The Anglo-Zulu War
+  nyezane: [
+    { label: "British", men: "2,758", guns: "4", extra: "a rocket battery and a Gatling" },
+    { label: "Zulu", men: "6,000" },
+  ],
+  isandlwana: [
+    { label: "British", men: "1,837" },
+    { label: "Zulu", men: "10,000–15,000", engaged: true, extra: "of 20,000–25,000, with 3,000–5,000 more in reserve" },
+  ],
+  "rorkes-drift": [
+    { label: "British", men: "154–156", extra: "and 100 Natal Native Horse, who fled" },
+    { label: "Zulu", men: "3,000–4,000" },
+  ],
+  hlobane: [
+    { label: "British", men: "675" },
+    { label: "Zulu", men: "2,000", engaged: true, extra: "of 25,000" },
+  ],
+  khambula: [
+    { label: "British", men: "2,086", guns: "6", extra: "and 180 African auxiliaries" },
+    { label: "Zulu", men: "20,000" },
+  ],
+  gingindlovu: [
+    { label: "British", men: "5,670", guns: "2", extra: "4 rocket tubes and 2 Gatlings" },
+    { label: "Zulu", men: "11,000" },
+  ],
 };

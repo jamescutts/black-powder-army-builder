@@ -468,43 +468,17 @@ nashville.art = {
   "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Nashville_Kurz_%26_Allison.jpg"
 };
 
-// The Anglo-Zulu War: still to come, as Black Powder's Zulu supplement has scenarios but no points lists
+// The rest of the Anglo-Zulu War: still to come, as Zulu! has no scenarios for them
 const AZ = "anglo-zulu-war";
 
-export const nyezane = planned("nyezane", "Nyezane", "22 January 1879", AZ,
-  "Pearson's coastal column, marching on Eshowe, was attacked as it crossed the Nyezane river; its guns, rockets and a Gatling drove the Zulus off the hills on the same morning as Isandlwana.");
-export const isandlwana = planned("isandlwana", "Isandlwana", "22 January 1879", AZ,
-  "While Chelmsford was away with half his column, some 20,000 Zulus fell on the camp below Isandlwana hill; the 24th Foot and its supports, strung out in a long firing line, were overrun and almost all killed.");
-export const rorkesDrift = planned("rorkes-drift", "Rorke's Drift", "22–23 January 1879", AZ,
-  "Barely 150 men, most of them B Company, 2/24th, walled the mission station with mealie bags and biscuit boxes and held it through the night against some 4,000 Zulus of the reserve; eleven Victoria Crosses followed.");
 export const eshowe = planned("eshowe", "Siege of Eshowe", "23 January – 3 April 1879", AZ,
   "Pearson's column dug in at the Eshowe mission after Isandlwana and was cut off for ten weeks, short of food and wasting with fever, until Chelmsford's relief column fought its way through at Gingindlovu.");
 export const intombe = planned("intombe", "Intombe", "12 March 1879", AZ,
   "A company of the 80th guarding a wagon convoy on the flooded Ntombe river was surprised at dawn by Mbilini's Zulus; most of the men on the far bank were killed before the rest fought their way clear.");
-export const hlobane = planned("hlobane", "Hlobane", "28 March 1879", AZ,
-  "Wood's mounted men stormed the flat-topped mountain to drive off the abaQulusi's cattle, only to see the main Zulu army arrive, and were driven off the plateau down a steep pass in a costly rout.");
-export const khambula = planned("khambula", "Khambula", "29 March 1879", AZ,
-  "The next day the Zulu army attacked Wood's laager and redoubt; mounted sorties drew the impi on piecemeal, and after four hours of fire it broke and was pursued from the field, the turning point of the war.");
-export const gingindlovu = planned("gingindlovu", "Gingindlovu", "2 April 1879", AZ,
-  "Chelmsford's relief column formed a square laager near the Nyezane and beat off the Zulu attack with volleys and Gatlings, and relieved Eshowe the next day.");
 export const ulundi = planned("ulundi", "Ulundi", "4 July 1879", AZ,
   "Chelmsford's second invasion marched on Cetshwayo's royal kraal and formed one great square on the plain; the Zulu army broke against its fire, the 17th Lancers rode down the fugitives, and Ulundi was burned.");
 
 // Paintings for the Anglo-Zulu War's battles still to come
-isandlwana.art = {
-  "src": "/art/charles-edwin-fripp-1854-1906-the-battle-of-isandlwana-22-january-1879-nam-1960-11-182-national-army-museum-960.jpg",
-  "title": "The Battle of Isandlwana",
-  "artist": "Charles Edwin Fripp",
-  "date": "1885",
-  "page": "https://commons.wikimedia.org/wiki/File:Charles_Edwin_Fripp_(1854-1906)_-_The_Battle_of_Isandlwana,_22_January_1879_-_NAM._1960-11-182_-_National_Army_Museum.jpg"
-};
-rorkesDrift.art = {
-  "src": "/art/elizabeth-southerden-butler-lady-butler-1846-1933-the-defence-of-rorke-s-drift-rcin-405897-royal-collection-960.jpg",
-  "title": "The Defence of Rorke's Drift",
-  "artist": "Elizabeth Thompson",
-  "date": "1880",
-  "page": "https://commons.wikimedia.org/wiki/File:Elizabeth_Southerden_Butler,_Lady_Butler_(1846-1933)_-_The_Defence_of_Rorke%27s_Drift_-_RCIN_405897_-_Royal_Collection.jpg"
-};
 eshowe.art = {
   "src": "/art/zuku-war-the-etshowe-relief-force-crossing-a-stream-960.jpg",
   "title": "The Eshowe Relief Force Crossing a Stream",
@@ -519,13 +493,6 @@ intombe.art = {
   "date": "1879",
   "page": "https://commons.wikimedia.org/wiki/File:Ntombe.jpg"
 };
-gingindlovu.art = {
-  "src": "/art/the-final-repulse-of-the-zulus-at-ginghilovo-iln-1879-960.jpg",
-  "title": "The Final Repulse of the Zulus at Gingindlovu",
-  "artist": "The Illustrated London News",
-  "date": "1879",
-  "page": "https://commons.wikimedia.org/wiki/File:The_final_repulse_of_the_Zulus_at_Ginghilovo_-_ILN_1879.jpg"
-};
 ulundi.art = {
   "src": "/art/adolphe-yvon-1817-1893-the-battle-of-ulundi-zulu-war-4-july-1879-nam-1965-09-46-national-army-museum-960.jpg",
   "title": "The Battle of Ulundi",
@@ -535,30 +502,6 @@ ulundi.art = {
   // The scan stacks the panorama's three panels, and a wide frame centred on it shows the middle one, the
   // square under fire; trimming the sides zooms in just past the white gutters above and below it
   "crop": [6, 0, 6, 0]
-};
-nyezane.art = {
-  "src": "/art/the-zulu-war-the-naval-brigade-landed-from-hms-active-a-sketch-at-the-lower-tugela-drift-the-graphic-1879-960.jpg",
-  "title": "The Naval Brigade from HMS Active at the Lower Tugela Drift, before it marched with Pearson's column",
-  "artist": "The Graphic",
-  "date": "1879",
-  "page": "https://commons.wikimedia.org/wiki/File:The_Zulu_War,_the_Naval_Brigade_landed_from_HMS_%27Active%27,_a_Sketch_at_the_Lower_Tugela_Drift_-_The_Graphic_1879.jpg",
-  "crop": [2, 3, 2, 10]
-};
-hlobane.art = {
-  "src": "/art/battle-of-hlobane01-960.jpg",
-  "title": "Captain Campbell's Rush on the Cave at Hlobane",
-  "artist": "unknown artist",
-  "date": "c. 1879",
-  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Hlobane01.jpg",
-  "crop": [1, 1, 1, 4.5],
-  "focus": "50% 12%"
-};
-khambula.art = {
-  "src": "/art/kambula-1-960.jpg",
-  "title": "The Battle of Khambula",
-  "artist": "Charles Robinson, after Melton Prior",
-  "date": "1879",
-  "page": "https://commons.wikimedia.org/wiki/File:Kambula_1.jpg"
 };
 
 // Egypt and the Sudan: still to come, as Black Powder's Blood on the Nile has scenarios but no points lists
