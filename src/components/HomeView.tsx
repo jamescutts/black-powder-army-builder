@@ -443,6 +443,39 @@ export interface HomeTally {
   battles: number;
 }
 
+/** A famous general with a portrait, for the Gazette's portrait of the day */
+export interface HomeGeneral {
+  name: string;
+  rating: number;
+  /** His first rule, if he has one */
+  rule?: string;
+  /** The army list he's in, and its page */
+  list: string;
+  href: string;
+  portrait: HistoricalArt;
+}
+
+/** A book still to come, for the Gazette's list of those forthcoming */
+export interface HomeForthcoming {
+  name: string;
+  /** The year its period starts (negative for BC) */
+  year: number;
+  ruleset: string;
+  href: string;
+}
+
+/** A historical force, for the Gazette's force from the archives */
+export interface HomeArchiveForce {
+  name: string;
+  battle: string;
+  year: number;
+  brigades: number;
+  units: number;
+  summary: string;
+  href: string;
+  flag?: string;
+}
+
 export interface HomeForcesEra {
   id: string;
   name: string;
@@ -662,6 +695,17 @@ const ordinal = (n: number) => {
   return `${n}${suffix}`;
 };
 
+/** The reader's date once the page is in the browser; until then (and with no script) the day it was built */
+function useToday(builtOn: string): Date {
+  const [today, setToday] = useState(() => new Date(builtOn));
+  useEffect(() => setToday(new Date()), []);
+  return today;
+}
+
+/** Today's pick from a list, the same all day and a new one each day */
+const ofTheDay = <T,>(items: T[], today: Date): T | undefined =>
+  items[Math.floor(Date.UTC(today.getFullYear(), today.getMonth(), today.getDate()) / 86_400_000) % items.length];
+
 /** A day's place in the year, counted in a leap year so 29 February has one */
 const dayOfYear = (month: number, day: number) => (Date.UTC(2000, month, day) - Date.UTC(2000, 0, 1)) / 86_400_000;
 
@@ -680,8 +724,7 @@ const dayMonth = (a: HomeAnniversary, month: "short" | "long") =>
  * once the page is in the browser, and until then (and with no script) for the day the page was built.
  */
 function Almanac({ anniversaries, builtOn }: { anniversaries: HomeAnniversary[]; builtOn: string }) {
-  const [today, setToday] = useState(() => new Date(builtOn));
-  useEffect(() => setToday(new Date()), []);
+  const today = useToday(builtOn);
   const [first, ...rest] = nextAnniversaries(anniversaries, today, 7);
   if (!first) return null;
   const isToday = (a: HomeAnniversary) => a.month === today.getMonth() && a.day === today.getDate();
@@ -770,6 +813,89 @@ function Notices({ tally }: { tally: HomeTally }) {
   );
 }
 
+/** A famous general a day, with his portrait, his Staff Rating and his list */
+function PortraitOfTheDay({ generals, builtOn }: { generals: HomeGeneral[]; builtOn: string }) {
+  const g = ofTheDay(generals, useToday(builtOn));
+  if (!g) return null;
+  return (
+    <section className="gazette-column" aria-labelledby="gazette-portrait-title">
+      <h3 id="gazette-portrait-title" className="gazette-column-title">
+        Portrait of the day
+      </h3>
+      <Link href={g.href} className="gazette-portrait">
+        <span className="gazette-portrait-frame" data-arms={g.portrait.arms || undefined}>
+          <img src={g.portrait.src} alt="" loading="lazy" style={artStyle(g.portrait, "50% 20%")} />
+        </span>
+        <span className="gazette-portrait-text">
+          <span className="gazette-almanac-name">{g.name}</span>
+          <span className="gazette-kind">Staff Rating {g.rating}</span>
+          {g.rule && <span className="gazette-portrait-rule">{g.rule}</span>}
+          <span className="gazette-portrait-list">In {g.list}</span>
+        </span>
+      </Link>
+    </section>
+  );
+}
+
+const era = (year: number) => (year < 0 ? `${-year} BC` : String(year));
+
+/** The books still to come, the latest periods first, as a publisher's list */
+function Forthcoming({ books }: { books: HomeForthcoming[] }) {
+  const shown = [...books].sort((a, b) => b.year - a.year).slice(0, 4);
+  if (shown.length === 0) return null;
+  return (
+    <section className="gazette-column" aria-labelledby="gazette-forthcoming-title">
+      <h3 id="gazette-forthcoming-title" className="gazette-column-title">
+        Forthcoming from the press
+      </h3>
+      <ul className="gazette-forthcoming">
+        {shown.map((b) => (
+          <li key={b.name}>
+            <Link href={b.href}>
+              <span className="gazette-almanac-row-name">{b.name}</span>
+              <span className="gazette-almanac-row-note">
+                {b.ruleset} · {era(b.year)}
+              </span>
+            </Link>
+          </li>
+        ))}
+      </ul>
+      {books.length > shown.length && (
+        <Link href={RULES_PATH} className="gazette-forthcoming-more">
+          And {books.length - shown.length} more in preparation
+        </Link>
+      )}
+    </section>
+  );
+}
+
+/** A historical force a day, to open and field */
+function FromTheArchives({ forces, builtOn }: { forces: HomeArchiveForce[]; builtOn: string }) {
+  const f = ofTheDay(forces, useToday(builtOn));
+  if (!f) return null;
+  return (
+    <section className="gazette-column" aria-labelledby="gazette-archives-title">
+      <h3 id="gazette-archives-title" className="gazette-column-title">
+        From the archives
+      </h3>
+      <Link href={f.href} className="gazette-archives">
+        <span className="gazette-kind">A force to field</span>
+        <span className="gazette-archives-name">
+          {f.flag && <img src={f.flag} alt="" className="gazette-archives-flag" />}
+          <span className="gazette-almanac-name">{f.name}</span>
+        </span>
+        <span className="gazette-almanac-row-note">
+          {f.battle}, {f.year} · {plural(f.brigades, "brigade", "brigades")}, {plural(f.units, "unit", "units")}
+        </span>
+        <span className="gazette-archives-summary">{f.summary}</span>
+        <span className="gazette-wanted-cta gazette-archives-cta">
+          Open this force <IconArrowRight size={14} aria-hidden />
+        </span>
+      </Link>
+    </section>
+  );
+}
+
 /** Accounts, as a period advertisement across the foot of the page */
 function AccountAdvert({ savedCount }: { savedCount: number }) {
   return (
@@ -810,18 +936,25 @@ function AccountAdvert({ savedCount }: { savedCount: number }) {
  * What's new (data/news.ts) as a newspaper's front page, set apart from the paintings above it: a masthead dated
  * to the latest news, the newest entry with a painting as the lead story, and the next six as short despatches,
  * enough to fill the column beside it; under them the coming battle anniversaries, two columns wide, and the
- * site's notices, and an advertisement for accounts across the foot.
+ * site's notices; an advertisement for accounts; then a general's portrait, the books to come and a force from
+ * the archives, and the printer's line at the foot.
  */
 function Gazette({
   anniversaries,
   builtOn,
   tally,
   savedCount,
+  generals,
+  forthcoming,
+  archive,
 }: {
   anniversaries: HomeAnniversary[];
   builtOn: string;
   tally: HomeTally;
   savedCount: number;
+  generals: HomeGeneral[];
+  forthcoming: HomeForthcoming[];
+  archive: HomeArchiveForce[];
 }) {
   const lead = NEWS.find((n) => n.art);
   const briefs = NEWS.filter((n) => n !== lead).slice(0, 6);
@@ -863,6 +996,18 @@ function Gazette({
         <Notices tally={tally} />
       </div>
       <AccountAdvert savedCount={savedCount} />
+      <div className="gazette-strip">
+        <PortraitOfTheDay generals={generals} builtOn={builtOn} />
+        <Forthcoming books={forthcoming} />
+        <FromTheArchives forces={archive} builtOn={builtOn} />
+      </div>
+      <p className="gazette-colophon">
+        Printed and published by{" "}
+        <a href="https://shakosandsprues.com" target="_blank" rel="noopener">
+          Shakos and Sprues
+        </a>
+        . Army Builder is an unofficial fan tool, not affiliated with Warlord Games.
+      </p>
     </article>
   );
 }
@@ -895,6 +1040,9 @@ export function HomeView({
   anniversaries,
   builtOn,
   tally,
+  generals,
+  forthcoming,
+  archive,
 }: {
   rulesets: HomeRuleset[];
   supplements: HomeSupplement[];
@@ -908,6 +1056,12 @@ export function HomeView({
   builtOn: string;
   /** The site's holdings, for the Gazette */
   tally: HomeTally;
+  /** Famous generals with portraits, for the Gazette's portrait of the day */
+  generals: HomeGeneral[];
+  /** The books still to come */
+  forthcoming: HomeForthcoming[];
+  /** A month's historical forces, one a day for the Gazette */
+  archive: HomeArchiveForce[];
 }) {
   const savedCount = useSavedCount();
   return (
@@ -951,7 +1105,15 @@ export function HomeView({
 
       {/* What's new, after everything else the site does */}
       <Band id="whats-new" tone="tint">
-        <Gazette anniversaries={anniversaries} builtOn={builtOn} tally={tally} savedCount={savedCount} />
+        <Gazette
+          anniversaries={anniversaries}
+          builtOn={builtOn}
+          tally={tally}
+          savedCount={savedCount}
+          generals={generals}
+          forthcoming={forthcoming}
+          archive={archive}
+        />
       </Band>
     </Stack>
   );

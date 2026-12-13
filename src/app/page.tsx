@@ -15,6 +15,9 @@ import type { Nation } from "@/data/types";
 import {
   HomeView,
   type HomeAnniversary,
+  type HomeArchiveForce,
+  type HomeForthcoming,
+  type HomeGeneral,
   type HomeForcesEra,
   type HomeRuleset,
   type HomeSupplement,
@@ -22,7 +25,8 @@ import {
 } from "@/components/HomeView";
 import { AppHome } from "@/components/AppHome";
 import { AppSwitch } from "@/components/AppSwitch";
-import { battleHref } from "@/lib/forces";
+import { battleHref, forceHref } from "@/lib/forces";
+import { portraitByName } from "@/lib/portraits";
 import { SITE_DESCRIPTION, pageMeta } from "@/lib/meta";
 
 export const metadata = pageMeta({ description: SITE_DESCRIPTION, path: "/" });
@@ -135,6 +139,44 @@ export default function HomePage() {
     rulesets: rulesets.length,
     battles: fought.length,
   };
+  // Every famous general with a portrait, once each, for the Gazette's portrait of the day
+  const generalsSeen = new Set<string>();
+  const generals: HomeGeneral[] = nations.flatMap((n) =>
+    n.units.flatMap((u) =>
+      (u.variants ?? []).flatMap((v) => {
+        const who = v.who ?? v.name;
+        const portrait = v.famous && v.name ? (v.portrait ?? portraitByName(v.name, n.id)) : undefined;
+        if (!who || !portrait || generalsSeen.has(who)) return [];
+        generalsSeen.add(who);
+        return [{ name: v.name!, rating: v.staffRating ?? 8, ...(v.special?.[0] ? { rule: v.special[0] } : {}),
+          list: n.name, href: nationHref(n), portrait }];
+      }),
+    ),
+  );
+  // The books still to come, each to its rule set's page
+  const forthcoming: HomeForthcoming[] = RULESETS.flatMap((r) =>
+    upcomingSupplementsFor(r.id).map((s) => ({ name: s.name, year: s.year ?? 0, ruleset: r.name, href: r.href })),
+  );
+  // A month of historical forces, one a day, spread evenly across every battle's
+  const everyForce = fought.flatMap((b) => b.forces.map((f) => ({ b, f })));
+  const step = Math.max(1, Math.floor(everyForce.length / 31));
+  const archive: HomeArchiveForce[] = everyForce
+    .filter((_, i) => i % step === 0)
+    .slice(0, 31)
+    .map(({ b, f }) => {
+      const nation = getNation(f.nationId);
+      const flag = f.flag ?? nation?.flagFiles?.[0] ?? nation?.flagFile;
+      return {
+        name: f.name,
+        battle: b.name,
+        year: Number(/\d{4}/.exec(b.date)?.[0] ?? 0),
+        brigades: f.brigades.length,
+        units: f.brigades.reduce((n, br) => n + (br.units?.length ?? 0), 0),
+        summary: f.summary,
+        href: forceHref(b, f),
+        ...(flag && flag !== "-" ? { flag } : {}),
+      };
+    });
   // The app lists every army, book by book, to scroll through
   const allArmies = nations.map(toHomeArmy);
 
@@ -158,6 +200,9 @@ export default function HomePage() {
           anniversaries={anniversaries}
           builtOn={new Date().toISOString()}
           tally={tally}
+          generals={generals}
+          forthcoming={forthcoming}
+          archive={archive}
         />
       }
     />
