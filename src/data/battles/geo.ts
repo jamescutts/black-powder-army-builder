@@ -307,6 +307,11 @@ export const battlePlaces: Record<string, BattlePlace> = {
   "spencers-ordinary": { at: [37.33, -76.8], engaged: 1000, label: "left" },
   "eutaw-springs": { at: [33.41, -80.07], engaged: 4500, label: "right" },
   "gloucester-point": { at: [37.27, -76.5], engaged: 1500, label: "right" },
+  "long-island": { at: [40.66, -73.97], engaged: 30000, label: "right" },
+  trenton: { at: [40.22, -74.76], engaged: 3900, label: "left" },
+  "freemans-farm": { at: [43.01, -73.64], engaged: 16000, label: "right" },
+  "kings-mountain": { at: [35.14, -81.38], engaged: 2000, label: "right" },
+  "yorktown-redoubts": { at: [37.23, -76.5], engaged: 1000, label: "bottom" },
   // The Crimean War
   alma: { at: [44.84, 33.7], engaged: 95000, label: "right" },
   balaclava: { at: [44.525, 33.62], engaged: 45000, label: "left" },

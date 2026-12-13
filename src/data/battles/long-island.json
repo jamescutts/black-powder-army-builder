@@ -1,0 +1,694 @@
+{
+  "id": "long-island",
+  "name": "Long Island",
+  "date": "27 August 1776",
+  "campaign": "american-revolution",
+  "art": {
+    "src": "/art/battleoflongisland-960.jpg",
+    "title": "Lord Stirling leading the attack at the Battle of Long Island",
+    "artist": "Alonzo Chappel",
+    "date": "1858",
+    "page": "https://commons.wikimedia.org/wiki/File:Battleoflongisland.jpg"
+  },
+  "sides": {
+    "British": {
+      "commander": "William Howe",
+      "portrait": {
+        "src": "/portraits/williamhowe1777colormezzotint-head-250.jpg",
+        "title": "Sir William Howe",
+        "artist": "Richard Purcell",
+        "page": "https://commons.wikimedia.org/wiki/File:WilliamHowe1777ColorMezzotint.jpeg",
+        "focus": "50% 50%",
+        "date": "1777"
+      }
+    },
+    "American": {
+      "commander": "Israel Putnam"
+    }
+  },
+  "summary": "Howe landed on Long Island with twenty thousand men to take New York. The Americans held the wooded heights in front of Brooklyn, but left the Jamaica Pass on their far left all but unguarded. Through the night Howe and Clinton marched round it; at dawn, as Grant and the Hessians attacked in front, the column fell on the Americans' rear and rolled up their line. Stirling's Marylanders charged again and again to let the rest escape, and two nights later Washington ferried his army across to Manhattan.",
+  "sources": [
+    {
+      "label": "Battle of Long Island order of battle (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Long_Island_order_of_battle"
+    },
+    {
+      "label": "Battle of Long Island (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Long_Island"
+    }
+  ],
+  "forces": [
+    {
+      "id": "long-island-howe",
+      "nationId": "rebellion-crown",
+      "name": "Howe's Flanking Column",
+      "side": "British",
+      "summary": "The column Howe and Clinton led through the night to the unguarded Jamaica Pass: light infantry and dragoons in front, then the grenadiers and Highlanders of Cornwallis's reserve and the brigades of the first and second lines, which came down behind the American outer line.",
+      "notes": [
+        "Rebellion! has no scenario for this battle. The force is built from the order of battle, one unit to each battalion or regiment, the smallest fielded as Small units, rated as the book rates the same troops in its other battles.",
+        "Staff Ratings are ours: 8 unless the list has the general as a commander of note.",
+        "Clinton led the column's van and Percy its second line; Rebellion! has Clinton as a commander of note, rated 8, if you'd rather he led a brigade.",
+        "The order of battle gives the artillery only as a whole: three batteries is our estimate."
+      ],
+      "portrait": {
+        "src": "/portraits/williamhowe1777colormezzotint-head-250.jpg",
+        "title": "Sir William Howe",
+        "artist": "Richard Purcell",
+        "page": "https://commons.wikimedia.org/wiki/File:WilliamHowe1777ColorMezzotint.jpeg",
+        "focus": "50% 50%",
+        "date": "1777"
+      },
+      "command": [
+        {
+          "unit": "rbc-cinc",
+          "variant": "Lieutenant-General Sir William Howe (Staff Rating 9, 1775-1778 only)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "rbc-brigade",
+          "name": "Leslie's Light Infantry",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Brigadier-General Alexander Leslie"
+          },
+          "units": [
+            {
+              "unit": "rbc-light",
+              "name": "1st Battalion Light Infantry"
+            },
+            {
+              "unit": "rbc-light",
+              "name": "2nd Battalion Light Infantry"
+            },
+            {
+              "unit": "rbc-light",
+              "name": "3rd Battalion Light Infantry"
+            },
+            {
+              "unit": "rbc-light-dragoons",
+              "name": "16th Light Dragoons"
+            },
+            {
+              "unit": "rbc-light-dragoons",
+              "name": "17th Light Dragoons"
+            }
+          ]
+        },
+        {
+          "type": "rbc-brigade",
+          "name": "Cornwallis's Reserve",
+          "commander": {
+            "variant": "Lieutenant-General Charles, Earl Cornwallis (Staff Rating 9)"
+          },
+          "units": [
+            {
+              "unit": "rbc-grenadiers",
+              "name": "1st Battalion Grenadiers"
+            },
+            {
+              "unit": "rbc-grenadiers",
+              "name": "2nd Battalion Grenadiers"
+            },
+            {
+              "unit": "rbc-grenadiers",
+              "name": "3rd Battalion Grenadiers"
+            },
+            {
+              "unit": "rbc-grenadiers",
+              "name": "4th Battalion Grenadiers"
+            },
+            {
+              "unit": "rbc-line",
+              "name": "33rd Foot"
+            },
+            {
+              "unit": "rbc-line",
+              "name": "42nd Foot (Royal Highland)"
+            }
+          ]
+        },
+        {
+          "type": "rbc-brigade",
+          "name": "Robertson's 1st Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major-General James Robertson"
+          },
+          "units": [
+            {
+              "unit": "rbc-line",
+              "name": "4th Foot"
+            },
+            {
+              "unit": "rbc-line",
+              "name": "15th Foot"
+            },
+            {
+              "unit": "rbc-line",
+              "name": "27th Foot"
+            },
+            {
+              "unit": "rbc-line",
+              "name": "45th Foot"
+            }
+          ]
+        },
+        {
+          "type": "rbc-brigade",
+          "name": "Pigot's 2nd Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major-General Robert Pigot"
+          },
+          "units": [
+            {
+              "unit": "rbc-line",
+              "name": "5th Foot"
+            },
+            {
+              "unit": "rbc-line",
+              "name": "28th Foot"
+            },
+            {
+              "unit": "rbc-line",
+              "name": "35th Foot"
+            },
+            {
+              "unit": "rbc-line",
+              "name": "49th Foot"
+            }
+          ]
+        },
+        {
+          "type": "rbc-brigade",
+          "name": "Smith's 5th Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Brigadier-General Francis Smith"
+          },
+          "units": [
+            {
+              "unit": "rbc-line",
+              "name": "22nd Foot"
+            },
+            {
+              "unit": "rbc-line",
+              "name": "43rd Foot"
+            },
+            {
+              "unit": "rbc-line",
+              "name": "63rd Foot"
+            }
+          ]
+        },
+        {
+          "type": "rbc-brigade",
+          "name": "Jones's 3rd Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major-General Valentine Jones"
+          },
+          "units": [
+            {
+              "unit": "rbc-line",
+              "name": "10th Foot"
+            },
+            {
+              "unit": "rbc-line",
+              "name": "37th Foot"
+            },
+            {
+              "unit": "rbc-line",
+              "name": "38th Foot"
+            },
+            {
+              "unit": "rbc-line",
+              "name": "52nd Foot"
+            }
+          ]
+        },
+        {
+          "type": "rbc-brigade",
+          "name": "Erskine's 7th Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Brigadier-General William Erskine"
+          },
+          "units": [
+            {
+              "unit": "rbc-line",
+              "name": "1st Battalion, 71st Foot"
+            },
+            {
+              "unit": "rbc-line",
+              "name": "2nd Battalion, 71st Foot"
+            }
+          ]
+        },
+        {
+          "type": "rbc-brigade",
+          "name": "Royal Artillery",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Brigadier-General Samuel Cleaveland"
+          },
+          "units": [
+            {
+              "unit": "rbc-medium-art",
+              "name": "Royal Artillery (1)"
+            },
+            {
+              "unit": "rbc-medium-art",
+              "name": "Royal Artillery (2)"
+            },
+            {
+              "unit": "rbc-medium-art",
+              "name": "Royal Artillery (3)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "long-island-grant",
+      "nationId": "rebellion-crown",
+      "name": "Grant's Column",
+      "side": "British",
+      "summary": "The two brigades and the marines that pressed Stirling along the Gowanus Road by the bay, holding the American right in place while Howe's column came round behind it.",
+      "notes": [
+        "Rebellion! has no scenario for this battle. The force is built from the order of battle, one unit to each battalion or regiment, the smallest fielded as Small units, rated as the book rates the same troops in its other battles.",
+        "Staff Ratings are ours: 8 unless the list has the general as a commander of note.",
+        "Grant leads his own brigade as the column's commander.",
+        "The two thousand marines were landed in the morning to support Grant: two units here."
+      ],
+      "command": [
+        {
+          "unit": "rbc-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Major-General James Grant"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "rbc-brigade",
+          "name": "Grant's 4th Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major-General James Grant"
+          },
+          "units": [
+            {
+              "unit": "rbc-line",
+              "name": "17th Foot"
+            },
+            {
+              "unit": "rbc-line",
+              "name": "40th Foot"
+            },
+            {
+              "unit": "rbc-line",
+              "name": "46th Foot"
+            },
+            {
+              "unit": "rbc-line",
+              "name": "55th Foot"
+            }
+          ]
+        },
+        {
+          "type": "rbc-brigade",
+          "name": "Agnew's 6th Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Brigadier-General James Agnew"
+          },
+          "units": [
+            {
+              "unit": "rbc-line",
+              "name": "23rd Foot"
+            },
+            {
+              "unit": "rbc-line",
+              "name": "44th Foot"
+            },
+            {
+              "unit": "rbc-line",
+              "name": "57th Foot"
+            },
+            {
+              "unit": "rbc-line",
+              "name": "64th Foot"
+            }
+          ]
+        },
+        {
+          "type": "rbc-brigade",
+          "name": "Royal Marines",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "rbc-line",
+              "name": "Royal Marines (1)"
+            },
+            {
+              "unit": "rbc-line",
+              "name": "Royal Marines (2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "long-island-hessians",
+      "nationId": "rebellion-crown",
+      "name": "De Heister's Hessians",
+      "side": "British",
+      "summary": "The Hessian brigades that stormed the Flatbush Pass when Howe's guns signalled that his column was in the Americans' rear.",
+      "notes": [
+        "Rebellion! has no scenario for this battle. The force is built from the order of battle, one unit to each battalion or regiment, the smallest fielded as Small units, rated as the book rates the same troops in its other battles.",
+        "Staff Ratings are ours: 8 unless the list has the general as a commander of note.",
+        "Lossberg's brigade stayed on Staten Island."
+      ],
+      "command": [
+        {
+          "unit": "rbc-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Lieutenant-General Leopold von Heister"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "rbc-brigade",
+          "name": "Mirbach's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major-General Werner von Mirbach"
+          },
+          "units": [
+            {
+              "unit": "rbc-hessian",
+              "name": "Regiment Knyphausen"
+            },
+            {
+              "unit": "rbc-hessian",
+              "name": "Regiment Rall"
+            },
+            {
+              "unit": "rbc-hessian",
+              "name": "Regiment Lossberg"
+            }
+          ]
+        },
+        {
+          "type": "rbc-brigade",
+          "name": "Stirn's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major-General Johann Daniel von Stirn"
+          },
+          "units": [
+            {
+              "unit": "rbc-hessian",
+              "name": "Regiment Donop"
+            },
+            {
+              "unit": "rbc-hessian",
+              "name": "Regiment Mirbach"
+            },
+            {
+              "unit": "rbc-hessian",
+              "name": "Regiment Erbprinz"
+            }
+          ]
+        },
+        {
+          "type": "rbc-brigade",
+          "name": "Donop's Grenadiers",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Colonel Carl von Donop"
+          },
+          "units": [
+            {
+              "unit": "rbc-hessian-grenadiers",
+              "name": "Grenadier Battalion von Bloch"
+            },
+            {
+              "unit": "rbc-hessian-grenadiers",
+              "name": "Grenadier Battalion von Minnigerode"
+            },
+            {
+              "unit": "rbc-hessian-grenadiers",
+              "name": "Grenadier Battalion von Linsingen"
+            },
+            {
+              "unit": "rbc-jagers",
+              "name": "Feldjäger Corps"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "long-island-rebels",
+      "nationId": "rebellion-rebels",
+      "name": "Putnam's Command on Long Island",
+      "side": "American",
+      "summary": "The Continentals, state troops and militia holding the wooded Heights of Guan in front of the Brooklyn lines: Stirling's men on the right, by the bay, and Sullivan's at the passes, all of them turned by the march through Jamaica Pass.",
+      "notes": [
+        "Rebellion! has no scenario for this battle. The force is built from the order of battle, one unit to each battalion or regiment, the smallest fielded as Small units, rated as the book rates the same troops in its other battles.",
+        "Staff Ratings are ours: 8 unless the list has the general as a commander of note.",
+        "Putnam commanded on Long Island and Sullivan the outer line; Washington crossed over from Manhattan during the battle.",
+        "The 1st Maryland and 1st Delaware are the list's Elite Continentals, as the Maryland 400's stand earned them."
+      ],
+      "missing": [
+        {
+          "name": "Continental Artillery",
+          "reason": "The order of battle gives Knox's artillery only for the whole army"
+        }
+      ],
+      "command": [
+        {
+          "unit": "rbr-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Major-General Israel Putnam"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "rbr-brigade",
+          "name": "Stirling's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Brigadier-General William Alexander, Lord Stirling"
+          },
+          "units": [
+            {
+              "unit": "rbr-elite-continentals",
+              "name": "1st Maryland Regiment"
+            },
+            {
+              "unit": "rbr-elite-continentals",
+              "name": "1st Delaware Regiment"
+            },
+            {
+              "unit": "rbr-riflemen",
+              "name": "Pennsylvania State Rifle Regiment (1)"
+            },
+            {
+              "unit": "rbr-riflemen",
+              "name": "Pennsylvania State Rifle Regiment (2)"
+            },
+            {
+              "unit": "rbr-state",
+              "name": "Pennsylvania State Battalion of Musketry"
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "Lutz's Pennsylvania Militia",
+              "options": [
+                "small-militia"
+              ]
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "Kachlein's Pennsylvania Militia",
+              "options": [
+                "small-militia"
+              ]
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "Hay's Pennsylvania Militia",
+              "options": [
+                "small-militia"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "rbr-brigade",
+          "name": "Parsons's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Brigadier-General Samuel Holden Parsons"
+          },
+          "units": [
+            {
+              "unit": "rbr-continentals",
+              "name": "10th Continental Regiment"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "17th Continental Regiment"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "20th Continental Regiment"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "21st Continental Regiment"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "22nd Continental Regiment"
+            }
+          ]
+        },
+        {
+          "type": "rbr-brigade",
+          "name": "Nixon's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Brigadier-General John Nixon"
+          },
+          "units": [
+            {
+              "unit": "rbr-riflemen",
+              "name": "1st Pennsylvania Regiment (Hand's Riflemen)"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "4th Continental Regiment"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "7th Continental Regiment"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "9th Continental Regiment"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "11th Continental Regiment"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "12th Continental Regiment"
+            }
+          ]
+        },
+        {
+          "type": "rbr-brigade",
+          "name": "Heard's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Brigadier-General Nathaniel Heard"
+          },
+          "units": [
+            {
+              "unit": "rbr-state",
+              "name": "New Jersey State Troops"
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "Johnston's New Jersey Militia"
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "Martin's New Jersey Militia"
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "Newcomb's New Jersey Militia"
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "Van Cortlandt's New Jersey Militia"
+            }
+          ]
+        },
+        {
+          "type": "rbr-brigade",
+          "name": "Scott's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Brigadier-General John Morin Scott"
+          },
+          "units": [
+            {
+              "unit": "rbr-militia",
+              "name": "Lasher's New York Militia",
+              "options": [
+                "large-militia"
+              ]
+            },
+            {
+              "unit": "rbr-state",
+              "name": "Malcolm's New York Levies"
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "Drake's New York Militia"
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "Humphrey's New York Militia"
+            }
+          ]
+        },
+        {
+          "type": "rbr-brigade",
+          "name": "Wadsworth's Connecticut Battalions",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Brigadier-General James Wadsworth"
+          },
+          "units": [
+            {
+              "unit": "rbr-state",
+              "name": "Silliman's Battalion"
+            },
+            {
+              "unit": "rbr-state",
+              "name": "Sage's Battalion"
+            },
+            {
+              "unit": "rbr-state",
+              "name": "Chester's Battalion"
+            }
+          ]
+        },
+        {
+          "type": "rbr-brigade",
+          "name": "McDougall's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Brigadier-General Alexander McDougall"
+          },
+          "units": [
+            {
+              "unit": "rbr-continentals",
+              "name": "19th Continental Regiment"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

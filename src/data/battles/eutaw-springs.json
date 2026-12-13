@@ -1,0 +1,449 @@
+{
+  "id": "eutaw-springs",
+  "name": "Eutaw Springs",
+  "date": "8 September 1781",
+  "campaign": "american-revolution",
+  "art": {
+    "src": "/art/battle-of-eutaw-springs-nypl-hades-254180-478749-960.jpg",
+    "title": "The Battle of Eutaw Springs",
+    "artist": "after Alonzo Chappel",
+    "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Eutaw_Springs_(NYPL_Hades-254180-478749).jpg"
+  },
+  "sides": {
+    "British": {
+      "commander": "Alexander Stewart"
+    },
+    "American": {
+      "commander": "Nathanael Greene",
+      "portrait": {
+        "src": "/portraits/nathanael-greene-by-john-trumbull-1792-cropped-250.jpg",
+        "title": "Nathanael Greene",
+        "artist": "John Trumbull",
+        "page": "https://commons.wikimedia.org/wiki/File:Nathanael_Greene_by_John_Trumbull_1792_%28cropped%29.jpeg",
+        "focus": "50% 30%",
+        "date": "1792"
+      }
+    }
+  },
+  "summary": "The last great battle in the South. Greene attacked Stewart's camp at Eutaw Springs and his Continentals drove the redcoats back through their tents, but there the hungry men fell to plundering the camp. Marjoribanks's flank battalion held in a thicket and Loyalists fired from a brick house, and Stewart's counter-attack drove the Americans off. Stewart held the field, but fell back to Charleston days later.",
+  "sources": [
+    {
+      "label": "Black Powder: Rebellion! (Warlord Games), Scenarios: Eutaw Springs"
+    },
+    {
+      "label": "Battle of Eutaw Springs (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Eutaw_Springs"
+    }
+  ],
+  "forces": [
+    {
+      "id": "eutaw-springs-crown",
+      "nationId": "rebellion-crown",
+      "name": "Stewart's Army",
+      "side": "British",
+      "summary": "The regulars and provincials left to hold South Carolina, camped by the springs; they were driven through their camp, but Marjoribanks's flank battalion and the Loyalists in the brick house held, and the redcoats rallied.",
+      "notes": [
+        "Rebellion! rates its troops afresh for each battle: each unit is the list's nearest troop type, with the scenario's special rules and sizes where the list offers them. The scenario's stat table gives the exact values.",
+        "Staff Ratings are the scenario's.",
+        "Stewart leads his own brigade as the army's commander.",
+        "The flank companies are the scenario's Elite British Infantry, Large with First Fire. The veteran battalions have Stamina 4."
+      ],
+      "command": [
+        {
+          "unit": "rbc-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Lieutenant-Colonel Alexander Stewart"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "rbc-brigade",
+          "name": "Stewart's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant-Colonel Alexander Stewart"
+          },
+          "units": [
+            {
+              "unit": "rbc-line",
+              "name": "3rd Foot (1)",
+              "options": [
+                "first-fire-line"
+              ]
+            },
+            {
+              "unit": "rbc-line",
+              "name": "3rd Foot (2)",
+              "options": [
+                "first-fire-line"
+              ]
+            },
+            {
+              "unit": "rbc-line",
+              "name": "3rd Foot (3)",
+              "options": [
+                "first-fire-line"
+              ]
+            },
+            {
+              "unit": "rbc-line",
+              "name": "3rd Foot (4)",
+              "options": [
+                "first-fire-line"
+              ]
+            },
+            {
+              "unit": "rbc-medium-art",
+              "name": "Royal Artillery 6-pounders"
+            },
+            {
+              "unit": "rbc-light-art",
+              "name": "Royal Artillery 3- and 4-pounders"
+            }
+          ]
+        },
+        {
+          "type": "rbc-brigade",
+          "name": "Marjoribanks's Flank Battalion",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major John Marjoribanks"
+          },
+          "units": [
+            {
+              "unit": "rbc-grenadiers",
+              "name": "Flank companies (1)",
+              "options": [
+                "large-grenadiers"
+              ]
+            },
+            {
+              "unit": "rbc-grenadiers",
+              "name": "Flank companies (2)",
+              "options": [
+                "large-grenadiers"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "rbc-brigade",
+          "name": "Cruger's Loyalists",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant-Colonel John Harris Cruger"
+          },
+          "units": [
+            {
+              "unit": "rbc-loyalists",
+              "name": "1st DeLancey's",
+              "options": [
+                "small-loyalists",
+                "first-fire-loyalists"
+              ]
+            },
+            {
+              "unit": "rbc-loyalists",
+              "name": "New Jersey Volunteers",
+              "options": [
+                "small-loyalists",
+                "first-fire-loyalists"
+              ]
+            },
+            {
+              "unit": "rbc-loyalists",
+              "name": "New York Volunteers",
+              "options": [
+                "small-loyalists",
+                "first-fire-loyalists"
+              ]
+            },
+            {
+              "unit": "rbc-loyalist-light",
+              "name": "Provincial Light Infantry",
+              "options": [
+                "first-fire-loyalist-light"
+              ]
+            },
+            {
+              "unit": "rbc-loyalist-cav",
+              "name": "Coffin's Dragoons",
+              "options": [
+                "marauders-loyalist-cav"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "rbc-brigade",
+          "name": "Major Stewart's Veterans",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major Charles Stewart"
+          },
+          "units": [
+            {
+              "unit": "rbc-line",
+              "name": "63rd Foot",
+              "options": [
+                "first-fire-line"
+              ]
+            },
+            {
+              "unit": "rbc-line",
+              "name": "64th Foot (1)",
+              "options": [
+                "first-fire-line"
+              ]
+            },
+            {
+              "unit": "rbc-line",
+              "name": "64th Foot (2)",
+              "options": [
+                "first-fire-line"
+              ]
+            },
+            {
+              "unit": "rbc-line",
+              "name": "2nd Battalion, 84th Foot",
+              "options": [
+                "first-fire-line"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eutaw-springs-rebels",
+      "nationId": "rebellion-rebels",
+      "name": "Greene's Army",
+      "side": "American",
+      "summary": "Greene's last army in the South: Marion's and Pickens's militia in front, the Maryland, Virginia and North Carolina Continentals behind, and Lee's and Washington's horse on the flanks.",
+      "notes": [
+        "Rebellion! rates its troops afresh for each battle: each unit is the list's nearest troop type, with the scenario's special rules and sizes where the list offers them. The scenario's stat table gives the exact values.",
+        "Staff Ratings are the scenario's.",
+        "The scenario puts all the militia under Marion, as the senior officer; on the day there were three commands.",
+        "The South Carolina State Cavalry are the list's Mounted Militia at the scenario's stats: Hand-to-Hand 5, Morale 5+.",
+        "Kirkwood's Delawares have Marauders, and the Continentals' brigades Large units with First Fire."
+      ],
+      "portrait": {
+        "src": "/portraits/nathanael-greene-by-john-trumbull-1792-cropped-250.jpg",
+        "title": "Nathanael Greene",
+        "artist": "John Trumbull",
+        "page": "https://commons.wikimedia.org/wiki/File:Nathanael_Greene_by_John_Trumbull_1792_%28cropped%29.jpeg",
+        "focus": "50% 30%",
+        "date": "1792"
+      },
+      "command": [
+        {
+          "unit": "rbr-cinc",
+          "variant": "Major-General Nathanael Greene (Staff Rating 8, 1780-1781 only)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "rbr-brigade",
+          "name": "Henderson's State Troops",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Colonel William Henderson"
+          },
+          "units": [
+            {
+              "unit": "rbr-state",
+              "name": "South Carolina State Infantry",
+              "options": [
+                "first-fire-state"
+              ]
+            },
+            {
+              "unit": "rbr-mounted-militia",
+              "name": "South Carolina State Cavalry"
+            }
+          ]
+        },
+        {
+          "type": "rbr-brigade",
+          "name": "Lee's Legion",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant-Colonel Henry Lee"
+          },
+          "units": [
+            {
+              "unit": "rbr-light-dragoons",
+              "name": "Lee's Legion Cavalry",
+              "options": [
+                "morale-3-light-dragoons"
+              ]
+            },
+            {
+              "unit": "rbr-continental-light",
+              "name": "Lee's Legion Infantry",
+              "options": [
+                "sharpshooters-continental-light"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "rbr-brigade",
+          "name": "Marion's Militia",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Brigadier-General Francis Marion"
+          },
+          "units": [
+            {
+              "unit": "rbr-militia",
+              "name": "South Carolina Militia (1)"
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "South Carolina Militia (2)"
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "South Carolina Militia (3)"
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "South Carolina Militia (4)"
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "South Carolina Militia (5)"
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "North Carolina Militia (1)"
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "North Carolina Militia (2)"
+            },
+            {
+              "unit": "rbr-light-art",
+              "name": "Continental 3-pounders"
+            }
+          ]
+        },
+        {
+          "type": "rbr-brigade",
+          "name": "Williams's Marylanders",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Colonel Otho Williams"
+          },
+          "units": [
+            {
+              "unit": "rbr-continentals",
+              "name": "1st Maryland",
+              "options": [
+                "large-continentals",
+                "first-fire-continentals"
+              ]
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "2nd Maryland",
+              "options": [
+                "large-continentals",
+                "first-fire-continentals"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "rbr-brigade",
+          "name": "Campbell's Virginians",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant-Colonel Richard Campbell"
+          },
+          "units": [
+            {
+              "unit": "rbr-continentals",
+              "name": "4th Virginia",
+              "options": [
+                "large-continentals",
+                "first-fire-continentals"
+              ]
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "5th Virginia",
+              "options": [
+                "large-continentals",
+                "first-fire-continentals"
+              ]
+            },
+            {
+              "unit": "rbr-medium-art",
+              "name": "Continental 6-pounders"
+            }
+          ]
+        },
+        {
+          "type": "rbr-brigade",
+          "name": "Sumner's North Carolinians",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Brigadier-General Jethro Sumner"
+          },
+          "units": [
+            {
+              "unit": "rbr-continentals",
+              "name": "1st North Carolina",
+              "options": [
+                "large-continentals",
+                "first-fire-continentals"
+              ]
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "2nd North Carolina",
+              "options": [
+                "large-continentals",
+                "first-fire-continentals"
+              ]
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "3rd North Carolina",
+              "options": [
+                "large-continentals",
+                "first-fire-continentals"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "rbr-brigade",
+          "name": "Washington's Reserve",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant-Colonel William Washington"
+          },
+          "units": [
+            {
+              "unit": "rbr-light-dragoons",
+              "name": "3rd Continental Light Dragoons",
+              "options": [
+                "morale-3-light-dragoons"
+              ]
+            },
+            {
+              "unit": "rbr-elite-continentals",
+              "name": "Kirkwood's Delaware Company",
+              "options": [
+                "first-fire-elite-continentals"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

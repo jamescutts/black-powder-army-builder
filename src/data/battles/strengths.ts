@@ -59,6 +59,59 @@ export const battleStrengths: Record<string, SideStrength[]> = {
     { label: "American", men: "570" },
     { label: "British", men: "400" },
   ],
+  "long-island": [
+    { label: "British", men: "20,000" },
+    { label: "American", men: "10,000" },
+  ],
+  trenton: [
+    { label: "American", men: "2,400" },
+    { label: "British", men: "1,500" },
+  ],
+  princeton: [
+    { label: "British", men: "1,200", guns: "6–9" },
+    { label: "American", men: "4,500", guns: "35" },
+  ],
+  hubbardton: [
+    { label: "British", men: "1,030" },
+    { label: "American", men: "2,000" },
+  ],
+  bennington: [
+    { label: "British", men: "1,350–1,450" },
+    { label: "American", men: "2,350–2,850" },
+  ],
+  "freemans-farm": [
+    { label: "British", men: "7,200" },
+    { label: "American", men: "9,000" },
+  ],
+  "bemis-heights": [
+    { label: "British", men: "6,600" },
+    { label: "American", men: "12,000+" },
+  ],
+  newport: [
+    { label: "British", men: "6,700" },
+    { label: "American", men: "10,100" },
+  ],
+  camden: [
+    { label: "British", men: "2,100", guns: "4" },
+    { label: "American", men: "4,000", guns: "8" },
+  ],
+  "kings-mountain": [
+    { label: "American", men: "910" },
+    { label: "British", men: "1,125" },
+  ],
+  "weitzels-mill": [
+    { label: "British", men: "1,200" },
+    { label: "American", men: "600–700" },
+  ],
+  "eutaw-springs": [
+    { label: "British", men: "2,000" },
+    { label: "American", men: "2,200" },
+  ],
+  "yorktown-redoubts": [
+    { label: "British", men: "190" },
+    { label: "French", men: "400" },
+    { label: "American", men: "400" },
+  ],
   // The Campaign in Egypt and Syria
   pyramids: [
     { label: "French", men: "25,000" },

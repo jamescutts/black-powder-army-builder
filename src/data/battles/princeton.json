@@ -1,0 +1,469 @@
+{
+  "id": "princeton",
+  "name": "Princeton",
+  "date": "3 January 1777",
+  "campaign": "american-revolution",
+  "art": {
+    "src": "/art/the-death-of-general-mercer-at-the-battle-of-princeton-january-3-1777-960.jpg",
+    "title": "The Death of General Mercer at the Battle of Princeton",
+    "artist": "John Trumbull",
+    "date": "c. 1787–1831",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Death_of_General_Mercer_at_the_Battle_of_Princeton_January_3_1777.jpeg"
+  },
+  "sides": {
+    "British": {
+      "commander": "Charles Mawhood"
+    },
+    "American": {
+      "commander": "George Washington",
+      "portrait": {
+        "src": "/portraits/gilbert-stuart-williamstown-portrait-of-george-washington-250.jpg",
+        "title": "George Washington",
+        "artist": "Gilbert Stuart",
+        "page": "https://commons.wikimedia.org/wiki/File:Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg",
+        "focus": "50% 24%",
+        "date": "1803"
+      }
+    }
+  },
+  "summary": "With Cornwallis's army facing him across the Assunpink at Trenton, Washington left his campfires burning and slipped away by night round the British flank. At dawn his column met Mawhood's brigade marching out of Princeton. Mercer's brigade was broken in an orchard and Mercer bayoneted, but Washington rode in among the wavering militia, rallied them, and the British were driven off before Cornwallis could return.",
+  "sources": [
+    {
+      "label": "Black Powder: Rebellion! (Warlord Games), Scenarios: Princeton"
+    },
+    {
+      "label": "Battle of Princeton (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Princeton"
+    }
+  ],
+  "forces": [
+    {
+      "id": "princeton-crown",
+      "nationId": "rebellion-crown",
+      "name": "Mawhood's Brigade",
+      "side": "British",
+      "summary": "The three battalions left at Princeton, marching to join Cornwallis at Trenton, who turned to fight Washington's army as it came up the Quaker Road.",
+      "notes": [
+        "Rebellion! rates its troops afresh for each battle: each unit is the list's nearest troop type, with the scenario's special rules and sizes where the list offers them. The scenario's stat table gives the exact values.",
+        "Staff Ratings are the scenario's.",
+        "Each battalion is four units, one to each two-company division, so each battalion is a brigade.",
+        "Mawhood's Staff Rating falls to 6 when he orders units outside his own brigade.",
+        "The guns are 6-pounders, but have the scenario's 36\" range."
+      ],
+      "command": [
+        {
+          "unit": "rbc-cinc",
+          "variant": "Excellent Commander (Staff Rating 9)",
+          "name": "Lieutenant-Colonel Charles Mawhood"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "rbc-brigade",
+          "name": "17th Foot",
+          "commander": {
+            "variant": "Excellent Commander (Staff Rating 9)",
+            "name": "Lieutenant-Colonel Charles Mawhood"
+          },
+          "units": [
+            {
+              "unit": "rbc-line",
+              "name": "17th Foot (1)",
+              "options": [
+                "crack-line"
+              ]
+            },
+            {
+              "unit": "rbc-line",
+              "name": "17th Foot (2)",
+              "options": [
+                "crack-line"
+              ]
+            },
+            {
+              "unit": "rbc-line",
+              "name": "17th Foot (3)",
+              "options": [
+                "crack-line"
+              ]
+            },
+            {
+              "unit": "rbc-line",
+              "name": "17th Foot (4)",
+              "options": [
+                "crack-line"
+              ]
+            },
+            {
+              "unit": "rbc-light-art",
+              "name": "Royal Artillery (6-pounders)"
+            }
+          ]
+        },
+        {
+          "type": "rbc-brigade",
+          "name": "55th Foot",
+          "commander": {
+            "variant": "Idiot Commander (Staff Rating 6)",
+            "name": "Captain Luke"
+          },
+          "units": [
+            {
+              "unit": "rbc-line",
+              "name": "55th Foot (1)",
+              "options": [
+                "crack-line"
+              ]
+            },
+            {
+              "unit": "rbc-line",
+              "name": "55th Foot (2)",
+              "options": [
+                "crack-line"
+              ]
+            },
+            {
+              "unit": "rbc-line",
+              "name": "55th Foot (3)",
+              "options": [
+                "crack-line"
+              ]
+            },
+            {
+              "unit": "rbc-line",
+              "name": "55th Foot (4)",
+              "options": [
+                "crack-line"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "rbc-brigade",
+          "name": "40th Foot",
+          "commander": {
+            "variant": "Idiot Commander (Staff Rating 6)",
+            "name": "Lieutenant-Colonel Thomas Musgrave"
+          },
+          "units": [
+            {
+              "unit": "rbc-line",
+              "name": "40th Foot (1)",
+              "options": [
+                "crack-line"
+              ]
+            },
+            {
+              "unit": "rbc-line",
+              "name": "40th Foot (2)",
+              "options": [
+                "crack-line"
+              ]
+            },
+            {
+              "unit": "rbc-line",
+              "name": "40th Foot (3)",
+              "options": [
+                "crack-line"
+              ]
+            },
+            {
+              "unit": "rbc-line",
+              "name": "40th Foot (4)",
+              "options": [
+                "crack-line"
+              ]
+            },
+            {
+              "unit": "rbc-foot-dragoons",
+              "name": "16th Light Dragoons (dismounted)"
+            },
+            {
+              "unit": "rbc-light-dragoons",
+              "name": "16th Light Dragoons (mounted)",
+              "options": [
+                "small-light-dragoons"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "princeton-rebels",
+      "nationId": "rebellion-rebels",
+      "name": "Washington's Army",
+      "side": "American",
+      "summary": "The Continentals and Pennsylvania Associators who slipped away from Trenton by night; Mercer's brigade was broken in the orchard, and Washington rallied the army and drove Mawhood off.",
+      "notes": [
+        "Rebellion! rates its troops afresh for each battle: each unit is the list's nearest troop type, with the scenario's special rules and sizes where the list offers them. The scenario's stat table gives the exact values.",
+        "Staff Ratings are the scenario's.",
+        "Washington is rated 9 and his brigade commanders 7. St Clair, Fermoy and Angell were under Sullivan, who may be added as a second general at Staff Rating 8, giving orders only to their brigades.",
+        "Cadwalader, Fermoy and Angell enter in turn from the second turn; St Clair can't enter before turn 6.",
+        "The militia are brave but untrained: Large and Unreliable, with a Stamina of 2."
+      ],
+      "portrait": {
+        "src": "/portraits/gilbert-stuart-williamstown-portrait-of-george-washington-250.jpg",
+        "title": "George Washington",
+        "artist": "Gilbert Stuart",
+        "page": "https://commons.wikimedia.org/wiki/File:Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg",
+        "focus": "50% 24%",
+        "date": "1803"
+      },
+      "command": [
+        {
+          "unit": "rbr-cinc",
+          "variant": "General George Washington (Staff Rating 9)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "rbr-brigade",
+          "name": "Mercer's Brigade",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Brigadier-General Hugh Mercer"
+          },
+          "units": [
+            {
+              "unit": "rbr-continentals",
+              "name": "1st Virginia Regiment"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "Smallwood's Maryland Regiment"
+            },
+            {
+              "unit": "rbr-riflemen",
+              "name": "Maryland and Virginia Rifle Regiment"
+            },
+            {
+              "unit": "rbr-riflemen",
+              "name": "Miles's Pennsylvania Rifle Regiment (1)"
+            },
+            {
+              "unit": "rbr-riflemen",
+              "name": "Miles's Pennsylvania Rifle Regiment (2)"
+            },
+            {
+              "unit": "rbr-light-art",
+              "name": "New Jersey State Artillery"
+            }
+          ]
+        },
+        {
+          "type": "rbr-brigade",
+          "name": "Cadwalader's Brigade",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Brigadier-General John Cadwalader"
+          },
+          "units": [
+            {
+              "unit": "rbr-militia",
+              "name": "Pennsylvania Militia (1)",
+              "options": [
+                "large-militia",
+                "unreliable-militia"
+              ]
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "Pennsylvania Militia (2)",
+              "options": [
+                "large-militia",
+                "unreliable-militia"
+              ]
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "Pennsylvania Militia (3)",
+              "options": [
+                "large-militia",
+                "unreliable-militia"
+              ]
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "Pennsylvania Militia (4)",
+              "options": [
+                "large-militia",
+                "unreliable-militia"
+              ]
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "Pennsylvania Militia (5)",
+              "options": [
+                "large-militia",
+                "unreliable-militia"
+              ]
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "Pennsylvania Militia (6)",
+              "options": [
+                "large-militia",
+                "unreliable-militia"
+              ]
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "Marine detachment"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "Henry's Battalion (1)"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "Henry's Battalion (2)"
+            },
+            {
+              "unit": "rbr-riflemen",
+              "name": "Philadelphia Rifle Battalion"
+            },
+            {
+              "unit": "rbr-light-art",
+              "name": "Pennsylvania Artillery (1)"
+            },
+            {
+              "unit": "rbr-light-art",
+              "name": "Pennsylvania Artillery (2)"
+            }
+          ]
+        },
+        {
+          "type": "rbr-brigade",
+          "name": "St Clair's Brigade",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Brigadier-General Arthur St Clair"
+          },
+          "units": [
+            {
+              "unit": "rbr-continentals",
+              "name": "New Hampshire Continentals (1)"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "New Hampshire Continentals (2)"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "New Hampshire Continentals (3)"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "Massachusetts Continentals (1)"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "Massachusetts Continentals (2)"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "Massachusetts Continentals (3)"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "Massachusetts Continentals (4)"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "Massachusetts Continentals (5)"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "Massachusetts Continentals (6)"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "Massachusetts Continentals (7)"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "Connecticut Continentals (1)"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "Connecticut Continentals (2)"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "Connecticut State Levies"
+            },
+            {
+              "unit": "rbr-light-art",
+              "name": "New York Artillery Company"
+            }
+          ]
+        },
+        {
+          "type": "rbr-brigade",
+          "name": "Fermoy's Brigade",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Brigadier-General Matthias Alexis de Fermoy"
+          },
+          "units": [
+            {
+              "unit": "rbr-riflemen",
+              "name": "1st Continental Regiment (1)"
+            },
+            {
+              "unit": "rbr-riflemen",
+              "name": "1st Continental Regiment (2)"
+            },
+            {
+              "unit": "rbr-riflemen",
+              "name": "1st Continental Regiment (3)"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "German Battalion (1)"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "German Battalion (2)"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "German Battalion (3)"
+            }
+          ]
+        },
+        {
+          "type": "rbr-brigade",
+          "name": "Angell's Command",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Major Israel Angell"
+          },
+          "units": [
+            {
+              "unit": "rbr-continentals",
+              "name": "Massachusetts Continentals"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "Rhode Island Continentals (1)"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "Rhode Island Continentals (2)"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "2nd Rhode Island State Regiment"
+            },
+            {
+              "unit": "rbr-light-art",
+              "name": "Massachusetts Artillery"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

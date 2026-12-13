@@ -1,0 +1,384 @@
+{
+  "id": "newport",
+  "name": "Newport",
+  "date": "29 August 1778",
+  "campaign": "american-revolution",
+  "art": {
+    "src": "/art/battle-of-rhode-island-960.jpg",
+    "title": "The Siege of Rhode Island, from Mr. Brindley's House",
+    "artist": "unknown engraver",
+    "date": "1779",
+    "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Rhode_Island.jpg",
+    "crop": [
+      2,
+      3,
+      2,
+      18
+    ]
+  },
+  "sides": {
+    "British": {
+      "commander": "Robert Pigot"
+    },
+    "American": {
+      "commander": "John Sullivan"
+    }
+  },
+  "summary": "Sullivan's army and d'Estaing's French fleet had come to retake Newport, but a storm scattered the fleet and the French sailed for Boston. Sullivan gave up the siege and fell back up Aquidneck Island; Pigot followed, and his British and Germans attacked the American lines on Quaker and Turkey Hills. Greene's wing held, and two nights later Sullivan's army slipped away to the mainland, just before Clinton arrived.",
+  "sources": [
+    {
+      "label": "Black Powder: Rebellion! (Warlord Games), Scenarios: Newport"
+    },
+    {
+      "label": "Battle of Rhode Island (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Rhode_Island"
+    }
+  ],
+  "forces": [
+    {
+      "id": "newport-crown",
+      "nationId": "rebellion-crown",
+      "name": "Pigot's Garrison",
+      "side": "British",
+      "summary": "The British and Anspach and Hessian regiments of the Newport garrison, who followed Sullivan's army up the island and attacked it on Quaker and Turkey Hills.",
+      "notes": [
+        "Rebellion! rates its troops afresh for each battle: each unit is the list's nearest troop type, with the scenario's special rules and sizes where the list offers them. The scenario's stat table gives the exact values.",
+        "Staff Ratings are the scenario's.",
+        "This is the book's historical scenario; it also has one in which d'Estaing's French stay and Clinton's relief arrives in time.",
+        "The Jäger detachment is a Tiny unit in the scenario, Small here."
+      ],
+      "command": [
+        {
+          "unit": "rbc-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Major-General Robert Pigot"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "rbc-brigade",
+          "name": "Smith's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Brigadier-General Francis Smith"
+          },
+          "units": [
+            {
+              "unit": "rbc-line",
+              "name": "22nd Foot",
+              "options": [
+                "crack-line",
+                "first-fire-line"
+              ]
+            },
+            {
+              "unit": "rbc-line",
+              "name": "43rd Foot",
+              "options": [
+                "crack-line",
+                "first-fire-line"
+              ]
+            },
+            {
+              "unit": "rbc-line",
+              "name": "54th Foot",
+              "options": [
+                "crack-line",
+                "first-fire-line"
+              ]
+            },
+            {
+              "unit": "rbc-line",
+              "name": "Flank companies, 38th and 54th Foot",
+              "options": [
+                "small-line",
+                "crack-line",
+                "first-fire-line"
+              ]
+            },
+            {
+              "unit": "rbc-loyalists",
+              "name": "Prince of Wales' American Regiment",
+              "options": [
+                "first-fire-loyalists"
+              ]
+            },
+            {
+              "unit": "rbc-loyalists",
+              "name": "King's American Regiment",
+              "options": [
+                "first-fire-loyalists"
+              ]
+            },
+            {
+              "unit": "rbc-medium-art",
+              "name": "Royal Artillery"
+            }
+          ]
+        },
+        {
+          "type": "rbc-brigade",
+          "name": "Lossberg's Germans",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major-General Friedrich Wilhelm von Lossberg"
+          },
+          "units": [
+            {
+              "unit": "rbc-hessian",
+              "name": "1st Anspach Regiment",
+              "options": [
+                "large-hessian",
+                "first-fire-hessian"
+              ]
+            },
+            {
+              "unit": "rbc-hessian",
+              "name": "2nd Anspach Regiment",
+              "options": [
+                "large-hessian",
+                "first-fire-hessian"
+              ]
+            },
+            {
+              "unit": "rbc-hessian",
+              "name": "Garrison Regiment von Bunau",
+              "options": [
+                "large-hessian",
+                "first-fire-hessian"
+              ]
+            },
+            {
+              "unit": "rbc-hessian",
+              "name": "Garrison Regiment von Huyn",
+              "options": [
+                "large-hessian",
+                "first-fire-hessian"
+              ]
+            },
+            {
+              "unit": "rbc-hessian",
+              "name": "Fusilier Regiment von Ditfurth",
+              "options": [
+                "large-hessian",
+                "first-fire-hessian"
+              ]
+            },
+            {
+              "unit": "rbc-hessian",
+              "name": "Musketeer Regiment Landgraf",
+              "options": [
+                "large-hessian",
+                "first-fire-hessian"
+              ]
+            },
+            {
+              "unit": "rbc-jagers",
+              "name": "Jäger detachment"
+            },
+            {
+              "unit": "rbc-medium-art",
+              "name": "Hesse-Cassel Artillery"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "newport-rebels",
+      "nationId": "rebellion-rebels",
+      "name": "Sullivan's Army",
+      "side": "American",
+      "summary": "Continentals, state regiments and New England militia falling back up Aquidneck Island after the French fleet sailed away; Greene's wing held the right, the 1st Rhode Island among them.",
+      "notes": [
+        "Rebellion! rates its troops afresh for each battle: each unit is the list's nearest troop type, with the scenario's special rules and sizes where the list offers them. The scenario's stat table gives the exact values.",
+        "Staff Ratings are the scenario's.",
+        "Glover is Hesitant, as the core rules describe, commanding at a higher level than he was used to.",
+        "The Continentals are Crack as well as First Fire; the list doesn't offer Crack."
+      ],
+      "command": [
+        {
+          "unit": "rbr-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Major-General John Sullivan"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "rbr-brigade",
+          "name": "Greene's Wing",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major-General Nathanael Greene"
+          },
+          "units": [
+            {
+              "unit": "rbr-continental-light",
+              "name": "Laurens's detachment",
+              "options": [
+                "small-continental-light",
+                "sharpshooters-continental-light"
+              ]
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "2nd Rhode Island Regiment",
+              "options": [
+                "first-fire-continentals"
+              ]
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "1st Canadian Regiment",
+              "options": [
+                "first-fire-continentals"
+              ]
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "Sherburne's Additional Regiment",
+              "options": [
+                "first-fire-continentals"
+              ]
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "Webb's Additional Regiment",
+              "options": [
+                "first-fire-continentals"
+              ]
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "Jackson's Additional Regiment",
+              "options": [
+                "first-fire-continentals"
+              ]
+            },
+            {
+              "unit": "rbr-state",
+              "name": "1st Rhode Island State Regiment"
+            },
+            {
+              "unit": "rbr-state",
+              "name": "2nd Rhode Island State Regiment"
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "Jacob's Massachusetts Militia",
+              "options": [
+                "large-militia",
+                "unreliable-militia",
+                "wavering-militia"
+              ]
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "McIntosh's Massachusetts Militia",
+              "options": [
+                "large-militia",
+                "unreliable-militia",
+                "wavering-militia"
+              ]
+            },
+            {
+              "unit": "rbr-medium-art",
+              "name": "Rhode Island 6-pounders"
+            },
+            {
+              "unit": "rbr-medium-art",
+              "name": "Continental 12-pounders"
+            },
+            {
+              "unit": "rbr-heavy-art",
+              "name": "Continental 18-pounders"
+            }
+          ]
+        },
+        {
+          "type": "rbr-brigade",
+          "name": "Glover's Wing",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Brigadier-General John Glover"
+          },
+          "units": [
+            {
+              "unit": "rbr-continental-light",
+              "name": "Livingston's detachment",
+              "options": [
+                "small-continental-light",
+                "sharpshooters-continental-light"
+              ]
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "1st Rhode Island Regiment",
+              "options": [
+                "first-fire-continentals"
+              ]
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "1st Massachusetts Regiment",
+              "options": [
+                "first-fire-continentals"
+              ]
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "4th Massachusetts Regiment",
+              "options": [
+                "first-fire-continentals"
+              ]
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "13th Massachusetts Regiment",
+              "options": [
+                "first-fire-continentals"
+              ]
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "15th Massachusetts Regiment",
+              "options": [
+                "first-fire-continentals"
+              ]
+            },
+            {
+              "unit": "rbr-state",
+              "name": "Peabody's New Hampshire State Regiment"
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "Wade's Massachusetts Militia",
+              "options": [
+                "large-militia",
+                "unreliable-militia",
+                "wavering-militia"
+              ]
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "Taylor's Connecticut Militia",
+              "options": [
+                "large-militia",
+                "unreliable-militia",
+                "wavering-militia"
+              ]
+            },
+            {
+              "unit": "rbr-light-art",
+              "name": "Massachusetts 4-pounders"
+            },
+            {
+              "unit": "rbr-medium-art",
+              "name": "Massachusetts 12-pounders"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

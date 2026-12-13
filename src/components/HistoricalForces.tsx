@@ -13,6 +13,7 @@ import { BattlePlans } from "./BattlePlans";
 import { CampaignMap, hasCampaignMap, routesAt } from "./CampaignMap";
 import { OrderOfBattle } from "./OrderOfBattle";
 import { battlePlaces, campaignMaps } from "@/data/battles/geo";
+import { battleResults } from "@/data/battles/results";
 import { battleStrengths } from "@/data/battles/strengths";
 import { battlesIn, campaignBooks, campaignSummary, campaignSupplements, eras, getCampaign, isPlanned, scheduleIn, type CampaignBook } from "@/data/battles";
 import type { HistoricalArt, HistoricalBattle, HistoricalForce } from "@/data/types";
@@ -336,17 +337,21 @@ export function BattleForces({ campaignId, battleId }: { campaignId: string; bat
   const battle = battlesIn(campaign.id).find((b) => b.id === battleId)!;
   // The armies' strengths as historians give them, for the header; the forces' own unit counts where there are none
   const strengths = battleStrengths[battle.id];
+  // Who won, or that nobody did
+  const result = battleResults[battle.id];
   // Sides in the order the battle lists their first force, then any whose forces are all still to come
   const toCome = battle.toCome ?? [];
   const sides = [...new Set([...battle.forces.map((f) => f.side), ...toCome.map((f) => f.side)])];
   // Each side's forces together: their points, units and brigades
   const totals = Object.fromEntries(
     sides.map((side) => {
-      const t = { points: 0, units: 0, brigades: 0 };
+      const t = { points: 0, units: 0, brigades: 0, noPoints: false };
       for (const force of battle.forces.filter((f) => f.side === side)) {
         const nation = nationForPeriod(getNation(force.nationId)!, force.period);
         const { roster } = rosterFromForce(nation, force);
         t.points += rosterTotal(nation, roster);
+        // A book without points (Rebellion!) gives its side no total to show
+        t.noPoints ||= !!nation.noPoints;
         t.units += unitCount(roster);
         t.brigades += roster.brigadeInstances.length;
       }
@@ -364,8 +369,8 @@ export function BattleForces({ campaignId, battleId }: { campaignId: string; bat
         title={battle.name}
         dates={battle.date}
         summary={battle.summary}
-        stats={
-          strengths
+        stats={[
+          ...(strengths
             ? strengths.map((st) => ({
                 value: st.men,
                 label: `${st.label}${st.engaged ? " engaged" : ""}`,
@@ -376,8 +381,16 @@ export function BattleForces({ campaignId, battleId }: { campaignId: string; bat
                 .map((side) => {
                   const units = totals[side].units;
                   return { value: units, label: `${side} ${units === 1 ? "unit" : "units"}` };
-                })
-        }
+                })),
+          // Who won, after what each side brought
+          ...(result
+            ? [
+                "victor" in result
+                  ? { value: result.victor, label: "victory", detail: result.detail }
+                  : { value: result.outcome, label: "result", detail: result.detail },
+              ]
+            : []),
+        ]}
       />
     <Container size="xl" py="xl">
       <Stack gap="lg">
@@ -585,7 +598,7 @@ function SideHead({
 }: {
   side: string;
   info?: { commander: string; portrait?: HistoricalArt };
-  totals: { points: number; units: number; brigades: number };
+  totals: { points: number; units: number; brigades: number; noPoints: boolean };
 }) {
   const p = info?.portrait;
   return (
@@ -610,10 +623,11 @@ function SideHead({
       {totals.units > 0 ? (
         <Stack gap={4} className="side-head-totals">
           <Text ff="heading" fw={600} fz="xl" lh={1.1} c="brown.9">
-            {totals.points.toLocaleString("en-GB")} pts
+            {totals.noPoints ? plural(totals.units, "unit", "units") : `${totals.points.toLocaleString("en-GB")} pts`}
           </Text>
           <Text size="xs" c="brown.8">
-            {plural(totals.units, "unit", "units")} · {plural(totals.brigades, "brigade", "brigades")}
+            {!totals.noPoints && <>{plural(totals.units, "unit", "units")} · </>}
+            {plural(totals.brigades, "brigade", "brigades")}
           </Text>
         </Stack>
       ) : (
@@ -726,9 +740,11 @@ function ForceCard({ force, battle }: { force: HistoricalForce; battle: Historic
             </>
           )}
         </Text>
-        <Badge color="brown" variant="filled" size="lg">
-          {rosterTotal(nation, roster)} pts
-        </Badge>
+        {!nation.noPoints && (
+          <Badge color="brown" variant="filled" size="lg">
+            {rosterTotal(nation, roster)} pts
+          </Badge>
+        )}
       </Group>
     </Card>
   );

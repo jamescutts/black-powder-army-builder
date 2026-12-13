@@ -272,7 +272,11 @@ def chattertons_hill():
         "militia broke, the Continentals fell back, and Washington withdrew north.",
         "Battles of the Revolution: Chatterton's Hill", "Battle of White Plains",
         [rebels, crown],
-        {AMERICAN: side("Joseph Spencer"), BRITISH: side("Leopold von Heister")})
+        {AMERICAN: side("Joseph Spencer"), BRITISH: side("Leopold von Heister")},
+        art("/art/the-engagement-on-the-white-plains-the-28th-of-october-1776-between-the-american-british-forces-lccn2006683477-960.jpg",
+            "The engagement on the White Plains the 28th of October 1776", "unknown engraver",
+            "https://commons.wikimedia.org/wiki/File:%22The_engagement_on_the_White_Plains_the_28th_of_October_1776,_between_the_American_%26_British_forces%22_LCCN2006683477.jpg",
+            "1796"))
 
 
 # ─── 3. Brandywine, 11 September 1777 ─────────────────────────────────────────────────────────
@@ -350,10 +354,8 @@ def brandywine():
         "Battles of the Revolution: Brandywine", "Battle of Brandywine",
         [rebels, crown],
         {AMERICAN: side("George Washington", "washington"), BRITISH: side("William Howe", "howe")},
-        art("/art/battle-of-the-brandywine-f-c-yohn-drawn-by-f-c-yohn-lccn90713897-960.jpg",
-            "The Battle of the Brandywine", "Frederick Coffay Yohn",
-            "https://commons.wikimedia.org/wiki/File:Battle_of_the_Brandywine_-_F.C._Yohn_;_drawn_by_F.C._Yohn._LCCN90713897.jpg",
-            "1898"))
+        art("/art/pylenationmakerspre1911-960.jpg", "The Nation Makers", "Howard Pyle",
+            "https://commons.wikimedia.org/wiki/File:PyleNationmakersPre1911.jpg", "c. 1902"))
 
 
 # ─── 4. Germantown, 4 October 1777 ────────────────────────────────────────────────────────────
@@ -811,7 +813,9 @@ def spencers_ordinary():
         "the day.",
         "Battles of the Revolution: Spencer's Ordinary", "Battle of Spencer's Ordinary",
         [rebels, crown],
-        {AMERICAN: side("Richard Butler"), BRITISH: side("John Graves Simcoe")})
+        {AMERICAN: side("Richard Butler"), BRITISH: side("John Graves Simcoe")},
+        art("/art/ewald-spencersordinary-1781-960.jpg", "Plan of the action at Spencer's house",
+            "Johann Ewald", "https://commons.wikimedia.org/wiki/File:Ewald_SpencersOrdinary_1781.jpg", "1781"))
 
 
 if __name__ == "__main__":

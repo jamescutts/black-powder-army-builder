@@ -1,0 +1,292 @@
+{
+  "id": "freemans-farm",
+  "name": "Freeman's Farm",
+  "date": "19 September 1777",
+  "campaign": "american-revolution",
+  "art": {
+    "src": "/art/the-encampment-position-of-the-army-under-his-excy-lt-gl-burgoyne-at-swords-s-and-freeman-s-farms-on-hudsons-river-near-stillwater-1777-loc-gm71000664-1-960.jpg",
+    "title": "The encampment and position of the army under Lt. Gen. Burgoyne at Swords's and Freeman's Farms",
+    "artist": "William Cumberland Wilkinson",
+    "date": "1777",
+    "page": "https://commons.wikimedia.org/wiki/File:The_encampment_%26_position_of_the_army_under_His_Excy._Lt._Gl-_Burgoyne_at_Swords%27s_and_Freeman%27s_Farms_on_Hudsons_River_near_Stillwater,_1777._LOC_gm71000664-1.jpg"
+  },
+  "sides": {
+    "British": {
+      "commander": "John Burgoyne",
+      "portrait": {
+        "src": "/portraits/general-john-burgoyne-reynolds-c-1766-head-250.jpg",
+        "title": "John Burgoyne",
+        "artist": "Joshua Reynolds",
+        "page": "https://commons.wikimedia.org/wiki/File:General_John_Burgoyne_-_Reynolds_c._1766.jpg",
+        "focus": "50% 50%",
+        "date": "c. 1766"
+      }
+    },
+    "American": {
+      "commander": "Horatio Gates",
+      "portrait": {
+        "src": "/portraits/horatiogatesbystuart-crop-250.jpg",
+        "title": "Horatio Gates",
+        "artist": "Gilbert Stuart",
+        "page": "https://commons.wikimedia.org/wiki/File:HoratioGatesByStuart_crop.jpg",
+        "focus": "50% 20%",
+        "date": "1793-1794"
+      }
+    }
+  },
+  "summary": "The first battle of Saratoga. Burgoyne advanced on the American lines at Bemis Heights in three columns; Morgan's riflemen met the centre at John Freeman's farm and shot down its officers. All afternoon Poor's Continentals and Hamilton's redcoats fought back and forth across the clearing, the British guns taken and retaken, until Riedesel's Germans came up on the American flank at dusk. Burgoyne held the field, but had lost six hundred men he could not replace.",
+  "sources": [
+    {
+      "label": "Battles of Saratoga (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battles_of_Saratoga"
+    },
+    {
+      "label": "Battle of Bemis Heights order of battle (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Bemis_Heights_order_of_battle"
+    }
+  ],
+  "forces": [
+    {
+      "id": "freemans-farm-crown",
+      "nationId": "rebellion-crown",
+      "name": "Burgoyne's Army",
+      "side": "British",
+      "summary": "Burgoyne's three columns, advancing on Bemis Heights: Fraser's on the right, Hamilton's brigade in the centre that fought in Freeman's clearing all afternoon, and Riedesel's Germans, who came up at dusk.",
+      "notes": [
+        "Rebellion! has no scenario for this battle. The force is built from the order of battle, one unit to each battalion or regiment, the smallest fielded as Small units, rated as the book rates the same troops in its other battles.",
+        "Staff Ratings are ours: 8 unless the list has the general as a commander of note.",
+        "Riedesel's column marched by the river road and reached the field only at dusk; the 47th Foot and the rest of his Germans stayed to guard the boats and baggage.",
+        "Fraser is rated 9, as Rebellion! rates him at Hubbardton and Bemis Heights."
+      ],
+      "portrait": {
+        "src": "/portraits/general-john-burgoyne-reynolds-c-1766-head-250.jpg",
+        "title": "John Burgoyne",
+        "artist": "Joshua Reynolds",
+        "page": "https://commons.wikimedia.org/wiki/File:General_John_Burgoyne_-_Reynolds_c._1766.jpg",
+        "focus": "50% 50%",
+        "date": "c. 1766"
+      },
+      "command": [
+        {
+          "unit": "rbc-cinc",
+          "variant": "Major-General Sir John Burgoyne (Staff Rating 7, 1777 only)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "rbc-brigade",
+          "name": "Fraser's Advanced Corps",
+          "commander": {
+            "variant": "Excellent Commander (Staff Rating 9)",
+            "name": "Brigadier-General Simon Fraser"
+          },
+          "units": [
+            {
+              "unit": "rbc-line",
+              "name": "24th Foot"
+            },
+            {
+              "unit": "rbc-grenadiers",
+              "name": "Grenadier Battalion"
+            },
+            {
+              "unit": "rbc-light",
+              "name": "Light Infantry Battalion"
+            }
+          ]
+        },
+        {
+          "type": "rbc-brigade",
+          "name": "Breymann's Reserve",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant-Colonel Heinrich von Breymann"
+          },
+          "units": [
+            {
+              "unit": "rbc-hessian-grenadiers",
+              "name": "Brunswick Grenadier Battalion"
+            },
+            {
+              "unit": "rbc-hessian",
+              "name": "Brunswick Light Infantry Battalion"
+            },
+            {
+              "unit": "rbc-jagers",
+              "name": "Brunswick Jägers"
+            }
+          ]
+        },
+        {
+          "type": "rbc-brigade",
+          "name": "Hamilton's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Brigadier-General James Inglis Hamilton"
+          },
+          "units": [
+            {
+              "unit": "rbc-line",
+              "name": "9th Foot"
+            },
+            {
+              "unit": "rbc-line",
+              "name": "20th Foot"
+            },
+            {
+              "unit": "rbc-line",
+              "name": "21st Foot"
+            },
+            {
+              "unit": "rbc-line",
+              "name": "62nd Foot"
+            },
+            {
+              "unit": "rbc-medium-art",
+              "name": "Royal Artillery (1)"
+            },
+            {
+              "unit": "rbc-medium-art",
+              "name": "Royal Artillery (2)"
+            }
+          ]
+        },
+        {
+          "type": "rbc-brigade",
+          "name": "Riedesel's Column",
+          "commander": {
+            "variant": "Major-General Friedrich, Baron von Riedesel (Staff Rating 8, 1776-1781 only)"
+          },
+          "units": [
+            {
+              "unit": "rbc-hessian",
+              "name": "Regiment von Rhetz"
+            },
+            {
+              "unit": "rbc-hessian",
+              "name": "Regiment von Riedesel"
+            },
+            {
+              "unit": "rbc-light-art",
+              "name": "Hesse-Hanau Artillery (Pausch)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "freemans-farm-rebels",
+      "nationId": "rebellion-rebels",
+      "name": "Gates's Left Wing",
+      "side": "American",
+      "summary": "The troops Gates let Arnold send out from Bemis Heights: Morgan's riflemen and Dearborn's light infantry, then Poor's and Learned's brigades, who fought Hamilton's battalions for Freeman's clearing.",
+      "notes": [
+        "Rebellion! has no scenario for this battle. The force is built from the order of battle, one unit to each battalion or regiment, the smallest fielded as Small units, rated as the book rates the same troops in its other battles.",
+        "Staff Ratings are ours: 8 unless the list has the general as a commander of note.",
+        "Arnold commanded the left wing and sent these troops out, but whether he was on the field himself is disputed; add him as a brigade commander of note if you like.",
+        "Learned's brigade came out late in the afternoon."
+      ],
+      "portrait": {
+        "src": "/portraits/horatiogatesbystuart-crop-250.jpg",
+        "title": "Horatio Gates",
+        "artist": "Gilbert Stuart",
+        "page": "https://commons.wikimedia.org/wiki/File:HoratioGatesByStuart_crop.jpg",
+        "focus": "50% 20%",
+        "date": "1793-1794"
+      },
+      "command": [
+        {
+          "unit": "rbr-cinc",
+          "variant": "Major-General Horatio Gates (Staff Rating 7, 1777-1780 only)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "rbr-brigade",
+          "name": "Morgan's Corps",
+          "commander": {
+            "variant": "Colonel Daniel Morgan (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "rbr-riflemen",
+              "name": "Morgan's Riflemen (1)"
+            },
+            {
+              "unit": "rbr-riflemen",
+              "name": "Morgan's Riflemen (2)"
+            },
+            {
+              "unit": "rbr-continental-light",
+              "name": "Dearborn's Light Infantry"
+            }
+          ]
+        },
+        {
+          "type": "rbr-brigade",
+          "name": "Poor's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Brigadier-General Enoch Poor"
+          },
+          "units": [
+            {
+              "unit": "rbr-continentals",
+              "name": "1st New Hampshire Regiment"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "2nd New Hampshire Regiment"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "3rd New Hampshire Regiment"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "2nd New York Regiment"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "4th New York Regiment"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "1st Canadian Regiment"
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "Cook's Connecticut Militia"
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "Latimer's Connecticut Militia"
+            }
+          ]
+        },
+        {
+          "type": "rbr-brigade",
+          "name": "Learned's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Brigadier-General Ebenezer Learned"
+          },
+          "units": [
+            {
+              "unit": "rbr-continentals",
+              "name": "2nd Massachusetts Regiment"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "8th Massachusetts Regiment"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "9th Massachusetts Regiment"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

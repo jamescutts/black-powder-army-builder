@@ -1,0 +1,232 @@
+{
+  "id": "kings-mountain",
+  "name": "Kings Mountain",
+  "date": "7 October 1780",
+  "campaign": "american-revolution",
+  "art": {
+    "src": "/art/kingsmountain-deathofferguson-chappel-960.jpg",
+    "title": "The death of Major Ferguson at King's Mountain",
+    "artist": "Alonzo Chappel",
+    "date": "1863",
+    "page": "https://commons.wikimedia.org/wiki/File:KingsMountain_DeathOfFerguson_Chappel.jpg"
+  },
+  "sides": {
+    "American": {
+      "commander": "William Campbell"
+    },
+    "British": {
+      "commander": "Patrick Ferguson"
+    }
+  },
+  "summary": "Ferguson had threatened to lay waste the settlements beyond the mountains, and their militia came over the mountains to find him. They caught his Loyalists camped on the ridge of Kings Mountain, surrounded it and climbed it from every side, firing from behind trees and rocks; three bayonet charges drove them down, and three times they came back. Ferguson was shot from his horse and his men surrendered, every one of them killed or taken. Cornwallis gave up his invasion of North Carolina.",
+  "sources": [
+    {
+      "label": "Battle of Kings Mountain (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Kings_Mountain"
+    }
+  ],
+  "forces": [
+    {
+      "id": "kings-mountain-rebels",
+      "nationId": "rebellion-rebels",
+      "name": "The Overmountain Men",
+      "side": "American",
+      "summary": "The backwoods militia of the Watauga and Holston, Virginia and the Carolinas, rifles in hand, who surrounded the mountain in eight detachments and fought their way up it from tree to tree.",
+      "notes": [
+        "Rebellion! has no scenario for this battle. The force is built from the order of battle, one unit to each battalion or regiment, the smallest fielded as Small units, rated as the book rates the same troops in its other battles.",
+        "Staff Ratings are ours: 8 unless the list has the general as a commander of note.",
+        "The colonels chose Campbell to command, but agreed to act in council, and once the fighting began each detachment fought on its own.",
+        "The over-mountain men are the list's Riflemen; the Carolina militia who joined them are Militia."
+      ],
+      "command": [
+        {
+          "unit": "rbr-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Colonel William Campbell"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "rbr-brigade",
+          "name": "Campbell's and Sevier's Men",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Colonel William Campbell"
+          },
+          "units": [
+            {
+              "unit": "rbr-riflemen",
+              "name": "Campbell's Virginians (1)"
+            },
+            {
+              "unit": "rbr-riflemen",
+              "name": "Campbell's Virginians (2)"
+            },
+            {
+              "unit": "rbr-riflemen",
+              "name": "Sevier's Watauga Men (1)"
+            },
+            {
+              "unit": "rbr-riflemen",
+              "name": "Sevier's Watauga Men (2)"
+            }
+          ]
+        },
+        {
+          "type": "rbr-brigade",
+          "name": "Shelby's Wing",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Colonel Isaac Shelby"
+          },
+          "units": [
+            {
+              "unit": "rbr-riflemen",
+              "name": "Shelby's Holston Men (1)"
+            },
+            {
+              "unit": "rbr-riflemen",
+              "name": "Shelby's Holston Men (2)"
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "Williams's South Carolina Militia"
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "Lacey's South Carolina Militia"
+            }
+          ]
+        },
+        {
+          "type": "rbr-brigade",
+          "name": "Cleveland's Wing",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Colonel Benjamin Cleveland"
+          },
+          "units": [
+            {
+              "unit": "rbr-riflemen",
+              "name": "Cleveland's Wilkes County Men (1)"
+            },
+            {
+              "unit": "rbr-riflemen",
+              "name": "Cleveland's Wilkes County Men (2)"
+            },
+            {
+              "unit": "rbr-riflemen",
+              "name": "McDowell's Burke County Men"
+            },
+            {
+              "unit": "rbr-riflemen",
+              "name": "Winston's Surry County Men"
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "Hambright's Lincoln County Militia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kings-mountain-loyalists",
+      "nationId": "rebellion-crown",
+      "name": "Ferguson's Loyalists",
+      "side": "British",
+      "summary": "Ferguson's Carolina Loyalist militia and his hundred red-coated provincials, camped on the ridge of Kings Mountain without a fortification, who charged down it three times with the bayonet.",
+      "notes": [
+        "Rebellion! has no scenario for this battle. The force is built from the order of battle, one unit to each battalion or regiment, the smallest fielded as Small units, rated as the book rates the same troops in its other battles.",
+        "Staff Ratings are ours: 8 unless the list has the general as a commander of note.",
+        "Ferguson was the only British regular on the field: the provincials came from New York, New Jersey and Connecticut.",
+        "The Loyalist militia are the list's Loyalist Infantry with the Unreliable rule; one unit to some 150 men."
+      ],
+      "command": [
+        {
+          "unit": "rbc-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Major Patrick Ferguson"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "rbc-brigade",
+          "name": "Ferguson's Command",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major Patrick Ferguson"
+          },
+          "units": [
+            {
+              "unit": "rbc-loyalist-light",
+              "name": "American Volunteers (provincials)",
+              "options": [
+                "small-loyalist-light"
+              ]
+            },
+            {
+              "unit": "rbc-loyalists",
+              "name": "Carolina Loyalist Militia (1)",
+              "options": [
+                "unreliable-loyalists"
+              ]
+            },
+            {
+              "unit": "rbc-loyalists",
+              "name": "Carolina Loyalist Militia (2)",
+              "options": [
+                "unreliable-loyalists"
+              ]
+            },
+            {
+              "unit": "rbc-loyalists",
+              "name": "Carolina Loyalist Militia (3)",
+              "options": [
+                "unreliable-loyalists"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "rbc-brigade",
+          "name": "De Peyster's Command",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Captain Abraham de Peyster"
+          },
+          "units": [
+            {
+              "unit": "rbc-loyalists",
+              "name": "Carolina Loyalist Militia (1)",
+              "options": [
+                "unreliable-loyalists"
+              ]
+            },
+            {
+              "unit": "rbc-loyalists",
+              "name": "Carolina Loyalist Militia (2)",
+              "options": [
+                "unreliable-loyalists"
+              ]
+            },
+            {
+              "unit": "rbc-loyalists",
+              "name": "Carolina Loyalist Militia (3)",
+              "options": [
+                "unreliable-loyalists"
+              ]
+            },
+            {
+              "unit": "rbc-loyalists",
+              "name": "Carolina Loyalist Militia (4)",
+              "options": [
+                "unreliable-loyalists"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

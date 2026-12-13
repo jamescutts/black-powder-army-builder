@@ -1,0 +1,328 @@
+{
+  "id": "hubbardton",
+  "name": "Hubbardton",
+  "date": "7 July 1777",
+  "campaign": "american-revolution",
+  "art": {
+    "src": "/art/battleofhubbardtonmap1777-960.jpg",
+    "title": "Plan of the Action at Huberton",
+    "artist": "P. Gerlach, engraved by William Faden",
+    "date": "1777–1780",
+    "page": "https://commons.wikimedia.org/wiki/File:BattleOfHubbardtonMap1777.jpg"
+  },
+  "sides": {
+    "British": {
+      "commander": "Simon Fraser"
+    },
+    "American": {
+      "commander": "Seth Warner"
+    }
+  },
+  "summary": "Burgoyne's advance down Lake Champlain forced St Clair to abandon Ticonderoga. Fraser's advanced corps chased the retreating garrison through the night and caught its rearguard at Hubbardton. Warner's, Francis's and Hale's men held their ridge against the grenadiers and light infantry until Riedesel's Brunswickers arrived with their band playing; Francis fell and the rearguard scattered, but it had bought St Clair his escape.",
+  "sources": [
+    {
+      "label": "Black Powder: Rebellion! (Warlord Games), Scenarios: Hubbardton"
+    },
+    {
+      "label": "Battle of Hubbardton (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Hubbardton"
+    }
+  ],
+  "forces": [
+    {
+      "id": "hubbardton-crown",
+      "nationId": "rebellion-crown",
+      "name": "Fraser's Advanced Corps",
+      "side": "British",
+      "summary": "The flank companies and the 24th Foot, with Peters's Loyalists, marksmen and Indians, that Fraser drove through the night after the garrison of Ticonderoga.",
+      "notes": [
+        "Rebellion! rates its troops afresh for each battle: each unit is the list's nearest troop type, with the scenario's special rules and sizes where the list offers them. The scenario's stat table gives the exact values.",
+        "Staff Ratings are the scenario's.",
+        "Fraser's British regulars, grenadiers and light infantry all have Ferocious Charge."
+      ],
+      "command": [
+        {
+          "unit": "rbc-cinc",
+          "variant": "Excellent Commander (Staff Rating 9)",
+          "name": "Brigadier-General Simon Fraser"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "rbc-brigade",
+          "name": "Peters's Command",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant-Colonel John Peters"
+          },
+          "units": [
+            {
+              "unit": "rbc-marksmen",
+              "name": "Marksmen"
+            },
+            {
+              "unit": "rbc-indians",
+              "name": "Indians"
+            },
+            {
+              "unit": "rbc-loyalists",
+              "name": "Jessup's Loyalists",
+              "options": [
+                "unreliable-loyalists",
+                "morale-5-loyalists"
+              ]
+            },
+            {
+              "unit": "rbc-line",
+              "name": "Grant's detachment, 24th Foot (1)",
+              "options": [
+                "ferocious-charge-line"
+              ]
+            },
+            {
+              "unit": "rbc-line",
+              "name": "Grant's detachment, 24th Foot (2)",
+              "options": [
+                "ferocious-charge-line"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "rbc-brigade",
+          "name": "Acland's Grenadiers",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major John Acland"
+          },
+          "units": [
+            {
+              "unit": "rbc-grenadiers",
+              "name": "Grenadier Company, 9th Foot",
+              "options": [
+                "ferocious-charge-grenadiers",
+                "elite-3-grenadiers"
+              ]
+            },
+            {
+              "unit": "rbc-grenadiers",
+              "name": "Grenadier Company, 20th Foot",
+              "options": [
+                "ferocious-charge-grenadiers",
+                "elite-3-grenadiers"
+              ]
+            },
+            {
+              "unit": "rbc-grenadiers",
+              "name": "Grenadier Company, 29th Foot",
+              "options": [
+                "ferocious-charge-grenadiers",
+                "elite-3-grenadiers"
+              ]
+            },
+            {
+              "unit": "rbc-grenadiers",
+              "name": "Grenadier Company, 34th Foot",
+              "options": [
+                "ferocious-charge-grenadiers",
+                "elite-3-grenadiers"
+              ]
+            },
+            {
+              "unit": "rbc-grenadiers",
+              "name": "Grenadier Company, 62nd Foot",
+              "options": [
+                "ferocious-charge-grenadiers",
+                "elite-3-grenadiers"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "rbc-brigade",
+          "name": "Balcarres's Light Infantry",
+          "commander": {
+            "variant": "Excellent Commander (Staff Rating 9)",
+            "name": "Major the Earl of Balcarres"
+          },
+          "units": [
+            {
+              "unit": "rbc-light",
+              "name": "Light Company, 24th Foot",
+              "options": [
+                "ferocious-charge-light",
+                "elite-3-light"
+              ]
+            },
+            {
+              "unit": "rbc-light",
+              "name": "Light Company, 29th Foot",
+              "options": [
+                "ferocious-charge-light",
+                "elite-3-light"
+              ]
+            },
+            {
+              "unit": "rbc-light",
+              "name": "Light Company, 34th Foot",
+              "options": [
+                "ferocious-charge-light",
+                "elite-3-light"
+              ]
+            },
+            {
+              "unit": "rbc-light",
+              "name": "Light Company, 53rd Foot",
+              "options": [
+                "ferocious-charge-light",
+                "elite-3-light"
+              ]
+            },
+            {
+              "unit": "rbc-light",
+              "name": "Light Company, 62nd Foot",
+              "options": [
+                "ferocious-charge-light",
+                "elite-3-light"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hubbardton-rebels",
+      "nationId": "rebellion-rebels",
+      "name": "Warner's Rearguard",
+      "side": "American",
+      "summary": "The rearguard of St Clair's army, Warner's Green Mountain Boys with Francis's and Hale's regiments, caught at breakfast in the Vermont hills; they fought Fraser to a standstill until Riedesel's Germans came up.",
+      "notes": [
+        "Rebellion! rates its troops afresh for each battle: each unit is the list's nearest troop type, with the scenario's special rules and sizes where the list offers them. The scenario's stat table gives the exact values.",
+        "Staff Ratings are the scenario's.",
+        "Warner leads his own brigade as the army's commander.",
+        "The stragglers are the list's Militia at the scenario's stats: Shooting 1, Morale 5+, Stamina 2, Unreliable, and moving only 6\".",
+        "Colonel Nathan Hale of the 2nd New Hampshire, captured here, isn't the Nathan Hale hanged as a spy."
+      ],
+      "command": [
+        {
+          "unit": "rbr-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Colonel Seth Warner"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "rbr-brigade",
+          "name": "Warner's Command",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Colonel Seth Warner"
+          },
+          "units": [
+            {
+              "unit": "rbr-continentals",
+              "name": "Warner's Green Mountain Boys (1)"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "Warner's Green Mountain Boys (2)"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "Carr's 3rd Company, 2nd New Hampshire"
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "Militia",
+              "options": [
+                "large-militia",
+                "first-fire-militia"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "rbr-brigade",
+          "name": "Francis's Command",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Colonel Ebenezer Francis"
+          },
+          "units": [
+            {
+              "unit": "rbr-continentals",
+              "name": "11th Massachusetts Regiment (1)"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "11th Massachusetts Regiment (2)"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "11th Massachusetts Regiment (3)"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "11th Massachusetts Regiment (4)"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "11th Massachusetts Regiment (5)"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "Detachment, 2nd New Hampshire"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "Detachment, Warner's Regiment"
+            }
+          ]
+        },
+        {
+          "type": "rbr-brigade",
+          "name": "Hale's Command",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Colonel Nathan Hale"
+          },
+          "units": [
+            {
+              "unit": "rbr-continentals",
+              "name": "2nd New Hampshire Regiment (1)"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "2nd New Hampshire Regiment (2)"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "2nd New Hampshire Regiment (3)"
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "Stragglers (1)",
+              "options": [
+                "unreliable-militia"
+              ]
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "Stragglers (2)",
+              "options": [
+                "unreliable-militia"
+              ]
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "Stragglers (3)",
+              "options": [
+                "unreliable-militia"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

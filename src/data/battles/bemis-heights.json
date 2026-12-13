@@ -1,0 +1,357 @@
+{
+  "id": "bemis-heights",
+  "name": "Bemis Heights",
+  "date": "7 October 1777",
+  "campaign": "american-revolution",
+  "art": {
+    "src": "/art/battle-of-saratoga-gen-arnold-wounded-in-the-attack-on-th-3990851016-960.jpg",
+    "title": "General Arnold wounded in the attack on the Hessian redoubt",
+    "artist": "after Alonzo Chappel",
+    "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Saratoga_-_Gen._Arnold_wounded_in_the_attack_on_th_-_(3990851016).jpg",
+    "crop": [
+      0,
+      0,
+      0,
+      10
+    ]
+  },
+  "sides": {
+    "British": {
+      "commander": "John Burgoyne",
+      "portrait": {
+        "src": "/portraits/general-john-burgoyne-reynolds-c-1766-head-250.jpg",
+        "title": "John Burgoyne",
+        "artist": "Joshua Reynolds",
+        "page": "https://commons.wikimedia.org/wiki/File:General_John_Burgoyne_-_Reynolds_c._1766.jpg",
+        "focus": "50% 50%",
+        "date": "c. 1766"
+      }
+    },
+    "American": {
+      "commander": "Benedict Arnold",
+      "portrait": {
+        "src": "/portraits/benedict-arnold-1color-crop-250.jpg",
+        "title": "Benedict Arnold",
+        "artist": "Thomas Hart",
+        "page": "https://commons.wikimedia.org/wiki/File:Benedict_Arnold_1color_%28crop%29.jpg",
+        "focus": "50% 20%",
+        "date": "1776"
+      }
+    }
+  },
+  "summary": "The second battle of Saratoga. Short of food and with no word of Clinton, Burgoyne led fifteen hundred men out to probe the American left. Morgan, Poor and Learned fell on them in a wheatfield and drove them back; Fraser was shot rallying his men, and Arnold, without a command, rode into the fight, led the storm of Breymann's redoubt and fell wounded. Ten days later Burgoyne surrendered his army at Saratoga.",
+  "sources": [
+    {
+      "label": "Black Powder: Rebellion! (Warlord Games), Scenarios: Bemis Heights"
+    },
+    {
+      "label": "Battle of Bemis Heights (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Bemis_Heights"
+    }
+  ],
+  "forces": [
+    {
+      "id": "bemis-heights-crown",
+      "nationId": "rebellion-crown",
+      "name": "Burgoyne's Reconnaissance in Force",
+      "side": "British",
+      "summary": "The fifteen hundred men Burgoyne led out into the wheatfield to probe the American left, and the Germans and redcoats holding the redoubts behind them.",
+      "notes": [
+        "Rebellion! rates its troops afresh for each battle: each unit is the list's nearest troop type, with the scenario's special rules and sizes where the list offers them. The scenario's stat table gives the exact values.",
+        "Staff Ratings are the scenario's.",
+        "Burgoyne has the scenario's Staff Rating of 8, not the 7 the list gives him.",
+        "The British light infantry and grenadiers are the scenario's British Elite Infantry, and the scouts Small skirmishers with Marauders and no sharpshooting."
+      ],
+      "portrait": {
+        "src": "/portraits/general-john-burgoyne-reynolds-c-1766-head-250.jpg",
+        "title": "John Burgoyne",
+        "artist": "Joshua Reynolds",
+        "page": "https://commons.wikimedia.org/wiki/File:General_John_Burgoyne_-_Reynolds_c._1766.jpg",
+        "focus": "50% 50%",
+        "date": "c. 1766"
+      },
+      "command": [
+        {
+          "unit": "rbc-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Lieutenant-General John Burgoyne"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "rbc-brigade",
+          "name": "Fraser's Brigade",
+          "commander": {
+            "variant": "Excellent Commander (Staff Rating 9)",
+            "name": "Brigadier-General Simon Fraser"
+          },
+          "units": [
+            {
+              "unit": "rbc-light",
+              "name": "British Light Infantry",
+              "options": [
+                "crack-light"
+              ]
+            },
+            {
+              "unit": "rbc-line",
+              "name": "24th Foot",
+              "options": [
+                "crack-line"
+              ]
+            },
+            {
+              "unit": "rbc-loyalist-light",
+              "name": "Scouts",
+              "options": [
+                "small-loyalist-light"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "rbc-brigade",
+          "name": "Riedesel's Germans",
+          "commander": {
+            "variant": "Major-General Friedrich, Baron von Riedesel (Staff Rating 8, 1776-1781 only)"
+          },
+          "units": [
+            {
+              "unit": "rbc-hessian",
+              "name": "Hessian Battalion (1)"
+            },
+            {
+              "unit": "rbc-hessian",
+              "name": "Hessian Battalion (2)"
+            },
+            {
+              "unit": "rbc-jagers",
+              "name": "Hessian Jägers"
+            },
+            {
+              "unit": "rbc-medium-art",
+              "name": "Hessian 6-pounders"
+            },
+            {
+              "unit": "rbc-heavy-art",
+              "name": "Hessian 12-pounders"
+            },
+            {
+              "unit": "rbc-hessian-grenadiers",
+              "name": "Hessian Grenadiers (in Breymann's Redoubt)"
+            },
+            {
+              "unit": "rbc-medium-art",
+              "name": "Hessian 6-pounders (in Breymann's Redoubt)"
+            }
+          ]
+        },
+        {
+          "type": "rbc-brigade",
+          "name": "Phillips's Command",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major-General William Phillips"
+          },
+          "units": [
+            {
+              "unit": "rbc-grenadiers",
+              "name": "British Grenadiers",
+              "options": [
+                "crack-grenadiers"
+              ]
+            },
+            {
+              "unit": "rbc-line",
+              "name": "British Battalion (in Balcarres's Redoubt)",
+              "options": [
+                "crack-line"
+              ]
+            },
+            {
+              "unit": "rbc-medium-art",
+              "name": "Royal Artillery 6-pounders (in Balcarres's Redoubt)"
+            },
+            {
+              "unit": "rbc-howitzer",
+              "name": "Royal Artillery Howitzers (in Balcarres's Redoubt)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bemis-heights-rebels",
+      "nationId": "rebellion-rebels",
+      "name": "Arnold's Attack",
+      "side": "American",
+      "summary": "Morgan's riflemen and the brigades of Poor, Learned and Ten Broeck, who broke Burgoyne's line in the wheatfield and, led by Arnold, stormed Breymann's redoubt.",
+      "notes": [
+        "Rebellion! rates its troops afresh for each battle: each unit is the list's nearest troop type, with the scenario's special rules and sizes where the list offers them. The scenario's stat table gives the exact values.",
+        "Staff Ratings are the scenario's.",
+        "The scenario gives the command to Arnold, rated 9 and Aggressive: Gates stayed in camp. The list's Arnold is a brigade commander rated 8, so he's an Excellent general here.",
+        "Morgan's riflemen and Dearborn's light infantry are Crack.",
+        "Morgan was a colonel at Saratoga; the scenario names him a brigadier."
+      ],
+      "portrait": {
+        "src": "/portraits/benedict-arnold-1color-crop-250.jpg",
+        "title": "Benedict Arnold",
+        "artist": "Thomas Hart",
+        "page": "https://commons.wikimedia.org/wiki/File:Benedict_Arnold_1color_%28crop%29.jpg",
+        "focus": "50% 20%",
+        "date": "1776"
+      },
+      "command": [
+        {
+          "unit": "rbr-cinc",
+          "variant": "Excellent Commander (Staff Rating 9)",
+          "name": "Major-General Benedict Arnold"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "rbr-brigade",
+          "name": "Morgan's Corps",
+          "commander": {
+            "variant": "Colonel Daniel Morgan (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "rbr-riflemen",
+              "name": "Morgan's Rifles (1)",
+              "options": [
+                "morale-3-riflemen"
+              ]
+            },
+            {
+              "unit": "rbr-riflemen",
+              "name": "Morgan's Rifles (2)",
+              "options": [
+                "morale-3-riflemen"
+              ]
+            },
+            {
+              "unit": "rbr-continental-light",
+              "name": "Dearborn's Light Infantry",
+              "options": [
+                "morale-3-continental-light"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "rbr-brigade",
+          "name": "Poor's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Brigadier-General Enoch Poor"
+          },
+          "units": [
+            {
+              "unit": "rbr-continentals",
+              "name": "1st New Hampshire Continentals"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "2nd New Hampshire Continentals"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "3rd New Hampshire Continentals"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "2nd New York Continentals"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "4th New York Continentals"
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "Connecticut Militia (1)",
+              "options": [
+                "unreliable-militia"
+              ]
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "Connecticut Militia (2)",
+              "options": [
+                "unreliable-militia"
+              ]
+            },
+            {
+              "unit": "rbr-medium-art",
+              "name": "State Artillery (6-pounder section)"
+            }
+          ]
+        },
+        {
+          "type": "rbr-brigade",
+          "name": "Learned's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Brigadier-General Ebenezer Learned"
+          },
+          "units": [
+            {
+              "unit": "rbr-continentals",
+              "name": "2nd Massachusetts Continentals"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "8th Massachusetts Continentals"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "9th Massachusetts Continentals"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "1st Canadian Regiment"
+            },
+            {
+              "unit": "rbr-medium-art",
+              "name": "State Artillery (6-pounders)"
+            }
+          ]
+        },
+        {
+          "type": "rbr-brigade",
+          "name": "Ten Broeck's Militia",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Brigadier-General Abraham Ten Broeck"
+          },
+          "units": [
+            {
+              "unit": "rbr-militia",
+              "name": "Albany County Militia (1)",
+              "options": [
+                "large-militia",
+                "unreliable-militia"
+              ]
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "Albany County Militia (2)",
+              "options": [
+                "large-militia",
+                "unreliable-militia"
+              ]
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "Albany County Militia (3)",
+              "options": [
+                "large-militia",
+                "unreliable-militia"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

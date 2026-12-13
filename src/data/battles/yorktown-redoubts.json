@@ -1,0 +1,234 @@
+{
+  "id": "yorktown-redoubts",
+  "name": "Yorktown Redoubts",
+  "date": "14 October 1781",
+  "campaign": "american-revolution",
+  "art": {
+    "src": "/art/el-lami-storming-of-redoubt-10-during-the-siege-of-yorktown-1840-960.jpg",
+    "title": "The Storming of Redoubt No. 10",
+    "artist": "Eugène Lami",
+    "date": "1840",
+    "page": "https://commons.wikimedia.org/wiki/File:EL_Lami_-_Storming_of_redoubt_10_during_the_Siege_of_Yorktown_(1840).jpg"
+  },
+  "sides": {
+    "British": {
+      "commander": "Charles, Earl Cornwallis",
+      "portrait": {
+        "src": "/portraits/charles-cornwallis-1st-marquess-cornwallis-head-250.jpg",
+        "title": "Charles, Earl Cornwallis",
+        "artist": "Thomas Gainsborough",
+        "page": "https://commons.wikimedia.org/wiki/File:Charles_Cornwallis%2C_1st_Marquess_Cornwallis.png",
+        "focus": "50% 50%",
+        "date": "1783"
+      }
+    },
+    "French": {
+      "commander": "Baron de Vioménil"
+    },
+    "American": {
+      "commander": "Marquis de Lafayette",
+      "portrait": {
+        "src": "/portraits/gilbert-du-motier-marquis-de-lafayette-cropped-250.jpg",
+        "title": "Marquis de Lafayette",
+        "artist": "Joseph-Désiré Court",
+        "page": "https://commons.wikimedia.org/wiki/File:Gilbert_du_Motier_Marquis_de_Lafayette_%28cropped%29.jpg",
+        "focus": "50% 20%",
+        "date": "1834"
+      }
+    }
+  },
+  "summary": "By mid-October the allied trenches had crept to within 150 yards of Cornwallis's lines at Yorktown, but two redoubts by the river blocked the second parallel. On a moonless night the French stormed Redoubt No. 9 and Hamilton's light infantry Redoubt No. 10, both at the point of the bayonet. With the redoubts taken, the allied guns could rake the whole British line, and five days later Cornwallis surrendered.",
+  "sources": [
+    {
+      "label": "Siege of Yorktown (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Yorktown"
+    },
+    {
+      "label": "Siege of Yorktown order of battle (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Yorktown_order_of_battle"
+    }
+  ],
+  "forces": [
+    {
+      "id": "yorktown-redoubts-crown",
+      "nationId": "rebellion-crown",
+      "name": "The Redoubts' Garrisons",
+      "side": "British",
+      "summary": "The British and German garrisons of Redoubts 9 and 10, the two outworks in front of the Yorktown lines, behind their abatis and ditches.",
+      "notes": [
+        "Rebellion! has no scenario for this battle. The force is built from the order of battle, one unit to each battalion or regiment, the smallest fielded as Small units, rated as the book rates the same troops in its other battles.",
+        "Staff Ratings are ours: 8 unless the list has the general as a commander of note.",
+        "Seventy men held Redoubt No. 10 and 120 British and Germans No. 9: one Small unit to some 60-70 men here, as this is a fight of a few hundred.",
+        "The redoubts were ringed with abatis and ditches: the attackers must hack through before they can charge."
+      ],
+      "portrait": {
+        "src": "/portraits/charles-cornwallis-1st-marquess-cornwallis-head-250.jpg",
+        "title": "Charles, Earl Cornwallis",
+        "artist": "Thomas Gainsborough",
+        "page": "https://commons.wikimedia.org/wiki/File:Charles_Cornwallis%2C_1st_Marquess_Cornwallis.png",
+        "focus": "50% 50%",
+        "date": "1783"
+      },
+      "command": [
+        {
+          "unit": "rbc-cinc",
+          "variant": "Lieutenant-General Charles, Earl Cornwallis (Staff Rating 9)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "rbc-brigade",
+          "name": "Redoubt No. 10",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major Patrick Campbell"
+          },
+          "units": [
+            {
+              "unit": "rbc-line",
+              "name": "British garrison",
+              "options": [
+                "small-line"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "rbc-brigade",
+          "name": "Redoubt No. 9",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "rbc-line",
+              "name": "British garrison",
+              "options": [
+                "small-line"
+              ]
+            },
+            {
+              "unit": "rbc-hessian",
+              "name": "German garrison",
+              "options": [
+                "small-hessian"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yorktown-redoubts-french",
+      "nationId": "rebellion-french",
+      "name": "Deux-Ponts's Column",
+      "side": "French",
+      "summary": "Four hundred grenadiers and chasseurs of the Royal Deux-Ponts and Gâtinais regiments, who stormed Redoubt No. 9 under fire as they cut through its abatis.",
+      "notes": [
+        "Rebellion! has no scenario for this battle. The force is built from the order of battle, one unit to each battalion or regiment, the smallest fielded as Small units, rated as the book rates the same troops in its other battles.",
+        "Staff Ratings are ours: 8 unless the list has the general as a commander of note.",
+        "The French attack began with a feint against the Fusiliers' redoubt."
+      ],
+      "command": [
+        {
+          "unit": "rbf-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Major-General the Baron de Vioménil"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "rbf-brigade",
+          "name": "Deux-Ponts's Column",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Colonel Guillaume, Comte de Deux-Ponts"
+          },
+          "units": [
+            {
+              "unit": "rbf-grenadiers",
+              "name": "Grenadiers, Royal Deux-Ponts",
+              "options": [
+                "small-grenadiers"
+              ]
+            },
+            {
+              "unit": "rbf-chasseurs",
+              "name": "Chasseurs, Royal Deux-Ponts"
+            },
+            {
+              "unit": "rbf-grenadiers",
+              "name": "Grenadiers, Gâtinais",
+              "options": [
+                "small-grenadiers"
+              ]
+            },
+            {
+              "unit": "rbf-chasseurs",
+              "name": "Chasseurs, Gâtinais"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yorktown-redoubts-rebels",
+      "nationId": "rebellion-rebels",
+      "name": "Hamilton's Column",
+      "side": "American",
+      "summary": "Four hundred of Lafayette's light infantry under Alexander Hamilton, who took Redoubt No. 10 with the bayonet, their muskets unloaded, while Laurens cut off its rear.",
+      "notes": [
+        "Rebellion! has no scenario for this battle. The force is built from the order of battle, one unit to each battalion or regiment, the smallest fielded as Small units, rated as the book rates the same troops in its other battles.",
+        "Staff Ratings are ours: 8 unless the list has the general as a commander of note.",
+        "Washington ordered the attack made with cold steel alone: no musket was loaded until the men were inside the redoubt."
+      ],
+      "portrait": {
+        "src": "/portraits/gilbert-du-motier-marquis-de-lafayette-cropped-250.jpg",
+        "title": "Marquis de Lafayette",
+        "artist": "Joseph-Désiré Court",
+        "page": "https://commons.wikimedia.org/wiki/File:Gilbert_du_Motier_Marquis_de_Lafayette_%28cropped%29.jpg",
+        "focus": "50% 20%",
+        "date": "1834"
+      },
+      "command": [
+        {
+          "unit": "rbr-cinc",
+          "variant": "Major-General the Marquis de Lafayette (Staff Rating 8, 1777-1781 only)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "rbr-brigade",
+          "name": "Hamilton's Column",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant-Colonel Alexander Hamilton"
+          },
+          "units": [
+            {
+              "unit": "rbr-continental-light",
+              "name": "Gimat's Battalion",
+              "options": [
+                "small-continental-light"
+              ]
+            },
+            {
+              "unit": "rbr-continental-light",
+              "name": "Hamilton's Battalion (Fish)",
+              "options": [
+                "small-continental-light"
+              ]
+            },
+            {
+              "unit": "rbr-continental-light",
+              "name": "Laurens's detachment",
+              "options": [
+                "small-continental-light"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

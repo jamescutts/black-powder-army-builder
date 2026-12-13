@@ -21,6 +21,21 @@ import hangingRock from "./hanging-rock.json";
 import cowpens from "./cowpens.json";
 import guilfordCourthouse from "./guilford-courthouse.json";
 import spencersOrdinary from "./spencers-ordinary.json";
+// The rest of the war, on Rebellion!'s lists (scripts/forces/rebellion.py)
+import princeton from "./princeton.json";
+import hubbardton from "./hubbardton.json";
+import bennington from "./bennington.json";
+import bemisHeights from "./bemis-heights.json";
+import newport from "./newport.json";
+import camden from "./camden.json";
+import weitzelsMill from "./weitzels-mill.json";
+import eutawSprings from "./eutaw-springs.json";
+import gloucesterPoint from "./gloucester-point.json";
+import longIsland from "./long-island.json";
+import trenton from "./trenton.json";
+import freemansFarm from "./freemans-farm.json";
+import kingsMountain from "./kings-mountain.json";
+import yorktownRedoubts from "./yorktown-redoubts.json";
 import bailen from "./bailen.json";
 import berezina from "./berezina.json";
 import borodino from "./borodino.json";
@@ -222,15 +237,6 @@ import {
   eupatoria,
   chernaya,
   malakoff,
-  princeton,
-  hubbardton,
-  bennington,
-  bemisHeights,
-  newport,
-  camden,
-  weitzelsMill,
-  eutawSprings,
-  gloucesterPoint,
 } from "./planned";
 
 const FRANCE = { name: "France", src: "/flags/france.svg" };
@@ -379,7 +385,7 @@ const allCampaigns: HistoricalCampaign[] = [
     summary:
       "The British and French East India companies fought for the Carnatic through rival princes, with sepoys trained in the European way. Clive held Arcot and beat the Nawab of Bengal at Plassey, and Eyre Coote's victory at Wandiwash ended French hopes in India.",
   },
-  // Rebellion!'s lists are built from its scenarios' stats; the forces are Revolution!'s, from its scenarios
+  // Revolution!'s scenarios' forces are on its own lists, the rest of the war's on Rebellion!'s
   {
     id: "american-revolution",
     supplements: ["rebellion", "epic-battles-revolution"],
@@ -751,24 +757,29 @@ export const eras: (HistoricalEra & { campaigns: HistoricalCampaign[] })[] = all
 const allBattles: HistoricalBattle[] = [
   // The American War of Independence
   bunkerHill as HistoricalBattle,
+  longIsland as HistoricalBattle,
   chattertonsHill as HistoricalBattle,
-  princeton,
-  hubbardton,
-  bennington,
+  trenton as HistoricalBattle,
+  princeton as HistoricalBattle,
+  hubbardton as HistoricalBattle,
+  bennington as HistoricalBattle,
   brandywine as HistoricalBattle,
+  freemansFarm as HistoricalBattle,
   germantown as HistoricalBattle,
-  bemisHeights,
+  bemisHeights as HistoricalBattle,
   monmouth as HistoricalBattle,
-  newport,
+  newport as HistoricalBattle,
   briarCreek as HistoricalBattle,
   hangingRock as HistoricalBattle,
-  camden,
+  camden as HistoricalBattle,
+  kingsMountain as HistoricalBattle,
   cowpens as HistoricalBattle,
-  weitzelsMill,
+  weitzelsMill as HistoricalBattle,
   guilfordCourthouse as HistoricalBattle,
   spencersOrdinary as HistoricalBattle,
-  eutawSprings,
-  gloucesterPoint,
+  eutawSprings as HistoricalBattle,
+  gloucesterPoint as HistoricalBattle,
+  yorktownRedoubts as HistoricalBattle,
   // The Campaign in Egypt and Syria
   pyramids as HistoricalBattle,
   nile as HistoricalBattle,

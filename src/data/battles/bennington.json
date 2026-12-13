@@ -1,0 +1,403 @@
+{
+  "id": "bennington",
+  "name": "Bennington",
+  "date": "16 August 1777",
+  "campaign": "american-revolution",
+  "art": {
+    "src": "/art/battle-of-bennington-1777-960.jpg",
+    "title": "The Battle of Bennington",
+    "artist": "after Alonzo Chappel",
+    "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Bennington_1777.jpeg"
+  },
+  "sides": {
+    "British": {
+      "commander": "Friedrich Baum"
+    },
+    "American": {
+      "commander": "John Stark"
+    }
+  },
+  "summary": "Burgoyne sent Baum's Brunswickers to seize horses and stores at Bennington. Stark's New England militia met them on the Walloomsac; while Baum entrenched on the hills, Stark's columns surrounded his scattered redoubts and stormed them in a single afternoon. Breymann's relief arrived as the fighting ended, and was driven off in turn by Stark and Warner's Continentals. Burgoyne lost nearly a thousand men.",
+  "sources": [
+    {
+      "label": "Black Powder: Rebellion! (Warlord Games), Scenarios: Bennington"
+    },
+    {
+      "label": "Battle of Bennington (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Bennington"
+    }
+  ],
+  "forces": [
+    {
+      "id": "bennington-crown",
+      "nationId": "rebellion-crown",
+      "name": "Baum's and Breymann's Columns",
+      "side": "British",
+      "summary": "Baum's foraging column of dismounted Brunswick dragoons, Loyalists, Canadians and Indians, dug in on the hills above the Walloomsac, and Breymann's relief that came up too late.",
+      "notes": [
+        "Rebellion! rates its troops afresh for each battle: each unit is the list's nearest troop type, with the scenario's special rules and sizes where the list offers them. The scenario's stat table gives the exact values.",
+        "Staff Ratings are the scenario's.",
+        "Baum leads his own brigade as the army's commander. Breymann's brigade arrives as reinforcements.",
+        "For the first two turns, Crown units may not move, charge or shoot unless they've been shot at or attacked.",
+        "The scenario rates all the Germans alike, as average infantry: the grenadiers and light infantry are the list's Hessian Musketeers. The Loyalists have Hand-to-Hand 5, and the Indians Shooting 2."
+      ],
+      "command": [
+        {
+          "unit": "rbc-cinc",
+          "variant": "Poor Commander (Staff Rating 7)",
+          "name": "Lieutenant-Colonel Friedrich Baum"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "rbc-brigade",
+          "name": "Baum's Brunswickers",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Lieutenant-Colonel Friedrich Baum"
+          },
+          "units": [
+            {
+              "unit": "rbc-hessian",
+              "name": "Prinz Ludwig Dragoons (1)"
+            },
+            {
+              "unit": "rbc-hessian",
+              "name": "Prinz Ludwig Dragoons (2)"
+            },
+            {
+              "unit": "rbc-hessian",
+              "name": "Prinz Ludwig Dragoons (3)"
+            },
+            {
+              "unit": "rbc-hessian",
+              "name": "Brunswick Light Infantry"
+            },
+            {
+              "unit": "rbc-hessian",
+              "name": "Brunswick Line and Grenadiers"
+            },
+            {
+              "unit": "rbc-light-art",
+              "name": "Hesse-Hanau 3-pounders"
+            }
+          ]
+        },
+        {
+          "type": "rbc-brigade",
+          "name": "Peters's Loyalists",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Lieutenant-Colonel John Peters"
+          },
+          "units": [
+            {
+              "unit": "rbc-loyalists",
+              "name": "Jessup's Loyalists (1)"
+            },
+            {
+              "unit": "rbc-loyalists",
+              "name": "Jessup's Loyalists (2)"
+            },
+            {
+              "unit": "rbc-loyalists",
+              "name": "Jessup's Loyalists (3)"
+            },
+            {
+              "unit": "rbc-loyalists",
+              "name": "Pfister's Loyalists (1)"
+            },
+            {
+              "unit": "rbc-loyalists",
+              "name": "Pfister's Loyalists (2)"
+            },
+            {
+              "unit": "rbc-loyalists",
+              "name": "Pfister's Loyalists (3)"
+            },
+            {
+              "unit": "rbc-marksmen",
+              "name": "British Marksmen",
+              "options": [
+                "morale-4-marksmen"
+              ]
+            },
+            {
+              "unit": "rbc-loyalists",
+              "name": "Canadians"
+            },
+            {
+              "unit": "rbc-indians",
+              "name": "Indians (1)"
+            },
+            {
+              "unit": "rbc-indians",
+              "name": "Indians (2)"
+            }
+          ]
+        },
+        {
+          "type": "rbc-brigade",
+          "name": "Breymann's Relief",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Lieutenant-Colonel Heinrich von Breymann"
+          },
+          "units": [
+            {
+              "unit": "rbc-hessian",
+              "name": "Grenadier Battalion (1)"
+            },
+            {
+              "unit": "rbc-hessian",
+              "name": "Grenadier Battalion (2)"
+            },
+            {
+              "unit": "rbc-hessian",
+              "name": "Grenadier Battalion (3)"
+            },
+            {
+              "unit": "rbc-hessian",
+              "name": "Grenadier Battalion (4)"
+            },
+            {
+              "unit": "rbc-hessian",
+              "name": "Light Battalion (1)"
+            },
+            {
+              "unit": "rbc-hessian",
+              "name": "Light Battalion (2)"
+            },
+            {
+              "unit": "rbc-hessian",
+              "name": "Light Battalion (3)"
+            },
+            {
+              "unit": "rbc-medium-art",
+              "name": "Hesse-Hanau 6-pounders"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bennington-rebels",
+      "nationId": "rebellion-rebels",
+      "name": "Stark's Militia",
+      "side": "American",
+      "summary": "Stark's New Hampshire militia, with men from Massachusetts and Vermont, who surrounded Baum's redoubts and stormed them, then held off Breymann with Warner's fresh Continentals.",
+      "notes": [
+        "Rebellion! rates its troops afresh for each battle: each unit is the list's nearest troop type, with the scenario's special rules and sizes where the list offers them. The scenario's stat table gives the exact values.",
+        "Staff Ratings are the scenario's.",
+        "Stark leads his own brigade as the army's commander. The scenario allows the rebel commanders a Staff Rating of 9 if both players agree.",
+        "The militia's Ferocious Charge counts only in the first round of a combat they charged into."
+      ],
+      "command": [
+        {
+          "unit": "rbr-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Brigadier-General John Stark"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "rbr-brigade",
+          "name": "Stark's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Brigadier-General John Stark"
+          },
+          "units": [
+            {
+              "unit": "rbr-militia",
+              "name": "New Hampshire Militia (1)",
+              "options": [
+                "ferocious-charge-militia",
+                "morale-4-militia"
+              ]
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "New Hampshire Militia (2)",
+              "options": [
+                "ferocious-charge-militia",
+                "morale-4-militia"
+              ]
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "New Hampshire Militia (3)",
+              "options": [
+                "ferocious-charge-militia",
+                "morale-4-militia"
+              ]
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "New Hampshire Militia (4)",
+              "options": [
+                "ferocious-charge-militia",
+                "morale-4-militia"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "rbr-brigade",
+          "name": "Nichols's Regiment",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Colonel Moses Nichols"
+          },
+          "units": [
+            {
+              "unit": "rbr-militia",
+              "name": "New Hampshire Militia (1)",
+              "options": [
+                "ferocious-charge-militia",
+                "morale-4-militia"
+              ]
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "New Hampshire Militia (2)",
+              "options": [
+                "ferocious-charge-militia",
+                "morale-4-militia"
+              ]
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "New Hampshire Militia (3)",
+              "options": [
+                "ferocious-charge-militia",
+                "morale-4-militia"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "rbr-brigade",
+          "name": "Simonds's Regiment (reinforcements)",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Colonel Benjamin Simonds"
+          },
+          "units": [
+            {
+              "unit": "rbr-militia",
+              "name": "Massachusetts Militia (1)",
+              "options": [
+                "ferocious-charge-militia",
+                "morale-4-militia"
+              ]
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "Massachusetts Militia (2)",
+              "options": [
+                "ferocious-charge-militia",
+                "morale-4-militia"
+              ]
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "Massachusetts Militia (3)",
+              "options": [
+                "ferocious-charge-militia",
+                "morale-4-militia"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "rbr-brigade",
+          "name": "Herrick's Rangers",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Colonel Samuel Herrick"
+          },
+          "units": [
+            {
+              "unit": "rbr-militia",
+              "name": "Vermont Militia (1)",
+              "options": [
+                "ferocious-charge-militia",
+                "morale-4-militia"
+              ]
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "Vermont Militia (2)",
+              "options": [
+                "ferocious-charge-militia",
+                "morale-4-militia"
+              ]
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "Vermont Militia (3)",
+              "options": [
+                "ferocious-charge-militia",
+                "morale-4-militia"
+              ]
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "Vermont Militia (4)",
+              "options": [
+                "ferocious-charge-militia",
+                "morale-4-militia"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "rbr-brigade",
+          "name": "Warner's Regiment",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Colonel Seth Warner"
+          },
+          "units": [
+            {
+              "unit": "rbr-continentals",
+              "name": "Warner's Additional Continental Regiment (1)",
+              "options": [
+                "first-fire-continentals"
+              ]
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "Warner's Additional Continental Regiment (2)",
+              "options": [
+                "first-fire-continentals"
+              ]
+            },
+            {
+              "unit": "rbr-state",
+              "name": "Vermont Rangers (1)",
+              "options": [
+                "morale-4-state"
+              ]
+            },
+            {
+              "unit": "rbr-state",
+              "name": "Vermont Rangers (2)",
+              "options": [
+                "morale-4-state"
+              ]
+            },
+            {
+              "unit": "rbr-state",
+              "name": "Vermont Rangers (3)",
+              "options": [
+                "morale-4-state"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

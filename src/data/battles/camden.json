@@ -1,0 +1,418 @@
+{
+  "id": "camden",
+  "name": "Camden",
+  "date": "16 August 1780",
+  "campaign": "american-revolution",
+  "art": {
+    "src": "/art/battle-of-camden-death-of-de-kalb-nypl-hades-257486-em15410-960.jpg",
+    "title": "Battle of Camden: the death of de Kalb",
+    "artist": "after Alonzo Chappel",
+    "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Camden_-_death_of_De_Kalb_(NYPL_Hades-257486-EM15410).jpg",
+    "crop": [
+      11,
+      4,
+      10,
+      30
+    ]
+  },
+  "sides": {
+    "British": {
+      "commander": "Charles, Earl Cornwallis",
+      "portrait": {
+        "src": "/portraits/charles-cornwallis-1st-marquess-cornwallis-head-250.jpg",
+        "title": "Charles, Earl Cornwallis",
+        "artist": "Thomas Gainsborough",
+        "page": "https://commons.wikimedia.org/wiki/File:Charles_Cornwallis%2C_1st_Marquess_Cornwallis.png",
+        "focus": "50% 50%",
+        "date": "1783"
+      }
+    },
+    "American": {
+      "commander": "Horatio Gates",
+      "portrait": {
+        "src": "/portraits/horatiogatesbystuart-crop-250.jpg",
+        "title": "Horatio Gates",
+        "artist": "Gilbert Stuart",
+        "page": "https://commons.wikimedia.org/wiki/File:HoratioGatesByStuart_crop.jpg",
+        "focus": "50% 20%",
+        "date": "1793-1794"
+      }
+    }
+  },
+  "summary": "Gates marched his half-starved army on Camden by night and ran into Cornwallis, marching the other way. At dawn the British regulars attacked; the Virginia and North Carolina militia facing them fled at the first volley, and Gates rode off with them. De Kalb's Maryland and Delaware Continentals fought on against the whole British army until de Kalb fell and Tarleton's dragoons broke them. It was the worst American defeat of the war.",
+  "sources": [
+    {
+      "label": "Black Powder: Rebellion! (Warlord Games), Scenarios: Camden"
+    },
+    {
+      "label": "Battle of Camden (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Camden"
+    }
+  ],
+  "forces": [
+    {
+      "id": "camden-crown",
+      "nationId": "rebellion-crown",
+      "name": "Cornwallis's Army",
+      "side": "British",
+      "summary": "Cornwallis's redcoats, Highlanders, provincials and British Legion, who met Gates's army on the road north of Camden at dawn and routed it.",
+      "notes": [
+        "Rebellion! rates its troops afresh for each battle: each unit is the list's nearest troop type, with the scenario's special rules and sizes where the list offers them. The scenario's stat table gives the exact values.",
+        "Staff Ratings are the scenario's.",
+        "Every British commander is rated 9, Tarleton too, above the list's 8 for him.",
+        "Bryan's militia have Morale 6 and are Wavering as well as Unreliable."
+      ],
+      "portrait": {
+        "src": "/portraits/charles-cornwallis-1st-marquess-cornwallis-head-250.jpg",
+        "title": "Charles, Earl Cornwallis",
+        "artist": "Thomas Gainsborough",
+        "page": "https://commons.wikimedia.org/wiki/File:Charles_Cornwallis%2C_1st_Marquess_Cornwallis.png",
+        "focus": "50% 50%",
+        "date": "1783"
+      },
+      "command": [
+        {
+          "unit": "rbc-cinc",
+          "variant": "Lieutenant-General Charles, Earl Cornwallis (Staff Rating 9)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "rbc-brigade",
+          "name": "Webster's Brigade",
+          "commander": {
+            "variant": "Colonel James Webster (Staff Rating 9, 1778-1781 only)"
+          },
+          "units": [
+            {
+              "unit": "rbc-line",
+              "name": "23rd Foot",
+              "options": [
+                "large-line",
+                "morale-3-line"
+              ]
+            },
+            {
+              "unit": "rbc-line",
+              "name": "33rd Foot",
+              "options": [
+                "large-line",
+                "morale-3-line"
+              ]
+            },
+            {
+              "unit": "rbc-light",
+              "name": "Light Infantry",
+              "options": [
+                "small-light"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "rbc-brigade",
+          "name": "Rawdon's Brigade",
+          "commander": {
+            "variant": "Excellent Commander (Staff Rating 9)",
+            "name": "Colonel Lord Rawdon"
+          },
+          "units": [
+            {
+              "unit": "rbc-loyalists",
+              "name": "Volunteers of Ireland",
+              "options": [
+                "first-fire-loyalists"
+              ]
+            },
+            {
+              "unit": "rbc-loyalists",
+              "name": "Royal North Carolina Regiment",
+              "options": [
+                "first-fire-loyalists"
+              ]
+            },
+            {
+              "unit": "rbc-loyalists",
+              "name": "British Legion Infantry",
+              "options": [
+                "first-fire-loyalists"
+              ]
+            },
+            {
+              "unit": "rbc-loyalists",
+              "name": "Bryan's North Carolina Militia",
+              "options": [
+                "unreliable-loyalists",
+                "morale-5-loyalists"
+              ]
+            },
+            {
+              "unit": "rbc-medium-art",
+              "name": "Royal Artillery 6-pounders"
+            },
+            {
+              "unit": "rbc-light-art",
+              "name": "Royal Artillery 3-pounders"
+            }
+          ]
+        },
+        {
+          "type": "rbc-brigade",
+          "name": "Tarleton's Reserve",
+          "commander": {
+            "variant": "Excellent Commander (Staff Rating 9)",
+            "name": "Lieutenant-Colonel Banastre Tarleton"
+          },
+          "units": [
+            {
+              "unit": "rbc-loyalist-cav",
+              "name": "British Legion Cavalry",
+              "options": [
+                "large-loyalist-cav"
+              ]
+            },
+            {
+              "unit": "rbc-line",
+              "name": "1st Battalion, 71st Foot",
+              "options": [
+                "small-line",
+                "morale-3-line"
+              ]
+            },
+            {
+              "unit": "rbc-line",
+              "name": "2nd Battalion, 71st Foot",
+              "options": [
+                "small-line",
+                "morale-3-line"
+              ]
+            },
+            {
+              "unit": "rbc-medium-art",
+              "name": "Royal Artillery 6-pounders"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "camden-rebels",
+      "nationId": "rebellion-rebels",
+      "name": "Gates's Grand Army",
+      "side": "American",
+      "summary": "Gates's Maryland and Delaware Continentals and the Virginia and North Carolina militia, worn out by their march; the militia broke at the first volley, and de Kalb's Continentals fought on alone until they were overwhelmed.",
+      "notes": [
+        "Rebellion! rates its troops afresh for each battle: each unit is the list's nearest troop type, with the scenario's special rules and sizes where the list offers them. The scenario's stat table gives the exact values.",
+        "Staff Ratings are the scenario's.",
+        "Smallwood and Gist are rated 9, Gates and the rest 7.",
+        "The Continentals are Crack too, which the list doesn't offer; the militia have Morale 6.",
+        "Armand's Legion Infantry are a Tiny unit in the scenario, Small here.",
+        "De Kalb commanded the Continentals on the field; the scenario leaves him out."
+      ],
+      "portrait": {
+        "src": "/portraits/horatiogatesbystuart-crop-250.jpg",
+        "title": "Horatio Gates",
+        "artist": "Gilbert Stuart",
+        "page": "https://commons.wikimedia.org/wiki/File:HoratioGatesByStuart_crop.jpg",
+        "focus": "50% 20%",
+        "date": "1793-1794"
+      },
+      "command": [
+        {
+          "unit": "rbr-cinc",
+          "variant": "Major-General Horatio Gates (Staff Rating 7, 1777-1780 only)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "rbr-brigade",
+          "name": "Smallwood's Brigade",
+          "commander": {
+            "variant": "Excellent Commander (Staff Rating 9)",
+            "name": "Brigadier-General William Smallwood"
+          },
+          "units": [
+            {
+              "unit": "rbr-elite-continentals",
+              "name": "1st Maryland Continentals",
+              "options": [
+                "first-fire-elite-continentals"
+              ]
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "3rd Maryland Continentals",
+              "options": [
+                "first-fire-continentals"
+              ]
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "5th Maryland Continentals",
+              "options": [
+                "first-fire-continentals"
+              ]
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "7th Maryland Continentals",
+              "options": [
+                "first-fire-continentals"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "rbr-brigade",
+          "name": "Gist's Brigade",
+          "commander": {
+            "variant": "Excellent Commander (Staff Rating 9)",
+            "name": "Brigadier-General Mordecai Gist"
+          },
+          "units": [
+            {
+              "unit": "rbr-elite-continentals",
+              "name": "Delaware Continentals",
+              "options": [
+                "first-fire-elite-continentals"
+              ]
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "2nd Maryland Continentals",
+              "options": [
+                "first-fire-continentals"
+              ]
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "4th Maryland Continentals",
+              "options": [
+                "first-fire-continentals"
+              ]
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "6th Maryland Continentals",
+              "options": [
+                "first-fire-continentals"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "rbr-brigade",
+          "name": "Caswell's North Carolinians",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Major-General Richard Caswell"
+          },
+          "units": [
+            {
+              "unit": "rbr-militia",
+              "name": "Butler's Militia",
+              "options": [
+                "wavering-militia"
+              ]
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "Rutherford's Militia",
+              "options": [
+                "wavering-militia"
+              ]
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "Gregory's Militia",
+              "options": [
+                "wavering-militia"
+              ]
+            },
+            {
+              "unit": "rbr-medium-art",
+              "name": "Continental 6-pounders (1)"
+            },
+            {
+              "unit": "rbr-medium-art",
+              "name": "Continental 6-pounders (2)"
+            },
+            {
+              "unit": "rbr-light-art",
+              "name": "Continental 3-pounders"
+            }
+          ]
+        },
+        {
+          "type": "rbr-brigade",
+          "name": "Stevens's Virginians",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Brigadier-General Edward Stevens"
+          },
+          "units": [
+            {
+              "unit": "rbr-militia",
+              "name": "Stevens's Virginia Militia",
+              "options": [
+                "large-militia",
+                "wavering-militia"
+              ]
+            },
+            {
+              "unit": "rbr-state",
+              "name": "Virginia State Regiment",
+              "options": [
+                "first-fire-state"
+              ]
+            },
+            {
+              "unit": "rbr-continental-light",
+              "name": "North Carolina Light Infantry",
+              "options": [
+                "small-continental-light",
+                "first-fire-continental-light"
+              ]
+            },
+            {
+              "unit": "rbr-light-art",
+              "name": "Continental 2-pounders"
+            }
+          ]
+        },
+        {
+          "type": "rbr-brigade",
+          "name": "Armand's Legion",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Baron von Ottendorf"
+          },
+          "units": [
+            {
+              "unit": "rbr-continental-light",
+              "name": "Armand's Legion Infantry",
+              "options": [
+                "small-continental-light"
+              ]
+            },
+            {
+              "unit": "rbr-light-dragoons",
+              "name": "Armand's Legion Cavalry",
+              "options": [
+                "small-light-dragoons"
+              ]
+            },
+            {
+              "unit": "rbr-mounted-militia",
+              "name": "South Carolina Mounted Militia",
+              "options": [
+                "small-mounted-militia",
+                "wavering-mounted-militia"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

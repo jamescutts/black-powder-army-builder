@@ -1,0 +1,410 @@
+{
+  "id": "trenton",
+  "name": "Trenton",
+  "date": "26 December 1776",
+  "campaign": "american-revolution",
+  "art": {
+    "src": "/art/the-capture-of-the-hessians-at-trenton-december-26-1776-960.jpg",
+    "title": "The Capture of the Hessians at Trenton, December 26, 1776",
+    "artist": "John Trumbull",
+    "date": "1786–1828",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Capture_of_the_Hessians_at_Trenton_December_26_1776.jpeg"
+  },
+  "sides": {
+    "American": {
+      "commander": "George Washington",
+      "portrait": {
+        "src": "/portraits/gilbert-stuart-williamstown-portrait-of-george-washington-250.jpg",
+        "title": "George Washington",
+        "artist": "Gilbert Stuart",
+        "page": "https://commons.wikimedia.org/wiki/File:Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg",
+        "focus": "50% 24%",
+        "date": "1803"
+      }
+    },
+    "British": {
+      "commander": "Johann Rall"
+    }
+  },
+  "summary": "After the loss of New York, with his army melting away as enlistments ran out, Washington crossed the ice-choked Delaware on Christmas night with 2,400 men. In the morning his two columns came into Trenton from north and west, their guns commanding the streets. Rall's Hessians tried to form and counter-attack, but Rall fell and his regiments were surrounded in an orchard and forced to surrender: two thirds of the brigade were taken.",
+  "sources": [
+    {
+      "label": "Battle of Trenton order of battle (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Trenton_order_of_battle"
+    },
+    {
+      "label": "Battle of Trenton (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Trenton"
+    }
+  ],
+  "forces": [
+    {
+      "id": "trenton-rebels",
+      "nationId": "rebellion-rebels",
+      "name": "Washington's Army",
+      "side": "American",
+      "summary": "The Continentals Washington took across the icy Delaware on Christmas night, who came into Trenton in two columns, Greene's down the Pennington road and Sullivan's by the river.",
+      "notes": [
+        "Rebellion! has no scenario for this battle. The force is built from the order of battle, one unit to each battalion or regiment, the smallest fielded as Small units, rated as the book rates the same troops in its other battles.",
+        "Staff Ratings are ours: 8 unless the list has the general as a commander of note.",
+        "Greene's division was Stephen's, Stirling's, Mercer's and Fermoy's brigades, Sullivan's Glover's, Sargent's and St Clair's; Knox's companies marched with both.",
+        "Regiments under 150 men are Small units. Stryker has the 6th Connecticut State Troops staying on the far bank."
+      ],
+      "portrait": {
+        "src": "/portraits/gilbert-stuart-williamstown-portrait-of-george-washington-250.jpg",
+        "title": "George Washington",
+        "artist": "Gilbert Stuart",
+        "page": "https://commons.wikimedia.org/wiki/File:Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg",
+        "focus": "50% 24%",
+        "date": "1803"
+      },
+      "command": [
+        {
+          "unit": "rbr-cinc",
+          "variant": "General George Washington (Staff Rating 9)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "rbr-brigade",
+          "name": "Stephen's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Brigadier-General Adam Stephen"
+          },
+          "units": [
+            {
+              "unit": "rbr-continentals",
+              "name": "4th Virginia Regiment"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "5th Virginia Regiment",
+              "options": [
+                "small-continentals"
+              ]
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "6th Virginia Regiment"
+            }
+          ]
+        },
+        {
+          "type": "rbr-brigade",
+          "name": "Stirling's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Brigadier-General William Alexander, Lord Stirling"
+          },
+          "units": [
+            {
+              "unit": "rbr-continentals",
+              "name": "1st Virginia Regiment"
+            },
+            {
+              "unit": "rbr-elite-continentals",
+              "name": "1st Delaware Regiment",
+              "options": [
+                "small-elite-continentals"
+              ]
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "3rd Virginia Regiment"
+            },
+            {
+              "unit": "rbr-riflemen",
+              "name": "1st Pennsylvania Rifle Regiment"
+            }
+          ]
+        },
+        {
+          "type": "rbr-brigade",
+          "name": "Mercer's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Brigadier-General Hugh Mercer"
+          },
+          "units": [
+            {
+              "unit": "rbr-continentals",
+              "name": "20th Connecticut Regiment"
+            },
+            {
+              "unit": "rbr-elite-continentals",
+              "name": "1st Maryland Regiment"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "5th Massachusetts Regiment",
+              "options": [
+                "small-continentals"
+              ]
+            },
+            {
+              "unit": "rbr-state",
+              "name": "Bradley's Battalion, Connecticut State Troops"
+            },
+            {
+              "unit": "rbr-riflemen",
+              "name": "Maryland and Virginia Rifle Regiment"
+            }
+          ]
+        },
+        {
+          "type": "rbr-brigade",
+          "name": "Fermoy's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Brigadier-General Matthias Alexis de Fermoy"
+          },
+          "units": [
+            {
+              "unit": "rbr-riflemen",
+              "name": "1st Pennsylvania Regiment (Hand's Riflemen)"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "German Battalion"
+            }
+          ]
+        },
+        {
+          "type": "rbr-brigade",
+          "name": "Glover's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Colonel John Glover"
+          },
+          "units": [
+            {
+              "unit": "rbr-continentals",
+              "name": "14th (Marblehead) Regiment"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "3rd Massachusetts Regiment"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "19th Connecticut Regiment"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "23rd Continental Regiment"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "26th Continental Regiment"
+            }
+          ]
+        },
+        {
+          "type": "rbr-brigade",
+          "name": "Sargent's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Colonel Paul Dudley Sargent"
+          },
+          "units": [
+            {
+              "unit": "rbr-continentals",
+              "name": "16th Continental Regiment"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "Ward's Connecticut Regiment"
+            },
+            {
+              "unit": "rbr-state",
+              "name": "6th Battalion, Connecticut State Troops"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "13th Continental Regiment"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "1st New York Regiment"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "3rd New York Regiment"
+            }
+          ]
+        },
+        {
+          "type": "rbr-brigade",
+          "name": "St Clair's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Brigadier-General Arthur St Clair"
+          },
+          "units": [
+            {
+              "unit": "rbr-continentals",
+              "name": "5th Continental Regiment"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "8th Continental Regiment"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "2nd Continental Regiment"
+            },
+            {
+              "unit": "rbr-continentals",
+              "name": "15th Continental Regiment"
+            }
+          ]
+        },
+        {
+          "type": "rbr-brigade",
+          "name": "Knox's Artillery",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Colonel Henry Knox"
+          },
+          "units": [
+            {
+              "unit": "rbr-light-art",
+              "name": "New York Company of Continental Artillery (Baumann)"
+            },
+            {
+              "unit": "rbr-light-art",
+              "name": "Massachusetts Company of Continental Artillery (Sargent)"
+            },
+            {
+              "unit": "rbr-light-art",
+              "name": "New York State Company of Artillery (Hamilton)"
+            },
+            {
+              "unit": "rbr-light-art",
+              "name": "Eastern Company, New Jersey State Artillery"
+            },
+            {
+              "unit": "rbr-light-art",
+              "name": "Western Company, New Jersey State Artillery"
+            },
+            {
+              "unit": "rbr-light-art",
+              "name": "2nd Company, Pennsylvania State Artillery"
+            },
+            {
+              "unit": "rbr-light-art",
+              "name": "2nd Company, Philadelphia Associators"
+            },
+            {
+              "unit": "rbr-light-dragoons",
+              "name": "Philadelphia Troop of Light Horse",
+              "options": [
+                "small-light-dragoons"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trenton-hessians",
+      "nationId": "rebellion-crown",
+      "name": "Rall's Brigade",
+      "side": "British",
+      "summary": "The three Hessian regiments wintering at Trenton, with their guns, a company of jägers and a few British dragoons, surprised in the snow on the morning after Christmas.",
+      "notes": [
+        "Rebellion! has no scenario for this battle. The force is built from the order of battle, one unit to each battalion or regiment, the smallest fielded as Small units, rated as the book rates the same troops in its other battles.",
+        "Staff Ratings are ours: 8 unless the list has the general as a commander of note.",
+        "Each regiment's acting commander leads it as a brigade, with a section of its guns.",
+        "The Hessian commanders are rated 7 here, as they were taken by surprise."
+      ],
+      "command": [
+        {
+          "unit": "rbc-cinc",
+          "variant": "Poor Commander (Staff Rating 7)",
+          "name": "Colonel Johann Rall"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "rbc-brigade",
+          "name": "Grenadier Regiment Rall",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Lieutenant-Colonel Balthasar Brethauer"
+          },
+          "units": [
+            {
+              "unit": "rbc-hessian",
+              "name": "Grenadier Regiment Rall"
+            },
+            {
+              "unit": "rbc-light-art",
+              "name": "Hessian Artillery (3-pounders) (1)"
+            },
+            {
+              "unit": "rbc-light-art",
+              "name": "Hessian Artillery (3-pounders) (2)"
+            },
+            {
+              "unit": "rbc-light-dragoons",
+              "name": "16th Light Dragoons (detachment)",
+              "options": [
+                "small-light-dragoons"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "rbc-brigade",
+          "name": "Fusilier Regiment von Lossberg",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Lieutenant-Colonel Franz Scheffer"
+          },
+          "units": [
+            {
+              "unit": "rbc-hessian",
+              "name": "Fusilier Regiment von Lossberg"
+            },
+            {
+              "unit": "rbc-light-art",
+              "name": "Hessian Artillery (3-pounders) (1)"
+            },
+            {
+              "unit": "rbc-light-art",
+              "name": "Hessian Artillery (3-pounders) (2)"
+            }
+          ]
+        },
+        {
+          "type": "rbc-brigade",
+          "name": "Fusilier Regiment von Knyphausen",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Major Friedrich von Dechow"
+          },
+          "units": [
+            {
+              "unit": "rbc-hessian",
+              "name": "Fusilier Regiment von Knyphausen"
+            },
+            {
+              "unit": "rbc-light-art",
+              "name": "Hessian Artillery (3-pounders) (1)"
+            },
+            {
+              "unit": "rbc-light-art",
+              "name": "Hessian Artillery (3-pounders) (2)"
+            },
+            {
+              "unit": "rbc-jagers",
+              "name": "Jägers"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

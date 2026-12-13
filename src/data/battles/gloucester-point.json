@@ -1,0 +1,329 @@
+{
+  "id": "gloucester-point",
+  "name": "Gloucester Point",
+  "date": "3 October 1781",
+  "campaign": "american-revolution",
+  "art": {
+    "src": "/art/atlas-of-battles-of-the-american-revolution-sheet-35-a-plan-of-york-town-and-gloucester-in-the-province-of-virginia-shewing-the-works-constructed-for-the-defence-of-those-posts-by-the-british-army-under-the-nara-102279750-960.jpg",
+    "title": "A Plan of York Town and Gloucester, in the Province of Virginia",
+    "artist": "unknown",
+    "date": "1785",
+    "page": "https://commons.wikimedia.org/wiki/File:Atlas_of_Battles_of_the_American_Revolution,_Sheet_35-_A_Plan_of_York_Town_and_Gloucester,_in_the_Province_of_Virginia,_Shewing_the_Works_constructed_for_the_Defence_of_those_Posts_by_the_British_Army,_under_the(...)_-_NARA_-_102279750.jpg"
+  },
+  "sides": {
+    "British": {
+      "commander": "Banastre Tarleton",
+      "portrait": {
+        "src": "/portraits/banastre-tarleton-by-joshua-reynolds-cropped-head-250.jpg",
+        "title": "Banastre Tarleton",
+        "artist": "Joshua Reynolds",
+        "page": "https://commons.wikimedia.org/wiki/File:Banastre-Tarleton-by-Joshua-Reynolds_%28cropped%29.jpg",
+        "focus": "50% 50%",
+        "date": "1782"
+      }
+    },
+    "French": {
+      "commander": "Duc de Lauzun",
+      "portrait": {
+        "src": "/portraits/armand-louis-de-gontaut-1747-1793-french-nobleman-250.jpg",
+        "title": "Armand Louis de Gontaut, Duc de Lauzun",
+        "artist": "Joseph-Désiré Court",
+        "page": "https://commons.wikimedia.org/wiki/File:Armand_Louis_de_Gontaut_%281747-1793%29%2C_French_nobleman.jpg",
+        "focus": "50% 18%",
+        "date": "c. 1834"
+      }
+    },
+    "American": {
+      "commander": "John Francis Mercer"
+    }
+  },
+  "summary": "Across the York River from Yorktown, Tarleton's dragoons were covering a foraging party out of Gloucester when they met Lauzun's Legion on the road. Lauzun's hussars charged; Tarleton was unhorsed in the mêlée, and when his men chased the hussars back, the volleys of Mercer's Virginia militia sent them back to their lines. Gloucester was blockaded for the rest of the siege.",
+  "sources": [
+    {
+      "label": "Black Powder: Rebellion! (Warlord Games), Scenarios: Gloucester Point"
+    },
+    {
+      "label": "Siege of Yorktown (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Yorktown"
+    }
+  ],
+  "forces": [
+    {
+      "id": "gloucester-point-crown",
+      "nationId": "rebellion-crown",
+      "name": "Tarleton's Foragers",
+      "side": "British",
+      "summary": "Tarleton's British Legion and a troop of the 17th Light Dragoons, covering Simcoe's Queen's Rangers and a train of wagons foraging out from Gloucester.",
+      "notes": [
+        "Rebellion! rates its troops afresh for each battle: each unit is the list's nearest troop type, with the scenario's special rules and sizes where the list offers them. The scenario's stat table gives the exact values.",
+        "Staff Ratings are the scenario's.",
+        "Tarleton is Aggressive, and leads his own brigade as the army's commander.",
+        "The light company of the 23rd enters from Gloucester Point during the game."
+      ],
+      "portrait": {
+        "src": "/portraits/banastre-tarleton-by-joshua-reynolds-cropped-head-250.jpg",
+        "title": "Banastre Tarleton",
+        "artist": "Joshua Reynolds",
+        "page": "https://commons.wikimedia.org/wiki/File:Banastre-Tarleton-by-Joshua-Reynolds_%28cropped%29.jpg",
+        "focus": "50% 50%",
+        "date": "1782"
+      },
+      "missing": [
+        {
+          "name": "Wagon",
+          "reason": "The foraging train the dragoons are covering, placed on the table by the scenario"
+        }
+      ],
+      "command": [
+        {
+          "unit": "rbc-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Lieutenant-Colonel Banastre Tarleton"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "rbc-brigade",
+          "name": "Tarleton's Legion",
+          "commander": {
+            "variant": "Colonel Banastre Tarleton (Staff Rating 8, 1778-1781 only)"
+          },
+          "units": [
+            {
+              "unit": "rbc-loyalist-cav",
+              "name": "British Legion Dragoons (1)"
+            },
+            {
+              "unit": "rbc-loyalist-cav",
+              "name": "British Legion Dragoons (2)"
+            },
+            {
+              "unit": "rbc-loyalist-cav",
+              "name": "British Legion Dragoons (3)"
+            },
+            {
+              "unit": "rbc-loyalist-cav",
+              "name": "British Legion Dragoons (4)"
+            },
+            {
+              "unit": "rbc-medium-art",
+              "name": "Royal Artillery (9-pounders)"
+            }
+          ]
+        },
+        {
+          "type": "rbc-brigade",
+          "name": "Shank's Command",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Captain David Shank"
+          },
+          "units": [
+            {
+              "unit": "rbc-light-dragoons",
+              "name": "17th Light Dragoons (detachment) (1)",
+              "options": [
+                "morale-4-light-dragoons"
+              ]
+            },
+            {
+              "unit": "rbc-light-dragoons",
+              "name": "17th Light Dragoons (detachment) (2)",
+              "options": [
+                "morale-4-light-dragoons"
+              ]
+            },
+            {
+              "unit": "rbc-loyalists",
+              "name": "Queen's Rangers Infantry (1)"
+            },
+            {
+              "unit": "rbc-loyalists",
+              "name": "Queen's Rangers Infantry (2)"
+            },
+            {
+              "unit": "rbc-loyalists",
+              "name": "Queen's Rangers Infantry (3)"
+            }
+          ]
+        },
+        {
+          "type": "rbc-brigade",
+          "name": "23rd Foot Light Company (reinforcements)",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "rbc-line",
+              "name": "23rd Foot, Light Company (1)",
+              "options": [
+                "crack-line"
+              ]
+            },
+            {
+              "unit": "rbc-line",
+              "name": "23rd Foot, Light Company (2)",
+              "options": [
+                "crack-line"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloucester-point-french",
+      "nationId": "rebellion-french",
+      "name": "Lauzun's Legion",
+      "side": "French",
+      "summary": "The hussars and infantry of Lauzun's Legion, the French force blockading Gloucester, who met Tarleton's dragoons on the road and charged them.",
+      "notes": [
+        "Rebellion! rates its troops afresh for each battle: each unit is the list's nearest troop type, with the scenario's special rules and sizes where the list offers them. The scenario's stat table gives the exact values.",
+        "Staff Ratings are the scenario's.",
+        "Lauzun commands the Virginia militia too, and is Aggressive. The scenario has him as the general of both; here the militia are a force of their own, on the list of the Rebels.",
+        "The hussars fight with Spears as well as sabres."
+      ],
+      "portrait": {
+        "src": "/portraits/armand-louis-de-gontaut-1747-1793-french-nobleman-250.jpg",
+        "title": "Armand Louis de Gontaut, Duc de Lauzun",
+        "artist": "Joseph-Désiré Court",
+        "page": "https://commons.wikimedia.org/wiki/File:Armand_Louis_de_Gontaut_%281747-1793%29%2C_French_nobleman.jpg",
+        "focus": "50% 18%",
+        "date": "c. 1834"
+      },
+      "command": [
+        {
+          "unit": "rbf-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Colonel the Duc de Lauzun"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "rbf-brigade",
+          "name": "Lauzun's Hussars",
+          "commander": {
+            "variant": "Colonel Armand-Louis, Duc de Lauzun (Staff Rating 8, 1780-1781 only)"
+          },
+          "units": [
+            {
+              "unit": "rbf-hussars",
+              "name": "Lauzun's Hussars (1)"
+            },
+            {
+              "unit": "rbf-hussars",
+              "name": "Lauzun's Hussars (2)"
+            },
+            {
+              "unit": "rbf-hussars",
+              "name": "Lauzun's Hussars (3)"
+            },
+            {
+              "unit": "rbf-hussars",
+              "name": "Lauzun's Hussars (4)"
+            },
+            {
+              "unit": "rbf-hussars",
+              "name": "Lauzun's Hussars (5)"
+            },
+            {
+              "unit": "rbf-hussars",
+              "name": "Lauzun's Hussars (6)"
+            }
+          ]
+        },
+        {
+          "type": "rbf-brigade",
+          "name": "Dillon's Infantry",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Colonel-en-second Robert Dillon"
+          },
+          "units": [
+            {
+              "unit": "rbf-fusiliers",
+              "name": "Lauzun's Legion Infantry (1)"
+            },
+            {
+              "unit": "rbf-fusiliers",
+              "name": "Lauzun's Legion Infantry (2)"
+            },
+            {
+              "unit": "rbf-fusiliers",
+              "name": "Lauzun's Legion Infantry (3)"
+            },
+            {
+              "unit": "rbf-fusiliers",
+              "name": "Lauzun's Legion Infantry (4)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloucester-point-rebels",
+      "nationId": "rebellion-rebels",
+      "name": "Mercer's Virginia Militia",
+      "side": "American",
+      "summary": "The Virginia militia, many of them old Continentals, whose volleys stopped Tarleton's pursuit of Lauzun's hussars.",
+      "notes": [
+        "Rebellion! rates its troops afresh for each battle: each unit is the list's nearest troop type, with the scenario's special rules and sizes where the list offers them. The scenario's stat table gives the exact values.",
+        "Staff Ratings are the scenario's.",
+        "One of the militia units may be fielded as Riflemen.",
+        "The militia are veterans: Hand-to-Hand 6 and Morale 4+, but still Unreliable."
+      ],
+      "command": [
+        {
+          "unit": "rbr-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Lieutenant-Colonel John Francis Mercer"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "rbr-brigade",
+          "name": "Mercer's Militia",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant-Colonel John Francis Mercer"
+          },
+          "units": [
+            {
+              "unit": "rbr-militia",
+              "name": "Virginia Militia (1)",
+              "options": [
+                "unreliable-militia",
+                "morale-4-militia"
+              ]
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "Virginia Militia (2)",
+              "options": [
+                "unreliable-militia",
+                "morale-4-militia"
+              ]
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "Virginia Militia (3)",
+              "options": [
+                "unreliable-militia",
+                "morale-4-militia"
+              ]
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "Virginia Militia (4)",
+              "options": [
+                "unreliable-militia",
+                "morale-4-militia"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

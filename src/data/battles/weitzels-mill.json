@@ -1,0 +1,309 @@
+{
+  "id": "weitzels-mill",
+  "name": "Weitzel's Mill",
+  "date": "6 March 1781",
+  "campaign": "american-revolution",
+  "sides": {
+    "British": {
+      "commander": "Charles, Earl Cornwallis",
+      "portrait": {
+        "src": "/portraits/charles-cornwallis-1st-marquess-cornwallis-head-250.jpg",
+        "title": "Charles, Earl Cornwallis",
+        "artist": "Thomas Gainsborough",
+        "page": "https://commons.wikimedia.org/wiki/File:Charles_Cornwallis%2C_1st_Marquess_Cornwallis.png",
+        "focus": "50% 50%",
+        "date": "1783"
+      }
+    },
+    "American": {
+      "commander": "Otho Williams"
+    }
+  },
+  "summary": "In the weeks before Guilford Courthouse, Cornwallis tried to trap Greene's light troops under Otho Williams. He caught them at Weitzel's Mill on Reedy Fork; Webster's brigade forced the ford under the fire of the Virginia riflemen, but Williams drew his men off in good order.",
+  "sources": [
+    {
+      "label": "Black Powder: Rebellion! (Warlord Games), Scenarios: Weitzel's Mill"
+    },
+    {
+      "label": "Battle of Wetzell's Mill (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Wetzell's_Mill"
+    }
+  ],
+  "forces": [
+    {
+      "id": "weitzels-mill-crown",
+      "nationId": "rebellion-crown",
+      "name": "Cornwallis's Advance",
+      "side": "British",
+      "summary": "Tarleton's Legion and Webster's and Leslie's brigades, sent to catch Williams's light troops at the ford on Reedy Fork.",
+      "notes": [
+        "Rebellion! rates its troops afresh for each battle: each unit is the list's nearest troop type, with the scenario's special rules and sizes where the list offers them. The scenario's stat table gives the exact values.",
+        "Staff Ratings are the scenario's.",
+        "The British infantry are Elite 4+ as well, which the list doesn't offer line infantry.",
+        "Tarleton's Staff Rating rises to 9 when he orders a charge.",
+        "Every unit may use skirmish formation."
+      ],
+      "portrait": {
+        "src": "/portraits/charles-cornwallis-1st-marquess-cornwallis-head-250.jpg",
+        "title": "Charles, Earl Cornwallis",
+        "artist": "Thomas Gainsborough",
+        "page": "https://commons.wikimedia.org/wiki/File:Charles_Cornwallis%2C_1st_Marquess_Cornwallis.png",
+        "focus": "50% 50%",
+        "date": "1783"
+      },
+      "command": [
+        {
+          "unit": "rbc-cinc",
+          "variant": "Lieutenant-General Charles, Earl Cornwallis (Staff Rating 9)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "rbc-brigade",
+          "name": "Tarleton's Cavalry",
+          "commander": {
+            "variant": "Colonel Banastre Tarleton (Staff Rating 8, 1778-1781 only)"
+          },
+          "units": [
+            {
+              "unit": "rbc-loyalist-cav",
+              "name": "British Legion Cavalry (1)",
+              "options": [
+                "small-loyalist-cav"
+              ]
+            },
+            {
+              "unit": "rbc-loyalist-cav",
+              "name": "British Legion Cavalry (2)",
+              "options": [
+                "small-loyalist-cav"
+              ]
+            },
+            {
+              "unit": "rbc-loyalist-cav",
+              "name": "British Legion Cavalry (3)",
+              "options": [
+                "small-loyalist-cav"
+              ]
+            },
+            {
+              "unit": "rbc-jagers",
+              "name": "Anspach-Bayreuth Jägers"
+            }
+          ]
+        },
+        {
+          "type": "rbc-brigade",
+          "name": "Webster's Brigade",
+          "commander": {
+            "variant": "Colonel James Webster (Staff Rating 9, 1778-1781 only)"
+          },
+          "units": [
+            {
+              "unit": "rbc-light",
+              "name": "Guards Light Infantry",
+              "options": [
+                "small-light",
+                "ferocious-charge-light"
+              ]
+            },
+            {
+              "unit": "rbc-line",
+              "name": "23rd Foot",
+              "options": [
+                "ferocious-charge-line",
+                "morale-3-line"
+              ]
+            },
+            {
+              "unit": "rbc-line",
+              "name": "33rd Foot",
+              "options": [
+                "ferocious-charge-line",
+                "morale-3-line"
+              ]
+            },
+            {
+              "unit": "rbc-light-art",
+              "name": "Royal Artillery 3-pounders",
+              "options": [
+                "marauders-light-art"
+              ]
+            },
+            {
+              "unit": "rbc-medium-art",
+              "name": "Royal Artillery 6-pounders",
+              "options": [
+                "marauders-medium-art"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "rbc-brigade",
+          "name": "Leslie's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major-General Alexander Leslie"
+          },
+          "units": [
+            {
+              "unit": "rbc-line",
+              "name": "71st Foot",
+              "options": [
+                "ferocious-charge-line",
+                "morale-3-line"
+              ]
+            },
+            {
+              "unit": "rbc-hessian",
+              "name": "Musketeer Regiment von Bose",
+              "options": [
+                "large-hessian",
+                "first-fire-hessian"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "weitzels-mill-rebels",
+      "nationId": "rebellion-rebels",
+      "name": "Williams's Light Corps",
+      "side": "American",
+      "summary": "The light troops Greene kept between his army and Cornwallis: Howard's Continentals, Lee's Legion, Washington's dragoons and the Virginia riflemen, who held the ford long enough to get away.",
+      "notes": [
+        "Rebellion! rates its troops afresh for each battle: each unit is the list's nearest troop type, with the scenario's special rules and sizes where the list offers them. The scenario's stat table gives the exact values.",
+        "Staff Ratings are the scenario's.",
+        "Williams is rated 9 and his subordinates 8.",
+        "Lee's Legion marksmen are a Tiny unit with Marauders in the scenario, Small here. The dragoons are Elite 4+ too.",
+        "Every unit may use skirmish formation."
+      ],
+      "command": [
+        {
+          "unit": "rbr-cinc",
+          "variant": "Excellent Commander (Staff Rating 9)",
+          "name": "Colonel Otho Williams"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "rbr-brigade",
+          "name": "Howard's Command",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant-Colonel John Eager Howard"
+          },
+          "units": [
+            {
+              "unit": "rbr-continentals",
+              "name": "Continental Light Infantry",
+              "options": [
+                "elite-4-continentals",
+                "first-fire-continentals",
+                "steady-continentals",
+                "morale-3-continentals"
+              ]
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "North Carolina Militia",
+              "options": [
+                "small-militia",
+                "unreliable-militia",
+                "wavering-militia"
+              ]
+            },
+            {
+              "unit": "rbr-light-dragoons",
+              "name": "Washington's Dragoons",
+              "options": [
+                "morale-3-light-dragoons"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "rbr-brigade",
+          "name": "Preston's Riflemen",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Colonel William Preston"
+          },
+          "units": [
+            {
+              "unit": "rbr-riflemen",
+              "name": "Virginia Rifles (1)"
+            },
+            {
+              "unit": "rbr-riflemen",
+              "name": "Virginia Rifles (2)"
+            },
+            {
+              "unit": "rbr-riflemen",
+              "name": "Virginia Rifles (3)"
+            }
+          ]
+        },
+        {
+          "type": "rbr-brigade",
+          "name": "Campbell's Command",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Colonel William Campbell"
+          },
+          "units": [
+            {
+              "unit": "rbr-riflemen",
+              "name": "Virginia Rifles"
+            },
+            {
+              "unit": "rbr-militia",
+              "name": "North Carolina Militia",
+              "options": [
+                "small-militia",
+                "unreliable-militia",
+                "wavering-militia"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "rbr-brigade",
+          "name": "Lee's Legion",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant-Colonel Henry Lee"
+          },
+          "units": [
+            {
+              "unit": "rbr-continental-light",
+              "name": "Lee's Legion Infantry",
+              "options": [
+                "small-continental-light",
+                "sharpshooters-continental-light",
+                "morale-3-continental-light"
+              ]
+            },
+            {
+              "unit": "rbr-continental-light",
+              "name": "Lee's Legion Marksmen",
+              "options": [
+                "small-continental-light",
+                "morale-3-continental-light"
+              ]
+            },
+            {
+              "unit": "rbr-light-dragoons",
+              "name": "Lee's Legion Dragoons",
+              "options": [
+                "morale-3-light-dragoons"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
