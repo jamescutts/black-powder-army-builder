@@ -133,9 +133,7 @@ export default function HomePage() {
   const tally: HomeTally = {
     armies: rulesets.reduce((n, r) => n + r.armies, 0),
     rulesets: rulesets.length,
-    campaigns: playable.length,
     battles: fought.length,
-    forces: fought.reduce((n, b) => n + b.forces.length, 0),
   };
   // The app lists every army, book by book, to scroll through
   const allArmies = nations.map(toHomeArmy);

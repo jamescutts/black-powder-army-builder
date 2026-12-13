@@ -435,13 +435,12 @@ export interface HomeAnniversary {
   art?: HistoricalArt;
 }
 
-/** The site's holdings, for the Gazette's tally */
+/** The site's holdings, as the Gazette's notices quote them */
 export interface HomeTally {
   armies: number;
   rulesets: number;
-  campaigns: number;
+  /** Battles with forces */
   battles: number;
-  forces: number;
 }
 
 export interface HomeForcesEra {
@@ -683,17 +682,18 @@ const dayMonth = (a: HomeAnniversary, month: "short" | "long") =>
 function Almanac({ anniversaries, builtOn }: { anniversaries: HomeAnniversary[]; builtOn: string }) {
   const [today, setToday] = useState(() => new Date(builtOn));
   useEffect(() => setToday(new Date()), []);
-  const [first, ...rest] = nextAnniversaries(anniversaries, today, 4);
+  const [first, ...rest] = nextAnniversaries(anniversaries, today, 7);
   if (!first) return null;
   const isToday = (a: HomeAnniversary) => a.month === today.getMonth() && a.day === today.getDate();
   // Its anniversary this year, or next year's once this year's has passed
   const years = (a: HomeAnniversary) =>
     today.getFullYear() - a.year + (dayOfYear(a.month, a.day) < dayOfYear(today.getMonth(), today.getDate()) ? 1 : 0);
   return (
-    <section className="gazette-column" aria-labelledby="gazette-almanac-title">
+    <section className="gazette-column gazette-almanac" aria-labelledby="gazette-almanac-title">
       <h3 id="gazette-almanac-title" className="gazette-column-title">
         {isToday(first) ? "On this day" : "Anniversaries ahead"}
       </h3>
+      <div className="gazette-almanac-body">
       <Link href={first.href} className="gazette-almanac-lead">
         {first.art && (
           <span className="gazette-almanac-frame">
@@ -716,39 +716,18 @@ function Almanac({ anniversaries, builtOn }: { anniversaries: HomeAnniversary[];
           <li key={a.href}>
             <span className="gazette-almanac-date">{isToday(a) ? "Today" : dayMonth(a, "short")}</span>
             <Link href={a.href}>
-              {a.name}, {a.year}
+              <span className="gazette-almanac-row-name">
+                {a.name}, {a.year}
+              </span>
+              <span className="gazette-almanac-row-note">
+                {isToday(a) ? `${years(a)} years ago` : `${ordinal(years(a))} anniversary`} ·{" "}
+                {plural(a.forces, "force", "forces")}
+              </span>
             </Link>
           </li>
         ))}
       </ul>
-    </section>
-  );
-}
-
-/** The site's holdings, as a paper's table of figures */
-function Tally({ tally }: { tally: HomeTally }) {
-  const rows: [number, string, string][] = [
-    [tally.armies, "army lists", RULES_PATH],
-    [tally.rulesets, "rule sets", RULES_PATH],
-    [tally.campaigns, "campaigns", HISTORICAL_FORCES_PATH],
-    [tally.battles, "battles", HISTORICAL_FORCES_PATH],
-  ];
-  return (
-    <section className="gazette-column" aria-labelledby="gazette-tally-title">
-      <h3 id="gazette-tally-title" className="gazette-column-title">
-        By the numbers
-      </h3>
-      <div className="gazette-tally">
-        {rows.map(([n, label, href]) => (
-          <Link key={label} href={href}>
-            <span className="gazette-tally-figure">{count(n)}</span>
-            <span className="gazette-tally-label">{label}</span>
-          </Link>
-        ))}
       </div>
-      <p className="gazette-tally-total">
-        <span>{count(tally.forces)}</span> historical forces, each ready to open and field
-      </p>
     </section>
   );
 }
@@ -822,8 +801,8 @@ function AccountAdvert({ savedCount }: { savedCount: number }) {
 /**
  * What's new (data/news.ts) as a newspaper's front page, set apart from the paintings above it: a masthead dated
  * to the latest news, the newest entry with a painting as the lead story, and the next six as short despatches,
- * enough to fill the column beside it; under them the coming battle anniversaries, the site's figures and its
- * notices, and an advertisement for accounts across the foot.
+ * enough to fill the column beside it; under them the coming battle anniversaries, two columns wide, and the
+ * site's notices, and an advertisement for accounts across the foot.
  */
 function Gazette({
   anniversaries,
@@ -873,7 +852,6 @@ function Gazette({
       </div>
       <div className="gazette-strip">
         <Almanac anniversaries={anniversaries} builtOn={builtOn} />
-        <Tally tally={tally} />
         <Notices tally={tally} />
       </div>
       <AccountAdvert savedCount={savedCount} />
