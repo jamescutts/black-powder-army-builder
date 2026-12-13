@@ -3053,14 +3053,19 @@ a.app-list-row:active {
   text-decoration: none;
 }
 
+/* The painting grows to the height of the list beside it, so the two columns end level */
 .gazette-almanac-frame {
+  position: relative;
   display: block;
-  height: 150px;
+  flex: 1 0 auto;
+  min-height: 170px;
   margin-bottom: 6px;
   overflow: hidden;
 }
 
 .gazette-almanac-frame img {
+  position: absolute;
+  inset: 0;
   display: block;
   width: 100%;
   height: 100%;
@@ -3316,6 +3321,11 @@ a.app-list-row:active {
   .gazette-almanac-body {
     grid-template-columns: minmax(0, 1fr);
     gap: 14px;
+  }
+
+  .gazette-almanac-frame {
+    flex: none;
+    height: 190px;
   }
 
   .gazette-notices a {
