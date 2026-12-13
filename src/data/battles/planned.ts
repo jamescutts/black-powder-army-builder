@@ -634,58 +634,30 @@ omdurman.art = {
   "page": "https://commons.wikimedia.org/wiki/File:Richard_Caton_Woodville_(1856-1927)_-_The_Charge_of_the_21st_Lancers_at_the_Battle_of_Omdurman,_2_September_1898_-_WAG_152_-_Walker_Art_Gallery.jpg"
 };
 
-// The American War of Independence: still to come, as Black Powder's Rebellion! has scenarios but no points lists
+// The American War of Independence: the battles still to come (those of Revolution!'s scenarios have forces, from
+// scripts/forces/revolution.py)
 const AR = "american-revolution";
 
-export const bunkerHill = planned("bunker-hill", "Bunker Hill", "17 June 1775", AR,
-  "Howe's redcoats landed on the Charlestown peninsula and marched up against the rebels' redoubt on Breed's Hill; two assaults were shot to pieces before the third carried it at the bayonet, at a dreadful cost.");
-export const chattertonsHill = planned("chattertons-hill", "Chatterton's Hill", "28 October 1776", AR,
-  "Howe's British and Hessians forded the Bronx River and stormed the wooded hill on Washington's flank at White Plains, and the Continental army fell back north.");
 export const princeton = planned("princeton", "Princeton", "3 January 1777", AR,
   "Slipping away from Cornwallis at Trenton by night, Washington fell on Mawhood's brigade outside Princeton; Mercer was killed, but Washington rallied the militia and the British were broken.");
 export const hubbardton = planned("hubbardton", "Hubbardton", "7 July 1777", AR,
   "Fraser's advanced corps, chasing the garrison from Ticonderoga, caught its rearguard in the Vermont hills; the Green Mountain Boys and New Englanders fought hard until Riedesel's Germans came up.");
 export const bennington = planned("bennington", "Bennington", "16 August 1777", AR,
   "Baum's foraging column of Brunswickers, Loyalists and Indians was surrounded in its hilltop redoubts by Stark's New Hampshire militia, and Breymann's relief came up too late to save it.");
-export const brandywine = planned("brandywine", "Brandywine", "11 September 1777", AR,
-  "While Knyphausen held Washington's front at Chadds Ford, Howe and Cornwallis marched round his right and fell on it at Birmingham Meeting House; Philadelphia fell a fortnight later.");
-export const germantown = planned("germantown", "Germantown", "4 October 1777", AR,
-  "Washington's columns surprised Howe's camp at Germantown in the fog, but stalled round the stone walls of the Chew house and fell back in confusion.");
 export const bemisHeights = planned("bemis-heights", "Bemis Heights", "7 October 1777", AR,
   "Burgoyne's reconnaissance in force was driven back from the wheatfield by Morgan's riflemen and Gates's Continentals; Fraser fell, Arnold stormed Breymann's redoubt, and ten days later Burgoyne surrendered at Saratoga.");
-export const monmouth = planned("monmouth", "Monmouth Courthouse", "28 June 1778", AR,
-  "Washington's army, newly drilled at Valley Forge, caught Clinton's columns marching from Philadelphia to New York; Lee's advance fell back, but Washington rallied it and the armies fought through a scorching afternoon.");
 export const newport = planned("newport", "Newport", "29 August 1778", AR,
   "When the French fleet sailed away, Sullivan's Americans gave up the siege of Newport and fell back up Rhode Island; Pigot's British and Hessians followed and were held off by Greene's wing.");
-export const briarCreek = planned("briar-creek", "Briar Creek", "3 March 1779", AR,
-  "Prevost's brother Mark marched round Ashe's North Carolina militia camped by Briar Creek and fell on them from the rear; most of the militia ran without firing.");
-export const hangingRock = planned("hanging-rock", "Hanging Rock", "6 August 1780", AR,
-  "Sumter's Carolina partisans attacked the Loyalist post at Hanging Rock and routed much of it, before the plunder of the camp and the British regulars' stand broke up the attack.");
 export const camden = planned("camden", "Camden", "16 August 1780", AR,
   "Cornwallis's regulars attacked Gates's army at dawn; the Virginia and North Carolina militia ran at the first volley, and the Maryland and Delaware Continentals fought on alone until de Kalb fell.");
-export const cowpens = planned("cowpens", "Cowpens", "17 January 1781", AR,
-  "Morgan drew up militia, Continentals and Washington's dragoons in three lines in an open pasture; Tarleton's legion charged into them and was caught front and flank and destroyed.");
 export const weitzelsMill = planned("weitzels-mill", "Weitzel's Mill", "6 March 1781", AR,
   "Webster's brigade and Tarleton's legion fell on Otho Williams's light troops at a ford on Reedy Fork, and forced the crossing before Williams got clean away.");
-export const guilfordCourthouse = planned("guilford-courthouse", "Guilford Courthouse", "15 March 1781", AR,
-  "Greene drew up his army in three lines, as Morgan had at Cowpens, and Cornwallis's redcoats and Guards fought through all three; Cornwallis held the field, at a cost that ended his campaign in the Carolinas.");
-export const spencersOrdinary = planned("spencers-ordinary", "Spencer's Ordinary", "26 June 1781", AR,
-  "Simcoe's Queen's Rangers, foraging near Williamsburg, were caught at a tavern crossroads by Butler's riflemen and Lafayette's light troops, and fought their way clear.");
 export const eutawSprings = planned("eutaw-springs", "Eutaw Springs", "8 September 1781", AR,
   "Greene's attack drove Stewart's British through their camp, but his men fell to plundering it while the redcoats held a brick house and counter-attacked; the last great battle in the South.");
 export const gloucesterPoint = planned("gloucester-point", "Gloucester Point", "3 October 1781", AR,
   "Tarleton's dragoons, foraging from Gloucester across the York River from Yorktown, met Lauzun's French legion in a cavalry fight; the Virginia militia's volleys sent the British back into their lines.");
 
 // Paintings for the American War of Independence's battles still to come
-bunkerHill.art = {
-  "src": "/art/the-death-of-general-warren-at-the-battle-of-bunker-s-hill-960.jpg",
-  "title": "The Death of General Warren at the Battle of Bunker's Hill",
-  "artist": "John Trumbull",
-  "date": "1786",
-  "page": "https://commons.wikimedia.org/wiki/File:The_Death_of_General_Warren_at_the_Battle_of_Bunker%27s_Hill.jpg",
-  // Trim the gilt frame's edge
-  "crop": [1.5, 1.5, 1.5, 1.5]
-};
 princeton.art = {
   "src": "/art/the-death-of-general-mercer-at-the-battle-of-princeton-january-3-1777-960.jpg",
   "title": "The Death of General Mercer at the Battle of Princeton",
@@ -699,20 +671,6 @@ bennington.art = {
   "artist": "after Alonzo Chappel",
   "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Bennington_1777.jpeg"
 };
-brandywine.art = {
-  "src": "/art/battle-of-the-brandywine-f-c-yohn-drawn-by-f-c-yohn-lccn90713897-960.jpg",
-  "title": "The Battle of the Brandywine",
-  "artist": "Frederick Coffay Yohn",
-  "date": "1898",
-  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_the_Brandywine_-_F.C._Yohn_;_drawn_by_F.C._Yohn._LCCN90713897.jpg"
-};
-germantown.art = {
-  "src": "/art/edward-lamson-henry-the-attack-on-chew-s-house-during-the-battle-of-germantown-1777-1982-770-art-institute-of-chicago-960.jpg",
-  "title": "The Attack on Chew's House during the Battle of Germantown",
-  "artist": "Edward Lamson Henry",
-  "date": "1878",
-  "page": "https://commons.wikimedia.org/wiki/File:Edward_Lamson_Henry_-_The_Attack_on_Chew%27s_House_during_the_Battle_of_Germantown,_1777_-_1982.770_-_Art_Institute_of_Chicago.jpg"
-};
 bemisHeights.art = {
   "src": "/art/battle-of-saratoga-gen-arnold-wounded-in-the-attack-on-th-3990851016-960.jpg",
   "title": "General Arnold wounded in the attack on the Hessian redoubt",
@@ -720,13 +678,6 @@ bemisHeights.art = {
   "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Saratoga_-_Gen._Arnold_wounded_in_the_attack_on_th_-_(3990851016).jpg",
   // Trim the engraving's caption off the foot
   "crop": [0, 0, 0, 10]
-};
-monmouth.art = {
-  "src": "/art/washington-rallying-the-troops-at-monmouth-1857-leutze-960.jpg",
-  "title": "Washington Rallying the Troops at Monmouth",
-  "artist": "Emanuel Leutze",
-  "date": "1857",
-  "page": "https://commons.wikimedia.org/wiki/File:Washington_Rallying_the_Troops_at_Monmouth,_1857,_Leutze.jpg"
 };
 newport.art = {
   "src": "/art/battle-of-rhode-island-960.jpg",
@@ -744,19 +695,6 @@ camden.art = {
   "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Camden_-_death_of_De_Kalb_(NYPL_Hades-257486-EM15410).jpg",
   // The scan shows the book's page round the engraving and its caption
   "crop": [11, 4, 10, 30]
-};
-cowpens.art = {
-  "src": "/art/cowpens-960.jpg",
-  "title": "The Battle of Cowpens",
-  "artist": "William Ranney",
-  "date": "1845",
-  "page": "https://commons.wikimedia.org/wiki/File:Cowpens.jpg"
-};
-guilfordCourthouse.art = {
-  "src": "/art/battle-of-guilford-courthouse-15-march-1781-960.jpg",
-  "title": "The Battle of Guilford Courthouse",
-  "artist": "H. Charles McBarron",
-  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Guilford_Courthouse_15_March_1781.jpg"
 };
 eutawSprings.art = {
   "src": "/art/battle-of-eutaw-springs-nypl-hades-254180-478749-960.jpg",

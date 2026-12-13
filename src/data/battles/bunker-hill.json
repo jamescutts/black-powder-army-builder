@@ -1,0 +1,294 @@
+{
+  "id": "bunker-hill",
+  "name": "Bunker Hill",
+  "date": "17 June 1775",
+  "campaign": "american-revolution",
+  "art": {
+    "src": "/art/the-death-of-general-warren-at-the-battle-of-bunker-s-hill-960.jpg",
+    "title": "The Death of General Warren at the Battle of Bunker's Hill",
+    "artist": "John Trumbull",
+    "date": "1786",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Death_of_General_Warren_at_the_Battle_of_Bunker%27s_Hill.jpg",
+    "crop": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+    ]
+  },
+  "sides": {
+    "American": {
+      "commander": "William Prescott"
+    },
+    "British": {
+      "commander": "William Howe",
+      "portrait": {
+        "src": "/portraits/williamhowe1777colormezzotint-head-250.jpg",
+        "title": "Sir William Howe",
+        "artist": "Richard Purcell",
+        "page": "https://commons.wikimedia.org/wiki/File:WilliamHowe1777ColorMezzotint.jpeg",
+        "focus": "50% 50%",
+        "date": "1777"
+      }
+    }
+  },
+  "summary": "The rebels besieging Boston fortified Breed's Hill on the Charlestown peninsula overnight. Gage sent Howe across the river with the garrison's best battalions to drive them off; two assaults up the hill were shot to pieces before the third carried the redoubt at the bayonet, when the defenders' powder ran out. The British held the peninsula, at a cost of over a thousand men.",
+  "sources": [
+    {
+      "label": "Black Powder Epic Battles: Revolution! (Warlord Games), Battles of the Revolution: Bunker Hill"
+    },
+    {
+      "label": "Battle of Bunker Hill (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Bunker_Hill"
+    }
+  ],
+  "forces": [
+    {
+      "id": "bunker-hill-rebels",
+      "nationId": "ebr-continental",
+      "name": "The Rebels on the Charlestown Peninsula",
+      "side": "American",
+      "summary": "Massachusetts, Connecticut and New Hampshire militia dug in overnight on Breed's Hill, with more in the houses of Charlestown; behind their redoubt, flèches and rail fence they shot the first two British assaults to pieces before their powder ran out.",
+      "notes": [
+        "No rebel militia in this battle count as Wavering, so each has the list's Remove Wavering upgrade.",
+        "The three detachments in Charlestown are Tiny units in the scenario; the list has no Tiny infantry, so they're Small here.",
+        "The five Small militia companies arrive as reinforcements during the game.",
+        "There was no overall rebel commander: the scenario gives the command to Prescott.",
+        "Staff Ratings are the scenario's."
+      ],
+      "command": [
+        {
+          "unit": "ebc-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Colonel William Prescott"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ebc-brigade",
+          "name": "Prescott's Command",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Colonel William Prescott"
+          },
+          "units": [
+            {
+              "unit": "ebc-militia",
+              "name": "Connecticut Militia",
+              "options": [
+                "remove-wavering-militia"
+              ]
+            },
+            {
+              "unit": "ebc-militia",
+              "name": "Massachusetts Militia (1)",
+              "options": [
+                "remove-wavering-militia"
+              ]
+            },
+            {
+              "unit": "ebc-militia",
+              "name": "Massachusetts Militia (2)",
+              "options": [
+                "remove-wavering-militia"
+              ]
+            },
+            {
+              "unit": "ebc-militia",
+              "name": "New Hampshire Militia",
+              "options": [
+                "remove-wavering-militia"
+              ]
+            },
+            {
+              "unit": "ebc-light-art",
+              "name": "Massachusetts Artillery (4-pounders)"
+            },
+            {
+              "unit": "ebc-militia",
+              "name": "Massachusetts Militia detachment, Charlestown (1)",
+              "options": [
+                "small-militia",
+                "remove-wavering-militia"
+              ]
+            },
+            {
+              "unit": "ebc-militia",
+              "name": "Massachusetts Militia detachment, Charlestown (2)",
+              "options": [
+                "small-militia",
+                "remove-wavering-militia"
+              ]
+            },
+            {
+              "unit": "ebc-militia",
+              "name": "Massachusetts Militia detachment, Charlestown (3)",
+              "options": [
+                "small-militia",
+                "remove-wavering-militia"
+              ]
+            },
+            {
+              "unit": "ebc-militia",
+              "name": "Massachusetts Militia company (reinforcement) (1)",
+              "options": [
+                "small-militia",
+                "remove-wavering-militia"
+              ]
+            },
+            {
+              "unit": "ebc-militia",
+              "name": "Massachusetts Militia company (reinforcement) (2)",
+              "options": [
+                "small-militia",
+                "remove-wavering-militia"
+              ]
+            },
+            {
+              "unit": "ebc-militia",
+              "name": "Massachusetts Militia company (reinforcement) (3)",
+              "options": [
+                "small-militia",
+                "remove-wavering-militia"
+              ]
+            },
+            {
+              "unit": "ebc-militia",
+              "name": "Massachusetts Militia company (reinforcement) (4)",
+              "options": [
+                "small-militia",
+                "remove-wavering-militia"
+              ]
+            },
+            {
+              "unit": "ebc-militia",
+              "name": "Massachusetts Militia company (reinforcement) (5)",
+              "options": [
+                "small-militia",
+                "remove-wavering-militia"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bunker-hill-crown",
+      "nationId": "ebr-british",
+      "name": "Howe's Landing Force",
+      "side": "British",
+      "summary": "The battalions of the Boston garrison ferried across to the Charlestown peninsula, who went up the hill in close order three times; they took it, but lost nearly half their number.",
+      "notes": [
+        "Howe has his rules as a Commander of Note but the scenario's Staff Rating of 7, as do all the British generals here. He leads his own brigade; the scenario lets him be made the army's general, his brigade then led by a Staff Rating 7 commander.",
+        "All the British infantry have the Superbly Drilled rule, and may be given +1 Stamina.",
+        "Clinton's brigade arrives as reinforcements.",
+        "Staff Ratings are the scenario's."
+      ],
+      "portrait": {
+        "src": "/portraits/williamhowe1777colormezzotint-head-250.jpg",
+        "title": "Sir William Howe",
+        "artist": "Richard Purcell",
+        "page": "https://commons.wikimedia.org/wiki/File:WilliamHowe1777ColorMezzotint.jpeg",
+        "focus": "50% 50%",
+        "date": "1777"
+      },
+      "command": [
+        {
+          "unit": "ebb-cinc",
+          "variant": "Poor Commander (Staff Rating 7)",
+          "name": "Major-General William Howe"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ebb-brigade",
+          "name": "Howe's Brigade",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Major-General William Howe"
+          },
+          "units": [
+            {
+              "unit": "ebb-grenadiers",
+              "name": "Grenadier Battalion"
+            },
+            {
+              "unit": "ebb-light",
+              "name": "Light Infantry Battalion",
+              "options": [
+                "upgrade-to-elite-4-light"
+              ]
+            },
+            {
+              "unit": "ebb-line",
+              "name": "5th Foot"
+            },
+            {
+              "unit": "ebb-line",
+              "name": "52nd Foot"
+            },
+            {
+              "unit": "ebb-medium-art",
+              "name": "Royal Artillery (2-pounders)"
+            },
+            {
+              "unit": "ebb-howitzer",
+              "name": "Royal Artillery (howitzers)"
+            }
+          ]
+        },
+        {
+          "type": "ebb-brigade",
+          "name": "Pigot's Brigade",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Brigadier-General Robert Pigot"
+          },
+          "units": [
+            {
+              "unit": "ebb-line",
+              "name": "38th Foot"
+            },
+            {
+              "unit": "ebb-line",
+              "name": "43rd Foot"
+            },
+            {
+              "unit": "ebb-line",
+              "name": "47th Foot"
+            },
+            {
+              "unit": "ebb-line",
+              "name": "1st Marine Battalion"
+            },
+            {
+              "unit": "ebb-line",
+              "name": "Flank Battalion",
+              "options": [
+                "upgrade-to-steady-line"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ebb-brigade",
+          "name": "Clinton's Brigade (reinforcements)",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Major-General Henry Clinton"
+          },
+          "units": [
+            {
+              "unit": "ebb-line",
+              "name": "2nd Marine Battalion"
+            },
+            {
+              "unit": "ebb-line",
+              "name": "63rd Foot"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

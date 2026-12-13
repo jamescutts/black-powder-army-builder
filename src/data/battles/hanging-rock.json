@@ -1,0 +1,339 @@
+{
+  "id": "hanging-rock",
+  "name": "Hanging Rock",
+  "date": "6 August 1780",
+  "campaign": "american-revolution",
+  "sides": {
+    "British": {
+      "commander": "John Carden"
+    },
+    "American": {
+      "commander": "Thomas Sumter"
+    }
+  },
+  "summary": "After the fall of Charleston, Thomas Sumter's partisans struck at the British posts in the Carolina back country. At Hanging Rock his three columns surprised the Loyalist camp and routed Bryan's North Carolinians, but as they broke in among the tents many stopped to plunder, while the provincial regulars formed and held on; Sumter drew off with his prisoners and booty.",
+  "sources": [
+    {
+      "label": "Black Powder Epic Battles: Revolution! (Warlord Games), Battles of the Revolution: Hanging Rock"
+    },
+    {
+      "label": "Battle of Hanging Rock (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Hanging_Rock"
+    }
+  ],
+  "forces": [
+    {
+      "id": "hanging-rock-crown",
+      "nationId": "ebr-british",
+      "name": "The Hanging Rock Garrison",
+      "side": "British",
+      "summary": "The Loyalist provincials, militia and British Legion detachment camped at Hanging Rock, whose regulars held a hollow square in the camp after Bryan's militia had been routed.",
+      "notes": [
+        "Carden leads his own brigade as the army's commander. The book suggests reducing his Staff Rating to 7, as he seems to have lost his nerve.",
+        "Stewart's British Legion cavalry arrive as reinforcements.",
+        "Staff Ratings are the scenario's."
+      ],
+      "command": [
+        {
+          "unit": "ebb-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Major John Carden"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ebb-brigade",
+          "name": "Carden's Command",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major John Carden"
+          },
+          "units": [
+            {
+              "unit": "ebb-loyalist",
+              "name": "Prince of Wales' American Regiment (1)",
+              "options": [
+                "upgrade-to-first-fire-loyalist"
+              ]
+            },
+            {
+              "unit": "ebb-loyalist",
+              "name": "Prince of Wales' American Regiment (2)",
+              "options": [
+                "upgrade-to-first-fire-loyalist"
+              ]
+            },
+            {
+              "unit": "ebb-loyalist",
+              "name": "Prince of Wales' American Regiment (3)",
+              "options": [
+                "upgrade-to-first-fire-loyalist"
+              ]
+            },
+            {
+              "unit": "ebb-loyalist",
+              "name": "Prince of Wales' American Regiment (4)",
+              "options": [
+                "upgrade-to-first-fire-loyalist"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ebb-brigade",
+          "name": "Rousselet's Command",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Captain John Rousselet"
+          },
+          "units": [
+            {
+              "unit": "ebb-loyalist",
+              "name": "Royal North Carolina Regiment (1)",
+              "options": [
+                "upgrade-to-first-fire-loyalist"
+              ]
+            },
+            {
+              "unit": "ebb-loyalist",
+              "name": "Royal North Carolina Regiment (2)",
+              "options": [
+                "upgrade-to-first-fire-loyalist"
+              ]
+            },
+            {
+              "unit": "ebb-loyalist",
+              "name": "British Legion Infantry (1)",
+              "options": [
+                "upgrade-to-first-fire-loyalist"
+              ]
+            },
+            {
+              "unit": "ebb-loyalist",
+              "name": "British Legion Infantry (2)",
+              "options": [
+                "upgrade-to-first-fire-loyalist"
+              ]
+            },
+            {
+              "unit": "ebb-loyalist-militia",
+              "name": "Rugeley's North Carolina Loyalists"
+            },
+            {
+              "unit": "ebb-light-art",
+              "name": "Royal Artillery section"
+            }
+          ]
+        },
+        {
+          "type": "ebb-brigade",
+          "name": "Bryan's Loyalists",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Colonel Samuel Bryan"
+          },
+          "units": [
+            {
+              "unit": "ebb-loyalist-militia",
+              "name": "North Carolina Loyalists (1)"
+            },
+            {
+              "unit": "ebb-loyalist-militia",
+              "name": "North Carolina Loyalists (2)"
+            },
+            {
+              "unit": "ebb-loyalist-militia",
+              "name": "North Carolina Loyalists (3)"
+            },
+            {
+              "unit": "ebb-loyalist-militia",
+              "name": "North Carolina Loyalists (4)"
+            },
+            {
+              "unit": "ebb-loyalist-militia",
+              "name": "North Carolina Loyalists (5)"
+            },
+            {
+              "unit": "ebb-loyalist-militia",
+              "name": "North Carolina Loyalists (6)"
+            }
+          ]
+        },
+        {
+          "type": "ebb-brigade",
+          "name": "Stewart's Detachment (reinforcements)",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Captain Stewart"
+          },
+          "units": [
+            {
+              "unit": "ebb-light-cav",
+              "name": "British Legion Cavalry",
+              "options": [
+                "upgrade-to-ferocious-charge-light-cav"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hanging-rock-rebels",
+      "nationId": "ebr-continental",
+      "name": "Sumter's Partisans",
+      "side": "American",
+      "summary": "The Carolina militia Sumter led in three columns against the Loyalist camp, who routed Bryan's men and broke into the camp before plunder and the regulars' stand stopped them.",
+      "notes": [
+        "No rebel militia in this battle count as Wavering, so each has the list's Remove Wavering upgrade. They also have First Fire, which the list doesn't offer them, and become Poor Shooters once they have fired.",
+        "Davie's Light Dragoons have Ferocious Charge in the scenario, which the Continental list doesn't offer.",
+        "Staff Ratings are the scenario's."
+      ],
+      "command": [
+        {
+          "unit": "ebc-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Brigadier-General Thomas Sumter"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ebc-brigade",
+          "name": "Hill's Column",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Colonel William Hill"
+          },
+          "units": [
+            {
+              "unit": "ebc-militia",
+              "name": "South Carolina Militia (1)",
+              "options": [
+                "remove-wavering-militia"
+              ]
+            },
+            {
+              "unit": "ebc-militia",
+              "name": "South Carolina Militia (2)",
+              "options": [
+                "remove-wavering-militia"
+              ]
+            },
+            {
+              "unit": "ebc-militia",
+              "name": "South Carolina Militia (3)",
+              "options": [
+                "remove-wavering-militia"
+              ]
+            },
+            {
+              "unit": "ebc-militia",
+              "name": "South Carolina Militia (4)",
+              "options": [
+                "remove-wavering-militia"
+              ]
+            },
+            {
+              "unit": "ebc-militia",
+              "name": "South Carolina Militia (5)",
+              "options": [
+                "remove-wavering-militia"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ebc-brigade",
+          "name": "Irwin's Column",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Colonel Robert Irwin"
+          },
+          "units": [
+            {
+              "unit": "ebc-militia",
+              "name": "North Carolina Militia (1)",
+              "options": [
+                "remove-wavering-militia"
+              ]
+            },
+            {
+              "unit": "ebc-militia",
+              "name": "North Carolina Militia (2)",
+              "options": [
+                "remove-wavering-militia"
+              ]
+            },
+            {
+              "unit": "ebc-militia",
+              "name": "North Carolina Militia (3)",
+              "options": [
+                "remove-wavering-militia"
+              ]
+            },
+            {
+              "unit": "ebc-militia",
+              "name": "North Carolina Militia (4)",
+              "options": [
+                "remove-wavering-militia"
+              ]
+            },
+            {
+              "unit": "ebc-militia",
+              "name": "North Carolina Militia (5)",
+              "options": [
+                "remove-wavering-militia"
+              ]
+            },
+            {
+              "unit": "ebc-militia",
+              "name": "North Carolina Militia (6)",
+              "options": [
+                "remove-wavering-militia"
+              ]
+            },
+            {
+              "unit": "ebc-militia",
+              "name": "North Carolina Militia (7)",
+              "options": [
+                "remove-wavering-militia"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ebc-brigade",
+          "name": "Winn's Column",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major Richard Winn"
+          },
+          "units": [
+            {
+              "unit": "ebc-militia",
+              "name": "North Carolina Militia",
+              "options": [
+                "remove-wavering-militia"
+              ]
+            },
+            {
+              "unit": "ebc-militia",
+              "name": "South Carolina Militia",
+              "options": [
+                "remove-wavering-militia"
+              ]
+            },
+            {
+              "unit": "ebc-light-cav",
+              "name": "Davie's Light Dragoons"
+            },
+            {
+              "unit": "ebc-light",
+              "name": "Davie's Foot"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "id": "spencers-ordinary",
+  "name": "Spencer's Ordinary",
+  "date": "26 June 1781",
+  "campaign": "american-revolution",
+  "sides": {
+    "American": {
+      "commander": "Richard Butler"
+    },
+    "British": {
+      "commander": "John Graves Simcoe"
+    }
+  },
+  "summary": "Cornwallis had marched into Virginia and was falling back on Williamsburg, with Lafayette following. Simcoe's Queen's Rangers, out foraging, were caught at a tavern crossroads by Butler's Pennsylvanians and Virginia riflemen and Lafayette's light horse. Simcoe's dragoons charged and the Rangers fought back through the woods until the rebels drew off for fear of Cornwallis's army coming up; both sides claimed the day.",
+  "sources": [
+    {
+      "label": "Black Powder Epic Battles: Revolution! (Warlord Games), Battles of the Revolution: Spencer's Ordinary"
+    },
+    {
+      "label": "Battle of Spencer's Ordinary (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Spencer's_Ordinary"
+    }
+  ],
+  "forces": [
+    {
+      "id": "spencers-ordinary-rebels",
+      "nationId": "ebr-continental",
+      "name": "Lafayette's Light Troops",
+      "side": "American",
+      "summary": "Butler's Pennsylvanians, Gimat's light infantry, the Virginia riflemen and Armand's and the 1st Continental dragoons, sent ahead by Lafayette to catch Simcoe's foragers.",
+      "notes": [
+        "Butler leads his own brigade; the scenario lets him be made the army's general, his brigade then led by a Staff Rating 9 commander.",
+        "McPherson is Aggressive, and his dragoons have Ferocious Charge, which the Continental list doesn't offer.",
+        "Staff Ratings are the scenario's."
+      ],
+      "command": [
+        {
+          "unit": "ebc-cinc",
+          "variant": "Excellent Commander (Staff Rating 9)",
+          "name": "Colonel Richard Butler"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ebc-brigade",
+          "name": "Butler's Pennsylvanians",
+          "commander": {
+            "variant": "Excellent Commander (Staff Rating 9)",
+            "name": "Colonel Richard Butler"
+          },
+          "units": [
+            {
+              "unit": "ebc-continental",
+              "name": "2nd Pennsylvania Battalion (1)"
+            },
+            {
+              "unit": "ebc-continental",
+              "name": "2nd Pennsylvania Battalion (2)"
+            },
+            {
+              "unit": "ebc-continental",
+              "name": "2nd Pennsylvania Battalion (3)"
+            },
+            {
+              "unit": "ebc-continental",
+              "name": "2nd Pennsylvania Battalion (4)"
+            },
+            {
+              "unit": "ebc-continental",
+              "name": "2nd Pennsylvania Battalion (5)"
+            },
+            {
+              "unit": "ebc-continental",
+              "name": "2nd Pennsylvania Battalion (6)"
+            }
+          ]
+        },
+        {
+          "type": "ebc-brigade",
+          "name": "Gimat's Light Infantry",
+          "commander": {
+            "variant": "Excellent Commander (Staff Rating 9)",
+            "name": "Colonel Jean-Joseph de Gimat"
+          },
+          "units": [
+            {
+              "unit": "ebc-riflemen",
+              "name": "Light Infantry (1)"
+            },
+            {
+              "unit": "ebc-riflemen",
+              "name": "Light Infantry (2)"
+            },
+            {
+              "unit": "ebc-riflemen",
+              "name": "Light Infantry (3)"
+            },
+            {
+              "unit": "ebc-riflemen",
+              "name": "Light Infantry (4)"
+            }
+          ]
+        },
+        {
+          "type": "ebc-brigade",
+          "name": "Call's Riflemen",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major Richard Call"
+          },
+          "units": [
+            {
+              "unit": "ebc-riflemen",
+              "name": "Call's Virginia Rifles (1)"
+            },
+            {
+              "unit": "ebc-riflemen",
+              "name": "Call's Virginia Rifles (2)"
+            },
+            {
+              "unit": "ebc-riflemen",
+              "name": "Willis's Virginia Rifles (1)"
+            },
+            {
+              "unit": "ebc-riflemen",
+              "name": "Willis's Virginia Rifles (2)"
+            }
+          ]
+        },
+        {
+          "type": "ebc-brigade",
+          "name": "McPherson's Horse",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Major William McPherson"
+          },
+          "units": [
+            {
+              "unit": "ebc-light-cav-tiny",
+              "name": "1st Continental Light Dragoons (1)"
+            },
+            {
+              "unit": "ebc-light-cav-tiny",
+              "name": "1st Continental Light Dragoons (2)"
+            },
+            {
+              "unit": "ebc-light-cav-tiny",
+              "name": "1st Continental Light Dragoons (3)"
+            },
+            {
+              "unit": "ebc-light-cav-tiny",
+              "name": "Armand's Legion Cavalry (1)"
+            },
+            {
+              "unit": "ebc-light-cav-tiny",
+              "name": "Armand's Legion Cavalry (2)"
+            },
+            {
+              "unit": "ebc-light",
+              "name": "Armand's Legion Infantry"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spencers-ordinary-crown",
+      "nationId": "ebr-british",
+      "name": "Simcoe's Queen's Rangers",
+      "side": "British",
+      "summary": "The Queen's Rangers, horse and foot, with Ewald's jägers and Loyalists, foraging by Spencer's tavern when Butler's men caught them; Simcoe charged, rallied and fought his way back to Williamsburg.",
+      "notes": [
+        "All three British commanders are Aggressive.",
+        "The scenario fields the Queen's Rangers' eight companies as British Line Infantry.",
+        "The Hussars have Ferocious Charge, which the list's Tiny cavalry don't offer; the North Carolina Loyalists are Untested; and the gun's range is 24\".",
+        "Staff Ratings are the scenario's."
+      ],
+      "missing": [
+        {
+          "name": "Wagons",
+          "reason": "Simcoe's foraging train, which the scenario places on the table"
+        }
+      ],
+      "command": [
+        {
+          "unit": "ebb-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Lieutenant-Colonel John Graves Simcoe"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ebb-brigade",
+          "name": "Armstrong's Infantry",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major Richard Armstrong"
+          },
+          "units": [
+            {
+              "unit": "ebb-line",
+              "name": "Queen's American Rangers (1)"
+            },
+            {
+              "unit": "ebb-line",
+              "name": "Queen's American Rangers (2)"
+            },
+            {
+              "unit": "ebb-line",
+              "name": "Queen's American Rangers (3)"
+            },
+            {
+              "unit": "ebb-line",
+              "name": "Queen's American Rangers (4)"
+            },
+            {
+              "unit": "ebb-line",
+              "name": "Queen's American Rangers (5)"
+            },
+            {
+              "unit": "ebb-line",
+              "name": "Queen's American Rangers (6)"
+            },
+            {
+              "unit": "ebb-line",
+              "name": "Queen's American Rangers (7)"
+            },
+            {
+              "unit": "ebb-line",
+              "name": "Queen's American Rangers (8)"
+            },
+            {
+              "unit": "ebb-grenadiers",
+              "name": "Grenadier Company"
+            },
+            {
+              "unit": "ebb-light",
+              "name": "Light Company"
+            },
+            {
+              "unit": "ebb-highlanders",
+              "name": "Highland Company"
+            },
+            {
+              "unit": "ebb-light-art",
+              "name": "Artillery"
+            }
+          ]
+        },
+        {
+          "type": "ebb-brigade",
+          "name": "Schank's Cavalry",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Captain Schank"
+          },
+          "units": [
+            {
+              "unit": "ebb-light-cav-tiny",
+              "name": "Light Dragoons (1)"
+            },
+            {
+              "unit": "ebb-light-cav-tiny",
+              "name": "Light Dragoons (2)"
+            },
+            {
+              "unit": "ebb-light-cav-tiny",
+              "name": "Hussars (1)"
+            },
+            {
+              "unit": "ebb-light-cav-tiny",
+              "name": "Hussars (2)"
+            },
+            {
+              "unit": "ebb-mounted-rifles",
+              "name": "Mounted Riflemen"
+            }
+          ]
+        },
+        {
+          "type": "ebb-brigade",
+          "name": "Ewald's Command",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Captain Johann Ewald"
+          },
+          "units": [
+            {
+              "unit": "ebb-loyalist-rifles",
+              "name": "Jägers (1)"
+            },
+            {
+              "unit": "ebb-loyalist-rifles",
+              "name": "Jägers (2)"
+            },
+            {
+              "unit": "ebb-loyalist",
+              "name": "New York Volunteers (1)"
+            },
+            {
+              "unit": "ebb-loyalist",
+              "name": "New York Volunteers (2)"
+            },
+            {
+              "unit": "ebb-loyalist",
+              "name": "North Carolina Loyalists"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

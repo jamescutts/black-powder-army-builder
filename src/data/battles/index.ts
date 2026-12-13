@@ -10,6 +10,17 @@ import mobileBay from "./mobile-bay.json";
 import mountTabor from "./mount-tabor.json";
 import abukir1799 from "./abukir-1799.json";
 import canopus from "./canopus.json";
+// The American War of Independence, from Epic Battles: Revolution!'s scenarios (scripts/forces/revolution.py)
+import bunkerHill from "./bunker-hill.json";
+import chattertonsHill from "./chattertons-hill.json";
+import brandywine from "./brandywine.json";
+import germantown from "./germantown.json";
+import monmouth from "./monmouth.json";
+import briarCreek from "./briar-creek.json";
+import hangingRock from "./hanging-rock.json";
+import cowpens from "./cowpens.json";
+import guilfordCourthouse from "./guilford-courthouse.json";
+import spencersOrdinary from "./spencers-ordinary.json";
 import bailen from "./bailen.json";
 import berezina from "./berezina.json";
 import borodino from "./borodino.json";
@@ -211,23 +222,13 @@ import {
   eupatoria,
   chernaya,
   malakoff,
-  bunkerHill,
-  chattertonsHill,
   princeton,
   hubbardton,
   bennington,
-  brandywine,
-  germantown,
   bemisHeights,
-  monmouth,
   newport,
-  briarCreek,
-  hangingRock,
   camden,
-  cowpens,
   weitzelsMill,
-  guilfordCourthouse,
-  spencersOrdinary,
   eutawSprings,
   gloucesterPoint,
 } from "./planned";
@@ -378,10 +379,10 @@ const allCampaigns: HistoricalCampaign[] = [
     summary:
       "The British and French East India companies fought for the Carnatic through rival princes, with sepoys trained in the European way. Clive held Arcot and beat the Nawab of Bengal at Plassey, and Eyre Coote's victory at Wandiwash ended French hopes in India.",
   },
-  // Rebellion!'s lists are built from its scenarios' stats; its battles' forces are still to come
+  // Rebellion!'s lists are built from its scenarios' stats; the forces are Revolution!'s, from its scenarios
   {
     id: "american-revolution",
-    supplements: ["rebellion"],
+    supplements: ["rebellion", "epic-battles-revolution"],
     name: "The American War of Independence",
     dates: "1775–1783",
     art: {
@@ -749,23 +750,23 @@ export const eras: (HistoricalEra & { campaigns: HistoricalCampaign[] })[] = all
 // Every battle, in the order fought: those with forces written, and those still to come (planned.ts)
 const allBattles: HistoricalBattle[] = [
   // The American War of Independence
-  bunkerHill,
-  chattertonsHill,
+  bunkerHill as HistoricalBattle,
+  chattertonsHill as HistoricalBattle,
   princeton,
   hubbardton,
   bennington,
-  brandywine,
-  germantown,
+  brandywine as HistoricalBattle,
+  germantown as HistoricalBattle,
   bemisHeights,
-  monmouth,
+  monmouth as HistoricalBattle,
   newport,
-  briarCreek,
-  hangingRock,
+  briarCreek as HistoricalBattle,
+  hangingRock as HistoricalBattle,
   camden,
-  cowpens,
+  cowpens as HistoricalBattle,
   weitzelsMill,
-  guilfordCourthouse,
-  spencersOrdinary,
+  guilfordCourthouse as HistoricalBattle,
+  spencersOrdinary as HistoricalBattle,
   eutawSprings,
   gloucesterPoint,
   // The Campaign in Egypt and Syria

@@ -1,0 +1,298 @@
+{
+  "id": "guilford-courthouse",
+  "name": "Guilford Courthouse",
+  "date": "15 March 1781",
+  "campaign": "american-revolution",
+  "art": {
+    "src": "/art/battle-of-guilford-courthouse-15-march-1781-960.jpg",
+    "title": "The Battle of Guilford Courthouse",
+    "artist": "H. Charles McBarron",
+    "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Guilford_Courthouse_15_March_1781.jpg"
+  },
+  "sides": {
+    "British": {
+      "commander": "Charles, Earl Cornwallis",
+      "portrait": {
+        "src": "/portraits/charles-cornwallis-1st-marquess-cornwallis-head-250.jpg",
+        "title": "Charles, Earl Cornwallis",
+        "artist": "Thomas Gainsborough",
+        "page": "https://commons.wikimedia.org/wiki/File:Charles_Cornwallis%2C_1st_Marquess_Cornwallis.png",
+        "focus": "50% 50%",
+        "date": "1783"
+      }
+    },
+    "American": {
+      "commander": "Nathanael Greene",
+      "portrait": {
+        "src": "/portraits/nathanael-greene-by-john-trumbull-1792-cropped-250.jpg",
+        "title": "Nathanael Greene",
+        "artist": "John Trumbull",
+        "page": "https://commons.wikimedia.org/wiki/File:Nathanael_Greene_by_John_Trumbull_1792_%28cropped%29.jpeg",
+        "focus": "50% 30%",
+        "date": "1792"
+      }
+    }
+  },
+  "summary": "Having led Cornwallis on a long chase to the Dan, Greene turned and offered battle at Guilford Courthouse, drawing up his army in three lines as Morgan had at Cowpens. Cornwallis's regulars fought through the militia of the first two lines and met the Continentals at the courthouse, where Cornwallis fired grapeshot into the mêlée to stop the 2nd Maryland. Greene withdrew in good order; Cornwallis held the field, but had lost a quarter of his army, and marched away to the coast.",
+  "sources": [
+    {
+      "label": "Black Powder Epic Battles: Revolution! (Warlord Games), Battles of the Revolution: Guilford Courthouse"
+    },
+    {
+      "label": "Battle of Guilford Court House (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Guilford_Court_House"
+    }
+  ],
+  "forces": [
+    {
+      "id": "guilford-courthouse-crown",
+      "nationId": "ebr-british",
+      "name": "Cornwallis's Army",
+      "side": "British",
+      "summary": "Cornwallis's redcoats, Guards and Germans, worn down by the chase across North Carolina, who fought through Greene's three lines and held the field.",
+      "notes": [
+        "The scenario fields the two Guards battalions as British Line Infantry.",
+        "Staff Ratings are the scenario's."
+      ],
+      "portrait": {
+        "src": "/portraits/charles-cornwallis-1st-marquess-cornwallis-head-250.jpg",
+        "title": "Charles, Earl Cornwallis",
+        "artist": "Thomas Gainsborough",
+        "page": "https://commons.wikimedia.org/wiki/File:Charles_Cornwallis%2C_1st_Marquess_Cornwallis.png",
+        "focus": "50% 50%",
+        "date": "1783"
+      },
+      "command": [
+        {
+          "unit": "ebb-cinc",
+          "variant": "Lieutenant-General Charles, Earl Cornwallis (Staff Rating 9)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ebb-brigade",
+          "name": "Webster's Brigade",
+          "commander": {
+            "variant": "Excellent Commander (Staff Rating 9)",
+            "name": "Lieutenant-Colonel James Webster"
+          },
+          "units": [
+            {
+              "unit": "ebb-line",
+              "name": "23rd Foot"
+            },
+            {
+              "unit": "ebb-line",
+              "name": "33rd Foot"
+            },
+            {
+              "unit": "ebb-light",
+              "name": "Guards Light Infantry"
+            },
+            {
+              "unit": "ebb-jagers",
+              "name": "Ansbach-Bayreuth Jägers"
+            },
+            {
+              "unit": "ebb-medium-art",
+              "name": "McLeod's Royal Artillery"
+            },
+            {
+              "unit": "ebb-light-art",
+              "name": "O'Hara's Royal Artillery"
+            }
+          ]
+        },
+        {
+          "type": "ebb-brigade",
+          "name": "Leslie's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major-General Alexander Leslie"
+          },
+          "units": [
+            {
+              "unit": "ebb-line",
+              "name": "2nd Battalion, 71st Foot"
+            },
+            {
+              "unit": "ebb-hessian",
+              "name": "Musketeer Regiment von Bose"
+            }
+          ]
+        },
+        {
+          "type": "ebb-brigade",
+          "name": "O'Hara's Guards",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Brigadier-General Charles O'Hara"
+          },
+          "units": [
+            {
+              "unit": "ebb-line",
+              "name": "1st Guards Battalion"
+            },
+            {
+              "unit": "ebb-line",
+              "name": "2nd Guards Battalion"
+            },
+            {
+              "unit": "ebb-grenadiers",
+              "name": "Guards Grenadiers"
+            },
+            {
+              "unit": "ebb-light-cav-tiny",
+              "name": "Tarleton's British Legion Cavalry"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "guilford-courthouse-rebels",
+      "nationId": "ebr-continental",
+      "name": "Greene's Army",
+      "side": "American",
+      "summary": "Greene's three lines: North Carolina militia behind a rail fence, Virginia militia in the woods, and the Continentals on the rise by the courthouse, with Lee's and Washington's horse on the flanks.",
+      "notes": [
+        "The scenario gives Greene no Staff Rating; he's rated 8 here.",
+        "Staff Ratings are the scenario's."
+      ],
+      "command": [
+        {
+          "unit": "ebc-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Major-General Nathanael Greene"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ebc-brigade",
+          "name": "Eaton's and Butler's Militia",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Brigadier-Generals Thomas Eaton and John Butler"
+          },
+          "units": [
+            {
+              "unit": "ebc-militia",
+              "name": "North Carolina Militia (1)"
+            },
+            {
+              "unit": "ebc-militia",
+              "name": "North Carolina Militia (2)"
+            },
+            {
+              "unit": "ebc-militia",
+              "name": "North Carolina Militia (3)"
+            },
+            {
+              "unit": "ebc-militia",
+              "name": "North Carolina Militia (4)"
+            }
+          ]
+        },
+        {
+          "type": "ebc-brigade",
+          "name": "Stevens's Brigade",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Brigadier-General Edward Stevens"
+          },
+          "units": [
+            {
+              "unit": "ebc-militia",
+              "name": "Virginia Militia",
+              "options": [
+                "remove-wavering-militia"
+              ]
+            },
+            {
+              "unit": "ebc-riflemen",
+              "name": "Campbell's Virginia Rifles"
+            },
+            {
+              "unit": "ebc-light-cav",
+              "name": "Lee's Legion Cavalry"
+            },
+            {
+              "unit": "ebc-riflemen",
+              "name": "Lee's Legion Infantry"
+            }
+          ]
+        },
+        {
+          "type": "ebc-brigade",
+          "name": "Lawson's Brigade",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Brigadier-General Robert Lawson"
+          },
+          "units": [
+            {
+              "unit": "ebc-militia",
+              "name": "Virginia Militia"
+            },
+            {
+              "unit": "ebc-riflemen",
+              "name": "Lynch's Virginia Rifles"
+            },
+            {
+              "unit": "ebc-light-cav",
+              "name": "Washington's Cavalry"
+            },
+            {
+              "unit": "ebc-riflemen",
+              "name": "Kirkwood's Light Infantry"
+            }
+          ]
+        },
+        {
+          "type": "ebc-brigade",
+          "name": "Williams's Marylanders",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Colonel Otho Williams"
+          },
+          "units": [
+            {
+              "unit": "ebc-elite",
+              "name": "1st Maryland Regiment"
+            },
+            {
+              "unit": "ebc-continental",
+              "name": "2nd Maryland Regiment"
+            },
+            {
+              "unit": "ebc-medium-art",
+              "name": "Singleton's Artillery"
+            }
+          ]
+        },
+        {
+          "type": "ebc-brigade",
+          "name": "Huger's Virginians",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Brigadier-General Isaac Huger"
+          },
+          "units": [
+            {
+              "unit": "ebc-elite",
+              "name": "4th Virginia Regiment"
+            },
+            {
+              "unit": "ebc-continental",
+              "name": "5th Virginia Regiment"
+            },
+            {
+              "unit": "ebc-medium-art",
+              "name": "Finley's Artillery"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

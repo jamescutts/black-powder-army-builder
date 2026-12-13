@@ -1,0 +1,272 @@
+{
+  "id": "briar-creek",
+  "name": "Briar Creek",
+  "date": "3 March 1779",
+  "campaign": "american-revolution",
+  "sides": {
+    "British": {
+      "commander": "Mark Prevost"
+    },
+    "American": {
+      "commander": "John Ashe"
+    }
+  },
+  "summary": "Ashe's North Carolina militia had crossed into Georgia to threaten Augusta and camped by Briar Creek, whose bridge the British had broken. Mark Prevost marched round them and fell on the camp from the rear; most of the militia fled without firing, and only Elbert's Georgians stood, until they were overwhelmed. Georgia stayed in British hands.",
+  "sources": [
+    {
+      "label": "Black Powder Epic Battles: Revolution! (Warlord Games), Battles of the Revolution: Briar Creek"
+    },
+    {
+      "label": "Battle of Brier Creek (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Brier_Creek"
+    }
+  ],
+  "forces": [
+    {
+      "id": "briar-creek-crown",
+      "nationId": "ebr-british",
+      "name": "Prevost's Column",
+      "side": "British",
+      "summary": "Mark Prevost's regulars, Highlanders and Loyalists, who marched fifty miles round the rebel camp and fell on it from behind.",
+      "notes": [
+        "Prevost leads his own brigade; the scenario lets him be made the army's general, his brigade then led by a Staff Rating 8 commander.",
+        "The 60th's grenadiers are treated as British Line Infantry, not grenadiers.",
+        "Staff Ratings are the scenario's."
+      ],
+      "command": [
+        {
+          "unit": "ebb-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Lieutenant-Colonel Mark Prevost"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ebb-brigade",
+          "name": "Prevost's Command",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant-Colonel Mark Prevost"
+          },
+          "units": [
+            {
+              "unit": "ebb-line",
+              "name": "Grenadiers, 60th Foot (1)"
+            },
+            {
+              "unit": "ebb-line",
+              "name": "Grenadiers, 60th Foot (2)"
+            },
+            {
+              "unit": "ebb-loyalist-cav",
+              "name": "Georgia Dragoons"
+            }
+          ]
+        },
+        {
+          "type": "ebb-brigade",
+          "name": "Maitland's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant-Colonel John Maitland"
+          },
+          "units": [
+            {
+              "unit": "ebb-line",
+              "name": "2nd Battalion, 71st Foot (1)"
+            },
+            {
+              "unit": "ebb-line",
+              "name": "2nd Battalion, 71st Foot (2)"
+            },
+            {
+              "unit": "ebb-line",
+              "name": "2nd Battalion, 71st Foot (3)"
+            },
+            {
+              "unit": "ebb-line",
+              "name": "2nd Battalion, 71st Foot (4)"
+            },
+            {
+              "unit": "ebb-light",
+              "name": "Light Infantry, 71st Foot"
+            },
+            {
+              "unit": "ebb-medium-art",
+              "name": "Loyalist Artillery"
+            }
+          ]
+        },
+        {
+          "type": "ebb-brigade",
+          "name": "Brown's Loyalists",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant-Colonel Thomas Brown"
+          },
+          "units": [
+            {
+              "unit": "ebb-loyalist",
+              "name": "South Carolina Loyalists (1)"
+            },
+            {
+              "unit": "ebb-loyalist",
+              "name": "South Carolina Loyalists (2)"
+            },
+            {
+              "unit": "ebb-loyalist",
+              "name": "South Carolina Loyalists (3)"
+            },
+            {
+              "unit": "ebb-loyalist",
+              "name": "South Carolina Loyalists (4)"
+            },
+            {
+              "unit": "ebb-loyalist-rifles",
+              "name": "Brown's King's Rangers"
+            },
+            {
+              "unit": "ebb-loyalist-cav",
+              "name": "Florida Rangers"
+            },
+            {
+              "unit": "ebb-loyalist-cav",
+              "name": "Hamilton's Light Horse"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "briar-creek-rebels",
+      "nationId": "ebr-continental",
+      "name": "Ashe's Camp",
+      "side": "American",
+      "summary": "North Carolina and Georgia militia camped by the broken bridge over Briar Creek; most ran without firing, while Elbert's Georgia Continentals and militia stood and were overwhelmed.",
+      "notes": [
+        "Ashe leads his own brigade; the scenario lets him be made the army's general, his brigade then led by a Staff Rating 8 commander.",
+        "Every rebel militia unit but the Georgia Militia is Wavering.",
+        "Lytle's North Carolina Light Infantry arrive as reinforcements; they're treated as average Continental Infantry.",
+        "Staff Ratings are the scenario's."
+      ],
+      "command": [
+        {
+          "unit": "ebc-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Major-General John Ashe"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ebc-brigade",
+          "name": "Ashe's Command",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major-General John Ashe"
+          },
+          "units": [
+            {
+              "unit": "ebc-mounted-militia",
+              "name": "Georgia Horse Rangers"
+            }
+          ]
+        },
+        {
+          "type": "ebc-brigade",
+          "name": "Elbert's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Brigadier-General Samuel Elbert"
+          },
+          "units": [
+            {
+              "unit": "ebc-elite",
+              "name": "Georgia Continentals"
+            },
+            {
+              "unit": "ebc-militia",
+              "name": "Georgia Militia",
+              "options": [
+                "remove-wavering-militia"
+              ]
+            },
+            {
+              "unit": "ebc-light-art",
+              "name": "Artillery"
+            }
+          ]
+        },
+        {
+          "type": "ebc-brigade",
+          "name": "Young's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant-Colonel Henry Young"
+          },
+          "units": [
+            {
+              "unit": "ebc-militia",
+              "name": "North Carolina Militia (1)"
+            },
+            {
+              "unit": "ebc-militia",
+              "name": "North Carolina Militia (2)"
+            },
+            {
+              "unit": "ebc-militia",
+              "name": "North Carolina Militia (3)"
+            },
+            {
+              "unit": "ebc-militia",
+              "name": "North Carolina Militia (4)"
+            }
+          ]
+        },
+        {
+          "type": "ebc-brigade",
+          "name": "Bryant's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "General William Bryant"
+          },
+          "units": [
+            {
+              "unit": "ebc-militia",
+              "name": "North Carolina Militia (1)"
+            },
+            {
+              "unit": "ebc-militia",
+              "name": "North Carolina Militia (2)"
+            },
+            {
+              "unit": "ebc-militia",
+              "name": "North Carolina Militia (3)"
+            },
+            {
+              "unit": "ebc-militia",
+              "name": "North Carolina Militia (4)"
+            }
+          ]
+        },
+        {
+          "type": "ebc-brigade",
+          "name": "Lytle's Light Infantry (reinforcements)",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant-Colonel Archibald Lytle"
+          },
+          "units": [
+            {
+              "unit": "ebc-continental",
+              "name": "North Carolina Light Infantry (1)"
+            },
+            {
+              "unit": "ebc-continental",
+              "name": "North Carolina Light Infantry (2)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

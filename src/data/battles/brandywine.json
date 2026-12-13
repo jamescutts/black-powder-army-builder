@@ -1,0 +1,321 @@
+{
+  "id": "brandywine",
+  "name": "Brandywine",
+  "date": "11 September 1777",
+  "campaign": "american-revolution",
+  "art": {
+    "src": "/art/battle-of-the-brandywine-f-c-yohn-drawn-by-f-c-yohn-lccn90713897-960.jpg",
+    "title": "The Battle of the Brandywine",
+    "artist": "Frederick Coffay Yohn",
+    "date": "1898",
+    "page": "https://commons.wikimedia.org/wiki/File:Battle_of_the_Brandywine_-_F.C._Yohn_;_drawn_by_F.C._Yohn._LCCN90713897.jpg"
+  },
+  "sides": {
+    "American": {
+      "commander": "George Washington",
+      "portrait": {
+        "src": "/portraits/gilbert-stuart-williamstown-portrait-of-george-washington-250.jpg",
+        "title": "George Washington",
+        "artist": "Gilbert Stuart",
+        "page": "https://commons.wikimedia.org/wiki/File:Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg",
+        "focus": "50% 24%",
+        "date": "1803"
+      }
+    },
+    "British": {
+      "commander": "William Howe",
+      "portrait": {
+        "src": "/portraits/williamhowe1777colormezzotint-head-250.jpg",
+        "title": "Sir William Howe",
+        "artist": "Richard Purcell",
+        "page": "https://commons.wikimedia.org/wiki/File:WilliamHowe1777ColorMezzotint.jpeg",
+        "focus": "50% 50%",
+        "date": "1777"
+      }
+    }
+  },
+  "summary": "Howe landed at the head of the Chesapeake and marched on Philadelphia; Washington stood behind Brandywine Creek to stop him. While Knyphausen held the rebels' attention at Chadds Ford, Howe and Cornwallis marched round their right by the upper fords and fell on it at Birmingham Meeting House. The Continentals faced about and fought hard, but were driven back on both fronts, and Philadelphia fell a fortnight later.",
+  "sources": [
+    {
+      "label": "Black Powder Epic Battles: Revolution! (Warlord Games), Battles of the Revolution: Brandywine"
+    },
+    {
+      "label": "Battle of Brandywine (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Brandywine"
+    }
+  ],
+  "forces": [
+    {
+      "id": "brandywine-rebels",
+      "nationId": "ebr-continental",
+      "name": "Washington's Army",
+      "side": "American",
+      "summary": "The Continental army behind the Brandywine, watching the fords at Chadds Ford, whose right was turned by Howe's march round the upper fords; Sullivan's, Stephen's and Alexander's divisions faced about at Birmingham Meeting House while Greene held the road behind them.",
+      "notes": [
+        "Every rebel commander's Staff Rating changes through the game: 6 on the first turn, 7 on the second and 8 thereafter. The brigade commanders are shown at 8; Washington has his own rules as a Commander of Note.",
+        "Staff Ratings are the scenario's."
+      ],
+      "command": [
+        {
+          "unit": "ebc-cinc",
+          "variant": "General George Washington (Staff Rating 7-9, rolled)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ebc-brigade",
+          "name": "Nash's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Brigadier-General Francis Nash"
+          },
+          "units": [
+            {
+              "unit": "ebc-continental",
+              "name": "North Carolina Continental Brigade"
+            },
+            {
+              "unit": "ebc-light-cav",
+              "name": "1st and 2nd Continental Light Dragoons"
+            },
+            {
+              "unit": "ebc-light-cav",
+              "name": "3rd and 4th Continental Light Dragoons"
+            }
+          ]
+        },
+        {
+          "type": "ebc-brigade",
+          "name": "Greene's Division",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major-General Nathanael Greene"
+          },
+          "units": [
+            {
+              "unit": "ebc-continental",
+              "name": "1st Virginia Continental Brigade"
+            },
+            {
+              "unit": "ebc-continental",
+              "name": "2nd Virginia Continental Brigade"
+            }
+          ]
+        },
+        {
+          "type": "ebc-brigade",
+          "name": "Wayne's Division",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Brigadier-General Anthony Wayne"
+          },
+          "units": [
+            {
+              "unit": "ebc-continental",
+              "name": "1st Pennsylvania Continental Brigade"
+            },
+            {
+              "unit": "ebc-continental",
+              "name": "2nd Pennsylvania Continental Brigade"
+            },
+            {
+              "unit": "ebc-light",
+              "name": "Maxwell's Light Infantry"
+            }
+          ]
+        },
+        {
+          "type": "ebc-brigade",
+          "name": "Armstrong's Militia",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major-General John Armstrong"
+          },
+          "units": [
+            {
+              "unit": "ebc-militia",
+              "name": "1st Pennsylvania Militia Brigade"
+            },
+            {
+              "unit": "ebc-militia",
+              "name": "2nd Pennsylvania Militia Brigade"
+            }
+          ]
+        },
+        {
+          "type": "ebc-brigade",
+          "name": "Stephen's Division",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major-General Adam Stephen"
+          },
+          "units": [
+            {
+              "unit": "ebc-continental",
+              "name": "3rd Virginia Continental Brigade"
+            },
+            {
+              "unit": "ebc-continental",
+              "name": "4th Virginia Continental Brigade"
+            }
+          ]
+        },
+        {
+          "type": "ebc-brigade",
+          "name": "Sullivan's Division",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major-General John Sullivan"
+          },
+          "units": [
+            {
+              "unit": "ebc-elite",
+              "name": "1st Maryland Continental Brigade"
+            },
+            {
+              "unit": "ebc-elite",
+              "name": "2nd Maryland Continental Brigade"
+            },
+            {
+              "unit": "ebc-continental",
+              "name": "Hazen's Canadian Regiment",
+              "options": [
+                "small-continental"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ebc-brigade",
+          "name": "Alexander's Division",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major-General William Alexander, Lord Stirling"
+          },
+          "units": [
+            {
+              "unit": "ebc-continental",
+              "name": "3rd Pennsylvania Continental Brigade"
+            },
+            {
+              "unit": "ebc-continental",
+              "name": "New Jersey Continental Brigade",
+              "options": [
+                "small-continental"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "brandywine-crown",
+      "nationId": "ebr-british",
+      "name": "Howe's Army",
+      "side": "British",
+      "summary": "Cornwallis's column, which marched seventeen miles round Washington's right to fall on it at Birmingham Meeting House, and Knyphausen's, which held the rebels' attention at Chadds Ford and then crossed.",
+      "notes": [
+        "The scenario's 16th Light Dragoon detachment in Cornwallis's column is a Small unit; the list's Regular Light Cavalry already are.",
+        "Staff Ratings are the scenario's."
+      ],
+      "portrait": {
+        "src": "/portraits/williamhowe1777colormezzotint-head-250.jpg",
+        "title": "Sir William Howe",
+        "artist": "Richard Purcell",
+        "page": "https://commons.wikimedia.org/wiki/File:WilliamHowe1777ColorMezzotint.jpeg",
+        "focus": "50% 50%",
+        "date": "1777"
+      },
+      "command": [
+        {
+          "unit": "ebb-cinc",
+          "variant": "Lieutenant-General Sir William Howe (Staff Rating 9)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ebb-brigade",
+          "name": "Cornwallis's Column",
+          "commander": {
+            "variant": "Lieutenant-General Charles, Earl Cornwallis (Staff Rating 9)"
+          },
+          "units": [
+            {
+              "unit": "ebb-light-cav",
+              "name": "16th Light Dragoons (detachment)"
+            },
+            {
+              "unit": "ebb-jagers",
+              "name": "Hessian Jägers"
+            },
+            {
+              "unit": "ebb-guards",
+              "name": "Brigade of Guards"
+            },
+            {
+              "unit": "ebb-grenadiers",
+              "name": "British Grenadiers"
+            },
+            {
+              "unit": "ebb-light",
+              "name": "British Light Infantry",
+              "options": [
+                "upgrade-to-elite-4-light"
+              ]
+            },
+            {
+              "unit": "ebb-line",
+              "name": "Grey's Brigade"
+            },
+            {
+              "unit": "ebb-line",
+              "name": "Agnew's Brigade"
+            },
+            {
+              "unit": "ebb-hessian-grenadiers",
+              "name": "Hessian Grenadiers"
+            }
+          ]
+        },
+        {
+          "type": "ebb-brigade",
+          "name": "Knyphausen's Column",
+          "commander": {
+            "variant": "Excellent Commander (Staff Rating 9)",
+            "name": "Lieutenant-General Wilhelm von Knyphausen"
+          },
+          "units": [
+            {
+              "unit": "ebb-light-cav",
+              "name": "16th Light Dragoons (detachment)"
+            },
+            {
+              "unit": "ebb-loyalist-rifles",
+              "name": "Ferguson's Riflemen"
+            },
+            {
+              "unit": "ebb-loyalist",
+              "name": "Queen's American Rangers"
+            },
+            {
+              "unit": "ebb-line",
+              "name": "Vaughan's Brigade"
+            },
+            {
+              "unit": "ebb-line",
+              "name": "Grant's Brigade"
+            },
+            {
+              "unit": "ebb-line",
+              "name": "Reserve Brigade"
+            },
+            {
+              "unit": "ebb-hessian",
+              "name": "Stirn's Brigade"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

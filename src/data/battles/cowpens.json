@@ -1,0 +1,234 @@
+{
+  "id": "cowpens",
+  "name": "Cowpens",
+  "date": "17 January 1781",
+  "campaign": "american-revolution",
+  "art": {
+    "src": "/art/cowpens-960.jpg",
+    "title": "The Battle of Cowpens",
+    "artist": "William Ranney",
+    "date": "1845",
+    "page": "https://commons.wikimedia.org/wiki/File:Cowpens.jpg"
+  },
+  "sides": {
+    "British": {
+      "commander": "Banastre Tarleton",
+      "portrait": {
+        "src": "/portraits/banastre-tarleton-by-joshua-reynolds-cropped-head-250.jpg",
+        "title": "Banastre Tarleton",
+        "artist": "Joshua Reynolds",
+        "page": "https://commons.wikimedia.org/wiki/File:Banastre-Tarleton-by-Joshua-Reynolds_%28cropped%29.jpg",
+        "focus": "50% 50%",
+        "date": "1782"
+      }
+    },
+    "American": {
+      "commander": "Daniel Morgan",
+      "portrait": {
+        "src": "/portraits/danielmorgan-250.jpg",
+        "title": "Daniel Morgan",
+        "artist": "Charles Willson Peale",
+        "page": "https://commons.wikimedia.org/wiki/File:DanielMorgan.jpeg",
+        "focus": "50% 36%",
+        "date": "c. 1794"
+      }
+    }
+  },
+  "summary": "Greene split his army and sent Morgan west; Cornwallis sent Tarleton after him. Morgan turned at the Cowpens and drew up in three lines: riflemen, then militia told to fire twice and fall back, then the Continentals, with Washington's cavalry behind. Tarleton charged straight in, and as the militia fell back his men surged after them into the Continentals' volleys and bayonets and Washington's dragoons; his column was destroyed.",
+  "sources": [
+    {
+      "label": "Black Powder Epic Battles: Revolution! (Warlord Games), Battles of the Revolution: Cowpens"
+    },
+    {
+      "label": "Battle of Cowpens (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Cowpens"
+    }
+  ],
+  "forces": [
+    {
+      "id": "cowpens-crown",
+      "nationId": "ebr-british",
+      "name": "Tarleton's Column",
+      "side": "British",
+      "summary": "The British Legion, the 7th and 71st Foot and a troop of the 17th Light Dragoons, who drove in Morgan's skirmishers and militia, charged the Continentals' line and were caught front and flank.",
+      "notes": [
+        "Tarleton is the only British commander, so he is the army's general and leads its one brigade. If he falls, roll a die: 1-3, Major George Hanger takes over at Staff Rating 7; 4-6, Major McPherson at Staff Rating 8.",
+        "The 7th Foot are Crack and Freshly Raised, and the 71st Highlanders Elite 4+ as well as Large with Ferocious Charge: the list doesn't offer those upgrades.",
+        "Chesney's Loyalists are a Tiny unit in the scenario, Small here.",
+        "Staff Ratings are the scenario's."
+      ],
+      "command": [
+        {
+          "unit": "ebb-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Lieutenant-Colonel Banastre Tarleton"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ebb-brigade",
+          "name": "Tarleton's Column",
+          "commander": {
+            "variant": "Colonel Banastre Tarleton (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "ebb-line",
+              "name": "7th Foot (Royal Fusiliers)"
+            },
+            {
+              "unit": "ebb-highlanders",
+              "name": "71st Foot (Fraser's Highlanders)",
+              "options": [
+                "large-highlanders",
+                "upgrade-to-ferocious-charge-highlanders"
+              ]
+            },
+            {
+              "unit": "ebb-line",
+              "name": "British Legion Infantry"
+            },
+            {
+              "unit": "ebb-light",
+              "name": "Light Infantry"
+            },
+            {
+              "unit": "ebb-loyalist-militia",
+              "name": "Chesney's Loyalists",
+              "options": [
+                "small-loyalist-militia",
+                "remove-wavering-loyalist-militia"
+              ]
+            },
+            {
+              "unit": "ebb-light-cav",
+              "name": "British Legion Light Dragoons"
+            },
+            {
+              "unit": "ebb-light-cav",
+              "name": "British Legion detachment"
+            },
+            {
+              "unit": "ebb-light-cav",
+              "name": "17th Light Dragoons",
+              "options": [
+                "upgrade-to-ferocious-charge-light-cav"
+              ]
+            },
+            {
+              "unit": "ebb-light-art",
+              "name": "Royal Artillery (3-pounder \"grasshoppers\")"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cowpens-rebels",
+      "nationId": "ebr-continental",
+      "name": "Morgan's Flying Army",
+      "side": "American",
+      "summary": "Morgan's militia, Continentals and cavalry drawn up in three lines on an open pasture; the militia fired two volleys and fell back as ordered, and the Continentals and Washington's dragoons destroyed Tarleton's column.",
+      "notes": [
+        "The Virginia, North Carolina and South Carolina militia have First Fire, which the list doesn't offer them.",
+        "Washington's Continental Dragoons are a standard-sized unit in the scenario; the list's Regular Light Cavalry are Small.",
+        "Staff Ratings are the scenario's."
+      ],
+      "command": [
+        {
+          "unit": "ebc-cinc",
+          "variant": "Brigadier-General Daniel Morgan (Staff Rating 9)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ebc-brigade",
+          "name": "Howard's Continentals",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant-Colonel John Eager Howard"
+          },
+          "units": [
+            {
+              "unit": "ebc-continental",
+              "name": "Delaware and Maryland Continental Infantry",
+              "options": [
+                "large-continental",
+                "upgrade-to-valiant-continental"
+              ]
+            },
+            {
+              "unit": "ebc-continental",
+              "name": "Virginia Continental Infantry",
+              "options": [
+                "small-continental",
+                "upgrade-to-valiant-continental"
+              ]
+            },
+            {
+              "unit": "ebc-militia",
+              "name": "Virginia Militia",
+              "options": [
+                "remove-wavering-militia"
+              ]
+            },
+            {
+              "unit": "ebc-militia",
+              "name": "Combined Militia",
+              "options": [
+                "small-militia"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ebc-brigade",
+          "name": "Pickens's Militia",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Colonel Andrew Pickens"
+          },
+          "units": [
+            {
+              "unit": "ebc-riflemen",
+              "name": "Georgia Riflemen"
+            },
+            {
+              "unit": "ebc-riflemen",
+              "name": "North Carolina Riflemen"
+            },
+            {
+              "unit": "ebc-militia",
+              "name": "North Carolina Militia"
+            },
+            {
+              "unit": "ebc-militia",
+              "name": "South Carolina Militia",
+              "options": [
+                "small-militia"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ebc-brigade",
+          "name": "Washington's Cavalry",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant-Colonel William Washington"
+          },
+          "units": [
+            {
+              "unit": "ebc-light-cav",
+              "name": "Washington's Continental Dragoons"
+            },
+            {
+              "unit": "ebc-mounted-militia",
+              "name": "Mounted Militia"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

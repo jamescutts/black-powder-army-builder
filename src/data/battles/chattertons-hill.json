@@ -1,0 +1,268 @@
+{
+  "id": "chattertons-hill",
+  "name": "Chatterton's Hill",
+  "date": "28 October 1776",
+  "campaign": "american-revolution",
+  "sides": {
+    "American": {
+      "commander": "Joseph Spencer"
+    },
+    "British": {
+      "commander": "Leopold von Heister"
+    }
+  },
+  "summary": "Part of the Battle of White Plains. Washington had fortified his lines but left Chatterton's Hill on his right undefended; when he saw Howe moving that way he sent McDougall's brigade to hold it. Under a bombardment from the far bank, the British and Hessians forded the Bronx River and stormed the hill; the militia broke, the Continentals fell back, and Washington withdrew north.",
+  "sources": [
+    {
+      "label": "Black Powder Epic Battles: Revolution! (Warlord Games), Battles of the Revolution: Chatterton's Hill"
+    },
+    {
+      "label": "Battle of White Plains (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_White_Plains"
+    }
+  ],
+  "forces": [
+    {
+      "id": "chattertons-hill-rebels",
+      "nationId": "ebr-continental",
+      "name": "McDougall's and Douglas's Brigades",
+      "side": "American",
+      "summary": "The Continentals sent to hold the hill on Washington's right at White Plains, with Connecticut levies and Massachusetts and New York militia beside them; the militia broke when the Hessians came up the slope.",
+      "notes": [
+        "The scenario suggests a Staff Rating of 8 for every commander on both sides.",
+        "The riflemen are the scenario's guess, as the Jägers were said to have been opposed by riflemen.",
+        "Staff Ratings are the scenario's."
+      ],
+      "command": [
+        {
+          "unit": "ebc-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Major-General Joseph Spencer"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ebc-brigade",
+          "name": "McDougall's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Brigadier-General Alexander McDougall"
+          },
+          "units": [
+            {
+              "unit": "ebc-elite",
+              "name": "Smallwood's Maryland Regiment",
+              "options": [
+                "large-elite"
+              ]
+            },
+            {
+              "unit": "ebc-continental",
+              "name": "1st New York Continentals"
+            },
+            {
+              "unit": "ebc-continental",
+              "name": "3rd New York Continentals"
+            },
+            {
+              "unit": "ebc-continental",
+              "name": "19th Continentals"
+            },
+            {
+              "unit": "ebc-light-art",
+              "name": "Continental Artillery"
+            },
+            {
+              "unit": "ebc-riflemen",
+              "name": "1st Continental Rifle Regiment"
+            }
+          ]
+        },
+        {
+          "type": "ebc-brigade",
+          "name": "Douglas's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Colonel William Douglas"
+          },
+          "units": [
+            {
+              "unit": "ebc-elite",
+              "name": "Haslet's Delaware Regiment"
+            },
+            {
+              "unit": "ebc-state",
+              "name": "1st Connecticut State Levies"
+            },
+            {
+              "unit": "ebc-state",
+              "name": "5th Connecticut State Levies"
+            },
+            {
+              "unit": "ebc-militia",
+              "name": "Brook's Massachusetts Militia",
+              "options": [
+                "large-militia"
+              ]
+            },
+            {
+              "unit": "ebc-militia",
+              "name": "Mosley's Massachusetts Militia",
+              "options": [
+                "large-militia"
+              ]
+            },
+            {
+              "unit": "ebc-militia",
+              "name": "Graham's New York Militia",
+              "options": [
+                "small-militia"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chattertons-hill-crown",
+      "nationId": "ebr-british",
+      "name": "Von Heister's Attack",
+      "side": "British",
+      "summary": "The British and Hessians who forded the Bronx River under the guns massed opposite and stormed the hill, Rall's Hessians turning its flank.",
+      "notes": [
+        "The scenario fields the Hessian grenadier battalions as Hessian Infantry.",
+        "The scenario suggests a Staff Rating of 8 for every commander on both sides.",
+        "Staff Ratings are the scenario's."
+      ],
+      "command": [
+        {
+          "unit": "ebb-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Lieutenant-General Leopold von Heister"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ebb-brigade",
+          "name": "Maitland's Command",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major Maitland"
+          },
+          "units": [
+            {
+              "unit": "ebb-light-art",
+              "name": "Royal Artillery (6-pounders) (1)"
+            },
+            {
+              "unit": "ebb-light-art",
+              "name": "Royal Artillery (6-pounders) (2)"
+            },
+            {
+              "unit": "ebb-light-art",
+              "name": "Royal Artillery (6-pounders) (3)"
+            },
+            {
+              "unit": "ebb-medium-art",
+              "name": "Royal Artillery (12-pounders) (1)"
+            },
+            {
+              "unit": "ebb-medium-art",
+              "name": "Royal Artillery (12-pounders) (2)"
+            },
+            {
+              "unit": "ebb-medium-art",
+              "name": "Royal Artillery (12-pounders) (3)"
+            },
+            {
+              "unit": "ebb-light-cav",
+              "name": "17th Light Dragoons"
+            },
+            {
+              "unit": "ebb-light",
+              "name": "3rd Light Infantry Battalion"
+            },
+            {
+              "unit": "ebb-jagers",
+              "name": "Hesse-Cassel Jägers (1)"
+            },
+            {
+              "unit": "ebb-jagers",
+              "name": "Hesse-Cassel Jägers (2)"
+            }
+          ]
+        },
+        {
+          "type": "ebb-brigade",
+          "name": "Leslie's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Brigadier-General Alexander Leslie"
+          },
+          "units": [
+            {
+              "unit": "ebb-line",
+              "name": "5th Foot"
+            },
+            {
+              "unit": "ebb-line",
+              "name": "28th Foot"
+            },
+            {
+              "unit": "ebb-line",
+              "name": "35th Foot"
+            },
+            {
+              "unit": "ebb-line",
+              "name": "49th Foot"
+            }
+          ]
+        },
+        {
+          "type": "ebb-brigade",
+          "name": "Rall's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Colonel Johann Rall"
+          },
+          "units": [
+            {
+              "unit": "ebb-hessian",
+              "name": "Leib Regiment"
+            },
+            {
+              "unit": "ebb-hessian",
+              "name": "Grenadier Regiment Rall"
+            },
+            {
+              "unit": "ebb-hessian",
+              "name": "Fusilier Regiment Knyphausen"
+            }
+          ]
+        },
+        {
+          "type": "ebb-brigade",
+          "name": "Von Donop's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Colonel Carl von Donop"
+          },
+          "units": [
+            {
+              "unit": "ebb-hessian",
+              "name": "Grenadier Battalion von Block"
+            },
+            {
+              "unit": "ebb-hessian",
+              "name": "Grenadier Battalion von Minnigerode"
+            },
+            {
+              "unit": "ebb-hessian",
+              "name": "Grenadier Battalion von Linsingen"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

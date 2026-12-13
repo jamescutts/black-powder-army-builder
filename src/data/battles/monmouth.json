@@ -1,0 +1,304 @@
+{
+  "id": "monmouth",
+  "name": "Monmouth Courthouse",
+  "date": "28 June 1778",
+  "campaign": "american-revolution",
+  "art": {
+    "src": "/art/washington-rallying-the-troops-at-monmouth-1857-leutze-960.jpg",
+    "title": "Washington Rallying the Troops at Monmouth",
+    "artist": "Emanuel Leutze",
+    "date": "1857",
+    "page": "https://commons.wikimedia.org/wiki/File:Washington_Rallying_the_Troops_at_Monmouth,_1857,_Leutze.jpg"
+  },
+  "sides": {
+    "British": {
+      "commander": "Charles, Earl Cornwallis",
+      "portrait": {
+        "src": "/portraits/charles-cornwallis-1st-marquess-cornwallis-head-250.jpg",
+        "title": "Charles, Earl Cornwallis",
+        "artist": "Thomas Gainsborough",
+        "page": "https://commons.wikimedia.org/wiki/File:Charles_Cornwallis%2C_1st_Marquess_Cornwallis.png",
+        "focus": "50% 50%",
+        "date": "1783"
+      }
+    },
+    "American": {
+      "commander": "George Washington",
+      "portrait": {
+        "src": "/portraits/gilbert-stuart-williamstown-portrait-of-george-washington-250.jpg",
+        "title": "George Washington",
+        "artist": "Gilbert Stuart",
+        "page": "https://commons.wikimedia.org/wiki/File:Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg",
+        "focus": "50% 24%",
+        "date": "1803"
+      }
+    }
+  },
+  "summary": "Clinton gave up Philadelphia and marched for New York; Washington's army, newly drilled at Valley Forge, followed. Lee's advance guard caught the British rearguard near Monmouth Courthouse, but its attack fell apart and Cornwallis drove it back. Washington rode up, relieved Lee and rallied the army along a ridge, and the armies fought through a scorching afternoon until the British drew off in the night.",
+  "sources": [
+    {
+      "label": "Black Powder Epic Battles: Revolution! (Warlord Games), Battles of the Revolution: Monmouth Courthouse"
+    },
+    {
+      "label": "Battle of Monmouth (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Monmouth"
+    }
+  ],
+  "forces": [
+    {
+      "id": "monmouth-crown",
+      "nationId": "ebr-british",
+      "name": "Cornwallis's Rearguard",
+      "side": "British",
+      "summary": "The rear of Clinton's army on its march from Philadelphia to New York, the Guards, grenadiers and light dragoons, which turned on Lee's advance guard and drove it back until Washington came up.",
+      "notes": [
+        "The scenario gives every British commander a Staff Rating of 8 throughout, Cornwallis among them; he has his rules as a Commander of Note.",
+        "The scenario fields the 42nd's two battalions as British Line Infantry.",
+        "Staff Ratings are the scenario's."
+      ],
+      "portrait": {
+        "src": "/portraits/charles-cornwallis-1st-marquess-cornwallis-head-250.jpg",
+        "title": "Charles, Earl Cornwallis",
+        "artist": "Thomas Gainsborough",
+        "page": "https://commons.wikimedia.org/wiki/File:Charles_Cornwallis%2C_1st_Marquess_Cornwallis.png",
+        "focus": "50% 50%",
+        "date": "1783"
+      },
+      "missing": [
+        {
+          "name": "16th \"Foot Dragoons\" (Dismounted Cavalry)",
+          "reason": "The list's Dismounted Cavalry line has no points of its own: field it from the book"
+        }
+      ],
+      "command": [
+        {
+          "unit": "ebb-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Lieutenant-General Charles, Earl Cornwallis"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ebb-brigade",
+          "name": "Webster's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Colonel James Webster"
+          },
+          "units": [
+            {
+              "unit": "ebb-line",
+              "name": "15th Foot"
+            },
+            {
+              "unit": "ebb-line",
+              "name": "17th Foot"
+            },
+            {
+              "unit": "ebb-line",
+              "name": "44th Foot"
+            },
+            {
+              "unit": "ebb-line",
+              "name": "1st Battalion, 42nd Foot"
+            },
+            {
+              "unit": "ebb-line",
+              "name": "2nd Battalion, 42nd Foot"
+            }
+          ]
+        },
+        {
+          "type": "ebb-brigade",
+          "name": "Mathew's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Brigadier-General Edward Mathew"
+          },
+          "units": [
+            {
+              "unit": "ebb-light-cav",
+              "name": "16th Light Dragoons (1)"
+            },
+            {
+              "unit": "ebb-light-cav",
+              "name": "16th Light Dragoons (2)"
+            },
+            {
+              "unit": "ebb-grenadiers",
+              "name": "1st Battalion of Grenadiers (1)"
+            },
+            {
+              "unit": "ebb-grenadiers",
+              "name": "1st Battalion of Grenadiers (2)"
+            },
+            {
+              "unit": "ebb-grenadiers",
+              "name": "2nd Battalion of Grenadiers (1)"
+            },
+            {
+              "unit": "ebb-grenadiers",
+              "name": "2nd Battalion of Grenadiers (2)"
+            },
+            {
+              "unit": "ebb-guards",
+              "name": "1st Battalion, Brigade of Guards"
+            },
+            {
+              "unit": "ebb-guards",
+              "name": "2nd Battalion, Brigade of Guards"
+            },
+            {
+              "unit": "ebb-medium-art",
+              "name": "Royal Artillery (1)"
+            },
+            {
+              "unit": "ebb-medium-art",
+              "name": "Royal Artillery (2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "monmouth-rebels",
+      "nationId": "ebr-continental",
+      "name": "Lee's Advance Guard",
+      "side": "American",
+      "summary": "The battalions of picked men that Lee led against the British rearguard, whose attack collapsed in confusion until Washington rode up, relieved Lee and rallied them.",
+      "notes": [
+        "Charles Lee commands at first. Every rebel commander has a Staff Rating of 7 until one of them blunders; Washington then relieves Lee and takes command (at Staff Rating 8, as the scenario fixes it), and from the next turn the rebel commanders are rated 8.",
+        "Maxwell and Grayson can't give orders until Washington takes command.",
+        "Staff Ratings are the scenario's."
+      ],
+      "command": [
+        {
+          "unit": "ebc-cinc",
+          "variant": "General George Washington (Staff Rating 7-9, rolled)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ebc-brigade",
+          "name": "Maxwell's Brigade",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Brigadier-General William Maxwell"
+          },
+          "units": [
+            {
+              "unit": "ebc-mounted-militia",
+              "name": "White's Militia Light Horse"
+            },
+            {
+              "unit": "ebc-continental",
+              "name": "2nd New Jersey Regiment"
+            },
+            {
+              "unit": "ebc-continental",
+              "name": "3rd New Jersey Regiment"
+            },
+            {
+              "unit": "ebc-continental",
+              "name": "4th New Jersey Regiment"
+            }
+          ]
+        },
+        {
+          "type": "ebc-brigade",
+          "name": "Grayson's Brigade",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Colonel William Grayson"
+          },
+          "units": [
+            {
+              "unit": "ebc-continental",
+              "name": "Woods' Virginia Battalion"
+            },
+            {
+              "unit": "ebc-continental",
+              "name": "Patton's Additional Regiment"
+            },
+            {
+              "unit": "ebc-continental",
+              "name": "Grayson's Additional Regiment"
+            },
+            {
+              "unit": "ebc-continental",
+              "name": "Jackson's Additional Regiment"
+            }
+          ]
+        },
+        {
+          "type": "ebc-brigade",
+          "name": "Scott's Brigade",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Brigadier-General Charles Scott"
+          },
+          "units": [
+            {
+              "unit": "ebc-continental",
+              "name": "Butler's Pennsylvania Battalion"
+            },
+            {
+              "unit": "ebc-continental",
+              "name": "Cilley's New Hampshire Battalion"
+            },
+            {
+              "unit": "ebc-continental",
+              "name": "Parker's Virginia Battalion"
+            },
+            {
+              "unit": "ebc-continental",
+              "name": "Gist's Maryland Battalion"
+            },
+            {
+              "unit": "ebc-medium-art",
+              "name": "Continental Artillery"
+            }
+          ]
+        },
+        {
+          "type": "ebc-brigade",
+          "name": "Wayne's Brigade",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Brigadier-General Anthony Wayne"
+          },
+          "units": [
+            {
+              "unit": "ebc-continental",
+              "name": "Livingston's New York Battalion"
+            },
+            {
+              "unit": "ebc-continental",
+              "name": "Durkee's Connecticut Battalion"
+            },
+            {
+              "unit": "ebc-continental",
+              "name": "Olney's Rhode Island Battalion"
+            },
+            {
+              "unit": "ebc-continental",
+              "name": "Ogden's New Jersey Battalion"
+            },
+            {
+              "unit": "ebc-continental",
+              "name": "Stewart's Pennsylvania Battalion"
+            },
+            {
+              "unit": "ebc-continental",
+              "name": "Ramsay's Massachusetts Battalion"
+            },
+            {
+              "unit": "ebc-medium-art",
+              "name": "Continental Artillery"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

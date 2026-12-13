@@ -18,6 +18,47 @@ export interface SideStrength {
 }
 
 export const battleStrengths: Record<string, SideStrength[]> = {
+  // The American War of Independence
+  "bunker-hill": [
+    { label: "American", men: "c. 2,400" },
+    { label: "British", men: "3,000+" },
+  ],
+  "chattertons-hill": [
+    { label: "American", men: "3,100" },
+    { label: "British", men: "4,000–7,500" },
+  ],
+  brandywine: [
+    { label: "American", men: "14,600" },
+    { label: "British", men: "15,500" },
+  ],
+  germantown: [
+    { label: "American", men: "11,000" },
+    { label: "British", men: "9,000" },
+  ],
+  monmouth: [
+    { label: "British", men: "10,000", engaged: true },
+    { label: "American", men: "14,300" },
+  ],
+  "briar-creek": [
+    { label: "British", men: "900" },
+    { label: "American", men: "1,100" },
+  ],
+  "hanging-rock": [
+    { label: "British", men: "1,400" },
+    { label: "American", men: "800" },
+  ],
+  cowpens: [
+    { label: "British", men: "1,150", guns: "2" },
+    { label: "American", men: "1,887–1,912" },
+  ],
+  "guilford-courthouse": [
+    { label: "British", men: "2,100" },
+    { label: "American", men: "4,500" },
+  ],
+  "spencers-ordinary": [
+    { label: "American", men: "570" },
+    { label: "British", men: "400" },
+  ],
   // The Campaign in Egypt and Syria
   pyramids: [
     { label: "French", men: "25,000" },

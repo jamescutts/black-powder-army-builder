@@ -1,0 +1,300 @@
+{
+  "id": "germantown",
+  "name": "Germantown",
+  "date": "4 October 1777",
+  "campaign": "american-revolution",
+  "art": {
+    "src": "/art/edward-lamson-henry-the-attack-on-chew-s-house-during-the-battle-of-germantown-1777-1982-770-art-institute-of-chicago-960.jpg",
+    "title": "The Attack on Chew's House during the Battle of Germantown",
+    "artist": "Edward Lamson Henry",
+    "date": "1878",
+    "page": "https://commons.wikimedia.org/wiki/File:Edward_Lamson_Henry_-_The_Attack_on_Chew%27s_House_during_the_Battle_of_Germantown,_1777_-_1982.770_-_Art_Institute_of_Chicago.jpg"
+  },
+  "sides": {
+    "American": {
+      "commander": "George Washington",
+      "portrait": {
+        "src": "/portraits/gilbert-stuart-williamstown-portrait-of-george-washington-250.jpg",
+        "title": "George Washington",
+        "artist": "Gilbert Stuart",
+        "page": "https://commons.wikimedia.org/wiki/File:Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg",
+        "focus": "50% 24%",
+        "date": "1803"
+      }
+    },
+    "British": {
+      "commander": "William Howe",
+      "portrait": {
+        "src": "/portraits/williamhowe1777colormezzotint-head-250.jpg",
+        "title": "Sir William Howe",
+        "artist": "Richard Purcell",
+        "page": "https://commons.wikimedia.org/wiki/File:WilliamHowe1777ColorMezzotint.jpeg",
+        "focus": "50% 50%",
+        "date": "1777"
+      }
+    }
+  },
+  "summary": "With Philadelphia lost, Washington marched four columns through the night to surprise Howe's camp at Germantown. In the morning fog they drove in the British light infantry, but the 40th Foot barricaded itself in the Chew house and held up the attack; the rebel columns lost their way and fired on one another, and as Cornwallis came up from Philadelphia they fell back in confusion.",
+  "sources": [
+    {
+      "label": "Black Powder Epic Battles: Revolution! (Warlord Games), Battles of the Revolution: Germantown"
+    },
+    {
+      "label": "Battle of Germantown (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Germantown"
+    }
+  ],
+  "forces": [
+    {
+      "id": "germantown-rebels",
+      "nationId": "ebr-continental",
+      "name": "Washington's Army",
+      "side": "American",
+      "summary": "The four columns that marched through the night to fall on Howe's camp at Germantown; they drove in the light infantry in the fog, but stalled round the Chew house, fired on one another, and fell back.",
+      "notes": [
+        "The scenario gives Washington a Staff Rating of 7, with his rules as a Commander of Note.",
+        "The fog means every commander on both sides fights with the ratings given here until it lifts; see the scenario.",
+        "Staff Ratings are the scenario's."
+      ],
+      "command": [
+        {
+          "unit": "ebc-cinc",
+          "variant": "General George Washington (Staff Rating 7-9, rolled)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ebc-brigade",
+          "name": "Armstrong's Militia",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Major-General John Armstrong"
+          },
+          "units": [
+            {
+              "unit": "ebc-militia",
+              "name": "1st Pennsylvania Militia Brigade"
+            },
+            {
+              "unit": "ebc-militia",
+              "name": "2nd Pennsylvania Militia Brigade"
+            }
+          ]
+        },
+        {
+          "type": "ebc-brigade",
+          "name": "Sullivan's Division",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Major-General John Sullivan"
+          },
+          "units": [
+            {
+              "unit": "ebc-elite",
+              "name": "1st Maryland Continental Brigade"
+            },
+            {
+              "unit": "ebc-elite",
+              "name": "2nd Maryland Continental Brigade"
+            },
+            {
+              "unit": "ebc-continental",
+              "name": "1st Pennsylvania Continental Brigade"
+            },
+            {
+              "unit": "ebc-continental",
+              "name": "2nd Pennsylvania Continental Brigade"
+            },
+            {
+              "unit": "ebc-continental",
+              "name": "3rd Pennsylvania Continental Brigade"
+            }
+          ]
+        },
+        {
+          "type": "ebc-brigade",
+          "name": "Greene's Division",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Major-General Nathanael Greene"
+          },
+          "units": [
+            {
+              "unit": "ebc-continental",
+              "name": "1st Virginia Continental Brigade"
+            },
+            {
+              "unit": "ebc-continental",
+              "name": "2nd Virginia Continental Brigade"
+            },
+            {
+              "unit": "ebc-continental",
+              "name": "3rd Virginia Continental Brigade"
+            },
+            {
+              "unit": "ebc-continental",
+              "name": "4th Virginia Continental Brigade"
+            },
+            {
+              "unit": "ebc-militia",
+              "name": "Huntington's Brigade"
+            }
+          ]
+        },
+        {
+          "type": "ebc-brigade",
+          "name": "Smallwood's Militia",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Brigadier-General William Smallwood"
+          },
+          "units": [
+            {
+              "unit": "ebc-militia",
+              "name": "Maryland Militia Brigade"
+            },
+            {
+              "unit": "ebc-militia",
+              "name": "New Jersey Militia Brigade"
+            }
+          ]
+        },
+        {
+          "type": "ebc-brigade",
+          "name": "Alexander's Division",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Major-General William Alexander, Lord Stirling"
+          },
+          "units": [
+            {
+              "unit": "ebc-continental",
+              "name": "New Jersey Continental Brigade"
+            },
+            {
+              "unit": "ebc-continental",
+              "name": "North Carolina Continental Brigade"
+            },
+            {
+              "unit": "ebc-light-cav",
+              "name": "1st and 2nd Continental Light Dragoons"
+            },
+            {
+              "unit": "ebc-light-cav",
+              "name": "3rd and 4th Continental Light Dragoons"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "germantown-crown",
+      "nationId": "ebr-british",
+      "name": "Howe's Army",
+      "side": "British",
+      "summary": "Howe's camp at Germantown, surprised in the fog; the 40th Foot held the Chew house against the rebel columns, and Cornwallis came up from Philadelphia to complete their defeat.",
+      "notes": [
+        "Grant and Knyphausen have a Staff Rating of 7, rising to 9 once Cornwallis arrives.",
+        "Cornwallis's brigade arrives as reinforcements.",
+        "Staff Ratings are the scenario's."
+      ],
+      "portrait": {
+        "src": "/portraits/williamhowe1777colormezzotint-head-250.jpg",
+        "title": "Sir William Howe",
+        "artist": "Richard Purcell",
+        "page": "https://commons.wikimedia.org/wiki/File:WilliamHowe1777ColorMezzotint.jpeg",
+        "focus": "50% 50%",
+        "date": "1777"
+      },
+      "command": [
+        {
+          "unit": "ebb-cinc",
+          "variant": "Lieutenant-General Sir William Howe (Staff Rating 9)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ebb-brigade",
+          "name": "Grant's Wing",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Major-General James Grant"
+          },
+          "units": [
+            {
+              "unit": "ebb-loyalist",
+              "name": "Queen's American Rangers"
+            },
+            {
+              "unit": "ebb-guards",
+              "name": "Brigade of Guards"
+            },
+            {
+              "unit": "ebb-line",
+              "name": "40th Foot"
+            },
+            {
+              "unit": "ebb-line",
+              "name": "Vaughan's Brigade (part)"
+            },
+            {
+              "unit": "ebb-line",
+              "name": "Grant's Brigade (part)"
+            },
+            {
+              "unit": "ebb-light",
+              "name": "1st British Light Infantry"
+            },
+            {
+              "unit": "ebb-light",
+              "name": "2nd British Light Infantry"
+            }
+          ]
+        },
+        {
+          "type": "ebb-brigade",
+          "name": "Knyphausen's Wing",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Lieutenant-General Wilhelm von Knyphausen"
+          },
+          "units": [
+            {
+              "unit": "ebb-line",
+              "name": "Grey's Brigade"
+            },
+            {
+              "unit": "ebb-line",
+              "name": "Agnew's Brigade"
+            },
+            {
+              "unit": "ebb-hessian",
+              "name": "Stirn's Brigade"
+            },
+            {
+              "unit": "ebb-jagers",
+              "name": "Hessian Jägers"
+            }
+          ]
+        },
+        {
+          "type": "ebb-brigade",
+          "name": "Cornwallis's Reinforcements",
+          "commander": {
+            "variant": "Lieutenant-General Charles, Earl Cornwallis (Staff Rating 9)"
+          },
+          "units": [
+            {
+              "unit": "ebb-line",
+              "name": "27th Foot"
+            },
+            {
+              "unit": "ebb-line",
+              "name": "28th Foot"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
