@@ -149,13 +149,13 @@ def art(src, title, artist, date, page, **kw):
 
 C = "https://commons.wikimedia.org/wiki/File:"
 
-# Contemporary pictures where Commons has them: the Penicuik sketches, drawn by an onlooker in 1745-46, the
-# printed plans of Falkirk and Clifton, and Morier's Culloden. Inverurie has none of its own, so it gets one
+# Pictures from Commons: an 1873 engraving of Prestonpans (Commons has no painting of it), the printed plans of
+# Falkirk and Clifton, and Morier's Culloden. Inverurie has none of its own, so it gets one
 # of the Penicuik sketches of Jacobite soldiers.
 ART = {
-    "prestonpans": art("/art/penicuik-drawing-24-960.jpg",
-                       "The Highland charge at Prestonpans, from the Penicuik drawings", "unknown", "1745–1746",
-                       C + "Penicuik_Drawing_24.jpg"),
+    "prestonpans": art("/art/advance-of-the-highlanders-at-prestonpans-960.jpg",
+                       "Advance of the Highlanders at Prestonpans, from British Battles on Land and Sea", "James Grant",
+                       "1873", C + "Advance_of_the_highlanders_at_Prestonpans.jpg", focus="50% 35%"),
     "clifton-moor": art("/art/map-of-clifton-moor-action-1745-960.jpg",
                         "Skirmish at Clifton Hall, 18th December 1745, from the Memoirs of the Chevalier de Johnstone",
                         "James Johnstone", "1820", C + "Map_of_Clifton_Moor_action_1745.jpg", focus="50% 30%"),

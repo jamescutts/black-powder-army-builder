@@ -248,6 +248,14 @@ import {
   eupatoria,
   chernaya,
   malakoff,
+  ruthven1745,
+  carlisle1745,
+  carlisle1745b,
+  stirling1746,
+  inverness1746,
+  fortAugustus1746,
+  blairCastle,
+  fortWilliam,
 } from "./planned";
 
 const FRANCE = { name: "France", src: "/flags/france.svg" };
@@ -260,7 +268,7 @@ const FRANCE = { name: "France", src: "/flags/france.svg" };
  */
 const allCampaigns: HistoricalCampaign[] = [
   // From Black Powder's The Last Argument of Kings (and, for the French and Indian War, A Dark and Bloody Ground):
-  // the Jacobite Rising's battles are written (scripts/forces/jacobite.py); the rest are placeholders still to come
+  // the Jacobite Rising's battles are written (scripts/forces/jacobite.py), its sieges listed in planned.ts; the rest are placeholders still to come
   {
     id: "spanish-succession",
     supplements: ["last-argument-of-kings"],
@@ -771,10 +779,18 @@ export const eras: (HistoricalEra & { campaigns: HistoricalCampaign[] })[] = all
 // Every battle, in the order fought: those with forces written, and those still to come (planned.ts)
 const allBattles: HistoricalBattle[] = [
   // The Jacobite Rising
+  ruthven1745,
   prestonpans as HistoricalBattle,
+  carlisle1745,
   cliftonMoor as HistoricalBattle,
   inverurie as HistoricalBattle,
+  carlisle1745b,
+  stirling1746,
   falkirkMuir as HistoricalBattle,
+  inverness1746,
+  fortAugustus1746,
+  blairCastle,
+  fortWilliam,
   culloden as HistoricalBattle,
   // The American War of Independence
   bunkerHill as HistoricalBattle,

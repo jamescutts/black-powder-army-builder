@@ -520,3 +520,25 @@ malakoff.art = {
   // A tall painting: keep the stormers on the parapet in view
   "focus": "50% 35%"
 };
+
+
+// The Jacobite Rising's sieges, from Wikipedia's accounts of each. The forts and castles the rising was fought over,
+// listed among its battles; small garrisons and siege guns that Black Powder's lists don't really cover.
+const JR = "jacobite-rising";
+
+export const ruthven1745 = planned("ruthven-1745", "Siege of Ruthven Barracks", "29 August 1745", JR,
+  "On their way south the Jacobites summoned the barracks at Ruthven in Badenoch, held by Sergeant Terrance Molloy and 14 men. Molloy refused, beat off a night attack by 150 Highlanders who tried to burn the gate, and was made a lieutenant for it.");
+export const carlisle1745 = planned("carlisle-1745", "Siege of Carlisle", "13–15 November 1745", JR,
+  "Lord George Murray blockaded the old border fortress while the Duke of Perth's men dug in within musket shot of its walls. The townspeople lost heart and gave up the city, and the castle, held by a few elderly pensioners, followed: the rising's only capture in England.");
+export const carlisle1745b = planned("carlisle-1745-2", "Second Siege of Carlisle", "21–30 December 1745", JR,
+  "Falling back into Scotland, the Jacobites left a garrison of 400 men in Carlisle under John Hamilton and Francis Towneley. Cumberland waited six days for his heavy guns, opened fire on 28 December, and the garrison surrendered two days later; some of its men were executed and others transported.");
+export const stirling1746 = planned("stirling-1746", "Siege of Stirling Castle", "8 January – 1 February 1746", JR,
+  "Back from England, the Jacobites laid siege to Stirling Castle, held by William Blakeney with 600 to 700 men. They beat Hawley's relief at Falkirk Muir, but their siege guns made little impression on the castle, and with Cumberland coming north they gave up the siege and fell back to Inverness.");
+export const inverness1746 = planned("inverness-1746", "Siege of Inverness", "19–21 February 1746", JR,
+  "Loudoun gave up Inverness without a fight, leaving Major Grant and some 266 men in the old Fort George on its castle hill. O'Sullivan's men began a mine under the bastion facing the bridge, and Grant surrendered rather than be blown up; the Jacobites razed the fort.");
+export const fortAugustus1746 = planned("fort-augustus-1746", "Siege of Fort Augustus", "22 February – 1 March 1746", JR,
+  "Stapleton's Irish regulars in French service and 1,500 Camerons and MacDonalds besieged the fort at the head of Loch Ness, held by three companies of Guise's. A mortar shell blew up its magazine on the first day, and its commander surrendered a week later, to be court-martialled for it.");
+export const blairCastle = planned("blair-castle", "Siege of Blair Castle", "17 March – 2 April 1746", JR,
+  "Lord George Murray besieged his own family's castle in Atholl, held for the government by Sir Andrew Agnew and 300 men. Agnew refused every summons; Murray was called away to Inverness on 1 April, and the Earl of Crawford relieved the starving garrison the next day.");
+export const fortWilliam = planned("fort-william", "Siege of Fort William", "20 March – 3 April 1746", JR,
+  "The last government fort in the Great Glen, with 400 men under Captain Caroline Scott, strong guns, and two warships on Loch Linnhe. Stapleton's French regulars and the Cameron and MacDonald clans besieged it with the guns from Fort Augustus, but made little progress, and were recalled to Inverness when Cumberland marched.");
