@@ -78,10 +78,7 @@ class Zulu(Army):
     """A Last Argument of Kings army with this book's notes and rules in place of that book's"""
 
     def build(self, blurb, flags, group, notes=(), special_rules=()):
-        nation = super().build(blurb, flags or ["-"], group, notes, special_rules)
-        if not flags:
-            # The Zulu Kingdom flew no flag
-            nation.pop("flagFile", None)
+        nation = super().build(blurb, flags, group, notes, special_rules)
         nation["notes"] = COMMON_NOTES + list(notes) + self.notes
         nation["specialRules"] = list(special_rules) + PERIOD_RULES
         if group is None:
@@ -304,7 +301,7 @@ def zulus():
         "their stabbing assegais, shields and trade muskets, who overwhelmed the camp at Isandlwana, stormed the "
         "mission station at Rorke's Drift through the night and threw themselves on the laagers at Khambula and "
         "Gingindlovu.",
-        [], None,
+        ["/flags/zulu-shield.svg"], None,
         notes=[
             "From the Zulu stat tables in the book's six scenarios. A Zulu regiment is most often 6/1/4+/3, a "
             "Warband with Bloodthirsty; the book fields them about 32 figures strong in four ranks (p. 13).",

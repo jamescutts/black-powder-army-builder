@@ -86,10 +86,7 @@ class Nile(Army):
     """A Last Argument of Kings army with this book's notes and rules in place of that book's"""
 
     def build(self, blurb, flags, group, notes=(), special_rules=()):
-        nation = super().build(blurb, flags or ["-"], group, notes, special_rules)
-        if not flags:
-            # The ansar fought under the banners of their amirs, not a flag of the state's
-            nation.pop("flagFile", None)
+        nation = super().build(blurb, flags, group, notes, special_rules)
         nation["notes"] = COMMON_NOTES + list(notes) + self.notes
         nation["specialRules"] = list(special_rules) + PERIOD_RULES
         if group is None:
@@ -316,7 +313,7 @@ def mahdists():
         "Baqqara, Beja and Hadendowa in their patched jibbehs under the black, red and green flags, with riflemen, "
         "camelry and horse and the guns taken from the Egyptians, who destroyed Hicks Pasha's army, broke the "
         "British square at Abu Klea and took Khartoum, and charged the Maxims at Omdurman.",
-        [], None,
+        ["/flags/mahdist-banner.svg"], None,
         notes=[
             "From the Mahdist stat tables in the book's seven scenarios. The spearmen are 6/1/4+/3, a Warband with "
             "Fanatics, in every one of them; the book fields them in units of 24 to 40 figures, and at Khartoum "

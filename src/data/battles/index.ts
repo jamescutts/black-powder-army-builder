@@ -647,8 +647,8 @@ const allCampaigns: HistoricalCampaign[] = [
     },
     sides: [
       { name: "Britain", flags: [{ name: "Britain", src: "/flags/britain.svg" }] },
-      // The Zulu Kingdom flew no flag, so its name stands in for one
-      { name: "The Zulu Kingdom", flags: [{ name: "Zulu Kingdom" }] },
+      // The Zulu Kingdom flew no flag, so a war shield and spear stand in for one
+      { name: "The Zulu Kingdom", flags: [{ name: "Zulu Kingdom", src: "/flags/zulu-shield.svg" }] },
     ],
     summary:
       "Lord Chelmsford's columns crossed into Zululand to break King Cetshwayo's kingdom. The impis destroyed the camp at Isandlwana and attacked the mission station at Rorke's Drift through the night; Wood's column was routed at Hlobane but held its laager at Khambula the next day, and after Gingindlovu the British came back and burned the royal kraal at Ulundi.",
@@ -674,8 +674,12 @@ const allCampaigns: HistoricalCampaign[] = [
           { name: "Khedivate of Egypt", src: "/flags/egypt-khedivate.svg" },
         ],
       },
-      // Urabi's rebels and the Mahdists fought under banners, not a national flag, so names stand in for them
-      { name: "Urabi's army and the Mahdist State", flags: [{ name: "Urabi's army" }, { name: "Mahdist State" }] },
+      // Urabi's rebels fought under no flag of their own, so his name stands in for one; the Mahdists under the
+      // banners of the ansar
+      {
+        name: "Urabi's army and the Mahdist State",
+        flags: [{ name: "Urabi's army" }, { name: "Mahdist State", src: "/flags/mahdist-banner.svg" }],
+      },
     ],
     summary:
       "Wolseley crushed Urabi Pasha's revolt at Tel-el-Kebir and Britain took Egypt in hand, only to inherit the Sudan's rising under the Mahdi. Hicks Pasha's army was lost at Shaikan and Baker's at El Teb; the Desert Column fought through at Abu Klea too late to save Gordon at Khartoum, and Kitchener came back to destroy the Khalifa's army at Omdurman.",
