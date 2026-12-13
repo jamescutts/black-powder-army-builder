@@ -451,7 +451,7 @@ export interface HomeTally {
   battles: number;
 }
 
-/** A famous general with a portrait, for the Gazette's portrait of the day */
+/** A famous general with a portrait, for the Gazette's commander of the day */
 export interface HomeGeneral {
   name: string;
   rating: number;
@@ -829,7 +829,7 @@ function PortraitOfTheDay({ generals, builtOn }: { generals: HomeGeneral[]; buil
   return (
     <section className="gazette-column" aria-labelledby="gazette-portrait-title">
       <h3 id="gazette-portrait-title" className="gazette-column-title">
-        Portrait of the day
+        Commander of the day
       </h3>
       <Link href={g.href} className="gazette-portrait">
         <span className="gazette-portrait-frame" data-arms={g.portrait.arms || undefined}>
@@ -945,7 +945,7 @@ function AccountAdvert({ savedCount }: { savedCount: number }) {
  * What's new (data/news.ts) as a newspaper's front page, set apart from the paintings above it: a masthead dated
  * to the latest news, the newest entry with a painting as the lead story, and the next six as short despatches,
  * enough to fill the column beside it; under them the coming battle anniversaries, two columns wide, and the
- * site's notices; an advertisement for accounts; then a general's portrait, the books to come and a force from
+ * site's notices; an advertisement for accounts; then a commander of the day, the books to come and a force from
  * the archives, and the printer's line at the foot.
  */
 function Gazette({
@@ -1065,7 +1065,7 @@ export function HomeView({
   builtOn: string;
   /** The site's holdings, for the Gazette */
   tally: HomeTally;
-  /** Famous generals with portraits, for the Gazette's portrait of the day */
+  /** Famous generals with portraits, for the Gazette's commander of the day */
   generals: HomeGeneral[];
   /** The books still to come */
   forthcoming: HomeForthcoming[];

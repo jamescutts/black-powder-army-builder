@@ -139,7 +139,7 @@ export default function HomePage() {
     rulesets: rulesets.length,
     battles: fought.length,
   };
-  // Every famous general with a portrait, once each, for the Gazette's portrait of the day
+  // Every famous general with a portrait, once each, for the Gazette's commander of the day
   const generalsSeen = new Set<string>();
   const generals: HomeGeneral[] = nations.flatMap((n) =>
     n.units.flatMap((u) =>
