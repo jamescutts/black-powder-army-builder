@@ -36,6 +36,8 @@ import trenton from "./trenton.json";
 import freemansFarm from "./freemans-farm.json";
 import kingsMountain from "./kings-mountain.json";
 import yorktownRedoubts from "./yorktown-redoubts.json";
+// The War of the Austrian Succession, on The Last Argument of Kings' lists (scripts/forces/austrian_succession.py)
+import fontenoy from "./fontenoy.json";
 // The Jacobite Rising, on The Last Argument of Kings' lists (scripts/forces/jacobite.py)
 import prestonpans from "./prestonpans.json";
 import cliftonMoor from "./clifton-moor.json";
@@ -268,7 +270,7 @@ const FRANCE = { name: "France", src: "/flags/france.svg" };
  */
 const allCampaigns: HistoricalCampaign[] = [
   // From Black Powder's The Last Argument of Kings (and, for the French and Indian War, A Dark and Bloody Ground):
-  // the Jacobite Rising's battles are written (scripts/forces/jacobite.py), its sieges listed in planned.ts; the rest are placeholders still to come
+  // the Jacobite Rising's battles are written (scripts/forces/jacobite.py), its sieges listed in planned.ts, and the War of the Austrian Succession's are being written (scripts/forces/austrian_succession.py); the rest are placeholders still to come
   {
     id: "spanish-succession",
     supplements: ["last-argument-of-kings"],
@@ -778,6 +780,8 @@ export const eras: (HistoricalEra & { campaigns: HistoricalCampaign[] })[] = all
 
 // Every battle, in the order fought: those with forces written, and those still to come (planned.ts)
 const allBattles: HistoricalBattle[] = [
+  // The War of the Austrian Succession
+  fontenoy as HistoricalBattle,
   // The Jacobite Rising
   ruthven1745,
   prestonpans as HistoricalBattle,

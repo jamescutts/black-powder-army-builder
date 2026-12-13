@@ -1,0 +1,1355 @@
+{
+  "id": "fontenoy",
+  "name": "Fontenoy",
+  "date": "11 May 1745",
+  "campaign": "austrian-succession",
+  "art": {
+    "src": "/art/pierre-lenfant-la-bataille-de-fontenoy-le-11-mai-1745-chateau-de-versailles-960.jpg",
+    "title": "La Bataille de Fontenoy, le 11 mai 1745",
+    "artist": "Pierre Lenfant",
+    "date": "c. 1760",
+    "page": "https://commons.wikimedia.org/wiki/File:Pierre_Lenfant_-_La_Bataille_de_Fontenoy,_le_11_mai_1745_(Château_de_Versailles).jpg"
+  },
+  "sides": {
+    "French": {
+      "commander": "Maurice de Saxe",
+      "portrait": {
+        "src": "/portraits/maurice-de-saxe-1696-1750-1-250.jpg",
+        "title": "Maurice de Saxe, Marshal of France",
+        "artist": "after Jean-Étienne Liotard",
+        "page": "https://commons.wikimedia.org/wiki/File:Maurice_de_Saxe_%281696-1750%29_1.jpg",
+        "focus": "50% 14%"
+      }
+    },
+    "Allied": {
+      "commander": "Prince William, Duke of Cumberland",
+      "portrait": {
+        "src": "/portraits/william-augustus-duke-of-cumberland-by-sir-joshua-reynolds-250.jpg",
+        "title": "Prince William, Duke of Cumberland",
+        "artist": "Joshua Reynolds",
+        "page": "https://commons.wikimedia.org/wiki/File:William_Augustus%2C_Duke_of_Cumberland_by_Sir_Joshua_Reynolds.jpg",
+        "focus": "50% 20%",
+        "date": "c. 1759"
+      }
+    }
+  },
+  "summary": "Saxe was besieging Tournai when Cumberland marched to its relief with the British, Hanoverian, Dutch and Austrian Pragmatic Army. Saxe met him behind a line of redoubts from the Wood of Barry to the fortified village of Fontenoy and on to Antoing. The Dutch attacks on Fontenoy and Antoing failed, and Ingoldsby never took the Eu redoubt; so the British and Hanoverian foot marched straight up between them, in one great column, through the crossfire. Before the French Guards Lord Charles Hay invited them to fire first; the British volley broke them, and the column stood in Saxe's centre for hours, beating off charge after charge, until the Irish Brigade and the last French reserves closed on it and it fell back in good order. Tournai fell, and with it much of Flanders.",
+  "sources": [
+    {
+      "label": "Black Powder: The Last Argument of Kings (Warlord Games), The Battle of Fontenoy, pp. 58-61"
+    },
+    {
+      "label": "Battle of Fontenoy (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Fontenoy"
+    },
+    {
+      "label": "Battle of Fontenoy order of battle (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Fontenoy_order_of_battle"
+    },
+    {
+      "label": "Bataille de Fontenoy (French Wikipedia): the Austrian contingent",
+      "url": "https://fr.wikipedia.org/wiki/Bataille_de_Fontenoy"
+    }
+  ],
+  "forces": [
+    {
+      "id": "fontenoy-french",
+      "nationId": "french-1700",
+      "name": "Saxe's Army",
+      "side": "French",
+      "summary": "The French foot in their L-shaped line from the Wood of Barry by the Eu redoubt to the fortified village of Fontenoy, then down past three more redoubts to Antoing on the Scheldt, covering the siege of Tournai. Saxe, too ill with dropsy to ride, commanded from a coach.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle or account of the battle, one unit to each battalion, or each cavalry regiment of three or four squadrons.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Swiss, German and Irish regiments are Foreign Infantry; the Arquebusiers de Grassin French Light Infantry. The Maison du Roi and Gendarmerie are Gendarmerie, the other regiments of horse French Line Cavalry.",
+        "Wikipedia's order of battle gives the French line from left to right: its brigades are kept, and the regiments it lists without one are our Reserve. Saxe had 55 battalions in the line, more arriving in the course of the day; Tresnel's battalions aren't counted there and are left out.",
+        "Wikipedia gives 90 to 110 guns: eight 12-pounders, six 8-pounders, 36 4-pounders and 50 light Swedish 4-pounders with the battalions. Eight units of guns here, in the redoubts, in Fontenoy and in reserve, at about the list's rate; the battalion guns aren't units.",
+        "Saxe may place one redoubt for every two brigades (the book's A Redoubtable Foe): here there were five, two by the Wood of Barry and three between Fontenoy and Antoing.",
+        "The Duc de Gramont was killed by a cannonball before the British advance; the Gardes Françaises broke before the British Guards' first volley."
+      ],
+      "portrait": {
+        "src": "/portraits/maurice-de-saxe-1696-1750-1-250.jpg",
+        "title": "Maurice de Saxe, Marshal of France",
+        "artist": "after Jean-Étienne Liotard",
+        "page": "https://commons.wikimedia.org/wiki/File:Maurice_de_Saxe_%281696-1750%29_1.jpg",
+        "focus": "50% 14%"
+      },
+      "missing": [
+        {
+          "name": "Régiment de Tresnel",
+          "reason": "Wikipedia names it without its battalions"
+        }
+      ],
+      "command": [
+        {
+          "unit": "lkf-cinc",
+          "variant": "Marshal Maurice de Saxe (Staff Rating 9, 1742-1748 only)",
+          "name": "Maurice de Saxe"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkf-brigade",
+          "name": "Brigade Normandie",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Comte de Bérenger"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de Normandie (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de Normandie (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de Normandie (3)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de Normandie (4)"
+            },
+            {
+              "unit": "lkf-light-infantry",
+              "name": "Arquebusiers de Grassin, in the Wood of Barry (1)"
+            },
+            {
+              "unit": "lkf-light-infantry",
+              "name": "Arquebusiers de Grassin, in the Wood of Barry (2)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "Brigade d'Eu",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Marquis de Chambonas"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment d'Eu, in the redoubts (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment d'Eu, in the redoubts (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment Royal-Corse"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment d'Angoumois"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "The Eu redoubt's guns (1)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "The Eu redoubt's guns (2)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The Irish Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Milord Thomond"
+          },
+          "units": [
+            {
+              "unit": "lkf-foreign",
+              "name": "Régiment de Dillon"
+            },
+            {
+              "unit": "lkf-foreign",
+              "name": "Régiment de Bulkeley"
+            },
+            {
+              "unit": "lkf-foreign",
+              "name": "Régiment de Clare"
+            },
+            {
+              "unit": "lkf-foreign",
+              "name": "Régiment de Rooth"
+            },
+            {
+              "unit": "lkf-foreign",
+              "name": "Régiment de Berwick"
+            },
+            {
+              "unit": "lkf-foreign",
+              "name": "Régiment de Lally"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The Guards",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Duc de Grammont"
+          },
+          "units": [
+            {
+              "unit": "lkf-guards",
+              "name": "Gardes Françaises (1)"
+            },
+            {
+              "unit": "lkf-guards",
+              "name": "Gardes Françaises (2)"
+            },
+            {
+              "unit": "lkf-guards",
+              "name": "Gardes Françaises (3)"
+            },
+            {
+              "unit": "lkf-guards",
+              "name": "Gardes Françaises (4)"
+            },
+            {
+              "unit": "lkf-guards",
+              "name": "Gardes Suisses (1)"
+            },
+            {
+              "unit": "lkf-guards",
+              "name": "Gardes Suisses (2)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "Brigade Aubeterre",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment d'Aubeterre"
+            },
+            {
+              "unit": "lkf-foreign",
+              "name": "Régiment de Courten (Swiss) (1)"
+            },
+            {
+              "unit": "lkf-foreign",
+              "name": "Régiment de Courten (Swiss) (2)"
+            },
+            {
+              "unit": "lkf-foreign",
+              "name": "Régiment de Courten (Swiss) (3)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "Brigade Dauphin, in Fontenoy",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "General de Vauguyon"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment Dauphin (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment Dauphin (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment Dauphin (3)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de Beauvoisis"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "The guns in Fontenoy (1)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "The guns in Fontenoy (2)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "Brigade Royal-Vaisseaux",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Comte de Guerchy"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment Royal-Vaisseaux (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment Royal-Vaisseaux (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment Royal-Vaisseaux (3)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de Languedoc"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "Brigade du Roi",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Duc de Biron"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment du Roi (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment du Roi (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment du Roi (3)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment du Roi (4)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "Brigade Royal",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment Royal (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment Royal (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment Royal (3)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment Royal (4)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "Brigade La Couronne",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Marquis de Croissy"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de La Couronne (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de La Couronne (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de La Couronne (3)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de Soissonnais"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "Brigade Bettens",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkf-foreign",
+              "name": "Régiment de Bettens (Swiss) (1)"
+            },
+            {
+              "unit": "lkf-foreign",
+              "name": "Régiment de Bettens (Swiss) (2)"
+            },
+            {
+              "unit": "lkf-foreign",
+              "name": "Régiment de Bettens (Swiss) (3)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de Hainault"
+            },
+            {
+              "unit": "lkf-foreign",
+              "name": "Régiment de Diesbach (Swiss)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The Reserve",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment Royal-Artillerie, as infantry"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment d'Auvergne"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de Touraine (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de Touraine (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de Touraine (3)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de Nivernais"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "The French guns (1)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "The French guns (2)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "Brigade Crillon",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Colonel de Crillon"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de Crillon (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de Crillon (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de Crillon (3)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de Laval"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "The guns of the redoubts before Antoing (1)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "The guns of the redoubts before Antoing (2)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "Brigade Piémont, in Antoing",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de Piémont (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de Piémont (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de Piémont (3)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de Piémont (4)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment Royal-la-Marine"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de Biron"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fontenoy-french-horse",
+      "nationId": "french-1700",
+      "name": "The French Horse",
+      "side": "French",
+      "summary": "Saxe's cavalry, behind the infantry between the Wood of Barry and Fontenoy: the Maison du Roi, the Carabiniers and twenty regiments of horse, flung in again and again against the flanks of the British column until the Irish and the foot of the second line could close on it.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle or account of the battle, one unit to each battalion, or each cavalry regiment of three or four squadrons.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Swiss, German and Irish regiments are Foreign Infantry; the Arquebusiers de Grassin French Light Infantry. The Maison du Roi and Gendarmerie are Gendarmerie, the other regiments of horse French Line Cavalry.",
+        "Wikipedia lists the French horse regiment by regiment without their brigades: the three lines here are ours, and so is the force, split from Saxe's to keep each a size to play. Saxe commanded both; the commander-in-chief here is unnamed.",
+        "The Maison du Roi's nine squadrons and the Carabiniers' ten are two units each; the other regiments had four squadrons.",
+        "The lines of horse are rated 7: their charges went in one regiment at a time and broke on the column's volleys."
+      ],
+      "command": [
+        {
+          "unit": "lkf-cinc",
+          "variant": "Average Commander (Staff Rating 8)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkf-brigade",
+          "name": "The Maison du Roi",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkf-gendarmerie",
+              "name": "Maison du Roi (1)"
+            },
+            {
+              "unit": "lkf-gendarmerie",
+              "name": "Maison du Roi (2)"
+            },
+            {
+              "unit": "lkf-gendarmerie",
+              "name": "Gendarmerie de France"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Carabiniers (1)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Carabiniers (2)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The First Line of Horse",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Royal-Roussillon"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Royal-Cravates"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Fiennes"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Penthièvre"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Noailles"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Berry"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Colonel-Général"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Brancas"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Mestre de Camp"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Orléans"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The Second Line of Horse",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Pons"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Prince Camille"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Cuirassiers du Roi",
+              "options": [
+                "cuirassiers-du-roi-line-cavalry"
+              ]
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Cavalerie du Roi"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Clermont-Prince"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Clermont-Tonnerre"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Egmont"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Fitz-James"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Brienne"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Chabrillant"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Royal-Étranger"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Talleyrand"
+            },
+            {
+              "unit": "lkf-dragoons",
+              "name": "Dragons du Roi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fontenoy-british",
+      "nationId": "british-1700",
+      "name": "Cumberland's British and Hanoverians",
+      "side": "Allied",
+      "summary": "The right of the Pragmatic Army: twenty British battalions and five Hanoverian, which formed a great column and marched up between the Eu redoubt and Fontenoy, through the crossfire, into the heart of Saxe's line, and held there for hours before falling back in good order.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle or account of the battle, one unit to each battalion, or each cavalry regiment of three or four squadrons.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The book has Allied Infantry and Dragoons stand for the Dutch, Hessians and Hanoverians (p. 25): the Dutch of this war may be Freshly Raised or Untested, left here to the player; only grenadier battalions take the Grenadiers upgrade. Allied Dragoons stand for all their horse, which the list has no other template for.",
+        "Wikipedia's order of battle gives the British brigades and the Hanoverian regiments; Ligonier led the British foot, Campbell (killed early on) the horse, and Zastrow the Hanoverians.",
+        "47 British guns (ten 6-pounders, 27 3-pounders, six 1½-pounders and four howitzers) and twelve Hanoverian 3-pounders: eight units, at about the list's rate.",
+        "Ingoldsby was ordered to take the Eu redoubt, halted at the edge of the Wood of Barry for fear of the Grassins in it, and was court-martialled after the battle.",
+        "The book has the Black Watch's attack on Fontenoy as the Dutch faltered, and a Highlander who killed nine Frenchmen with his broadsword before a gun took off his arm."
+      ],
+      "portrait": {
+        "src": "/portraits/william-augustus-duke-of-cumberland-by-sir-joshua-reynolds-250.jpg",
+        "title": "Prince William, Duke of Cumberland",
+        "artist": "Joshua Reynolds",
+        "page": "https://commons.wikimedia.org/wiki/File:William_Augustus%2C_Duke_of_Cumberland_by_Sir_Joshua_Reynolds.jpg",
+        "focus": "50% 20%",
+        "date": "c. 1759"
+      },
+      "command": [
+        {
+          "unit": "lkb-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Prince William, Duke of Cumberland"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkb-brigade",
+          "name": "The Guards",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Colonel George Churchill"
+          },
+          "units": [
+            {
+              "unit": "lkb-guards",
+              "name": "1st Foot Guards"
+            },
+            {
+              "unit": "lkb-guards",
+              "name": "2nd Foot Guards (Coldstream)"
+            },
+            {
+              "unit": "lkb-guards",
+              "name": "3rd Foot Guards"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "Ponsonby's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major-General Henry Ponsonby"
+          },
+          "units": [
+            {
+              "unit": "lkb-infantry",
+              "name": "Royal Scots (1st Foot)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "Royal Scots Fusiliers (21st Foot)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "Handasyde's (31st Foot)"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "Onslow's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Brigadier Onslow"
+          },
+          "units": [
+            {
+              "unit": "lkb-infantry",
+              "name": "Onslow's (8th Foot)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "Sempill's (25th Foot)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "Johnson's (33rd Foot)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "Howard's (19th Foot)"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "Howard's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major-General Charles Howard"
+          },
+          "units": [
+            {
+              "unit": "lkb-infantry",
+              "name": "Howard's, the Buffs (3rd Foot)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "Royal Welch Fusiliers (23rd Foot)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "Skelton's (32nd Foot)"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "Bland's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Humphrey Bland"
+          },
+          "units": [
+            {
+              "unit": "lkb-infantry",
+              "name": "Sowle's (11th Foot)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "Bragg's (28th Foot)"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "Skelton's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Brigadier Henry Skelton"
+          },
+          "units": [
+            {
+              "unit": "lkb-infantry",
+              "name": "Cholmondeley's (34th Foot)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "Bligh's (20th Foot)"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "Ingoldsby's Brigade",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Brigadier Ingoldsby"
+          },
+          "units": [
+            {
+              "unit": "lkb-infantry",
+              "name": "Duroure's (12th Foot)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "Pulteney's (13th Foot)"
+            },
+            {
+              "unit": "lkb-highlanders",
+              "name": "Sempill's Highlanders, the Black Watch (42nd Foot)"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "The Hanoverian Foot",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "General von Ilten"
+          },
+          "units": [
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Hanoverian Regiment Böschlanger"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Hanoverian Regiment von Zastrow"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Hanoverian Regiment von Sporcken"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Hanoverian Regiment von Oberg"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Hanoverian Regiment von Campen"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "The Artillery",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Colonel Jonathan Lewis"
+          },
+          "units": [
+            {
+              "unit": "lkb-artillery",
+              "name": "British guns (1)"
+            },
+            {
+              "unit": "lkb-artillery",
+              "name": "British guns (2)"
+            },
+            {
+              "unit": "lkb-artillery",
+              "name": "British guns (3)"
+            },
+            {
+              "unit": "lkb-artillery",
+              "name": "British guns (4)"
+            },
+            {
+              "unit": "lkb-artillery",
+              "name": "British guns (5)"
+            },
+            {
+              "unit": "lkb-artillery",
+              "name": "British guns (6)"
+            },
+            {
+              "unit": "lkb-artillery",
+              "name": "Hanoverian 3-pounders (1)"
+            },
+            {
+              "unit": "lkb-artillery",
+              "name": "Hanoverian 3-pounders (2)"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "The Earl of Rothes' Dragoons",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Earl of Rothes"
+          },
+          "units": [
+            {
+              "unit": "lkb-dragoons",
+              "name": "Royal North British Dragoons, the Scots Greys (2nd)"
+            },
+            {
+              "unit": "lkb-dragoons",
+              "name": "Hawley's Royal Dragoons (1st)"
+            },
+            {
+              "unit": "lkb-dragoons",
+              "name": "Bland's King's Own Dragoons (3rd)"
+            },
+            {
+              "unit": "lkb-dragoons",
+              "name": "Cope's Queen's Own Dragoons (7th)"
+            },
+            {
+              "unit": "lkb-dragoons",
+              "name": "Stair's Inniskilling Dragoons (6th)"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "The Household Horse",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant-General James Campbell"
+          },
+          "units": [
+            {
+              "unit": "lkb-horse",
+              "name": "Horse Guards (3rd and 4th Troops) and Horse Grenadier Guards"
+            },
+            {
+              "unit": "lkb-horse",
+              "name": "Royal Horse Guards, the Blues"
+            },
+            {
+              "unit": "lkb-horse",
+              "name": "Honywood's (1st King's Dragoon Guards)"
+            },
+            {
+              "unit": "lkb-horse",
+              "name": "Ligonier's Black Horse (8th Horse)"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "The Hanoverian Horse",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "General von Zastrow"
+          },
+          "units": [
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Hanoverian Regiment d'Acerre"
+            },
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Hanoverian Leib-Regiment"
+            },
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Hanoverian Regiment von Aldeleben"
+            },
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Hanoverian Regiment von Dachenhausen"
+            },
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Hanoverian Regiment von dem Bussche"
+            },
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Hanoverian Regiment von Montigny"
+            },
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Hanoverian Regiment von Wendt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fontenoy-dutch",
+      "nationId": "british-1700",
+      "name": "Waldeck's Dutch",
+      "side": "Allied",
+      "summary": "The left of the Pragmatic Army: the States' army under the young Prince of Waldeck, its guards, grenadiers, Swiss and national regiments, which went twice at Fontenoy and Antoing, wilted under the fire of the village and the redoubts, and stood off for the rest of the day.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle or account of the battle, one unit to each battalion, or each cavalry regiment of three or four squadrons.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The book has Allied Infantry and Dragoons stand for the Dutch, Hessians and Hanoverians (p. 25): the Dutch of this war may be Freshly Raised or Untested, left here to the player; only grenadier battalions take the Grenadiers upgrade. Allied Dragoons stand for all their horse, which the list has no other template for.",
+        "Wikipedia lists the Dutch battalions and regiments without their brigades: the brigades here are ours, but for Cronström, who led the Dutch foot and the attack on Antoing.",
+        "26 battalions (the book counts 21) and 34 guns: twenty-four 3-pounders, six 6-pounders and four howitzers, four units here.",
+        "The Dutch made up most of the Pragmatic Army's horse; the list has only Allied Dragoons for them."
+      ],
+      "command": [
+        {
+          "unit": "lkb-cinc",
+          "variant": "Poor Commander (Staff Rating 7)",
+          "name": "Prince of Waldeck"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkb-brigade",
+          "name": "The Guards and Grenadiers",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Garde te Voet (Dutch Foot Guards) (1)"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Garde te Voet (Dutch Foot Guards) (2)"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Van Dorth's Combined Grenadiers",
+              "options": [
+                "grenadiers-allied-infantry"
+              ]
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Van Rijssel's Combined Grenadiers",
+              "options": [
+                "grenadiers-allied-infantry"
+              ]
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Dutch grenadiers (1)",
+              "options": [
+                "grenadiers-allied-infantry"
+              ]
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Dutch grenadiers (2)",
+              "options": [
+                "grenadiers-allied-infantry"
+              ]
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Dutch grenadiers (3)",
+              "options": [
+                "grenadiers-allied-infantry"
+              ]
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Dutch grenadiers (4)",
+              "options": [
+                "grenadiers-allied-infantry"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "The Swiss Regiments",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Regiment De Constant-Rebecque (Swiss) (1)"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Regiment De Constant-Rebecque (Swiss) (2)"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Regiment De Constant-Rebecque (Swiss) (3)"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Regiment Salis (Swiss) (1)"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Regiment Salis (Swiss) (2)"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Regiment Sturler (Swiss) (1)"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Regiment Sturler (Swiss) (2)"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "Cronström's Foot",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "General Isaac Cronström"
+          },
+          "units": [
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Regiment Waldeck (German)"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Regiment Cronström"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Regiment Aylva"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Regiment Smissaert (Walloon)"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Regiment Schaumburg-Lippe"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Regiment Bentinck"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "The National Regiments",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Regiment Buddenbroek"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Regiment Bronckhorst"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Regiment Oranje-Vriesland"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Regiment Oranje-Groningen"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Regiment Broekhuysen"
+            },
+            {
+              "unit": "lkb-artillery",
+              "name": "Dutch guns (1)"
+            },
+            {
+              "unit": "lkb-artillery",
+              "name": "Dutch guns (2)"
+            },
+            {
+              "unit": "lkb-artillery",
+              "name": "Dutch guns (3)"
+            },
+            {
+              "unit": "lkb-artillery",
+              "name": "Dutch guns (4)"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "The Dutch Horse",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Garde-Dragonders"
+            },
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Regiment Hessen-Homburg"
+            },
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Regiment Ginkel"
+            },
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Regiment Hop"
+            },
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Regiment Schack"
+            },
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Regiment Sandouville"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "The Dutch Horse and Dragoons",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Hoeufft van Oyen's Carabiniers"
+            },
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Schlippenbach's Dragoons"
+            },
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Regiment Lynden, with Buys's squadron"
+            },
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Nassau-La Lecq's Dragoons"
+            },
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Regiment Rechteren-Overijssel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fontenoy-austrian",
+      "nationId": "austrian-1700",
+      "name": "Königsegg's Austrians",
+      "side": "Allied",
+      "summary": "The small Austrian contingent with the Pragmatic Army: a few squadrons of dragoons and hussars and two free companies, under the old Field Marshal Königsegg, who advised Cumberland.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle or account of the battle, one unit to each battalion, or each cavalry regiment of three or four squadrons.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The free companies are Austrian Light Infantry.",
+        "French Wikipedia gives the contingent as 1,350 men: four squadrons of dragoons (De Ligne and Limburg-Styrum), four of hussars (Károlyi and Beleznay) and two free companies. The English order of battle has 11 squadrons. Each regiment's two squadrons are a unit here."
+      ],
+      "command": [
+        {
+          "unit": "lka-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Field Marshal Count Königsegg"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lka-brigade",
+          "name": "Königsegg's Horse",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lka-dragoons",
+              "name": "De Ligne Dragoons"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Limburg-Styrum Dragoons"
+            },
+            {
+              "unit": "lka-hussars",
+              "name": "Károlyi Hussars"
+            },
+            {
+              "unit": "lka-hussars",
+              "name": "Beleznay Hussars"
+            },
+            {
+              "unit": "lka-light-infantry",
+              "name": "Free companies of Bouvier and Pertuiseaux"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

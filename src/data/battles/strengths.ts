@@ -18,6 +18,11 @@ export interface SideStrength {
 }
 
 export const battleStrengths: Record<string, SideStrength[]> = {
+  // The War of the Austrian Succession
+  fontenoy: [
+    { label: "French", men: "c. 50,000", guns: "100–110" },
+    { label: "Allied", men: "c. 50,000", guns: "80–101" },
+  ],
   // The Jacobite Rising
   prestonpans: [
     { label: "Jacobite", men: "c. 2,400–2,500" },

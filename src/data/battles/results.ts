@@ -10,6 +10,8 @@ const win = (victor: string, detail?: string): BattleResult => (detail ? { victo
 const draw = (outcome = "Inconclusive", detail?: string): BattleResult => (detail ? { outcome, detail } : { outcome });
 
 export const battleResults: Record<string, BattleResult> = {
+  // The War of the Austrian Succession
+  fontenoy: win("French"),
   // The Jacobite Rising
   prestonpans: win("Jacobite"),
   "clifton-moor": draw(),

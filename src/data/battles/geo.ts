@@ -78,6 +78,8 @@ export interface CampaignMap {
 
 /** Every battle's position on its campaign's map */
 export const battlePlaces: Record<string, BattlePlace> = {
+  // The War of the Austrian Succession
+  fontenoy: { at: [50.566, 3.48], engaged: 100000, label: "right" },
   // The Jacobite Rising
   prestonpans: { at: [55.955, -2.96], engaged: 4700, label: "right" },
   "clifton-moor": { at: [54.63, -2.72], engaged: 1500, label: "right" },
