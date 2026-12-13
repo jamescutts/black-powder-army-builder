@@ -28,6 +28,17 @@ export interface NewsItem {
 
 export const NEWS: NewsItem[] = [
   {
+    id: "zulu",
+    date: "2026-12-13",
+    kind: "New book",
+    title: "Zulu!",
+    short: "2 lists for the Anglo-Zulu War",
+    summary:
+      "Redcoats, the Naval Brigade, colonial horse and the Natal Native Contingent against Cetshwayo's regiments: lists built from the book's six scenarios' stats, as it has no army lists or points.",
+    href: "/rules/black-powder/zulu",
+    art: "/art/charles-edwin-fripp-1854-1906-the-battle-of-isandlwana-22-january-1879-nam-1960-11-182-national-army-museum-960.jpg",
+  },
+  {
     id: "epic-battles-revolution",
     date: "2026-12-07",
     kind: "New book",

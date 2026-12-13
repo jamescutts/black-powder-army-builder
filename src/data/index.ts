@@ -174,6 +174,9 @@ import rebellionSupplement from "./supplements/rebellion/supplement.json";
 import rebellionCrown from "./supplements/rebellion/nations/rebellion-crown.json";
 import rebellionRebels from "./supplements/rebellion/nations/rebellion-rebels.json";
 import rebellionFrench from "./supplements/rebellion/nations/rebellion-french.json";
+import zuluSupplement from "./supplements/zulu/supplement.json";
+import zuluBritish from "./supplements/zulu/nations/zulu-british.json";
+import zuluKingdom from "./supplements/zulu/nations/zulu-kingdom.json";
 import epicRevolutionSupplement from "./supplements/epic-battles-revolution/supplement.json";
 import epicRevolutionBritish from "./supplements/epic-battles-revolution/nations/ebr-british.json";
 import epicRevolutionContinental from "./supplements/epic-battles-revolution/nations/ebr-continental.json";
@@ -213,6 +216,7 @@ export const allSupplements: Supplement[] = [
   caesarsGallicWarsSupplement as Supplement,
   lastArgumentOfKingsSupplement as Supplement,
   rebellionSupplement as Supplement,
+  zuluSupplement as Supplement,
   epicRevolutionSupplement as Supplement,
 ];
 
@@ -398,6 +402,11 @@ const rebellionNations = withSupplement("rebellion", [
   rebellionFrench,
 ] as unknown as NationSource[]);
 
+const zuluNations = withSupplement("zulu", [
+  zuluBritish,
+  zuluKingdom,
+] as unknown as NationSource[]);
+
 const epicRevolutionNations = withSupplement("epic-battles-revolution", [
   epicRevolutionBritish,
   epicRevolutionContinental,
@@ -420,6 +429,7 @@ export const allNations: Nation[] = [
   ...caesarsGallicWarsNations,
   ...lastArgumentOfKingsNations,
   ...rebellionNations,
+  ...zuluNations,
   ...epicRevolutionNations,
 ];
 
@@ -517,13 +527,6 @@ export const upcomingSupplements: Supplement[] = [
     blurb: "Black Powder supplement covering the Crimean War, 1854-1856: the British, French, Ottoman and Sardinian armies against Russia, from the Alma to Sevastopol.",
     year: 1854,
     link: { label: "Into the Valley of Death at Warlord Games", url: "https://store.warlordgames.com/products/into-the-valley-of-death-the-crimean-war-black-powder-supplement-with-the-trooper-special-miniature" },
-  },
-  {
-    id: "zulu",
-    name: "Zulu!",
-    blurb: "Black Powder supplement covering the Anglo-Zulu War of 1879, from Isandlwana and Rorke's Drift to Ulundi.",
-    year: 1879,
-    link: { label: "Zulu! at Warlord Games", url: "https://store.warlordgames.com/products/zulu-black-powder-supplement" },
   },
   {
     id: "blood-on-the-nile",

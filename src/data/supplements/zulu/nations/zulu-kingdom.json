@@ -1,0 +1,433 @@
+{
+  "id": "zulu-kingdom",
+  "name": "The Zulu Kingdom",
+  "blurb": "King Cetshwayo's amabutho: the age-regiments of the Zulu army in the chest and horns of the impi, with their stabbing assegais, shields and trade muskets, who overwhelmed the camp at Isandlwana, stormed the mission station at Rorke's Drift through the night and threw themselves on the laagers at Khambula and Gingindlovu.",
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "noPoints": true,
+  "units": [
+    {
+      "id": "zuz-cinc",
+      "name": "Commander-in-Chief",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Average Commander (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8
+        },
+        {
+          "label": "Excellent Commander (Staff Rating 9)",
+          "cost": 0,
+          "staffRating": 9
+        },
+        {
+          "label": "Poor Commander (Staff Rating 7)",
+          "cost": 0,
+          "staffRating": 7
+        },
+        {
+          "label": "Idiot Commander (Staff Rating 6)",
+          "cost": 0,
+          "staffRating": 6
+        },
+        {
+          "label": "Godide kaNdlela (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Godide kaNdlela",
+          "special": [
+            "Commands the impi that met Pearson's column at Nyezane"
+          ]
+        },
+        {
+          "label": "Mehlokazulu kaSihayo (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Mehlokazulu kaSihayo",
+          "special": [
+            "Commands the main Zulu impi at Hlobane; the book rates him 7 leading the uDloko at Rorke's Drift"
+          ]
+        },
+        {
+          "label": "Mnyamana Buthelezi (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Mnyamana Buthelezi",
+          "special": [
+            "Commands the abaQulusi at Hlobane"
+          ]
+        },
+        {
+          "label": "Prince Dabulamanzi kaMpande (Staff Rating 7)",
+          "cost": 0,
+          "staffRating": 7,
+          "famous": true,
+          "name": "Prince Dabulamanzi kaMpande",
+          "special": [
+            "Cetshwayo's half-brother, who led the reserve against Rorke's Drift and the uMbonambi at Gingindlovu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zuz-commander",
+      "name": "Brigade Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Average Commander (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8
+        },
+        {
+          "label": "Excellent Commander (Staff Rating 9)",
+          "cost": 0,
+          "staffRating": 9
+        },
+        {
+          "label": "Poor Commander (Staff Rating 7)",
+          "cost": 0,
+          "staffRating": 7
+        },
+        {
+          "label": "Idiot Commander (Staff Rating 6)",
+          "cost": 0,
+          "staffRating": 6
+        },
+        {
+          "label": "Godide kaNdlela (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Godide kaNdlela",
+          "special": [
+            "Commands the impi that met Pearson's column at Nyezane"
+          ]
+        },
+        {
+          "label": "Mehlokazulu kaSihayo (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Mehlokazulu kaSihayo",
+          "special": [
+            "Commands the main Zulu impi at Hlobane; the book rates him 7 leading the uDloko at Rorke's Drift"
+          ]
+        },
+        {
+          "label": "Mnyamana Buthelezi (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Mnyamana Buthelezi",
+          "special": [
+            "Commands the abaQulusi at Hlobane"
+          ]
+        },
+        {
+          "label": "Prince Dabulamanzi kaMpande (Staff Rating 7)",
+          "cost": 0,
+          "staffRating": 7,
+          "famous": true,
+          "name": "Prince Dabulamanzi kaMpande",
+          "special": [
+            "Cetshwayo's half-brother, who led the reserve against Rorke's Drift and the uMbonambi at Gingindlovu"
+          ]
+        },
+        {
+          "label": "Zibhebhu kaMaphitha (Staff Rating 7)",
+          "cost": 0,
+          "staffRating": 7,
+          "famous": true,
+          "name": "Zibhebhu kaMaphitha",
+          "special": [
+            "Leads the uThulwana at Rorke's Drift"
+          ]
+        },
+        {
+          "label": "Sithole (Staff Rating 7)",
+          "cost": 0,
+          "staffRating": 7,
+          "famous": true,
+          "name": "Sithole",
+          "special": [
+            "Leads the iNdlondlo at Rorke's Drift"
+          ]
+        },
+        {
+          "label": "Mbete (Staff Rating 7)",
+          "cost": 0,
+          "staffRating": 7,
+          "famous": true,
+          "name": "Mbete",
+          "special": [
+            "Leads the iNdluyengwe at Rorke's Drift"
+          ]
+        },
+        {
+          "label": "Chief Mbilwane kaMahlanganisa (Staff Rating 7)",
+          "cost": 0,
+          "staffRating": 7,
+          "famous": true,
+          "name": "Chief Mbilwane kaMahlanganisa",
+          "special": [
+            "Leads the uMcijo at Gingindlovu"
+          ]
+        },
+        {
+          "label": "Chief Masegwane kaSopigwasi (Staff Rating 7)",
+          "cost": 0,
+          "staffRating": 7,
+          "famous": true,
+          "name": "Chief Masegwane kaSopigwasi",
+          "special": [
+            "Leads the uMhlanga at Gingindlovu"
+          ]
+        },
+        {
+          "label": "Chief Sigcwelegcwele kaMhlekehleke (Staff Rating 7)",
+          "cost": 0,
+          "staffRating": 7,
+          "famous": true,
+          "name": "Chief Sigcwelegcwele kaMhlekehleke",
+          "special": [
+            "Leads the uThulwana and iNgobamakhosi at Gingindlovu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zuz-warband",
+      "name": "Zulu Regiment",
+      "category": "Infantry",
+      "type": "Irregular Infantry",
+      "armament": "Spear and firearm",
+      "handToHand": "6",
+      "shooting": "1",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Warband",
+        "Bloodthirsty",
+        "Assegai: range 6\""
+      ],
+      "cost": 0
+    },
+    {
+      "id": "zuz-warband-khambula",
+      "name": "Zulu Regiment (Khambula)",
+      "category": "Infantry",
+      "type": "Irregular Infantry",
+      "armament": "Spear and firearm",
+      "handToHand": "6",
+      "shooting": "2",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Warband",
+        "Bloodthirsty",
+        "Firearms (trade muskets and captured rifles, counted as smoothbore muskets): range 18\", 1 shot"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "zuz-abaqulusi",
+      "name": "abaQulusi",
+      "category": "Infantry",
+      "type": "Irregular Infantry",
+      "armament": "Spear and firearm",
+      "handToHand": "6",
+      "shooting": "1",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Warband",
+        "Assegai: range 6\""
+      ],
+      "cost": 0
+    }
+  ],
+  "brigades": [
+    {
+      "id": "zuz-brigade",
+      "name": "Brigade",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "zuz-commander",
+      "slots": [
+        {
+          "label": "Infantry",
+          "unitIds": [
+            "zuz-warband",
+            "zuz-abaqulusi"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Cavalry",
+          "unitIds": [],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Artillery",
+          "unitIds": [],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "options": [
+        {
+          "id": "firearms-warband",
+          "label": "Firearms (range 18\")",
+          "cost": 0,
+          "appliesTo": [
+            "zuz-warband"
+          ],
+          "removeSpecial": [
+            "Assegai: range 6\""
+          ],
+          "excludes": [
+            "khambula-warband"
+          ],
+          "excludesReason": "The Khambula regiments already have firearms",
+          "addSpecial": [
+            "Firearms (trade muskets and captured rifles, counted as smoothbore muskets): range 18\", 1 shot"
+          ]
+        },
+        {
+          "id": "stubborn-warband",
+          "label": "Stubborn",
+          "cost": 0,
+          "appliesTo": [
+            "zuz-warband"
+          ],
+          "addSpecial": [
+            "Stubborn"
+          ]
+        },
+        {
+          "id": "morale-3-warband",
+          "label": "Battle-fury (Morale 3+)",
+          "cost": 0,
+          "appliesTo": [
+            "zuz-warband"
+          ],
+          "group": "morale",
+          "statBonus": {
+            "morale": -1
+          }
+        },
+        {
+          "id": "morale-5-warband",
+          "label": "Flagging (Morale 5+)",
+          "cost": 0,
+          "appliesTo": [
+            "zuz-warband"
+          ],
+          "group": "morale",
+          "statBonus": {
+            "morale": 1
+          }
+        },
+        {
+          "id": "khambula-warband",
+          "label": "As at Khambula (Shooting 2, Stamina 2)",
+          "cost": 0,
+          "appliesTo": [
+            "zuz-warband"
+          ],
+          "swapTo": {
+            "zuz-warband": "zuz-warband-khambula"
+          }
+        },
+        {
+          "id": "small-warband",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "zuz-warband"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "skirmish-abaqulusi",
+          "label": "Skirmishers",
+          "cost": 0,
+          "appliesTo": [
+            "zuz-abaqulusi"
+          ],
+          "removeSpecial": [
+            "Warband"
+          ],
+          "addSpecial": [
+            "Skirmish"
+          ]
+        },
+        {
+          "id": "firearms-abaqulusi",
+          "label": "Firearms (range 18\")",
+          "cost": 0,
+          "appliesTo": [
+            "zuz-abaqulusi"
+          ],
+          "removeSpecial": [
+            "Assegai: range 6\""
+          ],
+          "addSpecial": [
+            "Firearms (trade muskets and captured rifles, counted as smoothbore muskets): range 18\", 1 shot"
+          ]
+        },
+        {
+          "id": "small-abaqulusi",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "zuz-abaqulusi"
+          ],
+          "group": "size",
+          "size": "small"
+        }
+      ]
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "Zulu! has no army lists or points: it rates the troops afresh for each of its six battles. These lists are built from those scenarios' stat tables, each unit as the book most often rates it, so the builder counts units, not points.",
+    "The book sets no shares or brigade organisation: any brigade may take any of the list's units, in any number. Build to a scenario, or agree the forces with your opponent.",
+    "Upgrades and downgrades are the other ratings the book gives the same troops in its battles: pick those that suit the battle, as the author does.",
+    "Each famous general's Staff Rating is the one the book gives him in its scenarios' Black Powder forces.",
+    "From the Zulu stat tables in the book's six scenarios. A Zulu regiment is most often 6/1/4+/3, a Warband with Bloodthirsty; the book fields them about 32 figures strong in four ranks (p. 13).",
+    "Zulu morale ran high at the start of a battle: at Rorke's Drift they are Morale 3+ for the first two turns, and at Khambula 3+ in the first stage and 5+ in the last. At Gingindlovu the book makes them Stubborn.",
+    "At Khambula the book rates the regiments 6/2/4+/2, all with firearms.",
+    "The abaQulusi are the royal homestead's people on Hlobane mountain, who preferred ambush and firepower: each unit is a Warband or Skirmishers, chosen at the start of the game.",
+    "The commanders the book doesn't rate (Ntshingwayo kaMahole, Somopho kaZikhali, Mbilini waMswati) are left to the rated Commanders."
+  ],
+  "specialRules": [
+    "Firearms: every Zulu regiment carried some guns, mostly poor trade muskets and some captured rifles. In most battles the book lets up to half the Zulu units have firearms (range 18\") and gives the rest assegais (range 6\"); at Rorke's Drift, Khambula and Gingindlovu every unit has some, counted as smoothbore muskets with a range of 18\" and 1 shot.",
+    "Unit sizes (p. 13): the forces were of such different sizes that the book treats units as standard or Small, as suits the battle. Standard units should all have about the same frontage, and Small units no less than half of it.",
+    "One on one (p. 13): hand-to-hand is fought one unit against one: when a Zulu unit charges, line the units up so that one Zulu unit fights one British unit, not two against one."
+  ]
+}
