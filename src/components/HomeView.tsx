@@ -420,6 +420,30 @@ export interface HomeForcesCampaign {
 }
 
 /** An era of Historical forces with its listed campaigns, in order */
+/** A battle with a page, by the day and month it was fought (its first day, for a battle of several), for the
+ *  Gazette's anniversaries */
+export interface HomeAnniversary {
+  name: string;
+  /** The year it was fought (its first day's) */
+  year: number;
+  /** 0-11 */
+  month: number;
+  day: number;
+  href: string;
+  /** Its forces to field */
+  forces: number;
+  art?: HistoricalArt;
+}
+
+/** The site's holdings, for the Gazette's tally */
+export interface HomeTally {
+  armies: number;
+  rulesets: number;
+  campaigns: number;
+  battles: number;
+  forces: number;
+}
+
 export interface HomeForcesEra {
   id: string;
   name: string;
@@ -632,12 +656,186 @@ const newsDate = (date: string, long?: boolean) =>
       : { day: "numeric", month: "short", timeZone: "UTC" }
   );
 
+const count = (n: number) => n.toLocaleString("en-GB");
+const ordinal = (n: number) => {
+  const tens = n % 100;
+  const suffix = tens >= 11 && tens <= 13 ? "th" : ({ 1: "st", 2: "nd", 3: "rd" } as Record<number, string>)[n % 10] ?? "th";
+  return `${n}${suffix}`;
+};
+
+/** A day's place in the year, counted in a leap year so 29 February has one */
+const dayOfYear = (month: number, day: number) => (Date.UTC(2000, month, day) - Date.UTC(2000, 0, 1)) / 86_400_000;
+
+/** The next battles' anniversaries from `today` on, today's own first, the oldest first on the same day */
+function nextAnniversaries(all: HomeAnniversary[], today: Date, n: number): HomeAnniversary[] {
+  const now = dayOfYear(today.getMonth(), today.getDate());
+  const ahead = (a: HomeAnniversary) => (dayOfYear(a.month, a.day) - now + 366) % 366;
+  return [...all].sort((a, b) => ahead(a) - ahead(b) || a.year - b.year).slice(0, n);
+}
+
+const dayMonth = (a: HomeAnniversary, month: "short" | "long") =>
+  new Date(Date.UTC(2000, a.month, a.day)).toLocaleDateString("en-GB", { day: "numeric", month, timeZone: "UTC" });
+
+/**
+ * The battles whose anniversaries come next, the first with its painting: worked out for the reader's own date
+ * once the page is in the browser, and until then (and with no script) for the day the page was built.
+ */
+function Almanac({ anniversaries, builtOn }: { anniversaries: HomeAnniversary[]; builtOn: string }) {
+  const [today, setToday] = useState(() => new Date(builtOn));
+  useEffect(() => setToday(new Date()), []);
+  const [first, ...rest] = nextAnniversaries(anniversaries, today, 4);
+  if (!first) return null;
+  const isToday = (a: HomeAnniversary) => a.month === today.getMonth() && a.day === today.getDate();
+  // Its anniversary this year, or next year's once this year's has passed
+  const years = (a: HomeAnniversary) =>
+    today.getFullYear() - a.year + (dayOfYear(a.month, a.day) < dayOfYear(today.getMonth(), today.getDate()) ? 1 : 0);
+  return (
+    <section className="gazette-column" aria-labelledby="gazette-almanac-title">
+      <h3 id="gazette-almanac-title" className="gazette-column-title">
+        {isToday(first) ? "On this day" : "Anniversaries ahead"}
+      </h3>
+      <Link href={first.href} className="gazette-almanac-lead">
+        {first.art && (
+          <span className="gazette-almanac-frame">
+            <img src={first.art.src} alt="" loading="lazy" style={artStyle(first.art)} />
+          </span>
+        )}
+        <span className="gazette-kind">{isToday(first) ? "Today" : dayMonth(first, "long")}</span>
+        <span className="gazette-almanac-name">
+          {first.name}, {first.year}
+        </span>
+        <span className="gazette-brief-text">
+          {isToday(first)
+            ? `Fought ${years(first)} years ago today`
+            : `Its ${ordinal(years(first))} anniversary`}
+          , with {plural(first.forces, "force", "forces")} to field.
+        </span>
+      </Link>
+      <ul className="gazette-almanac-list">
+        {rest.map((a) => (
+          <li key={a.href}>
+            <span className="gazette-almanac-date">{isToday(a) ? "Today" : dayMonth(a, "short")}</span>
+            <Link href={a.href}>
+              {a.name}, {a.year}
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
+/** The site's holdings, as a paper's table of figures */
+function Tally({ tally }: { tally: HomeTally }) {
+  const rows: [number, string, string][] = [
+    [tally.armies, "army lists", RULES_PATH],
+    [tally.rulesets, "rule sets", RULES_PATH],
+    [tally.campaigns, "campaigns", HISTORICAL_FORCES_PATH],
+    [tally.battles, "battles", HISTORICAL_FORCES_PATH],
+  ];
+  return (
+    <section className="gazette-column" aria-labelledby="gazette-tally-title">
+      <h3 id="gazette-tally-title" className="gazette-column-title">
+        By the numbers
+      </h3>
+      <div className="gazette-tally">
+        {rows.map(([n, label, href]) => (
+          <Link key={label} href={href}>
+            <span className="gazette-tally-figure">{count(n)}</span>
+            <span className="gazette-tally-label">{label}</span>
+          </Link>
+        ))}
+      </div>
+      <p className="gazette-tally-total">
+        <span>{count(tally.forces)}</span> historical forces, each ready to open and field
+      </p>
+    </section>
+  );
+}
+
+/** The paper's small notices, each a way into the site */
+function Notices({ tally }: { tally: HomeTally }) {
+  return (
+    <section className="gazette-column" aria-labelledby="gazette-notices-title">
+      <h3 id="gazette-notices-title" className="gazette-column-title">
+        Notices
+      </h3>
+      <ul className="gazette-notices">
+        <li>
+          <Link href={RULES_PATH}>
+            <b>Wanted.</b> Generals, to field {count(tally.armies)} army lists across {count(tally.rulesets)} rule sets.
+            Apply at the Rules office.
+          </Link>
+        </li>
+        <li>
+          <Link href={HISTORICAL_FORCES_PATH}>
+            <b>Forces for hire.</b> The orders of battle of {count(tally.battles)} battles, ready to take the field.
+            Enquire at Historical forces.
+          </Link>
+        </li>
+        <li>
+          <a href="#the-app">
+            <b>To be had.</b> Army Builder for the pocket: it installs from your browser and works with no signal.
+          </a>
+        </li>
+      </ul>
+    </section>
+  );
+}
+
+/** Accounts, as a period advertisement across the foot of the page */
+function AccountAdvert({ savedCount }: { savedCount: number }) {
+  return (
+    <aside className="gazette-advert" aria-labelledby="gazette-advert-title">
+      <span className="gazette-advert-kicker">Advertisement</span>
+      <h3 id="gazette-advert-title" className="gazette-advert-title">
+        The Army Builder Account
+      </h3>
+      <p className="gazette-advert-strap">Your armies, kept safe and carried to every device you use</p>
+      <ul className="gazette-advert-claims">
+        <li>
+          <b>No password.</b> Sign in with a link sent to your email.
+        </li>
+        <li>
+          <b>On every device.</b> Phone, tablet and computer, all with the same armies.
+        </li>
+        <li>
+          <b>Nothing left behind.</b>{" "}
+          {savedCount > 0
+            ? `The ${plural(savedCount, "army", "armies")} in this browser come with you.`
+            : "The armies already in this browser come with you."}
+        </li>
+      </ul>
+      <div className="gazette-advert-actions">
+        <Button component={Link} href="/sign-in" color="brown" radius={0}>
+          Sign in
+        </Button>
+        <Button component={Link} href="/armies" variant="outline" color="brown" radius={0}>
+          View my armies
+        </Button>
+      </div>
+      <span className="gazette-advert-small">Accept no substitutes.</span>
+    </aside>
+  );
+}
+
 /**
  * What's new (data/news.ts) as a newspaper's front page, set apart from the paintings above it: a masthead dated
  * to the latest news, the newest entry with a painting as the lead story, and the next six as short despatches,
- * enough to fill the column beside it.
+ * enough to fill the column beside it; under them the coming battle anniversaries, the site's figures and its
+ * notices, and an advertisement for accounts across the foot.
  */
-function Gazette() {
+function Gazette({
+  anniversaries,
+  builtOn,
+  tally,
+  savedCount,
+}: {
+  anniversaries: HomeAnniversary[];
+  builtOn: string;
+  tally: HomeTally;
+  savedCount: number;
+}) {
   const lead = NEWS.find((n) => n.art);
   const briefs = NEWS.filter((n) => n !== lead).slice(0, 6);
   if (!lead) return null;
@@ -673,6 +871,12 @@ function Gazette() {
           ))}
         </ul>
       </div>
+      <div className="gazette-strip">
+        <Almanac anniversaries={anniversaries} builtOn={builtOn} />
+        <Tally tally={tally} />
+        <Notices tally={tally} />
+      </div>
+      <AccountAdvert savedCount={savedCount} />
     </article>
   );
 }
@@ -702,6 +906,9 @@ export function HomeView({
   supplements,
   armies,
   eras,
+  anniversaries,
+  builtOn,
+  tally,
 }: {
   rulesets: HomeRuleset[];
   supplements: HomeSupplement[];
@@ -709,6 +916,12 @@ export function HomeView({
   armies: HomeArmy[];
   /** Historical forces' eras, each with its campaigns */
   eras: HomeForcesEra[];
+  /** The battles with pages, for the Gazette's anniversaries */
+  anniversaries: HomeAnniversary[];
+  /** When the page was built (ISO), for the anniversaries until the reader's own date is known */
+  builtOn: string;
+  /** The site's holdings, for the Gazette */
+  tally: HomeTally;
 }) {
   const savedCount = useSavedCount();
   return (
@@ -752,7 +965,7 @@ export function HomeView({
 
       {/* What's new, after everything else the site does */}
       <Band id="whats-new" tone="tint">
-        <Gazette />
+        <Gazette anniversaries={anniversaries} builtOn={builtOn} tally={tally} savedCount={savedCount} />
       </Band>
     </Stack>
   );

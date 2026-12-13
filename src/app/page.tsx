@@ -9,14 +9,16 @@ import {
   supplementsFor,
   upcomingSupplementsFor,
 } from "@/data";
-import { battlesIn, campaignSummary, campaigns, eras } from "@/data/battles";
+import { battles, battlesIn, campaignSummary, campaigns, eras } from "@/data/battles";
 import { RULESETS } from "@/data/rulesets";
 import type { Nation } from "@/data/types";
 import {
   HomeView,
+  type HomeAnniversary,
   type HomeForcesEra,
   type HomeRuleset,
   type HomeSupplement,
+  type HomeTally,
 } from "@/components/HomeView";
 import { AppHome } from "@/components/AppHome";
 import { AppSwitch } from "@/components/AppSwitch";
@@ -116,6 +118,25 @@ export default function HomePage() {
         }),
     }))
     .filter((e) => e.campaigns.length > 0);
+  // Every battle with forces by its first day and month, for the Gazette's anniversaries
+  const months = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
+    "November", "December"];
+  const fought = battles.filter((b) => b.forces.length > 0);
+  const anniversaries: HomeAnniversary[] = fought.flatMap((b) => {
+    const day = /^(\d{1,2})(?:\s*[–-]\s*\d{1,2})?\s+([A-Z][a-z]+)/.exec(b.date);
+    const year = /\d{4}/.exec(b.date);
+    const month = day ? months.indexOf(day[2]) : -1;
+    if (!day || !year || month < 0) return [];
+    return [{ name: b.name, year: Number(year[0]), month, day: Number(day[1]), href: battleHref(b),
+      forces: b.forces.length, ...(b.art ? { art: b.art } : {}) }];
+  });
+  const tally: HomeTally = {
+    armies: rulesets.reduce((n, r) => n + r.armies, 0),
+    rulesets: rulesets.length,
+    campaigns: playable.length,
+    battles: fought.length,
+    forces: fought.reduce((n, b) => n + b.forces.length, 0),
+  };
   // The app lists every army, book by book, to scroll through
   const allArmies = nations.map(toHomeArmy);
 
@@ -136,6 +157,9 @@ export default function HomePage() {
           supplements={supplementSummaries}
           armies={armies}
           eras={forceEras}
+          anniversaries={anniversaries}
+          builtOn={new Date().toISOString()}
+          tally={tally}
         />
       }
     />
