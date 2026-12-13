@@ -39,6 +39,10 @@
     {
       "label": "Jacobite Army (1745) (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Jacobite_Army_(1745)"
+    },
+    {
+      "label": "John Home, The History of the Rebellion in the Year 1745 (1802): plan of the Battle of Preston, 21 September 1745",
+      "url": "https://commons.wikimedia.org/wiki/File:The_history_of_the_rebellion_in_the_year_1745_(1802)_(14779752262).jpg"
     }
   ],
   "forces": [
@@ -53,9 +57,9 @@
         "The lists have no Small units to choose: a regiment of a hundred or so men is a unit like the rest here, and the notes say where one was much smaller.",
         "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and Bonnie Prince Charlie's 7 from the list.",
         "Clan regiments are Highland Clans, in the list's four-rank template; the regiments raised in the Lowlands and in England are Lowland Infantry, and the regulars from France French Piquets. The book has about half the clans take Stubborn or Tough Fighters, left here to the player.",
-        "Wikipedia gives no order of battle for the Jacobites: these are the regiments its Jacobite Army article has at Prestonpans. It doesn't say who stood where, so the brigades are ours; Murray led the army's Highland division and Perth its Low Country foot.",
-        "Duke of Perth's Regiment was then the 200 of his tenants from around Crieff.",
-        "The Atholl Brigade's two first battalions were Nairne's and Lord George Murray's, led for him by Mercer of Aldie; the third joined after the battle."
+        "The order of battle is the plan of the battle in John Home's History of the Rebellion (1802): a first line of seven regiments, the Duke of Perth's on the right, by the sea, and Lord George Murray's on the left, and a second line of four. Home's plan sets the MacGregors and Perth's own men between the two wings; they are under Perth here, as his regiment was.",
+        "The plan names no one over the second line: Lord Nairne, whose Atholl men stood in it, is ours.",
+        "Duke of Perth's Regiment was then the 200 of his tenants from around Crieff."
       ],
       "portrait": {
         "src": "/portraits/allan-ramsay-prince-charles-edward-stuart-1720-1788-eldest-son-of-prince-james-francis-edward-stuart-pg-3762-national-galleries-of-scotland-250.jpg",
@@ -75,7 +79,7 @@
       "brigades": [
         {
           "type": "lkh-brigade",
-          "name": "The MacDonald Regiments",
+          "name": "The Duke of Perth's Wing",
           "commander": {
             "variant": "Average Commander (Staff Rating 8)",
             "name": "James Drummond, Duke of Perth"
@@ -91,25 +95,11 @@
             },
             {
               "unit": "lkh-clan",
-              "name": "MacDonald of Keppoch's Regiment, with Glencoe's"
-            }
-          ]
-        },
-        {
-          "type": "lkh-brigade",
-          "name": "Lochiel's and Appin",
-          "commander": {
-            "variant": "Average Commander (Staff Rating 8)",
-            "name": "Lord George Murray"
-          },
-          "units": [
-            {
-              "unit": "lkh-clan",
-              "name": "Cameron of Lochiel's Regiment"
+              "name": "MacDonald of Keppoch's Regiment"
             },
             {
               "unit": "lkh-clan",
-              "name": "Appin Regiment"
+              "name": "The MacGregors"
             },
             {
               "unit": "lkh-lowland",
@@ -119,7 +109,25 @@
         },
         {
           "type": "lkh-brigade",
-          "name": "The Atholl Men",
+          "name": "Lord George Murray's Wing",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lord George Murray"
+          },
+          "units": [
+            {
+              "unit": "lkh-clan",
+              "name": "Appin Regiment"
+            },
+            {
+              "unit": "lkh-clan",
+              "name": "Cameron of Lochiel's Regiment"
+            }
+          ]
+        },
+        {
+          "type": "lkh-brigade",
+          "name": "The Second Line",
           "commander": {
             "variant": "Poor Commander (Staff Rating 7)",
             "name": "Lord Nairne"
@@ -127,11 +135,19 @@
           "units": [
             {
               "unit": "lkh-clan",
-              "name": "Atholl Brigade (Nairne's battalion)"
+              "name": "The Atholl Men"
             },
             {
               "unit": "lkh-clan",
-              "name": "Atholl Brigade (Mercer of Aldie's battalion)"
+              "name": "The Robertsons"
+            },
+            {
+              "unit": "lkh-clan",
+              "name": "The MacLachlans"
+            },
+            {
+              "unit": "lkh-clan",
+              "name": "MacDonald of Glencoe's Regiment"
             }
           ]
         }

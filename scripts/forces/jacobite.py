@@ -133,13 +133,13 @@ def force(fid, L, name, side, summary, command, brigades, notes=(), troops=None,
     return d
 
 
-def battle(bid, name, date, summary, wiki, forces, sides, book=None):
+def battle(bid, name, date, summary, wiki, forces, sides, book=None, more=()):
     return {"id": bid, "name": name, "date": date, "campaign": CAMPAIGN, **({"art": ART[bid]} if bid in ART else {}),
             "sides": {k: {"commander": v, **({"portrait": PORTRAITS[v]} if v in PORTRAITS else {})}
                       for k, v in sides.items() if v}, "summary": summary,
             "sources": [*([{"label": f"{BOOK}, {book}"}] if book else []),
                         *({"label": f"{w} (Wikipedia)", "url": "https://en.wikipedia.org/wiki/" + w.replace(" ", "_")}
-                          for w in ([wiki] if isinstance(wiki, str) else wiki))],
+                          for w in ([wiki] if isinstance(wiki, str) else wiki)), *more],
             "forces": forces}
 
 
@@ -213,26 +213,29 @@ def prestonpans():
         "them. Guided through the marsh by a local farmer's son, they formed on Cope's flank in the dark and "
         "charged as the sun came up.",
         general(J, "Charles Edward Stuart", CHARLIE),
-        [bde(J, "The MacDonald Regiments", "James Drummond, Duke of Perth", 8, [
+        [bde(J, "The Duke of Perth's Wing", "James Drummond, Duke of Perth", 8, [
             u(J.clan, "MacDonald of Clanranald's Regiment"),
             u(J.clan, "MacDonnell of Glengarry's Regiment"),
-            u(J.clan, "MacDonald of Keppoch's Regiment, with Glencoe's"),
+            u(J.clan, "MacDonald of Keppoch's Regiment"),
+            u(J.clan, "The MacGregors"),
+            u(J.lowland, "Duke of Perth's Regiment"),
         ]),
-         bde(J, "Lochiel's and Appin", "Lord George Murray", 8, [
-             u(J.clan, "Cameron of Lochiel's Regiment"),
+         bde(J, "Lord George Murray's Wing", "Lord George Murray", 8, [
              u(J.clan, "Appin Regiment"),
-             u(J.lowland, "Duke of Perth's Regiment"),
+             u(J.clan, "Cameron of Lochiel's Regiment"),
          ]),
-         bde(J, "The Atholl Men", "Lord Nairne", 7, [
-             u(J.clan, "Atholl Brigade (Nairne's battalion)"),
-             u(J.clan, "Atholl Brigade (Mercer of Aldie's battalion)"),
+         bde(J, "The Second Line", "Lord Nairne", 7, [
+             u(J.clan, "The Atholl Men"),
+             u(J.clan, "The Robertsons"),
+             u(J.clan, "The MacLachlans"),
+             u(J.clan, "MacDonald of Glencoe's Regiment"),
          ])],
-        notes=["Wikipedia gives no order of battle for the Jacobites: these are the regiments its Jacobite Army "
-               "article has at Prestonpans. It doesn't say who stood where, so the brigades are ours; Murray led the "
-               "army's Highland division and Perth its Low Country foot.",
-               "Duke of Perth's Regiment was then the 200 of his tenants from around Crieff.",
-               "The Atholl Brigade's two first battalions were Nairne's and Lord George Murray's, led for him by "
-               "Mercer of Aldie; the third joined after the battle."])
+        notes=["The order of battle is the plan of the battle in John Home's History of the Rebellion (1802): a first "
+               "line of seven regiments, the Duke of Perth's on the right, by the sea, and Lord George Murray's on "
+               "the left, and a second line of four. Home's plan sets the MacGregors and Perth's own men between the "
+               "two wings; they are under Perth here, as his regiment was.",
+               "The plan names no one over the second line: Lord Nairne, whose Atholl men stood in it, is ours.",
+               "Duke of Perth's Regiment was then the 200 of his tenants from around Crieff."])
     return battle(
         "prestonpans", "Prestonpans", "21 September 1745",
         "Charles took Edinburgh, and Cope, back by sea from Aberdeen, met him at Prestonpans with the only army "
@@ -241,7 +244,11 @@ def prestonpans():
         "of the dawn mist: his gunners ran, his dragoons broke, and his foot were overrun in less than fifteen "
         "minutes. Cope got away with a few hundred men, and Scotland was the Prince's.",
         ["Battle of Prestonpans", "Jacobite Army (1745)"], [jacobites, government],
-        {JACOBITE: "Charles Edward Stuart", GOVERNMENT: "Sir John Cope"}, book=CAMPAIGN_PAGES)
+        {JACOBITE: "Charles Edward Stuart", GOVERNMENT: "Sir John Cope"}, book=CAMPAIGN_PAGES,
+        more=[{"label": "John Home, The History of the Rebellion in the Year 1745 (1802): plan of the Battle of "
+                        "Preston, 21 September 1745",
+               "url": "https://commons.wikimedia.org/wiki/File:The_history_of_the_rebellion_in_the_year_1745_(1802)_"
+                      "(14779752262).jpg"}])
 
 
 # ─── Clifton Moor, 18 December 1745 ───────────────────────────────────────────────────────────────────────────
