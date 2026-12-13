@@ -19,6 +19,10 @@ export interface SideStrength {
 
 export const battleStrengths: Record<string, SideStrength[]> = {
   // The War of the Austrian Succession
+  mollwitz: [
+    { label: "Prussian", men: "21,600", guns: "58" },
+    { label: "Austrian", men: "15,800–19,000", guns: "19" },
+  ],
   dettingen: [
     { label: "Allied", men: "35,000" },
     { label: "French", men: "23,000" },
@@ -26,6 +30,10 @@ export const battleStrengths: Record<string, SideStrength[]> = {
   fontenoy: [
     { label: "French", men: "c. 50,000", guns: "100–110" },
     { label: "Allied", men: "c. 50,000", guns: "80–101" },
+  ],
+  soor: [
+    { label: "Prussian", men: "22,500" },
+    { label: "Austrian", men: "40,200" },
   ],
   rocoux: [
     { label: "French", men: "100,000–120,000" },

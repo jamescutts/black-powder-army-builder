@@ -15,7 +15,8 @@ One unit to each battalion or cavalry regiment. Summaries are our own words.
 
 import time
 
-from jacobite import C, art, many, u, write  # also puts scripts/lists on the path
+from jacobite import C, many, u, write  # also puts scripts/lists on the path
+from jacobite import art as _art
 from awi_portraits import PUBLIC, fetch, local_name, portrait  # noqa: E402
 
 BOOK = "Black Powder: The Last Argument of Kings (Warlord Games)"
@@ -42,8 +43,12 @@ PORTRAIT_FILES = {
                         "1834", "50% 18%"),
     "Prince Charles of Lorraine": ("Martin van Meytens 007.jpg", "Prince Charles Alexander of Lorraine",
                                    "Martin van Meytens", "1743", "50% 18%"),
+    "Frederick II": ("Friedrich der Große - Johann Georg Ziesenis - Google Cultural Institute (cropped 2).jpg",
+                     "Frederick II, King in Prussia", "Johann Georg Ziesenis", "1763", "50% 18%"),
+    "Count Neipperg": ("Wilhelm-reinhard-neipperg.jpg", "Field Marshal Wilhelm Reinhard, Count Neipperg", "unknown",
+                       "c. 1740", "50% 18%"),
     "Sir John Ligonier": ("Field Marshal Jean Louis Ligonier (Later Lord Ligonier), 1755 (c).jpg",
-                          "Field Marshal Jean Louis Ligonier", None, "c. 1755", "50% 18%"),
+                          "Field Marshal Jean Louis Ligonier", "unknown", "c. 1755", "50% 18%"),
 }
 PORTRAITS = {name: portrait(file, title, artist, date, focus)
              for name, (file, title, artist, date, focus) in PORTRAIT_FILES.items()}
@@ -86,6 +91,18 @@ class A:
     grenadiers, infantry, light = "lka-grenadiers", "lka-infantry", "lka-light-infantry"
     cuirassiers, dragoons, hussars, artillery = "lka-cuirassiers", "lka-dragoons", "lka-hussars", "lka-artillery"
 
+
+class P:
+    """The Prussian Army (prussian-1740)"""
+    nation, brigade, cinc = "prussian-1740", "lkp-brigade", "lkp-cinc"
+    guards, infantry = "lkp-guards", "lkp-infantry"
+    cuirassiers, dragoons, hussars, artillery = "lkp-cuirassiers", "lkp-dragoons", "lkp-hussars", "lkp-artillery"
+
+
+FREDERICK = "Frederick the Great (Staff Rating 9)"
+PRUSSIA, AUSTRIAN = "Prussian", "Austrian"
+PRUSSIAN_TROOPS = ("The grenadier battalions, of the grenadier companies of two regiments, are Prussian Infantry: the "
+                   "list has no grenadiers. The Gensdarmes, Garde du Corps and Karabiniers are Prussian Cuirassiers.")
 
 GRENADIERS = "grenadiers-allied-infantry"
 CUIRASSIERS_DU_ROI = "cuirassiers-du-roi-line-cavalry"
@@ -136,10 +153,23 @@ def battle(bid, name, date, summary, wiki, forces, sides, book=None, more=(), to
             "forces": forces, **({"toCome": list(to_come)} if to_come else {})}
 
 
+
+def art(src, title, artist, date, page, **kw):
+    """A battle's picture, without a date where its source gives none"""
+    return {k: v for k, v in _art(src, title, artist, date, page, **kw).items() if v is not None}
+
+
 ART = {
     "fontenoy": art("/art/pierre-lenfant-la-bataille-de-fontenoy-le-11-mai-1745-chateau-de-versailles-960.jpg",
                     "La Bataille de Fontenoy, le 11 mai 1745", "Pierre Lenfant", "c. 1760",
                     C + "Pierre_Lenfant_-_La_Bataille_de_Fontenoy,_le_11_mai_1745_(Château_de_Versailles).jpg"),
+    "mollwitz": art("/art/battle-of-mollwitz-960.jpg", "The Battle of Mollwitz", "Richard Knötel", "1895",
+                    C + "Battle_of_Mollwitz.webp", focus="50% 40%"),
+    "soor": art("/art/bataille-de-sohr-le-rouge-960.jpg",
+                "Bataille de Sohr remportée par le Roy de Prusse le 30 7bre 1745", "Georges-Louis Le Rouge", None,
+                C + "Bataille_de_Sohr_remportee_par_le_Roy_de_Prusse_le_30_7bre_1745._A_Paris,_Chez_le_Sr._Le_Rouge_..."
+                    "_(to_accompany)_Recueil_(IA_dr_bataille-de-sohr-remportee-par-le-roy-de-prusse-le-30-7bre-1745-a-"
+                    "paris-c-11793042).jpg", focus="50% 45%"),
     "dettingen": art("/art/george-ii-at-the-battle-of-dettingen-960.jpg",
                      "George II at the Battle of Dettingen, with the Duke of Cumberland and the Earl of Holderness",
                      "John Wootton", "1743",
@@ -748,6 +778,252 @@ def lauffeld():
                         "The sources to hand don't list their regiments.", AUSTRIA)])
 
 
+# ─── Mollwitz, 10 April 1741 ─────────────────────────────────────────────────────────────────────────────────
+
+def mollwitz():
+    prussians = force(
+        "mollwitz-prussian", P, "Frederick's Army", PRUSSIA,
+        "The young king's army in the snow before Mollwitz, deployed in two lines with too little room on the right. "
+        "Römer's horse swept away its right-wing cavalry, and Frederick rode off on Schwerin's advice; but the "
+        "infantry stood, beat off the Austrian horse with its fire, and advanced in its long lines until the "
+        "Austrian foot broke.",
+        general(P, "Frederick II", 8),
+        [bde(P, "Posadowsky's Horse", "Colonel von Posadowsky", 8, [
+            u(P.dragoons, "Dragoon Regiment Platen"),
+            u(P.cuirassiers, "Cuirassier Regiment Prinz Heinrich"),
+            u(P.dragoons, "Dragoon Regiment Bayreuth"),
+            u(P.infantry, "Grenadier Battalion Puttkammer"),
+        ]),
+         bde(P, "Jeetze's Brigade", "Major-General von Jeetze", 8, [
+             u(P.infantry, "Grenadier Battalion Buddenbrock"),
+             u(P.infantry, "Grenadier Battalion Reibnitz"),
+             *many(2, P.infantry, "Infantry Regiment Schwerin"),
+             *many(2, P.infantry, "Infantry Regiment Prinz Leopold"),
+         ]),
+         bde(P, "The Margrave Karl's Brigade", "Margrave Karl of Brandenburg-Schwedt", 8, [
+             *many(2, P.infantry, "Infantry Regiment Prinz Dietrich"),
+             *many(2, P.infantry, "Infantry Regiment Truchsess"),
+         ]),
+         bde(P, "Marwitz's Brigade", "Lieutenant-General von der Marwitz", 8, [
+             u(P.infantry, "Infantry Regiment Kalckstein"),
+             u(P.guards, "The Guard"),
+             u(P.infantry, "Grenadier Battalion Kleist"),
+         ]),
+         bde(P, "Prince Dietrich's Brigade", "Prince Dietrich of Anhalt-Dessau", 8, [
+             *many(2, P.infantry, "Infantry Regiment Markgraf Karl"),
+             *many(2, P.infantry, "Infantry Regiment Kleist"),
+         ]),
+         bde(P, "Bredow's Brigade", "Major-General von Bredow", 8, [
+             *many(2, P.infantry, "Infantry Regiment Bredow"),
+             *many(2, P.infantry, "Infantry Regiment Sydow"),
+             u(P.infantry, "Grenadier Battalion Saldern"),
+         ]),
+         bde(P, "Prince Heinrich's Brigade", "Major-General Prince Heinrich", 8, [
+             *many(2, P.infantry, "Infantry Regiment Prinz Heinrich"),
+             *many(2, P.infantry, "Infantry Regiment Graevenitz"),
+             u(P.infantry, "Infantry Regiment Glasenapp"),
+             u(P.infantry, "Infantry Regiment Brocke"),
+         ]),
+         bde(P, "Schulenburg's Horse", "Lieutenant-General Count von der Schulenburg", 8, [
+             u(P.dragoons, "Dragoon Regiment Schulenburg"),
+             u(P.cuirassiers, "Karabiniers"),
+             u(P.cuirassiers, "Gensdarmes"),
+             u(P.infantry, "Grenadier Battalion Winterfeldt"),
+             u(P.infantry, "Grenadier Battalion Bolstern"),
+         ]),
+         bde(P, "The Reserve", None, 8, [
+             u(P.hussars, "Leib-Korps Hussars, under Major von Zieten"),
+             *many(4, P.artillery, "Prussian guns, under Major von Merkatz"),
+         ])],
+        PRUSSIAN_TROOPS,
+        notes=["German Wikipedia lists the Prussian army battalion by battalion, under its brigade commanders: the "
+               "brigades here are theirs. Kalckstein commanded the first line, Prince Leopold of Anhalt-Dessau the "
+               "second, and Schwerin the left wing; the King led the right himself.",
+               "Wikipedia gives 58 guns, most of them battalion guns: four units here.",
+               "Frederick is an Average Commander here, not yet the list's Frederick the Great. When his cavalry "
+               "broke he left the field on Schwerin's advice, and Schwerin, an Excellent Commander, won the battle: "
+               "he may take over as commander-in-chief.",
+               "Schulenburg was killed trying to rally his horse."])
+    austrians = force(
+        "mollwitz-austrian", A, "Neipperg's Army", AUSTRIAN,
+        "Neipperg's army, caught cooking in its bivouacs round Mollwitz and formed up in haste. Römer, without "
+        "orders, charged with the horse of the left wing and routed the Prussian cavalry, but was killed against "
+        "the Prussian foot; the Austrian infantry, out-fired and out-drilled, gave way at dusk.",
+        general(A, "Count Neipperg", 7),
+        [bde(A, "Römer's Horse", "Lieutenant Field Marshal von Römer", 8, [
+            u(A.dragoons, "Dragoon Regiment Althann"),
+            u(A.cuirassiers, "Cuirassier Regiment Seherr"),
+            u(A.cuirassiers, "Cuirassier Regiment Hohenems"),
+            u(A.dragoons, "Dragoon Regiment Römer"),
+            u(A.cuirassiers, "Cuirassier Regiment Lanthieri"),
+            u(A.cuirassiers, "Cuirassier Regiment Birkenfeld"),
+        ]),
+         bde(A, "Grünne's Brigade", "Count Grünne", 8, [
+             *many(2, A.infantry, "Infantry Regiment Franz von Lothringen"),
+             u(A.infantry, "Infantry Regiment Schmettau"),
+             u(A.infantry, "Infantry Regiment Botta"),
+             u(A.infantry, "Infantry Regiment Browne"),
+             u(A.artillery, "Austrian guns"),
+         ]),
+         bde(A, "Browne's Brigade", "Lieutenant Field Marshal Browne", 8, [
+             u(A.infantry, "Infantry Regiment Kolowrat"),
+             *many(2, A.infantry, "Infantry Regiment Baden"),
+             u(A.infantry, "Infantry Regiment O'Gilvy"),
+             u(A.infantry, "Infantry Regiment Karl von Lothringen"),
+             u(A.artillery, "Austrian guns"),
+         ]),
+         bde(A, "The Second Line", "Count Kolowrat", 7, [
+             u(A.infantry, "Infantry Regiment Alt-Daun"),
+             *many(2, A.infantry, "Infantry Regiment Thüngen"),
+             u(A.infantry, "Infantry Regiment Grünne"),
+             *many(2, A.infantry, "Infantry Regiment Harrach"),
+         ]),
+         bde(A, "Berlichingen's Horse", "Baron von Berlichingen", 7, [
+             u(A.cuirassiers, "Cuirassier Regiment Cordova"),
+             u(A.dragoons, "Dragoon Regiment Liechtenstein"),
+             u(A.dragoons, "Dragoon Regiment Batthyány"),
+             u(A.cuirassiers, "Cuirassier Regiment Hohenzollern"),
+             u(A.dragoons, "Dragoon Regiment Württemberg"),
+             u(A.hussars, "Hussar Regiment Ghilanyi"),
+             u(A.hussars, "Hussar Regiment Splenyi"),
+         ])],
+        AUSTRIAN_TROOPS,
+        notes=["German Wikipedia lists the Austrian army battalion by battalion, under its commanders: the brigades "
+               "here are theirs, but for the second line, where Kolowrat's and Kheul's are one.",
+               "Wikipedia gives 19 guns: two units here.",
+               "Neipperg is rated 7 for being caught unready; Römer, who was killed, is in his brigade's command."])
+    return battle(
+        "mollwitz", "Mollwitz", "10 April 1741",
+        "Frederick II had seized Silesia; Maria Theresa sent Neipperg to take it back, and he slipped past the Prussians "
+        "to cut them off from home. Frederick found him in the snow at Mollwitz, but instead of falling on the camp "
+        "took hours to deploy, giving Neipperg time to form. Römer's Austrian horse routed the Prussian cavalry of "
+        "the right, and the King, persuaded the battle was lost, rode from the field. Schwerin led the infantry on: "
+        "its drill and rapid fire beat off the cavalry and broke the Austrian foot, and Frederick's first battle was "
+        "a victory he had not seen.",
+        ["Battle of Mollwitz"], [prussians, austrians], {PRUSSIA: "Frederick II", AUSTRIAN: "Count Neipperg"},
+        more=[{"label": "Schlacht bei Mollwitz (German Wikipedia): the units and officers of both armies",
+               "url": "https://de.wikipedia.org/wiki/Schlacht_bei_Mollwitz"}])
+
+
+# ─── Soor, 30 September 1745 ─────────────────────────────────────────────────────────────────────────────────
+
+def soor():
+    prussians = force(
+        "soor-prussian", P, "Frederick's Army", PRUSSIA,
+        "Frederick's army, worn down to 22,500 by the detachments of the campaign, surprised in its camp at Staudenz "
+        "by an army nearly twice its size on the hills above it. It turned and attacked uphill: the cavalry of the "
+        "right broke the Austrian horse, the grenadiers and foot took the Graner Koppe at the second try, and "
+        "regiments that ignored their orders stormed Burkersdorf.",
+        general(P, "Frederick II", FREDERICK),
+        [bde(P, "The Horse of the Left", None, 8, [
+            u(P.dragoons, "Dragoon Regiment Alt-Württemberg"),
+            u(P.cuirassiers, "Cuirassier Regiment Gessler"),
+            u(P.cuirassiers, "Cuirassier Regiment Rochow"),
+            u(P.cuirassiers, "Cuirassier Regiment Bornstedt"),
+        ]),
+         bde(P, "The Foot of the Left", None, 8, [
+             u(P.infantry, "Grenadier Battalion Grumbkow"),
+             u(P.infantry, "Grenadier Battalion Stangen"),
+             u(P.guards, "Grenadier Garde Battalion Retzow"),
+             u(P.guards, "I/Leibgarde"),
+             u(P.infantry, "Infantry Regiment Markgraf Karl"),
+             u(P.infantry, "Infantry Regiment Dohna"),
+             u(P.infantry, "Infantry Regiment Lehwaldt"),
+             u(P.infantry, "Infantry Regiment Kalckstein"),
+         ]),
+         bde(P, "The Foot of the Right", None, 8, [
+             u(P.infantry, "Infantry Regiment Anhalt"),
+             u(P.infantry, "Grenadier Battalion Finck"),
+             u(P.infantry, "Grenadier Battalion Tresckow"),
+             u(P.infantry, "Grenadier Battalion Wedel"),
+             u(P.infantry, "Infantry Regiment Hagen"),
+             u(P.infantry, "Infantry Regiment Blanckensee"),
+             u(P.infantry, "Infantry Regiment La Motte"),
+         ]),
+         bde(P, "The Horse of the Right", None, 8, [
+             u(P.cuirassiers, "Cuirassier Regiment Buddenbrock"),
+             u(P.cuirassiers, "Gensdarmes"),
+             u(P.cuirassiers, "Cuirassier Regiment Kyau"),
+             u(P.cuirassiers, "Cuirassier Regiment Prinz von Preussen"),
+             u(P.dragoons, "Dragoon Regiment Rothenburg"),
+             u(P.cuirassiers, "Garde du Corps"),
+         ])],
+        PRUSSIAN_TROOPS,
+        notes=["Wikipedia's order of battle gives the Prussian divisions regiment by regiment, without their "
+               "commanders: one unit to each regiment or battalion it names, and its divisions are the brigades.",
+               "It names no guns, and none are here."])
+    austrians = force(
+        "soor-austrian", A, "Prince Charles's Army", AUSTRIAN,
+        "The Austro-Saxon army that marched round the Prussian camp in the night to take the Graner Koppe and fall on "
+        "Frederick at dawn. The surprise failed: its horse was broken in the valley below, its foot on the hill gave "
+        "way to the second Prussian assault, and Burkersdorf fell to a bayonet charge.",
+        general(A, "Prince Charles of Lorraine", 7),
+        [bde(A, "The Horse of the Right", None, 8, [
+            u(A.dragoons, "Kohary Dragoons"),
+            u(A.cuirassiers, "Palffy Cuirassiers"),
+            u(A.cuirassiers, "Bretlach Cuirassiers"),
+            u(A.dragoons, "Liechtenstein Dragoons"),
+            u(A.cuirassiers, "Hohenems Cuirassiers"),
+            u(A.cuirassiers, "St. Ignon Cuirassiers"),
+        ]),
+         bde(A, "The Foot of the Right, on the Graner Koppe", None, 8, [
+             u(A.infantry, "Hessen-Kassel Infantry"),
+             u(A.infantry, "Damnitz Infantry"),
+             u(A.infantry, "Baden-Baden Infantry"),
+             u(A.infantry, "Kolowrat Infantry"),
+             u(A.infantry, "J. Harrach Infantry"),
+             u(A.infantry, "Neipperg Infantry"),
+             u(A.infantry, "Waldeck Infantry"),
+             u(A.infantry, "L. Daun Infantry"),
+             u(A.infantry, "Grünne Infantry"),
+             u(A.infantry, "Platz Infantry"),
+             u(A.infantry, "Landlau Infantry"),
+             u(A.light, "A Croatian battalion"),
+             *many(2, A.artillery, "The guns on the Graner Koppe"),
+         ]),
+         bde(A, "The Foot of the Centre", None, 7, [
+             u(A.infantry, "Marschall von Bieberstein Infantry"),
+             u(A.infantry, "Braunschweig-Wolfenbüttel Infantry"),
+             u(A.infantry, "Bayreuth Infantry"),
+             u(A.infantry, "Kokomesde de Vettes Infantry"),
+             u(A.infantry, "Botta d'Adorno Infantry"),
+             *many(3, A.infantry, "Imperial infantry"),
+             u(A.infantry, "S. Gyulay Infantry"),
+             u(A.infantry, "U. Browne Infantry"),
+         ]),
+         bde(A, "The Foot of the Left", None, 7, [
+             u(A.infantry, "Kaiser Infantry"),
+             u(A.infantry, "Karl von Lothringen Infantry"),
+             u(A.infantry, "Livingstein Infantry"),
+             u(A.infantry, "Wurmbrand Infantry"),
+             u(A.infantry, "J. Harrach Infantry (listed again)"),
+             *many(3, A.grenadiers, "Grenadier battalion"),
+             u(A.grenadiers, "Converged elite companies"),
+         ]),
+         bde(A, "The Horse of the Left", None, 7, [
+             u(A.cuirassiers, "Bernes Cuirassiers"),
+             u(A.cuirassiers, "Serbelloni Cuirassiers"),
+         ])],
+        AUSTRIAN_TROOPS,
+        notes=["Wikipedia's order of battle gives the Austro-Saxon divisions regiment by regiment, without their "
+               "commanders: one unit to each regiment it names, its spellings kept, and its divisions are the "
+               "brigades. It lists J. Harrach's regiment twice, and doesn't say which regiments were Saxon: all are "
+               "on the Austrian list here.",
+               "It names no guns; the account has the Austrian guns on the Graner Koppe firing into the Prussian "
+               "camp and the attack up the hill: two units here.",
+               "Prince Charles is rated 7, the division commanders 8 on the right, where the fighting was, and 7 "
+               "elsewhere."])
+    return battle(
+        "soor", "Soor", "30 September 1745",
+        "After Hohenfriedberg Frederick lingered in Bohemia, his army whittled down to 22,500, in a camp at Staudenz "
+        "overlooked by the Graner Koppe hill. Prince Charles marched round it in the night with 40,000 Austrians and "
+        "Saxons and at dawn opened fire from the hill. Frederick turned his army to face them under fire: the "
+        "cavalry of his right broke the Austrian horse, his grenadiers and foot took the hill at the second attempt, "
+        "and regiments that disobeyed orders to stand stormed Burkersdorf and its battery, and the Austrian line "
+        "fell apart.",
+        ["Battle of Soor"], [prussians, austrians], {PRUSSIA: "Frederick II", AUSTRIAN: "Prince Charles of Lorraine"})
+
+
 if __name__ == "__main__":
     PUBLIC.mkdir(parents=True, exist_ok=True)
     for file, *_ in {v[0]: v for v in PORTRAIT_FILES.values()}.values():
@@ -756,5 +1032,5 @@ if __name__ == "__main__":
             fetch(file, out)
             print("fetched", out.name)
             time.sleep(6)
-    for b in (dettingen(), fontenoy(), rocoux(), lauffeld()):
+    for b in (mollwitz(), dettingen(), fontenoy(), soor(), rocoux(), lauffeld()):
         write(b)

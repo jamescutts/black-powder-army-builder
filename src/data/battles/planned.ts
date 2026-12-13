@@ -542,3 +542,35 @@ export const blairCastle = planned("blair-castle", "Siege of Blair Castle", "17 
   "Lord George Murray besieged his own family's castle in Atholl, held for the government by Sir Andrew Agnew and 300 men. Agnew refused every summons; Murray was called away to Inverness on 1 April, and the Earl of Crawford relieved the starving garrison the next day.");
 export const fortWilliam = planned("fort-william", "Siege of Fort William", "20 March – 3 April 1746", JR,
   "The last government fort in the Great Glen, with 400 men under Captain Caroline Scott, strong guns, and two warships on Loch Linnhe. Stapleton's French regulars and the Cameron and MacDonald clans besieged it with the guns from Fort Augustus, but made little progress, and were recalled to Inverness when Cumberland marched.");
+
+// The War of the Austrian Succession: battles whose orders of battle no source to hand gives (scripts/forces/austrian_succession.py has the rest)
+const AS = "austrian-succession";
+
+export const chotusitz = planned("chotusitz", "Chotusitz", "17 May 1742", AS,
+  "Charles of Lorraine, marching on French-held Prague with some 28,000 men, caught Leopold of Anhalt-Dessau's half of the Prussian army at Chotusitz before Frederick could join it. Frederick arrived in the morning and threw in his cavalry to buy time; the Austrians took and burned the village, but the Prussian infantry struck their open flank and they fell back in good order. Both sides lost heavily, and the Treaty of Breslau ended the First Silesian War a month later.");
+chotusitz.art = {
+  src: "/art/battle-of-chotusitz-and-czaslau-g-p-busch-detail-960.jpg",
+  title: "The Battle of Chotusitz and Czaslau",
+  artist: "Georg Paul Busch",
+  date: "1743",
+  page: "https://commons.wikimedia.org/wiki/File:Battle_of_Chotusitz_and_Czaslau_(G._P._Busch)_-_detail.jpg",
+};
+export const hohenfriedberg = planned("hohenfriedberg", "Hohenfriedberg", "4 June 1745", AS,
+  "Prince Charles brought 59,000 Austrians and Saxons down out of the mountains into Silesia, expecting Frederick to retreat. Frederick marched through the night and fell on the Saxons at dawn, routing them before the Austrians were ready; then he turned on the Austrians, and the Bayreuth Dragoons' charge broke twenty battalions and took 66 colours. It was one of Frederick's most admired victories.");
+hohenfriedberg.art = {
+  src: "/art/hohenfriedeberg-attack-of-prussian-infantry-1745-960.jpg",
+  title: "Hohenfriedeberg: Attack of the Prussian Infantry, 1745",
+  artist: "Carl Röchling",
+  date: "by 1913",
+  page: "https://commons.wikimedia.org/wiki/File:Hohenfriedeberg_-_Attack_of_Prussian_Infantry_-_1745.jpg",
+  focus: "50% 40%",
+};
+export const kesselsdorf = planned("kesselsdorf", "Kesselsdorf", "15 December 1745", AS,
+  "The Old Dessauer, Leopold of Anhalt-Dessau, found Rutowsky's Saxons and Grünne's Austrians on a snowy ridge west of Dresden, with 24 heavy guns in the village of Kesselsdorf. Two Prussian assaults on the village were thrown back; but the Saxon grenadiers came out after them, were ridden down by the Prussian dragoons, and the Prussians followed them into Kesselsdorf. The Austrians never fired a shot. Dresden fell, and the peace signed there ended the Second Silesian War.");
+kesselsdorf.art = {
+  src: "/art/schlacht-bei-kesselsdorf-1901-960.jpg",
+  title: "Schlacht bei Kesselsdorf",
+  artist: "Brück & Sohn Kunstverlag",
+  date: "1901",
+  page: "https://commons.wikimedia.org/wiki/File:01679-Kesselsdorf-1901-Schlacht_bei_Kesselsdorf-Br%C3%BCck_%26_Sohn_Kunstverlag.jpg",
+};

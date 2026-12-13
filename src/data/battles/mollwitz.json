@@ -1,0 +1,547 @@
+{
+  "id": "mollwitz",
+  "name": "Mollwitz",
+  "date": "10 April 1741",
+  "campaign": "austrian-succession",
+  "art": {
+    "src": "/art/battle-of-mollwitz-960.jpg",
+    "title": "The Battle of Mollwitz",
+    "artist": "Richard Knötel",
+    "date": "1895",
+    "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Mollwitz.webp",
+    "focus": "50% 40%"
+  },
+  "sides": {
+    "Prussian": {
+      "commander": "Frederick II",
+      "portrait": {
+        "src": "/portraits/friedrich-der-gro-e-johann-georg-ziesenis-google-cultural-institute-cropped-2-250.jpg",
+        "title": "Frederick II, King in Prussia",
+        "artist": "Johann Georg Ziesenis",
+        "page": "https://commons.wikimedia.org/wiki/File:Friedrich_der_Gro%C3%9Fe_-_Johann_Georg_Ziesenis_-_Google_Cultural_Institute_%28cropped_2%29.jpg",
+        "focus": "50% 18%",
+        "date": "1763"
+      }
+    },
+    "Austrian": {
+      "commander": "Count Neipperg",
+      "portrait": {
+        "src": "/portraits/wilhelm-reinhard-neipperg-250.jpg",
+        "title": "Field Marshal Wilhelm Reinhard, Count Neipperg",
+        "artist": "unknown",
+        "page": "https://commons.wikimedia.org/wiki/File:Wilhelm-reinhard-neipperg.jpg",
+        "focus": "50% 18%",
+        "date": "c. 1740"
+      }
+    }
+  },
+  "summary": "Frederick II had seized Silesia; Maria Theresa sent Neipperg to take it back, and he slipped past the Prussians to cut them off from home. Frederick found him in the snow at Mollwitz, but instead of falling on the camp took hours to deploy, giving Neipperg time to form. Römer's Austrian horse routed the Prussian cavalry of the right, and the King, persuaded the battle was lost, rode from the field. Schwerin led the infantry on: its drill and rapid fire beat off the cavalry and broke the Austrian foot, and Frederick's first battle was a victory he had not seen.",
+  "sources": [
+    {
+      "label": "Battle of Mollwitz (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Mollwitz"
+    },
+    {
+      "label": "Schlacht bei Mollwitz (German Wikipedia): the units and officers of both armies",
+      "url": "https://de.wikipedia.org/wiki/Schlacht_bei_Mollwitz"
+    }
+  ],
+  "forces": [
+    {
+      "id": "mollwitz-prussian",
+      "nationId": "prussian-1740",
+      "name": "Frederick's Army",
+      "side": "Prussian",
+      "summary": "The young king's army in the snow before Mollwitz, deployed in two lines with too little room on the right. Römer's horse swept away its right-wing cavalry, and Frederick rode off on Schwerin's advice; but the infantry stood, beat off the Austrian horse with its fire, and advanced in its long lines until the Austrian foot broke.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle or account of the battle, one unit to each battalion, or each cavalry regiment of three or four squadrons.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The grenadier battalions, of the grenadier companies of two regiments, are Prussian Infantry: the list has no grenadiers. The Gensdarmes, Garde du Corps and Karabiniers are Prussian Cuirassiers.",
+        "German Wikipedia lists the Prussian army battalion by battalion, under its brigade commanders: the brigades here are theirs. Kalckstein commanded the first line, Prince Leopold of Anhalt-Dessau the second, and Schwerin the left wing; the King led the right himself.",
+        "Wikipedia gives 58 guns, most of them battalion guns: four units here.",
+        "Frederick is an Average Commander here, not yet the list's Frederick the Great. When his cavalry broke he left the field on Schwerin's advice, and Schwerin, an Excellent Commander, won the battle: he may take over as commander-in-chief.",
+        "Schulenburg was killed trying to rally his horse."
+      ],
+      "portrait": {
+        "src": "/portraits/friedrich-der-gro-e-johann-georg-ziesenis-google-cultural-institute-cropped-2-250.jpg",
+        "title": "Frederick II, King in Prussia",
+        "artist": "Johann Georg Ziesenis",
+        "page": "https://commons.wikimedia.org/wiki/File:Friedrich_der_Gro%C3%9Fe_-_Johann_Georg_Ziesenis_-_Google_Cultural_Institute_%28cropped_2%29.jpg",
+        "focus": "50% 18%",
+        "date": "1763"
+      },
+      "command": [
+        {
+          "unit": "lkp-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Frederick II"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkp-brigade",
+          "name": "Posadowsky's Horse",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Colonel von Posadowsky"
+          },
+          "units": [
+            {
+              "unit": "lkp-dragoons",
+              "name": "Dragoon Regiment Platen"
+            },
+            {
+              "unit": "lkp-cuirassiers",
+              "name": "Cuirassier Regiment Prinz Heinrich"
+            },
+            {
+              "unit": "lkp-dragoons",
+              "name": "Dragoon Regiment Bayreuth"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Grenadier Battalion Puttkammer"
+            }
+          ]
+        },
+        {
+          "type": "lkp-brigade",
+          "name": "Jeetze's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major-General von Jeetze"
+          },
+          "units": [
+            {
+              "unit": "lkp-infantry",
+              "name": "Grenadier Battalion Buddenbrock"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Grenadier Battalion Reibnitz"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Schwerin (1)"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Schwerin (2)"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Prinz Leopold (1)"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Prinz Leopold (2)"
+            }
+          ]
+        },
+        {
+          "type": "lkp-brigade",
+          "name": "The Margrave Karl's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Margrave Karl of Brandenburg-Schwedt"
+          },
+          "units": [
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Prinz Dietrich (1)"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Prinz Dietrich (2)"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Truchsess (1)"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Truchsess (2)"
+            }
+          ]
+        },
+        {
+          "type": "lkp-brigade",
+          "name": "Marwitz's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant-General von der Marwitz"
+          },
+          "units": [
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Kalckstein"
+            },
+            {
+              "unit": "lkp-guards",
+              "name": "The Guard"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Grenadier Battalion Kleist"
+            }
+          ]
+        },
+        {
+          "type": "lkp-brigade",
+          "name": "Prince Dietrich's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Prince Dietrich of Anhalt-Dessau"
+          },
+          "units": [
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Markgraf Karl (1)"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Markgraf Karl (2)"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Kleist (1)"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Kleist (2)"
+            }
+          ]
+        },
+        {
+          "type": "lkp-brigade",
+          "name": "Bredow's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major-General von Bredow"
+          },
+          "units": [
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Bredow (1)"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Bredow (2)"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Sydow (1)"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Sydow (2)"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Grenadier Battalion Saldern"
+            }
+          ]
+        },
+        {
+          "type": "lkp-brigade",
+          "name": "Prince Heinrich's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major-General Prince Heinrich"
+          },
+          "units": [
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Prinz Heinrich (1)"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Prinz Heinrich (2)"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Graevenitz (1)"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Graevenitz (2)"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Glasenapp"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Brocke"
+            }
+          ]
+        },
+        {
+          "type": "lkp-brigade",
+          "name": "Schulenburg's Horse",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant-General Count von der Schulenburg"
+          },
+          "units": [
+            {
+              "unit": "lkp-dragoons",
+              "name": "Dragoon Regiment Schulenburg"
+            },
+            {
+              "unit": "lkp-cuirassiers",
+              "name": "Karabiniers"
+            },
+            {
+              "unit": "lkp-cuirassiers",
+              "name": "Gensdarmes"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Grenadier Battalion Winterfeldt"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Grenadier Battalion Bolstern"
+            }
+          ]
+        },
+        {
+          "type": "lkp-brigade",
+          "name": "The Reserve",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkp-hussars",
+              "name": "Leib-Korps Hussars, under Major von Zieten"
+            },
+            {
+              "unit": "lkp-artillery",
+              "name": "Prussian guns, under Major von Merkatz (1)"
+            },
+            {
+              "unit": "lkp-artillery",
+              "name": "Prussian guns, under Major von Merkatz (2)"
+            },
+            {
+              "unit": "lkp-artillery",
+              "name": "Prussian guns, under Major von Merkatz (3)"
+            },
+            {
+              "unit": "lkp-artillery",
+              "name": "Prussian guns, under Major von Merkatz (4)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mollwitz-austrian",
+      "nationId": "austrian-1700",
+      "name": "Neipperg's Army",
+      "side": "Austrian",
+      "summary": "Neipperg's army, caught cooking in its bivouacs round Mollwitz and formed up in haste. Römer, without orders, charged with the horse of the left wing and routed the Prussian cavalry, but was killed against the Prussian foot; the Austrian infantry, out-fired and out-drilled, gave way at dusk.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle or account of the battle, one unit to each battalion, or each cavalry regiment of three or four squadrons.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The free companies are Austrian Light Infantry.",
+        "German Wikipedia lists the Austrian army battalion by battalion, under its commanders: the brigades here are theirs, but for the second line, where Kolowrat's and Kheul's are one.",
+        "Wikipedia gives 19 guns: two units here.",
+        "Neipperg is rated 7 for being caught unready; Römer, who was killed, is in his brigade's command."
+      ],
+      "portrait": {
+        "src": "/portraits/wilhelm-reinhard-neipperg-250.jpg",
+        "title": "Field Marshal Wilhelm Reinhard, Count Neipperg",
+        "artist": "unknown",
+        "page": "https://commons.wikimedia.org/wiki/File:Wilhelm-reinhard-neipperg.jpg",
+        "focus": "50% 18%",
+        "date": "c. 1740"
+      },
+      "command": [
+        {
+          "unit": "lka-cinc",
+          "variant": "Poor Commander (Staff Rating 7)",
+          "name": "Count Neipperg"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lka-brigade",
+          "name": "Römer's Horse",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant Field Marshal von Römer"
+          },
+          "units": [
+            {
+              "unit": "lka-dragoons",
+              "name": "Dragoon Regiment Althann"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Cuirassier Regiment Seherr"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Cuirassier Regiment Hohenems"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Dragoon Regiment Römer"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Cuirassier Regiment Lanthieri"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Cuirassier Regiment Birkenfeld"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "Grünne's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Count Grünne"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Infantry Regiment Franz von Lothringen (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Infantry Regiment Franz von Lothringen (2)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Infantry Regiment Schmettau"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Infantry Regiment Botta"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Infantry Regiment Browne"
+            },
+            {
+              "unit": "lka-artillery",
+              "name": "Austrian guns"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "Browne's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant Field Marshal Browne"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Infantry Regiment Kolowrat"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Infantry Regiment Baden (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Infantry Regiment Baden (2)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Infantry Regiment O'Gilvy"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Infantry Regiment Karl von Lothringen"
+            },
+            {
+              "unit": "lka-artillery",
+              "name": "Austrian guns"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "The Second Line",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Count Kolowrat"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Infantry Regiment Alt-Daun"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Infantry Regiment Thüngen (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Infantry Regiment Thüngen (2)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Infantry Regiment Grünne"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Infantry Regiment Harrach (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Infantry Regiment Harrach (2)"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "Berlichingen's Horse",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Baron von Berlichingen"
+          },
+          "units": [
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Cuirassier Regiment Cordova"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Dragoon Regiment Liechtenstein"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Dragoon Regiment Batthyány"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Cuirassier Regiment Hohenzollern"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Dragoon Regiment Württemberg"
+            },
+            {
+              "unit": "lka-hussars",
+              "name": "Hussar Regiment Ghilanyi"
+            },
+            {
+              "unit": "lka-hussars",
+              "name": "Hussar Regiment Splenyi"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
