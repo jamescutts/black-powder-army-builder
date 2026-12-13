@@ -660,12 +660,13 @@ const allCampaigns: HistoricalCampaign[] = [
     supplements: ["blood-on-the-nile"],
     name: "Egypt and the Sudan",
     dates: "1882–1898",
+    // The khaki of the Sudan campaigns rather than Tel-el-Kebir's redcoats
     art: {
-      src: "/art/tel-el-kebir1882-960.jpg",
-      title: "The Storming of Tel-el-Kebir",
-      artist: "Alphonse de Neuville",
-      date: "1883",
-      page: "https://commons.wikimedia.org/wiki/File:Tel_El_Kebir1882.jpg",
+      src: "/art/battle-of-abu-klea-william-barnes-wollen-960.jpg",
+      title: "The Battle of Abu Klea",
+      artist: "William Barnes Wollen",
+      date: "1896",
+      page: "https://commons.wikimedia.org/wiki/File:Battle_of_Abu_Klea,_William_Barnes_Wollen.jpg",
     },
     sides: [
       {

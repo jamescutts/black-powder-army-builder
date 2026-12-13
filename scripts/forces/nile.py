@@ -225,6 +225,8 @@ def tel_el_kebir():
         "Through the Back Door: Garnet Wolseley and the Battle of Tel-el-Kebir", "Battle of Tell El Kebir",
         [british, egyptians],
         {BRITISH: side("Garnet Wolseley", "wolseley"), EGYPTIAN: side("Ahmed Urabi", "urabi")},
+        # The Royal Collection's photograph has white margins round the canvas: the saved copy is cut to the painting
+        # (from Commons' 1920px thumbnail, 1838x1224+28+42, then 960px across)
         art("/art/richard-caton-woodville-1856-1927-the-guards-at-tel-el-kebir-13-september-1882-rcin-407434-royal-"
             "collection-960.jpg", "The Guards at Tel-el-Kebir", "Richard Caton Woodville", "1884",
             "https://commons.wikimedia.org/wiki/File:Richard_Caton_Woodville_(1856-1927)_-_The_Guards_at_"
