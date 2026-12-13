@@ -16,7 +16,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from revolution import art, many, side, u, write, PORTRAITS  # noqa: E402
+from revolution import art, many, side, u, write, PORTRAITS, key_for  # noqa: E402
 
 BOOK = "Black Powder: Rebellion! (Warlord Games)"
 CAMPAIGN = "american-revolution"
@@ -101,6 +101,8 @@ def general(L, name, r):
 def force(fid, L, name, side_, summary, command, brigades, notes=(), base=SCENARIO_NOTES, missing=(), portrait=None):
     d = {"id": fid, "nationId": L.nation, "name": name, "side": side_, "summary": summary,
          "notes": [*base, *notes]}
+    # The general's portrait, where we have one of the man the force's command names
+    portrait = portrait or key_for(command[0].get("name") if command else None)
     if portrait:
         d["portrait"] = PORTRAITS[portrait]
     if missing:
@@ -366,8 +368,9 @@ def bennington():
         book("Bennington", "Battle of Bennington"),
         [crown, rebels],
         {BRITISH: side("Friedrich Baum"), AMERICAN: side("John Stark")},
-        art("/art/battle-of-bennington-1777-960.jpg", "The Battle of Bennington", "after Alonzo Chappel",
-            "https://commons.wikimedia.org/wiki/File:Battle_of_Bennington_1777.jpeg"))
+        art("https://upload.wikimedia.org/wikipedia/commons/9/98/The_Battle_of_Bennington_by_Don_Troiani.jpg",
+            "The Battle of Bennington", "Don Troiani, for the National Guard",
+            "https://commons.wikimedia.org/wiki/File:The_Battle_of_Bennington_by_Don_Troiani.jpg"))
 
 
 # ─── Freeman's Farm, 19 September 1777 ────────────────────────────────────────────────────────

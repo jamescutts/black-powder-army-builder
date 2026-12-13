@@ -1291,8 +1291,13 @@ BRIGADE_GENERALS.update({
 
 def write_generals():
     import json
+    import sys
     from pathlib import Path
     out = [{"nations": nations, "portrait": PORTRAITS[key]} for key, nations in BRIGADE_GENERALS.items()]
+    # The American War of Independence's, kept with its other portraits (scripts/lists/awi_portraits.py)
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "lists"))
+    import awi_portraits
+    out += [{"nations": nations, "portrait": awi_portraits.PORTRAITS[key]} for key, nations in awi_portraits.AWI_GENERALS.items()]
     path = Path(__file__).resolve().parents[2] / "src" / "data" / "general-portraits.json"
     path.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n")
     print(f"{len(out)} brigade generals' portraits")

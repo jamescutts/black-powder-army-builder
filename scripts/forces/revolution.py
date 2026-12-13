@@ -17,7 +17,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "lists"))
-from awi_portraits import PORTRAITS  # noqa: E402
+from awi_portraits import PORTRAITS, key_for  # noqa: E402
 
 OUT = Path(__file__).resolve().parents[2] / "src" / "data" / "battles"
 BOOK = "Black Powder Epic Battles: Revolution! (Warlord Games)"
@@ -100,6 +100,8 @@ def general(L, name, r):
 def force(fid, L, name, side, summary, command, brigades, notes=(), missing=(), portrait=None):
     d = {"id": fid, "nationId": L.nation, "name": name, "side": side, "summary": summary,
          "notes": [*notes, RATINGS]}
+    # The general's portrait, where we have one of the man the force's command names
+    portrait = portrait or key_for(command[0].get("name") if command else None)
     if portrait:
         d["portrait"] = PORTRAITS[portrait]
     if missing:
@@ -111,6 +113,7 @@ def force(fid, L, name, side, summary, command, brigades, notes=(), missing=(), 
 
 def side(commander, portrait=None):
     d = {"commander": commander}
+    portrait = portrait or key_for(commander)
     if portrait:
         d["portrait"] = PORTRAITS[portrait]
     return d
