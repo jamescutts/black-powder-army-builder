@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { Anchor, Badge, Breadcrumbs, Button, Card, Container, Group, Paper, SimpleGrid, Stack, Text, Title, Tooltip, VisuallyHidden } from "@mantine/core";
 import { IconAnchor, IconArrowRight, IconBook2, IconChevronLeft, IconExternalLink } from "@tabler/icons-react";
-import { getNation, getSupplement, upcomingSupplements } from "@/data";
+import { getNation, getSupplement, supplementHref, upcomingSupplements } from "@/data";
 import { artStyle } from "./artStyle";
 import { CampaignCard } from "./CampaignCard";
 import { CommunityBadge } from "./CommunityBadge";
@@ -524,16 +524,30 @@ function HistoryHero({
             {dates}
           </Text>
           {books.length > 0 && (
-            <Text size="sm" className="history-hero-books">
-              From{" "}
-              {books.map((b, i) => (
-                <span key={b.name}>
-                  {i > 0 && (i === books.length - 1 ? " and " : ", ")}
-                  <em>{b.name}</em>
-                  {b.community && <CommunityBadge size="xs" ml={6} className="book-community-badge" />}
-                </span>
-              ))}
-            </Text>
+            <Group gap={8} className="history-hero-books">
+              {books.map((b) => {
+                const supplement = b.soon ? undefined : getSupplement(b.id);
+                const look = {
+                  size: "lg",
+                  radius: "sm",
+                  tt: "none",
+                  className: "history-hero-book",
+                  leftSection: <IconBook2 size={14} aria-hidden />,
+                } as const;
+                return (
+                  <Group key={b.id} gap={6} wrap="nowrap">
+                    {supplement ? (
+                      <Badge component={Link} href={supplementHref(supplement)} {...look}>
+                        {b.name}
+                      </Badge>
+                    ) : (
+                      <Badge {...look}>{b.name}</Badge>
+                    )}
+                    {b.community && <CommunityBadge size="xs" className="book-community-badge" />}
+                  </Group>
+                );
+              })}
+            </Group>
           )}
           <div>
             <Text className="home-hero-lead history-hero-lead" data-open={open || undefined}>

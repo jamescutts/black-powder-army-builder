@@ -3674,9 +3674,21 @@ a.app-list-row:active {
 
 /* The supplements behind a campaign, under its dates */
 .history-hero-books {
-  margin-top: -6px;
-  color: rgba(255, 248, 235, 0.85);
-  text-shadow: 0 1px 8px rgba(33, 20, 10, 0.6);
+  margin-top: -2px;
+}
+
+/* The supplements that cover a campaign, as badges on the painting linking to each book's page */
+.history-hero-book.history-hero-book {
+  background: rgba(33, 20, 10, 0.55);
+  border: 1px solid rgba(217, 194, 135, 0.6);
+  color: #fbf6e9;
+  font-weight: 600;
+  backdrop-filter: blur(2px);
+}
+
+a.history-hero-book.history-hero-book:hover {
+  background: rgba(107, 61, 23, 0.75);
+  border-color: #d9c287;
 }
 
 /* A sea battle among a campaign's battles, linking out to Fleet Ledger: set apart on that site's ink blue, with pale

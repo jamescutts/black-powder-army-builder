@@ -1060,8 +1060,12 @@ export type CampaignSummary = Pick<HistoricalCampaign, "id" | "art" | "name" | "
 
 /** A supplement named as covering a campaign; community ones (fan-made) are marked as such where it's named */
 export interface CampaignBook {
+  /** The supplement's id, for a link to its page */
+  id: string;
   name: string;
   community?: boolean;
+  /** Not out yet, so it has no page to link to */
+  soon?: boolean;
 }
 
 /** The supplements that cover a campaign: those written for it, then those its forces' army lists are from */
@@ -1082,7 +1086,12 @@ export function campaignSupplements(
 
 /** The supplements that cover a campaign, by name, with whether each is a community one */
 export function campaignBooks(c: HistoricalCampaign): CampaignBook[] {
-  return campaignSupplements(c).map((s) => (s.community ? { name: s.name, community: true } : { name: s.name }));
+  return campaignSupplements(c).map((s) => ({
+    id: s.id,
+    name: s.name,
+    ...(s.community ? { community: true } : {}),
+    ...(s.soon ? { soon: true } : {}),
+  }));
 }
 
 export function campaignSummary(c: HistoricalCampaign): CampaignSummary {
