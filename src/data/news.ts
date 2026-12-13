@@ -28,6 +28,17 @@ export interface NewsItem {
 
 export const NEWS: NewsItem[] = [
   {
+    id: "jacobite-rising",
+    date: "2026-12-13",
+    kind: "Battles",
+    title: "The Jacobite Rising",
+    short: "Prestonpans to Culloden",
+    summary:
+      "The '45's five battles, from Prestonpans to Culloden, with the forces of both sides on The Last Argument of Kings' lists, the marches of the Prince's army and Cumberland's on the campaign map, and the Jacobites' own standard.",
+    href: campaignHref("jacobite-rising"),
+    art: "/art/attributed-to-david-morier-1705-70-an-incident-in-the-rebellion-of-1745-rcin-401243-royal-collection-960.jpg",
+  },
+  {
     id: "blood-on-the-nile",
     date: "2026-12-13",
     kind: "New book",

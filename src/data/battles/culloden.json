@@ -1,0 +1,435 @@
+{
+  "id": "culloden",
+  "name": "Culloden",
+  "date": "16 April 1746",
+  "campaign": "jacobite-rising",
+  "sides": {
+    "Jacobite": {
+      "commander": "Charles Edward Stuart",
+      "portrait": {
+        "src": "/portraits/allan-ramsay-prince-charles-edward-stuart-1720-1788-eldest-son-of-prince-james-francis-edward-stuart-pg-3762-national-galleries-of-scotland-250.jpg",
+        "title": "Prince Charles Edward Stuart",
+        "artist": "Allan Ramsay",
+        "page": "https://commons.wikimedia.org/wiki/File:Allan_Ramsay_-_Prince_Charles_Edward_Stuart%2C_1720_-_1788._Eldest_Son_of_Prince_James_Francis_Edward_Stuart_-_PG_3762_-_National_Galleries_of_Scotland.jpg",
+        "focus": "50% 22%",
+        "date": "1745"
+      }
+    },
+    "Government": {
+      "commander": "Prince William, Duke of Cumberland",
+      "portrait": {
+        "src": "/portraits/william-augustus-duke-of-cumberland-by-sir-joshua-reynolds-250.jpg",
+        "title": "Prince William, Duke of Cumberland",
+        "artist": "Joshua Reynolds",
+        "page": "https://commons.wikimedia.org/wiki/File:William_Augustus%2C_Duke_of_Cumberland_by_Sir_Joshua_Reynolds.jpg",
+        "focus": "50% 20%",
+        "date": "c. 1759"
+      }
+    }
+  },
+  "summary": "The Jacobites drew up on Drummossie Moor above Inverness, exhausted by a failed night march to surprise Cumberland's camp at Nairn. Cumberland's guns pounded their lines for half an hour before Charles ordered the charge. The right went in through canister and volleys and crashed into Barrell's and Munro's, but Huske's second line closed the gap and shot them down; the MacDonalds on the left, with further to go over boggy ground, never reached the government line. In less than an hour the army was broken, and Cumberland's dragoons cut down the fugitives. The rising was over.",
+  "sources": [
+    {
+      "label": "Black Powder: The Last Argument of Kings (Warlord Games), \"In My Boots for the Prince\": A Campaign of the 1745 Rebellion, pp. 70-79"
+    },
+    {
+      "label": "Battle of Culloden (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Culloden"
+    },
+    {
+      "label": "Battle of Culloden order of battle (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Culloden_order_of_battle"
+    }
+  ],
+  "forces": [
+    {
+      "id": "culloden-jacobite",
+      "nationId": "jacobite-1745",
+      "name": "The Prince's Army",
+      "side": "Jacobite",
+      "summary": "The Jacobite army on Drummossie Moor, worn out by the failed night march on Nairn and short of food: the clans in the front line, the Lowland regiments and the regulars from France behind, with a few horse and a dozen light guns. The right charged home into Barrell's and Munro's; the left never reached the line.",
+      "notes": [
+        "The Last Argument of Kings has no scenario for this battle: its '45 is a campaign. The force is built from Wikipedia's account of the battle, one unit to each battalion or regiment, with the troop types the campaign gives each side (p. 70-72).",
+        "The lists have no Small units to choose: a regiment of a hundred or so men is a unit like the rest here, and the notes say where one was much smaller.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and Bonnie Prince Charlie's 7 from the list.",
+        "Clan regiments are Highland Clans, in the list's four-rank template; the regiments raised in the Lowlands and in England are Lowland Infantry, and the regulars from France French Piquets. The book has about half the clans take Stubborn or Tough Fighters, left here to the player.",
+        "From Wikipedia's order of battle: the front line was Murray's, Drummond's and Perth's divisions, the Lowland regiments of John Roy Stuart's in reserve (Stuart's own and Perth's moved up into the front line during the battle).",
+        "Regiments of 80 to 700 men: Lochiel's some 650-700, Glengarry's and the Atholl Brigade 500, the Chisholms 80 and Monaltrie's 150, most of the rest 200-350.",
+        "The Royal Écossais (350) and the Irish Picquets (302) are the list's two French Piquets, though neither was a small unit.",
+        "Eleven 3-pounders and a 4-pounder: three units, at the list's rate for so few trained crews.",
+        "The book has Charles too often overruled to command well: here he did command, and chose the open moor against Murray's advice."
+      ],
+      "portrait": {
+        "src": "/portraits/allan-ramsay-prince-charles-edward-stuart-1720-1788-eldest-son-of-prince-james-francis-edward-stuart-pg-3762-national-galleries-of-scotland-250.jpg",
+        "title": "Prince Charles Edward Stuart",
+        "artist": "Allan Ramsay",
+        "page": "https://commons.wikimedia.org/wiki/File:Allan_Ramsay_-_Prince_Charles_Edward_Stuart%2C_1720_-_1788._Eldest_Son_of_Prince_James_Francis_Edward_Stuart_-_PG_3762_-_National_Galleries_of_Scotland.jpg",
+        "focus": "50% 22%",
+        "date": "1745"
+      },
+      "command": [
+        {
+          "unit": "lkh-cinc",
+          "variant": "Bonnie Prince Charlie (Staff Rating 7)",
+          "name": "Charles Edward Stuart"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkh-brigade",
+          "name": "Lord George Murray's Division",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lord George Murray"
+          },
+          "units": [
+            {
+              "unit": "lkh-clan",
+              "name": "Atholl Brigade"
+            },
+            {
+              "unit": "lkh-clan",
+              "name": "Cameron of Lochiel's Regiment"
+            },
+            {
+              "unit": "lkh-clan",
+              "name": "Appin Regiment"
+            }
+          ]
+        },
+        {
+          "type": "lkh-brigade",
+          "name": "Lord John Drummond's Division",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lord John Drummond"
+          },
+          "units": [
+            {
+              "unit": "lkh-clan",
+              "name": "Lord Lovat's Regiment"
+            },
+            {
+              "unit": "lkh-clan",
+              "name": "Lady Mackintosh's Regiment"
+            },
+            {
+              "unit": "lkh-clan",
+              "name": "Farquharson of Monaltrie's Battalion"
+            },
+            {
+              "unit": "lkh-clan",
+              "name": "Maclachlans and Macleans"
+            },
+            {
+              "unit": "lkh-clan",
+              "name": "Chisholms of Strathglass"
+            }
+          ]
+        },
+        {
+          "type": "lkh-brigade",
+          "name": "The Duke of Perth's Division",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "James Drummond, Duke of Perth"
+          },
+          "units": [
+            {
+              "unit": "lkh-clan",
+              "name": "MacDonald of Keppoch's Regiment"
+            },
+            {
+              "unit": "lkh-clan",
+              "name": "MacDonald of Clanranald's Regiment"
+            },
+            {
+              "unit": "lkh-clan",
+              "name": "MacDonnell of Glengarry's Regiment"
+            }
+          ]
+        },
+        {
+          "type": "lkh-brigade",
+          "name": "John Roy Stuart's Division",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Colonel John Roy Stuart"
+          },
+          "units": [
+            {
+              "unit": "lkh-lowland",
+              "name": "Lord Lewis Gordon's Regiment (Gordon of Avochie's battalion)"
+            },
+            {
+              "unit": "lkh-lowland",
+              "name": "Lord Lewis Gordon's Regiment (Moir of Stonywood's battalion)"
+            },
+            {
+              "unit": "lkh-lowland",
+              "name": "Lord Ogilvy's Regiment (1st Battalion)"
+            },
+            {
+              "unit": "lkh-lowland",
+              "name": "Lord Ogilvy's Regiment (2nd Battalion)"
+            },
+            {
+              "unit": "lkh-lowland",
+              "name": "John Roy Stuart's (Edinburgh) Regiment"
+            },
+            {
+              "unit": "lkh-lowland",
+              "name": "Kilmarnock's Footguards"
+            },
+            {
+              "unit": "lkh-lowland",
+              "name": "Glenbucket's Regiment"
+            },
+            {
+              "unit": "lkh-lowland",
+              "name": "Duke of Perth's Regiment"
+            }
+          ]
+        },
+        {
+          "type": "lkh-brigade",
+          "name": "The Irish Brigade",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Brigadier Walter Stapleton"
+          },
+          "units": [
+            {
+              "unit": "lkh-piquets",
+              "name": "Royal Écossais"
+            },
+            {
+              "unit": "lkh-piquets",
+              "name": "Irish Picquets"
+            }
+          ]
+        },
+        {
+          "type": "lkh-brigade",
+          "name": "The Horse and Guns",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Sir John MacDonald"
+          },
+          "units": [
+            {
+              "unit": "lkh-horse",
+              "name": "Right Squadron: Fitzjames's Horse and the Lifeguards"
+            },
+            {
+              "unit": "lkh-horse",
+              "name": "Left Squadron: the Scotch Hussars and Strathallan's Horse"
+            },
+            {
+              "unit": "lkh-artillery",
+              "name": "Captain Finlayson's guns (1)"
+            },
+            {
+              "unit": "lkh-artillery",
+              "name": "Captain Finlayson's guns (2)"
+            },
+            {
+              "unit": "lkh-artillery",
+              "name": "Captain Finlayson's guns (3)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culloden-government",
+      "nationId": "british-1700",
+      "name": "Cumberland's Army",
+      "side": "Government",
+      "summary": "Cumberland's sixteen battalions, rested, resupplied and drilled since Falkirk, in two lines with a reserve, with dragoons and a Highland battalion on the left and ten 3-pounders between the battalions of the front line. Its canister and volleys broke the Highland charge in under an hour.",
+      "notes": [
+        "The Last Argument of Kings has no scenario for this battle: its '45 is a campaign. The force is built from Wikipedia's account of the battle, one unit to each battalion or regiment, with the troop types the campaign gives each side (p. 70-72).",
+        "The lists have no Small units to choose: a regiment of a hundred or so men is a unit like the rest here, and the notes say where one was much smaller.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and Bonnie Prince Charlie's 7 from the list.",
+        "The campaign (p. 72) rates the government's men as Yeomen (the militia and new volunteers), British Infantry (the regulars at home) and veterans (the regiments back from Flanders: British Infantry with two upgrades, left here to the player).",
+        "The campaign gives Cumberland Staff Rating 8 (p. 75).",
+        "The order of battle has Huske's second line in two brigades: the Second Brigade here and Sempill's Fourth. Albemarle's front line was the First and Third Brigades, together here.",
+        "The battalions were about 300 to 500 men each; the dragoons some 270 a regiment, Kingston's Horse 211.",
+        "The ten 3-pounders stood in pairs between the front line's battalions: five units of two here."
+      ],
+      "portrait": {
+        "src": "/portraits/william-augustus-duke-of-cumberland-by-sir-joshua-reynolds-250.jpg",
+        "title": "Prince William, Duke of Cumberland",
+        "artist": "Joshua Reynolds",
+        "page": "https://commons.wikimedia.org/wiki/File:William_Augustus%2C_Duke_of_Cumberland_by_Sir_Joshua_Reynolds.jpg",
+        "focus": "50% 20%",
+        "date": "c. 1759"
+      },
+      "missing": [
+        {
+          "name": "Six Coehorn mortars",
+          "reason": "The list has no mortars"
+        },
+        {
+          "name": "Duke of Cumberland's Hussars, about 20 men",
+          "reason": "Too few for a unit: Cumberland's escort"
+        }
+      ],
+      "command": [
+        {
+          "unit": "lkb-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Prince William, Duke of Cumberland"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkb-brigade",
+          "name": "The Advance Guard",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major-General Humphrey Bland"
+          },
+          "units": [
+            {
+              "unit": "lkb-dragoons",
+              "name": "Cobham's Dragoons (10th)"
+            },
+            {
+              "unit": "lkb-dragoons",
+              "name": "Kerr's Dragoons (11th)"
+            },
+            {
+              "unit": "lkb-highlanders",
+              "name": "The Highland Battalion (Argyll Militia, Loudon's and the Black Watch)"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "The Front Line",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major-General the Earl of Albemarle"
+          },
+          "units": [
+            {
+              "unit": "lkb-infantry",
+              "name": "2nd Battalion, 1st (Royal) Regiment"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "Cholmondeley's Regiment (34th Foot)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "Price's Regiment (14th Foot)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "Royal North British Fusiliers (21st Foot)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "Dejean's Regiment (37th Foot)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "Barrell's Regiment (4th Foot)"
+            },
+            {
+              "unit": "lkb-artillery",
+              "name": "Royal Artillery 3-pounders (1)"
+            },
+            {
+              "unit": "lkb-artillery",
+              "name": "Royal Artillery 3-pounders (2)"
+            },
+            {
+              "unit": "lkb-artillery",
+              "name": "Royal Artillery 3-pounders (3)"
+            },
+            {
+              "unit": "lkb-artillery",
+              "name": "Royal Artillery 3-pounders (4)"
+            },
+            {
+              "unit": "lkb-artillery",
+              "name": "Royal Artillery 3-pounders (5)"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "The Second Line",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major-General John Huske"
+          },
+          "units": [
+            {
+              "unit": "lkb-infantry",
+              "name": "Howard's Regiment (3rd Foot, the Buffs)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "Fleming's Regiment (36th Foot)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "Sackville's Regiment (20th Foot)"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "The Fourth Brigade",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Brigadier Lord Sempill"
+          },
+          "units": [
+            {
+              "unit": "lkb-infantry",
+              "name": "Sempill's Regiment (25th Foot)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "Conway's Regiment (59th Foot)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "Wolfe's Regiment (8th Foot)"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "The Reserve",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Brigadier John Mordaunt"
+          },
+          "units": [
+            {
+              "unit": "lkb-infantry",
+              "name": "Pulteney's Regiment (13th Foot)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "Battereau's Regiment (62nd Foot)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "Blakeney's Regiment (27th Foot)"
+            },
+            {
+              "unit": "lkb-horse",
+              "name": "Duke of Kingston's Horse"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

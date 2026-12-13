@@ -1,0 +1,223 @@
+{
+  "id": "prestonpans",
+  "name": "Prestonpans",
+  "date": "21 September 1745",
+  "campaign": "jacobite-rising",
+  "sides": {
+    "Jacobite": {
+      "commander": "Charles Edward Stuart",
+      "portrait": {
+        "src": "/portraits/allan-ramsay-prince-charles-edward-stuart-1720-1788-eldest-son-of-prince-james-francis-edward-stuart-pg-3762-national-galleries-of-scotland-250.jpg",
+        "title": "Prince Charles Edward Stuart",
+        "artist": "Allan Ramsay",
+        "page": "https://commons.wikimedia.org/wiki/File:Allan_Ramsay_-_Prince_Charles_Edward_Stuart%2C_1720_-_1788._Eldest_Son_of_Prince_James_Francis_Edward_Stuart_-_PG_3762_-_National_Galleries_of_Scotland.jpg",
+        "focus": "50% 22%",
+        "date": "1745"
+      }
+    },
+    "Government": {
+      "commander": "Sir John Cope"
+    }
+  },
+  "summary": "Charles took Edinburgh, and Cope, back by sea from Aberdeen, met him at Prestonpans with the only army the government had in Scotland. Cope's line faced a marsh, but in the night a local man led the Highlanders through it onto his open flank. Cope just had time to turn his line before they charged out of the dawn mist: his gunners ran, his dragoons broke, and his foot were overrun in less than fifteen minutes. Cope got away with a few hundred men, and Scotland was the Prince's.",
+  "sources": [
+    {
+      "label": "Black Powder: The Last Argument of Kings (Warlord Games), \"In My Boots for the Prince\": A Campaign of the 1745 Rebellion, pp. 70-79"
+    },
+    {
+      "label": "Battle of Prestonpans (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Prestonpans"
+    },
+    {
+      "label": "Jacobite Army (1745) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Jacobite_Army_(1745)"
+    }
+  ],
+  "forces": [
+    {
+      "id": "prestonpans-jacobite",
+      "nationId": "jacobite-1745",
+      "name": "The Prince's Army",
+      "side": "Jacobite",
+      "summary": "The clans who had come out at Glenfinnan and the men raised on the march to Edinburgh, about 2,500 of them. Guided through the marsh by a local farmer's son, they formed on Cope's flank in the dark and charged as the sun came up.",
+      "notes": [
+        "The Last Argument of Kings has no scenario for this battle: its '45 is a campaign. The force is built from Wikipedia's account of the battle, one unit to each battalion or regiment, with the troop types the campaign gives each side (p. 70-72).",
+        "The lists have no Small units to choose: a regiment of a hundred or so men is a unit like the rest here, and the notes say where one was much smaller.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and Bonnie Prince Charlie's 7 from the list.",
+        "Clan regiments are Highland Clans, in the list's four-rank template; the regiments raised in the Lowlands and in England are Lowland Infantry, and the regulars from France French Piquets. The book has about half the clans take Stubborn or Tough Fighters, left here to the player.",
+        "Wikipedia gives no order of battle for the Jacobites: these are the regiments its Jacobite Army article has at Prestonpans. It doesn't say who stood where, so the brigades are ours; Murray led the army's Highland division and Perth its Low Country foot.",
+        "Duke of Perth's Regiment was then the 200 of his tenants from around Crieff.",
+        "The Atholl Brigade's two first battalions were Nairne's and Lord George Murray's, led for him by Mercer of Aldie; the third joined after the battle."
+      ],
+      "portrait": {
+        "src": "/portraits/allan-ramsay-prince-charles-edward-stuart-1720-1788-eldest-son-of-prince-james-francis-edward-stuart-pg-3762-national-galleries-of-scotland-250.jpg",
+        "title": "Prince Charles Edward Stuart",
+        "artist": "Allan Ramsay",
+        "page": "https://commons.wikimedia.org/wiki/File:Allan_Ramsay_-_Prince_Charles_Edward_Stuart%2C_1720_-_1788._Eldest_Son_of_Prince_James_Francis_Edward_Stuart_-_PG_3762_-_National_Galleries_of_Scotland.jpg",
+        "focus": "50% 22%",
+        "date": "1745"
+      },
+      "command": [
+        {
+          "unit": "lkh-cinc",
+          "variant": "Bonnie Prince Charlie (Staff Rating 7)",
+          "name": "Charles Edward Stuart"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkh-brigade",
+          "name": "The MacDonald Regiments",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "James Drummond, Duke of Perth"
+          },
+          "units": [
+            {
+              "unit": "lkh-clan",
+              "name": "MacDonald of Clanranald's Regiment"
+            },
+            {
+              "unit": "lkh-clan",
+              "name": "MacDonnell of Glengarry's Regiment"
+            },
+            {
+              "unit": "lkh-clan",
+              "name": "MacDonald of Keppoch's Regiment, with Glencoe's"
+            }
+          ]
+        },
+        {
+          "type": "lkh-brigade",
+          "name": "Lochiel's and Appin",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lord George Murray"
+          },
+          "units": [
+            {
+              "unit": "lkh-clan",
+              "name": "Cameron of Lochiel's Regiment"
+            },
+            {
+              "unit": "lkh-clan",
+              "name": "Appin Regiment"
+            },
+            {
+              "unit": "lkh-lowland",
+              "name": "Duke of Perth's Regiment"
+            }
+          ]
+        },
+        {
+          "type": "lkh-brigade",
+          "name": "The Atholl Men",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Lord Nairne"
+          },
+          "units": [
+            {
+              "unit": "lkh-clan",
+              "name": "Atholl Brigade (Nairne's battalion)"
+            },
+            {
+              "unit": "lkh-clan",
+              "name": "Atholl Brigade (Mercer of Aldie's battalion)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prestonpans-government",
+      "nationId": "british-1700",
+      "name": "Cope's Army",
+      "side": "Government",
+      "summary": "Sir John Cope's small army of raw regiments and dragoons, the only government troops in Scotland, drawn up behind a marsh east of Edinburgh. The Highlanders came through the marsh before dawn and onto its flank; the gunners fled, the dragoons rode off, and the foot were overrun in minutes.",
+      "notes": [
+        "The Last Argument of Kings has no scenario for this battle: its '45 is a campaign. The force is built from Wikipedia's account of the battle, one unit to each battalion or regiment, with the troop types the campaign gives each side (p. 70-72).",
+        "The lists have no Small units to choose: a regiment of a hundred or so men is a unit like the rest here, and the notes say where one was much smaller.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and Bonnie Prince Charlie's 7 from the list.",
+        "The campaign's Part 1 (p. 73) gives Cope's army: four battalions of British Yeomen, two regiments of British Dragoons, and three light guns at Stamina 1; Wikipedia adds the companies of Loudon's Highlanders. The dragoons are Freshly Raised, as the list allows in the '45.",
+        "Wikipedia's strengths: Murray's 580, Lascelles's and Guise's 570, Lee's 291, the Highlanders 183, the dragoons 567. Guise's was only two companies, fighting with Lascelles's.",
+        "The guns were crewed by borrowed seamen, who fled: the book has them at Stamina 1, and only their officers fired them."
+      ],
+      "command": [
+        {
+          "unit": "lkb-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Sir John Cope"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkb-brigade",
+          "name": "The Foot",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Colonel Peregrine Lascelles"
+          },
+          "units": [
+            {
+              "unit": "lkb-yeomen",
+              "name": "Murray's Regiment (46th Foot)"
+            },
+            {
+              "unit": "lkb-yeomen",
+              "name": "Lascelles's Regiment (47th Foot)"
+            },
+            {
+              "unit": "lkb-yeomen",
+              "name": "Guise's Regiment (6th Foot), two companies"
+            },
+            {
+              "unit": "lkb-yeomen",
+              "name": "Lee's Regiment (44th Foot)"
+            },
+            {
+              "unit": "lkb-highlanders",
+              "name": "Loudon's Highlanders, companies"
+            },
+            {
+              "unit": "lkb-artillery",
+              "name": "Lieutenant-Colonel Whitefoord's guns (1)"
+            },
+            {
+              "unit": "lkb-artillery",
+              "name": "Lieutenant-Colonel Whitefoord's guns (2)"
+            },
+            {
+              "unit": "lkb-artillery",
+              "name": "Lieutenant-Colonel Whitefoord's guns (3)"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "The Dragoons",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Brigadier Thomas Fowke"
+          },
+          "units": [
+            {
+              "unit": "lkb-dragoons",
+              "name": "Gardiner's Dragoons (13th)",
+              "options": [
+                "freshly-raised-dragoons"
+              ]
+            },
+            {
+              "unit": "lkb-dragoons",
+              "name": "Hamilton's Dragoons (14th)",
+              "options": [
+                "freshly-raised-dragoons"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,327 @@
+{
+  "id": "falkirk-muir",
+  "name": "Falkirk Muir",
+  "date": "17 January 1746",
+  "campaign": "jacobite-rising",
+  "sides": {
+    "Jacobite": {
+      "commander": "Charles Edward Stuart",
+      "portrait": {
+        "src": "/portraits/allan-ramsay-prince-charles-edward-stuart-1720-1788-eldest-son-of-prince-james-francis-edward-stuart-pg-3762-national-galleries-of-scotland-250.jpg",
+        "title": "Prince Charles Edward Stuart",
+        "artist": "Allan Ramsay",
+        "page": "https://commons.wikimedia.org/wiki/File:Allan_Ramsay_-_Prince_Charles_Edward_Stuart%2C_1720_-_1788._Eldest_Son_of_Prince_James_Francis_Edward_Stuart_-_PG_3762_-_National_Galleries_of_Scotland.jpg",
+        "focus": "50% 22%",
+        "date": "1745"
+      }
+    },
+    "Government": {
+      "commander": "Henry Hawley",
+      "portrait": {
+        "src": "/portraits/henry-hawley-250.jpg",
+        "title": "Henry Hawley",
+        "artist": "Christian Friedrich Zincke",
+        "page": "https://commons.wikimedia.org/wiki/File:Henry_Hawley.jpg",
+        "focus": "50% 30%",
+        "date": "1746"
+      }
+    }
+  },
+  "summary": "The Jacobites were besieging Stirling Castle when Hawley marched to relieve it. They got onto Falkirk Muir before him, and his army came up the hill late in the afternoon, into a storm of wind and rain. Hawley sent his dragoons straight at the MacDonalds, who held their fire to pistol range: one volley broke them, and they rode down their own foot. The Highlanders charged after them, the government left gave way and the camp was plundered, but three battalions held on the right behind a ravine, and night and the storm ended it. A victory, but a hollow one: Stirling held, and the Jacobites fell back to the north.",
+  "sources": [
+    {
+      "label": "Black Powder: The Last Argument of Kings (Warlord Games), \"In My Boots for the Prince\": A Campaign of the 1745 Rebellion, pp. 70-79"
+    },
+    {
+      "label": "Battle of Falkirk Muir (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Falkirk_Muir"
+    }
+  ],
+  "forces": [
+    {
+      "id": "falkirk-muir-jacobite",
+      "nationId": "jacobite-1745",
+      "name": "The Prince's Army",
+      "side": "Jacobite",
+      "summary": "The Jacobite army at its strongest, some 8,000 men, back from England and joined by the northern clans and the regulars from France. It took the high ground first and waited for the dragoons with its muskets loaded, then charged down the hill and through the government camp.",
+      "notes": [
+        "The Last Argument of Kings has no scenario for this battle: its '45 is a campaign. The force is built from Wikipedia's account of the battle, one unit to each battalion or regiment, with the troop types the campaign gives each side (p. 70-72).",
+        "The lists have no Small units to choose: a regiment of a hundred or so men is a unit like the rest here, and the notes say where one was much smaller.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and Bonnie Prince Charlie's 7 from the list.",
+        "Clan regiments are Highland Clans, in the list's four-rank template; the regiments raised in the Lowlands and in England are Lowland Infantry, and the regulars from France French Piquets. The book has about half the clans take Stubborn or Tough Fighters, left here to the player.",
+        "The front line, right to left, as Wikipedia has it: the three MacDonald regiments, then Lochiel's, Lovat's, Cluny's, Lady Mackintosh's, Cromartie's, Monaltrie's and Appin; behind them Gordon's, Ogilvy's and the Atholl Brigade, with a small body of horse and 150 Irish regulars at the rear.",
+        "Murray marched on foot with the MacDonalds; Drummond led the left, arriving late. Lochiel's and O'Sullivan's commands are ours.",
+        "The Jacobites had no guns in the battle."
+      ],
+      "portrait": {
+        "src": "/portraits/allan-ramsay-prince-charles-edward-stuart-1720-1788-eldest-son-of-prince-james-francis-edward-stuart-pg-3762-national-galleries-of-scotland-250.jpg",
+        "title": "Prince Charles Edward Stuart",
+        "artist": "Allan Ramsay",
+        "page": "https://commons.wikimedia.org/wiki/File:Allan_Ramsay_-_Prince_Charles_Edward_Stuart%2C_1720_-_1788._Eldest_Son_of_Prince_James_Francis_Edward_Stuart_-_PG_3762_-_National_Galleries_of_Scotland.jpg",
+        "focus": "50% 22%",
+        "date": "1745"
+      },
+      "command": [
+        {
+          "unit": "lkh-cinc",
+          "variant": "Bonnie Prince Charlie (Staff Rating 7)",
+          "name": "Charles Edward Stuart"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkh-brigade",
+          "name": "The Right: the MacDonalds",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lord George Murray"
+          },
+          "units": [
+            {
+              "unit": "lkh-clan",
+              "name": "MacDonald of Keppoch's Regiment"
+            },
+            {
+              "unit": "lkh-clan",
+              "name": "MacDonnell of Glengarry's Regiment"
+            },
+            {
+              "unit": "lkh-clan",
+              "name": "MacDonald of Clanranald's Regiment"
+            }
+          ]
+        },
+        {
+          "type": "lkh-brigade",
+          "name": "The Centre",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Donald Cameron of Lochiel"
+          },
+          "units": [
+            {
+              "unit": "lkh-clan",
+              "name": "Cameron of Lochiel's Regiment"
+            },
+            {
+              "unit": "lkh-clan",
+              "name": "Lord Lovat's Regiment"
+            },
+            {
+              "unit": "lkh-clan",
+              "name": "MacPherson of Cluny's Regiment"
+            },
+            {
+              "unit": "lkh-clan",
+              "name": "Lady Mackintosh's Regiment"
+            }
+          ]
+        },
+        {
+          "type": "lkh-brigade",
+          "name": "The Left",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Lord John Drummond"
+          },
+          "units": [
+            {
+              "unit": "lkh-clan",
+              "name": "Earl of Cromartie's Regiment"
+            },
+            {
+              "unit": "lkh-clan",
+              "name": "Farquharson of Monaltrie's Battalion"
+            },
+            {
+              "unit": "lkh-clan",
+              "name": "Appin Regiment"
+            }
+          ]
+        },
+        {
+          "type": "lkh-brigade",
+          "name": "The Second Line",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "John William O'Sullivan"
+          },
+          "units": [
+            {
+              "unit": "lkh-lowland",
+              "name": "Lord Lewis Gordon's Regiment"
+            },
+            {
+              "unit": "lkh-lowland",
+              "name": "Lord Ogilvy's Regiment"
+            },
+            {
+              "unit": "lkh-clan",
+              "name": "Atholl Brigade"
+            },
+            {
+              "unit": "lkh-piquets",
+              "name": "Irish Picquets"
+            },
+            {
+              "unit": "lkh-horse",
+              "name": "The Horse"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "falkirk-muir-government",
+      "nationId": "british-1700",
+      "name": "Hawley's Army",
+      "side": "Government",
+      "summary": "Henry Hawley's army, marching to relieve Stirling: the veteran regiments back from Flanders, three regiments of dragoons, and the Glasgow and Argyll militia. Caught climbing onto the moor in a storm, its dragoons broke on the MacDonalds' volley and carried away its left; only three battalions held.",
+      "notes": [
+        "The Last Argument of Kings has no scenario for this battle: its '45 is a campaign. The force is built from Wikipedia's account of the battle, one unit to each battalion or regiment, with the troop types the campaign gives each side (p. 70-72).",
+        "The lists have no Small units to choose: a regiment of a hundred or so men is a unit like the rest here, and the notes say where one was much smaller.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and Bonnie Prince Charlie's 7 from the list.",
+        "The campaign (p. 72) rates the government's men as Yeomen (the militia and new volunteers), British Infantry (the regulars at home) and veterans (the regiments back from Flanders: British Infantry with two upgrades, left here to the player).",
+        "Ligonier's and Hamilton's dragoons had run at Prestonpans (Ligonier's was then Gardiner's), so they are Freshly Raised here; the Glasgow Militia were raw, behind the dragoons on the left.",
+        "Huske and Cholmondeley led the three battalions on the right that held behind a ravine. Wikipedia gives Huske as Hawley's deputy, not the front line's commander: the lines' commanders are ours.",
+        "Hawley's guns stuck in a morass on the way up and never fired, so the force has none."
+      ],
+      "portrait": {
+        "src": "/portraits/henry-hawley-250.jpg",
+        "title": "Henry Hawley",
+        "artist": "Christian Friedrich Zincke",
+        "page": "https://commons.wikimedia.org/wiki/File:Henry_Hawley.jpg",
+        "focus": "50% 30%",
+        "date": "1746"
+      },
+      "command": [
+        {
+          "unit": "lkb-cinc",
+          "variant": "Poor Commander (Staff Rating 7)",
+          "name": "Lieutenant-General Henry Hawley"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkb-brigade",
+          "name": "The Dragoons",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Colonel Francis Ligonier"
+          },
+          "units": [
+            {
+              "unit": "lkb-dragoons",
+              "name": "Ligonier's Dragoons (13th)",
+              "options": [
+                "freshly-raised-dragoons"
+              ]
+            },
+            {
+              "unit": "lkb-dragoons",
+              "name": "Cobham's Dragoons (10th)"
+            },
+            {
+              "unit": "lkb-dragoons",
+              "name": "Hamilton's Dragoons (14th)",
+              "options": [
+                "freshly-raised-dragoons"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "The Front Line",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major-General John Huske"
+          },
+          "units": [
+            {
+              "unit": "lkb-infantry",
+              "name": "Wolfe's Regiment (8th Foot)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "Cholmondeley's Regiment (34th Foot)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "Pulteney's Regiment (13th Foot)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "The Royals (1st Foot)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "Price's Regiment (14th Foot)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "Ligonier's Regiment (59th Foot)"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "The Second Line",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Brigadier James Cholmondeley"
+          },
+          "units": [
+            {
+              "unit": "lkb-infantry",
+              "name": "Blakeney's Regiment (27th Foot)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "Munro's Regiment (37th Foot)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "Fleming's Regiment (36th Foot)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "Barrell's Regiment (4th Foot)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "Battereau's Regiment (62nd Foot)"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "The Reserve and Militia",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkb-infantry",
+              "name": "Howard's Regiment (3rd Foot, the Buffs)"
+            },
+            {
+              "unit": "lkb-yeomen",
+              "name": "Argyll Militia",
+              "options": [
+                "freshly-raised-yeomen"
+              ]
+            },
+            {
+              "unit": "lkb-yeomen",
+              "name": "Glasgow Militia",
+              "options": [
+                "untested-yeomen"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

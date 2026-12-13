@@ -18,6 +18,27 @@ export interface SideStrength {
 }
 
 export const battleStrengths: Record<string, SideStrength[]> = {
+  // The Jacobite Rising
+  prestonpans: [
+    { label: "Jacobite", men: "c. 2,400–2,500" },
+    { label: "Government", men: "c. 2,190" },
+  ],
+  "clifton-moor": [
+    { label: "Jacobite", men: "1,000" },
+    { label: "Government", men: "500" },
+  ],
+  inverurie: [
+    { label: "Jacobite", men: "900", guns: "5" },
+    { label: "Government", men: "500" },
+  ],
+  "falkirk-muir": [
+    { label: "Jacobite", men: "8,000" },
+    { label: "Government", men: "7,000" },
+  ],
+  culloden: [
+    { label: "Jacobite", men: "5,000–6,000", guns: "12" },
+    { label: "Government", men: "6,900–7,200", guns: "10", extra: "and 6 Coehorn mortars" },
+  ],
   // The American War of Independence
   "bunker-hill": [
     { label: "American", men: "c. 2,400" },

@@ -624,7 +624,8 @@ def french():
 
 def highland():
     a = Army("jacobite-1745", "The Highland Army of 1745-46", "lkh-")
-    a.command([CHARLIE], [AVERAGE(), POOR()])
+    # Murray may lead a force of the army's own when it splits (p. 70), as he and Lord Lewis Gordon did
+    a.command([CHARLIE, AVERAGE(), POOR()], [AVERAGE(), POOR()])
     a.rating(8, hi=3, brigades_only=True)
     a.rating(7, lo=1, brigades_only=True)
     a.add("clan", "Highland Clan", INF, REG_INF, MUSKET, 7, 2, 4, 3, ["First Fire", "Terrifying Charge (vs. infantry only)"],
@@ -645,9 +646,10 @@ def highland():
     return a.build(
         "Bonnie Prince Charlie's Jacobites of the '45: the clans who charged home at Prestonpans and Falkirk, the "
         "Lowland regiments, and the Irish and Scots piquets sent from France.",
-        ["/flags/royal-banner-scotland.svg"], FORTY_FIVE,
+        ["/flags/jacobite-standard.svg"], FORTY_FIVE,
         notes=[
-            "Bonnie Prince Charlie leads the army. Of the brigade commanders, no more than three may be Staff Rating 8, "
+            "Bonnie Prince Charlie leads the army; when it splits, another commander may lead a part of it, as Lord "
+            "George Murray did in the campaign (p. 70). Of the brigade commanders, no more than three may be Staff Rating 8, "
             "and at least one must be Staff Rating 7: the few good Jacobite commanders argued among themselves.",
             "The two Highland Clan templates are two views of how they fought: in four ranks, a volley then the charge; or "
             "the warband of romance. Together they're 30-50% of the army, and about half the clans should take the upgrades.",

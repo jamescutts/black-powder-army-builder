@@ -1,0 +1,148 @@
+{
+  "id": "inverurie",
+  "name": "Inverurie",
+  "date": "23 December 1745",
+  "campaign": "jacobite-rising",
+  "sides": {
+    "Jacobite": {
+      "commander": "Lord Lewis Gordon",
+      "portrait": {
+        "src": "/portraits/john-alexander-1686-1766-lord-lewis-gordon-c-1724-1754-2nd-duke-of-gordon-pg-3325-national-galleries-of-scotland-250.jpg",
+        "title": "Lord Lewis Gordon",
+        "artist": "John Alexander",
+        "page": "https://commons.wikimedia.org/wiki/File:John_Alexander_%281686-1766%29_-_Lord_Lewis_Gordon_%28c.1724%E2%80%931754%29%2C_2nd_Duke_of_Gordon_-_PG_3325_-_National_Galleries_of_Scotland.jpg",
+        "focus": "50% 22%",
+        "date": "1738"
+      }
+    },
+    "Government": {
+      "commander": "Norman MacLeod of MacLeod"
+    }
+  },
+  "summary": "While the army was in England, the north-east was held for the Prince by Lord Lewis Gordon. When MacLeod of MacLeod came south with 500 men of the Independent Companies to retake Aberdeen, Gordon marched out against him. At dusk the Irish picquets forded the Don and attacked the town from the south-west, and Gordon's men came over the Ury by the church; MacLeod's men fired a few volleys, gave way down the main street, and fell back to Elgin, leaving some fifty prisoners.",
+  "sources": [
+    {
+      "label": "Battle of Inverurie (1745) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Inverurie_(1745)"
+    }
+  ],
+  "forces": [
+    {
+      "id": "inverurie-jacobite",
+      "nationId": "jacobite-1745",
+      "name": "Lord Lewis Gordon's Column",
+      "side": "Jacobite",
+      "summary": "The Jacobites holding the north-east: Lord Lewis Gordon's three battalions raised in Aberdeenshire, part of Ogilvy's and a detachment of regulars from France, about 1,100 men and five guns, who marched out of Aberdeen in two columns and fell on MacLeod at dusk.",
+      "notes": [
+        "The Last Argument of Kings has no scenario for this battle: its '45 is a campaign. The force is built from Wikipedia's account of the battle, one unit to each battalion or regiment, with the troop types the campaign gives each side (p. 70-72).",
+        "The lists have no Small units to choose: a regiment of a hundred or so men is a unit like the rest here, and the notes say where one was much smaller.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and Bonnie Prince Charlie's 7 from the list.",
+        "Clan regiments are Highland Clans, in the list's four-rank template; the regiments raised in the Lowlands and in England are Lowland Infantry, and the regulars from France French Piquets. The book has about half the clans take Stubborn or Tough Fighters, left here to the player.",
+        "Gordon nominally commanded, but Major Lancelot Cuthbert of the Royal Écossais \"did all the business\".",
+        "A detachment of 300, with the French regulars, went by the Tyrebagger road and the main body by Fintray: Wikipedia doesn't say which battalions went which way, so the columns are ours.",
+        "Monaltrie's Mar battalion were Farquharson clansmen, so a Highland Clan here."
+      ],
+      "portrait": {
+        "src": "/portraits/john-alexander-1686-1766-lord-lewis-gordon-c-1724-1754-2nd-duke-of-gordon-pg-3325-national-galleries-of-scotland-250.jpg",
+        "title": "Lord Lewis Gordon",
+        "artist": "John Alexander",
+        "page": "https://commons.wikimedia.org/wiki/File:John_Alexander_%281686-1766%29_-_Lord_Lewis_Gordon_%28c.1724%E2%80%931754%29%2C_2nd_Duke_of_Gordon_-_PG_3325_-_National_Galleries_of_Scotland.jpg",
+        "focus": "50% 22%",
+        "date": "1738"
+      },
+      "command": [
+        {
+          "unit": "lkh-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Lord Lewis Gordon"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkh-brigade",
+          "name": "The Fintray Column",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major Lancelot Cuthbert"
+          },
+          "units": [
+            {
+              "unit": "lkh-lowland",
+              "name": "Lord Lewis Gordon's Regiment (Moir of Stonywood's Aberdeen battalion)"
+            },
+            {
+              "unit": "lkh-clan",
+              "name": "Lord Lewis Gordon's Regiment (Farquharson of Monaltrie's Mar battalion)"
+            },
+            {
+              "unit": "lkh-lowland",
+              "name": "Lord Ogilvy's Regiment, part"
+            },
+            {
+              "unit": "lkh-artillery",
+              "name": "The five guns"
+            }
+          ]
+        },
+        {
+          "type": "lkh-brigade",
+          "name": "The Tyrebagger Column",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "John Gordon of Avochie"
+          },
+          "units": [
+            {
+              "unit": "lkh-lowland",
+              "name": "Lord Lewis Gordon's Regiment (Gordon of Avochie's Strathbogie battalion)"
+            },
+            {
+              "unit": "lkh-piquets",
+              "name": "Irish Picquets and Royal Écossais"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inverurie-government",
+      "nationId": "british-1700",
+      "name": "MacLeod's Independent Companies",
+      "side": "Government",
+      "summary": "The Laird of MacLeod's 500 men of the Independent Highland Companies, sent to secure Aberdeen for the government, who were caught in their quarters at Inverurie and driven out of the town.",
+      "notes": [
+        "The Last Argument of Kings has no scenario for this battle: its '45 is a campaign. The force is built from Wikipedia's account of the battle, one unit to each battalion or regiment, with the troop types the campaign gives each side (p. 70-72).",
+        "The lists have no Small units to choose: a regiment of a hundred or so men is a unit like the rest here, and the notes say where one was much smaller.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and Bonnie Prince Charlie's 7 from the list.",
+        "The campaign (p. 72) rates the government's men as Yeomen (the militia and new volunteers), British Infantry (the regulars at home) and veterans (the regiments back from Flanders: British Infantry with two upgrades, left here to the player).",
+        "Wikipedia gives MacLeod 500 men and doesn't divide them: two units of the list's Highland Infantry here, its most."
+      ],
+      "command": [
+        {
+          "unit": "lkb-cinc",
+          "variant": "Poor Commander (Staff Rating 7)",
+          "name": "Norman MacLeod of MacLeod"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkb-brigade",
+          "name": "The Independent Companies",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkb-highlanders",
+              "name": "Independent Highland Companies (1)"
+            },
+            {
+              "unit": "lkb-highlanders",
+              "name": "Independent Highland Companies (2)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

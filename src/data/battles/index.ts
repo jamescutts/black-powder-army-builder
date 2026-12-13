@@ -36,6 +36,12 @@ import trenton from "./trenton.json";
 import freemansFarm from "./freemans-farm.json";
 import kingsMountain from "./kings-mountain.json";
 import yorktownRedoubts from "./yorktown-redoubts.json";
+// The Jacobite Rising, on The Last Argument of Kings' lists (scripts/forces/jacobite.py)
+import prestonpans from "./prestonpans.json";
+import cliftonMoor from "./clifton-moor.json";
+import inverurie from "./inverurie.json";
+import falkirkMuir from "./falkirk-muir.json";
+import culloden from "./culloden.json";
 // The Anglo-Zulu War, from Zulu!'s scenarios and Wikipedia (scripts/forces/zulu.py)
 import sihayosKraal from "./sihayos-kraal.json";
 import zungwiniMountain from "./zungwini-mountain.json";
@@ -253,8 +259,8 @@ const FRANCE = { name: "France", src: "/flags/france.svg" };
  * it breaks of its list's rules.
  */
 const allCampaigns: HistoricalCampaign[] = [
-  // Still to come, from Black Powder's The Last Argument of Kings (and, for the French and Indian War, A Dark and
-  // Bloody Ground): placeholders until the campaigns' battles are written
+  // From Black Powder's The Last Argument of Kings (and, for the French and Indian War, A Dark and Bloody Ground):
+  // the Jacobite Rising's battles are written (scripts/forces/jacobite.py); the rest are placeholders still to come
   {
     id: "spanish-succession",
     supplements: ["last-argument-of-kings"],
@@ -328,7 +334,7 @@ const allCampaigns: HistoricalCampaign[] = [
     },
     sides: [
       { name: "Great Britain", flags: [{ name: "Great Britain", src: "/flags/britain-1707.svg" }] },
-      { name: "The Jacobites", flags: [{ name: "Jacobites" }] },
+      { name: "The Jacobites", flags: [{ name: "Jacobites", src: "/flags/jacobite-standard.svg" }] },
     ],
     summary:
       "Charles Edward Stuart landed in the Highlands to win back his grandfather's throne. His clans routed Cope at Prestonpans and marched as far as Derby before turning back; they beat Hawley at Falkirk, but were destroyed by Cumberland's army on Culloden Moor.",
@@ -764,6 +770,12 @@ export const eras: (HistoricalEra & { campaigns: HistoricalCampaign[] })[] = all
 
 // Every battle, in the order fought: those with forces written, and those still to come (planned.ts)
 const allBattles: HistoricalBattle[] = [
+  // The Jacobite Rising
+  prestonpans as HistoricalBattle,
+  cliftonMoor as HistoricalBattle,
+  inverurie as HistoricalBattle,
+  falkirkMuir as HistoricalBattle,
+  culloden as HistoricalBattle,
   // The American War of Independence
   bunkerHill as HistoricalBattle,
   longIsland as HistoricalBattle,

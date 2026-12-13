@@ -1,0 +1,156 @@
+{
+  "id": "clifton-moor",
+  "name": "Clifton Moor",
+  "date": "18 December 1745",
+  "campaign": "jacobite-rising",
+  "sides": {
+    "Jacobite": {
+      "commander": "Lord George Murray",
+      "portrait": {
+        "src": "/portraits/lord-george-murray-250.jpg",
+        "title": "Lord George Murray",
+        "artist": "Robert Strange",
+        "page": "https://commons.wikimedia.org/wiki/File:Lord_George_Murray.jpg",
+        "focus": "50% 30%",
+        "date": "c. 1746"
+      }
+    },
+    "Government": {
+      "commander": "Sir Philip Honywood"
+    }
+  },
+  "summary": "Falling back from Derby, the Jacobite army's rearguard under Lord George Murray was caught by Cumberland's dragoons at the village of Clifton, south of Penrith. In the failing light and rain the dragoons came on dismounted through the enclosures; the MacPhersons took their fire, then charged them with the broadsword across the ditches, while Glengarry's men fired into them from the hedges. The dragoons drew off, and the rearguard went on to Penrith in the night: the last battle fought in England.",
+  "sources": [
+    {
+      "label": "Black Powder: The Last Argument of Kings (Warlord Games), \"In My Boots for the Prince\": A Campaign of the 1745 Rebellion, pp. 70-79"
+    },
+    {
+      "label": "Clifton Moor Skirmish (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Clifton_Moor_Skirmish"
+    }
+  ],
+  "forces": [
+    {
+      "id": "clifton-moor-jacobite",
+      "nationId": "jacobite-1745",
+      "name": "Lord George Murray's Rearguard",
+      "side": "Jacobite",
+      "summary": "The rearguard of the army falling back from Derby, about 1,000 men, holding the enclosures at Clifton while the guns and baggage went on to Penrith. They beat off the dragoons with a volley and a charge, and marched on in the night.",
+      "notes": [
+        "The Last Argument of Kings has no scenario for this battle: its '45 is a campaign. The force is built from Wikipedia's account of the battle, one unit to each battalion or regiment, with the troop types the campaign gives each side (p. 70-72).",
+        "The lists have no Small units to choose: a regiment of a hundred or so men is a unit like the rest here, and the notes say where one was much smaller.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and Bonnie Prince Charlie's 7 from the list.",
+        "Clan regiments are Highland Clans, in the list's four-rank template; the regiments raised in the Lowlands and in England are Lowland Infantry, and the regulars from France French Piquets. The book has about half the clans take Stubborn or Tough Fighters, left here to the player.",
+        "Charles was at Penrith with the army: Murray leads the rearguard, as the campaign lets him lead a force of its own (p. 70).",
+        "Glengarry's held the enclosures west of the road, the Appin men and the MacPhersons the east, with the Edinburgh Regiment on the road nearer Clifton, advanced by Colonel Brown of the Irish Brigade."
+      ],
+      "portrait": {
+        "src": "/portraits/lord-george-murray-250.jpg",
+        "title": "Lord George Murray",
+        "artist": "Robert Strange",
+        "page": "https://commons.wikimedia.org/wiki/File:Lord_George_Murray.jpg",
+        "focus": "50% 30%",
+        "date": "c. 1746"
+      },
+      "command": [
+        {
+          "unit": "lkh-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Lord George Murray"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkh-brigade",
+          "name": "West of the Road",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Colonel Brown"
+          },
+          "units": [
+            {
+              "unit": "lkh-clan",
+              "name": "MacDonnell of Glengarry's Regiment"
+            },
+            {
+              "unit": "lkh-lowland",
+              "name": "John Roy Stuart's (Edinburgh) Regiment"
+            }
+          ]
+        },
+        {
+          "type": "lkh-brigade",
+          "name": "East of the Road",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Ewen MacPherson of Cluny"
+          },
+          "units": [
+            {
+              "unit": "lkh-clan",
+              "name": "MacPherson of Cluny's Regiment"
+            },
+            {
+              "unit": "lkh-clan",
+              "name": "Appin Regiment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clifton-moor-government",
+      "nationId": "british-1700",
+      "name": "Honywood's Dragoons",
+      "side": "Government",
+      "summary": "The dragoons at the head of Cumberland's pursuit, who caught up with the Jacobite rearguard at Clifton at dusk and went at it dismounted, through the hedges and ditches of the enclosures.",
+      "notes": [
+        "The Last Argument of Kings has no scenario for this battle: its '45 is a campaign. The force is built from Wikipedia's account of the battle, one unit to each battalion or regiment, with the troop types the campaign gives each side (p. 70-72).",
+        "The lists have no Small units to choose: a regiment of a hundred or so men is a unit like the rest here, and the notes say where one was much smaller.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and Bonnie Prince Charlie's 7 from the list.",
+        "The campaign (p. 72) rates the government's men as Yeomen (the militia and new volunteers), British Infantry (the regulars at home) and veterans (the regiments back from Flanders: British Infantry with two upgrades, left here to the player).",
+        "About 500 dragoons dismounted and advanced: Wikipedia names the King's Own, Kerr's and Cobham's.",
+        "Cumberland stayed back with the rest of his army, a mile or so behind; he commands here only as the army's general."
+      ],
+      "portrait": {
+        "src": "/portraits/william-augustus-duke-of-cumberland-by-sir-joshua-reynolds-250.jpg",
+        "title": "Prince William, Duke of Cumberland",
+        "artist": "Joshua Reynolds",
+        "page": "https://commons.wikimedia.org/wiki/File:William_Augustus%2C_Duke_of_Cumberland_by_Sir_Joshua_Reynolds.jpg",
+        "focus": "50% 20%",
+        "date": "c. 1759"
+      },
+      "command": [
+        {
+          "unit": "lkb-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Prince William, Duke of Cumberland"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkb-brigade",
+          "name": "The Dragoons",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Sir Philip Honywood"
+          },
+          "units": [
+            {
+              "unit": "lkb-dragoons",
+              "name": "Bland's Dragoons (3rd, the King's Own)"
+            },
+            {
+              "unit": "lkb-dragoons",
+              "name": "Cobham's Dragoons (10th)"
+            },
+            {
+              "unit": "lkb-dragoons",
+              "name": "Kerr's Dragoons (11th)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
