@@ -527,22 +527,35 @@ function HistoryHero({
             <Group gap={8} className="history-hero-books">
               {books.map((b) => {
                 const supplement = b.soon ? undefined : getSupplement(b.id);
+                const blurb = (supplement ?? upcomingSupplements.find((u) => u.id === b.id))?.blurb;
                 const look = {
                   size: "lg",
-                  radius: "sm",
+                  radius: "xl",
                   tt: "none",
                   className: "history-hero-book",
-                  leftSection: <IconBook2 size={14} aria-hidden />,
+                  leftSection: <IconBook2 size={15} aria-hidden />,
                 } as const;
                 return (
                   <Group key={b.id} gap={6} wrap="nowrap">
-                    {supplement ? (
-                      <Badge component={Link} href={supplementHref(supplement)} {...look}>
-                        {b.name}
-                      </Badge>
-                    ) : (
-                      <Badge {...look}>{b.name}</Badge>
-                    )}
+                    {/* The book's blurb on hover, focus or a tap; one still to come says so first */}
+                    <Tooltip
+                      label={b.soon ? `Coming soon. ${blurb ?? ""}` : blurb}
+                      disabled={!blurb && !b.soon}
+                      withArrow
+                      multiline
+                      maw={300}
+                      events={{ hover: true, focus: true, touch: true }}
+                    >
+                      {supplement ? (
+                        <Badge component={Link} href={supplementHref(supplement)} {...look}>
+                          {b.name}
+                        </Badge>
+                      ) : (
+                        <Badge component="span" {...look} data-soon>
+                          {b.name}
+                        </Badge>
+                      )}
+                    </Tooltip>
                     {b.community && <CommunityBadge size="xs" className="book-community-badge" />}
                   </Group>
                 );

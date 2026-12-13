@@ -3677,18 +3677,37 @@ a.app-list-row:active {
   margin-top: -2px;
 }
 
-/* The supplements that cover a campaign, as badges on the painting linking to each book's page */
+/* The supplements that cover a campaign, as pills on the painting like the home page's "New" one, each opening its
+   book's page */
 .history-hero-book.history-hero-book {
-  background: rgba(33, 20, 10, 0.55);
-  border: 1px solid rgba(217, 194, 135, 0.6);
+  height: auto;
+  padding: 5px 14px 5px 10px;
+  background: rgba(251, 246, 233, 0.14);
+  box-shadow: inset 0 0 0 1px rgba(251, 246, 233, 0.35);
+  backdrop-filter: blur(4px);
   color: #fbf6e9;
+  font-size: var(--mantine-font-size-sm);
   font-weight: 600;
-  backdrop-filter: blur(2px);
+  letter-spacing: 0;
+  text-decoration: none;
+  transition: background 150ms ease;
+}
+
+.history-hero-book.history-hero-book svg {
+  color: #e0bf74;
 }
 
 a.history-hero-book.history-hero-book:hover {
-  background: rgba(107, 61, 23, 0.75);
-  border-color: #d9c287;
+  background: rgba(251, 246, 233, 0.24);
+}
+
+a.history-hero-book.history-hero-book:focus-visible {
+  outline: 2px solid #f2ecd6;
+  outline-offset: 2px;
+}
+
+.history-hero-book[data-soon] {
+  opacity: 0.8;
 }
 
 /* A sea battle among a campaign's battles, linking out to Fleet Ledger: set apart on that site's ink blue, with pale
