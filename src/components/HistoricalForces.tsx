@@ -90,6 +90,8 @@ export function CampaignBattles({ campaignId }: { campaignId: string }) {
   const battles = scheduleIn(campaign.id);
   const fought = battles.filter((b) => !isPlanned(b));
   const forces = fought.reduce((n, b) => n + b.forces.length, 0);
+  // The armies still to be written, as the battle pages show them: "Coming soon"
+  const toCome = fought.reduce((n, b) => n + (b.toCome?.length ?? 0), 0);
   // Who wrote the community supplements the campaign was written from (Tim Richardson's Blood in the Sands)
   const authors = [...new Set((campaign.supplements ?? []).flatMap((id) => getSupplement(id)?.author ?? []))];
   // Where to get the book it was written from (still to come here or not), when it has a page to buy it from
@@ -107,7 +109,11 @@ export function CampaignBattles({ campaignId }: { campaignId: string }) {
         summary={campaign.summary}
         stats={[
           { value: fought.length, label: fought.length === 1 ? "battle" : "battles" },
-          { value: forces, label: forces === 1 ? "force" : "forces" },
+          // Its forces, and those still to come; "0 forces" only where none are written or coming
+          ...(forces > 0 || toCome === 0 ? [{ value: forces, label: forces === 1 ? "force" : "forces" }] : []),
+          ...(toCome > 0
+            ? [{ value: toCome, label: forces > 0 ? "coming soon" : `${toCome === 1 ? "force" : "forces"} coming soon` }]
+            : []),
           ...authors.map((a) => ({ value: a, label: "author" })),
         ]}
         link={link}
