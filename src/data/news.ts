@@ -28,6 +28,17 @@ export interface NewsItem {
 
 export const NEWS: NewsItem[] = [
   {
+    id: "blood-on-the-nile",
+    date: "2026-12-13",
+    kind: "New book",
+    title: "Blood on the Nile",
+    short: "3 lists for Egypt and the Sudan",
+    summary:
+      "Wolseley's redcoats, Graham's squares, the Camel Corps and Kitchener's Maxims, the Khedive's Egyptian Army of Urabi, Hicks, Baker and Gordon, and the Mahdi's ansar: lists built from the book's seven scenarios' stats, as it has no army lists or points.",
+    href: "/rules/black-powder/blood-on-the-nile",
+    art: "/art/battle-of-abu-klea-william-barnes-wollen-960.jpg",
+  },
+  {
     id: "zulu",
     date: "2026-12-13",
     kind: "New book",

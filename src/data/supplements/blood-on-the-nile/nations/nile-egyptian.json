@@ -1,0 +1,628 @@
+{
+  "id": "nile-egyptian",
+  "name": "The Egyptian Army",
+  "blurb": "The Khedive's army, and Urabi Pasha's: the fellahin battalions, Sudanese and Turkish regulars, Bedouin, bashi-bazouks and Krupp guns that held the lines at Tel-el-Kebir against Wolseley in 1882, then marched to their destruction under Hicks at Shaikan and Baker at El Teb and fell with Gordon in Khartoum.",
+  "flagFile": "/flags/egypt-khedivate.svg",
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "noPoints": true,
+  "units": [
+    {
+      "id": "nle-cinc",
+      "name": "Commander-in-Chief",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Average Commander (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8
+        },
+        {
+          "label": "Excellent Commander (Staff Rating 9)",
+          "cost": 0,
+          "staffRating": 9
+        },
+        {
+          "label": "Poor Commander (Staff Rating 7)",
+          "cost": 0,
+          "staffRating": 7
+        },
+        {
+          "label": "Idiot Commander (Staff Rating 6)",
+          "cost": 0,
+          "staffRating": 6
+        },
+        {
+          "label": "Ahmed Urabi Pasha (Staff Rating 9)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Ahmed Urabi Pasha",
+          "special": [
+            "Commands the Egyptian nationalist army in its lines at Tel-el-Kebir"
+          ]
+        },
+        {
+          "label": "Lieutenant-General William Hicks Pasha (Staff Rating 9)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Lieutenant-General William Hicks Pasha",
+          "special": [
+            "Commands the Khedive's expedition to Kordofan, destroyed at Shaikan"
+          ]
+        },
+        {
+          "label": "Lieutenant-General Valentine Baker Pasha (Staff Rating 9)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Lieutenant-General Valentine Baker Pasha",
+          "special": [
+            "Commands the Egyptian gendarmerie and the Khedive's troops at First El Teb"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nle-commander",
+      "name": "Brigade Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Average Commander (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8
+        },
+        {
+          "label": "Excellent Commander (Staff Rating 9)",
+          "cost": 0,
+          "staffRating": 9
+        },
+        {
+          "label": "Poor Commander (Staff Rating 7)",
+          "cost": 0,
+          "staffRating": 7
+        },
+        {
+          "label": "Idiot Commander (Staff Rating 6)",
+          "cost": 0,
+          "staffRating": 6
+        },
+        {
+          "label": "Major G. D. Giles (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Major G. D. Giles",
+          "special": [
+            "Commands Baker's cavalry at First El Teb"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nle-infantry",
+      "name": "Egyptian Infantry",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Breech-loading Rifle",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "4",
+      "stamina": "3",
+      "cost": 0
+    },
+    {
+      "id": "nle-sudanese",
+      "name": "Sudanese Infantry",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Breech-loading Rifle",
+      "handToHand": "3",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "cost": 0
+    },
+    {
+      "id": "nle-turkish",
+      "name": "Turkish Battalion",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Breech-loading Rifle",
+      "handToHand": "3",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Steady"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "nle-bazingers",
+      "name": "Zubair's Bazingers",
+      "category": "Infantry",
+      "type": "Irregular Infantry",
+      "armament": "Breech-loading Rifle",
+      "handToHand": "3",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Steady"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "nle-gendarmerie",
+      "name": "Gendarmerie",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Breech-loading Rifle",
+      "handToHand": "3",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "Untested",
+      "special": [
+        "Untested"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "nle-irregulars",
+      "name": "Bedouin and Shaiqia Infantry",
+      "category": "Infantry",
+      "type": "Irregular Infantry",
+      "armament": "Breech-loading Rifle",
+      "handToHand": "3",
+      "shooting": "3",
+      "morale": "5",
+      "stamina": "3",
+      "cost": 0
+    },
+    {
+      "id": "nle-bashi-bazouks",
+      "name": "Bashi-bazouks",
+      "category": "Infantry",
+      "type": "Irregular Infantry",
+      "armament": "Breech-loading Rifle",
+      "handToHand": "3",
+      "shooting": "2",
+      "morale": "5",
+      "stamina": "2",
+      "cost": 0
+    },
+    {
+      "id": "nle-levy",
+      "name": "Citizen Levy",
+      "category": "Infantry",
+      "type": "Irregular Infantry",
+      "armament": "Breech-loading Rifle",
+      "handToHand": "3",
+      "shooting": "3",
+      "morale": "5",
+      "stamina": "2",
+      "cost": 0
+    },
+    {
+      "id": "nle-handlers",
+      "name": "Gun Handlers",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Breech-loading Rifle",
+      "handToHand": "1",
+      "shooting": "1",
+      "morale": "4",
+      "stamina": "1",
+      "special": [
+        "Tiny"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "nle-circassians",
+      "name": "Turco-Circassian Heavy Cavalry",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Sabre",
+      "handToHand": "6",
+      "morale": "3",
+      "stamina": "2",
+      "special": [
+        "Heavy Cavalry +1",
+        "Ferocious Charge",
+        "Small"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "nle-cavalry",
+      "name": "Egyptian Regular Cavalry",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Breech-loading Carbine",
+      "handToHand": "6",
+      "shooting": "2",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Skirmish"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "nle-bashi-bazouk-horse",
+      "name": "Bashi-bazouk Horse",
+      "category": "Cavalry",
+      "type": "Irregular Cavalry",
+      "armament": "Breech-loading Carbine",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Skirmish"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "nle-arab-horse",
+      "name": "Arab Horse",
+      "category": "Cavalry",
+      "type": "Irregular Cavalry",
+      "armament": "Breech-loading Carbine",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "5",
+      "stamina": "2",
+      "special": [
+        "Skirmish",
+        "Small"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "nle-mounted-gendarmerie",
+      "name": "Mounted Gendarmerie",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Breech-loading Carbine",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Small",
+        "Untested"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "nle-mounted-police",
+      "name": "European Mounted Police",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Breech-loading Carbine",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Small",
+        "Steady"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "nle-field-gun",
+      "name": "Krupp Field Gun",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "Rifled field gun howitzer",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "4",
+      "stamina": "1",
+      "cost": 0
+    },
+    {
+      "id": "nle-field-gun-turkish",
+      "name": "Krupp Field Gun (Turkish-officered)",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "Rifled field gun howitzer",
+      "handToHand": "1",
+      "shooting": "1-2-1",
+      "morale": "3",
+      "stamina": "1",
+      "special": [
+        "Steady"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "nle-machine-gun",
+      "name": "Machine-gun (Nordenfelt or Gardner)",
+      "category": "Artillery",
+      "type": "Machine-gun",
+      "armament": "Machine-gun",
+      "handToHand": "1",
+      "shooting": "Special",
+      "morale": "3",
+      "stamina": "1",
+      "cost": 0
+    }
+  ],
+  "brigades": [
+    {
+      "id": "nle-brigade",
+      "name": "Brigade",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "nle-commander",
+      "slots": [
+        {
+          "label": "Infantry",
+          "unitIds": [
+            "nle-infantry",
+            "nle-sudanese",
+            "nle-turkish",
+            "nle-bazingers",
+            "nle-gendarmerie",
+            "nle-irregulars",
+            "nle-bashi-bazouks",
+            "nle-levy",
+            "nle-handlers"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Cavalry",
+          "unitIds": [
+            "nle-circassians",
+            "nle-cavalry",
+            "nle-bashi-bazouk-horse",
+            "nle-arab-horse",
+            "nle-mounted-gendarmerie",
+            "nle-mounted-police"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Artillery",
+          "unitIds": [
+            "nle-field-gun",
+            "nle-machine-gun"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "options": [
+        {
+          "id": "steady-infantry",
+          "label": "Steady",
+          "cost": 0,
+          "appliesTo": [
+            "nle-infantry"
+          ],
+          "addSpecial": [
+            "Steady"
+          ]
+        },
+        {
+          "id": "morale-5-infantry",
+          "label": "Morale 5+ (Khartoum)",
+          "cost": 0,
+          "appliesTo": [
+            "nle-infantry"
+          ],
+          "group": "morale",
+          "statBonus": {
+            "morale": 1
+          }
+        },
+        {
+          "id": "small-infantry",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "nle-infantry"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "h2h-4-sudanese",
+          "label": "Hand-to-hand 4 (First El Teb)",
+          "cost": 0,
+          "appliesTo": [
+            "nle-sudanese"
+          ],
+          "statBonus": {
+            "handToHand": 1
+          }
+        },
+        {
+          "id": "steady-sudanese",
+          "label": "Steady",
+          "cost": 0,
+          "appliesTo": [
+            "nle-sudanese"
+          ],
+          "addSpecial": [
+            "Steady"
+          ]
+        },
+        {
+          "id": "shooting-1-sudanese",
+          "label": "Shooting 1 (Khartoum)",
+          "cost": 0,
+          "appliesTo": [
+            "nle-sudanese"
+          ],
+          "statBonus": {
+            "shooting": -2
+          }
+        },
+        {
+          "id": "small-sudanese",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "nle-sudanese"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "small-turkish",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "nle-turkish"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "small-bazingers",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "nle-bazingers"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "small-gendarmerie",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "nle-gendarmerie"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "small-irregulars",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "nle-irregulars"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "small-bashi-bazouks",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "nle-bashi-bazouks"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "small-levy",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "nle-levy"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "small-cavalry",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "nle-cavalry"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "small-bashi-bazouk-horse",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "nle-bashi-bazouk-horse"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "untested-field-gun",
+          "label": "Untested",
+          "cost": 0,
+          "appliesTo": [
+            "nle-field-gun"
+          ],
+          "addSpecial": [
+            "Untested"
+          ]
+        },
+        {
+          "id": "turkish-field-gun",
+          "label": "Turkish-officered (Tel-el-Kebir and Khartoum: Shooting 1-2-1, Morale 3+, Steady)",
+          "cost": 0,
+          "appliesTo": [
+            "nle-field-gun"
+          ],
+          "swapTo": {
+            "nle-field-gun": "nle-field-gun-turkish"
+          }
+        }
+      ]
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "Blood on the Nile has no army lists or points: it rates the troops afresh for each of its seven battles. These lists are built from those scenarios' stat tables, each unit as the book most often rates it, so the builder counts units, not points.",
+    "The book sets no shares or brigade organisation: any brigade may take any of the list's units, in any number. Build to a scenario, or agree the forces with your opponent.",
+    "Upgrades and downgrades are the other ratings the book gives the same troops in its battles: pick those that suit the battle, as the author does.",
+    "Each famous general's Staff Rating is the one the book gives him by name in its scenarios' Black Powder forces. Where it rates a side's other commanders as a body (Wolseley's brigadiers at Tel-el-Kebir are all 9, Baker's Egyptian officers at El Teb all 7), use the rated Commanders.",
+    "From the Egyptian stat tables in the book's four Egyptian scenarios: Tel-el-Kebir (Urabi's army), Shaikan (Hicks Pasha's expedition), First El Teb (Baker Pasha's gendarmerie and the Suakin garrison) and Khartoum (Gordon's garrison). Egyptian infantry are most often 3/2/4+/3, armed with Remington rolling-block rifles and the cavalry with the carbine.",
+    "At Khartoum the book rates the garrison's Egyptians 3/2/5+/3 and its Sudanese 3/1/4+/3, both Steady, and fields them in companies of four models rated as full units.",
+    "Sudanese Infantry are the Sudanese regiments at Tel-el-Kebir; at First El Teb the Massowah and Senhit Black Sudanese are 4/3/4+/3 Steady.",
+    "Bedouin and Shaiqia Infantry are Urabi's Arab battalions at Tel-el-Kebir, whose poor morale reflects their unwillingness to fight, and the Shaiqia at Shaikan, rated the same.",
+    "Gendarmerie are the Alexandria and Cairo Gendarmerie at First El Teb, whose Stamina is left to the Untested roll, no better than 3.",
+    "Gun Handlers are the gun and machine-gun crews not pulling their pieces at Shaikan and First El Teb, a Tiny unit.",
+    "The Krupp guns are 3-2-1, 4+ at Shaikan and First El Teb (where they are Untested). Urabi's guns at Tel-el-Kebir and Gordon's at Khartoum have Turkish officers and are Steady, but their gunners panic as the enemy close: 1-2-1, 3+, with Stamina 2 at Tel-el-Kebir.",
+    "Bashi-bazouk Horse are 4/2/4+/3 at Shaikan and Small, Stamina 2, at First El Teb.",
+    "The book gives no Staff Rating to Gordon, who stays in his palace at Khartoum, nor to the garrison's commanders: use the rated Commanders. Hicks's and Urabi's other officers are 8, Baker's Egyptian officers 7."
+  ],
+  "specialRules": [
+    "Steady: automatically passes the first Break test of the game",
+    "Untested (First El Teb, p. 45): roll for the unit's Stamina when it takes its first casualty: 1 or less is 1, 2-3 is 2, 4-6 is 3. Artillery deduct 2 from the roll.",
+    "Heavy Cavalry +1: adds 1 to its combat rolls",
+    "Ferocious Charge: re-rolls misses in combat after a charge",
+    "Squares (Shaikan, p. 23): Egyptian infantry may form square against charging Mahdist spearmen as if charged by cavalry; each square moves separately, as a command of its own.",
+    "Guns and handlers (Shaikan and First El Teb, pp. 23 and 45): guns and machine-guns move, limber and unlimber as horse artillery, but only 12\" a move. The crew not pulling them form a Tiny unit of handlers, which must stay within 3\" of its gun to pull it on; otherwise the gun can only be manhandled.",
+    "Machine-guns (Gardner, Gatling, Maxim and Nordenfelt) shoot as Special in every table: use the core rules' machine-gun rules (Black Powder, pp. 82-83)."
+  ]
+}

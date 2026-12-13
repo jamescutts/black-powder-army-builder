@@ -177,6 +177,10 @@ import rebellionFrench from "./supplements/rebellion/nations/rebellion-french.js
 import zuluSupplement from "./supplements/zulu/supplement.json";
 import zuluBritish from "./supplements/zulu/nations/zulu-british.json";
 import zuluKingdom from "./supplements/zulu/nations/zulu-kingdom.json";
+import nileSupplement from "./supplements/blood-on-the-nile/supplement.json";
+import nileBritish from "./supplements/blood-on-the-nile/nations/nile-british.json";
+import nileEgyptian from "./supplements/blood-on-the-nile/nations/nile-egyptian.json";
+import nileMahdist from "./supplements/blood-on-the-nile/nations/nile-mahdist.json";
 import epicRevolutionSupplement from "./supplements/epic-battles-revolution/supplement.json";
 import epicRevolutionBritish from "./supplements/epic-battles-revolution/nations/ebr-british.json";
 import epicRevolutionContinental from "./supplements/epic-battles-revolution/nations/ebr-continental.json";
@@ -217,6 +221,7 @@ export const allSupplements: Supplement[] = [
   lastArgumentOfKingsSupplement as Supplement,
   rebellionSupplement as Supplement,
   zuluSupplement as Supplement,
+  nileSupplement as Supplement,
   epicRevolutionSupplement as Supplement,
 ];
 
@@ -407,6 +412,12 @@ const zuluNations = withSupplement("zulu", [
   zuluKingdom,
 ] as unknown as NationSource[]);
 
+const nileNations = withSupplement("blood-on-the-nile", [
+  nileBritish,
+  nileEgyptian,
+  nileMahdist,
+] as unknown as NationSource[]);
+
 const epicRevolutionNations = withSupplement("epic-battles-revolution", [
   epicRevolutionBritish,
   epicRevolutionContinental,
@@ -430,6 +441,7 @@ export const allNations: Nation[] = [
   ...lastArgumentOfKingsNations,
   ...rebellionNations,
   ...zuluNations,
+  ...nileNations,
   ...epicRevolutionNations,
 ];
 
@@ -527,13 +539,6 @@ export const upcomingSupplements: Supplement[] = [
     blurb: "Black Powder supplement covering the Crimean War, 1854-1856: the British, French, Ottoman and Sardinian armies against Russia, from the Alma to Sevastopol.",
     year: 1854,
     link: { label: "Into the Valley of Death at Warlord Games", url: "https://store.warlordgames.com/products/into-the-valley-of-death-the-crimean-war-black-powder-supplement-with-the-trooper-special-miniature" },
-  },
-  {
-    id: "blood-on-the-nile",
-    name: "Blood on the Nile",
-    blurb: "Black Powder supplement covering Britain's wars in Egypt and the Sudan, 1882-1898, from Tel-el-Kebir to Omdurman.",
-    year: 1882,
-    link: { label: "Blood on the Nile at Warlord Games", url: "https://store.warlordgames.com/products/blood-on-the-nile-sudan-black-powder-supplement" },
   },
   {
     id: "the-highest-throne",

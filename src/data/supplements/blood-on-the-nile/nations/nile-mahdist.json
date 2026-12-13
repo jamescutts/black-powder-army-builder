@@ -1,0 +1,341 @@
+{
+  "id": "nile-mahdist",
+  "name": "The Mahdist Army",
+  "blurb": "The ansar of Muhammad Ahmad, the Mahdi, and of the Khalifa after him: the spearmen and swordsmen of the Baqqara, Beja and Hadendowa in their patched jibbehs under the black, red and green flags, with riflemen, camelry and horse and the guns taken from the Egyptians, who destroyed Hicks Pasha's army, broke the British square at Abu Klea and took Khartoum, and charged the Maxims at Omdurman.",
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "noPoints": true,
+  "units": [
+    {
+      "id": "nlm-cinc",
+      "name": "Commander-in-Chief",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Average Commander (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8
+        },
+        {
+          "label": "Excellent Commander (Staff Rating 9)",
+          "cost": 0,
+          "staffRating": 9
+        },
+        {
+          "label": "Poor Commander (Staff Rating 7)",
+          "cost": 0,
+          "staffRating": 7
+        },
+        {
+          "label": "Idiot Commander (Staff Rating 6)",
+          "cost": 0,
+          "staffRating": 6
+        },
+        {
+          "label": "Muhammad Ahmad, the Mahdi (Staff Rating 10)",
+          "cost": 0,
+          "staffRating": 10,
+          "famous": true,
+          "name": "Muhammad Ahmad, the Mahdi",
+          "special": [
+            "Leads the ansar that destroyed Hicks Pasha's army at Shaikan and stormed Khartoum"
+          ]
+        },
+        {
+          "label": "Abdullah ibn Ahmed (Staff Rating 9)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Abdullah ibn Ahmed",
+          "special": [
+            "Commands the Mahdist army that broke Baker Pasha's column at First El Teb"
+          ]
+        },
+        {
+          "label": "Amir Musa wad Hilu (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Amir Musa wad Hilu",
+          "special": [
+            "Commands the Mahdists who charged the British square at Abu Klea, where he was killed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nlm-commander",
+      "name": "Brigade Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Average Commander (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8
+        },
+        {
+          "label": "Excellent Commander (Staff Rating 9)",
+          "cost": 0,
+          "staffRating": 9
+        },
+        {
+          "label": "Poor Commander (Staff Rating 7)",
+          "cost": 0,
+          "staffRating": 7
+        },
+        {
+          "label": "Idiot Commander (Staff Rating 6)",
+          "cost": 0,
+          "staffRating": 6
+        },
+        {
+          "label": "Amir Musa wad Hilu (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Amir Musa wad Hilu",
+          "special": [
+            "Commands the Mahdists who charged the British square at Abu Klea, where he was killed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nlm-spearmen",
+      "name": "Mahdist Spearmen",
+      "category": "Infantry",
+      "type": "Irregular Infantry",
+      "armament": "Spears",
+      "handToHand": "6",
+      "shooting": "1",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Warband",
+        "Fanatics"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "nlm-riflemen",
+      "name": "Mahdist Riflemen",
+      "category": "Infantry",
+      "type": "Irregular Infantry",
+      "armament": "Breech-loading Rifle",
+      "handToHand": "6",
+      "shooting": "2",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Fanatics"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "nlm-skirmishers",
+      "name": "Mahdist Skirmishers",
+      "category": "Infantry",
+      "type": "Irregular Infantry",
+      "armament": "Breech-loading Rifle",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Warband",
+        "Fanatics"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "nlm-camelry",
+      "name": "Arab Camelry",
+      "category": "Cavalry",
+      "type": "Irregular Cavalry",
+      "armament": "Spears",
+      "handToHand": "6",
+      "shooting": "1",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Skirmish"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "nlm-horse",
+      "name": "Mahdist Horse",
+      "category": "Cavalry",
+      "type": "Irregular Cavalry",
+      "armament": "Spear",
+      "handToHand": "6",
+      "morale": "4",
+      "stamina": "2",
+      "special": [
+        "Warband"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "nlm-field-gun",
+      "name": "Mahdist Field Gun",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "Field Gun",
+      "handToHand": "1",
+      "shooting": "1-2-0",
+      "morale": "5",
+      "stamina": "1",
+      "cost": 0
+    },
+    {
+      "id": "nlm-gatling",
+      "name": "Mahdist Gatling Gun",
+      "category": "Artillery",
+      "type": "Machine-gun",
+      "armament": "Gatling Gun",
+      "handToHand": "1",
+      "shooting": "Special",
+      "morale": "5",
+      "stamina": "1",
+      "cost": 0
+    }
+  ],
+  "brigades": [
+    {
+      "id": "nlm-brigade",
+      "name": "Brigade",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "nlm-commander",
+      "slots": [
+        {
+          "label": "Infantry",
+          "unitIds": [
+            "nlm-spearmen",
+            "nlm-riflemen",
+            "nlm-skirmishers"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Cavalry",
+          "unitIds": [
+            "nlm-camelry",
+            "nlm-horse"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Artillery",
+          "unitIds": [
+            "nlm-field-gun",
+            "nlm-gatling"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "options": [
+        {
+          "id": "small-spearmen",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "nlm-spearmen"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "warband-riflemen",
+          "label": "Warband",
+          "cost": 0,
+          "appliesTo": [
+            "nlm-riflemen"
+          ],
+          "addSpecial": [
+            "Warband"
+          ]
+        },
+        {
+          "id": "small-riflemen",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "nlm-riflemen"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "small-skirmishers",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "nlm-skirmishers"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "small-camelry",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "nlm-camelry"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "small-horse",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "nlm-horse"
+          ],
+          "group": "size",
+          "size": "small"
+        }
+      ]
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "Blood on the Nile has no army lists or points: it rates the troops afresh for each of its seven battles. These lists are built from those scenarios' stat tables, each unit as the book most often rates it, so the builder counts units, not points.",
+    "The book sets no shares or brigade organisation: any brigade may take any of the list's units, in any number. Build to a scenario, or agree the forces with your opponent.",
+    "Upgrades and downgrades are the other ratings the book gives the same troops in its battles: pick those that suit the battle, as the author does.",
+    "Each famous general's Staff Rating is the one the book gives him by name in its scenarios' Black Powder forces. Where it rates a side's other commanders as a body (Wolseley's brigadiers at Tel-el-Kebir are all 9, Baker's Egyptian officers at El Teb all 7), use the rated Commanders.",
+    "From the Mahdist stat tables in the book's seven scenarios. The spearmen are 6/1/4+/3, a Warband with Fanatics, in every one of them; the book fields them in units of 24 to 40 figures, and at Khartoum in huge banners of 60 and 120.",
+    "Riflemen are 6/2/4+/3 Fanatics at Abu Klea and Warband too at Omdurman. At Abu Klea the matchlockmen fight in mixed units of six riflemen and twelve spearmen.",
+    "Skirmishers are the riflemen of Osman Digna's earthworks at Second El Teb, 6/3/4+/3, Warband and Fanatics.",
+    "Arab Camelry are the camel-riders at First El Teb; Mahdist Horse are the Berber horsemen at Abu Klea.",
+    "The guns are the Krupps and Gatling the ansar took from the Egyptians, as the book rates them at Second El Teb: their field guns fire canister, 0 at long range.",
+    "At Second El Teb the ansar fought as small bands, not tribes: the book has the Mahdist control roll taken stand by stand.",
+    "The book rates all other Mahdist commanders 8, among them Uthman al-Din at Omdurman."
+  ],
+  "specialRules": [
+    "Fanatics: re-roll misses in combat after a charge, and the enemy they charge must take a Break test",
+    "The Mahdist spearmen's Shooting is for thrown spears, at close range only.",
+    "Machine-guns (Gardner, Gatling, Maxim and Nordenfelt) shoot as Special in every table: use the core rules' machine-gun rules (Black Powder, pp. 82-83)."
+  ]
+}

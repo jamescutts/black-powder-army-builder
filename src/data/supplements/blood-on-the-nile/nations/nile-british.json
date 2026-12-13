@@ -1,0 +1,534 @@
+{
+  "id": "nile-british",
+  "name": "The British Army in Egypt and the Sudan",
+  "blurb": "Britain's soldiers on the Nile, from Wolseley's red-coated battalions storming Urabi's lines at Tel-el-Kebir in 1882, through Graham's squares at El Teb and the Camel Corps at Abu Klea, to the khaki army with its Lee-Metfords, Maxims and Egyptian and Sudanese battalions that Kitchener led to Omdurman in 1898.",
+  "flagFile": "/flags/britain.svg",
+  "unitNouns": {
+    "Infantry": [
+      "unit",
+      "units"
+    ],
+    "Cavalry": [
+      "unit",
+      "units"
+    ],
+    "Artillery": [
+      "unit",
+      "units"
+    ]
+  },
+  "noPoints": true,
+  "units": [
+    {
+      "id": "nlb-cinc",
+      "name": "Commander-in-Chief",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Average Commander (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8
+        },
+        {
+          "label": "Excellent Commander (Staff Rating 9)",
+          "cost": 0,
+          "staffRating": 9
+        },
+        {
+          "label": "Poor Commander (Staff Rating 7)",
+          "cost": 0,
+          "staffRating": 7
+        },
+        {
+          "label": "Idiot Commander (Staff Rating 6)",
+          "cost": 0,
+          "staffRating": 6
+        },
+        {
+          "label": "General Sir Garnet Wolseley (Staff Rating 10)",
+          "cost": 0,
+          "staffRating": 10,
+          "famous": true,
+          "name": "General Sir Garnet Wolseley",
+          "special": [
+            "Commands the night march and the storm of Urabi's lines at Tel-el-Kebir"
+          ]
+        },
+        {
+          "label": "Major-General Gerald Graham, VC (Staff Rating 9)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Major-General Gerald Graham, VC",
+          "special": [
+            "Commands the army at Second El Teb, and a brigade at Tel-el-Kebir, where the book rates him 9 too"
+          ]
+        },
+        {
+          "label": "Brigadier-General Sir Herbert Stewart (Staff Rating 9)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Brigadier-General Sir Herbert Stewart",
+          "special": [
+            "Commands the Desert Column at Abu Klea; at Second El Teb he leads the cavalry, rated 8 as Graham's other brigadiers are"
+          ]
+        },
+        {
+          "label": "Brigadier-General Hector Macdonald (Staff Rating 10)",
+          "cost": 0,
+          "staffRating": 10,
+          "famous": true,
+          "name": "Brigadier-General Hector Macdonald",
+          "special": [
+            "Commands the Egyptian Army's 1st Brigade, Egyptians and Sudanese, holding off the Khalifa's last attack at Omdurman"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nlb-commander",
+      "name": "Brigade Commander",
+      "category": "Command",
+      "type": "Command",
+      "armament": "-",
+      "variants": [
+        {
+          "label": "Average Commander (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8
+        },
+        {
+          "label": "Excellent Commander (Staff Rating 9)",
+          "cost": 0,
+          "staffRating": 9
+        },
+        {
+          "label": "Poor Commander (Staff Rating 7)",
+          "cost": 0,
+          "staffRating": 7
+        },
+        {
+          "label": "Idiot Commander (Staff Rating 6)",
+          "cost": 0,
+          "staffRating": 6
+        },
+        {
+          "label": "Major-General Gerald Graham, VC (Staff Rating 9)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Major-General Gerald Graham, VC",
+          "special": [
+            "Commands the army at Second El Teb, and a brigade at Tel-el-Kebir, where the book rates him 9 too"
+          ]
+        },
+        {
+          "label": "Lieutenant-General Valentine Baker Pasha (Staff Rating 10)",
+          "cost": 0,
+          "staffRating": 10,
+          "famous": true,
+          "name": "Lieutenant-General Valentine Baker Pasha",
+          "special": [
+            "Rides with Graham at Second El Teb as an independent officer, back on the field where his gendarmerie broke",
+            "Heroic leader (Second El Teb, p. 57): once in the game he may join a unit and lead it with a Follow Me order as a commander. In the first turn of each mêlée roll a die: 1, he is killed and the unit fights at -1 for the mêlée; 2, killed, -1 that turn; 3-4, no effect; 5, +1 that turn; 6, +1 for the mêlée"
+          ]
+        },
+        {
+          "label": "Brigadier-General Sir Herbert Stewart (Staff Rating 9)",
+          "cost": 0,
+          "staffRating": 9,
+          "famous": true,
+          "name": "Brigadier-General Sir Herbert Stewart",
+          "special": [
+            "Commands the Desert Column at Abu Klea; at Second El Teb he leads the cavalry, rated 8 as Graham's other brigadiers are"
+          ]
+        },
+        {
+          "label": "Brigadier-General Hector Macdonald (Staff Rating 10)",
+          "cost": 0,
+          "staffRating": 10,
+          "famous": true,
+          "name": "Brigadier-General Hector Macdonald",
+          "special": [
+            "Commands the Egyptian Army's 1st Brigade, Egyptians and Sudanese, holding off the Khalifa's last attack at Omdurman"
+          ]
+        },
+        {
+          "label": "Major-General Andrew Wauchope (Staff Rating 8)",
+          "cost": 0,
+          "staffRating": 8,
+          "famous": true,
+          "name": "Major-General Andrew Wauchope",
+          "special": [
+            "Commands the 1st British Brigade, marching to Macdonald's aid at Omdurman"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nlb-line",
+      "name": "British Line Infantry",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Breech-loading Rifle",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Steady"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "nlb-highlanders",
+      "name": "Highlanders",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Breech-loading Rifle",
+      "handToHand": "7",
+      "shooting": "3",
+      "morale": "3",
+      "stamina": "3",
+      "special": [
+        "Steady",
+        "Tough Fighters"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "nlb-guards",
+      "name": "Foot Guards and the Guards Camel Regiment",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Breech-loading Rifle",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "3",
+      "stamina": "3",
+      "special": [
+        "Steady",
+        "Stubborn"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "nlb-light-infantry",
+      "name": "Light Infantry and Rifles",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Breech-loading Rifle",
+      "handToHand": "4",
+      "shooting": "4",
+      "morale": "4",
+      "stamina": "3",
+      "special": [
+        "Steady"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "nlb-mounted-infantry",
+      "name": "Mounted Infantry",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Breech-loading Rifle",
+      "handToHand": "4",
+      "shooting": "2",
+      "morale": "5",
+      "stamina": "2",
+      "special": [
+        "Small",
+        "Steady"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "nlb-egyptian-foot",
+      "name": "Egyptian and Sudanese Battalions (1898)",
+      "category": "Infantry",
+      "type": "Regular Infantry",
+      "armament": "Breech-loading Rifle",
+      "handToHand": "6",
+      "shooting": "3",
+      "morale": "4",
+      "stamina": "3",
+      "cost": 0
+    },
+    {
+      "id": "nlb-hussars",
+      "name": "Hussars",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Sabre and Breech-loading Carbine",
+      "handToHand": "9",
+      "shooting": "1",
+      "morale": "4",
+      "stamina": "3",
+      "cost": 0
+    },
+    {
+      "id": "nlb-lancers",
+      "name": "Lancers",
+      "category": "Cavalry",
+      "type": "Regular Cavalry",
+      "armament": "Lance and Breech-loading Carbine",
+      "handToHand": "7",
+      "shooting": "2",
+      "morale": "3",
+      "stamina": "3",
+      "special": [
+        "Steady"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "nlb-machine-gun",
+      "name": "Machine-gun (Gardner, Gatling or Maxim)",
+      "category": "Artillery",
+      "type": "Machine-gun",
+      "armament": "Machine-gun",
+      "handToHand": "1",
+      "shooting": "Special",
+      "morale": "4",
+      "stamina": "1",
+      "special": [
+        "Steady"
+      ],
+      "cost": 0
+    },
+    {
+      "id": "nlb-field-gun",
+      "name": "Field or Screw Gun",
+      "category": "Artillery",
+      "type": "Artillery",
+      "armament": "Field Gun",
+      "handToHand": "1",
+      "shooting": "3-2-1",
+      "morale": "4",
+      "stamina": "1",
+      "special": [
+        "Steady"
+      ],
+      "cost": 0
+    }
+  ],
+  "brigades": [
+    {
+      "id": "nlb-brigade",
+      "name": "Brigade",
+      "min": 1,
+      "max": 20,
+      "commanderUnitId": "nlb-commander",
+      "slots": [
+        {
+          "label": "Infantry",
+          "unitIds": [
+            "nlb-line",
+            "nlb-highlanders",
+            "nlb-guards",
+            "nlb-light-infantry",
+            "nlb-mounted-infantry",
+            "nlb-egyptian-foot"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Cavalry",
+          "unitIds": [
+            "nlb-hussars",
+            "nlb-lancers"
+          ],
+          "min": 0,
+          "max": 99
+        },
+        {
+          "label": "Artillery",
+          "unitIds": [
+            "nlb-machine-gun",
+            "nlb-field-gun"
+          ],
+          "min": 0,
+          "max": 99
+        }
+      ],
+      "options": [
+        {
+          "id": "shooting-4-line",
+          "label": "Shooting 4 (Second El Teb)",
+          "cost": 0,
+          "appliesTo": [
+            "nlb-line"
+          ],
+          "statBonus": {
+            "shooting": 1
+          }
+        },
+        {
+          "id": "stubborn-line",
+          "label": "Stubborn",
+          "cost": 0,
+          "appliesTo": [
+            "nlb-line"
+          ],
+          "addSpecial": [
+            "Stubborn"
+          ]
+        },
+        {
+          "id": "small-line",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "nlb-line"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "el-teb-highlanders",
+          "label": "As at Second El Teb (Shooting 4, Morale 4+, no Tough Fighters)",
+          "cost": 0,
+          "appliesTo": [
+            "nlb-highlanders"
+          ],
+          "statBonus": {
+            "shooting": 1,
+            "morale": 1
+          },
+          "removeSpecial": [
+            "Tough Fighters"
+          ]
+        },
+        {
+          "id": "small-highlanders",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "nlb-highlanders"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "abu-klea-guards",
+          "label": "As at Abu Klea (Shooting 4, Morale 4+, not Stubborn)",
+          "cost": 0,
+          "appliesTo": [
+            "nlb-guards"
+          ],
+          "statBonus": {
+            "shooting": 1,
+            "morale": 1
+          },
+          "removeSpecial": [
+            "Stubborn"
+          ]
+        },
+        {
+          "id": "small-guards",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "nlb-guards"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "small-light-infantry",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "nlb-light-infantry"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "small-egyptian-foot",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "nlb-egyptian-foot"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "steady-hussars",
+          "label": "Steady",
+          "cost": 0,
+          "appliesTo": [
+            "nlb-hussars"
+          ],
+          "addSpecial": [
+            "Steady"
+          ]
+        },
+        {
+          "id": "small-hussars",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "nlb-hussars"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "small-lancers",
+          "label": "Small",
+          "cost": 0,
+          "appliesTo": [
+            "nlb-lancers"
+          ],
+          "group": "size",
+          "size": "small"
+        },
+        {
+          "id": "el-teb-machine-gun",
+          "label": "As at Second El Teb (Morale 3+, not Steady)",
+          "cost": 0,
+          "appliesTo": [
+            "nlb-machine-gun"
+          ],
+          "statBonus": {
+            "morale": -1
+          },
+          "removeSpecial": [
+            "Steady"
+          ]
+        }
+      ]
+    }
+  ],
+  "upgradesModelled": true,
+  "notes": [
+    "Blood on the Nile has no army lists or points: it rates the troops afresh for each of its seven battles. These lists are built from those scenarios' stat tables, each unit as the book most often rates it, so the builder counts units, not points.",
+    "The book sets no shares or brigade organisation: any brigade may take any of the list's units, in any number. Build to a scenario, or agree the forces with your opponent.",
+    "Upgrades and downgrades are the other ratings the book gives the same troops in its battles: pick those that suit the battle, as the author does.",
+    "Each famous general's Staff Rating is the one the book gives him by name in its scenarios' Black Powder forces. Where it rates a side's other commanders as a body (Wolseley's brigadiers at Tel-el-Kebir are all 9, Baker's Egyptian officers at El Teb all 7), use the rated Commanders.",
+    "From the British stat tables in the book's four British scenarios: Tel-el-Kebir, Second El Teb, Abu Klea and Omdurman. Line battalions, the Royal Marines among them, are most often 6/3/4+/3 Steady with breech-loading rifles; at Omdurman the book makes them Stubborn too.",
+    "Highlanders are 7/3/3+/3 Steady and Tough Fighters at Tel-el-Kebir, and 7/4/4+/3 Steady at Second El Teb. At Omdurman the Seaforths and Camerons are rated as British line.",
+    "Foot Guards are the Guards Brigade at Tel-el-Kebir. At Abu Klea the camel regiments fight dismounted in the square: the Guards Camel Regiment as Guards, 6/4/4+/3 Steady, and the Heavy and Mounted Infantry Camel Regiments and the Royal Sussex as line.",
+    "Light Infantry and Rifles are the Duke of Cornwall's Light Infantry and the King's Royal Rifle Corps at Tel-el-Kebir. At Second El Teb the book rates the 60th Rifles as line.",
+    "Mounted Infantry are the small company at Second El Teb, rated as infantry with their own rule for mounting and dismounting.",
+    "Egyptian and Sudanese Battalions are the Egyptian Army that Kitchener rebuilt under British officers, as the book rates them at Omdurman, 6/3/4+/3. For the old Egyptian Army of the 1880s, use the Egyptian Army list.",
+    "Hussars are the 10th and 19th at Second El Teb and Abu Klea, rated 9 in hand-to-hand with sabre and carbine; at Abu Klea the book makes them Steady. Lancers are the 21st at Omdurman. The Indian cavalry at Tel-el-Kebir stays off the table, and the book gives it no stats.",
+    "The field gun is the Royal Artillery's gun at Abu Klea. At Tel-el-Kebir the British artillery stays off the table, and the book gives it no stats.",
+    "The book gives no Staff Rating to Kitchener, Gordon or Burnaby: Burnaby rides as an independent officer at Second El Teb, and at Abu Klea the British may once re-roll any die after a combat begins, the 'Burnaby effect'."
+  ],
+  "specialRules": [
+    "Steady: automatically passes the first Break test of the game",
+    "Stubborn: re-rolls one failed Morale save",
+    "Tough Fighters: re-rolls one missed combat attack",
+    "Mounted infantry (Second El Teb, p. 57) take a whole turn to dismount or remount and form up.",
+    "Machine-guns (Abu Klea, p. 69) may be moved by their crews as horse artillery, but only 12\" a move.",
+    "Machine-guns (Gardner, Gatling, Maxim and Nordenfelt) shoot as Special in every table: use the core rules' machine-gun rules (Black Powder, pp. 82-83)."
+  ]
+}
