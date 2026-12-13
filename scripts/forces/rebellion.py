@@ -368,7 +368,7 @@ def bennington():
         book("Bennington", "Battle of Bennington"),
         [crown, rebels],
         {BRITISH: side("Friedrich Baum"), AMERICAN: side("John Stark")},
-        art("https://upload.wikimedia.org/wikipedia/commons/9/98/The_Battle_of_Bennington_by_Don_Troiani.jpg",
+        art("/art/the-battle-of-bennington-by-don-troiani-960.jpg",
             "The Battle of Bennington", "Don Troiani, for the National Guard",
             "https://commons.wikimedia.org/wiki/File:The_Battle_of_Bennington_by_Don_Troiani.jpg"))
 
