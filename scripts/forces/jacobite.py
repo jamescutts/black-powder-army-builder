@@ -133,14 +133,44 @@ def force(fid, L, name, side, summary, command, brigades, notes=(), troops=None,
     return d
 
 
-def battle(bid, name, date, summary, wiki, forces, sides, art=None, book=None):
-    return {"id": bid, "name": name, "date": date, "campaign": CAMPAIGN, **({"art": art} if art else {}),
+def battle(bid, name, date, summary, wiki, forces, sides, book=None):
+    return {"id": bid, "name": name, "date": date, "campaign": CAMPAIGN, **({"art": ART[bid]} if bid in ART else {}),
             "sides": {k: {"commander": v, **({"portrait": PORTRAITS[v]} if v in PORTRAITS else {})}
                       for k, v in sides.items() if v}, "summary": summary,
             "sources": [*([{"label": f"{BOOK}, {book}"}] if book else []),
                         *({"label": f"{w} (Wikipedia)", "url": "https://en.wikipedia.org/wiki/" + w.replace(" ", "_")}
                           for w in ([wiki] if isinstance(wiki, str) else wiki))],
             "forces": forces}
+
+
+def art(src, title, artist, date, page, **kw):
+    return {"src": src, "title": title, "artist": artist, "date": date, "page": page, **kw}
+
+
+C = "https://commons.wikimedia.org/wiki/File:"
+
+# Contemporary pictures where Commons has them: the Penicuik sketches, drawn by an onlooker in 1745-46, the
+# printed plans of Falkirk and Clifton, and Morier's Culloden. Inverurie has none of its own, so it gets one
+# of the Penicuik sketches of Jacobite soldiers.
+ART = {
+    "prestonpans": art("/art/penicuik-drawing-24-960.jpg",
+                       "The Highland charge at Prestonpans, from the Penicuik drawings", "unknown", "1745–1746",
+                       C + "Penicuik_Drawing_24.jpg"),
+    "clifton-moor": art("/art/map-of-clifton-moor-action-1745-960.jpg",
+                        "Skirmish at Clifton Hall, 18th December 1745, from the Memoirs of the Chevalier de Johnstone",
+                        "James Johnstone", "1820", C + "Map_of_Clifton_Moor_action_1745.jpg", focus="50% 30%"),
+    "inverurie": art("/art/penicuik-drawing-23-13-960.jpg",
+                     "Jacobite soldiers, from the Penicuik drawings", "unknown", "1745–1746",
+                     C + "Penicuik_drawing_23_(13).jpg", focus="50% 30%"),
+    "falkirk-muir": art("/art/plan-of-the-battle-of-falkirk-17-january-1746-960.jpg",
+                        "A Plan of the Battle near Falkirk, Friday 17th Jan. 1746", "unknown", "1746",
+                        C + "Plan-of-the-battle-of-falkirk-17-january-1746.jpg", focus="55% 65%"),
+    "culloden": art("/art/attributed-to-david-morier-1705-70-an-incident-in-the-rebellion-of-1745-rcin-401243-royal-"
+                    "collection-960.jpg", "An Incident in the Rebellion of 1745", "attributed to David Morier",
+                    "c. 1745–1785",
+                    C + "Attributed_to_David_Morier_(1705%5E-70)_-_An_Incident_in_the_Rebellion_of_1745_-_RCIN_401243_-"
+                    "_Royal_Collection.jpg"),
+}
 
 
 def write(b):
