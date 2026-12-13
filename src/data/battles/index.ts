@@ -266,6 +266,23 @@ import {
   chotusitz,
   hohenfriedberg,
   kesselsdorf,
+  schellenberg,
+  blenheim,
+  ramillies,
+  turin,
+  almansa,
+  oudenarde,
+  malplaquet,
+  villaviciosa,
+  denain,
+  narva,
+  kliszow,
+  fraustadt,
+  holowczyn,
+  lesnaya,
+  poltava,
+  helsingborg,
+  gadebusch,
 } from "./planned";
 
 const FRANCE = { name: "France", src: "/flags/france.svg" };
@@ -278,7 +295,7 @@ const FRANCE = { name: "France", src: "/flags/france.svg" };
  */
 const allCampaigns: HistoricalCampaign[] = [
   // From Black Powder's The Last Argument of Kings (and, for the French and Indian War, A Dark and Bloody Ground):
-  // the Jacobite Rising's battles are written (scripts/forces/jacobite.py), its sieges listed in planned.ts, and the War of the Austrian Succession's written (scripts/forces/austrian_succession.py) where there are orders of battle, the rest listed in planned.ts; the rest are placeholders still to come
+  // the Jacobite Rising's battles are written (scripts/forces/jacobite.py), its sieges listed in planned.ts, and the War of the Austrian Succession's written (scripts/forces/austrian_succession.py) where there are orders of battle, the rest listed in planned.ts; the War of the Spanish Succession's and the Great Northern War's major battles are listed in planned.ts, without forces yet; the rest are placeholders still to come
   {
     id: "spanish-succession",
     supplements: ["last-argument-of-kings"],
@@ -788,6 +805,25 @@ export const eras: (HistoricalEra & { campaigns: HistoricalCampaign[] })[] = all
 
 // Every battle, in the order fought: those with forces written, and those still to come (planned.ts)
 const allBattles: HistoricalBattle[] = [
+  // The War of the Spanish Succession
+  schellenberg,
+  blenheim,
+  ramillies,
+  turin,
+  almansa,
+  oudenarde,
+  malplaquet,
+  villaviciosa,
+  denain,
+  // The Great Northern War
+  narva,
+  kliszow,
+  fraustadt,
+  holowczyn,
+  lesnaya,
+  poltava,
+  helsingborg,
+  gadebusch,
   // The War of the Austrian Succession
   mollwitz as HistoricalBattle,
   chotusitz,
