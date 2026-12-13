@@ -320,6 +320,8 @@ export const battlePlaces: Record<string, BattlePlace> = {
   chernaya: { at: [44.555, 33.67], engaged: 85000, label: "right" },
   malakoff: { at: [44.595, 33.555], engaged: 100000, siege: true, label: "left" },
   // The Anglo-Zulu War
+  "sihayos-kraal": { at: [-28.313, 30.611], engaged: 3000, label: "left" },
+  "zungwini-mountain": { at: [-27.74, 30.82], engaged: 6000, label: "left" },
   nyezane: { at: [-29.0, 31.45], engaged: 8700, label: "left" },
   isandlwana: { at: [-28.358, 30.652], engaged: 21800, label: "right" },
   "rorkes-drift": { at: [-28.348, 30.536], engaged: 4150, label: "left" },
@@ -329,6 +331,7 @@ export const battlePlaces: Record<string, BattlePlace> = {
   khambula: { at: [-27.68, 30.68], engaged: 22000, label: "left" },
   gingindlovu: { at: [-29.03, 31.58], engaged: 17700, label: "right" },
   ulundi: { at: [-28.3, 31.42], engaged: 20300, label: "right" },
+  "zungeni-mountain": { at: [-28.292, 30.925], engaged: 1100, label: "left" },
   // Egypt and the Sudan
   "tel-el-kebir": { at: [30.53, 31.78], engaged: 42000, label: "left" },
   shaikan: { at: [12.85, 30.1], engaged: 50000, label: "left" },

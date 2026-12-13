@@ -468,42 +468,6 @@ nashville.art = {
   "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Nashville_Kurz_%26_Allison.jpg"
 };
 
-// The rest of the Anglo-Zulu War: still to come, as Zulu! has no scenarios for them
-const AZ = "anglo-zulu-war";
-
-export const eshowe = planned("eshowe", "Siege of Eshowe", "23 January – 3 April 1879", AZ,
-  "Pearson's column dug in at the Eshowe mission after Isandlwana and was cut off for ten weeks, short of food and wasting with fever, until Chelmsford's relief column fought its way through at Gingindlovu.");
-export const intombe = planned("intombe", "Intombe", "12 March 1879", AZ,
-  "A company of the 80th guarding a wagon convoy on the flooded Ntombe river was surprised at dawn by Mbilini's Zulus; most of the men on the far bank were killed before the rest fought their way clear.");
-export const ulundi = planned("ulundi", "Ulundi", "4 July 1879", AZ,
-  "Chelmsford's second invasion marched on Cetshwayo's royal kraal and formed one great square on the plain; the Zulu army broke against its fire, the 17th Lancers rode down the fugitives, and Ulundi was burned.");
-
-// Paintings for the Anglo-Zulu War's battles still to come
-eshowe.art = {
-  "src": "/art/zuku-war-the-etshowe-relief-force-crossing-a-stream-960.jpg",
-  "title": "The Eshowe Relief Force Crossing a Stream",
-  "artist": "William Heysham Overend",
-  "date": "1879",
-  "page": "https://commons.wikimedia.org/wiki/File:Zuku_War,_the_Etshowe_relief_force_crossing_a_stream.jpg"
-};
-intombe.art = {
-  "src": "/art/ntombe-960.jpg",
-  "title": "The Disaster on the Intombe River",
-  "artist": "The Illustrated London News",
-  "date": "1879",
-  "page": "https://commons.wikimedia.org/wiki/File:Ntombe.jpg"
-};
-ulundi.art = {
-  "src": "/art/adolphe-yvon-1817-1893-the-battle-of-ulundi-zulu-war-4-july-1879-nam-1965-09-46-national-army-museum-960.jpg",
-  "title": "The Battle of Ulundi",
-  "artist": "Adolphe Yvon",
-  "date": "1880",
-  "page": "https://commons.wikimedia.org/wiki/File:Adolphe_Yvon_(1817-1893)_-_The_Battle_of_Ulundi,_Zulu_War,_4_July_1879_-_NAM._1965-09-46_-_National_Army_Museum.jpg",
-  // The scan stacks the panorama's three panels, and a wide frame centred on it shows the middle one, the
-  // square under fire; trimming the sides zooms in just past the white gutters above and below it
-  "crop": [6, 0, 6, 0]
-};
-
 // Egypt and the Sudan: still to come, as Black Powder's Blood on the Nile has scenarios but no points lists
 const ES = "egypt-sudan";
 

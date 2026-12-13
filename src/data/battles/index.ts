@@ -36,13 +36,19 @@ import trenton from "./trenton.json";
 import freemansFarm from "./freemans-farm.json";
 import kingsMountain from "./kings-mountain.json";
 import yorktownRedoubts from "./yorktown-redoubts.json";
-// The Anglo-Zulu War, from Zulu!'s scenarios (scripts/forces/zulu.py)
+// The Anglo-Zulu War, from Zulu!'s scenarios and Wikipedia (scripts/forces/zulu.py)
+import sihayosKraal from "./sihayos-kraal.json";
+import zungwiniMountain from "./zungwini-mountain.json";
 import nyezane from "./nyezane.json";
 import isandlwana from "./isandlwana.json";
 import rorkesDrift from "./rorkes-drift.json";
 import hlobane from "./hlobane.json";
 import khambula from "./khambula.json";
 import gingindlovu from "./gingindlovu.json";
+import eshowe from "./eshowe.json";
+import intombe from "./intombe.json";
+import zungeniMountain from "./zungeni-mountain.json";
+import ulundi from "./ulundi.json";
 import bailen from "./bailen.json";
 import berezina from "./berezina.json";
 import borodino from "./borodino.json";
@@ -222,9 +228,6 @@ import {
   franklin,
   nashville,
   bentonville,
-  eshowe,
-  intombe,
-  ulundi,
   telElKebir,
   shaikan,
   firstElTeb,
@@ -629,7 +632,7 @@ const allCampaigns: HistoricalCampaign[] = [
     summary:
       "The Southern states left the Union and for four years the Federal and Confederate armies fought across the continent: in the East between Washington and Richmond, from First Manassas through Antietam and Gettysburg to Appomattox, and in the West along the great rivers, from Shiloh and Vicksburg to Chattanooga and Sherman's march through Georgia.",
   },
-  // Zulu!'s scenarios' forces are on its lists, built from those scenarios' stats
+  // Zulu!'s scenarios and the rest of the war, on its lists built from those scenarios' stats
   {
     id: "anglo-zulu-war",
     supplements: ["zulu"],
@@ -986,15 +989,18 @@ const allBattles: HistoricalBattle[] = [
   chernaya,
   malakoff,
   // The Anglo-Zulu War
+  sihayosKraal as HistoricalBattle,
+  zungwiniMountain as HistoricalBattle,
   nyezane as HistoricalBattle,
   isandlwana as HistoricalBattle,
   rorkesDrift as HistoricalBattle,
-  eshowe,
-  intombe,
+  eshowe as HistoricalBattle,
+  intombe as HistoricalBattle,
   hlobane as HistoricalBattle,
   khambula as HistoricalBattle,
   gingindlovu as HistoricalBattle,
-  ulundi,
+  zungeniMountain as HistoricalBattle,
+  ulundi as HistoricalBattle,
   // Egypt and the Sudan
   telElKebir,
   shaikan,

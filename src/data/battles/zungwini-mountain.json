@@ -1,0 +1,198 @@
+{
+  "id": "zungwini-mountain",
+  "name": "Zungwini Mountain",
+  "date": "20–24 January 1879",
+  "campaign": "anglo-zulu-war",
+  "art": {
+    "src": "/art/the-zulu-war-camp-of-the-13th-and-90th-regiments-at-eland-s-neck-c-960.jpg",
+    "title": "The Camp of the 13th and 90th Regiments at Eland's Neck, on the Transvaal Border of Zululand",
+    "artist": "The Illustrated London News",
+    "date": "1879",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Zulu_War;_Camp_of_the_13th_and_90th_Regiments_at_Eland%27s_Neck,_%26c.jpg",
+    "crop": [
+      14,
+      61,
+      13.5,
+      11.8
+    ]
+  },
+  "sides": {
+    "British": {
+      "commander": "Evelyn Wood"
+    },
+    "Zulu": {
+      "commander": "Msebe kaMadaka"
+    }
+  },
+  "summary": "Wood's column, the left of Chelmsford's three, pushed into northern Zululand against the abaQulusi. Buller's horse raided their homesteads on Zungwini mountain on the 20th and fought their way back from a thousand warriors; on the 22nd Wood took the summit and its cattle, and on the 24th his infantry and guns drove 4,000 abaQulusi and Mbilini's men back off the mountain. That afternoon came the news of Isandlwana, and Wood fell back to a fortified camp.",
+  "sources": [
+    {
+      "label": "Zungwini Mountain skirmishes (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Zungwini_Mountain_skirmishes"
+    }
+  ],
+  "forces": [
+    {
+      "id": "zungwini-mountain-british",
+      "nationId": "zulu-british",
+      "name": "Wood's Column",
+      "side": "British",
+      "summary": "Wood's left column on its first push into Zululand: the 13th and 90th Light Infantry, a battery of 7-pounders, Wood's Irregulars, and Buller's Frontier Light Horse with Piet Uys's burghers.",
+      "notes": [
+        "Zulu! has no scenario for this battle. The force is built from Wikipedia's account of it, one unit to each battalion's companies or each regiment, the smallest fielded as Small units, rated as the book rates the same troops in its battles.",
+        "Staff Ratings are ours: 8 unless the list has the commander as a famous general.",
+        "The fighting of 20, 22 and 24 January is one battle here, with the force of the 24th, when the infantry and guns drove the abaQulusi off the mountain; on the 20th Buller's 104 horse fought alone.",
+        "Eight companies of the 13th and 90th marched: one unit to each battalion's companies here, and one to each section of two guns. Four of the battery's six 7-pounders fought on the 24th."
+      ],
+      "command": [
+        {
+          "unit": "zub-cinc",
+          "variant": "Colonel Evelyn Wood (Staff Rating 10)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "zub-brigade",
+          "name": "The Infantry",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "zub-line",
+              "name": "1st Battalion, 13th Light Infantry"
+            },
+            {
+              "unit": "zub-line",
+              "name": "90th Light Infantry"
+            },
+            {
+              "unit": "zub-woods-irregulars",
+              "name": "Wood's Irregulars"
+            }
+          ]
+        },
+        {
+          "type": "zub-brigade",
+          "name": "The Guns",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Brevet Lieutenant-Colonel Edmund Tremlett"
+          },
+          "units": [
+            {
+              "unit": "zub-seven-pounder",
+              "name": "No. 11 Battery, 7th Brigade RA, 7-pounders (1)"
+            },
+            {
+              "unit": "zub-seven-pounder",
+              "name": "No. 11 Battery, 7th Brigade RA, 7-pounders (2)"
+            }
+          ]
+        },
+        {
+          "type": "zub-brigade",
+          "name": "Buller's Horse",
+          "commander": {
+            "variant": "Brevet-Colonel Redvers Buller (Staff Rating 10)"
+          },
+          "units": [
+            {
+              "unit": "zub-volunteer-horse",
+              "name": "Frontier Light Horse"
+            }
+          ]
+        },
+        {
+          "type": "zub-brigade",
+          "name": "The Burghers",
+          "commander": {
+            "variant": "Piet Uys (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "zub-volunteer-horse",
+              "name": "Piet Uys's burghers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zungwini-mountain-zulu",
+      "nationId": "zulu-kingdom",
+      "name": "The abaQulusi and Mbilini's Men",
+      "side": "Zulu",
+      "summary": "The abaQulusi of the royal homestead near Hlobane and the followers of the Swazi exile Mbilini, some 4,000 men, who held Zungwini mountain against Wood's column.",
+      "notes": [
+        "Zulu! has no scenario for this battle. The force is built from Wikipedia's account of it, one unit to each battalion's companies or each regiment, the smallest fielded as Small units, rated as the book rates the same troops in its battles.",
+        "Staff Ratings are ours: 8 unless the list has the commander as a famous general.",
+        "About 1,000 men met Buller on the 20th and about 4,000 Wood on the 22nd and 24th: some 4,000 here, a unit to each 500 or so.",
+        "Each abaQulusi unit is a Warband or Skirmishers: two of each here, as at Hlobane."
+      ],
+      "command": [
+        {
+          "unit": "zuz-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Msebe kaMadaka"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "zuz-brigade",
+          "name": "The abaQulusi",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "zuz-abaqulusi",
+              "name": "abaQulusi (1)",
+              "options": [
+                "firearms-abaqulusi",
+                "skirmish-abaqulusi"
+              ]
+            },
+            {
+              "unit": "zuz-abaqulusi",
+              "name": "abaQulusi (2)",
+              "options": [
+                "firearms-abaqulusi",
+                "skirmish-abaqulusi"
+              ]
+            },
+            {
+              "unit": "zuz-abaqulusi",
+              "name": "abaQulusi (3)"
+            },
+            {
+              "unit": "zuz-abaqulusi",
+              "name": "abaQulusi (4)"
+            }
+          ]
+        },
+        {
+          "type": "zuz-brigade",
+          "name": "Mbilini's Men",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Mbilini waMswati"
+          },
+          "units": [
+            {
+              "unit": "zuz-warband",
+              "name": "Mbilini's men (1)",
+              "options": [
+                "firearms-warband"
+              ]
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "Mbilini's men (2)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

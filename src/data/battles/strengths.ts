@@ -458,6 +458,14 @@ export const battleStrengths: Record<string, SideStrength[]> = {
     { label: "Prussian", men: "17,000–24,000", guns: "48" },
   ],
   // The Anglo-Zulu War
+  "sihayos-kraal": [
+    { label: "British", men: "3 companies of the 24th, a battalion of the NNC and mounted infantry" },
+    { label: "Zulu", men: "200–300" },
+  ],
+  "zungwini-mountain": [
+    { label: "British", men: "2 regiments of foot and irregular horse", guns: "4" },
+    { label: "Zulu", men: "c. 4,000" },
+  ],
   nyezane: [
     { label: "British", men: "2,758", guns: "4", extra: "a rocket battery and a Gatling" },
     { label: "Zulu", men: "6,000" },
@@ -478,8 +486,24 @@ export const battleStrengths: Record<string, SideStrength[]> = {
     { label: "British", men: "2,086", guns: "6", extra: "and 180 African auxiliaries" },
     { label: "Zulu", men: "20,000" },
   ],
+  eshowe: [
+    { label: "British", men: "1,694", extra: "and a relief column of 5,670" },
+    { label: "Zulu", men: "12,000" },
+  ],
+  intombe: [
+    { label: "British", men: "104" },
+    { label: "Zulu", men: "500–800" },
+  ],
   gingindlovu: [
     { label: "British", men: "5,670", guns: "2", extra: "4 rocket tubes and 2 Gatlings" },
     { label: "Zulu", men: "11,000" },
+  ],
+  "zungeni-mountain": [
+    { label: "British", men: "800", cavalry: "800" },
+    { label: "Zulu", men: "300" },
+  ],
+  ulundi: [
+    { label: "British", men: "4,200", guns: "10", extra: "and 1,000 Africans and 2 Gatlings" },
+    { label: "Zulu", men: "12,000–15,000" },
   ],
 };

@@ -1,0 +1,323 @@
+{
+  "id": "ulundi",
+  "name": "Ulundi",
+  "date": "4 July 1879",
+  "campaign": "anglo-zulu-war",
+  "art": {
+    "src": "/art/adolphe-yvon-1817-1893-the-battle-of-ulundi-zulu-war-4-july-1879-nam-1965-09-46-national-army-museum-960.jpg",
+    "title": "The Battle of Ulundi",
+    "artist": "Adolphe Yvon",
+    "date": "1880",
+    "page": "https://commons.wikimedia.org/wiki/File:Adolphe_Yvon_(1817-1893)_-_The_Battle_of_Ulundi,_Zulu_War,_4_July_1879_-_NAM._1965-09-46_-_National_Army_Museum.jpg",
+    "crop": [
+      6,
+      0,
+      6,
+      0
+    ]
+  },
+  "sides": {
+    "British": {
+      "commander": "Lord Chelmsford"
+    },
+    "Zulu": {
+      "commander": "Ziwedu kaMpande"
+    }
+  },
+  "summary": "Chelmsford's second invasion marched on Cetshwayo's royal homestead at oNdini and formed one great square on the open plain. Buller's horse drew the Zulu army on, and for half an hour its regiments charged the square from every side and were cut down by volleys, Gatlings and canister, none of them getting closer than thirty yards. When they wavered, the 17th Lancers and the cavalry rode out and pursued them across the plain, and the royal homesteads were burned. The war was over.",
+  "sources": [
+    {
+      "label": "Battle of Ulundi (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Ulundi"
+    }
+  ],
+  "forces": [
+    {
+      "id": "ulundi-british",
+      "nationId": "zulu-british",
+      "name": "Chelmsford's Square",
+      "side": "British",
+      "summary": "The 2nd Division and Wood's Flying Column, formed in one great hollow square on the plain before oNdini: six battalions of foot, guns and Gatlings at the corners, the Natal Native Contingent and the sappers inside, and Buller's horse out in front.",
+      "notes": [
+        "Zulu! has no scenario for this battle. The force is built from Wikipedia's account of it, one unit to each battalion's companies or each regiment, the smallest fielded as Small units, rated as the book rates the same troops in its battles.",
+        "Staff Ratings are ours: 8 unless the list has the commander as a famous general.",
+        "The square held some 5,300 men: one unit to each battalion's companies in a face here, those of two companies Small, and one to each section of two guns or Gatlings.",
+        "The 1/24th stayed behind to guard the camp.",
+        "Marshall's lancers and dragoons waited inside the square and charged the Zulus when they broke."
+      ],
+      "missing": [
+        {
+          "name": "17th Lancers",
+          "reason": "Zulu! rates no regular British cavalry, so the list has none"
+        },
+        {
+          "name": "1st King's Dragoon Guards",
+          "reason": "Zulu! rates no regular British cavalry, so the list has none"
+        }
+      ],
+      "command": [
+        {
+          "unit": "zub-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Lord Chelmsford"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "zub-brigade",
+          "name": "The Flying Column",
+          "commander": {
+            "variant": "Colonel Evelyn Wood (Staff Rating 10)"
+          },
+          "units": [
+            {
+              "unit": "zub-line",
+              "name": "80th Foot (front face)"
+            },
+            {
+              "unit": "zub-line",
+              "name": "90th Light Infantry (left face)"
+            },
+            {
+              "unit": "zub-line",
+              "name": "1st Battalion, 13th Light Infantry (right face)"
+            }
+          ]
+        },
+        {
+          "type": "zub-brigade",
+          "name": "1st Brigade, 2nd Division",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Colonel Richard Glyn"
+          },
+          "units": [
+            {
+              "unit": "zub-line",
+              "name": "58th Foot (right face)"
+            },
+            {
+              "unit": "zub-line",
+              "name": "2nd Battalion, 21st Royal Scots Fusiliers (rear face)",
+              "options": [
+                "small-line"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "zub-brigade",
+          "name": "2nd Brigade, 2nd Division",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Colonel William Collingwood"
+          },
+          "units": [
+            {
+              "unit": "zub-line",
+              "name": "94th Foot (left face)"
+            },
+            {
+              "unit": "zub-line",
+              "name": "94th Foot (rear face)",
+              "options": [
+                "small-line"
+              ]
+            },
+            {
+              "unit": "zub-engineers",
+              "name": "No. 5 Company, Royal Engineers"
+            },
+            {
+              "unit": "zub-nnc",
+              "name": "2nd Battalion, Natal Native Contingent"
+            }
+          ]
+        },
+        {
+          "type": "zub-brigade",
+          "name": "The Guns",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "zub-gatling",
+              "name": "Gatlings (front face)"
+            },
+            {
+              "unit": "zub-nine-pounder",
+              "name": "9-pounders (front face)"
+            },
+            {
+              "unit": "zub-seven-pounder",
+              "name": "7-pounders (front face)"
+            },
+            {
+              "unit": "zub-seven-pounder",
+              "name": "7-pounders (left face)"
+            },
+            {
+              "unit": "zub-seven-pounder",
+              "name": "7-pounders (right face)"
+            },
+            {
+              "unit": "zub-nine-pounder",
+              "name": "9-pounders (right face)"
+            }
+          ]
+        },
+        {
+          "type": "zub-brigade",
+          "name": "Buller's Horse",
+          "commander": {
+            "variant": "Brevet-Colonel Redvers Buller (Staff Rating 10)"
+          },
+          "units": [
+            {
+              "unit": "zub-volunteer-horse",
+              "name": "Frontier Light Horse"
+            },
+            {
+              "unit": "zub-volunteer-horse",
+              "name": "Baker's Horse"
+            },
+            {
+              "unit": "zub-volunteer-horse",
+              "name": "Transvaal Rangers"
+            },
+            {
+              "unit": "zub-native-horse",
+              "name": "Natal Native Horse"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ulundi-zulu",
+      "nationId": "zulu-kingdom",
+      "name": "The Army of oNdini",
+      "side": "Zulu",
+      "summary": "Cetshwayo's army, gathered for a last battle by the royal homesteads, which came at the square from three sides in a great horseshoe, with a reserve behind.",
+      "notes": [
+        "Zulu! has no scenario for this battle. The force is built from Wikipedia's account of it, one unit to each battalion's companies or each regiment, the smallest fielded as Small units, rated as the book rates the same troops in its battles.",
+        "Staff Ratings are ours: 8 unless the list has the commander as a famous general.",
+        "12,000 to 15,000 warriors: a unit to each thousand or so here.",
+        "Wikipedia names only the iNgobamakhosi, who rose first in front of the Frontier Light Horse: the other regiments are unnamed."
+      ],
+      "command": [
+        {
+          "unit": "zuz-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Ziwedu kaMpande"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "zuz-brigade",
+          "name": "The Left Horn",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "zuz-warband",
+              "name": "Left horn regiment (1)",
+              "options": [
+                "firearms-warband"
+              ]
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "Left horn regiment (2)"
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "Left horn regiment (3)"
+            }
+          ]
+        },
+        {
+          "type": "zuz-brigade",
+          "name": "The Chest",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "zuz-warband",
+              "name": "iNgobamakhosi (1)",
+              "options": [
+                "firearms-warband"
+              ]
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "iNgobamakhosi (2)"
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "Chest regiment (1)",
+              "options": [
+                "firearms-warband"
+              ]
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "Chest regiment (2)"
+            }
+          ]
+        },
+        {
+          "type": "zuz-brigade",
+          "name": "The Right Horn",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "zuz-warband",
+              "name": "Right horn regiment (1)",
+              "options": [
+                "firearms-warband"
+              ]
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "Right horn regiment (2)"
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "Right horn regiment (3)"
+            }
+          ]
+        },
+        {
+          "type": "zuz-brigade",
+          "name": "The Reserve",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "zuz-warband",
+              "name": "Reserve regiment (1)",
+              "options": [
+                "firearms-warband"
+              ]
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "Reserve regiment (2)"
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "Reserve regiment (3)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

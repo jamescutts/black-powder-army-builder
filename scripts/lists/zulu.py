@@ -174,7 +174,7 @@ BARROW = famous("Major Percy Barrow, 19th Hussars", 7, [
 
 def british():
     a = Zulu("zulu-british", "The British and Colonial Forces", "zub-")
-    command(a, [WOOD, BULLER, PEARSON, CHARD], [BULLER, RUSSELL, UYS, HAMU, LAW, PEMBERTON, BARROW, CHARD, BROMHEAD])
+    command(a, [WOOD, BULLER, PEARSON, CHARD], [WOOD, BULLER, RUSSELL, UYS, HAMU, LAW, PEMBERTON, BARROW, CHARD, BROMHEAD])
 
     # Imperial infantry
     unit(a, "line", "British Line Infantry and Highlanders", INF, REG_INF, RIFLE, 6, 4, 4, 3, ["Steady", "Stubborn"])

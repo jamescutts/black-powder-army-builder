@@ -1,0 +1,176 @@
+{
+  "id": "sihayos-kraal",
+  "name": "Sihayo's Kraal",
+  "date": "12 January 1879",
+  "campaign": "anglo-zulu-war",
+  "art": {
+    "src": "/art/the-zulu-war-departure-of-the-17th-lancers-c-colonel-glyn-s-force-c-960.jpg",
+    "title": "Colonel Glyn's Force Crossing the Buffalo River Valley, near Rorke's Drift, 9 January 1879",
+    "artist": "after Major Francis White, 24th Regiment",
+    "date": "1879",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Zulu_War;_Departure_of_the_17th_Lancers,_%26c.,_Colonel_Glyn%27s_Force,_%26c.jpg",
+    "crop": [
+      12.8,
+      52.6,
+      18.3,
+      20.2
+    ]
+  },
+  "sides": {
+    "British": {
+      "commander": "Richard Glyn"
+    },
+    "Zulu": {
+      "commander": "Mkumbikazulu kaSihayo"
+    }
+  },
+  "summary": "The day after the Centre Column crossed the Buffalo at Rorke's Drift, Chelmsford sent a reconnaissance in force against the stronghold of Sihayo, whose sons' raid into Natal had been a pretext for the war. His Qungebe held a horseshoe gorge below the homestead; the Natal Native Contingent and the 24th cleared it and the mounted men drove off those on the heights. Mkumbikazulu was killed and the empty homestead burned: the war's first action.",
+  "sources": [
+    {
+      "label": "Action at Sihayo's kraal (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Action_at_Sihayo's_kraal"
+    }
+  ],
+  "forces": [
+    {
+      "id": "sihayos-kraal-british",
+      "nationId": "zulu-british",
+      "name": "Glyn's Column",
+      "side": "British",
+      "summary": "Companies of the 1/24th, the 3rd Natal Native Contingent and Russell's mounted infantry, sent the day after the Centre Column crossed the Buffalo to clear Sihayo's stronghold in its gorge.",
+      "notes": [
+        "Zulu! has no scenario for this battle. The force is built from Wikipedia's account of it, one unit to each battalion's companies or each regiment, the smallest fielded as Small units, rated as the book rates the same troops in its battles.",
+        "Staff Ratings are ours: 8 unless the list has the commander as a famous general.",
+        "Chelmsford rode with the column, but Glyn commanded it.",
+        "The 1st Battalion of the NNC made the frontal assault up the gorge, with the 24th behind it; the 2nd Battalion and more of the 24th were held in reserve."
+      ],
+      "command": [
+        {
+          "unit": "zub-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Colonel Richard Glyn"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "zub-brigade",
+          "name": "The 24th Foot",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Captain William Degacher"
+          },
+          "units": [
+            {
+              "unit": "zub-line",
+              "name": "Company, 1st Battalion, 24th Foot (1)"
+            },
+            {
+              "unit": "zub-line",
+              "name": "Company, 1st Battalion, 24th Foot (2)"
+            },
+            {
+              "unit": "zub-line",
+              "name": "Company, 1st Battalion, 24th Foot (3)"
+            }
+          ]
+        },
+        {
+          "type": "zub-brigade",
+          "name": "1st Battalion, 3rd NNC",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Commandant George Hamilton-Browne"
+          },
+          "units": [
+            {
+              "unit": "zub-nnc",
+              "name": "1st Battalion, 3rd Regiment NNC"
+            }
+          ]
+        },
+        {
+          "type": "zub-brigade",
+          "name": "2nd Battalion, 3rd NNC",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Commandant Edward Cooper"
+          },
+          "units": [
+            {
+              "unit": "zub-nnc",
+              "name": "2nd Battalion, 3rd Regiment NNC"
+            }
+          ]
+        },
+        {
+          "type": "zub-brigade",
+          "name": "Mounted Infantry",
+          "commander": {
+            "variant": "Lieutenant-Colonel Cecil Russell (Staff Rating 8)",
+            "name": "Lieutenant-Colonel Cecil Russell"
+          },
+          "units": [
+            {
+              "unit": "zub-mounted-infantry",
+              "name": "Mounted Infantry"
+            },
+            {
+              "unit": "zub-volunteer-horse",
+              "name": "Natal Mounted Police"
+            },
+            {
+              "unit": "zub-volunteer-horse",
+              "name": "Natal Carbineers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sihayos-kraal-zulu",
+      "nationId": "zulu-kingdom",
+      "name": "Sihayo's Qungebe",
+      "side": "Zulu",
+      "summary": "The few hundred men Sihayo had left to guard his homestead, under his son, who held the rocks of the gorge and the heights above it.",
+      "notes": [
+        "Zulu! has no scenario for this battle. The force is built from Wikipedia's account of it, one unit to each battalion's companies or each regiment, the smallest fielded as Small units, rated as the book rates the same troops in its battles.",
+        "Staff Ratings are ours: 8 unless the list has the commander as a famous general.",
+        "Some 200 to 300 warriors: two Small units here, those in the gorge and the 60 or so on the high ground. Sihayo and most of his men were away at oNdini.",
+        "Zulu! fields no Zulu skirmishers but the abaQulusi: these warriors, who fought from cover among the homesteads, are Zulu regiments here."
+      ],
+      "command": [
+        {
+          "unit": "zuz-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Mkumbikazulu kaSihayo"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "zuz-brigade",
+          "name": "The Qungebe",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "zuz-warband",
+              "name": "Qungebe in the gorge",
+              "options": [
+                "small-warband",
+                "firearms-warband"
+              ]
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "Qungebe on the heights",
+              "options": [
+                "small-warband"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "id": "zungeni-mountain",
+  "name": "Zungeni Mountain",
+  "date": "5 June 1879",
+  "campaign": "anglo-zulu-war",
+  "art": {
+    "src": "/art/death-of-lt-frith-at-zungeni-mountain-the-illustrated-london-news-1879-960.jpg",
+    "title": "The Death of Lieutenant Frith at Zungeni Mountain",
+    "artist": "Johann Nepomuk Schönberg",
+    "date": "1879",
+    "page": "https://commons.wikimedia.org/wiki/File:Death_of_Lt_Frith_at_Zungeni_Mountain_(The_Illustrated_London_News,_1879).jpeg",
+    "focus": "50% 30%"
+  },
+  "sides": {
+    "British": {
+      "commander": "Frederick Marshall"
+    }
+  },
+  "summary": "As Chelmsford's second invasion crept towards oNdini, Buller's irregulars found some 300 Zulus in the homesteads at eZulaneni, burned them and fell back under fire. Marshall's lancers, new to the war, charged into the broken ground below the mountain and were driven off by the Zulus' fire; Lieutenant Frith of the 17th Lancers was shot dead, and the British withdrew.",
+  "sources": [
+    {
+      "label": "Zungeni Mountain skirmish (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Zungeni_Mountain_skirmish"
+    }
+  ],
+  "forces": [
+    {
+      "id": "zungeni-mountain-british",
+      "nationId": "zulu-british",
+      "name": "Marshall's and Buller's Horse",
+      "side": "British",
+      "summary": "The mounted men of Chelmsford's second invasion: Buller's colonial horse, and Marshall's regular cavalry with Shepstone's Native Horse, scouting ahead of the advance on oNdini.",
+      "notes": [
+        "Zulu! has no scenario for this battle. The force is built from Wikipedia's account of it, one unit to each battalion's companies or each regiment, the smallest fielded as Small units, rated as the book rates the same troops in its battles.",
+        "Staff Ratings are ours: 8 unless the list has the commander as a famous general.",
+        "Seven men of Bettington's Horse rode with Marshall: too few for a unit."
+      ],
+      "missing": [
+        {
+          "name": "17th Lancers (two squadrons)",
+          "reason": "Zulu! rates no regular British cavalry, so the list has none"
+        },
+        {
+          "name": "1st King's Dragoon Guards (a squadron)",
+          "reason": "Zulu! rates no regular British cavalry, so the list has none"
+        }
+      ],
+      "command": [
+        {
+          "unit": "zub-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Major-General Frederick Marshall"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "zub-brigade",
+          "name": "Buller's Horse",
+          "commander": {
+            "variant": "Brevet-Colonel Redvers Buller (Staff Rating 10)"
+          },
+          "units": [
+            {
+              "unit": "zub-volunteer-horse",
+              "name": "Baker's Horse"
+            },
+            {
+              "unit": "zub-volunteer-horse",
+              "name": "Frontier Light Horse"
+            },
+            {
+              "unit": "zub-volunteer-horse",
+              "name": "Natal Light Horse"
+            }
+          ]
+        },
+        {
+          "type": "zub-brigade",
+          "name": "Marshall's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Colonel Drury Drury-Lowe"
+          },
+          "units": [
+            {
+              "unit": "zub-native-horse",
+              "name": "Shepstone's Native Horse"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zungeni-mountain-zulu",
+      "nationId": "zulu-kingdom",
+      "name": "The eZulaneni Warriors",
+      "side": "Zulu",
+      "summary": "Some 300 warriors in the homesteads at eZulaneni under Zungeni mountain, who fired on the horsemen from the long grass and the slopes.",
+      "notes": [
+        "Zulu! has no scenario for this battle. The force is built from Wikipedia's account of it, one unit to each battalion's companies or each regiment, the smallest fielded as Small units, rated as the book rates the same troops in its battles.",
+        "Staff Ratings are ours: 8 unless the list has the commander as a famous general.",
+        "Wikipedia names no commander and no regiment.",
+        "Zulu! fields no Zulu skirmishers but the abaQulusi: these warriors, who fought from cover among the homesteads, are Zulu regiments here."
+      ],
+      "command": [
+        {
+          "unit": "zuz-cinc",
+          "variant": "Average Commander (Staff Rating 8)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "zuz-brigade",
+          "name": "The Homesteads",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "zuz-warband",
+              "name": "Warriors among the homesteads",
+              "options": [
+                "small-warband",
+                "firearms-warband"
+              ]
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "Warriors on the slopes",
+              "options": [
+                "small-warband",
+                "firearms-warband"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

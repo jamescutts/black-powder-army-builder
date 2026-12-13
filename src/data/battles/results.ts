@@ -156,10 +156,16 @@ export const battleResults: Record<string, BattleResult> = {
   "sailors-creek": win("Union"),
   appomattox: win("Union"),
   // The Anglo-Zulu War
+  "sihayos-kraal": win("British"),
+  "zungwini-mountain": win("British", "after an inconclusive first skirmish"),
   nyezane: win("British"),
   isandlwana: win("Zulu"),
   "rorkes-drift": win("British"),
+  eshowe: win("British"),
+  intombe: win("Zulu"),
   hlobane: win("Zulu"),
   khambula: win("British"),
   gingindlovu: win("British"),
+  "zungeni-mountain": draw(),
+  ulundi: win("British"),
 };

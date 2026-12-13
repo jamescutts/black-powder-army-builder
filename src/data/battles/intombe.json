@@ -1,0 +1,144 @@
+{
+  "id": "intombe",
+  "name": "Intombe",
+  "date": "12 March 1879",
+  "campaign": "anglo-zulu-war",
+  "art": {
+    "src": "/art/ntombe-960.jpg",
+    "title": "The Disaster on the Intombe River",
+    "artist": "The Illustrated London News",
+    "date": "1879",
+    "page": "https://commons.wikimedia.org/wiki/File:Ntombe.jpg"
+  },
+  "sides": {
+    "British": {
+      "commander": "David Moriarty"
+    },
+    "Zulu": {
+      "commander": "Mbilini waMswati"
+    }
+  },
+  "summary": "A company of the 80th guarding a wagon convoy bound for Lüneburg was strung across the flooded Ntombe river when Mbilini's Zulus came out of the mist at dawn. They overran the laager on the north bank before most of the men were out of their tents, and Moriarty died with them; on the south bank Sergeant Booth rallied the survivors and brought them home.",
+  "sources": [
+    {
+      "label": "Battle of Intombe (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Intombe"
+    }
+  ],
+  "forces": [
+    {
+      "id": "intombe-british",
+      "nationId": "zulu-british",
+      "name": "Moriarty's Company",
+      "side": "British",
+      "summary": "Some 104 men of the 80th Foot sent to bring a wagon convoy into Lüneburg, laagered on both banks of the flooded Ntombe river.",
+      "notes": [
+        "Zulu! has no scenario for this battle. The force is built from Wikipedia's account of it, one unit to each battalion's companies or each regiment, the smallest fielded as Small units, rated as the book rates the same troops in its battles.",
+        "Staff Ratings are ours: 8 unless the list has the commander as a famous general.",
+        "Most of the company was laagered with the wagons on the north bank, some thirty to forty men on the south: two Small units here.",
+        "Harward rode off for help; Sergeant Anthony Booth took command of the forty or so on the south bank, formed them up and fought his way back to Lüneburg, and won the Victoria Cross."
+      ],
+      "command": [
+        {
+          "unit": "zub-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Captain David Moriarty"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "zub-brigade",
+          "name": "The North Bank",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "zub-line",
+              "name": "80th Foot, in the laager",
+              "options": [
+                "small-line"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "zub-brigade",
+          "name": "The South Bank",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant Henry Harward"
+          },
+          "units": [
+            {
+              "unit": "zub-line",
+              "name": "80th Foot, on the Lüneburg bank",
+              "options": [
+                "small-line"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intombe-zulu",
+      "nationId": "zulu-kingdom",
+      "name": "Mbilini's Raiders",
+      "side": "Zulu",
+      "summary": "Some 800 men gathered on the Tafelberg by Mbilini, the Swazi exile, and the local chief Manyonyoba, who crossed the river in the morning mist and rushed the laager.",
+      "notes": [
+        "Zulu! has no scenario for this battle. The force is built from Wikipedia's account of it, one unit to each battalion's companies or each regiment, the smallest fielded as Small units, rated as the book rates the same troops in its battles.",
+        "Staff Ratings are ours: 8 unless the list has the commander as a famous general.",
+        "500 to 800 warriors: about a unit to each 300 here."
+      ],
+      "command": [
+        {
+          "unit": "zuz-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Mbilini waMswati"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "zuz-brigade",
+          "name": "Mbilini's Men",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "zuz-warband",
+              "name": "Mbilini's men (1)",
+              "options": [
+                "firearms-warband"
+              ]
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "Mbilini's men (2)"
+            }
+          ]
+        },
+        {
+          "type": "zuz-brigade",
+          "name": "Manyonyoba's Men",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Manyonyoba kaMaqondo"
+          },
+          "units": [
+            {
+              "unit": "zuz-warband",
+              "name": "Manyonyoba's men",
+              "options": [
+                "small-warband",
+                "firearms-warband"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

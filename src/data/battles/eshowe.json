@@ -1,0 +1,183 @@
+{
+  "id": "eshowe",
+  "name": "Siege of Eshowe",
+  "date": "23 January – 3 April 1879",
+  "campaign": "anglo-zulu-war",
+  "art": {
+    "src": "/art/zuku-war-the-etshowe-relief-force-crossing-a-stream-960.jpg",
+    "title": "The Eshowe Relief Force Crossing a Stream",
+    "artist": "William Heysham Overend",
+    "date": "1879",
+    "page": "https://commons.wikimedia.org/wiki/File:Zuku_War,_the_Etshowe_relief_force_crossing_a_stream.jpg"
+  },
+  "sides": {
+    "British": {
+      "commander": "Charles Pearson"
+    },
+    "Zulu": {
+      "commander": "Prince Dabulamanzi kaMpande"
+    }
+  },
+  "summary": "After Nyezane, Pearson's column dug in around the mission at Eshowe. When news came of Isandlwana he chose to hold it, and the Zulus cut him off from Natal. For ten weeks the garrison lived on short rations, wasting with fever and signalling to the Tugela with heliographs, until Chelmsford's relief column fought its way through at Gingindlovu and marched in on 3 April.",
+  "sources": [
+    {
+      "label": "Siege of Eshowe (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Eshowe"
+    }
+  ],
+  "forces": [
+    {
+      "id": "eshowe-british",
+      "nationId": "zulu-british",
+      "name": "The Eshowe Garrison",
+      "side": "British",
+      "summary": "Pearson's No. 1 Column, dug in around the Norwegian mission at Eshowe after Nyezane: the Buffs and the 99th, the Naval Brigade from HMS Active with its guns, Gatling and rockets, sappers and pioneers.",
+      "notes": [
+        "Zulu! has no scenario for this battle. The force is built from Wikipedia's account of it, one unit to each battalion's companies or each regiment, the smallest fielded as Small units, rated as the book rates the same troops in its battles.",
+        "Staff Ratings are ours: 8 unless the list has the commander as a famous general.",
+        "Some 1,300 European and 65 African troops held the fort at the start of the siege. Pearson sent his mounted men and the Natal Native Contingent back to Natal, so the garrison is his column at Nyezane without them, with the five companies that came up from the Lower Drift.",
+        "Wikipedia gives no unit-by-unit return: one unit to each battalion's five or so companies here.",
+        "The Zulus never stormed the fort. Its fighting was the garrison's raids, as on a homestead seven miles off in March, and the guns driving off the Zulus on the hills."
+      ],
+      "command": [
+        {
+          "unit": "zub-cinc",
+          "variant": "Colonel Charles Pearson (Staff Rating 8)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "zub-brigade",
+          "name": "The Infantry",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "zub-line",
+              "name": "2nd Battalion, 3rd Regiment (the Buffs) (1)"
+            },
+            {
+              "unit": "zub-line",
+              "name": "2nd Battalion, 3rd Regiment (the Buffs) (2)"
+            },
+            {
+              "unit": "zub-line",
+              "name": "99th Regiment (1)"
+            },
+            {
+              "unit": "zub-line",
+              "name": "99th Regiment (2)"
+            },
+            {
+              "unit": "zub-engineers",
+              "name": "No. 2 Company, Royal Engineers"
+            },
+            {
+              "unit": "zub-pioneers",
+              "name": "No. 2 Company, Natal Native Pioneers"
+            }
+          ]
+        },
+        {
+          "type": "zub-brigade",
+          "name": "Naval Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "zub-naval-brigade",
+              "name": "Naval Brigade, HMS Active"
+            },
+            {
+              "unit": "zub-seven-pounder",
+              "name": "Naval Brigade 7-pounders"
+            },
+            {
+              "unit": "zub-gatling",
+              "name": "Naval Brigade Gatling"
+            },
+            {
+              "unit": "zub-rockets",
+              "name": "Naval Brigade rocket tube"
+            },
+            {
+              "unit": "zub-seven-pounder",
+              "name": "Royal Artillery 7-pounders"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eshowe-zulu",
+      "nationId": "zulu-kingdom",
+      "name": "The Blockading Impi",
+      "side": "Zulu",
+      "summary": "The Zulus who watched Eshowe from the surrounding hills, cutting it off from Natal for ten weeks, until they gathered to stop the relief column at Gingindlovu.",
+      "notes": [
+        "Zulu! has no scenario for this battle. The force is built from Wikipedia's account of it, one unit to each battalion's companies or each regiment, the smallest fielded as Small units, rated as the book rates the same troops in its battles.",
+        "Staff Ratings are ours: 8 unless the list has the commander as a famous general.",
+        "Wikipedia names none of the blockading regiments: six unnamed regiments here.",
+        "The 12,000 Zulus Wikipedia gives are the impi that fought at Gingindlovu; far fewer watched the fort through most of the siege."
+      ],
+      "command": [
+        {
+          "unit": "zuz-cinc",
+          "variant": "Prince Dabulamanzi kaMpande (Staff Rating 7)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "zuz-brigade",
+          "name": "On the Hills",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "zuz-warband",
+              "name": "Regiment on the hills (1)",
+              "options": [
+                "firearms-warband"
+              ]
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "Regiment on the hills (2)"
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "Regiment on the hills (3)"
+            }
+          ]
+        },
+        {
+          "type": "zuz-brigade",
+          "name": "On the Road to the Tugela",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "zuz-warband",
+              "name": "Regiment on the Tugela road (1)",
+              "options": [
+                "firearms-warband"
+              ]
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "Regiment on the Tugela road (2)"
+            },
+            {
+              "unit": "zuz-warband",
+              "name": "Regiment on the Tugela road (3)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
