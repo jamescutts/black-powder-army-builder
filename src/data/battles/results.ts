@@ -10,6 +10,25 @@ const win = (victor: string, detail?: string): BattleResult => (detail ? { victo
 const draw = (outcome = "Inconclusive", detail?: string): BattleResult => (detail ? { outcome, detail } : { outcome });
 
 export const battleResults: Record<string, BattleResult> = {
+  // The Great Northern War
+  narva: win("Swedish"),
+  duna: win("Swedish"),
+  erastfer: win("Russian"),
+  kliszow: win("Swedish"),
+  hummelshof: win("Russian"),
+  "pultusk-1703": win("Swedish"),
+  jakobstadt: win("Swedish"),
+  gemauerthof: win("Swedish"),
+  fraustadt: win("Swedish"),
+  kalisz: win("Russian and Saxon"),
+  holowczyn: win("Swedish"),
+  malatitze: draw("Inconclusive", "Golitsyn withdrew when Charles came up"),
+  lesnaya: win("Russian"),
+  poltava: win("Russian"),
+  helsingborg: win("Swedish"),
+  gadebusch: win("Swedish"),
+  napue: win("Russian"),
+  stresow: win("Prussian", "with the Danes and Saxons"),
   // The War of the Austrian Succession
   mollwitz: win("Prussian"),
   dettingen: win("Allied"),

@@ -37,6 +37,24 @@ import freemansFarm from "./freemans-farm.json";
 import kingsMountain from "./kings-mountain.json";
 import yorktownRedoubts from "./yorktown-redoubts.json";
 // The War of the Austrian Succession, on The Last Argument of Kings' lists (scripts/forces/austrian_succession.py)
+import duna from "./duna.json";
+import erastfer from "./erastfer.json";
+import fraustadt from "./fraustadt.json";
+import gadebusch from "./gadebusch.json";
+import gemauerthof from "./gemauerthof.json";
+import helsingborg from "./helsingborg.json";
+import holowczyn from "./holowczyn.json";
+import hummelshof from "./hummelshof.json";
+import jakobstadt from "./jakobstadt.json";
+import kalisz from "./kalisz.json";
+import kliszow from "./kliszow.json";
+import lesnaya from "./lesnaya.json";
+import malatitze from "./malatitze.json";
+import napue from "./napue.json";
+import narva from "./narva.json";
+import poltava from "./poltava.json";
+import pultusk1703 from "./pultusk-1703.json";
+import stresow from "./stresow.json";
 import mollwitz from "./mollwitz.json";
 import dettingen from "./dettingen.json";
 import fontenoy from "./fontenoy.json";
@@ -275,14 +293,16 @@ import {
   malplaquet,
   villaviciosa,
   denain,
-  narva,
-  kliszow,
-  fraustadt,
-  holowczyn,
-  lesnaya,
-  poltava,
-  helsingborg,
-  gadebusch,
+  noteborg,
+  thorn1703,
+  narva1704,
+  perevolochna,
+  riga1710,
+  viborg1710,
+  bender,
+  tonning1713,
+  stralsund1715,
+  fredriksten,
 } from "./planned";
 
 const FRANCE = { name: "France", src: "/flags/france.svg" };
@@ -295,7 +315,7 @@ const FRANCE = { name: "France", src: "/flags/france.svg" };
  */
 const allCampaigns: HistoricalCampaign[] = [
   // From Black Powder's The Last Argument of Kings (and, for the French and Indian War, A Dark and Bloody Ground):
-  // the Jacobite Rising's battles are written (scripts/forces/jacobite.py), its sieges listed in planned.ts, and the War of the Austrian Succession's written (scripts/forces/austrian_succession.py) where there are orders of battle, the rest listed in planned.ts; the War of the Spanish Succession's and the Great Northern War's major battles are listed in planned.ts, without forces yet; the rest are placeholders still to come
+  // the Jacobite Rising's battles are written (scripts/forces/jacobite.py), its sieges listed in planned.ts, and the War of the Austrian Succession's written (scripts/forces/austrian_succession.py) where there are orders of battle, the rest listed in planned.ts; the Great Northern War's battles written (scripts/forces/great_northern_war.py) with their armies still to come, its sieges listed in planned.ts; the War of the Spanish Succession's major battles are listed in planned.ts, without forces yet; the rest are placeholders still to come
   {
     id: "spanish-succession",
     supplements: ["last-argument-of-kings"],
@@ -816,14 +836,34 @@ const allBattles: HistoricalBattle[] = [
   villaviciosa,
   denain,
   // The Great Northern War
-  narva,
-  kliszow,
-  fraustadt,
-  holowczyn,
-  lesnaya,
-  poltava,
-  helsingborg,
-  gadebusch,
+  narva as HistoricalBattle,
+  duna as HistoricalBattle,
+  erastfer as HistoricalBattle,
+  kliszow as HistoricalBattle,
+  hummelshof as HistoricalBattle,
+  noteborg,
+  pultusk1703 as HistoricalBattle,
+  thorn1703,
+  narva1704,
+  jakobstadt as HistoricalBattle,
+  gemauerthof as HistoricalBattle,
+  fraustadt as HistoricalBattle,
+  kalisz as HistoricalBattle,
+  holowczyn as HistoricalBattle,
+  malatitze as HistoricalBattle,
+  lesnaya as HistoricalBattle,
+  poltava as HistoricalBattle,
+  perevolochna,
+  riga1710,
+  helsingborg as HistoricalBattle,
+  viborg1710,
+  gadebusch as HistoricalBattle,
+  bender,
+  tonning1713,
+  napue as HistoricalBattle,
+  stresow as HistoricalBattle,
+  stralsund1715,
+  fredriksten,
   // The War of the Austrian Succession
   mollwitz as HistoricalBattle,
   chotusitz,

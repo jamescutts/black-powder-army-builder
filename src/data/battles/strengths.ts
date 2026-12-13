@@ -18,6 +18,79 @@ export interface SideStrength {
 }
 
 export const battleStrengths: Record<string, SideStrength[]> = {
+  // The Great Northern War
+  narva: [
+    { label: "Swedish", men: "10,500", guns: "37", extra: "and the Narva garrison of 1,800" },
+    { label: "Russian", men: "33,384–37,000", guns: "195" },
+  ],
+  duna: [
+    { label: "Swedish", men: "7,000", engaged: true },
+    { label: "Saxon", men: "13,000", engaged: true },
+  ],
+  erastfer: [
+    { label: "Swedish", men: "3,470", guns: "6" },
+    { label: "Russian", men: "18,087", guns: "20–30" },
+  ],
+  kliszow: [
+    { label: "Swedish", men: "12,000", guns: "4" },
+    { label: "Saxon", men: "23,300", guns: "50", extra: "16,500 Saxons and 6,800 Poles" },
+  ],
+  hummelshof: [
+    { label: "Swedish", men: "6,000–8,000", guns: "17" },
+    { label: "Russian", men: "20,000–23,969", guns: "24" },
+  ],
+  "pultusk-1703": [
+    { label: "Swedish", men: "3,000", cavalry: "3,000" },
+    { label: "Saxon", men: "3,500", cavalry: "3,500" },
+  ],
+  jakobstadt: [
+    { label: "Swedish", men: "5,000", extra: "3,000 Swedes and 2,000 Lithuanians" },
+    { label: "Polish and Russian", men: "15,000", extra: "10,000 Poles and Lithuanians and 5,000 Russians" },
+  ],
+  gemauerthof: [
+    { label: "Swedish", men: "7,000–8,900", guns: "17" },
+    { label: "Russian", men: "10,343–20,000", guns: "16" },
+  ],
+  fraustadt: [
+    { label: "Swedish", men: "9,400" },
+    { label: "Saxon", men: "18,000–20,000", guns: "32" },
+  ],
+  kalisz: [
+    { label: "Swedish", men: "12,000–16,360", guns: "10", extra: "4,000–4,360 Swedes and 9,000–12,000 Poles" },
+    { label: "Russian and Saxon", men: "32,000–36,000", guns: "17" },
+  ],
+  holowczyn: [
+    { label: "Swedish", men: "12,500" },
+    { label: "Russian", men: "28,000–39,000" },
+  ],
+  malatitze: [
+    { label: "Swedish", men: "6,000" },
+    { label: "Russian", men: "13,000" },
+  ],
+  lesnaya: [
+    { label: "Swedish", men: "c. 9,000", engaged: true },
+    { label: "Russian", men: "17,000", engaged: true, extra: "and c. 3,000 Kalmyks" },
+  ],
+  poltava: [
+    { label: "Swedish", men: "16,500", guns: "4", engaged: true },
+    { label: "Russian", men: "42,660", guns: "86", engaged: true },
+  ],
+  helsingborg: [
+    { label: "Swedish", men: "14,000" },
+    { label: "Danish", men: "14,000" },
+  ],
+  gadebusch: [
+    { label: "Swedish", men: "12,500", guns: "20–30", cavalry: "6,000" },
+    { label: "Danish", men: "17,000", guns: "14", cavalry: "8,700", extra: "13,200 Danes and 3,800 Saxon horse" },
+  ],
+  napue: [
+    { label: "Swedish", men: "4,500–5,680", engaged: true },
+    { label: "Russian", men: "c. 9,000–10,000", guns: "12" },
+  ],
+  stresow: [
+    { label: "Swedish", men: "2,000", guns: "8" },
+    { label: "Prussian", men: "11,500", guns: "26" },
+  ],
   // The War of the Austrian Succession
   mollwitz: [
     { label: "Prussian", men: "21,600", guns: "58" },
