@@ -386,8 +386,8 @@ export function BattleForces({ campaignId, battleId }: { campaignId: string; bat
           ...(result
             ? [
                 "victor" in result
-                  ? { value: result.victor, label: "victory", detail: result.detail }
-                  : { value: result.outcome, label: "result", detail: result.detail },
+                  ? { value: result.victor, label: "victory", detail: result.detail, inline: true }
+                  : { value: result.outcome, label: "result", detail: result.detail, inline: true },
               ]
             : []),
         ]}
@@ -489,8 +489,9 @@ function HistoryHero({
   /** The supplements that cover it, by name, named under its dates */
   books?: CampaignBook[];
   summary: string;
-  /** Figures across the foot: a side's strength in men, with its guns and cavalry beneath, or counts of what's here */
-  stats: { value: number | string; label: string; detail?: string }[];
+  /** Figures across the foot: a side's strength in men, with its guns and cavalry beneath, or counts of what's here;
+   * an inline one's detail follows its label on the same line where there's room ("victory · Pyrrhic") */
+  stats: { value: number | string; label: string; detail?: string; inline?: boolean }[];
   /** A page outside the site to send readers to, a button at the right of the figures (where to get the book) */
   link?: { label: string; url: string };
 }) {
@@ -554,8 +555,9 @@ function HistoryHero({
               </Text>
               <Text size="sm" className="home-hero-stat-label">
                 {s.label}
+                {s.inline && s.detail && ` · ${s.detail}`}
               </Text>
-              {s.detail && (
+              {s.detail && !s.inline && (
                 <Text size="xs" className="home-hero-stat-label">
                   {s.detail}
                 </Text>
