@@ -3168,21 +3168,28 @@ a.app-list-row:active {
   color: #33200f;
 }
 
-/* Suggestions wanted, as a small advertisement in reverse at the foot of the notices */
+/* Suggestions wanted, as a coupon to cut out: a dashed edge and scissors, at the foot of the notices */
 .gazette-wanted {
+  position: relative;
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 2px;
   margin-top: auto;
-  padding: 9px 12px 8px;
-  background: #33200f;
-  outline: 1px solid #33200f;
-  outline-offset: 3px;
-  border: 1px solid rgba(251, 246, 230, 0.55);
-  color: #fbf6e6;
+  padding: 10px 12px 8px;
+  border: 2px dashed rgba(51, 32, 15, 0.55);
+  color: #33200f;
   text-align: center;
   text-decoration: none;
+}
+
+.gazette-wanted-scissors {
+  position: absolute;
+  top: -10px;
+  left: 14px;
+  padding: 0 3px;
+  background: #fbf6e6;
+  color: #5e4b33;
 }
 
 .gazette-wanted-title {
@@ -3196,7 +3203,7 @@ a.app-list-row:active {
   font-size: 13px;
   font-style: italic;
   line-height: 1.35;
-  color: rgba(251, 246, 230, 0.88);
+  color: #4a3b2a;
 }
 
 .gazette-wanted-cta {
@@ -3208,7 +3215,7 @@ a.app-list-row:active {
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: #e3c27a;
+  color: #7a5a1a;
 }
 
 .gazette-wanted:hover .gazette-wanted-cta {
@@ -3216,11 +3223,11 @@ a.app-list-row:active {
   text-underline-offset: 3px;
 }
 
-.gazette .gazette-wanted:focus-visible {
-  outline: 2px solid #c99a3c;
+.gazette-wanted:hover {
+  border-color: rgba(51, 32, 15, 0.8);
 }
 
-/* Accounts, as a period advertisement in a ruled frame across the foot of the page */
+/* Accounts, as a period advertisement in reverse, light on dark ink, across the page */
 .gazette-advert {
   display: flex;
   flex-direction: column;
@@ -3228,9 +3235,11 @@ a.app-list-row:active {
   gap: 8px;
   margin-top: 22px;
   padding: 20px 28px 16px;
-  border: 3px double rgba(51, 32, 15, 0.6);
-  outline: 1px solid rgba(51, 32, 15, 0.35);
-  outline-offset: 4px;
+  background: #33200f;
+  border: 3px double rgba(251, 246, 230, 0.5);
+  outline: 1px solid #33200f;
+  outline-offset: 3px;
+  color: #fbf6e6;
   text-align: center;
 }
 
@@ -3239,12 +3248,13 @@ a.app-list-row:active {
   font-size: 11px;
   font-style: italic;
   letter-spacing: 0.1em;
-  color: #5e4b33;
+  color: rgba(251, 246, 230, 0.7);
 }
 
 .gazette-advert-kicker {
   text-transform: uppercase;
   font-style: normal;
+  color: #e3c27a;
 }
 
 .gazette-advert-title {
@@ -3253,7 +3263,7 @@ a.app-list-row:active {
   font-size: 2.8rem;
   font-weight: 700;
   line-height: 1;
-  color: #33200f;
+  color: #fbf6e6;
 }
 
 .gazette-advert-strap {
@@ -3261,7 +3271,7 @@ a.app-list-row:active {
   font-family: var(--font-heading), Georgia, serif;
   font-size: 1.15rem;
   font-style: italic;
-  color: #4a3b2a;
+  color: rgba(251, 246, 230, 0.85);
 }
 
 .gazette-advert-claims {
@@ -3271,19 +3281,19 @@ a.app-list-row:active {
   margin: 6px 0 4px;
   padding: 10px 0;
   list-style: none;
-  border-top: 1px solid rgba(51, 32, 15, 0.3);
-  border-bottom: 1px solid rgba(51, 32, 15, 0.3);
+  border-top: 1px solid rgba(251, 246, 230, 0.3);
+  border-bottom: 1px solid rgba(251, 246, 230, 0.3);
 }
 
 .gazette-advert-claims li {
   padding: 0 16px;
   font-size: var(--mantine-font-size-sm);
   line-height: 1.45;
-  color: #4a3b2a;
+  color: rgba(251, 246, 230, 0.85);
 }
 
 .gazette-advert-claims li + li {
-  border-left: 1px dotted rgba(51, 32, 15, 0.45);
+  border-left: 1px dotted rgba(251, 246, 230, 0.4);
 }
 
 .gazette-advert-claims b {
@@ -3292,7 +3302,27 @@ a.app-list-row:active {
   font-size: 15px;
   letter-spacing: 0.06em;
   text-transform: uppercase;
+  color: #e3c27a;
+}
+
+/* Its buttons in reverse too: parchment on ink, and a parchment outline. Mantine sets the text colour inline,
+   so it's set here outright rather than through its variable */
+.gazette-advert .gazette-advert-sign-in {
+  --button-bg: #fbf6e6;
+  --button-hover: #efe3c2;
+  --button-bd: 1px solid #fbf6e6;
   color: #33200f;
+}
+
+.gazette-advert .gazette-advert-armies {
+  --button-bg: transparent;
+  --button-hover: rgba(251, 246, 230, 0.12);
+  --button-bd: 1px solid rgba(251, 246, 230, 0.7);
+  color: #fbf6e6;
+}
+
+.gazette .gazette-advert a:focus-visible {
+  outline-color: #e3c27a;
 }
 
 .gazette-advert-actions {
@@ -3573,7 +3603,7 @@ a.app-list-row:active {
   .gazette-advert-claims li + li {
     padding-top: 8px;
     border-left: 0;
-    border-top: 1px dotted rgba(51, 32, 15, 0.45);
+    border-top: 1px dotted rgba(251, 246, 230, 0.4);
   }
 }
 

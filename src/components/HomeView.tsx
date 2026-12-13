@@ -3,7 +3,15 @@
 import Link from "next/link";
 import { type ReactNode, useCallback, useEffect, useRef, useState } from "react";
 import { Anchor, Box, Button, Container, Group, SimpleGrid, Stack, Text, Title } from "@mantine/core";
-import { IconAlertTriangle, IconArrowRight, IconChevronLeft, IconChevronRight, IconDownload, IconInfoCircle } from "@tabler/icons-react";
+import {
+  IconAlertTriangle,
+  IconArrowRight,
+  IconChevronLeft,
+  IconChevronRight,
+  IconDownload,
+  IconInfoCircle,
+  IconScissors,
+} from "@tabler/icons-react";
 import { ARTWORK } from "@/data/artwork";
 import { artStyle } from "./artStyle";
 import { useInstallApp } from "@/components/InstallApp";
@@ -801,8 +809,9 @@ function Notices({ tally }: { tally: HomeTally }) {
           </a>
         </li>
       </ul>
-      {/* An advertisement in reverse, light on dark, asking readers what to add next */}
+      {/* A coupon to cut out, asking readers what to add next */}
       <a href="https://shakosandsprues.com/contact" target="_blank" rel="noopener" className="gazette-wanted">
+        <IconScissors size={16} aria-hidden className="gazette-wanted-scissors" />
         <span className="gazette-wanted-title">Wanted: Your Ideas</span>
         <span className="gazette-wanted-text">Which rule set or book next? Suggestions gladly received.</span>
         <span className="gazette-wanted-cta">
@@ -896,7 +905,7 @@ function FromTheArchives({ forces, builtOn }: { forces: HomeArchiveForce[]; buil
   );
 }
 
-/** Accounts, as a period advertisement across the foot of the page */
+/** Accounts, as a period advertisement in reverse, light on dark, across the page */
 function AccountAdvert({ savedCount }: { savedCount: number }) {
   return (
     <aside className="gazette-advert" aria-labelledby="gazette-advert-title">
@@ -920,10 +929,10 @@ function AccountAdvert({ savedCount }: { savedCount: number }) {
         </li>
       </ul>
       <div className="gazette-advert-actions">
-        <Button component={Link} href="/sign-in" color="brown" radius={0}>
+        <Button component={Link} href="/sign-in" radius={0} className="gazette-advert-sign-in">
           Sign in
         </Button>
-        <Button component={Link} href="/armies" variant="outline" color="brown" radius={0}>
+        <Button component={Link} href="/armies" variant="outline" radius={0} className="gazette-advert-armies">
           View my armies
         </Button>
       </div>
