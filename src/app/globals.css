@@ -3040,6 +3040,7 @@ a.app-list-row:active {
 }
 
 .gazette-almanac-body {
+  flex: 1;
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: 22px;
@@ -3150,7 +3151,7 @@ a.app-list-row:active {
 
 .gazette-notices a {
   display: block;
-  padding: 8px 0 10px;
+  padding: 6px 0 8px;
   font-size: var(--mantine-font-size-sm);
   line-height: 1.5;
   text-align: justify;
@@ -3165,6 +3166,58 @@ a.app-list-row:active {
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: #33200f;
+}
+
+/* Suggestions wanted, as a small advertisement in reverse at the foot of the notices */
+.gazette-wanted {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  margin-top: auto;
+  padding: 9px 12px 8px;
+  background: #33200f;
+  outline: 1px solid #33200f;
+  outline-offset: 3px;
+  border: 1px solid rgba(251, 246, 230, 0.55);
+  color: #fbf6e6;
+  text-align: center;
+  text-decoration: none;
+}
+
+.gazette-wanted-title {
+  font-family: var(--font-script), cursive;
+  font-size: 1.75rem;
+  font-weight: 700;
+  line-height: 1.05;
+}
+
+.gazette-wanted-text {
+  font-size: 13px;
+  font-style: italic;
+  line-height: 1.35;
+  color: rgba(251, 246, 230, 0.88);
+}
+
+.gazette-wanted-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 3px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #e3c27a;
+}
+
+.gazette-wanted:hover .gazette-wanted-cta {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.gazette .gazette-wanted:focus-visible {
+  outline: 2px solid #c99a3c;
 }
 
 /* Accounts, as a period advertisement in a ruled frame across the foot of the page */

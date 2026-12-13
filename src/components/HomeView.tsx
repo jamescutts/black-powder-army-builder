@@ -758,6 +758,14 @@ function Notices({ tally }: { tally: HomeTally }) {
           </a>
         </li>
       </ul>
+      {/* An advertisement in reverse, light on dark, asking readers what to add next */}
+      <a href="https://shakosandsprues.com/contact" target="_blank" rel="noopener" className="gazette-wanted">
+        <span className="gazette-wanted-title">Wanted: Your Ideas</span>
+        <span className="gazette-wanted-text">Which rule set or book next? Suggestions gladly received.</span>
+        <span className="gazette-wanted-cta">
+          Write to the editor <IconArrowRight size={14} aria-hidden />
+        </span>
+      </a>
     </section>
   );
 }
