@@ -1,0 +1,281 @@
+{
+  "id": "omdurman",
+  "name": "Omdurman",
+  "date": "2 September 1898",
+  "campaign": "egypt-sudan",
+  "art": {
+    "src": "/art/richard-caton-woodville-1856-1927-the-charge-of-the-21st-lancers-at-the-battle-of-omdurman-2-september-1898-wag-152-walker-art-gallery-960.jpg",
+    "title": "The Charge of the 21st Lancers at Omdurman",
+    "artist": "Richard Caton Woodville",
+    "date": "1898",
+    "page": "https://commons.wikimedia.org/wiki/File:Richard_Caton_Woodville_(1856-1927)_-_The_Charge_of_the_21st_Lancers_at_the_Battle_of_Omdurman,_2_September_1898_-_WAG_152_-_Walker_Art_Gallery.jpg"
+  },
+  "sides": {
+    "British": {
+      "commander": "Herbert Kitchener",
+      "portrait": {
+        "src": "/portraits/hubert-von-herkomer-1890-lord-kitchener-portrait-head-250.jpg",
+        "title": "Herbert Kitchener",
+        "artist": "Hubert von Herkomer",
+        "page": "https://commons.wikimedia.org/wiki/File:Hubert_von_Herkomer_1890_-_Lord_Kitchener_portrait.jpg",
+        "focus": "50% 50%",
+        "date": "1890"
+      }
+    },
+    "Mahdist": {
+      "commander": "Abdallahi ibn Muhammad",
+      "portrait": {
+        "src": "/portraits/abdallahi-ibn-muhammad-1846-1899-250.jpg",
+        "title": "Abdallahi ibn Muhammad, the Khalifa",
+        "artist": "unknown engraver",
+        "page": "https://commons.wikimedia.org/wiki/File:Abdallahi_ibn_Muhammad%2C_1846-1899.jpg",
+        "focus": "50% 30%",
+        "date": "c. 1899"
+      }
+    }
+  },
+  "summary": "Kitchener's Anglo-Egyptian army, camped with its back to the Nile at Egeiga, shot down the Khalifa's dawn attack with rifles, Maxims and the gunboats' guns. As it marched on Omdurman the 21st Lancers charged into a hidden khor full of warriors, and the Black and Green Flags fell on Macdonald's brigade, left alone on the plain. Macdonald wheeled his battalions to meet each attack in turn until help came, and the Khalifa's army was destroyed, and with it the Mahdist state.",
+  "sources": [
+    {
+      "label": "Black Powder: Blood on the Nile (Warlord Games), Victorian Exorcism: Herbert Kitchener and the Battle of Omdurman"
+    },
+    {
+      "label": "Battle of Omdurman (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Omdurman"
+    }
+  ],
+  "forces": [
+    {
+      "id": "omdurman-british",
+      "nationId": "nile-british",
+      "name": "Macdonald's Stand",
+      "side": "British",
+      "summary": "Macdonald's brigade of Egyptian and Sudanese battalions, left alone on the plain as Kitchener wheeled towards Omdurman, Wauchope's British brigade marching to its aid, and the 21st Lancers on the far flank.",
+      "notes": [
+        "Blood on the Nile rates its troops afresh for each battle: each unit is the list's nearest troop type, with the scenario's ratings where the list offers them. The scenario's stat table gives the exact values.",
+        "Staff Ratings are the scenario's; where it gives none, 8.",
+        "Macdonald is the commander-in-chief here, rated 10, and leads his brigade himself: it has a rated 8 commander in his place.",
+        "From turn two, Wauchope's brigade comes on one unit a turn, in march column, once the British roll 9 or more on 2D6.",
+        "The 21st Lancers' charge is a sideshow beside the main game, against the Mahdists hidden in the wadi."
+      ],
+      "portrait": {
+        "src": "/portraits/hector-macdonald-1853-1903-in-uniform-1899-head-250.jpg",
+        "title": "Hector Macdonald",
+        "artist": "Elliott & Fry",
+        "page": "https://commons.wikimedia.org/wiki/File:Hector_MacDonald_%281853%E2%80%931903%29_in_uniform%2C_1899.png",
+        "focus": "50% 50%",
+        "date": "1899"
+      },
+      "command": [
+        {
+          "unit": "nlb-cinc",
+          "variant": "Brigadier-General Hector Macdonald (Staff Rating 10)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "nlb-brigade",
+          "name": "Macdonald's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "nlb-egyptian-foot",
+              "name": "8th Egyptian Infantry"
+            },
+            {
+              "unit": "nlb-egyptian-foot",
+              "name": "12th Sudanese Infantry"
+            },
+            {
+              "unit": "nlb-egyptian-foot",
+              "name": "13th Sudanese Infantry"
+            },
+            {
+              "unit": "nlb-egyptian-foot",
+              "name": "14th Sudanese Infantry"
+            },
+            {
+              "unit": "nlb-machine-gun",
+              "name": "Maxim machine-gun"
+            }
+          ]
+        },
+        {
+          "type": "nlb-brigade",
+          "name": "Wauchope's 1st Brigade",
+          "commander": {
+            "variant": "Major-General Andrew Wauchope (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "nlb-line",
+              "name": "1st Royal Warwickshire Regiment",
+              "options": [
+                "stubborn-line"
+              ]
+            },
+            {
+              "unit": "nlb-line",
+              "name": "1st Lincolnshire Regiment",
+              "options": [
+                "stubborn-line"
+              ]
+            },
+            {
+              "unit": "nlb-line",
+              "name": "1st Seaforth Highlanders",
+              "options": [
+                "stubborn-line"
+              ]
+            },
+            {
+              "unit": "nlb-line",
+              "name": "1st Cameron Highlanders",
+              "options": [
+                "stubborn-line"
+              ]
+            },
+            {
+              "unit": "nlb-machine-gun",
+              "name": "Maxim machine-gun"
+            }
+          ]
+        },
+        {
+          "type": "nlb-brigade",
+          "name": "21st Lancers",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Colonel Rowland Hill Martin"
+          },
+          "units": [
+            {
+              "unit": "nlb-lancers",
+              "name": "21st Lancers, A Squadron"
+            },
+            {
+              "unit": "nlb-lancers",
+              "name": "21st Lancers, B Squadron"
+            },
+            {
+              "unit": "nlb-lancers",
+              "name": "21st Lancers, C Squadron"
+            },
+            {
+              "unit": "nlb-lancers",
+              "name": "21st Lancers, D Squadron"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "omdurman-mahdist",
+      "nationId": "nile-mahdist",
+      "name": "The Green Flag",
+      "side": "Mahdist",
+      "summary": "The Khalifa's Green Flag, fresh from behind the Kerreri hills, that fell on Macdonald's brigade as the rest of Kitchener's army marched away, and the warriors hidden in the wadi who met the 21st Lancers.",
+      "notes": [
+        "Blood on the Nile rates its troops afresh for each battle: each unit is the list's nearest troop type, with the scenario's ratings where the list offers them. The scenario's stat table gives the exact values.",
+        "Staff Ratings are the scenario's; where it gives none, 8.",
+        "The book's names for the reserve's commander (Abdelwahid al-Nur) are borrowed from modern or famous figures, not the men who fought here, so they're left unnamed.",
+        "Each brigade is four units of 36 (24 in the wadi). The book rates tribesmen and riflemen, both Warbands, but doesn't say which units are which: each banner has one of riflemen here.",
+        "Four units start behind the hills; from turn two each 5 or 6 the Mahdists roll on 2D6 brings on two more."
+      ],
+      "command": [
+        {
+          "unit": "nlm-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Uthman al-Din"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "nlm-brigade",
+          "name": "Green Banner",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Yagoub Baasi"
+          },
+          "units": [
+            {
+              "unit": "nlm-spearmen",
+              "name": "Green Banner Tribesmen (1)"
+            },
+            {
+              "unit": "nlm-spearmen",
+              "name": "Green Banner Tribesmen (2)"
+            },
+            {
+              "unit": "nlm-spearmen",
+              "name": "Green Banner Tribesmen (3)"
+            },
+            {
+              "unit": "nlm-riflemen",
+              "name": "Green Banner Riflemen",
+              "options": [
+                "warband-riflemen"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "nlm-brigade",
+          "name": "Green Banner Reserve",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "nlm-spearmen",
+              "name": "Green Banner Reserve Tribesmen (1)"
+            },
+            {
+              "unit": "nlm-spearmen",
+              "name": "Green Banner Reserve Tribesmen (2)"
+            },
+            {
+              "unit": "nlm-spearmen",
+              "name": "Green Banner Reserve Tribesmen (3)"
+            },
+            {
+              "unit": "nlm-riflemen",
+              "name": "Green Banner Reserve Riflemen",
+              "options": [
+                "warband-riflemen"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "nlm-brigade",
+          "name": "Wadi Mahdists",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Al Haj Younis Abakar"
+          },
+          "units": [
+            {
+              "unit": "nlm-spearmen",
+              "name": "Wadi Mahdists (1)"
+            },
+            {
+              "unit": "nlm-spearmen",
+              "name": "Wadi Mahdists (2)"
+            },
+            {
+              "unit": "nlm-spearmen",
+              "name": "Wadi Mahdists (3)"
+            },
+            {
+              "unit": "nlm-spearmen",
+              "name": "Wadi Mahdists (4)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

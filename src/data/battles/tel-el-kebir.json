@@ -1,0 +1,413 @@
+{
+  "id": "tel-el-kebir",
+  "name": "Tel-el-Kebir",
+  "date": "13 September 1882",
+  "campaign": "egypt-sudan",
+  "art": {
+    "src": "/art/richard-caton-woodville-1856-1927-the-guards-at-tel-el-kebir-13-september-1882-rcin-407434-royal-collection-960.jpg",
+    "title": "The Guards at Tel-el-Kebir",
+    "artist": "Richard Caton Woodville",
+    "date": "1884",
+    "page": "https://commons.wikimedia.org/wiki/File:Richard_Caton_Woodville_(1856-1927)_-_The_Guards_at_Tel-el-Kebir,_13_September_1882_-_RCIN_407434_-_Royal_Collection.jpg"
+  },
+  "sides": {
+    "British": {
+      "commander": "Garnet Wolseley",
+      "portrait": {
+        "src": "/portraits/garnet-joseph-wolseley-1st-viscount-wolseley-by-paul-albert-besnard-head-250.jpg",
+        "title": "Garnet Wolseley",
+        "artist": "Paul-Albert Besnard",
+        "page": "https://commons.wikimedia.org/wiki/File:Garnet_Joseph_Wolseley%2C_1st_Viscount_Wolseley_by_Paul_Albert_Besnard.jpg",
+        "focus": "50% 50%",
+        "date": "1880"
+      }
+    },
+    "Egyptian": {
+      "commander": "Ahmed Urabi",
+      "portrait": {
+        "src": "/portraits/ahmed-orabi-1882-250.jpg",
+        "title": "Ahmed Urabi",
+        "artist": "unknown engraver",
+        "page": "https://commons.wikimedia.org/wiki/File:Ahmed_Orabi_1882.png",
+        "focus": "50% 30%",
+        "date": "1882"
+      }
+    }
+  },
+  "summary": "Urabi Pasha's nationalist army held a long line of earthworks at Tel-el-Kebir, across Wolseley's road from the Suez Canal to Cairo. Wolseley marched his army through the desert by night and attacked at dawn; the Highland Brigade went over the parapet with the bayonet, Graham's brigade broke in to its right, and in little more than an hour the Egyptian army was in flight. The cavalry rode on to Cairo, and Britain took Egypt in hand.",
+  "sources": [
+    {
+      "label": "Black Powder: Blood on the Nile (Warlord Games), Through the Back Door: Garnet Wolseley and the Battle of Tel-el-Kebir"
+    },
+    {
+      "label": "Battle of Tell El Kebir (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Tell_El_Kebir"
+    }
+  ],
+  "forces": [
+    {
+      "id": "tel-el-kebir-british",
+      "nationId": "nile-british",
+      "name": "Wolseley's Army",
+      "side": "British",
+      "summary": "The four infantry brigades that marched through the desert by night and stormed Urabi's lines at dawn: Graham's, Alison's Highland Brigade, Ashburnham's light infantry and riflemen, and the Duke of Connaught's Guards.",
+      "notes": [
+        "Blood on the Nile rates its troops afresh for each battle: each unit is the list's nearest troop type, with the scenario's ratings where the list offers them. The scenario's stat table gives the exact values.",
+        "Staff Ratings are the scenario's; where it gives none, 8.",
+        "The British artillery isn't on the table, and the cavalry, the Indian lancers among them, is off it to the right: the book gives neither any stats.",
+        "Each brigade marches by night on a bearing: on a 1 or 2 it veers 22½ degrees left or right, and the umpire rolls for its speed. The Guards begin in reserve.",
+        "The book rates Wolseley 10 and every other British commander 9."
+      ],
+      "portrait": {
+        "src": "/portraits/garnet-joseph-wolseley-1st-viscount-wolseley-by-paul-albert-besnard-head-250.jpg",
+        "title": "Garnet Wolseley",
+        "artist": "Paul-Albert Besnard",
+        "page": "https://commons.wikimedia.org/wiki/File:Garnet_Joseph_Wolseley%2C_1st_Viscount_Wolseley_by_Paul_Albert_Besnard.jpg",
+        "focus": "50% 50%",
+        "date": "1880"
+      },
+      "command": [
+        {
+          "unit": "nlb-cinc",
+          "variant": "General Sir Garnet Wolseley (Staff Rating 10)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "nlb-brigade",
+          "name": "Graham's Brigade",
+          "commander": {
+            "variant": "Major-General Gerald Graham, VC (Staff Rating 9)"
+          },
+          "units": [
+            {
+              "unit": "nlb-line",
+              "name": "Royal Marine Light Infantry"
+            },
+            {
+              "unit": "nlb-line",
+              "name": "1st Royal Irish Fusiliers"
+            },
+            {
+              "unit": "nlb-line",
+              "name": "2nd York and Lancaster Regiment"
+            },
+            {
+              "unit": "nlb-line",
+              "name": "1st Royal Irish Regiment"
+            }
+          ]
+        },
+        {
+          "type": "nlb-brigade",
+          "name": "Alison's Highland Brigade",
+          "commander": {
+            "variant": "Excellent Commander (Staff Rating 9)",
+            "name": "Major-General Archibald Alison"
+          },
+          "units": [
+            {
+              "unit": "nlb-highlanders",
+              "name": "2nd Highland Light Infantry"
+            },
+            {
+              "unit": "nlb-highlanders",
+              "name": "1st Cameron Highlanders"
+            },
+            {
+              "unit": "nlb-highlanders",
+              "name": "1st Gordon Highlanders"
+            },
+            {
+              "unit": "nlb-highlanders",
+              "name": "1st Black Watch"
+            }
+          ]
+        },
+        {
+          "type": "nlb-brigade",
+          "name": "Ashburnham's Brigade",
+          "commander": {
+            "variant": "Excellent Commander (Staff Rating 9)",
+            "name": "Major-General Cromer Ashburnham"
+          },
+          "units": [
+            {
+              "unit": "nlb-light-infantry",
+              "name": "2nd Duke of Cornwall's Light Infantry"
+            },
+            {
+              "unit": "nlb-light-infantry",
+              "name": "3rd King's Royal Rifle Corps"
+            }
+          ]
+        },
+        {
+          "type": "nlb-brigade",
+          "name": "The Duke of Connaught's Brigade",
+          "commander": {
+            "variant": "Excellent Commander (Staff Rating 9)",
+            "name": "Prince Arthur, Duke of Connaught"
+          },
+          "units": [
+            {
+              "unit": "nlb-guards",
+              "name": "2nd Coldstream Guards"
+            },
+            {
+              "unit": "nlb-guards",
+              "name": "1st Scots Guards"
+            },
+            {
+              "unit": "nlb-guards",
+              "name": "2nd Grenadier Guards"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tel-el-kebir-egyptian",
+      "nationId": "nile-egyptian",
+      "name": "Urabi's Lines",
+      "side": "Egyptian",
+      "summary": "Urabi Pasha's army in its earthworks along the ridge: Sudanese regiments in the outposts and on the right, the fellahin battalions in the centre and the support trenches, Bedouin on the left, and Krupp guns with Turkish officers in the main line.",
+      "notes": [
+        "Blood on the Nile rates its troops afresh for each battle: each unit is the list's nearest troop type, with the scenario's ratings where the list offers them. The scenario's stat table gives the exact values.",
+        "Staff Ratings are the scenario's; where it gives none, 8.",
+        "The book's names for Urabi's brigade commanders (Mohamed Morsy and others) are borrowed from modern or famous figures, not the men who fought here, so they're left unnamed.",
+        "The guns are Steady for their Turkish officers, but their gunners panic as the British close: 1-2-1, 3+. The book gives them Stamina 2 here.",
+        "The Arabs' poor morale (5+) is their unwillingness to fight. The Egyptians may dig a second line up to 24\" behind the first, with no more men to hold it."
+      ],
+      "command": [
+        {
+          "unit": "nle-cinc",
+          "variant": "Ahmed Urabi Pasha (Staff Rating 9)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "nle-brigade",
+          "name": "1st Sudanese Regiment",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "nle-sudanese",
+              "name": "1st Battalion, 1st Sudanese Regiment"
+            },
+            {
+              "unit": "nle-sudanese",
+              "name": "2nd Battalion, 1st Sudanese Regiment"
+            },
+            {
+              "unit": "nle-sudanese",
+              "name": "3rd Battalion, 1st Sudanese Regiment"
+            },
+            {
+              "unit": "nle-field-gun",
+              "name": "Krupp 80mm field gun (1)",
+              "options": [
+                "turkish-field-gun"
+              ]
+            },
+            {
+              "unit": "nle-field-gun",
+              "name": "Krupp 80mm field gun (2)",
+              "options": [
+                "turkish-field-gun"
+              ]
+            },
+            {
+              "unit": "nle-field-gun",
+              "name": "Krupp 80mm field gun (3)",
+              "options": [
+                "turkish-field-gun"
+              ]
+            },
+            {
+              "unit": "nle-field-gun",
+              "name": "Krupp 80mm field gun (4)",
+              "options": [
+                "turkish-field-gun"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "nle-brigade",
+          "name": "2nd Sudanese Regiment",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "nle-sudanese",
+              "name": "1st Battalion, 2nd Sudanese Regiment"
+            },
+            {
+              "unit": "nle-sudanese",
+              "name": "2nd Battalion, 2nd Sudanese Regiment"
+            },
+            {
+              "unit": "nle-sudanese",
+              "name": "3rd Battalion, 2nd Sudanese Regiment"
+            }
+          ]
+        },
+        {
+          "type": "nle-brigade",
+          "name": "3rd Sudanese Regiment",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "nle-sudanese",
+              "name": "1st Battalion, 3rd Sudanese Regiment"
+            },
+            {
+              "unit": "nle-sudanese",
+              "name": "2nd Battalion, 3rd Sudanese Regiment"
+            },
+            {
+              "unit": "nle-sudanese",
+              "name": "3rd Battalion, 3rd Sudanese Regiment"
+            }
+          ]
+        },
+        {
+          "type": "nle-brigade",
+          "name": "1st Egyptian Regiment",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "nle-infantry",
+              "name": "1st Battalion, 1st Egyptian Regiment"
+            },
+            {
+              "unit": "nle-infantry",
+              "name": "2nd Battalion, 1st Egyptian Regiment"
+            },
+            {
+              "unit": "nle-infantry",
+              "name": "3rd Battalion, 1st Egyptian Regiment"
+            },
+            {
+              "unit": "nle-field-gun",
+              "name": "Krupp 80mm field gun (1)",
+              "options": [
+                "turkish-field-gun"
+              ]
+            },
+            {
+              "unit": "nle-field-gun",
+              "name": "Krupp 80mm field gun (2)",
+              "options": [
+                "turkish-field-gun"
+              ]
+            },
+            {
+              "unit": "nle-field-gun",
+              "name": "Krupp 80mm field gun (3)",
+              "options": [
+                "turkish-field-gun"
+              ]
+            },
+            {
+              "unit": "nle-field-gun",
+              "name": "Krupp 80mm field gun (4)",
+              "options": [
+                "turkish-field-gun"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "nle-brigade",
+          "name": "2nd Egyptian Regiment",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "nle-infantry",
+              "name": "1st Battalion, 2nd Egyptian Regiment"
+            },
+            {
+              "unit": "nle-infantry",
+              "name": "2nd Battalion, 2nd Egyptian Regiment"
+            },
+            {
+              "unit": "nle-infantry",
+              "name": "3rd Battalion, 2nd Egyptian Regiment"
+            }
+          ]
+        },
+        {
+          "type": "nle-brigade",
+          "name": "3rd Egyptian Regiment",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "nle-infantry",
+              "name": "1st Battalion, 3rd Egyptian Regiment"
+            },
+            {
+              "unit": "nle-infantry",
+              "name": "2nd Battalion, 3rd Egyptian Regiment"
+            },
+            {
+              "unit": "nle-infantry",
+              "name": "3rd Battalion, 3rd Egyptian Regiment"
+            }
+          ]
+        },
+        {
+          "type": "nle-brigade",
+          "name": "The Bedouin",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "nle-irregulars",
+              "name": "Bedouin Battalion (1)"
+            },
+            {
+              "unit": "nle-irregulars",
+              "name": "Bedouin Battalion (2)"
+            },
+            {
+              "unit": "nle-irregulars",
+              "name": "Bedouin Battalion (3)"
+            },
+            {
+              "unit": "nle-irregulars",
+              "name": "Bedouin Battalion (4)"
+            },
+            {
+              "unit": "nle-field-gun",
+              "name": "Krupp 80mm field gun (1)",
+              "options": [
+                "turkish-field-gun"
+              ]
+            },
+            {
+              "unit": "nle-field-gun",
+              "name": "Krupp 80mm field gun (2)",
+              "options": [
+                "turkish-field-gun"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

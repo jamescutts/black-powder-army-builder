@@ -34,7 +34,7 @@ export const NEWS: NewsItem[] = [
     title: "Blood on the Nile",
     short: "3 lists for Egypt and the Sudan",
     summary:
-      "Wolseley's redcoats, Graham's squares, the Camel Corps and Kitchener's Maxims, the Khedive's Egyptian Army of Urabi, Hicks, Baker and Gordon, and the Mahdi's ansar: lists built from the book's seven scenarios' stats, as it has no army lists or points.",
+      "Wolseley's redcoats, Graham's squares, the Camel Corps and Kitchener's Maxims, the Khedive's Egyptian Army of Urabi, Hicks, Baker and Gordon, and the Mahdi's ansar: lists built from the book's seven scenarios' stats, as it has no army lists or points, and the forces of those seven battles, from Tel-el-Kebir to Omdurman.",
     href: "/rules/black-powder/blood-on-the-nile",
     art: "/art/battle-of-abu-klea-william-barnes-wollen-960.jpg",
   },

@@ -1,0 +1,333 @@
+{
+  "id": "shaikan",
+  "name": "Shaikan",
+  "date": "5 November 1883",
+  "campaign": "egypt-sudan",
+  "art": {
+    "src": "/art/death-of-hicks-pasha-960.jpg",
+    "title": "The Death of Hicks Pasha",
+    "artist": "Robert Talbot Kelly",
+    "date": "1896",
+    "page": "https://commons.wikimedia.org/wiki/File:Death_of_Hicks_Pasha.jpg"
+  },
+  "sides": {
+    "Egyptian": {
+      "commander": "William Hicks",
+      "portrait": {
+        "src": "/portraits/william-hicks-pasha-250.jpg",
+        "title": "William Hicks, Hicks Pasha",
+        "artist": "unknown engraver",
+        "page": "https://commons.wikimedia.org/wiki/File:William_Hicks_Pasha.jpg",
+        "focus": "50% 26%",
+        "date": "1884"
+      }
+    },
+    "Mahdist": {
+      "commander": "Muhammad Ahmad",
+      "portrait": {
+        "src": "/portraits/muhammad-ahmad-al-mahdi-250.jpg",
+        "title": "Muhammad Ahmad, the Mahdi",
+        "artist": "unknown engraver",
+        "page": "https://commons.wikimedia.org/wiki/File:Muhammad_Ahmad_al-Mahdi.jpg",
+        "focus": "50% 30%"
+      }
+    }
+  },
+  "summary": "Hicks Pasha marched some 8,000 of the Khedive's soldiers into Kordofan to crush the Mahdi. Misled by his guides, short of water and harried all the way, the column was drawn into the thorn forest of Shaikan, south of El Obeid, where the ansar rose round it. For three days its squares fought on, then they were overrun and the army destroyed almost to a man, Hicks and his European officers with it. The Mahdi was master of the western Sudan.",
+  "sources": [
+    {
+      "label": "Black Powder: Blood on the Nile (Warlord Games), Anatomy of a Disaster: William Hicks and the Battle of Shaikan"
+    },
+    {
+      "label": "Battle of Shaykan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Shaykan"
+    }
+  ],
+  "forces": [
+    {
+      "id": "shaikan-egyptian",
+      "nationId": "nile-egyptian",
+      "name": "Hicks Pasha's Expeditionary Force",
+      "side": "Egyptian",
+      "summary": "The Khedive's army sent to destroy the Mahdi in Kordofan: three regiments of Egyptian infantry and the Shaiqia, a Krupp gun and a Nordenfelt, and a screen of Circassian, bashi-bazouk and Egyptian horse, lost and thirsting in the thorn forest.",
+      "notes": [
+        "Blood on the Nile rates its troops afresh for each battle: each unit is the list's nearest troop type, with the scenario's ratings where the list offers them. The scenario's stat table gives the exact values.",
+        "Staff Ratings are the scenario's; where it gives none, 8.",
+        "The book's infantry brigade, under the colonels it names, is here a brigade for each regiment and one for the Shaiqia and the guns. Its battle report says it made up the brigade's commander, Colonel Forsythe, and we can't find the regiments' colonels in accounts of the campaign: all are left unnamed. Seckendorff was Hicks's cavalry commander.",
+        "The column marches on from the east: the infantry must follow the cavalry onto the table within three turns, and any troops not on it within three moves of the cavalry are lost to the Mahdist trailing brigade.",
+        "The guns move as horse artillery, at 12\" a move; the crew not pulling them form a Tiny unit of handlers that must keep within 3\" of the gun. The infantry may form square against the spearmen, each square moving as a command of its own."
+      ],
+      "portrait": {
+        "src": "/portraits/william-hicks-pasha-250.jpg",
+        "title": "William Hicks, Hicks Pasha",
+        "artist": "unknown engraver",
+        "page": "https://commons.wikimedia.org/wiki/File:William_Hicks_Pasha.jpg",
+        "focus": "50% 26%",
+        "date": "1884"
+      },
+      "command": [
+        {
+          "unit": "nle-cinc",
+          "variant": "Lieutenant-General William Hicks Pasha (Staff Rating 9)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "nle-brigade",
+          "name": "Cavalry Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major Baron Götz von Seckendorff"
+          },
+          "units": [
+            {
+              "unit": "nle-circassians",
+              "name": "Turco-Circassian Heavy Cavalry"
+            },
+            {
+              "unit": "nle-bashi-bazouk-horse",
+              "name": "Bashi-bazouk Horse"
+            },
+            {
+              "unit": "nle-cavalry",
+              "name": "Egyptian Regular Cavalry"
+            },
+            {
+              "unit": "nle-arab-horse",
+              "name": "Arab Horse"
+            }
+          ]
+        },
+        {
+          "type": "nle-brigade",
+          "name": "1st Egyptian Infantry Regiment",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "nle-infantry",
+              "name": "1st Battalion, 1st Egyptian Infantry"
+            },
+            {
+              "unit": "nle-infantry",
+              "name": "2nd Battalion, 1st Egyptian Infantry"
+            },
+            {
+              "unit": "nle-infantry",
+              "name": "3rd Battalion, 1st Egyptian Infantry"
+            }
+          ]
+        },
+        {
+          "type": "nle-brigade",
+          "name": "2nd Egyptian Infantry Regiment",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "nle-infantry",
+              "name": "1st Battalion, 2nd Egyptian Infantry"
+            },
+            {
+              "unit": "nle-infantry",
+              "name": "2nd Battalion, 2nd Egyptian Infantry"
+            },
+            {
+              "unit": "nle-infantry",
+              "name": "3rd Battalion, 2nd Egyptian Infantry"
+            }
+          ]
+        },
+        {
+          "type": "nle-brigade",
+          "name": "4th Egyptian Infantry Regiment",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "nle-infantry",
+              "name": "1st Battalion, 4th Egyptian Infantry"
+            },
+            {
+              "unit": "nle-infantry",
+              "name": "2nd Battalion, 4th Egyptian Infantry"
+            },
+            {
+              "unit": "nle-infantry",
+              "name": "3rd Battalion, 4th Egyptian Infantry"
+            }
+          ]
+        },
+        {
+          "type": "nle-brigade",
+          "name": "The Shaiqia and the Guns",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "nle-irregulars",
+              "name": "Shaiqia Infantry"
+            },
+            {
+              "unit": "nle-field-gun",
+              "name": "Krupp 80mm field gun"
+            },
+            {
+              "unit": "nle-handlers",
+              "name": "Field gun handlers"
+            },
+            {
+              "unit": "nle-machine-gun",
+              "name": "Nordenfelt machine-gun"
+            },
+            {
+              "unit": "nle-handlers",
+              "name": "Machine-gun handlers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shaikan-mahdist",
+      "nationId": "nile-mahdist",
+      "name": "The Mahdi's Ansar",
+      "side": "Mahdist",
+      "summary": "The ansar who shadowed Hicks's column through the forest, then rose round it under the black, green and red flags while a trailing brigade fell on its rear.",
+      "notes": [
+        "Blood on the Nile rates its troops afresh for each battle: each unit is the list's nearest troop type, with the scenario's ratings where the list offers them. The scenario's stat table gives the exact values.",
+        "Staff Ratings are the scenario's; where it gives none, 8.",
+        "The book's names for the Mahdi's flag commanders are borrowed from modern or famous figures, not the men who fought here, so they're left unnamed.",
+        "The main force waits off the table, ready to come on from the north, west or south. The trailing brigade, off to the east, comes on two turns after the Egyptian column is all on the table.",
+        "Every unit is 30 spearmen, armed with spear and sword."
+      ],
+      "portrait": {
+        "src": "/portraits/muhammad-ahmad-al-mahdi-250.jpg",
+        "title": "Muhammad Ahmad, the Mahdi",
+        "artist": "unknown engraver",
+        "page": "https://commons.wikimedia.org/wiki/File:Muhammad_Ahmad_al-Mahdi.jpg",
+        "focus": "50% 30%"
+      },
+      "command": [
+        {
+          "unit": "nlm-cinc",
+          "variant": "Muhammad Ahmad, the Mahdi (Staff Rating 10)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "nlm-brigade",
+          "name": "Trailing Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "nlm-spearmen",
+              "name": "Mahdist Spearmen (1)"
+            },
+            {
+              "unit": "nlm-spearmen",
+              "name": "Mahdist Spearmen (2)"
+            },
+            {
+              "unit": "nlm-spearmen",
+              "name": "Mahdist Spearmen (3)"
+            }
+          ]
+        },
+        {
+          "type": "nlm-brigade",
+          "name": "Black Flag",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "nlm-spearmen",
+              "name": "Black Flag Spearmen (1)"
+            },
+            {
+              "unit": "nlm-spearmen",
+              "name": "Black Flag Spearmen (2)"
+            },
+            {
+              "unit": "nlm-spearmen",
+              "name": "Black Flag Spearmen (3)"
+            },
+            {
+              "unit": "nlm-spearmen",
+              "name": "Black Flag Spearmen (4)"
+            },
+            {
+              "unit": "nlm-spearmen",
+              "name": "Black Flag Spearmen (5)"
+            }
+          ]
+        },
+        {
+          "type": "nlm-brigade",
+          "name": "Green Flag",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "nlm-spearmen",
+              "name": "Green Flag Spearmen (1)"
+            },
+            {
+              "unit": "nlm-spearmen",
+              "name": "Green Flag Spearmen (2)"
+            },
+            {
+              "unit": "nlm-spearmen",
+              "name": "Green Flag Spearmen (3)"
+            },
+            {
+              "unit": "nlm-spearmen",
+              "name": "Green Flag Spearmen (4)"
+            },
+            {
+              "unit": "nlm-spearmen",
+              "name": "Green Flag Spearmen (5)"
+            }
+          ]
+        },
+        {
+          "type": "nlm-brigade",
+          "name": "Red Flag",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "nlm-spearmen",
+              "name": "Red Flag Spearmen (1)"
+            },
+            {
+              "unit": "nlm-spearmen",
+              "name": "Red Flag Spearmen (2)"
+            },
+            {
+              "unit": "nlm-spearmen",
+              "name": "Red Flag Spearmen (3)"
+            },
+            {
+              "unit": "nlm-spearmen",
+              "name": "Red Flag Spearmen (4)"
+            },
+            {
+              "unit": "nlm-spearmen",
+              "name": "Red Flag Spearmen (5)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "id": "first-el-teb",
+  "name": "First El Teb",
+  "date": "4 February 1884",
+  "campaign": "egypt-sudan",
+  "art": {
+    "src": "/art/defaite-de-tokar-fevrier-1884-960.jpg",
+    "title": "The defeat at Tokar",
+    "artist": "after M. C. Mary",
+    "date": "1884",
+    "page": "https://commons.wikimedia.org/wiki/File:Defaite_de_Tokar-f%C3%A9vrier_1884.jpg",
+    "crop": [
+      3,
+      3,
+      3,
+      7
+    ]
+  },
+  "sides": {
+    "Egyptian": {
+      "commander": "Valentine Baker",
+      "portrait": {
+        "src": "/portraits/valentine-baker-pasha-250.jpg",
+        "title": "Valentine Baker, Baker Pasha",
+        "artist": "unknown engraver",
+        "page": "https://commons.wikimedia.org/wiki/File:Valentine_baker_pasha.jpg",
+        "focus": "50% 24%",
+        "date": "c. 1880"
+      }
+    },
+    "Mahdist": {
+      "commander": "Osman Digna"
+    }
+  },
+  "summary": "Valentine Baker, disgraced in England and now commanding the Egyptian gendarmerie, marched some 3,500 men from Trinkitat to relieve the besieged garrison of Tokar. Near the wells of El Teb, Osman Digna's Hadendowa rushed out of the scrub; the cavalry screen fled back onto the infantry, the square was never formed, and the column broke and was cut down as it ran. Baker escaped with a few hundred men.",
+  "sources": [
+    {
+      "label": "Black Powder: Blood on the Nile (Warlord Games), Sundown at Suakin: Valentine Baker and the First Battle of El-Teb"
+    },
+    {
+      "label": "First and second battles of El Teb (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_and_second_battles_of_El_Teb"
+    }
+  ],
+  "forces": [
+    {
+      "id": "first-el-teb-egyptian",
+      "nationId": "nile-egyptian",
+      "name": "Baker Pasha's Expeditionary Force",
+      "side": "Egyptian",
+      "summary": "The force Baker Pasha led out of Trinkitat to relieve Tokar: the Egyptian gendarmerie, black Sudanese, a Turkish battalion and Zubair's bazingers, with a screen of mounted gendarmes, police and bashi-bazouks.",
+      "notes": [
+        "Blood on the Nile rates its troops afresh for each battle: each unit is the list's nearest troop type, with the scenario's ratings where the list offers them. The scenario's stat table gives the exact values.",
+        "Staff Ratings are the scenario's; where it gives none, 8.",
+        "The book rates Baker 9, Giles 8 and the Egyptian commanders 7. We can't find its two infantry brigadiers, Lieutenants Ahmad Kamal Bey and Mahmoud Boussa, in accounts of the battle: they're left unnamed.",
+        "The force comes on from the east in two columns, the cavalry screen no more than three moves ahead of the infantry. No unit may try to form square until the Mahdist infantry appear, and each must try separately.",
+        "The gendarmerie and the gun are Untested: roll their Stamina at the first casualty."
+      ],
+      "portrait": {
+        "src": "/portraits/valentine-baker-pasha-250.jpg",
+        "title": "Valentine Baker, Baker Pasha",
+        "artist": "unknown engraver",
+        "page": "https://commons.wikimedia.org/wiki/File:Valentine_baker_pasha.jpg",
+        "focus": "50% 24%",
+        "date": "c. 1880"
+      },
+      "command": [
+        {
+          "unit": "nle-cinc",
+          "variant": "Lieutenant-General Valentine Baker Pasha (Staff Rating 9)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "nle-brigade",
+          "name": "1st Brigade (Cavalry)",
+          "commander": {
+            "variant": "Major G. D. Giles (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "nle-mounted-gendarmerie",
+              "name": "Egyptian Mounted Gendarmerie (1)"
+            },
+            {
+              "unit": "nle-mounted-gendarmerie",
+              "name": "Egyptian Mounted Gendarmerie (2)"
+            },
+            {
+              "unit": "nle-bashi-bazouk-horse",
+              "name": "Bashi-bazouk Horse",
+              "options": [
+                "small-bashi-bazouk-horse"
+              ]
+            },
+            {
+              "unit": "nle-mounted-police",
+              "name": "European Mounted Police"
+            }
+          ]
+        },
+        {
+          "type": "nle-brigade",
+          "name": "2nd Brigade (Infantry)",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "nle-gendarmerie",
+              "name": "Alexandria Gendarmerie"
+            },
+            {
+              "unit": "nle-gendarmerie",
+              "name": "Cairo Gendarmerie"
+            },
+            {
+              "unit": "nle-bazingers",
+              "name": "Zubair's Bazingers"
+            }
+          ]
+        },
+        {
+          "type": "nle-brigade",
+          "name": "3rd Brigade (Infantry)",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "nle-sudanese",
+              "name": "Massowah Black Sudanese",
+              "options": [
+                "h2h-4-sudanese",
+                "steady-sudanese"
+              ]
+            },
+            {
+              "unit": "nle-sudanese",
+              "name": "Senhit Black Sudanese",
+              "options": [
+                "h2h-4-sudanese",
+                "steady-sudanese"
+              ]
+            },
+            {
+              "unit": "nle-turkish",
+              "name": "Turkish Battalion"
+            },
+            {
+              "unit": "nle-field-gun",
+              "name": "Krupp field gun",
+              "options": [
+                "untested-field-gun"
+              ]
+            },
+            {
+              "unit": "nle-handlers",
+              "name": "Field gun handlers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "first-el-teb-mahdist",
+      "nationId": "nile-mahdist",
+      "name": "Osman Digna's Hadendowa",
+      "side": "Mahdist",
+      "summary": "The Hadendowa spearmen and Arab camelry who lay hidden in the scrub on the road to Tokar and fell on Baker's column before it could form square.",
+      "notes": [
+        "Blood on the Nile rates its troops afresh for each battle: each unit is the list's nearest troop type, with the scenario's ratings where the list offers them. The scenario's stat table gives the exact values.",
+        "Staff Ratings are the scenario's; where it gives none, 8.",
+        "The book's names for Abdullah's brigade commanders (Ali bin Abi Tarib and Umad Affan, the caliphs Ali and Uthman) are borrowed from modern or famous figures, not the men who fought here, so they're left unnamed.",
+        "The spearmen may hide on the table where there is cover enough, or come on after the second turn anywhere in its western half; the camelry begin on it, at least 18\" from the eastern edge.",
+        "Ill-disciplined: from the first turn the Mahdists see the enemy, they charge uncontrollably on a 1 (a 1 or 2 after that) until they're ordered forward."
+      ],
+      "command": [
+        {
+          "unit": "nlm-cinc",
+          "variant": "Abdullah ibn Ahmed (Staff Rating 9)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "nlm-brigade",
+          "name": "1st Brigade (Infantry)",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "nlm-spearmen",
+              "name": "Hadendowa Spearmen (1)"
+            },
+            {
+              "unit": "nlm-spearmen",
+              "name": "Hadendowa Spearmen (2)"
+            },
+            {
+              "unit": "nlm-spearmen",
+              "name": "Hadendowa Spearmen (3)"
+            }
+          ]
+        },
+        {
+          "type": "nlm-brigade",
+          "name": "2nd Brigade (Infantry)",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "nlm-spearmen",
+              "name": "Hadendowa Spearmen (1)"
+            },
+            {
+              "unit": "nlm-spearmen",
+              "name": "Hadendowa Spearmen (2)"
+            }
+          ]
+        },
+        {
+          "type": "nlm-brigade",
+          "name": "3rd Brigade (Camelry)",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "nlm-camelry",
+              "name": "Arab Camelry (1)"
+            },
+            {
+              "unit": "nlm-camelry",
+              "name": "Arab Camelry (2)"
+            },
+            {
+              "unit": "nlm-camelry",
+              "name": "Arab Camelry (3)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

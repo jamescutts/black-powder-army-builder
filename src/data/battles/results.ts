@@ -168,4 +168,12 @@ export const battleResults: Record<string, BattleResult> = {
   gingindlovu: win("British"),
   "zungeni-mountain": draw(),
   ulundi: win("British"),
+  // Egypt and the Sudan
+  "tel-el-kebir": win("British"),
+  shaikan: win("Mahdist"),
+  khartoum: win("Mahdist"),
+  "first-el-teb": win("Mahdist"),
+  "second-el-teb": win("British"),
+  "abu-klea": win("British"),
+  omdurman: win("British"),
 };

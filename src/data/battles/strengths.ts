@@ -506,4 +506,33 @@ export const battleStrengths: Record<string, SideStrength[]> = {
     { label: "British", men: "4,200", guns: "10", extra: "and 1,000 Africans and 2 Gatlings" },
     { label: "Zulu", men: "12,000–15,000" },
   ],
+  // Egypt and the Sudan
+  "tel-el-kebir": [
+    { label: "British", men: "13,000", guns: "60" },
+    { label: "Egyptian", men: "c. 18,000", guns: "60–75" },
+  ],
+  shaikan: [
+    { label: "Egyptian", men: "c. 8,000", cavalry: "c. 1,000", guns: "14", extra: "c. 100 irregulars and 6 machine guns" },
+    { label: "Mahdist", men: "c. 40,000" },
+  ],
+  khartoum: [
+    { label: "Egyptian", men: "7,000", extra: "and 9 gunboats" },
+    { label: "Mahdist", men: "30,000–50,000" },
+  ],
+  "first-el-teb": [
+    { label: "Egyptian", men: "3,500" },
+    { label: "Mahdist", men: "1,000" },
+  ],
+  "second-el-teb": [
+    { label: "British", men: "4,500", guns: "22", extra: "and 6 machine guns" },
+    { label: "Mahdist", men: "10,000" },
+  ],
+  "abu-klea": [
+    { label: "British", men: "1,400" },
+    { label: "Mahdist", men: "3,000", engaged: true, extra: "of 14,000" },
+  ],
+  omdurman: [
+    { label: "British", men: "25,800", extra: "8,200 British and 17,600 Egyptians and Sudanese" },
+    { label: "Mahdist", men: "35,000–50,000" },
+  ],
 };

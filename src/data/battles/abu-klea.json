@@ -1,0 +1,260 @@
+{
+  "id": "abu-klea",
+  "name": "Abu Klea",
+  "date": "17 January 1885",
+  "campaign": "egypt-sudan",
+  "art": {
+    "src": "/art/battle-of-abu-klea-william-barnes-wollen-960.jpg",
+    "title": "The Battle of Abu Klea",
+    "artist": "William Barnes Wollen",
+    "date": "1896",
+    "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Abu_Klea,_William_Barnes_Wollen.jpg"
+  },
+  "sides": {
+    "British": {
+      "commander": "Herbert Stewart",
+      "portrait": {
+        "src": "/portraits/frank-holl-1845-1888-major-general-sir-herbert-stewart-1843-1885-kcb-20550-defence-academy-of-the-united-kingdom-head-250.jpg",
+        "title": "Sir Herbert Stewart",
+        "artist": "Frank Holl",
+        "page": "https://commons.wikimedia.org/wiki/File:Frank_Holl_%281845-1888%29_-_Major_General_Sir_Herbert_Stewart_%281843%E2%80%931885%29%2C_KCB_-_20550_-_Defence_Academy_of_the_United_Kingdom.jpg",
+        "focus": "50% 50%",
+        "date": "1886"
+      }
+    },
+    "Mahdist": {
+      "commander": "Musa wad Hilu"
+    }
+  },
+  "summary": "Stewart's Desert Column, some 1,400 men on camels, was hurrying across the Bayuda desert to reach Gordon when it found the Mahdists holding the wells of Abu Klea. Stewart advanced in square on foot; a mass of ansar charged its rear left corner, where the Gardner gun jammed and the Heavy Camel Regiment was out of place, and broke into the square. Burnaby was killed, but the square closed round the baggage camels, its fire drove the Mahdists off, and the column won the wells.",
+  "sources": [
+    {
+      "label": "Black Powder: Blood on the Nile (Warlord Games), Dromedaries at Dawn: Sir Herbert Stewart and the Battle of Abu Klea"
+    },
+    {
+      "label": "Battle of Abu Klea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Abu_Klea"
+    }
+  ],
+  "forces": [
+    {
+      "id": "abu-klea-british",
+      "nationId": "nile-british",
+      "name": "The Desert Column",
+      "side": "British",
+      "summary": "Stewart's column on its way to Gordon, in square with its baggage camels in the middle: the Guards, Heavy and Mounted Infantry Camel Regiments fighting on foot, the Royal Sussex, a screw gun and the Naval Brigade's Gardner, and two squadrons of the 19th Hussars.",
+      "notes": [
+        "Blood on the Nile rates its troops afresh for each battle: each unit is the list's nearest troop type, with the scenario's ratings where the list offers them. The scenario's stat table gives the exact values.",
+        "Staff Ratings are the scenario's; where it gives none, 8.",
+        "The baggage camels, with their handlers and staff, go in the square, covering the ground of two foot units: each turn they stay put on a 1 and double-move on a 6, and slow and blind anyone moving or shooting through them.",
+        "The ground is uneven: each turn the British roll 2D6 for each unit for how far it can see. The Gardner moves as horse artillery, at 12\" a move.",
+        "The Burnaby effect: once in the game the British may re-roll any die after a combat begins."
+      ],
+      "portrait": {
+        "src": "/portraits/frank-holl-1845-1888-major-general-sir-herbert-stewart-1843-1885-kcb-20550-defence-academy-of-the-united-kingdom-head-250.jpg",
+        "title": "Sir Herbert Stewart",
+        "artist": "Frank Holl",
+        "page": "https://commons.wikimedia.org/wiki/File:Frank_Holl_%281845-1888%29_-_Major_General_Sir_Herbert_Stewart_%281843%E2%80%931885%29%2C_KCB_-_20550_-_Defence_Academy_of_the_United_Kingdom.jpg",
+        "focus": "50% 50%",
+        "date": "1886"
+      },
+      "command": [
+        {
+          "unit": "nlb-cinc",
+          "variant": "Brigadier-General Sir Herbert Stewart (Staff Rating 9)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "nlb-brigade",
+          "name": "Guards Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Colonel the Hon. C. P. Bigham"
+          },
+          "units": [
+            {
+              "unit": "nlb-guards",
+              "name": "Guards Camel Regiment (dismounted)",
+              "options": [
+                "abu-klea-guards"
+              ]
+            },
+            {
+              "unit": "nlb-line",
+              "name": "Heavy Camel Regiment (dismounted)"
+            },
+            {
+              "unit": "nlb-line",
+              "name": "1st Battalion, Royal Sussex Regiment"
+            },
+            {
+              "unit": "nlb-field-gun",
+              "name": "Royal Artillery gun"
+            }
+          ]
+        },
+        {
+          "type": "nlb-brigade",
+          "name": "Mounted Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Colonel D. H. Haslet"
+          },
+          "units": [
+            {
+              "unit": "nlb-line",
+              "name": "Mounted Infantry Camel Regiment (dismounted)"
+            },
+            {
+              "unit": "nlb-hussars",
+              "name": "19th Hussars (2 squadrons)",
+              "options": [
+                "steady-hussars"
+              ]
+            },
+            {
+              "unit": "nlb-machine-gun",
+              "name": "Naval Brigade Gardner gun"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "abu-klea-mahdist",
+      "nationId": "nile-mahdist",
+      "name": "Musa wad Hilu's Army",
+      "side": "Mahdist",
+      "summary": "The ansar who gathered at the wells of Abu Klea to stop the Desert Column: Berber horse and tribesmen, the Mettemeh, matchlockmen sniping from the folds of the ground, and the main force that charged the square's rear corner.",
+      "notes": [
+        "Blood on the Nile rates its troops afresh for each battle: each unit is the list's nearest troop type, with the scenario's ratings where the list offers them. The scenario's stat table gives the exact values.",
+        "Staff Ratings are the scenario's; where it gives none, 8.",
+        "The book's names for Musa's brigade commanders (Ali ibn Musa, Abdallah Banda and others) are borrowed from modern or famous figures, not the men who fought here, so they're left unnamed.",
+        "Each unit of matchlockmen is six riflemen and twelve spearmen; the tribesmen are in units of 30 to 40.",
+        "The main force begins off the table to the east, the rest hidden in the folds of the ground."
+      ],
+      "command": [
+        {
+          "unit": "nlm-cinc",
+          "variant": "Amir Musa wad Hilu (Staff Rating 8)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "nlm-brigade",
+          "name": "Berber Contingent",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "nlm-horse",
+              "name": "Berber Horse"
+            },
+            {
+              "unit": "nlm-spearmen",
+              "name": "Berber Tribesmen (1)"
+            },
+            {
+              "unit": "nlm-spearmen",
+              "name": "Berber Tribesmen (2)"
+            }
+          ]
+        },
+        {
+          "type": "nlm-brigade",
+          "name": "Mettemeh Contingent",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "nlm-spearmen",
+              "name": "Mettemeh Tribesmen (1)"
+            },
+            {
+              "unit": "nlm-spearmen",
+              "name": "Mettemeh Tribesmen (2)"
+            },
+            {
+              "unit": "nlm-spearmen",
+              "name": "Mettemeh Tribesmen (3)"
+            }
+          ]
+        },
+        {
+          "type": "nlm-brigade",
+          "name": "Matchlockmen",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "nlm-riflemen",
+              "name": "Matchlockmen (1)"
+            },
+            {
+              "unit": "nlm-riflemen",
+              "name": "Matchlockmen (2)"
+            },
+            {
+              "unit": "nlm-riflemen",
+              "name": "Matchlockmen (3)"
+            },
+            {
+              "unit": "nlm-riflemen",
+              "name": "Matchlockmen (4)"
+            },
+            {
+              "unit": "nlm-riflemen",
+              "name": "Matchlockmen (5)"
+            },
+            {
+              "unit": "nlm-riflemen",
+              "name": "Matchlockmen (6)"
+            }
+          ]
+        },
+        {
+          "type": "nlm-brigade",
+          "name": "Main Force, 1st Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "nlm-spearmen",
+              "name": "Mahdist Tribesmen (1)"
+            },
+            {
+              "unit": "nlm-spearmen",
+              "name": "Mahdist Tribesmen (2)"
+            },
+            {
+              "unit": "nlm-spearmen",
+              "name": "Mahdist Tribesmen (3)"
+            }
+          ]
+        },
+        {
+          "type": "nlm-brigade",
+          "name": "Main Force, 2nd Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "nlm-spearmen",
+              "name": "Mahdist Tribesmen (1)"
+            },
+            {
+              "unit": "nlm-spearmen",
+              "name": "Mahdist Tribesmen (2)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

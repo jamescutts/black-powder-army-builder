@@ -1,0 +1,291 @@
+{
+  "id": "second-el-teb",
+  "name": "Second El Teb",
+  "date": "29 February 1884",
+  "campaign": "egypt-sudan",
+  "art": {
+    "src": "/art/bataille-d-el-teb-960.jpg",
+    "title": "The Battle of El Teb",
+    "artist": "Godfrey Douglas Giles",
+    "date": "1884",
+    "page": "https://commons.wikimedia.org/wiki/File:Bataille_d%27El_Teb.jpg"
+  },
+  "sides": {
+    "British": {
+      "commander": "Gerald Graham",
+      "portrait": {
+        "src": "/portraits/warinegyptsoudan0304archuoft-0395-head-250.jpg",
+        "title": "Gerald Graham",
+        "artist": "unknown engraver",
+        "page": "https://commons.wikimedia.org/wiki/File:Warinegyptsoudan0304archuoft_0395.png",
+        "focus": "50% 50%",
+        "date": "c. 1886"
+      }
+    },
+    "Mahdist": {
+      "commander": "Osman Digna"
+    }
+  },
+  "summary": "Three weeks after Baker's rout, Graham landed a British force at Trinkitat and marched on the same field in square. The Mahdists held entrenchments and rifle pits round a low hill, with the Krupp guns they had taken from Baker; the square closed on them under fire, and the Highlanders, riflemen and Marines took the works with the bayonet against fierce rushes. Stewart's hussars charged the fugitives through the scrub, and Tokar was relieved.",
+  "sources": [
+    {
+      "label": "Black Powder: Blood on the Nile (Warlord Games), Guts and Glory: Gerald Graham and the Second Battle of El-Teb"
+    },
+    {
+      "label": "First and second battles of El Teb (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_and_second_battles_of_El_Teb"
+    }
+  ],
+  "forces": [
+    {
+      "id": "second-el-teb-british",
+      "nationId": "nile-british",
+      "name": "Graham's Expeditionary Force",
+      "side": "British",
+      "summary": "The British brigades landed at Trinkitat to avenge Baker: two infantry brigades in square, Highlanders, riflemen, Marines and the line with their machine-guns, and Stewart's hussars and mounted infantry riding behind.",
+      "notes": [
+        "Blood on the Nile rates its troops afresh for each battle: each unit is the list's nearest troop type, with the scenario's ratings where the list offers them. The scenario's stat table gives the exact values.",
+        "Staff Ratings are the scenario's; where it gives none, 8.",
+        "The book rates Graham 9 and his other commanders 8: Stewart, who has 9 on the list, is 8 here.",
+        "Rear-Admiral Sir William Hewett, Valentine Baker Pasha (rated 10) and Colonel Fred Burnaby ride with the force as independent officers, with no brigade. Once in the game one of them may join a unit and lead it with a Follow Me order, rolling in the first turn of each mêlée to be killed or inspire it.",
+        "The book rates the 60th Rifles as line here, 6/4/4+/3. The force begins in square, the Gordons on the front face, with the hussars to its right rear."
+      ],
+      "portrait": {
+        "src": "/portraits/warinegyptsoudan0304archuoft-0395-head-250.jpg",
+        "title": "Gerald Graham",
+        "artist": "unknown engraver",
+        "page": "https://commons.wikimedia.org/wiki/File:Warinegyptsoudan0304archuoft_0395.png",
+        "focus": "50% 50%",
+        "date": "c. 1886"
+      },
+      "command": [
+        {
+          "unit": "nlb-cinc",
+          "variant": "Major-General Gerald Graham, VC (Staff Rating 9)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "nlb-brigade",
+          "name": "Cavalry Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Brigadier-General Herbert Stewart"
+          },
+          "units": [
+            {
+              "unit": "nlb-hussars",
+              "name": "10th (Prince of Wales's Own Royal) Hussars"
+            },
+            {
+              "unit": "nlb-hussars",
+              "name": "19th Hussars"
+            },
+            {
+              "unit": "nlb-mounted-infantry",
+              "name": "Mounted Infantry Company"
+            }
+          ]
+        },
+        {
+          "type": "nlb-brigade",
+          "name": "1st Infantry Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Brigadier-General Sir Redvers Buller, VC"
+          },
+          "units": [
+            {
+              "unit": "nlb-line",
+              "name": "3rd Battalion, King's Royal Rifle Corps",
+              "options": [
+                "shooting-4-line"
+              ]
+            },
+            {
+              "unit": "nlb-highlanders",
+              "name": "1st Battalion, Gordon Highlanders",
+              "options": [
+                "el-teb-highlanders"
+              ]
+            },
+            {
+              "unit": "nlb-line",
+              "name": "2nd Battalion, Royal Irish Fusiliers",
+              "options": [
+                "shooting-4-line"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "nlb-brigade",
+          "name": "2nd Infantry Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major-General John Davis"
+          },
+          "units": [
+            {
+              "unit": "nlb-line",
+              "name": "Royal Marines",
+              "options": [
+                "shooting-4-line"
+              ]
+            },
+            {
+              "unit": "nlb-highlanders",
+              "name": "1st Battalion, Black Watch",
+              "options": [
+                "el-teb-highlanders"
+              ]
+            },
+            {
+              "unit": "nlb-line",
+              "name": "1st Battalion, York and Lancaster Regiment",
+              "options": [
+                "shooting-4-line"
+              ]
+            },
+            {
+              "unit": "nlb-machine-gun",
+              "name": "Gatling or Gardner machine-gun",
+              "options": [
+                "el-teb-machine-gun"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "second-el-teb-mahdist",
+      "nationId": "nile-mahdist",
+      "name": "The Tribes at El Teb",
+      "side": "Mahdist",
+      "summary": "The Beja tribes dug in round the low hill at El Teb, with the Krupps and Gatling taken from Baker manned by gunners from the Tokar garrison, who charged out of their rifle pits at the British square in small, fearless bands.",
+      "notes": [
+        "Blood on the Nile rates its troops afresh for each battle: each unit is the list's nearest troop type, with the scenario's ratings where the list offers them. The scenario's stat table gives the exact values.",
+        "Staff Ratings are the scenario's; where it gives none, 8.",
+        "The book gives the army two commanders, the Amirs Madani ibn Ali and Abd Allah ibn Hamid; Madani is the commander-in-chief here.",
+        "Each tribe is an independent brigade of two units of 24. The book rates spearmen and riflemen in skirmish order but doesn't say which are which: each tribe has one of each here.",
+        "The Mahdists fought as small bands, not tribes: they take their control rolls stand by stand. Their guns fire canister, 0 at long range."
+      ],
+      "command": [
+        {
+          "unit": "nlm-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Amir Madani ibn Ali"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "nlm-brigade",
+          "name": "Hassanab",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "nlm-spearmen",
+              "name": "Hassanab Spearmen"
+            },
+            {
+              "unit": "nlm-skirmishers",
+              "name": "Hassanab Riflemen"
+            }
+          ]
+        },
+        {
+          "type": "nlm-brigade",
+          "name": "Arteiga",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "nlm-spearmen",
+              "name": "Arteiga Spearmen"
+            },
+            {
+              "unit": "nlm-skirmishers",
+              "name": "Arteiga Riflemen"
+            }
+          ]
+        },
+        {
+          "type": "nlm-brigade",
+          "name": "Gemilab",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "nlm-spearmen",
+              "name": "Gemilab Spearmen"
+            },
+            {
+              "unit": "nlm-skirmishers",
+              "name": "Gemilab Riflemen"
+            }
+          ]
+        },
+        {
+          "type": "nlm-brigade",
+          "name": "Hadendowa",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "nlm-spearmen",
+              "name": "Hadendowa Spearmen"
+            },
+            {
+              "unit": "nlm-skirmishers",
+              "name": "Hadendowa Riflemen"
+            }
+          ]
+        },
+        {
+          "type": "nlm-brigade",
+          "name": "Demilab",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "nlm-spearmen",
+              "name": "Demilab Spearmen"
+            },
+            {
+              "unit": "nlm-skirmishers",
+              "name": "Demilab Riflemen"
+            }
+          ]
+        },
+        {
+          "type": "nlm-brigade",
+          "name": "Artillery Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "nlm-field-gun",
+              "name": "Captured Krupp 80mm field gun (1)"
+            },
+            {
+              "unit": "nlm-field-gun",
+              "name": "Captured Krupp 80mm field gun (2)"
+            },
+            {
+              "unit": "nlm-gatling",
+              "name": "Captured Gatling gun"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

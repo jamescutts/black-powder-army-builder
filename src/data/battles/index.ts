@@ -49,6 +49,14 @@ import eshowe from "./eshowe.json";
 import intombe from "./intombe.json";
 import zungeniMountain from "./zungeni-mountain.json";
 import ulundi from "./ulundi.json";
+// Egypt and the Sudan, from Blood on the Nile's scenarios (scripts/forces/nile.py)
+import telElKebir from "./tel-el-kebir.json";
+import shaikan from "./shaikan.json";
+import firstElTeb from "./first-el-teb.json";
+import secondElTeb from "./second-el-teb.json";
+import abuKlea from "./abu-klea.json";
+import khartoum from "./khartoum.json";
+import omdurman from "./omdurman.json";
 import bailen from "./bailen.json";
 import berezina from "./berezina.json";
 import borodino from "./borodino.json";
@@ -228,13 +236,6 @@ import {
   franklin,
   nashville,
   bentonville,
-  telElKebir,
-  shaikan,
-  firstElTeb,
-  secondElTeb,
-  abuKlea,
-  khartoum,
-  omdurman,
   alma,
   balaclava,
   inkerman,
@@ -653,18 +654,18 @@ const allCampaigns: HistoricalCampaign[] = [
     summary:
       "Lord Chelmsford's columns crossed into Zululand to break King Cetshwayo's kingdom. The impis destroyed the camp at Isandlwana and attacked the mission station at Rorke's Drift through the night; Wood's column was routed at Hlobane but held its laager at Khambula the next day, and after Gingindlovu the British came back and burned the royal kraal at Ulundi.",
   },
-  // Still to come, from Black Powder's Blood on the Nile: scenarios with stats of their own and no points or army lists
+  // Blood on the Nile's scenarios' forces are on its lists, built from those scenarios' stats
   {
     id: "egypt-sudan",
     supplements: ["blood-on-the-nile"],
     name: "Egypt and the Sudan",
     dates: "1882–1898",
     art: {
-      src: "/art/jozef-che-monski-bitwa-pod-el-teb-1884-960.jpg",
-      title: "The Battle of El Teb",
-      artist: "Józef Chełmoński",
-      date: "1884",
-      page: "https://commons.wikimedia.org/wiki/File:J%C3%B3zef_Che%C5%82mo%C5%84ski_Bitwa_pod_El_Teb_1884.jpg",
+      src: "/art/tel-el-kebir1882-960.jpg",
+      title: "The Storming of Tel-el-Kebir",
+      artist: "Alphonse de Neuville",
+      date: "1883",
+      page: "https://commons.wikimedia.org/wiki/File:Tel_El_Kebir1882.jpg",
     },
     sides: [
       {
@@ -1006,13 +1007,13 @@ const allBattles: HistoricalBattle[] = [
   zungeniMountain as HistoricalBattle,
   ulundi as HistoricalBattle,
   // Egypt and the Sudan
-  telElKebir,
-  shaikan,
-  firstElTeb,
-  secondElTeb,
-  abuKlea,
-  khartoum,
-  omdurman,
+  telElKebir as HistoricalBattle,
+  shaikan as HistoricalBattle,
+  firstElTeb as HistoricalBattle,
+  secondElTeb as HistoricalBattle,
+  abuKlea as HistoricalBattle,
+  khartoum as HistoricalBattle,
+  omdurman as HistoricalBattle,
 ];
 
 const schedule = allBattles.filter((b) => !HIDDEN_CAMPAIGNS.has(b.campaign));

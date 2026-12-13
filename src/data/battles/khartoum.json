@@ -1,0 +1,404 @@
+{
+  "id": "khartoum",
+  "name": "Khartoum",
+  "date": "26 January 1885",
+  "campaign": "egypt-sudan",
+  "art": {
+    "src": "/art/george-william-joy-1844-1925-general-gordon-s-last-stand-leeag-pa-1920-0274-leeds-art-gallery-960.jpg",
+    "title": "General Gordon's Last Stand",
+    "artist": "George William Joy",
+    "date": "1893",
+    "page": "https://commons.wikimedia.org/wiki/File:George_William_Joy_(1844-1925)_-_General_Gordon%27s_Last_Stand_-_LEEAG.PA.1920.0274_-_Leeds_Art_Gallery.jpg",
+    "focus": "40% 30%"
+  },
+  "sides": {
+    "Egyptian": {
+      "commander": "Charles Gordon",
+      "portrait": {
+        "src": "/portraits/charles-george-gordon-by-julia-abercromby-250.jpg",
+        "title": "Charles Gordon",
+        "artist": "Julia Abercromby",
+        "page": "https://commons.wikimedia.org/wiki/File:Charles_George_Gordon_by_Julia_Abercromby.jpg",
+        "focus": "50% 30%"
+      }
+    },
+    "Mahdist": {
+      "commander": "Muhammad Ahmad",
+      "portrait": {
+        "src": "/portraits/muhammad-ahmad-al-mahdi-250.jpg",
+        "title": "Muhammad Ahmad, the Mahdi",
+        "artist": "unknown engraver",
+        "page": "https://commons.wikimedia.org/wiki/File:Muhammad_Ahmad_al-Mahdi.jpg",
+        "focus": "50% 30%"
+      }
+    }
+  },
+  "summary": "Gordon had held Khartoum against the Mahdi for ten months, the garrison and townspeople starving behind walls and ditches between the two Niles. As the river fell it left a gap in the defences, and before dawn on 26 January the ansar crossed and stormed the city. The garrison was overwhelmed and Gordon killed at his palace; two days later the relief steamers came in sight of the fallen city and turned back.",
+  "sources": [
+    {
+      "label": "Black Powder: Blood on the Nile (Warlord Games), The Victorian Lion: Charles Gordon and the Battle for Khartoum"
+    },
+    {
+      "label": "Siege of Khartoum (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Khartoum"
+    }
+  ],
+  "forces": [
+    {
+      "id": "khartoum-egyptian",
+      "nationId": "nile-egyptian",
+      "name": "Gordon's Defenders",
+      "side": "Egyptian",
+      "summary": "What was left of Gordon's starving garrison, stretched thin round the city's walls and ditches as the Nile fell: Egyptian and Sudanese regulars, bashi-bazouks and a citizen levy, with a handful of guns and a Gardner.",
+      "notes": [
+        "Blood on the Nile rates its troops afresh for each battle: each unit is the list's nearest troop type, with the scenario's ratings where the list offers them. The scenario's stat table gives the exact values.",
+        "Staff Ratings are the scenario's; where it gives none, 8.",
+        "The book divides the garrison into companies of four models, each rated as a full unit for the desperate fight. A company of the 1st Egyptian holds the fort across the Blue Nile, and each regiment keeps one company back as a local reserve.",
+        "The book's names for the garrison's commanders and those of the Mahdist banners are borrowed from modern or famous figures, not the men who fought here, so they're left unnamed. Gordon stays in his palace, unrated: a prize for the Mahdists, not a commander.",
+        "Every player commands Mahdists, competing for victory points: the defenders in a sector are moved by the players not attacking it, and their reserves counter-attack when it suits those players. The guns' gunners soon abandon them: 1 at close range, and a captured gun is abandoned."
+      ],
+      "command": [
+        {
+          "unit": "nle-cinc",
+          "variant": "Average Commander (Staff Rating 8)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "nle-brigade",
+          "name": "1st Egyptian Infantry",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "nle-infantry",
+              "name": "1st Egyptian Infantry, 1st Company",
+              "options": [
+                "steady-infantry",
+                "morale-5-infantry"
+              ]
+            },
+            {
+              "unit": "nle-infantry",
+              "name": "1st Egyptian Infantry, 2nd Company",
+              "options": [
+                "steady-infantry",
+                "morale-5-infantry"
+              ]
+            },
+            {
+              "unit": "nle-infantry",
+              "name": "1st Egyptian Infantry, 3rd Company",
+              "options": [
+                "steady-infantry",
+                "morale-5-infantry"
+              ]
+            },
+            {
+              "unit": "nle-infantry",
+              "name": "1st Egyptian Infantry, 4th Company",
+              "options": [
+                "steady-infantry",
+                "morale-5-infantry"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "nle-brigade",
+          "name": "5th Egyptian Infantry",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "nle-infantry",
+              "name": "5th Egyptian Infantry, 1st Company",
+              "options": [
+                "steady-infantry",
+                "morale-5-infantry"
+              ]
+            },
+            {
+              "unit": "nle-infantry",
+              "name": "5th Egyptian Infantry, 2nd Company",
+              "options": [
+                "steady-infantry",
+                "morale-5-infantry"
+              ]
+            },
+            {
+              "unit": "nle-infantry",
+              "name": "5th Egyptian Infantry, 3rd Company",
+              "options": [
+                "steady-infantry",
+                "morale-5-infantry"
+              ]
+            },
+            {
+              "unit": "nle-infantry",
+              "name": "5th Egyptian Infantry, 4th Company",
+              "options": [
+                "steady-infantry",
+                "morale-5-infantry"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "nle-brigade",
+          "name": "1st Sudanese Infantry",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "nle-sudanese",
+              "name": "1st Sudanese Infantry, 1st Company",
+              "options": [
+                "steady-sudanese",
+                "shooting-1-sudanese"
+              ]
+            },
+            {
+              "unit": "nle-sudanese",
+              "name": "1st Sudanese Infantry, 2nd Company",
+              "options": [
+                "steady-sudanese",
+                "shooting-1-sudanese"
+              ]
+            },
+            {
+              "unit": "nle-sudanese",
+              "name": "1st Sudanese Infantry, 3rd Company",
+              "options": [
+                "steady-sudanese",
+                "shooting-1-sudanese"
+              ]
+            },
+            {
+              "unit": "nle-sudanese",
+              "name": "1st Sudanese Infantry, 4th Company",
+              "options": [
+                "steady-sudanese",
+                "shooting-1-sudanese"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "nle-brigade",
+          "name": "2nd Sudanese Infantry",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "nle-sudanese",
+              "name": "2nd Sudanese Infantry, 1st Company",
+              "options": [
+                "steady-sudanese",
+                "shooting-1-sudanese"
+              ]
+            },
+            {
+              "unit": "nle-sudanese",
+              "name": "2nd Sudanese Infantry, 2nd Company",
+              "options": [
+                "steady-sudanese",
+                "shooting-1-sudanese"
+              ]
+            },
+            {
+              "unit": "nle-sudanese",
+              "name": "2nd Sudanese Infantry, 3rd Company",
+              "options": [
+                "steady-sudanese",
+                "shooting-1-sudanese"
+              ]
+            },
+            {
+              "unit": "nle-sudanese",
+              "name": "2nd Sudanese Infantry, 4th Company",
+              "options": [
+                "steady-sudanese",
+                "shooting-1-sudanese"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "nle-brigade",
+          "name": "Bashi-bazouks",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "nle-bashi-bazouks",
+              "name": "Bashi-bazouks, 1st Company"
+            },
+            {
+              "unit": "nle-bashi-bazouks",
+              "name": "Bashi-bazouks, 2nd Company"
+            },
+            {
+              "unit": "nle-bashi-bazouks",
+              "name": "Bashi-bazouks, 3rd Company"
+            },
+            {
+              "unit": "nle-bashi-bazouks",
+              "name": "Bashi-bazouks, 4th Company"
+            },
+            {
+              "unit": "nle-bashi-bazouks",
+              "name": "Bashi-bazouks, 5th Company"
+            },
+            {
+              "unit": "nle-bashi-bazouks",
+              "name": "Bashi-bazouks, 6th Company"
+            }
+          ]
+        },
+        {
+          "type": "nle-brigade",
+          "name": "Citizen Levy and the Guns",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "nle-levy",
+              "name": "Citizen Levy, 1st Company"
+            },
+            {
+              "unit": "nle-levy",
+              "name": "Citizen Levy, 2nd Company"
+            },
+            {
+              "unit": "nle-field-gun",
+              "name": "20-pounder gun",
+              "options": [
+                "turkish-field-gun"
+              ]
+            },
+            {
+              "unit": "nle-field-gun",
+              "name": "Mountain gun",
+              "options": [
+                "turkish-field-gun"
+              ]
+            },
+            {
+              "unit": "nle-field-gun",
+              "name": "Field gun (1)",
+              "options": [
+                "turkish-field-gun"
+              ]
+            },
+            {
+              "unit": "nle-field-gun",
+              "name": "Field gun (2)",
+              "options": [
+                "turkish-field-gun"
+              ]
+            },
+            {
+              "unit": "nle-field-gun",
+              "name": "Field gun (3)",
+              "options": [
+                "turkish-field-gun"
+              ]
+            },
+            {
+              "unit": "nle-machine-gun",
+              "name": "Gardner machine-gun"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "khartoum-mahdist",
+      "nationId": "nile-mahdist",
+      "name": "The Mahdi's Besiegers",
+      "side": "Mahdist",
+      "summary": "The banners of the Mahdi's army that crossed the falling White Nile in the dark and stormed the city at dawn, racing one another for Gordon's palace.",
+      "notes": [
+        "Blood on the Nile rates its troops afresh for each battle: each unit is the list's nearest troop type, with the scenario's ratings where the list offers them. The scenario's stat table gives the exact values.",
+        "Staff Ratings are the scenario's; where it gives none, 8.",
+        "Each banner is a player's faction, one great mass of spearmen. Units that fall are raised again 12\" behind their banner's front line, at a cost of a victory point a figure.",
+        "Victory points: 50 for capturing Gordon, 30 for killing him, 10 for the fort and 10 for each gun or machine-gun taken, and -10 for a commander not leading his faction from the front.",
+        "The river is rough going, crossed at half speed."
+      ],
+      "portrait": {
+        "src": "/portraits/muhammad-ahmad-al-mahdi-250.jpg",
+        "title": "Muhammad Ahmad, the Mahdi",
+        "artist": "unknown engraver",
+        "page": "https://commons.wikimedia.org/wiki/File:Muhammad_Ahmad_al-Mahdi.jpg",
+        "focus": "50% 30%"
+      },
+      "command": [
+        {
+          "unit": "nlm-cinc",
+          "variant": "Muhammad Ahmad, the Mahdi (Staff Rating 10)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "nlm-brigade",
+          "name": "Green Banner",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "nlm-spearmen",
+              "name": "Green Banner (120 figures)"
+            }
+          ]
+        },
+        {
+          "type": "nlm-brigade",
+          "name": "Red Banner",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "nlm-spearmen",
+              "name": "Red Banner (60 figures)"
+            }
+          ]
+        },
+        {
+          "type": "nlm-brigade",
+          "name": "Blue Banner",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "nlm-spearmen",
+              "name": "Blue Banner (60 figures)"
+            }
+          ]
+        },
+        {
+          "type": "nlm-brigade",
+          "name": "Black Banner",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "nlm-spearmen",
+              "name": "Black Banner (60 figures)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
