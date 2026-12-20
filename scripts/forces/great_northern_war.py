@@ -1168,7 +1168,143 @@ def kliszow():
                                       "url": TACITUS + "kliszow-saxons.htm"}]
 
 
-FORCES = {"narva": narva, "kliszow": kliszow, "holowczyn": holowczyn, "lesnaya": lesnaya, "poltava": poltava}
+
+# ─── Fraustadt, 13 February 1706 ──────────────────────────────────────────────────────────────────────────────
+
+FRAUSTADT_SV = ("Swedish Wikipedia's account (after Sjöström's Fraustadt 1706) gives both armies battalion by battalion "
+                "and squadron by squadron, with their commanders; tacitus.nu's order of battle agrees.")
+
+
+def fraustadt():
+    swedes = force(
+        "fraustadt-swedish", S, "Rehnskiöld's Corps", SW,
+        "The 9,400 men Rehnskiöld had to watch Poland's western border while the king shut the Russians up in "
+        "Grodno: twelve battalions with squadrons of horse between them in the centre, and the dragoons on the "
+        "wings. Outnumbered two to one, he lured Schulenburg onto open ground, broke through his centre and swung "
+        "the dragoons round both flanks.",
+        general(S, "Carl Gustaf Rehnskiöld", 8),
+        [bde(S, "Mardefelt's right of the centre", "Arvid Axel Mardefelt", 8, [
+            u(S.infantry, "Närke-Värmland Regiment (1)"),
+            u(S.horse, "North Scanian Cavalry (1)"),
+            u(S.infantry, "Närke-Värmland Regiment (2)"),
+            u(S.horse, "North Scanian Cavalry (2)"),
+            *many(3, S.infantry, "Södermanland Regiment"),
+            *many(2, S.infantry, "Kronoberg Regiment"),
+        ]),
+         bde(S, "Sparre's left of the centre", "Axel Sparre", 8, [
+             *many(3, S.infantry, "Västmanland Regiment"),
+             u(S.horse, "Nyland Cavalry"),
+             u(S.infantry, "Västerbotten Regiment (1)"),
+             u(S.horse, "The Adelsfana"),
+             u(S.infantry, "Västerbotten Regiment (2)"),
+         ]),
+         bde(S, "Krassow's dragoons, the right", "Ernst Detlof von Krassow", 8, [
+             u(S.dragoons, "Life Dragoons"),
+             u(S.dragoons, "Bremen Dragoons"),
+             u(S.dragoons, "Pomeranian Dragoons"),
+             u(S.dragoons, "The Vlach Regiment"),
+         ]),
+         bde(S, "Hummerhielm's dragoons, the left", "Alexander Hummerhielm", 8, [
+             u(S.dragoons, "Scanian Dragoons"),
+             u(S.dragoons, "Verden Dragoons"),
+         ])],
+        SWEDISH_TROOPS + " The Vlach light horse are Swedish Dragoons: the list has no light cavalry.",
+        notes=[FRAUSTADT_SV + " One unit to each battalion and regiment of horse; the North Scanian Cavalry's eight "
+               "squadrons stood in two bodies, each beside a Närke-Värmland battalion.",
+               "Mardefelt and Sparre led the two halves of the centre; Kronoberg's two battalions in the middle are "
+               "with Mardefelt here. The Pomeranian Dragoons' squadrons were spread behind the line, most of them "
+               "behind the centre.",
+               "There were no Swedish guns at Fraustadt.",
+               "The Swedish Infantry and Horse are a little more than the list's shares, the Horse more than it allows "
+               "beside the dragoons: as Rehnskiöld's corps was."])
+
+    saxons = force(
+        "fraustadt-saxon", A, "Schulenburg's Saxons", "Saxon",
+        "The 13,700 Saxons Schulenburg led out of Saxony to crush Rehnskiöld before he could rejoin the king: "
+        "nineteen battalions, Saxon, French and Swiss, drawn up behind chevaux de frise between two villages, with "
+        "32 guns, and two corps of horse on the flanks. The horse fled almost without fighting, the line was "
+        "surrounded, and thousands were taken.",
+        general(A, "Johann Matthias von der Schulenburg", 7),
+        [bde(A, "Droste's first infantry corps", "Johann Eberhard von Droste", 7, [
+            *many(3, A.infantry, "Leibgarde zu Fuss"),
+            u(A.grenadiers, "Leibgarde zu Fuss, grenadier battalion"),
+            u(A.grenadiers, "Joyeuse's French grenadiers"),
+            *many(2, A.infantry, "Malleraque's Swiss"),
+            u(A.infantry, "Kurprinz Regiment (1st battalion)"),
+            u(A.infantry, "Droste's battalion"),
+            u(A.infantry, "Reibnitz's battalion"),
+            *many(2, A.artillery, "Saxon guns"),
+        ]),
+         bde(A, "Zeidler's second infantry corps", "Hans Karl Dietrich von Zeidler", 7, [
+             *many(2, A.infantry, "Queen's Regiment"),
+             u(A.infantry, "Kurprinz Regiment (2nd battalion)"),
+             *many(2, A.infantry, "Fürstenberg's Regiment"),
+             u(A.infantry, "Venediger's battalion"),
+             u(A.infantry, "Biron's battalion"),
+             u(A.infantry, "Reuss's battalion"),
+             u(A.infantry, "Wostromirsky's battalion"),
+             *many(2, A.artillery, "More Saxon guns"),
+         ]),
+         bde(A, "The first corps of horse", "Christian Siegmund von Plötz", 7, [
+             u(A.cuirassiers, "Chevaliergarde and Garde du Corps"),
+             u(A.dragoons, "Bayreuth's Dragoons"),
+             u(A.cuirassiers, "Cuirassier recruits"),
+             u(A.dragoons, "Fürstenberg's Dragoons"),
+             u(A.dragoons, "Wrangel's Dragoons"),
+         ]),
+         bde(A, "Dünewald's second corps of horse", "Ludwig von Dünewald", 7, [
+             u(A.cuirassiers, "Beust's Cuirassiers"),
+             u(A.dragoons, "Dünewald's Dragoons"),
+             u(A.dragoons, "Goltz's Dragoons"),
+             u(A.dragoons, "Jordan's Dragoons"),
+             u(A.dragoons, "Flemming's Dragoons"),
+             u(A.dragoons, "Winckel's dragoon recruits"),
+         ])],
+        SAXON_TROOPS + " The French and Guard grenadier battalions are Austrian Grenadiers, the Swiss Austrian "
+        "Regular Infantry.",
+        notes=[FRAUSTADT_SV + " One unit to each battalion and regiment of four squadrons; the Chevaliergarde and "
+               "the Garde du Corps had a squadron each, one unit here.",
+               "Schulenburg, wounded, got only part of his foot away: every commander is rated 7. Lützelburg led the "
+               "first corps of horse with Plötz. Swedish Wikipedia and tacitus.nu differ over whether Goltz's "
+               "Dragoons stood in the first corps of horse or the second: they are in the second here.",
+               "32 guns: four units, two with each infantry corps.",
+               "The Saxon horse had more cuirassiers and dragoons than the list's shares."],
+        flag=SAXONY)
+
+    russians = force(
+        "fraustadt-russian", R, "The Russian Auxiliary Corps", "Saxon",
+        "The ten battalions of Russians Peter had lent Augustus, 6,300 men, on Schulenburg's left by Röhrsdorf, told "
+        "to turn their green coats inside out to look like Saxons. Rehnskiöld led the attack on them himself; the "
+        "North Scanian horse broke in through the chevaux de frise behind Närke-Värmland, and few Russians were given "
+        "quarter.",
+        general(R, "Georg Günther von der Goltz", 7),
+        [bde(R, "The Russian line", None, 6, [
+            *many(3, R.infantry, "Patkul's Regiment"),
+            u(R.garrison, "Cadeus's Streltsy"),
+            u(R.infantry, "Holstein's battalion"),
+            u(R.infantry, "Bilits's battalion"),
+            u(R.infantry, "Belling's battalion"),
+            u(R.infantry, "Schöpping's battalion"),
+            u(R.infantry, "Gulits's battalion"),
+            u(R.infantry, "Arnstedt's battalion"),
+        ])],
+        RUSSIAN_TROOPS + " The small streltsy battalion is a Russian Garrison Regiment.",
+        notes=[FRAUSTADT_SV + " tacitus.nu's page on the auxiliary corps, after Sjöström, gives the same ten "
+               "battalions; Patkul's three included a grenadier battalion.",
+               "Five battalions stood in the front line, three in reserve and two facing Röhrsdorf; the sources don't "
+               "say which, so they are one brigade, rated 6 for how quickly it was overrun.",
+               "A corps of foot alone has more Russian Infantry than the list's share."],
+        flag=RUSSIA)
+    return [swedes, saxons, russians], [
+        wiki_source("Slaget vid Fraustadt", "sv"),
+        {"label": "Swedish Uniforms in the Battle of Fraustadt (tacitus.nu)", "url": TACITUS + "fraustadt-swedes.htm"},
+        {"label": "Saxon Uniforms in the Battle of Fraustadt (tacitus.nu)", "url": TACITUS + "fraustadt-saxons.htm"},
+        {"label": "Russian Auxiliary Corps in Saxon Service 1704-1706 (tacitus.nu)",
+         "url": TACITUS + "russian-auxiliaries.htm"}]
+
+
+FORCES = {"narva": narva, "kliszow": kliszow, "fraustadt": fraustadt, "holowczyn": holowczyn, "lesnaya": lesnaya,
+          "poltava": poltava}
 
 if __name__ == "__main__":
     PUBLIC.mkdir(parents=True, exist_ok=True)

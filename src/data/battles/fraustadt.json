@@ -30,21 +30,461 @@
     {
       "label": "Battle of Fraustadt (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Battle_of_Fraustadt"
-    }
-  ],
-  "forces": [],
-  "toCome": [
-    {
-      "side": "Swedish",
-      "name": "Rehnskiöld's corps",
-      "summary": "9,400 Swedes, more than half of them cavalry.",
-      "flag": "/flags/sweden.svg"
     },
     {
+      "label": "Slaget vid Fraustadt (Swedish Wikipedia)",
+      "url": "https://sv.wikipedia.org/wiki/Slaget_vid_Fraustadt"
+    },
+    {
+      "label": "Swedish Uniforms in the Battle of Fraustadt (tacitus.nu)",
+      "url": "https://tacitus.nu/gnw/battles/fraustadt-swedes.htm"
+    },
+    {
+      "label": "Saxon Uniforms in the Battle of Fraustadt (tacitus.nu)",
+      "url": "https://tacitus.nu/gnw/battles/fraustadt-saxons.htm"
+    },
+    {
+      "label": "Russian Auxiliary Corps in Saxon Service 1704-1706 (tacitus.nu)",
+      "url": "https://tacitus.nu/gnw/battles/russian-auxiliaries.htm"
+    }
+  ],
+  "forces": [
+    {
+      "id": "fraustadt-swedish",
+      "nationId": "swedish-1700",
+      "name": "Rehnskiöld's Corps",
+      "side": "Swedish",
+      "summary": "The 9,400 men Rehnskiöld had to watch Poland's western border while the king shut the Russians up in Grodno: twelve battalions with squadrons of horse between them in the centre, and the dragoons on the wings. Outnumbered two to one, he lured Schulenburg onto open ground, broke through his centre and swung the dragoons round both flanks.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle, one unit to each battalion, or each regiment of horse or dragoons: a Swedish regiment of eight squadrons and a Russian one of five were each some 600 men, as strong as a battalion.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Life Guards are Swedish Guards, the regiments of the line Swedish Infantry; the cavalry regiments are Swedish Horse and the dragoons Swedish Dragoons. The Vlach light horse are Swedish Dragoons: the list has no light cavalry.",
+        "Swedish Wikipedia's account (after Sjöström's Fraustadt 1706) gives both armies battalion by battalion and squadron by squadron, with their commanders; tacitus.nu's order of battle agrees. One unit to each battalion and regiment of horse; the North Scanian Cavalry's eight squadrons stood in two bodies, each beside a Närke-Värmland battalion.",
+        "Mardefelt and Sparre led the two halves of the centre; Kronoberg's two battalions in the middle are with Mardefelt here. The Pomeranian Dragoons' squadrons were spread behind the line, most of them behind the centre.",
+        "There were no Swedish guns at Fraustadt.",
+        "The Swedish Infantry and Horse are a little more than the list's shares, the Horse more than it allows beside the dragoons: as Rehnskiöld's corps was."
+      ],
+      "portrait": {
+        "src": "/portraits/carl-gustaf-rehnskiold-250.jpg",
+        "title": "Field Marshal Carl Gustaf Rehnskiöld",
+        "artist": "unknown",
+        "page": "https://commons.wikimedia.org/wiki/File:Carl_Gustaf_Rehnski%C3%B6ld.PNG",
+        "focus": "50% 20%"
+      },
+      "command": [
+        {
+          "unit": "lks-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Carl Gustaf Rehnskiöld"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lks-brigade",
+          "name": "Mardefelt's right of the centre",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Arvid Axel Mardefelt"
+          },
+          "units": [
+            {
+              "unit": "lks-infantry",
+              "name": "Närke-Värmland Regiment (1)"
+            },
+            {
+              "unit": "lks-horse",
+              "name": "North Scanian Cavalry (1)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Närke-Värmland Regiment (2)"
+            },
+            {
+              "unit": "lks-horse",
+              "name": "North Scanian Cavalry (2)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Södermanland Regiment (1)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Södermanland Regiment (2)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Södermanland Regiment (3)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Kronoberg Regiment (1)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Kronoberg Regiment (2)"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "Sparre's left of the centre",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Axel Sparre"
+          },
+          "units": [
+            {
+              "unit": "lks-infantry",
+              "name": "Västmanland Regiment (1)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Västmanland Regiment (2)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Västmanland Regiment (3)"
+            },
+            {
+              "unit": "lks-horse",
+              "name": "Nyland Cavalry"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Västerbotten Regiment (1)"
+            },
+            {
+              "unit": "lks-horse",
+              "name": "The Adelsfana"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Västerbotten Regiment (2)"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "Krassow's dragoons, the right",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Ernst Detlof von Krassow"
+          },
+          "units": [
+            {
+              "unit": "lks-dragoons",
+              "name": "Life Dragoons"
+            },
+            {
+              "unit": "lks-dragoons",
+              "name": "Bremen Dragoons"
+            },
+            {
+              "unit": "lks-dragoons",
+              "name": "Pomeranian Dragoons"
+            },
+            {
+              "unit": "lks-dragoons",
+              "name": "The Vlach Regiment"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "Hummerhielm's dragoons, the left",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Alexander Hummerhielm"
+          },
+          "units": [
+            {
+              "unit": "lks-dragoons",
+              "name": "Scanian Dragoons"
+            },
+            {
+              "unit": "lks-dragoons",
+              "name": "Verden Dragoons"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fraustadt-saxon",
+      "nationId": "austrian-1700",
+      "name": "Schulenburg's Saxons",
       "side": "Saxon",
-      "name": "Schulenburg's Saxons and Russians",
-      "summary": "18,000 to 20,000 Saxons, Germans and Russians, with 32 guns.",
-      "flag": "/flags/saxony.svg"
+      "summary": "The 13,700 Saxons Schulenburg led out of Saxony to crush Rehnskiöld before he could rejoin the king: nineteen battalions, Saxon, French and Swiss, drawn up behind chevaux de frise between two villages, with 32 guns, and two corps of horse on the flanks. The horse fled almost without fighting, the line was surrounded, and thousands were taken.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle, one unit to each battalion, or each regiment of horse or dragoons: a Swedish regiment of eight squadrons and a Russian one of five were each some 600 men, as strong as a battalion.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Last Argument of Kings has no list for this army. It is built on the Austrian list, the nearest to a German army of the 1700s: its regular foot, cuirassiers and dragoons, Hussars for Polish and Wallachian horse, and the Reichsarmee's Untested upgrade for raw troops. The Saxon and Polish Guards are Austrian Regular Infantry, the Saxon horse Austrian Cuirassiers and Dragoons. The French and Guard grenadier battalions are Austrian Grenadiers, the Swiss Austrian Regular Infantry.",
+        "Swedish Wikipedia's account (after Sjöström's Fraustadt 1706) gives both armies battalion by battalion and squadron by squadron, with their commanders; tacitus.nu's order of battle agrees. One unit to each battalion and regiment of four squadrons; the Chevaliergarde and the Garde du Corps had a squadron each, one unit here.",
+        "Schulenburg, wounded, got only part of his foot away: every commander is rated 7. Lützelburg led the first corps of horse with Plötz. Swedish Wikipedia and tacitus.nu differ over whether Goltz's Dragoons stood in the first corps of horse or the second: they are in the second here.",
+        "32 guns: four units, two with each infantry corps.",
+        "The Saxon horse had more cuirassiers and dragoons than the list's shares."
+      ],
+      "flag": "/flags/saxony.svg",
+      "command": [
+        {
+          "unit": "lka-cinc",
+          "variant": "Poor Commander (Staff Rating 7)",
+          "name": "Johann Matthias von der Schulenburg"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lka-brigade",
+          "name": "Droste's first infantry corps",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Johann Eberhard von Droste"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Leibgarde zu Fuss (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Leibgarde zu Fuss (2)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Leibgarde zu Fuss (3)"
+            },
+            {
+              "unit": "lka-grenadiers",
+              "name": "Leibgarde zu Fuss, grenadier battalion"
+            },
+            {
+              "unit": "lka-grenadiers",
+              "name": "Joyeuse's French grenadiers"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Malleraque's Swiss (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Malleraque's Swiss (2)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Kurprinz Regiment (1st battalion)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Droste's battalion"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Reibnitz's battalion"
+            },
+            {
+              "unit": "lka-artillery",
+              "name": "Saxon guns (1)"
+            },
+            {
+              "unit": "lka-artillery",
+              "name": "Saxon guns (2)"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "Zeidler's second infantry corps",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Hans Karl Dietrich von Zeidler"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Queen's Regiment (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Queen's Regiment (2)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Kurprinz Regiment (2nd battalion)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Fürstenberg's Regiment (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Fürstenberg's Regiment (2)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Venediger's battalion"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Biron's battalion"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Reuss's battalion"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Wostromirsky's battalion"
+            },
+            {
+              "unit": "lka-artillery",
+              "name": "More Saxon guns (1)"
+            },
+            {
+              "unit": "lka-artillery",
+              "name": "More Saxon guns (2)"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "The first corps of horse",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Christian Siegmund von Plötz"
+          },
+          "units": [
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Chevaliergarde and Garde du Corps"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Bayreuth's Dragoons"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Cuirassier recruits"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Fürstenberg's Dragoons"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Wrangel's Dragoons"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "Dünewald's second corps of horse",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Ludwig von Dünewald"
+          },
+          "units": [
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Beust's Cuirassiers"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Dünewald's Dragoons"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Goltz's Dragoons"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Jordan's Dragoons"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Flemming's Dragoons"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Winckel's dragoon recruits"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fraustadt-russian",
+      "nationId": "russian-1700",
+      "name": "The Russian Auxiliary Corps",
+      "side": "Saxon",
+      "summary": "The ten battalions of Russians Peter had lent Augustus, 6,300 men, on Schulenburg's left by Röhrsdorf, told to turn their green coats inside out to look like Saxons. Rehnskiöld led the attack on them himself; the North Scanian horse broke in through the chevaux de frise behind Närke-Värmland, and few Russians were given quarter.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle, one unit to each battalion, or each regiment of horse or dragoons: a Swedish regiment of eight squadrons and a Russian one of five were each some 600 men, as strong as a battalion.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Preobrazhensky and Semyonovsky regiments are Russian Guards, the other foot Russian Infantry, who may take the list's Pike upgrade; the horse grenadiers and the General's Squadron are Horse Guards, as the list allows. The small streltsy battalion is a Russian Garrison Regiment.",
+        "The list wants a Staff Rating 7 and a 6 among the Russian commanders, and no more than two 8s: the ratings here are for how each did, so a force may break that rule.",
+        "Swedish Wikipedia's account (after Sjöström's Fraustadt 1706) gives both armies battalion by battalion and squadron by squadron, with their commanders; tacitus.nu's order of battle agrees. tacitus.nu's page on the auxiliary corps, after Sjöström, gives the same ten battalions; Patkul's three included a grenadier battalion.",
+        "Five battalions stood in the front line, three in reserve and two facing Röhrsdorf; the sources don't say which, so they are one brigade, rated 6 for how quickly it was overrun.",
+        "A corps of foot alone has more Russian Infantry than the list's share."
+      ],
+      "flag": "/flags/russia.svg",
+      "command": [
+        {
+          "unit": "lkr-cinc",
+          "variant": "Poor Commander (Staff Rating 7)",
+          "name": "Georg Günther von der Goltz"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkr-brigade",
+          "name": "The Russian line",
+          "commander": {
+            "variant": "Idiot Commander (Staff Rating 6)"
+          },
+          "units": [
+            {
+              "unit": "lkr-infantry",
+              "name": "Patkul's Regiment (1)"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Patkul's Regiment (2)"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Patkul's Regiment (3)"
+            },
+            {
+              "unit": "lkr-garrison",
+              "name": "Cadeus's Streltsy"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Holstein's battalion"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Bilits's battalion"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Belling's battalion"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Schöpping's battalion"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Gulits's battalion"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Arnstedt's battalion"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
