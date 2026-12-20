@@ -2083,7 +2083,47 @@ def napue():
                "beaten on the flanks.",
                "More Swedish Horse than the list allows beside one regiment of dragoons: as Armfeldt's army was."],
         missing=[("Nine men of the Adelsfana", "too few for a unit")])
-    return [swedes], [wiki_source("Slaget vid Storkyro", "sv"), wiki_source("Napuen taistelu", "fi")]
+
+    russians = force(
+        "napue-russian", R, "Golitsyn's Army", RU,
+        "The army Golitsyn led north into Ostrobothnia in the winter of 1714 to finish Armfeldt: 5,588 foot, two "
+        "brigades of dragoons with Menshikov's General's Squadron, 2,907 men, and Frolov's Don Cossacks. It went "
+        "round the Swedish flank through the frozen forest, and was attacked before it had formed; the left gave "
+        "ground, but the second line of foot held, the dragoons in the third line came in on the Swedish flank, and "
+        "dismounted dragoons from Kuivila fell on the Swedish rear.",
+        general(R, "Mikhail Golitsyn", 8),
+        [bde(R, "Buturlin's foot", "Ivan Buturlin", 8, [
+            u(R.infantry, "Bils's Grenadier Regiment"),
+            *many(4, R.infantry, "Composite battalion"),
+            u(R.artillery, "Eight regimental guns"),
+        ]),
+         bde(R, "Chernyshev's foot", "Grigory Chernyshev", 8, [
+             u(R.infantry, "Ostafyev's Velikiye Luki Regiment"),
+             *many(4, R.infantry, "Composite battalion"),
+         ]),
+         bde(R, "Chekin's dragoons", "Chekin", 8, [
+             *many(4, R.dragoons, "Dragoon regiment"),
+         ]),
+         bde(R, "Chernetsov's dragoons", "Chernetsov", 8, [
+             *many(3, R.dragoons, "Dragoon regiment"),
+             u(R.horse_guards, "Menshikov's General's Squadron"),
+         ]),
+         bde(R, "Frolov's Don Cossacks", "Vasily Frolov", 8, [
+             *many(2, R.cossacks, "Don Cossacks"),
+         ])],
+        RUSSIAN_TROOPS,
+        notes=["Russian Wikipedia, after Lapshov's study of the battle, gives the foot under Buturlin and Chernyshev "
+               "as the Grenadier Regiment, the Velikiye Luki Regiment and eight composite battalions from other "
+               "regiments, 5,588 men; Chekin's brigade of four regiments of dragoons and Chernetsov's of three with "
+               "the General's Squadron, 2,907; six regiments of Don Cossacks, 1,000 to 1,600; and 12 light guns. It "
+               "doesn't name the dragoon regiments.",
+               "One unit to each regiment of foot, each composite battalion and each regiment of dragoons, and to "
+               "each 600 or so Cossacks. Swedish Wikipedia has eight battalions in two lines, five and three, with "
+               "the dragoons behind: the split of the foot between Buturlin and Chernyshev is ours.",
+               "Eight guns went with the foot, two with each dragoon brigade: one unit, with the foot."],
+        missing=[("Four light guns with the dragoons", "too few for a unit")])
+    return [swedes, russians], [wiki_source("Slaget vid Storkyro", "sv"), wiki_source("Napuen taistelu", "fi"),
+                                wiki_source("Битва при Лапполе", "ru")]
 
 
 
