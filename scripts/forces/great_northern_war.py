@@ -153,7 +153,8 @@ def force(fid, L, name, side, summary, command, brigades, troops, notes=(), miss
     return d
 
 
-WIKIPEDIAS = {"en": "Wikipedia", "sv": "Swedish Wikipedia", "ru": "Russian Wikipedia", "fi": "Finnish Wikipedia"}
+WIKIPEDIAS = {"en": "Wikipedia", "sv": "Swedish Wikipedia", "ru": "Russian Wikipedia", "fi": "Finnish Wikipedia",
+              "de": "German Wikipedia"}
 
 
 def wiki_source(title, lang="en"):
@@ -2018,10 +2019,149 @@ def napue():
     return [swedes], [wiki_source("Slaget vid Storkyro", "sv"), wiki_source("Napuen taistelu", "fi")]
 
 
+
+# ─── Stresow, 16 November 1715 ────────────────────────────────────────────────────────────────────────────────
+
+STRESOW_TACITUS = ("tacitus.nu's account (after the Swedish and Danish General Staffs' histories and Voges) gives "
+                   "the allied camp battalion by battalion, coloured by nation, and what is known of the Swedes.")
+PRUSSIAN_TROOPS = (STAND_IN + " The grenadier battalions are Austrian Grenadiers, the Gens d'Armes Austrian "
+                   "Cuirassiers and the horse grenadiers Austrian Dragoons.")
+
+
+def stresow():
+    swedes = force(
+        "stresow-swedish", S, "Charles XII's Rügen Force", SW,
+        "Charles XII's last battle, and the only one he lost leading his army himself. Riding to Stresow with the "
+        "cavalry of the Rügen garrison, he found the allies already dug in, and waited for his two battalions and "
+        "eight guns. At three in the morning they went in at a single point, as at Narva, with twenty squadrons "
+        "behind them. The foot got over the breastwork twice and were thrown back twice; the horse beat off the "
+        "allied squadrons, but the king was shot in the chest, and Strömfelt led them away.",
+        general(S, "Charles XII", CHARLES),
+        [bde(S, "The foot and guns", None, 8, [
+            u(S.infantry, "Jönköping Regiment"),
+            u(S.infantry, "Bremen Regiment"),
+            u(S.artillery, "Eight guns"),
+        ]),
+         bde(S, "Grothusen's horse", "Christian Albrecht von Grothusen", 8, [
+             u(S.horse, "Holstein Cavalry"),
+             u(S.dragoons, "Holstein Dragoon Guard"),
+             u(S.dragoons, "Bassewitz's Dragoons"),
+             u(S.dragoons, "Vietinghoff's and the Bender Dragoons"),
+         ])],
+        SWEDISH_TROOPS,
+        notes=[STRESOW_TACITUS + " No Swedish order of battle survives: two battalions, about 750 men, and 20 "
+               "squadrons, 1,200 to 2,200.",
+               "The Swedish General Staff put the Pomeranian and Bremen battalions in the attack; the Danish General "
+               "Staff says the Pomeranians weren't on Rügen, and the Jönköping Regiment certainly fought, so it "
+               "stands here for them. Both battalions may have been made up from several regiments.",
+               "The horse are the five regiments the Swedish General Staff names, 1,926 men in June, one unit to "
+               "each, with the small Vietinghoff's and Bender regiments together. The Drabant Corps rode with the "
+               "king, who was saved by them.",
+               "Grothusen, the cavalry general, was killed; so were Major General Bassewitz and Colonel Düring. "
+               "The sources don't name who led the foot.",
+               "More horse than foot, and a unit of guns with only two battalions, against the list's rules: as "
+               "the Rügen force was."],
+        missing=[("The rest of the Rügen garrison, some 2,000 men", "guarding the beaches across the island")])
+
+    prussians = force(
+        "stresow-prussian", A, "The Prussians", "Prussian",
+        "Ten of the 24 battalions in the camp, among them five battalions of grenadiers made up for the campaign "
+        "from the grenadier companies of several regiments, and Leopold of Anhalt-Dessau over the whole allied "
+        "army. When the Danes beat off the Swedish foot he kept his own reserve back: the Jutlanders had done the "
+        "work alone, and should have the glory alone. A Prussian squadron of the Gens d'Armes and two of horse "
+        "grenadiers rode out to take the Swedes in the flank, and lost heavily.",
+        general(A, "Leopold of Anhalt-Dessau", 8),
+        [bde(A, "Grumbkow's grenadiers", "Friedrich Wilhelm von Grumbkow", 8, [
+            u(A.grenadiers, "Prince of Holstein's grenadier battalion"),
+            u(A.grenadiers, "Sydow's grenadier battalion"),
+            u(A.grenadiers, "Billerbeck's grenadier battalion"),
+            u(A.grenadiers, "Barleben's grenadier battalion"),
+            u(A.grenadiers, "Reinch's grenadier battalion"),
+        ]),
+         bde(A, "Borcke's foot", "Adrian Bernhard von Borcke", 8, [
+             u(A.infantry, "Alt-Dönhoff Regiment"),
+             u(A.infantry, "Jung-Dohna Regiment"),
+             u(A.infantry, "Kamecke's Regiment"),
+             u(A.infantry, "Anhalt-Dessau's Regiment"),
+             u(A.infantry, "Prince Albrecht's Regiment"),
+         ]),
+         bde(A, "Hacqueborn's horse", "Hacqueborn", 8, [
+             u(A.cuirassiers, "Gens d'Armes (one squadron)"),
+             u(A.dragoons, "Derfflinger's Horse Grenadiers (two squadrons)"),
+         ])],
+        PRUSSIAN_TROOPS,
+        notes=[STRESOW_TACITUS + " One unit to each battalion, and to each regiment's squadrons.",
+               "The brigades are those of the planned order of battle, in which Grumbkow had the five grenadier "
+               "battalions and Borcke five of foot; in the camp the battalions stood mixed with the Danes and Saxons.",
+               "Only the five squadrons that fought are here: the rest of the horse was still landing.",
+               "The grenadiers are far beyond the list's share, and there is one Staff Rating 8 more than it "
+               "allows: the allies won."],
+        missing=[("The rest of the Prussian horse, 25 squadrons", "still coming ashore"),
+                 ("200 Saxons and Prussians detached in front of the camp", "too few for a unit")],
+        flag=PRUSSIA)
+
+    danes = force(
+        "stresow-danish", A, "The Danes and Norwegians", "Prussian",
+        "Ten battalions of Danes and Norwegians, and the 26 regimental guns of the Danish army, placed between the "
+        "battalions of the camp. The Swedish foot came at the Jutland Regiment, which wavered for a moment, then "
+        "recovered and with the Norwegian Enlisted Regiment and Prince Carl's beside it drove them back twice: "
+        "almost all the allied foot's losses were the Jutlanders', their colonel and major among them.",
+        general(A, "Franz Joachim von Dewitz", 8),
+        [bde(A, "Sponeck's brigade", "Sponeck", 8, [
+            u(A.grenadiers, "Grenadier Corps"),
+            u(A.grenadiers, "Foot Guards"),
+            u(A.infantry, "Prince George's Regiment"),
+            u(A.infantry, "Trondhjem Regiment"),
+            u(A.infantry, "Oldenburg Regiment"),
+            u(A.infantry, "Queen's Life Regiment"),
+        ]),
+         bde(A, "Brockdorff's brigade", "Brockdorff", 8, [
+             u(A.infantry, "Norwegian Enlisted Regiment"),
+             u(A.infantry, "Jutland Regiment"),
+             u(A.infantry, "Prince Carl's Regiment"),
+             u(A.infantry, "Funen Regiment"),
+         ]),
+         bde(A, "The guns", "Archot", 8, [
+             *many(3, A.artillery, "Danish regimental guns"),
+         ])],
+        DANISH_TROOPS,
+        notes=[STRESOW_TACITUS + " One unit to each battalion; 26 guns, three units.",
+               "Dewitz, the senior Danish general, led all the allied horse; he has the Danes here. In the planned "
+               "order of battle Sponeck had six Danish and Norwegian battalions in the first line and Brockdorff four "
+               "in the second; tacitus.nu doesn't say which, and the split is ours.",
+               "No Danish horse fought: it was still landing, so the force is all foot and guns, with more Regular "
+               "Infantry than the list allows, and one Staff Rating 8 too many."],
+        missing=[("The Danish horse, 18 squadrons", "still coming ashore")],
+        flag=DENMARK)
+
+    saxons = force(
+        "stresow-saxon", A, "The Saxons", "Prussian",
+        "Four Saxon battalions under the Prince of Württemberg, with General von Wilcken over the allied foot, and "
+        "two squadrons of the Ansbach-Flemming Dragoons that rode out with the Prussians against the Swedish "
+        "flank and lost 36 men.",
+        general(A, "Wilcken", 8),
+        [bde(A, "Württemberg's brigade", "Prince of Württemberg", 8, [
+            u(A.infantry, "Kavanagh's Regiment"),
+            u(A.infantry, "Queen's Regiment"),
+            u(A.infantry, "Kurprinz Regiment"),
+            u(A.infantry, "Weissenfels's Regiment"),
+            u(A.dragoons, "Ansbach-Flemming Dragoons (two squadrons)"),
+        ])],
+        SAXON_TROOPS,
+        notes=[STRESOW_TACITUS + " One unit to each battalion, and one to the two squadrons.",
+               "Wilcken commanded all the allied foot on Rügen; he has the Saxons here.",
+               "Four battalions and two squadrons: more Regular Infantry than the list's half."],
+        flag=SAXONY)
+    return [swedes, prussians, danes, saxons], [
+        {"label": "Battle of Stresow 1715 (tacitus.nu)", "url": TACITUS + "stresow.htm"},
+        wiki_source("Schlacht bei Stresow", "de")]
+
+
 FORCES = {"narva": narva, "duna": duna, "erastfer": erastfer, "kliszow": kliszow, "hummelshof": hummelshof,
           "pultusk-1703": pultusk, "gemauerthof": gemauerthof, "fraustadt": fraustadt, "kalisz": kalisz,
           "holowczyn": holowczyn, "malatitze": malatitze, "lesnaya": lesnaya, "poltava": poltava,
-          "helsingborg": helsingborg, "gadebusch": gadebusch, "napue": napue}
+          "helsingborg": helsingborg, "gadebusch": gadebusch, "napue": napue,
+          "stresow": stresow}
 
 if __name__ == "__main__":
     PUBLIC.mkdir(parents=True, exist_ok=True)

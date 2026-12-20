@@ -37,21 +37,392 @@
     {
       "label": "Battle of Stresow (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Battle_of_Stresow"
-    }
-  ],
-  "forces": [],
-  "toCome": [
-    {
-      "side": "Swedish",
-      "name": "Charles XII's Rügen garrison",
-      "summary": "About 2,000 Swedes, with 8 guns.",
-      "flag": "/flags/sweden.svg"
     },
     {
+      "label": "Battle of Stresow 1715 (tacitus.nu)",
+      "url": "https://tacitus.nu/gnw/battles/stresow.htm"
+    },
+    {
+      "label": "Schlacht bei Stresow (German Wikipedia)",
+      "url": "https://de.wikipedia.org/wiki/Schlacht_bei_Stresow"
+    }
+  ],
+  "forces": [
+    {
+      "id": "stresow-swedish",
+      "nationId": "swedish-1700",
+      "name": "Charles XII's Rügen Force",
+      "side": "Swedish",
+      "summary": "Charles XII's last battle, and the only one he lost leading his army himself. Riding to Stresow with the cavalry of the Rügen garrison, he found the allies already dug in, and waited for his two battalions and eight guns. At three in the morning they went in at a single point, as at Narva, with twenty squadrons behind them. The foot got over the breastwork twice and were thrown back twice; the horse beat off the allied squadrons, but the king was shot in the chest, and Strömfelt led them away.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle, one unit to each battalion, or each regiment of horse or dragoons: a Swedish regiment of eight squadrons and a Russian one of five were each some 600 men, as strong as a battalion.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Life Guards are Swedish Guards, the regiments of the line Swedish Infantry; the cavalry regiments are Swedish Horse and the dragoons Swedish Dragoons.",
+        "tacitus.nu's account (after the Swedish and Danish General Staffs' histories and Voges) gives the allied camp battalion by battalion, coloured by nation, and what is known of the Swedes. No Swedish order of battle survives: two battalions, about 750 men, and 20 squadrons, 1,200 to 2,200.",
+        "The Swedish General Staff put the Pomeranian and Bremen battalions in the attack; the Danish General Staff says the Pomeranians weren't on Rügen, and the Jönköping Regiment certainly fought, so it stands here for them. Both battalions may have been made up from several regiments.",
+        "The horse are the five regiments the Swedish General Staff names, 1,926 men in June, one unit to each, with the small Vietinghoff's and Bender regiments together. The Drabant Corps rode with the king, who was saved by them.",
+        "Grothusen, the cavalry general, was killed; so were Major General Bassewitz and Colonel Düring. The sources don't name who led the foot.",
+        "More horse than foot, and a unit of guns with only two battalions, against the list's rules: as the Rügen force was."
+      ],
+      "portrait": {
+        "src": "/portraits/copy-charles-xii-nationalmuseum-17886-250.jpg",
+        "title": "Charles XII, King of Sweden",
+        "artist": "workshop of Hyacinthe Rigaud",
+        "page": "https://commons.wikimedia.org/wiki/File:Copy_Charles_XII_-_Nationalmuseum_-_17886.png",
+        "focus": "50% 18%",
+        "date": "1715"
+      },
+      "missing": [
+        {
+          "name": "The rest of the Rügen garrison, some 2,000 men",
+          "reason": "guarding the beaches across the island"
+        }
+      ],
+      "command": [
+        {
+          "unit": "lks-cinc",
+          "variant": "King Charles XII (Staff Rating 9, 1700-1718 only)",
+          "name": "Charles XII"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lks-brigade",
+          "name": "The foot and guns",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lks-infantry",
+              "name": "Jönköping Regiment"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Bremen Regiment"
+            },
+            {
+              "unit": "lks-artillery",
+              "name": "Eight guns"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "Grothusen's horse",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Christian Albrecht von Grothusen"
+          },
+          "units": [
+            {
+              "unit": "lks-horse",
+              "name": "Holstein Cavalry"
+            },
+            {
+              "unit": "lks-dragoons",
+              "name": "Holstein Dragoon Guard"
+            },
+            {
+              "unit": "lks-dragoons",
+              "name": "Bassewitz's Dragoons"
+            },
+            {
+              "unit": "lks-dragoons",
+              "name": "Vietinghoff's and the Bender Dragoons"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stresow-prussian",
+      "nationId": "austrian-1700",
+      "name": "The Prussians",
       "side": "Prussian",
-      "name": "Leopold of Anhalt-Dessau's landing force",
-      "summary": "11,500 Prussians, Danes and Saxons, with 26 guns.",
-      "flag": "/flags/prussia.png"
+      "summary": "Ten of the 24 battalions in the camp, among them five battalions of grenadiers made up for the campaign from the grenadier companies of several regiments, and Leopold of Anhalt-Dessau over the whole allied army. When the Danes beat off the Swedish foot he kept his own reserve back: the Jutlanders had done the work alone, and should have the glory alone. A Prussian squadron of the Gens d'Armes and two of horse grenadiers rode out to take the Swedes in the flank, and lost heavily.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle, one unit to each battalion, or each regiment of horse or dragoons: a Swedish regiment of eight squadrons and a Russian one of five were each some 600 men, as strong as a battalion.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Last Argument of Kings has no list for this army. It is built on the Austrian list, the nearest to a German army of the 1700s: its regular foot, cuirassiers and dragoons, Hussars for Polish and Wallachian horse, and the Reichsarmee's Untested upgrade for raw troops. The grenadier battalions are Austrian Grenadiers, the Gens d'Armes Austrian Cuirassiers and the horse grenadiers Austrian Dragoons.",
+        "tacitus.nu's account (after the Swedish and Danish General Staffs' histories and Voges) gives the allied camp battalion by battalion, coloured by nation, and what is known of the Swedes. One unit to each battalion, and to each regiment's squadrons.",
+        "The brigades are those of the planned order of battle, in which Grumbkow had the five grenadier battalions and Borcke five of foot; in the camp the battalions stood mixed with the Danes and Saxons.",
+        "Only the five squadrons that fought are here: the rest of the horse was still landing.",
+        "The grenadiers are far beyond the list's share, and there is one Staff Rating 8 more than it allows: the allies won."
+      ],
+      "portrait": {
+        "src": "/portraits/leopold-i-prince-of-anhalt-dessau-250.jpg",
+        "title": "Leopold I, Prince of Anhalt-Dessau",
+        "artist": "Georg Lisiewski",
+        "page": "https://commons.wikimedia.org/wiki/File:Leopold_I%2C_Prince_of_Anhalt-Dessau.jpeg",
+        "focus": "50% 20%"
+      },
+      "flag": "/flags/prussia.png",
+      "missing": [
+        {
+          "name": "The rest of the Prussian horse, 25 squadrons",
+          "reason": "still coming ashore"
+        },
+        {
+          "name": "200 Saxons and Prussians detached in front of the camp",
+          "reason": "too few for a unit"
+        }
+      ],
+      "command": [
+        {
+          "unit": "lka-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Leopold of Anhalt-Dessau"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lka-brigade",
+          "name": "Grumbkow's grenadiers",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Friedrich Wilhelm von Grumbkow"
+          },
+          "units": [
+            {
+              "unit": "lka-grenadiers",
+              "name": "Prince of Holstein's grenadier battalion"
+            },
+            {
+              "unit": "lka-grenadiers",
+              "name": "Sydow's grenadier battalion"
+            },
+            {
+              "unit": "lka-grenadiers",
+              "name": "Billerbeck's grenadier battalion"
+            },
+            {
+              "unit": "lka-grenadiers",
+              "name": "Barleben's grenadier battalion"
+            },
+            {
+              "unit": "lka-grenadiers",
+              "name": "Reinch's grenadier battalion"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "Borcke's foot",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Adrian Bernhard von Borcke"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Alt-Dönhoff Regiment"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Jung-Dohna Regiment"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Kamecke's Regiment"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Anhalt-Dessau's Regiment"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Prince Albrecht's Regiment"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "Hacqueborn's horse",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Hacqueborn"
+          },
+          "units": [
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Gens d'Armes (one squadron)"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Derfflinger's Horse Grenadiers (two squadrons)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stresow-danish",
+      "nationId": "austrian-1700",
+      "name": "The Danes and Norwegians",
+      "side": "Prussian",
+      "summary": "Ten battalions of Danes and Norwegians, and the 26 regimental guns of the Danish army, placed between the battalions of the camp. The Swedish foot came at the Jutland Regiment, which wavered for a moment, then recovered and with the Norwegian Enlisted Regiment and Prince Carl's beside it drove them back twice: almost all the allied foot's losses were the Jutlanders', their colonel and major among them.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle, one unit to each battalion, or each regiment of horse or dragoons: a Swedish regiment of eight squadrons and a Russian one of five were each some 600 men, as strong as a battalion.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Last Argument of Kings has no list for this army. It is built on the Austrian list, the nearest to a German army of the 1700s: its regular foot, cuirassiers and dragoons, Hussars for Polish and Wallachian horse, and the Reichsarmee's Untested upgrade for raw troops. The Danish horse, who still wore the cuirass, are Austrian Cuirassiers; the Foot Guards and the Grenadier Corps Austrian Grenadiers; and the national (militia) regiments Austrian Regular Infantry with the Reichsarmee's Untested upgrade.",
+        "tacitus.nu's account (after the Swedish and Danish General Staffs' histories and Voges) gives the allied camp battalion by battalion, coloured by nation, and what is known of the Swedes. One unit to each battalion; 26 guns, three units.",
+        "Dewitz, the senior Danish general, led all the allied horse; he has the Danes here. In the planned order of battle Sponeck had six Danish and Norwegian battalions in the first line and Brockdorff four in the second; tacitus.nu doesn't say which, and the split is ours.",
+        "No Danish horse fought: it was still landing, so the force is all foot and guns, with more Regular Infantry than the list allows, and one Staff Rating 8 too many."
+      ],
+      "flag": "/flags/denmark.svg",
+      "missing": [
+        {
+          "name": "The Danish horse, 18 squadrons",
+          "reason": "still coming ashore"
+        }
+      ],
+      "command": [
+        {
+          "unit": "lka-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Franz Joachim von Dewitz"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lka-brigade",
+          "name": "Sponeck's brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Sponeck"
+          },
+          "units": [
+            {
+              "unit": "lka-grenadiers",
+              "name": "Grenadier Corps"
+            },
+            {
+              "unit": "lka-grenadiers",
+              "name": "Foot Guards"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Prince George's Regiment"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Trondhjem Regiment"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Oldenburg Regiment"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Queen's Life Regiment"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "Brockdorff's brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Brockdorff"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Norwegian Enlisted Regiment"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Jutland Regiment"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Prince Carl's Regiment"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Funen Regiment"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "The guns",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Archot"
+          },
+          "units": [
+            {
+              "unit": "lka-artillery",
+              "name": "Danish regimental guns (1)"
+            },
+            {
+              "unit": "lka-artillery",
+              "name": "Danish regimental guns (2)"
+            },
+            {
+              "unit": "lka-artillery",
+              "name": "Danish regimental guns (3)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stresow-saxon",
+      "nationId": "austrian-1700",
+      "name": "The Saxons",
+      "side": "Prussian",
+      "summary": "Four Saxon battalions under the Prince of Württemberg, with General von Wilcken over the allied foot, and two squadrons of the Ansbach-Flemming Dragoons that rode out with the Prussians against the Swedish flank and lost 36 men.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle, one unit to each battalion, or each regiment of horse or dragoons: a Swedish regiment of eight squadrons and a Russian one of five were each some 600 men, as strong as a battalion.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Last Argument of Kings has no list for this army. It is built on the Austrian list, the nearest to a German army of the 1700s: its regular foot, cuirassiers and dragoons, Hussars for Polish and Wallachian horse, and the Reichsarmee's Untested upgrade for raw troops. The Saxon and Polish Guards are Austrian Regular Infantry, the Saxon horse Austrian Cuirassiers and Dragoons.",
+        "tacitus.nu's account (after the Swedish and Danish General Staffs' histories and Voges) gives the allied camp battalion by battalion, coloured by nation, and what is known of the Swedes. One unit to each battalion, and one to the two squadrons.",
+        "Wilcken commanded all the allied foot on Rügen; he has the Saxons here.",
+        "Four battalions and two squadrons: more Regular Infantry than the list's half."
+      ],
+      "flag": "/flags/saxony.svg",
+      "command": [
+        {
+          "unit": "lka-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Wilcken"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lka-brigade",
+          "name": "Württemberg's brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Prince of Württemberg"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Kavanagh's Regiment"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Queen's Regiment"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Kurprinz Regiment"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Weissenfels's Regiment"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Ansbach-Flemming Dragoons (two squadrons)"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
