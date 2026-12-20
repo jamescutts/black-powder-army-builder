@@ -1564,7 +1564,231 @@ def gadebusch():
          "url": TACITUS + "gadebusch-danes.htm"}]
 
 
-FORCES = {"narva": narva, "kliszow": kliszow, "fraustadt": fraustadt, "holowczyn": holowczyn, "lesnaya": lesnaya,
+
+# ─── The Düna, 19 July 1701 ───────────────────────────────────────────────────────────────────────────────────
+
+DUNA_SV = "Swedish Wikipedia's account gives both armies regiment by regiment, with the commanders of each."
+
+
+def duna():
+    swedes = force(
+        "duna-swedish", S, "Charles XII's First Wave", SW,
+        "The 7,000 Swedes who crossed the Düna from Riga in boats under cover of smoke, with floating batteries "
+        "beside them: fifteen battalions, five small squadrons and six regimental guns, led by the king himself. "
+        "They held their bridgehead against three Saxon counter-attacks and took the enemy's guns before the rest "
+        "of the army could come over.",
+        general(S, "Charles XII", CHARLES),
+        [bde(S, "The Guards and Dalarna", None, 8, [
+            *many(4, S.guards, "Life Guards"),
+            *many(2, S.infantry, "Dalarna Regiment"),
+            u(S.artillery, "The six regimental guns"),
+        ]),
+         bde(S, "Uppland, Västerbotten and Hälsinge", None, 8, [
+             *many(2, S.infantry, "Uppland Regiment"),
+             *many(2, S.infantry, "Västerbotten Regiment"),
+             u(S.infantry, "Hälsinge Regiment"),
+         ]),
+         bde(S, "Närke-Värmland and Västmanland", None, 8, [
+             *many(2, S.infantry, "Närke-Värmland Regiment"),
+             *many(2, S.infantry, "Västmanland Regiment"),
+         ]),
+         bde(S, "Rehnskiöld's horse", "Carl Gustaf Rehnskiöld", 8, [
+             u(S.horse, "The Drabants", "determined-charge-horse", "tough-fighters-horse"),
+             u(S.horse, "Life Regiment of Horse (200 men)"),
+             u(S.dragoons, "Life Dragoons (200 men)"),
+         ])],
+        SWEDISH_TROOPS,
+        notes=[DUNA_SV + " One unit to each battalion; the horse, 535 men in five squadrons, are three small units.",
+               "Liewen commanded the foot, with Maidel, Stenbock and Posse under him; the sources don't say which of "
+               "them led which regiments, so the brigades here have no commanders of their own.",
+               "Siöblad's batteries and the floating batteries fired from the river and the Riga bank, and the rest "
+               "of the army crossed after the battle: they aren't here.",
+               "More Guards and Swedish Infantry than the list allows, and more horse than dragoons: as the first wave "
+               "was."],
+        missing=[("Östergötland Cavalry and Riga's Governor's Regiment", "crossed late, to take the last Saxon "
+                  "redoubts")])
+
+    saxons = force(
+        "duna-saxon", A, "Steinau's Saxons", "Saxon",
+        "The 9,000 Saxons who held the south bank of the Düna opposite Riga, in two lines on the Spilwe meadows "
+        "behind a chain of redoubts. Paijkull sent his men at the Swedish bridgehead at once, before Steinau came up "
+        "with the rest; three attacks failed, and Paijkull, Steinau and Kettler were all wounded.",
+        general(A, "Adam Heinrich von Steinau", 7),
+        [bde(A, "Paijkull's horse", "Otto Arnold Paijkull", 8, [
+            u(A.cuirassiers, "Life Regiment"),
+            u(A.dragoons, "Life Dragoons"),
+            u(A.cuirassiers, "Queen's Regiment"),
+            u(A.cuirassiers, "Elector's Regiment"),
+            u(A.cuirassiers, "Kurprinz Regiment"),
+            u(A.cuirassiers, "Steinau's Regiment"),
+        ]),
+         bde(A, "The foot", "Ferdinand Kettler", 7, [
+             u(A.infantry, "Polish Guards"),
+             u(A.infantry, "Saxon Guards"),
+             u(A.infantry, "German Guards"),
+             u(A.infantry, "Queen's Guards"),
+             u(A.infantry, "Elector's Regiment"),
+             u(A.infantry, "Kurprinz Regiment"),
+             u(A.infantry, "Tiesenhausen's Regiment"),
+             u(A.infantry, "Tijlauw's battalion"),
+             u(A.artillery, "The battery at Krämershof"),
+             u(A.artillery, "The Garras redoubt"),
+         ])],
+        SAXON_TROOPS,
+        notes=[DUNA_SV + " It gives twelve squadrons and ten battalions, and names six regiments of horse and eight "
+               "of foot: one unit each.",
+               "Paijkull led the 2,000 foot and 1,500 horse at Krämershof who made the first attacks; Kettler, the "
+               "other lieutenant general, has the foot here. That split is ours.",
+               "Nine guns stood at the crossing, in the battery and the Garras redoubt: two units. The Swedes "
+               "took 36 in all.",
+               "The Saxon cuirassiers are more than the list's tenth."],
+        missing=[("Repnin's 24 Russian battalions, 10,000 men", "in reserve; they fell back without fighting")],
+        flag=SAXONY)
+    return [swedes, saxons], [wiki_source("Slaget vid Düna", "sv")]
+
+
+# ─── Erastfer, 9 January 1702 ─────────────────────────────────────────────────────────────────────────────────
+
+def erastfer():
+    russians = force(
+        "erastfer-russian", R, "Sheremetev's Army", RU,
+        "The 18,800 men Sheremetev led into Livonia at the turn of the year, in three columns: the dragoons and "
+        "irregular horse, the Pskov column with Obidovsky's Cossacks, and Chambers's foot. The horse forced the "
+        "fight on Schlippenbach at the Aa crossing and was beaten off, until the foot and guns came up and the "
+        "Swedes broke: Russia's first victory of the war.",
+        general(R, "Boris Sheremetev", 8),
+        [bde(R, "Sheremetev's column", None, 8, [
+            u(R.dragoons, "Kropotov's Dragoons"),
+            u(R.dragoons, "Gulits's Dragoons"),
+            u(R.dragoons, "Shenshin's Dragoons"),
+            u(R.dragoons, "Lvov's Dragoons"),
+            u(R.dragoons, "Korsak's Smolensk gentry and reiters"),
+            *many(2, R.cossacks, "Shidlovsky's Cossacks, Tatars and Kalmyks"),
+        ]),
+         bde(R, "Bukhvostov's column", "Vasily Bukhvostov", 7, [
+             u(R.dragoons, "Novikov's Dragoons"),
+             *many(6, R.cossacks, "Obidovsky's Cossacks"),
+         ]),
+         bde(R, "Chambers's column", "Ivan Chambers", 8, [
+             u(R.dragoons, "Meshchersky's Dragoons (half the regiment)"),
+             u(R.infantry, "Lim's Regiment"),
+             u(R.infantry, "Aigustov's Regiment"),
+             u(R.infantry, "von Schwenden's Regiment"),
+             u(R.infantry, "Angler's Regiment"),
+             u(R.infantry, "Tolbukhin's Regiment"),
+             u(R.infantry, "Tyrtov's Regiment"),
+             u(R.infantry, "Scharf's Regiment"),
+             u(R.garrison, "Kozadavlev's Streltsy"),
+             u(R.garrison, "Vestov's Streltsy"),
+             *many(3, R.artillery, "Goshka's guns"),
+         ])],
+        RUSSIAN_TROOPS + " The streltsy regiments are Russian Garrison Regiments; Korsak's Smolensk gentry and "
+        "reiters, regular horse of the old kind, are Russian Dragoons.",
+        notes=["Russian Wikipedia's account, after Bespalov and Paali, gives Sheremetev's three columns regiment by "
+               "regiment, 4,225, 4,540 and 8,213 men. One unit to each regiment of dragoons or foot, and to each 600 "
+               "or so Cossacks.",
+               "Colonel Goshka's artillery had a mortar, three howitzers and sixteen guns: three units.",
+               "Far more Cossacks and horse, and less foot, than the list allows: over 6,000 of the army were irregular "
+               "horse."],
+        missing=[("Nazimov's vanguard, 661 men, and the Novgorod gentry", "too few for units of their own")])
+    return [russians], [wiki_source("Битва при Эрестфере", "ru")]
+
+
+# ─── Hummelshof, 29 July 1702 ─────────────────────────────────────────────────────────────────────────────────
+
+def hummelshof():
+    swedes = force(
+        "hummelshof-swedish", S, "Schlippenbach's Livonian Corps", SW,
+        "Schlippenbach's corps for the defence of Livonia, most of it horse, with a little foot, the land militia and "
+        "17 guns. It fell on Sheremetev's vanguard at Hummelshof and drove it back, taking some of its guns, but "
+        "the Swedish horse got away from the foot in the pursuit, and when the Russian dragoons and foot came up the "
+        "foot was surrounded and cut to pieces.",
+        general(S, "Wolmar Anton von Schlippenbach", 7),
+        [bde(S, "The horse", None, 7, [
+            *many(5, S.horse, "Livonian and Estonian horse"),
+        ]),
+         bde(S, "The dragoons", None, 7, [
+             *many(3, S.dragoons, "Livonian dragoons"),
+         ]),
+         bde(S, "The foot and guns", None, 7, [
+             *many(3, S.infantry, "Swedish foot"),
+             u(S.garrison, "The land militia"),
+             *many(2, S.artillery, "The guns"),
+         ])],
+        SWEDISH_TROOPS + " The land militia is a Swedish Garrison Regiment.",
+        notes=["Swedish Wikipedia gives the corps as 2,700 horse, 1,700 dragoons and 1,300 foot with 17 guns; Russian "
+               "Wikipedia, after Bespalov and Paali, adds 500 to 600 land militia and some volunteers. Neither names "
+               "the regiments, so the units here are named for what they were: one to each 600 or so men.",
+               "Rated 7 for the commanders who let their horse leave the foot behind.",
+               "Far more Swedish Horse, and less foot, than the list allows, and more guns for the foot it had: "
+               "Schlippenbach's corps was mostly horse."],
+        missing=[("300 to 500 volunteers", "who all ran")])
+
+    russians = force(
+        "hummelshof-russian", R, "Sheremetev's Army", RU,
+        "The part of Sheremetev's army that fought at Hummelshof: the vanguard of dragoons and irregular horse that "
+        "Schlippenbach first drove back, the dragoons of Bauer and Werden who came up to stop him, and the foot whose "
+        "fresh battalions went round the Swedish flanks.",
+        general(R, "Boris Sheremetev", 8),
+        [bde(R, "The vanguard", None, 7, [
+            u(R.dragoons, "Kropotov's Dragoons"),
+            u(R.dragoons, "Poluektov's Dragoons"),
+            u(R.dragoons, "Vadbolsky's Dragoons"),
+            *many(2, R.cossacks, "Kalmyks, Tatars and Cossacks"),
+            u(R.artillery, "The vanguard's guns"),
+        ]),
+         bde(R, "Bauer's dragoons", "Rudolph Felix Bauer", 8, [
+             u(R.dragoons, "Bauer's Dragoons"),
+             u(R.dragoons, "Werden's Dragoons"),
+         ]),
+         bde(R, "The foot", None, 8, [
+             *many(2, R.infantry, "Lim's (Lefortovo) Regiment"),
+             *many(2, R.infantry, "Aigustov's Regiment"),
+             *many(2, R.infantry, "von Delden's Regiment"),
+         ])],
+        RUSSIAN_TROOPS,
+        notes=["Russian Wikipedia's account names the regiments that fought, but not their strengths, nor the rest of "
+               "the army of 16,000 to 30,000 that Sheremetev had on the march. One unit to each regiment of dragoons, "
+               "two to each of foot.",
+               "The Swedes took five or six of the vanguard's guns: one unit. Colonels Poluektov and Lim were killed."],
+        missing=[("The rest of Sheremetev's army", "on the march behind; Russian Wikipedia doesn't name it")])
+    return [swedes, russians], [wiki_source("Сражение при Гуммельсгофе", "ru"),
+                                wiki_source("Slaget vid Hummelshof", "sv")]
+
+
+# ─── Pułtusk, 1 May 1703 ──────────────────────────────────────────────────────────────────────────────────────
+
+def pultusk():
+    swedes = force(
+        "pultusk-swedish", S, "Charles XII's Horse", SW,
+        "The 3,000 horse Charles XII rode out of Warsaw with, leaving the foot and guns behind, to catch Steinau's "
+        "Saxon cavalry at Pułtusk. The Saxons fell back into the town on its island in the Narew; Buchwaldt's men "
+        "rode over the bridge on the heels of the last Saxon squadron, and the rest of the horse streamed in after "
+        "them.",
+        general(S, "Charles XII", CHARLES),
+        [bde(S, "The king's horse", "Jakob Spens", 8, [
+            u(S.horse, "The Drabants", "determined-charge-horse", "tough-fighters-horse"),
+            *many(2, S.horse, "Life Regiment of Horse"),
+        ]),
+         bde(S, "Buchwaldt's horse", "Christian Albrecht von Buchwaldt", 8, [
+             u(S.horse, "North Scanian Cavalry"),
+         ]),
+         bde(S, "Ridderhielm's reserve", "Hans Isak Ridderhielm", 8, [
+             *many(2, S.dragoons, "Scanian Dragoons"),
+         ])],
+        SWEDISH_TROOPS,
+        notes=["Swedish Wikipedia lists the regiments: the Drabants (two squadrons, under Arvid Horn), the Life "
+               "Regiment of Horse (ten, under Spens), the North Scanian Cavalry (six, under Buchwaldt) and the "
+               "Scanian Dragoons (eight, in reserve under Ridderhielm). Some 26 squadrons and 3,000 men: one unit to "
+               "each 600 or so.",
+               "Its account calls Buchwaldt's men dragoons; its list makes them the North Scanian Cavalry, and so "
+               "they are here.",
+               "A force of horse alone, with far more Swedish Horse than the list allows."])
+    return [swedes], [wiki_source("Slaget vid Pułtusk", "sv")]
+
+
+FORCES = {"narva": narva, "duna": duna, "erastfer": erastfer, "kliszow": kliszow, "hummelshof": hummelshof,
+          "pultusk-1703": pultusk, "fraustadt": fraustadt, "holowczyn": holowczyn, "lesnaya": lesnaya,
           "poltava": poltava, "helsingborg": helsingborg, "gadebusch": gadebusch}
 
 if __name__ == "__main__":

@@ -30,21 +30,251 @@
     {
       "label": "Battle of Hummelshof (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Battle_of_Hummelshof"
-    }
-  ],
-  "forces": [],
-  "toCome": [
-    {
-      "side": "Swedish",
-      "name": "Schlippenbach's Livonian corps",
-      "summary": "6,000 to 8,000 Swedes and Livonians, with 17 guns.",
-      "flag": "/flags/sweden.svg"
     },
     {
+      "label": "Сражение при Гуммельсгофе (Russian Wikipedia)",
+      "url": "https://ru.wikipedia.org/wiki/Сражение_при_Гуммельсгофе"
+    },
+    {
+      "label": "Slaget vid Hummelshof (Swedish Wikipedia)",
+      "url": "https://sv.wikipedia.org/wiki/Slaget_vid_Hummelshof"
+    }
+  ],
+  "forces": [
+    {
+      "id": "hummelshof-swedish",
+      "nationId": "swedish-1700",
+      "name": "Schlippenbach's Livonian Corps",
+      "side": "Swedish",
+      "summary": "Schlippenbach's corps for the defence of Livonia, most of it horse, with a little foot, the land militia and 17 guns. It fell on Sheremetev's vanguard at Hummelshof and drove it back, taking some of its guns, but the Swedish horse got away from the foot in the pursuit, and when the Russian dragoons and foot came up the foot was surrounded and cut to pieces.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle, one unit to each battalion, or each regiment of horse or dragoons: a Swedish regiment of eight squadrons and a Russian one of five were each some 600 men, as strong as a battalion.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Life Guards are Swedish Guards, the regiments of the line Swedish Infantry; the cavalry regiments are Swedish Horse and the dragoons Swedish Dragoons. The land militia is a Swedish Garrison Regiment.",
+        "Swedish Wikipedia gives the corps as 2,700 horse, 1,700 dragoons and 1,300 foot with 17 guns; Russian Wikipedia, after Bespalov and Paali, adds 500 to 600 land militia and some volunteers. Neither names the regiments, so the units here are named for what they were: one to each 600 or so men.",
+        "Rated 7 for the commanders who let their horse leave the foot behind.",
+        "Far more Swedish Horse, and less foot, than the list allows, and more guns for the foot it had: Schlippenbach's corps was mostly horse."
+      ],
+      "missing": [
+        {
+          "name": "300 to 500 volunteers",
+          "reason": "who all ran"
+        }
+      ],
+      "command": [
+        {
+          "unit": "lks-cinc",
+          "variant": "Poor Commander (Staff Rating 7)",
+          "name": "Wolmar Anton von Schlippenbach"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lks-brigade",
+          "name": "The horse",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lks-horse",
+              "name": "Livonian and Estonian horse (1)"
+            },
+            {
+              "unit": "lks-horse",
+              "name": "Livonian and Estonian horse (2)"
+            },
+            {
+              "unit": "lks-horse",
+              "name": "Livonian and Estonian horse (3)"
+            },
+            {
+              "unit": "lks-horse",
+              "name": "Livonian and Estonian horse (4)"
+            },
+            {
+              "unit": "lks-horse",
+              "name": "Livonian and Estonian horse (5)"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "The dragoons",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lks-dragoons",
+              "name": "Livonian dragoons (1)"
+            },
+            {
+              "unit": "lks-dragoons",
+              "name": "Livonian dragoons (2)"
+            },
+            {
+              "unit": "lks-dragoons",
+              "name": "Livonian dragoons (3)"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "The foot and guns",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lks-infantry",
+              "name": "Swedish foot (1)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Swedish foot (2)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Swedish foot (3)"
+            },
+            {
+              "unit": "lks-garrison",
+              "name": "The land militia"
+            },
+            {
+              "unit": "lks-artillery",
+              "name": "The guns (1)"
+            },
+            {
+              "unit": "lks-artillery",
+              "name": "The guns (2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hummelshof-russian",
+      "nationId": "russian-1700",
+      "name": "Sheremetev's Army",
       "side": "Russian",
-      "name": "Sheremetev's army",
-      "summary": "20,000 to 24,000 Russians, with 24 guns.",
-      "flag": "/flags/russia.svg"
+      "summary": "The part of Sheremetev's army that fought at Hummelshof: the vanguard of dragoons and irregular horse that Schlippenbach first drove back, the dragoons of Bauer and Werden who came up to stop him, and the foot whose fresh battalions went round the Swedish flanks.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle, one unit to each battalion, or each regiment of horse or dragoons: a Swedish regiment of eight squadrons and a Russian one of five were each some 600 men, as strong as a battalion.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Preobrazhensky and Semyonovsky regiments are Russian Guards, the other foot Russian Infantry, who may take the list's Pike upgrade; the horse grenadiers and the General's Squadron are Horse Guards, as the list allows.",
+        "The list wants a Staff Rating 7 and a 6 among the Russian commanders, and no more than two 8s: the ratings here are for how each did, so a force may break that rule.",
+        "Russian Wikipedia's account names the regiments that fought, but not their strengths, nor the rest of the army of 16,000 to 30,000 that Sheremetev had on the march. One unit to each regiment of dragoons, two to each of foot.",
+        "The Swedes took five or six of the vanguard's guns: one unit. Colonels Poluektov and Lim were killed."
+      ],
+      "portrait": {
+        "src": "/portraits/boris-sheremetyev-by-i-argunov-1768-kuskovo-250.jpg",
+        "title": "Field Marshal Boris Sheremetev",
+        "artist": "Ivan Argunov",
+        "page": "https://commons.wikimedia.org/wiki/File:Boris_Sheremetyev_by_I.Argunov_%281768%2C_Kuskovo%29.jpg",
+        "focus": "50% 18%",
+        "date": "1768"
+      },
+      "missing": [
+        {
+          "name": "The rest of Sheremetev's army",
+          "reason": "on the march behind; Russian Wikipedia doesn't name it"
+        }
+      ],
+      "command": [
+        {
+          "unit": "lkr-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Boris Sheremetev"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkr-brigade",
+          "name": "The vanguard",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkr-dragoons",
+              "name": "Kropotov's Dragoons"
+            },
+            {
+              "unit": "lkr-dragoons",
+              "name": "Poluektov's Dragoons"
+            },
+            {
+              "unit": "lkr-dragoons",
+              "name": "Vadbolsky's Dragoons"
+            },
+            {
+              "unit": "lkr-cossacks",
+              "name": "Kalmyks, Tatars and Cossacks (1)"
+            },
+            {
+              "unit": "lkr-cossacks",
+              "name": "Kalmyks, Tatars and Cossacks (2)"
+            },
+            {
+              "unit": "lkr-artillery",
+              "name": "The vanguard's guns"
+            }
+          ]
+        },
+        {
+          "type": "lkr-brigade",
+          "name": "Bauer's dragoons",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Rudolph Felix Bauer"
+          },
+          "units": [
+            {
+              "unit": "lkr-dragoons",
+              "name": "Bauer's Dragoons"
+            },
+            {
+              "unit": "lkr-dragoons",
+              "name": "Werden's Dragoons"
+            }
+          ]
+        },
+        {
+          "type": "lkr-brigade",
+          "name": "The foot",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkr-infantry",
+              "name": "Lim's (Lefortovo) Regiment (1)"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Lim's (Lefortovo) Regiment (2)"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Aigustov's Regiment (1)"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Aigustov's Regiment (2)"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "von Delden's Regiment (1)"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "von Delden's Regiment (2)"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

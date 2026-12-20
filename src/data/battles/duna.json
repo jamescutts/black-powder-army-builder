@@ -31,21 +31,284 @@
     {
       "label": "Crossing of the Düna (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Crossing_of_the_Düna"
-    }
-  ],
-  "forces": [],
-  "toCome": [
-    {
-      "side": "Swedish",
-      "name": "Charles XII's army",
-      "summary": "14,000 Swedes, of whom some 7,000 got across the river and fought.",
-      "flag": "/flags/sweden.svg"
     },
     {
+      "label": "Slaget vid Düna (Swedish Wikipedia)",
+      "url": "https://sv.wikipedia.org/wiki/Slaget_vid_Düna"
+    }
+  ],
+  "forces": [
+    {
+      "id": "duna-swedish",
+      "nationId": "swedish-1700",
+      "name": "Charles XII's First Wave",
+      "side": "Swedish",
+      "summary": "The 7,000 Swedes who crossed the Düna from Riga in boats under cover of smoke, with floating batteries beside them: fifteen battalions, five small squadrons and six regimental guns, led by the king himself. They held their bridgehead against three Saxon counter-attacks and took the enemy's guns before the rest of the army could come over.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle, one unit to each battalion, or each regiment of horse or dragoons: a Swedish regiment of eight squadrons and a Russian one of five were each some 600 men, as strong as a battalion.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Life Guards are Swedish Guards, the regiments of the line Swedish Infantry; the cavalry regiments are Swedish Horse and the dragoons Swedish Dragoons.",
+        "Swedish Wikipedia's account gives both armies regiment by regiment, with the commanders of each. One unit to each battalion; the horse, 535 men in five squadrons, are three small units.",
+        "Liewen commanded the foot, with Maidel, Stenbock and Posse under him; the sources don't say which of them led which regiments, so the brigades here have no commanders of their own.",
+        "Siöblad's batteries and the floating batteries fired from the river and the Riga bank, and the rest of the army crossed after the battle: they aren't here.",
+        "More Guards and Swedish Infantry than the list allows, and more horse than dragoons: as the first wave was."
+      ],
+      "portrait": {
+        "src": "/portraits/copy-charles-xii-nationalmuseum-17886-250.jpg",
+        "title": "Charles XII, King of Sweden",
+        "artist": "workshop of Hyacinthe Rigaud",
+        "page": "https://commons.wikimedia.org/wiki/File:Copy_Charles_XII_-_Nationalmuseum_-_17886.png",
+        "focus": "50% 18%",
+        "date": "1715"
+      },
+      "missing": [
+        {
+          "name": "Östergötland Cavalry and Riga's Governor's Regiment",
+          "reason": "crossed late, to take the last Saxon redoubts"
+        }
+      ],
+      "command": [
+        {
+          "unit": "lks-cinc",
+          "variant": "King Charles XII (Staff Rating 9, 1700-1718 only)",
+          "name": "Charles XII"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lks-brigade",
+          "name": "The Guards and Dalarna",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lks-guards",
+              "name": "Life Guards (1)"
+            },
+            {
+              "unit": "lks-guards",
+              "name": "Life Guards (2)"
+            },
+            {
+              "unit": "lks-guards",
+              "name": "Life Guards (3)"
+            },
+            {
+              "unit": "lks-guards",
+              "name": "Life Guards (4)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Dalarna Regiment (1)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Dalarna Regiment (2)"
+            },
+            {
+              "unit": "lks-artillery",
+              "name": "The six regimental guns"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "Uppland, Västerbotten and Hälsinge",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lks-infantry",
+              "name": "Uppland Regiment (1)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Uppland Regiment (2)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Västerbotten Regiment (1)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Västerbotten Regiment (2)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Hälsinge Regiment"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "Närke-Värmland and Västmanland",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lks-infantry",
+              "name": "Närke-Värmland Regiment (1)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Närke-Värmland Regiment (2)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Västmanland Regiment (1)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Västmanland Regiment (2)"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "Rehnskiöld's horse",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Carl Gustaf Rehnskiöld"
+          },
+          "units": [
+            {
+              "unit": "lks-horse",
+              "name": "The Drabants",
+              "options": [
+                "determined-charge-horse",
+                "tough-fighters-horse"
+              ]
+            },
+            {
+              "unit": "lks-horse",
+              "name": "Life Regiment of Horse (200 men)"
+            },
+            {
+              "unit": "lks-dragoons",
+              "name": "Life Dragoons (200 men)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "duna-saxon",
+      "nationId": "austrian-1700",
+      "name": "Steinau's Saxons",
       "side": "Saxon",
-      "name": "Steinau's Saxons and allies",
-      "summary": "20,000 to 29,000 Saxons, Courlanders and Russians under Field Marshal Steinau, about 13,000 of them engaged.",
-      "flag": "/flags/saxony.svg"
+      "summary": "The 9,000 Saxons who held the south bank of the Düna opposite Riga, in two lines on the Spilwe meadows behind a chain of redoubts. Paijkull sent his men at the Swedish bridgehead at once, before Steinau came up with the rest; three attacks failed, and Paijkull, Steinau and Kettler were all wounded.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle, one unit to each battalion, or each regiment of horse or dragoons: a Swedish regiment of eight squadrons and a Russian one of five were each some 600 men, as strong as a battalion.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Last Argument of Kings has no list for this army. It is built on the Austrian list, the nearest to a German army of the 1700s: its regular foot, cuirassiers and dragoons, Hussars for Polish and Wallachian horse, and the Reichsarmee's Untested upgrade for raw troops. The Saxon and Polish Guards are Austrian Regular Infantry, the Saxon horse Austrian Cuirassiers and Dragoons.",
+        "Swedish Wikipedia's account gives both armies regiment by regiment, with the commanders of each. It gives twelve squadrons and ten battalions, and names six regiments of horse and eight of foot: one unit each.",
+        "Paijkull led the 2,000 foot and 1,500 horse at Krämershof who made the first attacks; Kettler, the other lieutenant general, has the foot here. That split is ours.",
+        "Nine guns stood at the crossing, in the battery and the Garras redoubt: two units. The Swedes took 36 in all.",
+        "The Saxon cuirassiers are more than the list's tenth."
+      ],
+      "flag": "/flags/saxony.svg",
+      "missing": [
+        {
+          "name": "Repnin's 24 Russian battalions, 10,000 men",
+          "reason": "in reserve; they fell back without fighting"
+        }
+      ],
+      "command": [
+        {
+          "unit": "lka-cinc",
+          "variant": "Poor Commander (Staff Rating 7)",
+          "name": "Adam Heinrich von Steinau"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lka-brigade",
+          "name": "Paijkull's horse",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Otto Arnold Paijkull"
+          },
+          "units": [
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Life Regiment"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Life Dragoons"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Queen's Regiment"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Elector's Regiment"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Kurprinz Regiment"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Steinau's Regiment"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "The foot",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Ferdinand Kettler"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Polish Guards"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Saxon Guards"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "German Guards"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Queen's Guards"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Elector's Regiment"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Kurprinz Regiment"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Tiesenhausen's Regiment"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Tijlauw's battalion"
+            },
+            {
+              "unit": "lka-artillery",
+              "name": "The battery at Krämershof"
+            },
+            {
+              "unit": "lka-artillery",
+              "name": "The Garras redoubt"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

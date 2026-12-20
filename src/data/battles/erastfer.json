@@ -31,21 +31,196 @@
     {
       "label": "Battle of Erastfer (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Battle_of_Erastfer"
+    },
+    {
+      "label": "Битва при Эрестфере (Russian Wikipedia)",
+      "url": "https://ru.wikipedia.org/wiki/Битва_при_Эрестфере"
     }
   ],
-  "forces": [],
+  "forces": [
+    {
+      "id": "erastfer-russian",
+      "nationId": "russian-1700",
+      "name": "Sheremetev's Army",
+      "side": "Russian",
+      "summary": "The 18,800 men Sheremetev led into Livonia at the turn of the year, in three columns: the dragoons and irregular horse, the Pskov column with Obidovsky's Cossacks, and Chambers's foot. The horse forced the fight on Schlippenbach at the Aa crossing and was beaten off, until the foot and guns came up and the Swedes broke: Russia's first victory of the war.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle, one unit to each battalion, or each regiment of horse or dragoons: a Swedish regiment of eight squadrons and a Russian one of five were each some 600 men, as strong as a battalion.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Preobrazhensky and Semyonovsky regiments are Russian Guards, the other foot Russian Infantry, who may take the list's Pike upgrade; the horse grenadiers and the General's Squadron are Horse Guards, as the list allows. The streltsy regiments are Russian Garrison Regiments; Korsak's Smolensk gentry and reiters, regular horse of the old kind, are Russian Dragoons.",
+        "The list wants a Staff Rating 7 and a 6 among the Russian commanders, and no more than two 8s: the ratings here are for how each did, so a force may break that rule.",
+        "Russian Wikipedia's account, after Bespalov and Paali, gives Sheremetev's three columns regiment by regiment, 4,225, 4,540 and 8,213 men. One unit to each regiment of dragoons or foot, and to each 600 or so Cossacks.",
+        "Colonel Goshka's artillery had a mortar, three howitzers and sixteen guns: three units.",
+        "Far more Cossacks and horse, and less foot, than the list allows: over 6,000 of the army were irregular horse."
+      ],
+      "portrait": {
+        "src": "/portraits/boris-sheremetyev-by-i-argunov-1768-kuskovo-250.jpg",
+        "title": "Field Marshal Boris Sheremetev",
+        "artist": "Ivan Argunov",
+        "page": "https://commons.wikimedia.org/wiki/File:Boris_Sheremetyev_by_I.Argunov_%281768%2C_Kuskovo%29.jpg",
+        "focus": "50% 18%",
+        "date": "1768"
+      },
+      "missing": [
+        {
+          "name": "Nazimov's vanguard, 661 men, and the Novgorod gentry",
+          "reason": "too few for units of their own"
+        }
+      ],
+      "command": [
+        {
+          "unit": "lkr-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Boris Sheremetev"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkr-brigade",
+          "name": "Sheremetev's column",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkr-dragoons",
+              "name": "Kropotov's Dragoons"
+            },
+            {
+              "unit": "lkr-dragoons",
+              "name": "Gulits's Dragoons"
+            },
+            {
+              "unit": "lkr-dragoons",
+              "name": "Shenshin's Dragoons"
+            },
+            {
+              "unit": "lkr-dragoons",
+              "name": "Lvov's Dragoons"
+            },
+            {
+              "unit": "lkr-dragoons",
+              "name": "Korsak's Smolensk gentry and reiters"
+            },
+            {
+              "unit": "lkr-cossacks",
+              "name": "Shidlovsky's Cossacks, Tatars and Kalmyks (1)"
+            },
+            {
+              "unit": "lkr-cossacks",
+              "name": "Shidlovsky's Cossacks, Tatars and Kalmyks (2)"
+            }
+          ]
+        },
+        {
+          "type": "lkr-brigade",
+          "name": "Bukhvostov's column",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Vasily Bukhvostov"
+          },
+          "units": [
+            {
+              "unit": "lkr-dragoons",
+              "name": "Novikov's Dragoons"
+            },
+            {
+              "unit": "lkr-cossacks",
+              "name": "Obidovsky's Cossacks (1)"
+            },
+            {
+              "unit": "lkr-cossacks",
+              "name": "Obidovsky's Cossacks (2)"
+            },
+            {
+              "unit": "lkr-cossacks",
+              "name": "Obidovsky's Cossacks (3)"
+            },
+            {
+              "unit": "lkr-cossacks",
+              "name": "Obidovsky's Cossacks (4)"
+            },
+            {
+              "unit": "lkr-cossacks",
+              "name": "Obidovsky's Cossacks (5)"
+            },
+            {
+              "unit": "lkr-cossacks",
+              "name": "Obidovsky's Cossacks (6)"
+            }
+          ]
+        },
+        {
+          "type": "lkr-brigade",
+          "name": "Chambers's column",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Ivan Chambers"
+          },
+          "units": [
+            {
+              "unit": "lkr-dragoons",
+              "name": "Meshchersky's Dragoons (half the regiment)"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Lim's Regiment"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Aigustov's Regiment"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "von Schwenden's Regiment"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Angler's Regiment"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Tolbukhin's Regiment"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Tyrtov's Regiment"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Scharf's Regiment"
+            },
+            {
+              "unit": "lkr-garrison",
+              "name": "Kozadavlev's Streltsy"
+            },
+            {
+              "unit": "lkr-garrison",
+              "name": "Vestov's Streltsy"
+            },
+            {
+              "unit": "lkr-artillery",
+              "name": "Goshka's guns (1)"
+            },
+            {
+              "unit": "lkr-artillery",
+              "name": "Goshka's guns (2)"
+            },
+            {
+              "unit": "lkr-artillery",
+              "name": "Goshka's guns (3)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "toCome": [
     {
       "side": "Swedish",
       "name": "Schlippenbach's Livonian corps",
       "summary": "About 3,470 Swedes, with 6 guns, though perhaps only 2,200 to 2,470 were in the ranks that day.",
       "flag": "/flags/sweden.svg"
-    },
-    {
-      "side": "Russian",
-      "name": "Sheremetev's army",
-      "summary": "Some 18,000 Russians, regulars and Cossacks, with 20 or 30 guns.",
-      "flag": "/flags/russia.svg"
     }
   ]
 }

@@ -31,16 +31,105 @@
     {
       "label": "Battle of Pułtusk (1703) (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Battle_of_Pułtusk_(1703)"
+    },
+    {
+      "label": "Slaget vid Pułtusk (Swedish Wikipedia)",
+      "url": "https://sv.wikipedia.org/wiki/Slaget_vid_Pułtusk"
     }
   ],
-  "forces": [],
-  "toCome": [
+  "forces": [
     {
+      "id": "pultusk-swedish",
+      "nationId": "swedish-1700",
+      "name": "Charles XII's Horse",
       "side": "Swedish",
-      "name": "Charles XII's horse",
-      "summary": "Some 3,000 Swedish cavalry.",
-      "flag": "/flags/sweden.svg"
-    },
+      "summary": "The 3,000 horse Charles XII rode out of Warsaw with, leaving the foot and guns behind, to catch Steinau's Saxon cavalry at Pułtusk. The Saxons fell back into the town on its island in the Narew; Buchwaldt's men rode over the bridge on the heels of the last Saxon squadron, and the rest of the horse streamed in after them.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle, one unit to each battalion, or each regiment of horse or dragoons: a Swedish regiment of eight squadrons and a Russian one of five were each some 600 men, as strong as a battalion.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Life Guards are Swedish Guards, the regiments of the line Swedish Infantry; the cavalry regiments are Swedish Horse and the dragoons Swedish Dragoons.",
+        "Swedish Wikipedia lists the regiments: the Drabants (two squadrons, under Arvid Horn), the Life Regiment of Horse (ten, under Spens), the North Scanian Cavalry (six, under Buchwaldt) and the Scanian Dragoons (eight, in reserve under Ridderhielm). Some 26 squadrons and 3,000 men: one unit to each 600 or so.",
+        "Its account calls Buchwaldt's men dragoons; its list makes them the North Scanian Cavalry, and so they are here.",
+        "A force of horse alone, with far more Swedish Horse than the list allows."
+      ],
+      "portrait": {
+        "src": "/portraits/copy-charles-xii-nationalmuseum-17886-250.jpg",
+        "title": "Charles XII, King of Sweden",
+        "artist": "workshop of Hyacinthe Rigaud",
+        "page": "https://commons.wikimedia.org/wiki/File:Copy_Charles_XII_-_Nationalmuseum_-_17886.png",
+        "focus": "50% 18%",
+        "date": "1715"
+      },
+      "command": [
+        {
+          "unit": "lks-cinc",
+          "variant": "King Charles XII (Staff Rating 9, 1700-1718 only)",
+          "name": "Charles XII"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lks-brigade",
+          "name": "The king's horse",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Jakob Spens"
+          },
+          "units": [
+            {
+              "unit": "lks-horse",
+              "name": "The Drabants",
+              "options": [
+                "determined-charge-horse",
+                "tough-fighters-horse"
+              ]
+            },
+            {
+              "unit": "lks-horse",
+              "name": "Life Regiment of Horse (1)"
+            },
+            {
+              "unit": "lks-horse",
+              "name": "Life Regiment of Horse (2)"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "Buchwaldt's horse",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Christian Albrecht von Buchwaldt"
+          },
+          "units": [
+            {
+              "unit": "lks-horse",
+              "name": "North Scanian Cavalry"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "Ridderhielm's reserve",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Hans Isak Ridderhielm"
+          },
+          "units": [
+            {
+              "unit": "lks-dragoons",
+              "name": "Scanian Dragoons (1)"
+            },
+            {
+              "unit": "lks-dragoons",
+              "name": "Scanian Dragoons (2)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "toCome": [
     {
       "side": "Saxon",
       "name": "Steinau's Saxons",
