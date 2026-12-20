@@ -30,16 +30,143 @@
     {
       "label": "Battle of Napue (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Battle_of_Napue"
+    },
+    {
+      "label": "Slaget vid Storkyro (Swedish Wikipedia)",
+      "url": "https://sv.wikipedia.org/wiki/Slaget_vid_Storkyro"
+    },
+    {
+      "label": "Napuen taistelu (Finnish Wikipedia)",
+      "url": "https://fi.wikipedia.org/wiki/Napuen_taistelu"
     }
   ],
-  "forces": [],
-  "toCome": [
+  "forces": [
     {
+      "id": "napue-swedish",
+      "nationId": "swedish-1700",
+      "name": "Armfeldt's Finnish Army",
       "side": "Swedish",
-      "name": "Armfeldt's Finnish army",
-      "summary": "4,500 to 5,700 men in the battle, almost all Finns.",
-      "flag": "/flags/sweden.svg"
-    },
+      "summary": "The last field army in Finland, 4,500 regulars, every regiment of them Finnish and most far below strength, with a thousand Ostrobothnian peasants of the land militia armed with pikes and muskets. Armfeldt drew up on the frozen meadow at Napue, turned to meet Golitsyn coming round his flank through the snow, and attacked; his foot turned the Russian flanks, but the horse stood idle, the Russian dragoons came in behind, and the army was destroyed.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle, one unit to each battalion, or each regiment of horse or dragoons: a Swedish regiment of eight squadrons and a Russian one of five were each some 600 men, as strong as a battalion.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Life Guards are Swedish Guards, the regiments of the line Swedish Infantry; the cavalry regiments are Swedish Horse and the dragoons Swedish Dragoons. The land militia, peasants with pikes and muskets, is Swedish Garrison Regiments.",
+        "Swedish Wikipedia lists the regiments with their strengths after J. O. Hannula: eight of foot, 125 to 669 men, 3,033 in all; four of horse, 1,547; and 996 land militia. One unit to each regiment, and two to the militia.",
+        "Armfeldt formed his foot in three groups and put half the horse on each wing; the sources don't say which regiments went where. The horse is rated 7 for standing idle when the foot had the Russians beaten on the flanks.",
+        "More Swedish Horse than the list allows beside one regiment of dragoons: as Armfeldt's army was."
+      ],
+      "portrait": {
+        "src": "/portraits/carl-gustaf-armfeldt-250.jpg",
+        "title": "Carl Gustaf Armfeldt",
+        "artist": "David von Krafft",
+        "page": "https://commons.wikimedia.org/wiki/File:Carl_Gustaf_Armfeldt.jpg",
+        "focus": "50% 18%"
+      },
+      "missing": [
+        {
+          "name": "Nine men of the Adelsfana",
+          "reason": "too few for a unit"
+        }
+      ],
+      "command": [
+        {
+          "unit": "lks-cinc",
+          "variant": "Poor Commander (Staff Rating 7)",
+          "name": "Carl Gustaf Armfeldt"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lks-brigade",
+          "name": "The foot",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lks-infantry",
+              "name": "Åbo Regiment"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Björneborg Regiment"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Tavastehus Regiment"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Viborg Regiment"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Savolax Regiment"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Nyland Regiment"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Österbotten Regiment"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Wattrang's battalion"
+            },
+            {
+              "unit": "lks-artillery",
+              "name": "A howitzer and seven regimental guns"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "The horse",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lks-horse",
+              "name": "Åbo and Björneborg Cavalry"
+            },
+            {
+              "unit": "lks-horse",
+              "name": "Nyland and Tavastehus Cavalry"
+            },
+            {
+              "unit": "lks-horse",
+              "name": "Nyslott and Viborg Cavalry"
+            },
+            {
+              "unit": "lks-dragoons",
+              "name": "Brakel's Dragoons"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "The land militia",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lks-garrison",
+              "name": "Ostrobothnian land militia (1)"
+            },
+            {
+              "unit": "lks-garrison",
+              "name": "Ostrobothnian land militia (2)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "toCome": [
     {
       "side": "Russian",
       "name": "Golitsyn's army",

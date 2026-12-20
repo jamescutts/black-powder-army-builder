@@ -153,7 +153,7 @@ def force(fid, L, name, side, summary, command, brigades, troops, notes=(), miss
     return d
 
 
-WIKIPEDIAS = {"en": "Wikipedia", "sv": "Swedish Wikipedia", "ru": "Russian Wikipedia"}
+WIKIPEDIAS = {"en": "Wikipedia", "sv": "Swedish Wikipedia", "ru": "Russian Wikipedia", "fi": "Finnish Wikipedia"}
 
 
 def wiki_source(title, lang="en"):
@@ -1974,10 +1974,54 @@ def malatitze():
     return [swedes, russians], [wiki_source("Slaget vid Malatitze", "sv"), wiki_source("Сражение при Добром", "ru")]
 
 
+
+# ─── Napue, 2 March 1714 ──────────────────────────────────────────────────────────────────────────────────────
+
+def napue():
+    swedes = force(
+        "napue-swedish", S, "Armfeldt's Finnish Army", SW,
+        "The last field army in Finland, 4,500 regulars, every regiment of them Finnish and most far below strength, "
+        "with a thousand Ostrobothnian peasants of the land militia armed with pikes and muskets. Armfeldt drew up on "
+        "the frozen meadow at Napue, turned to meet Golitsyn coming round his flank through the snow, and attacked; "
+        "his foot turned the Russian flanks, but the horse stood idle, the Russian dragoons came in behind, and the "
+        "army was destroyed.",
+        general(S, "Carl Gustaf Armfeldt", 7),
+        [bde(S, "The foot", None, 8, [
+            u(S.infantry, "Åbo Regiment"),
+            u(S.infantry, "Björneborg Regiment"),
+            u(S.infantry, "Tavastehus Regiment"),
+            u(S.infantry, "Viborg Regiment"),
+            u(S.infantry, "Savolax Regiment"),
+            u(S.infantry, "Nyland Regiment"),
+            u(S.infantry, "Österbotten Regiment"),
+            u(S.infantry, "Wattrang's battalion"),
+            u(S.artillery, "A howitzer and seven regimental guns"),
+        ]),
+         bde(S, "The horse", None, 7, [
+             u(S.horse, "Åbo and Björneborg Cavalry"),
+             u(S.horse, "Nyland and Tavastehus Cavalry"),
+             u(S.horse, "Nyslott and Viborg Cavalry"),
+             u(S.dragoons, "Brakel's Dragoons"),
+         ]),
+         bde(S, "The land militia", None, 7, [
+             *many(2, S.garrison, "Ostrobothnian land militia"),
+         ])],
+        SWEDISH_TROOPS + " The land militia, peasants with pikes and muskets, is Swedish Garrison Regiments.",
+        notes=["Swedish Wikipedia lists the regiments with their strengths after J. O. Hannula: eight of foot, 125 to "
+               "669 men, 3,033 in all; four of horse, 1,547; and 996 land militia. One unit to each regiment, and two "
+               "to the militia.",
+               "Armfeldt formed his foot in three groups and put half the horse on each wing; the sources don't say "
+               "which regiments went where. The horse is rated 7 for standing idle when the foot had the Russians "
+               "beaten on the flanks.",
+               "More Swedish Horse than the list allows beside one regiment of dragoons: as Armfeldt's army was."],
+        missing=[("Nine men of the Adelsfana", "too few for a unit")])
+    return [swedes], [wiki_source("Slaget vid Storkyro", "sv"), wiki_source("Napuen taistelu", "fi")]
+
+
 FORCES = {"narva": narva, "duna": duna, "erastfer": erastfer, "kliszow": kliszow, "hummelshof": hummelshof,
           "pultusk-1703": pultusk, "gemauerthof": gemauerthof, "fraustadt": fraustadt, "kalisz": kalisz,
           "holowczyn": holowczyn, "malatitze": malatitze, "lesnaya": lesnaya, "poltava": poltava,
-          "helsingborg": helsingborg, "gadebusch": gadebusch}
+          "helsingborg": helsingborg, "gadebusch": gadebusch, "napue": napue}
 
 if __name__ == "__main__":
     PUBLIC.mkdir(parents=True, exist_ok=True)
