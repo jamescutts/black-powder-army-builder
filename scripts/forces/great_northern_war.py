@@ -1301,8 +1301,126 @@ def fraustadt():
          "url": TACITUS + "russian-auxiliaries.htm"}]
 
 
+
+# ─── Helsingborg, 10 March 1710 ───────────────────────────────────────────────────────────────────────────────
+
+HELSINGBORG_SV = ("Swedish Wikipedia's account gives both armies regiment by regiment, by wing and line, with their "
+                  "commanders; tacitus.nu's order of battle gives each regiment's squadrons and battalions.")
+DANISH_TROOPS = (STAND_IN + " The Danish horse, who still wore the cuirass, are Austrian Cuirassiers; the Foot Guards "
+                 "and the Grenadier Corps Austrian Grenadiers; and the national (militia) regiments Austrian Regular "
+                 "Infantry with the Reichsarmee's Untested upgrade.")
+
+
+def helsingborg():
+    untested = "reichsarmee-untested-infantry"
+    swedes = force(
+        "helsingborg-swedish", S, "Stenbock's Army", SW,
+        "The army Stenbock raised in Scania in the winter after Poltava, half of it new regiments and most of the "
+        "foot armed with muskets alone: 22 battalions in two lines in the centre and 60 squadrons on the wings. It "
+        "came on the Danes from the north out of the fog; Burensköld's horse won the long cavalry fight on the "
+        "left, and the centre drove the Danish foot back into Helsingborg.",
+        general(S, "Magnus Stenbock", 8),
+        [bde(S, "Meijerfelt's right wing", "Johan August Meijerfelt", 8, [
+            u(S.horse, "Queen Dowager's Life Regiment of Horse"),
+            u(S.horse, "Uppland Third- and Fifth-Man Cavalry"),
+            u(S.horse, "The Adelsfana"),
+            u(S.horse, "Life Regiment of Horse"),
+            u(S.horse, "Småland Cavalry"),
+        ]),
+         bde(S, "Sparrfelt's first line, the right", "Anders Sparrfelt", 8, [
+             *many(2, S.infantry, "Älvsborg Regiment"),
+             *many(2, S.infantry, "Kronoberg Regiment"),
+             *many(2, S.infantry, "Jönköping Regiment"),
+         ]),
+         bde(S, "Palmqvist's first line, the left", "Magnus Palmqvist", 8, [
+             *many(2, S.infantry, "Saxon Regiment"),
+             *many(2, S.garrison, "Uppland Fifth-Man Regiment"),
+             *many(2, S.garrison, "Småland Fifth-Man Regiment"),
+         ]),
+         bde(S, "van der Noth's second line", "Lamoral van der Noth", 8, [
+             *many(2, S.infantry, "Uppland Regiment"),
+             *many(2, S.infantry, "Kalmar Regiment"),
+             *many(2, S.infantry, "Västmanland Regiment"),
+             *many(2, S.infantry, "Östergötland Regiment"),
+             *many(2, S.infantry, "Södermanland Regiment"),
+             *many(4, S.artillery, "The guns"),
+         ]),
+         bde(S, "Burensköld's left wing", "Jacob Burensköld", 8, [
+             u(S.horse, "Västergötland Third-Man Cavalry"),
+             u(S.horse, "Östergötland Cavalry"),
+             u(S.horse, "Västergötland Cavalry"),
+             u(S.dragoons, "Småland Hussars"),
+             u(S.horse, "Östergötland Cavalry (two more squadrons)"),
+             u(S.horse, "Scanian Third- and Fifth-Man Cavalry"),
+         ])],
+        SWEDISH_TROOPS + " The Uppland and Småland fifth-man regiments of foot, raised that winter, are Swedish "
+        "Garrison Regiments; most of the other foot was newly raised too. The Småland Hussars are Swedish Dragoons: "
+        "the list has no light horse.",
+        notes=[HELSINGBORG_SV + " One unit to each battalion and regiment of horse, of two to eight squadrons.",
+               "Stenbock led the centre himself. Its first line had four commanders of three battalions each, "
+               "Sparrfelt, Taube, Palmqvist and Hugo Hamilton: here they are two brigades, under Sparrfelt and "
+               "Palmqvist.",
+               "32 guns and 2 howitzers, most of them regimental guns: four units.",
+               "Helsingborg was won by more horse than the list allows, and few dragoons: the Swedish Horse are far "
+               "beyond its share."])
+
+    danes = force(
+        "helsingborg-danish", A, "Rantzau's Danes", "Danish",
+        "The Danish army that had landed in Scania the autumn before, 14,000 men, many of them veterans of the War of "
+        "the Spanish Succession, under Rantzau since Reventlow fell ill. Drawn up north-east of Helsingborg facing the "
+        "wrong way, it turned to meet Stenbock, left its strong position by mistake, and was driven back into the "
+        "town after a hard fight.",
+        general(A, "Jørgen Rantzau", 7),
+        [bde(A, "Rodsteen's right wing", "Christian Rodsteen", 7, [
+            u(A.dragoons, "Life Regiment of Dragoons"),
+            *many(2, A.infantry, "Prince Christian's Regiment"),
+            u(A.cuirassiers, "Horse Guards"),
+            u(A.cuirassiers, "1st Zealand Cavalry"),
+            u(A.dragoons, "Zealand-Funen National Dragoons (three squadrons)"),
+        ]),
+         bde(A, "Eickstedt's first line of foot", "Valentin von Eickstedt", 7, [
+             *many(2, A.grenadiers, "Foot Guards"),
+             *many(2, A.infantry, "Queen's Life Regiment"),
+             *many(2, A.infantry, "Funen Regiment"),
+             *many(2, A.infantry, "Jutland Regiment"),
+             *many(2, A.grenadiers, "Grenadier Corps"),
+         ]),
+         bde(A, "The second line of foot", None, 7, [
+             *many(2, A.infantry, "Prince of Hesse's Regiment"),
+             *many(2, A.infantry, "East Zealand National Regiment", untested),
+             u(A.infantry, "West Zealand National Regiment", untested),
+             u(A.infantry, "Lolland National Regiment", untested),
+             *many(2, A.artillery, "The guns"),
+         ]),
+         bde(A, "Dewitz's left wing", "Frantz Joachim von Dewitz", 8, [
+             u(A.cuirassiers, "3rd Zealand Cavalry"),
+             u(A.cuirassiers, "2nd Funen Cavalry"),
+             u(A.cuirassiers, "1st Funen Cavalry"),
+             u(A.cuirassiers, "1st Jutland Cavalry"),
+             *many(2, A.infantry, "Marine Regiment"),
+             u(A.dragoons, "Bülow's Dragoons"),
+             *many(2, A.infantry, "Lepel's Regiment"),
+             u(A.dragoons, "Zealand-Funen National Dragoons (three more squadrons)"),
+             *many(2, A.artillery, "The battery on Ringstorp hill"),
+         ])],
+        DANISH_TROOPS,
+        notes=[HELSINGBORG_SV + " One unit to each battalion and regiment of horse, of two to six squadrons. Swedish "
+               "Wikipedia puts Lepel's Regiment in the centre's second line, tacitus.nu on the left wing: it is with "
+               "the left wing here.",
+               "With fewer horse than the Swedes, the Danes put foot on both wings. Rantzau led the centre with "
+               "Eickstedt; Reventlow thought Rodsteen too anxious to lead men, and his wing was beaten: he is rated "
+               "7, the list's lowest. Dewitz, whom Reventlow called the only real leader he had been given, is rated 8.",
+               "32 guns, the heavier ones on Ringstorp hill with the left wing: four units.",
+               "The Danish horse are more than the list's tenth of cuirassiers."],
+        flag=DENMARK)
+    return [swedes, danes], [
+        wiki_source("Slaget vid Helsingborg", "sv"),
+        {"label": "Swedish Uniforms in the Battle of Helsingborg (tacitus.nu)", "url": TACITUS + "helsingborg-swedes.htm"},
+        {"label": "Danish Uniforms in the Battle of Helsingborg (tacitus.nu)", "url": TACITUS + "helsingborg-danes.htm"}]
+
+
 FORCES = {"narva": narva, "kliszow": kliszow, "fraustadt": fraustadt, "holowczyn": holowczyn, "lesnaya": lesnaya,
-          "poltava": poltava}
+          "poltava": poltava, "helsingborg": helsingborg}
 
 if __name__ == "__main__":
     PUBLIC.mkdir(parents=True, exist_ok=True)
