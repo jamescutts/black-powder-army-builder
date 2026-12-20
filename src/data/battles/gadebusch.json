@@ -38,21 +38,537 @@
     {
       "label": "Battle of Gadebusch (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Battle_of_Gadebusch"
-    }
-  ],
-  "forces": [],
-  "toCome": [
-    {
-      "side": "Swedish",
-      "name": "Stenbock's army",
-      "summary": "12,500 Swedes, 6,500 foot and 6,000 horse, with 20 or 30 guns.",
-      "flag": "/flags/sweden.svg"
     },
     {
+      "label": "Slaget vid Gadebusch (Swedish Wikipedia)",
+      "url": "https://sv.wikipedia.org/wiki/Slaget_vid_Gadebusch"
+    },
+    {
+      "label": "Battle of Gadebusch (tacitus.nu)",
+      "url": "https://tacitus.nu/gnw/battles/gadebusch.htm"
+    },
+    {
+      "label": "Swedish Uniforms in the Battle of Gadebusch (tacitus.nu)",
+      "url": "https://tacitus.nu/gnw/battles/gadebusch-swedes.htm"
+    },
+    {
+      "label": "Danish and Saxon Uniforms in the Battle of Gadebusch (tacitus.nu)",
+      "url": "https://tacitus.nu/gnw/battles/gadebusch-danes.htm"
+    }
+  ],
+  "forces": [
+    {
+      "id": "gadebusch-swedish",
+      "nationId": "swedish-1700",
+      "name": "Stenbock's Army",
+      "side": "Swedish",
+      "summary": "The army Stenbock shipped to Pomerania to save Stralsund, 14,000 men who had lost their supplies to the Danish fleet. Marching west into Mecklenburg, it caught the Danes at Wakenstädt before the Russians could join them. Cronstedt's 30 guns went forward ahead of the foot and pinned the Danish line; the Swedish horse turned the Danish left.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle, one unit to each battalion, or each regiment of horse or dragoons: a Swedish regiment of eight squadrons and a Russian one of five were each some 600 men, as strong as a battalion.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Life Guards are Swedish Guards, the regiments of the line Swedish Infantry; the cavalry regiments are Swedish Horse and the dragoons Swedish Dragoons.",
+        "tacitus.nu's order of battle, after the Danish General Staff's history and Scheel's plan of the battle, gives every regiment's squadrons and battalions line by line; Swedish Wikipedia's list of the Swedish regiments agrees. One unit to each battalion, and to each regiment's squadrons in a wing or group, two to eight; the Verden Dragoons' ten squadrons stood in two halves, two units.",
+        "Dücker led the left wing, and was shot in the face; the sources don't name the commanders of the right wing or the three lines of foot, which were three because the ground was narrow. The third line was to split and lengthen the first.",
+        "30 guns: four units, with the Elbing battalion that went forward with them.",
+        "The Swedish Infantry and Horse are a little more than the list allows: as Stenbock's army was."
+      ],
+      "portrait": {
+        "src": "/portraits/magnus-stenbock-1665-1717-250.jpg",
+        "title": "Magnus Stenbock",
+        "artist": "Georg Engelhard Schröder",
+        "page": "https://commons.wikimedia.org/wiki/File:Magnus_Stenbock%2C_1665-1717.jpg",
+        "focus": "50% 16%"
+      },
+      "missing": [
+        {
+          "name": "Part of the Pomeranian Dragoons, and perhaps Smiegelski's Polish dragoons",
+          "reason": "guarding the baggage"
+        }
+      ],
+      "command": [
+        {
+          "unit": "lks-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Magnus Stenbock"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lks-brigade",
+          "name": "Dücker's left wing",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Carl Gustaf Dücker"
+          },
+          "units": [
+            {
+              "unit": "lks-dragoons",
+              "name": "Pomeranian Dragoons"
+            },
+            {
+              "unit": "lks-horse",
+              "name": "Queen Dowager's Life Regiment of Horse"
+            },
+            {
+              "unit": "lks-horse",
+              "name": "Pomeranian Cavalry"
+            },
+            {
+              "unit": "lks-dragoons",
+              "name": "Verden Dragoons (1)"
+            },
+            {
+              "unit": "lks-dragoons",
+              "name": "Verden Dragoons (2)"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "Cronstedt's guns",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Carl Cronstedt"
+          },
+          "units": [
+            {
+              "unit": "lks-artillery",
+              "name": "The Artillery Regiment (1)"
+            },
+            {
+              "unit": "lks-artillery",
+              "name": "The Artillery Regiment (2)"
+            },
+            {
+              "unit": "lks-artillery",
+              "name": "The Artillery Regiment (3)"
+            },
+            {
+              "unit": "lks-artillery",
+              "name": "The Artillery Regiment (4)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Elbing Regiment (1st battalion), guarding the guns"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "The first line of foot",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lks-infantry",
+              "name": "Elbing Regiment (2nd battalion)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Stralsund Regiment"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Närke-Värmland Regiment (1)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Närke-Värmland Regiment (2)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Västmanland Regiment (1)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Västmanland Regiment (2)"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "The second line of foot",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lks-infantry",
+              "name": "Dalarna Regiment (1st battalion)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Västgöta-Dal Regiment (1)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Västgöta-Dal Regiment (2)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Östergötland Regiment (1st battalion)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Älvsborg Regiment (1)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Älvsborg Regiment (2)"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "The third line of foot",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lks-infantry",
+              "name": "Dalarna Regiment (2nd battalion)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Hälsinge Regiment (1)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Hälsinge Regiment (2)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Östergötland Regiment (2nd battalion)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Södermanland Regiment (1)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Södermanland Regiment (2)"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "The right wing",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lks-horse",
+              "name": "Bremen Cavalry"
+            },
+            {
+              "unit": "lks-horse",
+              "name": "Västgöta Cavalry"
+            },
+            {
+              "unit": "lks-dragoons",
+              "name": "Bassewitz's Dragoons"
+            },
+            {
+              "unit": "lks-dragoons",
+              "name": "Bremen Dragoons"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "Marschalk's group",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Carl Gustaf von Marschalk"
+          },
+          "units": [
+            {
+              "unit": "lks-dragoons",
+              "name": "Bassewitz's Dragoons (two more squadrons)"
+            },
+            {
+              "unit": "lks-dragoons",
+              "name": "Bremen Dragoons (five more squadrons)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gadebusch-danish",
+      "nationId": "austrian-1700",
+      "name": "The Danish Army",
       "side": "Danish",
-      "name": "The Danes and Saxons",
-      "summary": "17,000 men: 8,300 Danish foot, 4,900 Danish horse and 3,800 Saxon horse, with 14 guns.",
-      "flag": "/flags/denmark.svg"
+      "summary": "The Danish army of 16,000 that had come east from Hamburg, drawn up at Wakenstädt to meet Stenbock from the south, with its horse in two long lines in front and the foot behind after a regrouping just before the battle. The Guards and the Marine Regiment went forward to fight beside the guns; the horse on the left gave way first, and the rest followed as the light failed.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle, one unit to each battalion, or each regiment of horse or dragoons: a Swedish regiment of eight squadrons and a Russian one of five were each some 600 men, as strong as a battalion.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Last Argument of Kings has no list for this army. It is built on the Austrian list, the nearest to a German army of the 1700s: its regular foot, cuirassiers and dragoons, Hussars for Polish and Wallachian horse, and the Reichsarmee's Untested upgrade for raw troops. The Danish horse, who still wore the cuirass, are Austrian Cuirassiers; the Foot Guards and the Grenadier Corps Austrian Grenadiers; and the national (militia) regiments Austrian Regular Infantry with the Reichsarmee's Untested upgrade.",
+        "tacitus.nu's order of battle, after the Danish General Staff's history and Scheel's plan of the battle, gives every regiment's squadrons and battalions line by line; Swedish Wikipedia's list of the Swedish regiments agrees. One unit to each battalion and regiment of horse, of three to six squadrons; Bülow's Dragoons had three squadrons in each line.",
+        "Frederick IV was with the army, but Jobst von Scholten led it: he has the first line of foot here. tacitus.nu doesn't say where the left wing of horse ended and the right began; the split is ours. Bülow was killed; Daa, killed too, and Mörner, captured, were among the generals.",
+        "13 guns: two units.",
+        "The Queen's Life Regiment was in such poor state that it brought only one battalion, in red, grey and captured Swedish blue coats.",
+        "The Danish horse are well beyond the list's tenth of cuirassiers."
+      ],
+      "portrait": {
+        "src": "/portraits/ukendt-kunstner-portr-t-af-frederik-iv-250.jpg",
+        "title": "Frederick IV, King of Denmark and Norway",
+        "artist": "unknown",
+        "page": "https://commons.wikimedia.org/wiki/File:Ukendt_kunstner_-_Portr%C3%A6t_af_Frederik_IV.png",
+        "focus": "50% 16%",
+        "date": "c. 1700"
+      },
+      "flag": "/flags/denmark.svg",
+      "command": [
+        {
+          "unit": "lka-cinc",
+          "variant": "Poor Commander (Staff Rating 7)",
+          "name": "Frederick IV"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lka-brigade",
+          "name": "Bülow's horse, the left",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Reimar Hans von Bülow"
+          },
+          "units": [
+            {
+              "unit": "lka-dragoons",
+              "name": "Bülow's Dragoons (1)"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Bülow's Dragoons (2)"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "1st Jutland Cavalry"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "1st Funen Cavalry"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "3rd Zealand Cavalry"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Jutland National Cuirassiers"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "The horse on the right",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lka-cuirassiers",
+              "name": "2nd Funen Cavalry"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Dewitz's Cuirassiers"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Horse Guards"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Life Regiment of Dragoons"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Brockdorff's Cuirassiers"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "1st Zealand Cavalry"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "Scholten's first line of foot",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Jobst von Scholten"
+          },
+          "units": [
+            {
+              "unit": "lka-grenadiers",
+              "name": "Grenadier Corps (1)"
+            },
+            {
+              "unit": "lka-grenadiers",
+              "name": "Grenadier Corps (2)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Arnold's Regiment (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Arnold's Regiment (2)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Friis's Regiment (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Friis's Regiment (2)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Marine Regiment (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Marine Regiment (2)"
+            },
+            {
+              "unit": "lka-grenadiers",
+              "name": "Foot Guards (1)"
+            },
+            {
+              "unit": "lka-grenadiers",
+              "name": "Foot Guards (2)"
+            },
+            {
+              "unit": "lka-artillery",
+              "name": "The guns (1)"
+            },
+            {
+              "unit": "lka-artillery",
+              "name": "The guns (2)"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "The second line of foot",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Prince Christian's Regiment"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Zepelin's Regiment (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Zepelin's Regiment (2)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Kragh's Regiment"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Viborg National Militia",
+              "options": [
+                "reichsarmee-untested-infantry"
+              ]
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Århus National Militia",
+              "options": [
+                "reichsarmee-untested-infantry"
+              ]
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Staffeldt's Regiment"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Queen's Life Regiment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gadebusch-saxon",
+      "nationId": "austrian-1700",
+      "name": "Flemming's Saxon Horse",
+      "side": "Danish",
+      "summary": "The 3,500 Saxon cuirassiers and dragoons Flemming brought on ahead of the Russians, who reached Wakenstädt in the middle of the morning and formed a third line behind the Danish horse. Most of them went to the Danish right, where their charges were thrown back.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle, one unit to each battalion, or each regiment of horse or dragoons: a Swedish regiment of eight squadrons and a Russian one of five were each some 600 men, as strong as a battalion.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Last Argument of Kings has no list for this army. It is built on the Austrian list, the nearest to a German army of the 1700s: its regular foot, cuirassiers and dragoons, Hussars for Polish and Wallachian horse, and the Reichsarmee's Untested upgrade for raw troops. The Saxon and Polish Guards are Austrian Regular Infantry, the Saxon horse Austrian Cuirassiers and Dragoons.",
+        "tacitus.nu's order of battle, after the Danish General Staff's history and Scheel's plan of the battle, gives every regiment's squadrons and battalions line by line; Swedish Wikipedia's list of the Swedish regiments agrees. One unit to each regiment of four squadrons.",
+        "A force of horse alone has far more cuirassiers and dragoons than the list's shares, and no foot."
+      ],
+      "flag": "/flags/saxony.svg",
+      "command": [
+        {
+          "unit": "lka-cinc",
+          "variant": "Poor Commander (Staff Rating 7)",
+          "name": "Jacob Heinrich von Flemming"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lka-brigade",
+          "name": "Flemming's horse",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Jacob Heinrich von Flemming"
+          },
+          "units": [
+            {
+              "unit": "lka-dragoons",
+              "name": "Weissenfels's Dragoons"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Brause's Dragoons"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Queen's Cuirassiers"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Johnston's Cuirassiers"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Kurprinz Cuirassiers"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Prince Alexander's Cuirassiers"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Baudissin's Dragoons"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Bayreuth's Dragoons"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

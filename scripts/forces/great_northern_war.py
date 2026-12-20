@@ -1419,8 +1419,153 @@ def helsingborg():
         {"label": "Danish Uniforms in the Battle of Helsingborg (tacitus.nu)", "url": TACITUS + "helsingborg-danes.htm"}]
 
 
+
+# ─── Gadebusch, 20 December 1712 ──────────────────────────────────────────────────────────────────────────────
+
+GADEBUSCH_TACITUS = ("tacitus.nu's order of battle, after the Danish General Staff's history and Scheel's plan of the "
+                     "battle, gives every regiment's squadrons and battalions line by line; Swedish Wikipedia's list of "
+                     "the Swedish regiments agrees.")
+
+
+def gadebusch():
+    untested = "reichsarmee-untested-infantry"
+    swedes = force(
+        "gadebusch-swedish", S, "Stenbock's Army", SW,
+        "The army Stenbock shipped to Pomerania to save Stralsund, 14,000 men who had lost their supplies to the "
+        "Danish fleet. Marching west into Mecklenburg, it caught the Danes at Wakenstädt before the Russians could "
+        "join them. Cronstedt's 30 guns went forward ahead of the foot and pinned the Danish line; the Swedish horse "
+        "turned the Danish left.",
+        general(S, "Magnus Stenbock", 8),
+        [bde(S, "Dücker's left wing", "Carl Gustaf Dücker", 8, [
+            u(S.dragoons, "Pomeranian Dragoons"),
+            u(S.horse, "Queen Dowager's Life Regiment of Horse"),
+            u(S.horse, "Pomeranian Cavalry"),
+            *many(2, S.dragoons, "Verden Dragoons"),
+        ]),
+         bde(S, "Cronstedt's guns", "Carl Cronstedt", 8, [
+             *many(4, S.artillery, "The Artillery Regiment"),
+             u(S.infantry, "Elbing Regiment (1st battalion), guarding the guns"),
+         ]),
+         bde(S, "The first line of foot", None, 8, [
+             u(S.infantry, "Elbing Regiment (2nd battalion)"),
+             u(S.infantry, "Stralsund Regiment"),
+             *many(2, S.infantry, "Närke-Värmland Regiment"),
+             *many(2, S.infantry, "Västmanland Regiment"),
+         ]),
+         bde(S, "The second line of foot", None, 8, [
+             u(S.infantry, "Dalarna Regiment (1st battalion)"),
+             *many(2, S.infantry, "Västgöta-Dal Regiment"),
+             u(S.infantry, "Östergötland Regiment (1st battalion)"),
+             *many(2, S.infantry, "Älvsborg Regiment"),
+         ]),
+         bde(S, "The third line of foot", None, 8, [
+             u(S.infantry, "Dalarna Regiment (2nd battalion)"),
+             *many(2, S.infantry, "Hälsinge Regiment"),
+             u(S.infantry, "Östergötland Regiment (2nd battalion)"),
+             *many(2, S.infantry, "Södermanland Regiment"),
+         ]),
+         bde(S, "The right wing", None, 8, [
+             u(S.horse, "Bremen Cavalry"),
+             u(S.horse, "Västgöta Cavalry"),
+             u(S.dragoons, "Bassewitz's Dragoons"),
+             u(S.dragoons, "Bremen Dragoons"),
+         ]),
+         bde(S, "Marschalk's group", "Carl Gustaf von Marschalk", 8, [
+             u(S.dragoons, "Bassewitz's Dragoons (two more squadrons)"),
+             u(S.dragoons, "Bremen Dragoons (five more squadrons)"),
+         ])],
+        SWEDISH_TROOPS,
+        notes=[GADEBUSCH_TACITUS + " One unit to each battalion, and to each regiment's squadrons in a wing or "
+               "group, two to eight; the Verden Dragoons' ten squadrons stood in two halves, two units.",
+               "Dücker led the left wing, and was shot in the face; the sources don't name the commanders of the "
+               "right wing or the three lines of foot, which were three because the ground was narrow. The third "
+               "line was to split and lengthen the first.",
+               "30 guns: four units, with the Elbing battalion that went forward with them.",
+               "The Swedish Infantry and Horse are a little more than the list allows: as Stenbock's army was."],
+        missing=[("Part of the Pomeranian Dragoons, and perhaps Smiegelski's Polish dragoons",
+                  "guarding the baggage")])
+
+    danes = force(
+        "gadebusch-danish", A, "The Danish Army", "Danish",
+        "The Danish army of 16,000 that had come east from Hamburg, drawn up at Wakenstädt to meet Stenbock from the "
+        "south, with its horse in two long lines in front and the foot behind after a regrouping just before the "
+        "battle. The Guards and the Marine Regiment went forward to fight beside the guns; the horse on the left gave "
+        "way first, and the rest followed as the light failed.",
+        general(A, "Frederick IV", 7),
+        [bde(A, "Bülow's horse, the left", "Reimar Hans von Bülow", 7, [
+            *many(2, A.dragoons, "Bülow's Dragoons"),
+            u(A.cuirassiers, "1st Jutland Cavalry"),
+            u(A.cuirassiers, "1st Funen Cavalry"),
+            u(A.cuirassiers, "3rd Zealand Cavalry"),
+            u(A.cuirassiers, "Jutland National Cuirassiers"),
+        ]),
+         bde(A, "The horse on the right", None, 7, [
+             u(A.cuirassiers, "2nd Funen Cavalry"),
+             u(A.cuirassiers, "Dewitz's Cuirassiers"),
+             u(A.cuirassiers, "Horse Guards"),
+             u(A.dragoons, "Life Regiment of Dragoons"),
+             u(A.cuirassiers, "Brockdorff's Cuirassiers"),
+             u(A.cuirassiers, "1st Zealand Cavalry"),
+         ]),
+         bde(A, "Scholten's first line of foot", "Jobst von Scholten", 7, [
+             *many(2, A.grenadiers, "Grenadier Corps"),
+             *many(2, A.infantry, "Arnold's Regiment"),
+             *many(2, A.infantry, "Friis's Regiment"),
+             *many(2, A.infantry, "Marine Regiment"),
+             *many(2, A.grenadiers, "Foot Guards"),
+             *many(2, A.artillery, "The guns"),
+         ]),
+         bde(A, "The second line of foot", None, 7, [
+             u(A.infantry, "Prince Christian's Regiment"),
+             *many(2, A.infantry, "Zepelin's Regiment"),
+             u(A.infantry, "Kragh's Regiment"),
+             u(A.infantry, "Viborg National Militia", untested),
+             u(A.infantry, "Århus National Militia", untested),
+             u(A.infantry, "Staffeldt's Regiment"),
+             u(A.infantry, "Queen's Life Regiment"),
+         ])],
+        DANISH_TROOPS,
+        notes=[GADEBUSCH_TACITUS + " One unit to each battalion and regiment of horse, of three to six squadrons; "
+               "Bülow's Dragoons had three squadrons in each line.",
+               "Frederick IV was with the army, but Jobst von Scholten led it: he has the first line of foot here. "
+               "tacitus.nu doesn't say where the left wing of horse ended and the right began; the split is ours. "
+               "Bülow was killed; Daa, killed too, and Mörner, captured, were among the generals.",
+               "13 guns: two units.",
+               "The Queen's Life Regiment was in such poor state that it brought only one battalion, in red, grey and "
+               "captured Swedish blue coats.",
+               "The Danish horse are well beyond the list's tenth of cuirassiers."],
+        flag=DENMARK)
+
+    saxons = force(
+        "gadebusch-saxon", A, "Flemming's Saxon Horse", "Danish",
+        "The 3,500 Saxon cuirassiers and dragoons Flemming brought on ahead of the Russians, who reached Wakenstädt "
+        "in the middle of the morning and formed a third line behind the Danish horse. Most of them went to the "
+        "Danish right, where their charges were thrown back.",
+        general(A, "Jacob Heinrich von Flemming", 7),
+        [bde(A, "Flemming's horse", "Jacob Heinrich von Flemming", 7, [
+            u(A.dragoons, "Weissenfels's Dragoons"),
+            u(A.dragoons, "Brause's Dragoons"),
+            u(A.cuirassiers, "Queen's Cuirassiers"),
+            u(A.cuirassiers, "Johnston's Cuirassiers"),
+            u(A.cuirassiers, "Kurprinz Cuirassiers"),
+            u(A.cuirassiers, "Prince Alexander's Cuirassiers"),
+            u(A.dragoons, "Baudissin's Dragoons"),
+            u(A.dragoons, "Bayreuth's Dragoons"),
+        ])],
+        SAXON_TROOPS,
+        notes=[GADEBUSCH_TACITUS + " One unit to each regiment of four squadrons.",
+               "A force of horse alone has far more cuirassiers and dragoons than the list's shares, and no foot."],
+        flag=SAXONY)
+    return [swedes, danes, saxons], [
+        wiki_source("Slaget vid Gadebusch", "sv"),
+        {"label": "Battle of Gadebusch (tacitus.nu)", "url": TACITUS + "gadebusch.htm"},
+        {"label": "Swedish Uniforms in the Battle of Gadebusch (tacitus.nu)", "url": TACITUS + "gadebusch-swedes.htm"},
+        {"label": "Danish and Saxon Uniforms in the Battle of Gadebusch (tacitus.nu)",
+         "url": TACITUS + "gadebusch-danes.htm"}]
+
+
 FORCES = {"narva": narva, "kliszow": kliszow, "fraustadt": fraustadt, "holowczyn": holowczyn, "lesnaya": lesnaya,
-          "poltava": poltava, "helsingborg": helsingborg}
+          "poltava": poltava, "helsingborg": helsingborg, "gadebusch": gadebusch}
 
 if __name__ == "__main__":
     PUBLIC.mkdir(parents=True, exist_ok=True)
