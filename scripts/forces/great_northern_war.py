@@ -245,6 +245,20 @@ def battles():
                [army(SW, "Schlippenbach's Livonian corps", "6,000 to 8,000 Swedes and Livonians, with 17 guns.",
                      SWEDEN),
                 army(RU, "Sheremetev's army", "20,000 to 24,000 Russians, with 24 guns.", RUSSIA)]),
+        battle("saladen", "Saladen", "29 March 1703", "Battle of Saločiai (1703)",
+               art("/art/battle-of-saladen-1703-960.jpg", "The Battle of Saladen", "unknown", "1704",
+                   C + "Battle_of_Bir%C5%BEai_in_1703.PNG", focus="50% 45%"),
+               {SW: "Adam Ludwig Lewenhaupt", "Polish and Russian": "Grzegorz Antoni Ogiński"},
+               "Colonel Lewenhaupt, sent from Courland with a small column to drive Augustus's Lithuanians from the "
+               "border, found Ogiński's Lithuanians and Korsak's Russians, five times his number, in a fortified "
+               "wagon camp on a hill at Saladen. At dawn, with wet snow in the allies' faces, his foot crossed the "
+               "field, stormed the guns with the bayonet and broke into the wagons. The allied horse on the wings "
+               "barely stirred, and the army fell back on Birże, leaving its guns and over a thousand colours and "
+               "pennons. Lewenhaupt was made a major general for it.",
+               [army(SW, "Lewenhaupt's column", "1,100 to 1,500 men: some 1,300 Swedes and 200 of Sapieha's "
+                     "Lithuanians, with 10 guns.", SWEDEN),
+                army("Polish and Russian", "Ogiński's Lithuanians and Korsak's Russians", "6,000 to 7,500 men, "
+                     "with 11 guns.", RUSSIA)]),
         battle("pultusk-1703", "Pułtusk", "1 May 1703", "Battle of Pułtusk (1703)",
                art("/art/battle-of-pultusk-1703-960.jpg", "The Battle of Pułtusk, 1703", "unknown",
                    "early 18th century", C + "Battle_of_Pultusk_1703_(cropped_-_battle).png"),
@@ -2168,6 +2182,97 @@ def napue():
 
 
 
+# ─── Saladen, 29 March 1703 ───────────────────────────────────────────────────────────────────────────────────
+
+SALADEN_VM = ("Velikanov and Mekhnev's study of the war in Courland gives Lewenhaupt's column detachment by "
+              "detachment, and the allied army by wing, after the Swedish and Russian records.")
+SALADEN_SCALE = ("A small fight, so the Swedish detachments of a hundred or two are a unit each, as at Jakobstadt; the "
+                 "allied units are of the usual size, some 600 men.")
+
+
+def saladen():
+    swedes = force(
+        "saladen-swedish", S, "Lewenhaupt's Column", SW,
+        "The column Lewenhaupt, still a colonel, gathered on the Courland border to strike at Birże: 1,322 men, a "
+        "battalion of the Hälsinge Regiment, a composite battalion of the Riga garrison, companies of two "
+        "third-levy regiments, a few hundred horse and dragoons, and eight 3-pounders and two mortars, with 200 "
+        "of Sapieha's Lithuanian horse. It formed in nine little bodies of foot with horse between them, and "
+        "went straight at the guns.",
+        general(S, "Adam Ludwig Lewenhaupt", 8),
+        [bde(S, "The foot and guns", None, 8, [
+            u(S.infantry, "Hälsinge Regiment (Brückner's battalion)"),
+            u(S.garrison, "Klodt's composite battalion of the Riga garrison"),
+            u(S.infantry, "Companies of the Uppland and Södermanland third-levy regiments"),
+            u(S.artillery, "Eight 3-pounders and two mortars"),
+        ]),
+         bde(S, "The horse", None, 8, [
+             u(S.horse, "Reiters"),
+             u(S.dragoons, "Uppland and d'Albedyll's dragoons"),
+         ])],
+        SWEDISH_TROOPS + " The Riga garrison's battalion is a Swedish Garrison Regiment.",
+        notes=[SALADEN_VM + " The Hälsinge battalion had 385 men, the Riga battalion 420, the Uppland and "
+               "Södermanland companies 118 and 71; 128 reiters, 108 Uppland dragoons and 60 of d'Albedyll's; and "
+               "32 gunners.",
+               SALADEN_SCALE,
+               "The column was formed of nine bodies of foot with eight of horse between them, the guns in front "
+               "covered by Bethune's Lithuanians.",
+               "A unit of Swedish Horse with only one of dragoons, against the list's rule: as the column was."],
+        missing=[("Major Bethune's 200 Lithuanian horse, of Sapieha's party", "too few for a unit, and on another "
+                  "list")])
+
+    russians = force(
+        "saladen-russian", R, "Korsak's Russians", "Polish and Russian",
+        "Korsak's corps from Druja, which joined the Lithuanians just before the battle: two regiments of "
+        "streltsy, a thousand men each, with their 11 guns, who held the wagon camp on the hill, and Stankevich's "
+        "Smolensk reiters and half the Smolensk szlachta on the left wing. The streltsy lost their guns and "
+        "colours but fell back in fair order; the Smolensk horse made one attack and was easily beaten off.",
+        general(R, "Bogdan Korsak", 7),
+        [bde(R, "The wagon camp", None, 7, [
+            u(R.garrison, "Nechaev's Streltsy"),
+            u(R.garrison, "Protopopov's Streltsy"),
+            *many(2, R.artillery, "The streltsy's guns"),
+        ]),
+         bde(R, "Korsak's horse", "Bogdan Korsak", 7, [
+             u(R.dragoons, "Stankevich's Smolensk Reiters"),
+             u(R.cossacks, "Smolensk Szlachta"),
+         ])],
+        RUSSIAN_TROOPS + " The streltsy are Russian Garrison Regiments, the list's Untested infantry; the Smolensk "
+        "szlachta, a noble levy, are Cossacks/Hussars, and the reiters Russian Dragoons.",
+        notes=[SALADEN_VM + " Nechaev's and Protopopov's streltsy had about a thousand men each, Stankevich's "
+               "reiters 1,000 to 1,200, and the szlachta, half the regiment, about 350. One unit to each.",
+               "All 11 guns taken were the streltsy's: two 3-pounders, eight 2-pounders and a 1½-pounder. Two "
+               "units.",
+               "No Russian Infantry, and two units of guns with the streltsy: as Korsak's corps was."],
+        flag=RUSSIA)
+
+    lithuanians = force(
+        "saladen-lithuanian", A, "Ogiński's Lithuanians", "Polish and Russian",
+        "The Lithuanians of Augustus's party, gathered at Birże under Grzegorz Ogiński while Wiśniowiecki was at "
+        "the Sejm: 50 banners of horse, pyatigorcy, Wallachians, Tatars and dragoons, and seven of foot, 3,200 to "
+        "3,500 men. The foot held the wagon camp with the streltsy; the horse stood on the wings, 30 banners "
+        "under Karp on the right and 20 under Goddon on the left, and did almost nothing.",
+        general(A, "Grzegorz Antoni Ogiński", 7),
+        [bde(A, "Karp's right wing", "Karp", 7, [
+            *many(3, A.hussars, "Pyatigorcy, Wallachian and Tatar banners"),
+        ]),
+         bde(A, "The foot", None, 7, [
+             u(A.infantry, "Lithuanian foot (seven banners)"),
+         ]),
+         bde(A, "Goddon's left wing", "Goddon", 7, [
+             *many(2, A.hussars, "Pyatigorcy banners"),
+         ])],
+        LITHUANIAN_TROOPS,
+        notes=[SALADEN_VM + " On the right, 17 banners of pyatigorcy, 8 Wallachian and 5 Tatar; on the left 18 of "
+               "pyatigorcy and 2 of dragoons; in the camp seven banners of foot. One unit to each 600 or so men.",
+               "The two banners of dragoons are with Goddon's pyatigorcy here.",
+               "A force of horse has far more Hussars than the list's share."],
+        flag="/flags/poland.svg")
+    return [swedes, russians, lithuanians], [
+        wiki_source("Slaget vid Saladen", "sv"),
+        {"label": "Velikanov and Mekhnev, The Courland Operation of 1701-1704 (rushrono.ru)",
+         "url": "https://rushrono.ru/kurlyandskaya_operaziya002.html"}]
+
+
 # ─── Jakobstadt, 5 August 1704 ────────────────────────────────────────────────────────────────────────────────
 
 JAKOBSTADT_VM = ("Velikanov and Mekhnev's study of the war in Courland (the source of Russian Wikipedia's account) "
@@ -2634,10 +2739,10 @@ def stresow():
 
 
 FORCES = {"narva": narva, "duna": duna, "erastfer": erastfer, "kliszow": kliszow, "hummelshof": hummelshof,
-          "pultusk-1703": pultusk, "jakobstadt": jakobstadt, "poniec": poniec, "gemauerthof": gemauerthof,
-          "warsaw-1705": warsaw, "fraustadt": fraustadt, "kalisz": kalisz, "holowczyn": holowczyn,
-          "malatitze": malatitze, "lesnaya": lesnaya, "poltava": poltava, "helsingborg": helsingborg,
-          "gadebusch": gadebusch, "palkane": palkane, "napue": napue, "stresow": stresow}
+          "saladen": saladen, "pultusk-1703": pultusk, "jakobstadt": jakobstadt, "poniec": poniec,
+          "gemauerthof": gemauerthof, "warsaw-1705": warsaw, "fraustadt": fraustadt, "kalisz": kalisz,
+          "holowczyn": holowczyn, "malatitze": malatitze, "lesnaya": lesnaya, "poltava": poltava,
+          "helsingborg": helsingborg, "gadebusch": gadebusch, "palkane": palkane, "napue": napue, "stresow": stresow}
 
 if __name__ == "__main__":
     PUBLIC.mkdir(parents=True, exist_ok=True)

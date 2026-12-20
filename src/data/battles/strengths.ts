@@ -39,6 +39,10 @@ export const battleStrengths: Record<string, SideStrength[]> = {
     { label: "Swedish", men: "6,000–8,000", guns: "17" },
     { label: "Russian", men: "20,000–23,969", guns: "24" },
   ],
+  saladen: [
+    { label: "Swedish", men: "1,100" },
+    { label: "Polish and Russian", men: "6,000" },
+  ],
   "pultusk-1703": [
     { label: "Swedish", men: "3,000", cavalry: "3,000" },
     { label: "Saxon", men: "3,500", cavalry: "3,500" },

@@ -101,6 +101,7 @@ export const battlePlaces: Record<string, BattlePlace> = {
   erastfer: { at: [57.967, 26.783], engaged: 21500, label: "bottom" },
   hummelshof: { at: [57.783, 26.033], engaged: 29000, label: "left" },
   noteborg: { at: [59.95, 31.033], engaged: 20500, siege: true, label: "right" },
+  saladen: { at: [56.249, 24.362], engaged: 7500, label: "right" },
   "pultusk-1703": { at: [52.717, 21.1], engaged: 6500, label: "top" },
   "thorn-1703": { at: [53.017, 18.617], engaged: 15000, siege: true, label: "left" },
   "narva-1704": { at: [59.39, 28.25], engaged: 50000, siege: true, label: "left" },

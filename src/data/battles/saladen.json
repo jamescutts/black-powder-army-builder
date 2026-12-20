@@ -1,0 +1,273 @@
+{
+  "id": "saladen",
+  "name": "Saladen",
+  "date": "29 March 1703",
+  "campaign": "great-northern-war",
+  "art": {
+    "src": "/art/battle-of-saladen-1703-960.jpg",
+    "title": "The Battle of Saladen",
+    "artist": "unknown",
+    "date": "1704",
+    "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Bir%C5%BEai_in_1703.PNG",
+    "focus": "50% 45%"
+  },
+  "sides": {
+    "Swedish": {
+      "commander": "Adam Ludwig Lewenhaupt",
+      "portrait": {
+        "src": "/portraits/adam-ludvig-lewenhaupt-2-250.jpg",
+        "title": "Adam Ludwig Lewenhaupt",
+        "artist": "David von Krafft",
+        "page": "https://commons.wikimedia.org/wiki/File:Adam_Ludvig_Lewenhaupt_2.jpg",
+        "focus": "50% 16%"
+      }
+    },
+    "Polish and Russian": {
+      "commander": "Grzegorz Antoni Ogiński"
+    }
+  },
+  "summary": "Colonel Lewenhaupt, sent from Courland with a small column to drive Augustus's Lithuanians from the border, found Ogiński's Lithuanians and Korsak's Russians, five times his number, in a fortified wagon camp on a hill at Saladen. At dawn, with wet snow in the allies' faces, his foot crossed the field, stormed the guns with the bayonet and broke into the wagons. The allied horse on the wings barely stirred, and the army fell back on Birże, leaving its guns and over a thousand colours and pennons. Lewenhaupt was made a major general for it.",
+  "sources": [
+    {
+      "label": "Battle of Saločiai (1703) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Saločiai_(1703)"
+    },
+    {
+      "label": "Slaget vid Saladen (Swedish Wikipedia)",
+      "url": "https://sv.wikipedia.org/wiki/Slaget_vid_Saladen"
+    },
+    {
+      "label": "Velikanov and Mekhnev, The Courland Operation of 1701-1704 (rushrono.ru)",
+      "url": "https://rushrono.ru/kurlyandskaya_operaziya002.html"
+    }
+  ],
+  "forces": [
+    {
+      "id": "saladen-swedish",
+      "nationId": "swedish-1700",
+      "name": "Lewenhaupt's Column",
+      "side": "Swedish",
+      "summary": "The column Lewenhaupt, still a colonel, gathered on the Courland border to strike at Birże: 1,322 men, a battalion of the Hälsinge Regiment, a composite battalion of the Riga garrison, companies of two third-levy regiments, a few hundred horse and dragoons, and eight 3-pounders and two mortars, with 200 of Sapieha's Lithuanian horse. It formed in nine little bodies of foot with horse between them, and went straight at the guns.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle, one unit to each battalion, or each regiment of horse or dragoons: a Swedish regiment of eight squadrons and a Russian one of five were each some 600 men, as strong as a battalion.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Life Guards are Swedish Guards, the regiments of the line Swedish Infantry; the cavalry regiments are Swedish Horse and the dragoons Swedish Dragoons. The Riga garrison's battalion is a Swedish Garrison Regiment.",
+        "Velikanov and Mekhnev's study of the war in Courland gives Lewenhaupt's column detachment by detachment, and the allied army by wing, after the Swedish and Russian records. The Hälsinge battalion had 385 men, the Riga battalion 420, the Uppland and Södermanland companies 118 and 71; 128 reiters, 108 Uppland dragoons and 60 of d'Albedyll's; and 32 gunners.",
+        "A small fight, so the Swedish detachments of a hundred or two are a unit each, as at Jakobstadt; the allied units are of the usual size, some 600 men.",
+        "The column was formed of nine bodies of foot with eight of horse between them, the guns in front covered by Bethune's Lithuanians.",
+        "A unit of Swedish Horse with only one of dragoons, against the list's rule: as the column was."
+      ],
+      "portrait": {
+        "src": "/portraits/adam-ludvig-lewenhaupt-2-250.jpg",
+        "title": "Adam Ludwig Lewenhaupt",
+        "artist": "David von Krafft",
+        "page": "https://commons.wikimedia.org/wiki/File:Adam_Ludvig_Lewenhaupt_2.jpg",
+        "focus": "50% 16%"
+      },
+      "missing": [
+        {
+          "name": "Major Bethune's 200 Lithuanian horse, of Sapieha's party",
+          "reason": "too few for a unit, and on another list"
+        }
+      ],
+      "command": [
+        {
+          "unit": "lks-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Adam Ludwig Lewenhaupt"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lks-brigade",
+          "name": "The foot and guns",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lks-infantry",
+              "name": "Hälsinge Regiment (Brückner's battalion)"
+            },
+            {
+              "unit": "lks-garrison",
+              "name": "Klodt's composite battalion of the Riga garrison"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Companies of the Uppland and Södermanland third-levy regiments"
+            },
+            {
+              "unit": "lks-artillery",
+              "name": "Eight 3-pounders and two mortars"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "The horse",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lks-horse",
+              "name": "Reiters"
+            },
+            {
+              "unit": "lks-dragoons",
+              "name": "Uppland and d'Albedyll's dragoons"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "saladen-russian",
+      "nationId": "russian-1700",
+      "name": "Korsak's Russians",
+      "side": "Polish and Russian",
+      "summary": "Korsak's corps from Druja, which joined the Lithuanians just before the battle: two regiments of streltsy, a thousand men each, with their 11 guns, who held the wagon camp on the hill, and Stankevich's Smolensk reiters and half the Smolensk szlachta on the left wing. The streltsy lost their guns and colours but fell back in fair order; the Smolensk horse made one attack and was easily beaten off.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle, one unit to each battalion, or each regiment of horse or dragoons: a Swedish regiment of eight squadrons and a Russian one of five were each some 600 men, as strong as a battalion.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Preobrazhensky and Semyonovsky regiments are Russian Guards, the other foot Russian Infantry, who may take the list's Pike upgrade; the horse grenadiers and the General's Squadron are Horse Guards, as the list allows. The streltsy are Russian Garrison Regiments, the list's Untested infantry; the Smolensk szlachta, a noble levy, are Cossacks/Hussars, and the reiters Russian Dragoons.",
+        "The list wants a Staff Rating 7 and a 6 among the Russian commanders, and no more than two 8s: the ratings here are for how each did, so a force may break that rule.",
+        "Velikanov and Mekhnev's study of the war in Courland gives Lewenhaupt's column detachment by detachment, and the allied army by wing, after the Swedish and Russian records. Nechaev's and Protopopov's streltsy had about a thousand men each, Stankevich's reiters 1,000 to 1,200, and the szlachta, half the regiment, about 350. One unit to each.",
+        "All 11 guns taken were the streltsy's: two 3-pounders, eight 2-pounders and a 1½-pounder. Two units.",
+        "No Russian Infantry, and two units of guns with the streltsy: as Korsak's corps was."
+      ],
+      "flag": "/flags/russia.svg",
+      "command": [
+        {
+          "unit": "lkr-cinc",
+          "variant": "Poor Commander (Staff Rating 7)",
+          "name": "Bogdan Korsak"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkr-brigade",
+          "name": "The wagon camp",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkr-garrison",
+              "name": "Nechaev's Streltsy"
+            },
+            {
+              "unit": "lkr-garrison",
+              "name": "Protopopov's Streltsy"
+            },
+            {
+              "unit": "lkr-artillery",
+              "name": "The streltsy's guns (1)"
+            },
+            {
+              "unit": "lkr-artillery",
+              "name": "The streltsy's guns (2)"
+            }
+          ]
+        },
+        {
+          "type": "lkr-brigade",
+          "name": "Korsak's horse",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Bogdan Korsak"
+          },
+          "units": [
+            {
+              "unit": "lkr-dragoons",
+              "name": "Stankevich's Smolensk Reiters"
+            },
+            {
+              "unit": "lkr-cossacks",
+              "name": "Smolensk Szlachta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "saladen-lithuanian",
+      "nationId": "austrian-1700",
+      "name": "Ogiński's Lithuanians",
+      "side": "Polish and Russian",
+      "summary": "The Lithuanians of Augustus's party, gathered at Birże under Grzegorz Ogiński while Wiśniowiecki was at the Sejm: 50 banners of horse, pyatigorcy, Wallachians, Tatars and dragoons, and seven of foot, 3,200 to 3,500 men. The foot held the wagon camp with the streltsy; the horse stood on the wings, 30 banners under Karp on the right and 20 under Goddon on the left, and did almost nothing.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle, one unit to each battalion, or each regiment of horse or dragoons: a Swedish regiment of eight squadrons and a Russian one of five were each some 600 men, as strong as a battalion.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Last Argument of Kings has no list for this army. It is built on the Austrian list, the nearest to a German army of the 1700s: its regular foot, cuirassiers and dragoons, Hussars for Polish and Wallachian horse, and the Reichsarmee's Untested upgrade for raw troops. The pancerni and cossack banners are Hussars; the winged hussars and the reiters Austrian Cuirassiers; the dragoons Austrian Dragoons.",
+        "Velikanov and Mekhnev's study of the war in Courland gives Lewenhaupt's column detachment by detachment, and the allied army by wing, after the Swedish and Russian records. On the right, 17 banners of pyatigorcy, 8 Wallachian and 5 Tatar; on the left 18 of pyatigorcy and 2 of dragoons; in the camp seven banners of foot. One unit to each 600 or so men.",
+        "The two banners of dragoons are with Goddon's pyatigorcy here.",
+        "A force of horse has far more Hussars than the list's share."
+      ],
+      "flag": "/flags/poland.svg",
+      "command": [
+        {
+          "unit": "lka-cinc",
+          "variant": "Poor Commander (Staff Rating 7)",
+          "name": "Grzegorz Antoni Ogiński"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lka-brigade",
+          "name": "Karp's right wing",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Karp"
+          },
+          "units": [
+            {
+              "unit": "lka-hussars",
+              "name": "Pyatigorcy, Wallachian and Tatar banners (1)"
+            },
+            {
+              "unit": "lka-hussars",
+              "name": "Pyatigorcy, Wallachian and Tatar banners (2)"
+            },
+            {
+              "unit": "lka-hussars",
+              "name": "Pyatigorcy, Wallachian and Tatar banners (3)"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "The foot",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Lithuanian foot (seven banners)"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "Goddon's left wing",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Goddon"
+          },
+          "units": [
+            {
+              "unit": "lka-hussars",
+              "name": "Pyatigorcy banners (1)"
+            },
+            {
+              "unit": "lka-hussars",
+              "name": "Pyatigorcy banners (2)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

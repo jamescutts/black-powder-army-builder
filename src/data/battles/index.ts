@@ -57,6 +57,7 @@ import palkane from "./palkane.json";
 import narva from "./narva.json";
 import poltava from "./poltava.json";
 import pultusk1703 from "./pultusk-1703.json";
+import saladen from "./saladen.json";
 import stresow from "./stresow.json";
 import mollwitz from "./mollwitz.json";
 import dettingen from "./dettingen.json";
@@ -845,6 +846,7 @@ const allBattles: HistoricalBattle[] = [
   kliszow as HistoricalBattle,
   hummelshof as HistoricalBattle,
   noteborg,
+  saladen as HistoricalBattle,
   pultusk1703 as HistoricalBattle,
   thorn1703,
   narva1704,
