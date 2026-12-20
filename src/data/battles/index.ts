@@ -42,6 +42,7 @@ import erastfer from "./erastfer.json";
 import fraustadt from "./fraustadt.json";
 import gadebusch from "./gadebusch.json";
 import gemauerthof from "./gemauerthof.json";
+import warsaw1705 from "./warsaw-1705.json";
 import helsingborg from "./helsingborg.json";
 import holowczyn from "./holowczyn.json";
 import hummelshof from "./hummelshof.json";
@@ -847,6 +848,7 @@ const allBattles: HistoricalBattle[] = [
   narva1704,
   jakobstadt as HistoricalBattle,
   gemauerthof as HistoricalBattle,
+  warsaw1705 as HistoricalBattle,
   fraustadt as HistoricalBattle,
   kalisz as HistoricalBattle,
   holowczyn as HistoricalBattle,

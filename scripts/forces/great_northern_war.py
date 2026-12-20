@@ -275,6 +275,19 @@ def battles():
                "victory changed little: the Russians took Courland that autumn.",
                [army(SW, "Lewenhaupt's Courland army", "7,000 to 8,900 Swedes, with 17 regimental guns.", SWEDEN),
                 army(RU, "Sheremetev's army", "10,000 to 20,000 Russians, with 16 guns.", RUSSIA)]),
+        battle("warsaw-1705", "Warsaw", "31 July 1705", "Battle of Warsaw (1705)",
+               art("/art/battle-of-warsaw-1705-960.jpg", "Action der Schweden gegen die Sachsen und Pohlen bey "
+                   "Warschau", "unknown", "18th century", C + "Battle_of_Warsaw_1705.jpg"),
+               {SW: "Carl Nieroth", "Saxon": "Otto Arnold von Paykull"},
+               "Stanisław Leszczyński was to be crowned in Warsaw, and Charles XII sent Nieroth with 2,000 horse to "
+               "guard the city. Augustus's general Paykull came over the Vistula with 3,500 Saxon horse and 6,000 "
+               "Poles and Lithuanians to break up the coronation, and Nieroth rode out to meet him at Rakowiec, five "
+               "against one. The Swedes charged sword in hand; the Saxon left and the Lithuanians broke at once, "
+               "Paykull rallied the rest at Odolany, and they broke again. Paykull was taken, and Stanisław was "
+               "crowned.",
+               [army(SW, "Nieroth's horse", "2,000 Swedes: three regiments of horse and a company of foot.", SWEDEN),
+                army("Saxon", "Paykull's Saxons and Poles", "9,500 men: 3,500 Saxon and 6,000 Polish and "
+                     "Lithuanian horse.", SAXONY)]),
         battle("fraustadt", "Fraustadt", "13 February 1706", "Battle of Fraustadt",
                art("/art/regementets-kalk-960.jpg", "Regementets kalk (The Regiment's Chalice)",
                    "Gustaf Cederström", "1900", C + "Regementets_Kalk.jpg"),
@@ -2266,6 +2279,84 @@ def jakobstadt():
          "url": "https://sv.wikisource.org/wiki/Kort_ber%C3%A4ttelse_om_slaget_vid_Jakobstadt"}]
 
 
+# ─── Warsaw, 31 July 1705 ─────────────────────────────────────────────────────────────────────────────────────
+
+WARSAW_EN = ("English Wikipedia's account (after Stenhammar, Kling and Sjöström, and Visocki-Hochmuth) gives both "
+             "armies regiment by regiment, line by line, with their strengths and squadrons.")
+WARSAW_SCALE = ("A fight of horse alone, so the units are smaller than our usual: one to each four Swedish squadrons, "
+                "half a regiment, as the Uppland regiment fought in two halves, and one to each Saxon regiment of "
+                "three or four squadrons.")
+
+
+def warsaw():
+    swedes = force(
+        "warsaw-1705-swedish", S, "Nieroth's Horse", SW,
+        "Three regiments of Swedish horse, 24 squadrons and under 2,000 men, sent to guard Warsaw for Stanisław's "
+        "coronation, with a company of the Skaraborg Regiment that had come in the day before. Nieroth rode out "
+        "and charged sword in hand along the whole front. The Saxons hit the Uppland regiment in the flank and split "
+        "the line, but the Småland regiment and half the Uppland broke the Lithuanians and the Saxon left, and "
+        "Burensköld's Östgöta men broke both Saxon lines; when Paykull rallied at Odolany they broke him again.",
+        general(S, "Carl Nieroth", 8),
+        [bde(S, "Burensköld's left", "Jacob Burensköld", 8, [
+            *many(2, S.horse, "Östergötland Cavalry"),
+        ]),
+         bde(S, "Nieroth's centre", "Carl Philip Sack", 8, [
+             *many(2, S.horse, "Uppland Third-levy Cavalry"),
+         ]),
+         bde(S, "Kruse's right", "Carl Gustaf Kruse", 8, [
+             *many(2, S.horse, "Småland Cavalry"),
+         ])],
+        SWEDISH_TROOPS,
+        notes=[WARSAW_EN + " 800 men of the Östergötland Cavalry, 400 of the Uppland third-levy regiment (Kruse's) "
+               "and 740 of the Småland Cavalry, eight squadrons each, from left to right.",
+               WARSAW_SCALE,
+               "Nieroth led the Uppland regiment himself; Sack has its brigade here, as he led its four squadrons "
+               "that were hit in the flank, rallied them and went to help the Östergötland men.",
+               "A force of Swedish Horse alone, with no dragoons or foot: far from the list's shares, as Nieroth's "
+               "force was."],
+        missing=[("Kafle's company of the Skaraborg Regiment, 60 men", "too few for a unit")])
+
+    saxons = force(
+        "warsaw-1705-saxon", A, "Paykull's Saxon Horse", "Saxon",
+        "Twelve Saxon regiments of horse, 43 squadrons and some 3,500 men, small regiments of three squadrons, with "
+        "the Garde du Corps of four. They stood in the centre of Paykull's line in two lines and a reserve, the "
+        "Lithuanians on their left and the Poles on their right. The first line gave way after a short fight and "
+        "dragged the second with it; Paykull rallied them at Odolany, with two squadrons of the Garde du Corps "
+        "hidden to fall on the Swedish rear, but his left ran before the Swedes reached it, and he was taken.",
+        general(A, "Otto Arnold von Paykull", 7),
+        [bde(A, "The first line", "Daniel Bodo von der Schulenburg", 7, [
+            u(A.dragoons, "Life Guard Dragoons"),
+            u(A.dragoons, "Milkau's Dragoons"),
+            u(A.cuirassiers, "Gersdorff's Cuirassiers"),
+            u(A.cuirassiers, "Steinau's Cuirassiers"),
+            u(A.cuirassiers, "Life Guard Cuirassiers"),
+            u(A.cuirassiers, "Garde du Corps"),
+        ]),
+         bde(A, "The second line", None, 7, [
+             u(A.dragoons, "Schulenburg's Dragoons"),
+             u(A.dragoons, "Goltz's Dragoons"),
+             u(A.cuirassiers, "Flemming's Cuirassiers"),
+             u(A.cuirassiers, "Kurprinz Cuirassiers"),
+             u(A.cuirassiers, "Queen's Cuirassiers"),
+             u(A.dragoons, "Brause's Dragoons"),
+         ]),
+         bde(A, "The reserve", None, 7, [
+             u(A.cuirassiers, "Picked cuirassiers"),
+             u(A.cuirassiers, "Eichstadt's Cuirassiers"),
+         ])],
+        SAXON_TROOPS,
+        notes=[WARSAW_EN + " The first line's regiments had 250 men in three squadrons each and the Garde du Corps "
+               "500 in four; the second line's 240 in three; the picked cuirassiers 200 and Eichstadt's 225.",
+               WARSAW_SCALE,
+               "Paykull led the first line himself, with Generals Schulenburg and Saint Paul: Schulenburg has it "
+               "here. The sources don't name who led the second line and the reserve. Kling and Sjöström make "
+               "Flemming's regiment dragoons.",
+               "A force of horse alone has far more cuirassiers and dragoons than the list's shares, and no foot."],
+        missing=[("6,000 Polish and Lithuanian horse, on the wings", "the sources we have don't name their banners")],
+        flag=SAXONY)
+    return [swedes, saxons], []
+
+
 # ─── Stresow, 16 November 1715 ────────────────────────────────────────────────────────────────────────────────
 
 STRESOW_TACITUS = ("tacitus.nu's account (after the Swedish and Danish General Staffs' histories and Voges) gives "
@@ -2404,9 +2495,9 @@ def stresow():
 
 
 FORCES = {"narva": narva, "duna": duna, "erastfer": erastfer, "kliszow": kliszow, "hummelshof": hummelshof,
-          "pultusk-1703": pultusk, "jakobstadt": jakobstadt, "gemauerthof": gemauerthof, "fraustadt": fraustadt, "kalisz": kalisz,
-          "holowczyn": holowczyn, "malatitze": malatitze, "lesnaya": lesnaya, "poltava": poltava,
-          "helsingborg": helsingborg, "gadebusch": gadebusch, "napue": napue,
+          "pultusk-1703": pultusk, "jakobstadt": jakobstadt, "gemauerthof": gemauerthof, "warsaw-1705": warsaw,
+          "fraustadt": fraustadt, "kalisz": kalisz, "holowczyn": holowczyn, "malatitze": malatitze,
+          "lesnaya": lesnaya, "poltava": poltava, "helsingborg": helsingborg, "gadebusch": gadebusch, "napue": napue,
           "stresow": stresow}
 
 if __name__ == "__main__":
