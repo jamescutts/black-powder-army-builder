@@ -1,7 +1,8 @@
 """
 Writes the Great Northern War's battles (src/data/battles/<id>.json): pages with their commanders, accounts and pictures,
-whose armies are still to come. The Last Argument of Kings has lists for Charles XII's Swedes and Peter the Great's
-Russians, but no orders of battle for these fights; each side's army is a card to come until we write them.
+and the armies that fought them on The Last Argument of Kings' points-free lists for Charles XII's Swedes and Peter the
+Great's Russians (scripts/lists/last_argument_of_kings.py). The book has no orders of battle for these fights, so the
+forces come from Wikipedia's; a side whose force isn't written yet is a card to come.
 
 Dates are New Style (Gregorian), as Wikipedia gives them first; commanders, strengths and results are from each
 battle's Wikipedia infobox (strengths.ts and results.ts). Summaries are our own words.
@@ -60,13 +61,104 @@ def army(side, name, summary, flag):
     return {"side": side, "name": name, "summary": summary, "flag": flag}
 
 
+# ─── The lists, and how a force is put together ───────────────────────────────────────────────────────────────
+
+class S:
+    """The Swedish Army (swedish-1700)"""
+    nation, brigade, cinc = "swedish-1700", "lks-brigade", "lks-cinc"
+    guards, infantry, garrison = "lks-guards", "lks-infantry", "lks-garrison"
+    horse, dragoons, artillery = "lks-horse", "lks-dragoons", "lks-artillery"
+
+
+class R:
+    """The Russian Army (russian-1700)"""
+    nation, brigade, cinc = "russian-1700", "lkr-brigade", "lkr-cinc"
+    guards, infantry, garrison = "lkr-guards", "lkr-infantry", "lkr-garrison"
+    horse_guards, dragoons, cossacks, artillery = "lkr-horse-guards", "lkr-dragoons", "lkr-cossacks", "lkr-artillery"
+
+
+RATED = {9: "Excellent Commander (Staff Rating 9)", 8: "Average Commander (Staff Rating 8)",
+         7: "Poor Commander (Staff Rating 7)", 6: "Idiot Commander (Staff Rating 6)"}
+CHARLES = "King Charles XII (Staff Rating 9, 1700-1718 only)"
+PETER = "Peter the Great (Staff Rating 9, 1700-1730 only)"
+
+NOTES = [
+    "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of "
+    "battle, one unit to each battalion, or each regiment of horse or dragoons: a Swedish regiment of eight squadrons "
+    "and a Russian one of five were each some 600 men, as strong as a battalion.",
+    "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its "
+    "famous generals.",
+]
+SWEDISH_TROOPS = ("The Life Guards are Swedish Guards, the regiments of the line Swedish Infantry; the cavalry "
+                  "regiments are Swedish Horse and the dragoons Swedish Dragoons.")
+RUSSIAN_TROOPS = ("The Preobrazhensky and Semyonovsky regiments are Russian Guards, the other foot Russian Infantry, "
+                  "who may take the list's Pike upgrade; the horse grenadiers and the General's Squadron are Horse "
+                  "Guards, as the list allows.")
+RUSSIAN_SIX = ("The list wants a Staff Rating 7 and a 6 among the Russian commanders, and no more than two 8s: the "
+               "ratings here are for how each did, so a force may break that rule.")
+
+
+def u(unit, name=None, *options):
+    d = {"unit": unit}
+    if name:
+        d["name"] = name
+    if options:
+        d["options"] = list(options)
+    return d
+
+
+def many(n, unit, name, *options):
+    return [u(unit, f"{name} ({i + 1})" if n > 1 else name, *options) for i in range(n)]
+
+
+def rating(r):
+    return r if isinstance(r, str) else RATED[r]
+
+
+def bde(L, name, commander, r, units):
+    c = {"variant": rating(r)}
+    if commander:
+        c["name"] = commander
+    return {"type": L.brigade, "name": name, "commander": c, "units": units}
+
+
+def general(L, name, r):
+    d = {"unit": L.cinc, "variant": rating(r)}
+    if name:
+        d["name"] = name
+    return [d]
+
+
+def force(fid, L, name, side, summary, command, brigades, troops, notes=(), missing=()):
+    d = {"id": fid, "nationId": L.nation, "name": name, "side": side, "summary": summary,
+         "notes": [*NOTES, troops, *([RUSSIAN_SIX] if L is R else []), *notes]}
+    if (who := command[0].get("name")) in PORTRAITS:
+        d["portrait"] = PORTRAITS[who]
+    if missing:
+        d["missing"] = [{"name": n, "reason": r} for n, r in missing]
+    d["command"] = command
+    d["brigades"] = brigades
+    return d
+
+
+WIKIPEDIAS = {"en": "Wikipedia", "sv": "Swedish Wikipedia", "ru": "Russian Wikipedia"}
+
+
+def wiki_source(title, lang="en"):
+    return {"label": f"{title} ({WIKIPEDIAS[lang]})", "url": f"https://{lang}.wikipedia.org/wiki/" + title.replace(" ", "_")}
+
+
 def battle(bid, name, date, wiki, picture, sides, summary, armies):
+    """A battle's page: its written forces, and a card to come for each side that has none yet"""
+    forces, more = FORCES[bid]() if bid in FORCES else ([], [])
+    written = {f["side"] for f in forces}
+    to_come = [a for a in armies if a["side"] not in written]
     return {"id": bid, "name": name, "date": date, "campaign": CAMPAIGN, "art": picture,
             "sides": {k: {"commander": v, **({"portrait": PORTRAITS[v]} if v in PORTRAITS else {})}
                       for k, v in sides.items()},
             "summary": summary,
-            "sources": [{"label": f"{wiki} (Wikipedia)", "url": "https://en.wikipedia.org/wiki/" + wiki.replace(" ", "_")}],
-            "forces": [], "toCome": armies}
+            "sources": [wiki_source(wiki), *more],
+            "forces": forces, **({"toCome": to_come} if to_come else {})}
 
 
 SW, RU = "Swedish", "Russian"
@@ -304,6 +396,235 @@ def battles():
                      "with 26 guns.", PRUSSIA)]),
     ]
 
+
+
+# ─── Poltava, 8 July 1709 ─────────────────────────────────────────────────────────────────────────────────────
+
+POLTAVA_SV = ("Swedish Wikipedia's order of battle (after Moltusov, Wennerholm and Englund) gives each battalion and "
+              "regiment, its strength and its colonel; its names are put into English here.")
+
+
+def poltava():
+    swedes = force(
+        "poltava-swedish", S, "Charles XII's Army", SW,
+        "The 18 battalions and 109 squadrons that marched before dawn to break through the Russian redoubts, four "
+        "columns of foot and six of horse, with four 3-pounders: all Charles XII could spare from the siege and the "
+        "baggage. The king, wounded in the foot, was carried among them in a litter slung between two horses.",
+        general(S, "Carl Gustaf Rehnskiöld", 8),
+        [bde(S, "Sparre's column", "Axel Sparre", 8, [
+            *many(2, S.infantry, "Västmanland Regiment"),
+            *many(2, S.infantry, "Närke-Värmland Regiment"),
+            u(S.infantry, "Jönköping Regiment"),
+        ]),
+         bde(S, "Stackelberg's column", "Berndt Otto Stackelberg", 8, [
+             *many(2, S.infantry, "Västerbotten Regiment"),
+             u(S.infantry, "Östergötland Regiment"),
+             *many(2, S.infantry, "Uppland Regiment"),
+         ]),
+         bde(S, "Roos's column", "Carl Gustaf Roos", 7, [
+             *many(2, S.infantry, "Dalarna Regiment"),
+             u(S.guards, "Life Guards (1)"),
+             u(S.guards, "Life Guards (2)"),
+             u(S.artillery, "Clerckberg's four 3-pounders"),
+         ]),
+         bde(S, "Lagercrona's column", "Anders Lagercrona", 8, [
+             u(S.infantry, "Kalmar Regiment"),
+             u(S.infantry, "Skaraborg Regiment"),
+             u(S.guards, "Life Guards (3)"),
+             u(S.guards, "Life Guards (4)"),
+         ]),
+         bde(S, "The horse of the left", "Hugo Johan Hamilton", 7, [
+             u(S.dragoons, "Scanian Dragoons"),
+             u(S.horse, "Östergötland Cavalry"),
+             u(S.horse, "Nyland Cavalry"),
+             u(S.horse, "Åbo and Björneborg Cavalry"),
+             u(S.dragoons, "Uppland Dragoons"),
+             u(S.dragoons, "Gyllenstierna's Dragoons"),
+             u(S.dragoons, "Dücker's Dragoons"),
+         ]),
+         bde(S, "The horse of the right", "Carl Gustaf Creutz", 8, [
+             u(S.horse, "The Drabants", "determined-charge-horse", "tough-fighters-horse"),
+             u(S.dragoons, "Life Dragoons"),
+             *many(2, S.horse, "Life Regiment of Horse"),
+             u(S.horse, "Småland Cavalry"),
+             u(S.horse, "North Scanian Cavalry"),
+             u(S.horse, "South Scanian Cavalry"),
+             u(S.dragoons, "Hielm's Dragoons"),
+             u(S.dragoons, "Taube's Dragoons"),
+         ])],
+        SWEDISH_TROOPS,
+        notes=[POLTAVA_SV + " The columns are the brigades, from left to right; the Life Guards' four battalions "
+               "marched two with Roos and two with Lagercrona.",
+               "Charles XII, unable to walk, gave Rehnskiöld the command, and the list's King Charles XII is left "
+               "out; Lewenhaupt led the foot under him. Roos is rated 7: his column stayed fighting at the third "
+               "redoubt, lost touch with the army, and was hunted down and surrendered. Hamilton is rated 7: his horse "
+               "never came back to cover the left of the foot in the final attack.",
+               "Swedish Horse outnumber the dragoons here, and more of the army is horse than the list allows: as "
+               "Charles XII's army had it in 1709, after the foot had been worn down.",
+               "The Livregementet's twelve squadrons are two units, the Drabants' one squadron of picked men a unit "
+               "with Determined Charge and Tough Fighters, to show who they were.",
+               "Ten battalions were left for the final attack on the Russian line: the four of the Life Guards, both "
+               "of Uppland, Kalmar, Skaraborg, Östergötland and one of Närke-Värmland. Roos's six (both of Dalarna "
+               "and of Västerbotten, Jönköping and a Närke-Värmland battalion) were lost, and Västmanland had gone to "
+               "find them."],
+        missing=[("Södermanland and Kronoberg Regiments", "in the siege lines before Poltava, with four squadrons of "
+                                                        "the Life Dragoons"),
+                 ("Meijerfeldt's Dragoons", "at Novye Sanzhary, with the artillery's rear"),
+                 ("The field artillery's 28 guns", "left at the baggage at Pushkarivka"),
+                 ("Mazepa's Cossacks", "ordered to stay in camp at Pushkarivka")])
+
+    russians = force(
+        "poltava-russian", R, "Peter the Great's Army", RU,
+        "The 42 battalions Peter marched out of his fortified camp at nine in the morning and drew up in two lines "
+        "facing the Swedes, with 25 light 3-pounders between the battalions of the first and the heavier guns firing "
+        "over their heads from the camp. Fourteen battalions stayed in the camp in reserve.",
+        general(R, "Peter the Great", PETER),
+        [bde(R, "Golitsyn's Guards division", "Mikhail Golitsyn", 8, [
+            *many(4, R.guards, "Preobrazhensky Guards"),
+            *many(3, R.guards, "Semyonovsky Guards"),
+            *many(4, R.infantry, "Ingermanland Regiment"),
+            *many(2, R.infantry, "Astrakhan Regiment"),
+            u(R.artillery, "Golitsyn's regimental guns"),
+        ]),
+         bde(R, "Repnin's division", "Anikita Repnin", 8, [
+             *many(2, R.infantry, "Taylor's Grenadier Regiment"),
+             *many(3, R.infantry, "Kiev Regiment"),
+             *many(3, R.infantry, "Narva Regiment"),
+             *many(2, R.infantry, "Schlüsselburg Regiment"),
+             *many(2, R.infantry, "Novgorod Regiment"),
+             *many(2, R.infantry, "Butyrsky Regiment"),
+             u(R.artillery, "Repnin's regimental guns"),
+         ]),
+         bde(R, "Hallart's division", "Ludwig Nikolaus von Hallart", 7, [
+             *many(3, R.infantry, "Moscow Regiment"),
+             *many(2, R.infantry, "Pskov Regiment"),
+             *many(2, R.infantry, "Vologda Regiment"),
+             *many(2, R.infantry, "Kazan Regiment"),
+             *many(2, R.infantry, "Nizhny Novgorod Regiment"),
+             *many(2, R.infantry, "Siberia Regiment"),
+             *many(2, R.infantry, "Busch's Grenadier Regiment"),
+             *many(2, R.artillery, "Hallart's regimental guns"),
+         ]),
+         bde(R, "The guns of the camp", "Colonel Günther", 8, [
+             *many(2, R.artillery, "Guns and howitzers on the camp's ramparts"),
+         ])],
+        RUSSIAN_TROOPS,
+        notes=[POLTAVA_SV + " Its three divisions are the brigades, the Guards on the right; the first line had 24 "
+               "battalions, the second 18.",
+               "Peter commanded in person, Sheremetev under him with the foot. Hallart is rated 7: his raw regiments "
+               "on the left gave way before the Life Guards until Peter brought up the second line.",
+               "A force of foot alone has more Guards and Infantry than the list's shares allow: Menshikov's "
+               "dragoons, who covered its flanks, are a force of their own.",
+               "Peter had some 70 guns for the final battle: 25 regimental 3-pounders with the first line, 13 of them "
+               "with Hallart's division, which fired twice as often as the rest, and 32 guns, howitzers and mortars "
+               "in the camp. Six units here: one for every ten guns or so, and two for Hallart's.",
+               "The Pike upgrade is the player's: Swedish accounts have the Guards' battalions lowering their pikes "
+               "against the Swedish attack."],
+        missing=[("Fourteen battalions in reserve", "kept in the camp; Rentzel's and Golovin's were sent from them "
+                                                   "against Roos and to the monastery hill"),
+                 ("The Poltava garrison", "some 3,000 men under Kelin, who drove Roos into the old Swedish redoubt "
+                                          "by the Vorskla and sallied against the siege lines")])
+
+    redoubts = force(
+        "poltava-redoubts", R, "The Redoubts", RU,
+        "Six regiments, 4,730 men, holding the T of earthwork redoubts across the open ground between the woods of "
+        "Yakovtsi and Malye Budyshchi, which the Swedes had to march through in the dark to reach the Russian camp. "
+        "Two of the forward redoubts weren't finished and were stormed at once; the rest held out and shot the Swedish "
+        "columns apart.",
+        general(R, "Savva Aigustov", 8),
+        [bde(R, "The forward redoubts", None, 7, [
+            *many(2, R.infantry, "Belgorod Regiment"),
+            *many(2, R.infantry, "Nechayev's Regiment"),
+            *many(2, R.infantry, "Nelidov's Regiment"),
+            u(R.artillery, "The redoubts' guns (1)"),
+            u(R.artillery, "The redoubts' guns (2)"),
+        ]),
+         bde(R, "The cross line", None, 8, [
+             *many(2, R.infantry, "Neklyudov's Regiment"),
+             *many(2, R.infantry, "Yamburg Regiment"),
+             *many(2, R.infantry, "Deldin's Regiment"),
+             u(R.artillery, "The redoubts' guns (3)"),
+             u(R.artillery, "The mortars behind the redoubts"),
+         ])],
+        RUSSIAN_TROOPS,
+        notes=["Swedish Wikipedia, after Moltusov's study, gives the six regiments in the redoubts under Brigadier "
+               "Aigustov, two battalions each. It doesn't say which held which redoubt, so the two brigades here are "
+               "ours: three regiments for the line of redoubts along the Swedish approach, and three for the cross "
+               "line. The garrisons were 200 to 300 men a redoubt, the two by Yakovtsi 1,700 between them.",
+               "15 to 20 medium guns in the redoubts and 13 light mortars behind them: four units.",
+               "The forward redoubts' brigade is rated 7: two of its redoubts were unfinished and fell at once. The "
+               "cross line held out all morning. Menshikov's dragoons stood behind the redoubts in this part of the "
+               "battle: see the next force."])
+
+    dragoons = force(
+        "poltava-dragoons", R, "Menshikov's Dragoons", RU,
+        "The Russian dragoons who fought the Swedish horse among the redoubts at dawn, and fell back on the camp when "
+        "Peter called them off; in the final battle 73 squadrons covered the flanks of the foot, Bauer's 43 on the "
+        "right in two lines and Menshikov's 30 on the left in one.",
+        general(R, "Alexander Menshikov", 8),
+        [bde(R, "Bauer's first line", "Rudolf Felix Bauer", 8, [
+            u(R.horse_guards, "The General's Squadron, with Sheremetev's life squadron"),
+            u(R.horse_guards, "3rd Horse Grenadier Regiment"),
+            u(R.dragoons, "Moscow Dragoons"),
+            u(R.dragoons, "Novotroitsk Dragoons"),
+            u(R.dragoons, "Arkhangelsk Dragoons"),
+        ]),
+         bde(R, "Bauer's second line", None, 7, [
+             u(R.dragoons, "Vladimir Dragoons"),
+             u(R.dragoons, "Vologda Dragoons"),
+             u(R.dragoons, "Nevsky Dragoons"),
+             u(R.dragoons, "Nizhny Novgorod Dragoons"),
+         ]),
+         bde(R, "Menshikov's wing", None, 7, [
+             u(R.dragoons, "Life Regiment"),
+             u(R.dragoons, "Yaroslavl Dragoons"),
+             u(R.dragoons, "Kiev Dragoons"),
+             u(R.dragoons, "Ingermanland Dragoons"),
+             u(R.dragoons, "Vyatka Dragoons"),
+             u(R.dragoons, "Novgorod Dragoons"),
+         ])],
+        RUSSIAN_TROOPS,
+        notes=[POLTAVA_SV + " It gives the dragoons by squadron as they stood for the final battle, five squadrons a "
+               "regiment; at dawn some 16 regiments in three lines had stood behind the redoubts under Rönne, "
+               "Heinske and Bauer, and Rönne was wounded in the fight.",
+               "A dragoon force alone breaks the list's rules on infantry; it stands beside Peter's foot.",
+               "Menshikov commanded his wing himself, and its brigade commander is unnamed: rated 7, for the "
+               "dragoons who were driven back through the redoubts at dawn."],
+        missing=[("Volkonsky's six dragoon regiments", "with Skoropadsky's Cossacks to the north; Swedish Wikipedia "
+                                                       "doesn't name them"),
+                 ("Heinske's five regiments", "sent with Rentzel against Roos: see the next force")])
+
+    rentzel = force(
+        "poltava-rentzel", R, "Rentzel's and Heinske's Detachment", RU,
+        "The 6,299 men Menshikov led out of the camp against what he took for the Swedish reserve: Rentzel's five "
+        "battalions through the wood and Heinske's dragoons by the redoubts. They found Roos's six battalions, cut off "
+        "at the third redoubt, broke them and hunted the survivors to the old Swedish siege works by the Vorskla, "
+        "where Roos surrendered with 400 men.",
+        general(R, "Alexander Menshikov", 8),
+        [bde(R, "Rentzel's foot", "Samuel Rentzel", 8, [
+            *many(2, R.infantry, "Tobolsk Regiment"),
+            u(R.infantry, "Koporye Regiment"),
+            u(R.infantry, "Ingles's Regiment"),
+            u(R.infantry, "Fichtenheim's Regiment"),
+        ]),
+         bde(R, "Heinske's dragoons", "Johann Christian Heinske", 7, [
+             u(R.dragoons, "Troitsk Dragoons"),
+             u(R.dragoons, "Smolensk Dragoons"),
+             u(R.dragoons, "Yamburg Dragoons"),
+             u(R.dragoons, "St Petersburg Dragoons"),
+             u(R.dragoons, "Kargopol Dragoons"),
+         ])],
+        RUSSIAN_TROOPS,
+        notes=[POLTAVA_SV + " Rentzel's battalions were 309 to 1,006 strong, Heinske's regiments six to ten "
+               "squadrons, 617 to 992 men.",
+               "Menshikov handed over to Rentzel once Roos was broken. Heinske is rated 7: his dragoons rode at "
+               "Roos's square again and again without breaking it.",
+               "To refight the destruction of Roos, take from Charles XII's Army the Dalarna and Västerbotten "
+               "Regiments, Jönköping and a Närke-Värmland battalion, under Roos."])
+    return [swedes, russians, redoubts, dragoons, rentzel], [wiki_source("Slaget vid Poltava", "sv")]
+
+
+FORCES = {"poltava": poltava}
 
 if __name__ == "__main__":
     PUBLIC.mkdir(parents=True, exist_ok=True)
