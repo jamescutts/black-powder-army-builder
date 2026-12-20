@@ -37,21 +37,291 @@
     {
       "label": "Battle of Gemauerthof (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Battle_of_Gemauerthof"
-    }
-  ],
-  "forces": [],
-  "toCome": [
-    {
-      "side": "Swedish",
-      "name": "Lewenhaupt's Courland army",
-      "summary": "7,000 to 8,900 Swedes, with 17 regimental guns.",
-      "flag": "/flags/sweden.svg"
     },
     {
+      "label": "Slaget vid Gemauerthof (Swedish Wikipedia)",
+      "url": "https://sv.wikipedia.org/wiki/Slaget_vid_Gemauerthof"
+    },
+    {
+      "label": "Битва при Гемауэртгофе (Russian Wikipedia)",
+      "url": "https://ru.wikipedia.org/wiki/Битва_при_Гемауэртгофе"
+    }
+  ],
+  "forces": [
+    {
+      "id": "gemauerthof-swedish",
+      "nationId": "swedish-1700",
+      "name": "Lewenhaupt's Courland Army",
+      "side": "Swedish",
+      "summary": "The army Lewenhaupt kept to hold Courland and cover Riga, about 8,000 men, most of them horse and dragoons, with third-man regiments, detachments of the Riga garrison and 17 guns. Drawn up between a marsh and the Schwedt, it advanced when Sheremetev came on late in the day; the left wing's horse was routed, but the rest crossed the stream and drove the Russians off.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle, one unit to each battalion, or each regiment of horse or dragoons: a Swedish regiment of eight squadrons and a Russian one of five were each some 600 men, as strong as a battalion.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Life Guards are Swedish Guards, the regiments of the line Swedish Infantry; the cavalry regiments are Swedish Horse and the dragoons Swedish Dragoons. The third-man regiments and the Riga garrison's men are Swedish Garrison Regiments; the Vlach light horse are Swedish Dragoons, as the list has no light horse.",
+        "Swedish and Russian Wikipedia list the regiments with their strengths, from 150 to 900 men. One unit to each, two to the Hälsinge Regiment's 900 and the garrison's 1,000.",
+        "The army stood in two lines, foot in the centre and horse on the wings, with guns along the line; the sources don't say which regiments stood on which wing, so the horse and dragoons are a brigade each.",
+        "17 guns: two units.",
+        "More Swedish Horse than the list allows beside so few dragoon regiments, and more Garrison Regiments than foot of the line: as Lewenhaupt's army was."
+      ],
+      "portrait": {
+        "src": "/portraits/adam-ludvig-lewenhaupt-2-250.jpg",
+        "title": "Adam Ludwig Lewenhaupt",
+        "artist": "David von Krafft",
+        "page": "https://commons.wikimedia.org/wiki/File:Adam_Ludvig_Lewenhaupt_2.jpg",
+        "focus": "50% 16%"
+      },
+      "missing": [
+        {
+          "name": "The North Scanian Cavalry and Swedish Adelsfana, 150 men, and Kaulbars's Ösel dragoon squadron, 200",
+          "reason": "too few for units of their own"
+        }
+      ],
+      "command": [
+        {
+          "unit": "lks-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Adam Ludwig Lewenhaupt"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lks-brigade",
+          "name": "The foot",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lks-infantry",
+              "name": "Hälsinge Regiment (1)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Hälsinge Regiment (2)"
+            },
+            {
+              "unit": "lks-garrison",
+              "name": "Uppland Third-Man Regiment"
+            },
+            {
+              "unit": "lks-garrison",
+              "name": "Småland Third-Man Regiment"
+            },
+            {
+              "unit": "lks-garrison",
+              "name": "Närke-Värmland Third-Man Regiment"
+            },
+            {
+              "unit": "lks-garrison",
+              "name": "Detachments of the Riga garrison (1)"
+            },
+            {
+              "unit": "lks-garrison",
+              "name": "Detachments of the Riga garrison (2)"
+            },
+            {
+              "unit": "lks-artillery",
+              "name": "The Artillery Regiment (1)"
+            },
+            {
+              "unit": "lks-artillery",
+              "name": "The Artillery Regiment (2)"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "The horse",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lks-horse",
+              "name": "Livonian and Estonian Adelsfanor"
+            },
+            {
+              "unit": "lks-horse",
+              "name": "Åbo and Björneborg Cavalry"
+            },
+            {
+              "unit": "lks-horse",
+              "name": "Nyland and Tavastehus Cavalry"
+            },
+            {
+              "unit": "lks-horse",
+              "name": "Viborg Cavalry"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "The dragoons",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lks-dragoons",
+              "name": "Uppland Reserve Dragoons"
+            },
+            {
+              "unit": "lks-dragoons",
+              "name": "Schreiterfeldt's Dragoons"
+            },
+            {
+              "unit": "lks-dragoons",
+              "name": "Skog's Dragoons"
+            },
+            {
+              "unit": "lks-dragoons",
+              "name": "Karelian Dragoons"
+            },
+            {
+              "unit": "lks-dragoons",
+              "name": "The Vlach Regiment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gemauerthof-russian",
+      "nationId": "russian-1700",
+      "name": "Sheremetev's Light Corps",
       "side": "Russian",
-      "name": "Sheremetev's army",
-      "summary": "10,000 to 20,000 Russians, with 16 guns.",
-      "flag": "/flags/russia.svg"
+      "summary": "The 'light corps' Sheremetev took down the Düna to cut Lewenhaupt off from Riga: 9,500 dragoons in three brigades under Rosen and 2,500 foot riding on horses, with 16 guns. Its horse routed the Swedish left and plundered the baggage, but when the Swedes came over the stream together the Russians gave way, and Sheremetev himself was wounded.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle, one unit to each battalion, or each regiment of horse or dragoons: a Swedish regiment of eight squadrons and a Russian one of five were each some 600 men, as strong as a battalion.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Preobrazhensky and Semyonovsky regiments are Russian Guards, the other foot Russian Infantry, who may take the list's Pike upgrade; the horse grenadiers and the General's Squadron are Horse Guards, as the list allows.",
+        "The list wants a Staff Rating 7 and a 6 among the Russian commanders, and no more than two 8s: the ratings here are for how each did, so a force may break that rule.",
+        "Russian Wikipedia gives Sheremetev's corps regiment by regiment, after Zvegintsov. One unit to each regiment; their strengths aren't given, but the corps had 9,500 horse and 2,500 foot.",
+        "Rosen commanded the three brigades of dragoons. Sheremetev is rated 7 for the battle he lost.",
+        "16 guns: two units.",
+        "Far more dragoons and less foot than the list allows: it was a corps of horse."
+      ],
+      "portrait": {
+        "src": "/portraits/boris-sheremetyev-by-i-argunov-1768-kuskovo-250.jpg",
+        "title": "Field Marshal Boris Sheremetev",
+        "artist": "Ivan Argunov",
+        "page": "https://commons.wikimedia.org/wiki/File:Boris_Sheremetyev_by_I.Argunov_%281768%2C_Kuskovo%29.jpg",
+        "focus": "50% 18%",
+        "date": "1768"
+      },
+      "command": [
+        {
+          "unit": "lkr-cinc",
+          "variant": "Poor Commander (Staff Rating 7)",
+          "name": "Boris Sheremetev"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkr-brigade",
+          "name": "Chambers's mounted foot",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Ivan Chambers"
+          },
+          "units": [
+            {
+              "unit": "lkr-infantry",
+              "name": "Schönbeck's Regiment"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Lang's Regiment"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Povishev's Regiment"
+            },
+            {
+              "unit": "lkr-artillery",
+              "name": "The guns (1)"
+            },
+            {
+              "unit": "lkr-artillery",
+              "name": "The guns (2)"
+            }
+          ]
+        },
+        {
+          "type": "lkr-brigade",
+          "name": "Bauer's brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Rudolph Felix Bauer"
+          },
+          "units": [
+            {
+              "unit": "lkr-dragoons",
+              "name": "Bauer's Dragoons"
+            },
+            {
+              "unit": "lkr-dragoons",
+              "name": "Meshchersky's Dragoons"
+            },
+            {
+              "unit": "lkr-dragoons",
+              "name": "Grigory Volkonsky's Dragoons"
+            },
+            {
+              "unit": "lkr-dragoons",
+              "name": "The Field Marshal's Select Squadron"
+            }
+          ]
+        },
+        {
+          "type": "lkr-brigade",
+          "name": "Ignatiev's brigade",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Ivan Ignatiev"
+          },
+          "units": [
+            {
+              "unit": "lkr-dragoons",
+              "name": "Ignatiev's Dragoons"
+            },
+            {
+              "unit": "lkr-dragoons",
+              "name": "Sukhotin's Dragoons"
+            },
+            {
+              "unit": "lkr-dragoons",
+              "name": "Gagarin's Dragoons"
+            }
+          ]
+        },
+        {
+          "type": "lkr-brigade",
+          "name": "Kropotov's brigade",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Semyon Kropotov"
+          },
+          "units": [
+            {
+              "unit": "lkr-dragoons",
+              "name": "Kropotov's Dragoons"
+            },
+            {
+              "unit": "lkr-dragoons",
+              "name": "Iflyant's Dragoons"
+            },
+            {
+              "unit": "lkr-dragoons",
+              "name": "Grigorov's Dragoons"
+            },
+            {
+              "unit": "lkr-cossacks",
+              "name": "Voikov's Bashkirs and the Tatars"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -1787,9 +1787,197 @@ def pultusk():
     return [swedes], [wiki_source("Slaget vid Pułtusk", "sv")]
 
 
+
+# ─── Gemauerthof, 26 July 1705 ────────────────────────────────────────────────────────────────────────────────
+
+def gemauerthof():
+    swedes = force(
+        "gemauerthof-swedish", S, "Lewenhaupt's Courland Army", SW,
+        "The army Lewenhaupt kept to hold Courland and cover Riga, about 8,000 men, most of them horse and dragoons, "
+        "with third-man regiments, detachments of the Riga garrison and 17 guns. Drawn up between a marsh and the "
+        "Schwedt, it advanced when Sheremetev came on late in the day; the left wing's horse was routed, but the "
+        "rest crossed the stream and drove the Russians off.",
+        general(S, "Adam Ludwig Lewenhaupt", 8),
+        [bde(S, "The foot", None, 8, [
+            *many(2, S.infantry, "Hälsinge Regiment"),
+            u(S.garrison, "Uppland Third-Man Regiment"),
+            u(S.garrison, "Småland Third-Man Regiment"),
+            u(S.garrison, "Närke-Värmland Third-Man Regiment"),
+            *many(2, S.garrison, "Detachments of the Riga garrison"),
+            *many(2, S.artillery, "The Artillery Regiment"),
+        ]),
+         bde(S, "The horse", None, 8, [
+             u(S.horse, "Livonian and Estonian Adelsfanor"),
+             u(S.horse, "Åbo and Björneborg Cavalry"),
+             u(S.horse, "Nyland and Tavastehus Cavalry"),
+             u(S.horse, "Viborg Cavalry"),
+         ]),
+         bde(S, "The dragoons", None, 8, [
+             u(S.dragoons, "Uppland Reserve Dragoons"),
+             u(S.dragoons, "Schreiterfeldt's Dragoons"),
+             u(S.dragoons, "Skog's Dragoons"),
+             u(S.dragoons, "Karelian Dragoons"),
+             u(S.dragoons, "The Vlach Regiment"),
+         ])],
+        SWEDISH_TROOPS + " The third-man regiments and the Riga garrison's men are Swedish Garrison Regiments; the "
+        "Vlach light horse are Swedish Dragoons, as the list has no light horse.",
+        notes=["Swedish and Russian Wikipedia list the regiments with their strengths, from 150 to 900 men. One unit "
+               "to each, two to the Hälsinge Regiment's 900 and the garrison's 1,000.",
+               "The army stood in two lines, foot in the centre and horse on the wings, with guns along the line; "
+               "the sources don't say which regiments stood on which wing, so the horse and dragoons are a brigade "
+               "each.",
+               "17 guns: two units.",
+               "More Swedish Horse than the list allows beside so few dragoon regiments, and more Garrison "
+               "Regiments than foot of the line: as Lewenhaupt's army was."],
+        missing=[("The North Scanian Cavalry and Swedish Adelsfana, 150 men, and Kaulbars's Ösel dragoon squadron, "
+                  "200", "too few for units of their own")])
+
+    russians = force(
+        "gemauerthof-russian", R, "Sheremetev's Light Corps", RU,
+        "The 'light corps' Sheremetev took down the Düna to cut Lewenhaupt off from Riga: 9,500 dragoons in three "
+        "brigades under Rosen and 2,500 foot riding on horses, with 16 guns. Its horse routed the Swedish left and "
+        "plundered the baggage, but when the Swedes came over the stream together the Russians gave way, and "
+        "Sheremetev himself was wounded.",
+        general(R, "Boris Sheremetev", 7),
+        [bde(R, "Chambers's mounted foot", "Ivan Chambers", 8, [
+            u(R.infantry, "Schönbeck's Regiment"),
+            u(R.infantry, "Lang's Regiment"),
+            u(R.infantry, "Povishev's Regiment"),
+            *many(2, R.artillery, "The guns"),
+        ]),
+         bde(R, "Bauer's brigade", "Rudolph Felix Bauer", 8, [
+             u(R.dragoons, "Bauer's Dragoons"),
+             u(R.dragoons, "Meshchersky's Dragoons"),
+             u(R.dragoons, "Grigory Volkonsky's Dragoons"),
+             u(R.dragoons, "The Field Marshal's Select Squadron"),
+         ]),
+         bde(R, "Ignatiev's brigade", "Ivan Ignatiev", 7, [
+             u(R.dragoons, "Ignatiev's Dragoons"),
+             u(R.dragoons, "Sukhotin's Dragoons"),
+             u(R.dragoons, "Gagarin's Dragoons"),
+         ]),
+         bde(R, "Kropotov's brigade", "Semyon Kropotov", 7, [
+             u(R.dragoons, "Kropotov's Dragoons"),
+             u(R.dragoons, "Iflyant's Dragoons"),
+             u(R.dragoons, "Grigorov's Dragoons"),
+             u(R.cossacks, "Voikov's Bashkirs and the Tatars"),
+         ])],
+        RUSSIAN_TROOPS,
+        notes=["Russian Wikipedia gives Sheremetev's corps regiment by regiment, after Zvegintsov. One unit to each "
+               "regiment; their strengths aren't given, but the corps had 9,500 horse and 2,500 foot.",
+               "Rosen commanded the three brigades of dragoons. Sheremetev is rated 7 for the battle he lost.",
+               "16 guns: two units.",
+               "Far more dragoons and less foot than the list allows: it was a corps of horse."])
+    return [swedes, russians], [wiki_source("Slaget vid Gemauerthof", "sv"),
+                                wiki_source("Битва при Гемауэртгофе", "ru")]
+
+
+# ─── Kalisz, 29 October 1706 ──────────────────────────────────────────────────────────────────────────────────
+
+def kalisz():
+    russians = force(
+        "kalisz-russian", R, "Menshikov's Dragoons", "Russian and Saxon",
+        "The 80 squadrons of Russian dragoons Menshikov led on the right of the allied line, in three lines with a "
+        "reserve, with 5,000 Cossacks and Kalmyks behind the Swedes to cut off their retreat. Their first charge "
+        "sent the Poles of Stanisław's party flying; when the Swedish horse went after them, two regiments got down "
+        "to fight on foot against the Swedish foot, and Menshikov, wounded, led the last attack himself.",
+        general(R, "Alexander Menshikov", 8),
+        [bde(R, "Renne's first line, the right", "Carl Ewald von Rönne", 8, [
+            u(R.dragoons, "Menshikov's Select Squadron and Rönne's Dragoons"),
+            u(R.dragoons, "Flug's Dragoons"),
+            u(R.dragoons, "Gagarin's Dragoons"),
+            u(R.dragoons, "Meshchersky's Dragoons"),
+        ]),
+         bde(R, "Bauer's first line, the left", "Rudolph Felix Bauer", 8, [
+             u(R.dragoons, "Grigory Volkonsky's Dragoons"),
+             u(R.dragoons, "von Schultz's Dragoons"),
+             u(R.dragoons, "von Rosen's Dragoons"),
+             u(R.dragoons, "Bauer's Dragoons"),
+         ]),
+         bde(R, "Heinskin's second line and reserve", "Ivan Heinskin", 8, [
+             u(R.dragoons, "Nettelhorst's Dragoons"),
+             u(R.dragoons, "von Schauenburg's Dragoons"),
+             u(R.dragoons, "Hein's Dragoons"),
+             u(R.dragoons, "Heinskin's Dragoons"),
+             u(R.dragoons, "2nd Ingermanland Dragoons"),
+             u(R.dragoons, "von Millen-Fersen's Dragoons"),
+             u(R.dragoons, "Iflyant's Dragoons"),
+             u(R.dragoons, "Alexei Volkonsky's Dragoons, the reserve"),
+         ]),
+         bde(R, "The Cossacks and Kalmyks", None, 7, [
+             *many(8, R.cossacks, "Cossacks and Kalmyks"),
+         ])],
+        RUSSIAN_TROOPS,
+        notes=["Russian Wikipedia gives Menshikov's corps regiment by regiment and line by line, with each regiment's "
+               "strength, 450 to 660 men: one unit to each, and to each 600 or so of the 5,000 Cossacks and Kalmyks.",
+               "Rönne, Bauer, Flug and Heinskin were the generals under Menshikov; the first line is split between "
+               "Rönne and Bauer here, and Flug, whose regiment stood in it, has no brigade of his own.",
+               "There was no Russian foot: two dragoon regiments fought dismounted. Nor does Russian Wikipedia give "
+               "the guns.",
+               "A corps of dragoons and Cossacks alone, far beyond the list's shares of both."],
+        missing=[("Augustus's 42 Saxon squadrons, Brandt's Saxon foot and the Polish horse of Sieniawski and "
+                  "Rzewuski", "the sources we have don't name their regiments")])
+    return [russians], [wiki_source("Битва при Калише", "ru")]
+
+
+# ─── Malatitze, 10 September 1708 ─────────────────────────────────────────────────────────────────────────────
+
+def malatitze():
+    swedes = force(
+        "malatitze-swedish", S, "Roos's Column", SW,
+        "Roos's column of four regiments of foot and the Östergötland Cavalry, camped apart from the main army among "
+        "the marshes by Malatitze. At dawn Golitsyn's battalions came out of the fog into the Jönköping Regiment's "
+        "camp; Skaraborg held them alone until Västerbotten, Närke-Värmland and the horse came up, and the king's "
+        "reinforcements made the Russians fall back the way they had come.",
+        general(S, "Carl Gustaf Roos", 8),
+        [bde(S, "Roos's column", "Carl Gustaf Roos", 8, [
+            *many(2, S.infantry, "Jönköping Regiment"),
+            *many(2, S.infantry, "Skaraborg Regiment"),
+            *many(2, S.infantry, "Västerbotten Regiment"),
+            *many(2, S.infantry, "Närke-Värmland Regiment"),
+            u(S.horse, "Östergötland Cavalry"),
+        ]),
+         bde(S, "The king's reinforcements", None, 8, [
+             *many(2, S.infantry, "Dalarna Regiment"),
+             u(S.horse, "Nyland and Tavastehus Cavalry"),
+             u(S.dragoons, "Hjelm's Dragoons"),
+         ])],
+        SWEDISH_TROOPS,
+        notes=["Swedish and Russian Wikipedia give the regiments in Roos's column and those the king sent to help. "
+               "One unit to each battalion and regiment of horse.",
+               "Swedish Wikipedia also lists the Hälsinge Regiment as there, without saying what it did: it isn't "
+               "here.",
+               "The column had no guns. The Swedish Infantry is more than half the force, the Horse more than the "
+               "list allows beside one regiment of dragoons."])
+
+    russians = force(
+        "malatitze-russian", R, "Golitsyn's Attack", RU,
+        "The eight battalions Peter sent under Prince Golitsyn to fall on Roos's column, the Guards among them. They "
+        "crossed two rivers and the marshes in the dark, up to their chests in water, and at dawn five of them came "
+        "into the Swedish camp. Flug's 30 squadrons, meant to come round the Swedish flank, came too late.",
+        general(R, "Mikhail Golitsyn", 8),
+        [bde(R, "Golitsyn's battalions", "Mikhail Golitsyn", 8, [
+            u(R.guards, "Preobrazhensky Guards"),
+            u(R.guards, "Semyonovsky Guards"),
+            u(R.infantry, "Ingermanland Regiment"),
+            u(R.infantry, "Astrakhan Regiment"),
+            u(R.infantry, "Kiev Regiment"),
+            u(R.infantry, "Narva Regiment"),
+            u(R.infantry, "Schlüsselburg Regiment"),
+            u(R.infantry, "The Grenadier Regiment"),
+        ])],
+        RUSSIAN_TROOPS,
+        notes=["Russian Wikipedia names Golitsyn's eight battalions. Three were left to hold the bridge over the "
+               "Black Natopa for the way back; it doesn't say which.",
+               "A force of foot alone: more Guards and Russian Infantry than the list's shares."],
+        missing=[("Flug's 30 squadrons", "too late for the fight")])
+    return [swedes, russians], [wiki_source("Slaget vid Malatitze", "sv"), wiki_source("Сражение при Добром", "ru")]
+
+
 FORCES = {"narva": narva, "duna": duna, "erastfer": erastfer, "kliszow": kliszow, "hummelshof": hummelshof,
-          "pultusk-1703": pultusk, "fraustadt": fraustadt, "holowczyn": holowczyn, "lesnaya": lesnaya,
-          "poltava": poltava, "helsingborg": helsingborg, "gadebusch": gadebusch}
+          "pultusk-1703": pultusk, "gemauerthof": gemauerthof, "fraustadt": fraustadt, "kalisz": kalisz,
+          "holowczyn": holowczyn, "malatitze": malatitze, "lesnaya": lesnaya, "poltava": poltava,
+          "helsingborg": helsingborg, "gadebusch": gadebusch}
 
 if __name__ == "__main__":
     PUBLIC.mkdir(parents=True, exist_ok=True)

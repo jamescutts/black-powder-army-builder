@@ -39,21 +39,183 @@
     {
       "label": "Battle of Malatitze (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Battle_of_Malatitze"
-    }
-  ],
-  "forces": [],
-  "toCome": [
-    {
-      "side": "Swedish",
-      "name": "Roos's vanguard",
-      "summary": "About 6,000 Swedes, reinforced as the fight went on.",
-      "flag": "/flags/sweden.svg"
     },
     {
+      "label": "Slaget vid Malatitze (Swedish Wikipedia)",
+      "url": "https://sv.wikipedia.org/wiki/Slaget_vid_Malatitze"
+    },
+    {
+      "label": "Сражение при Добром (Russian Wikipedia)",
+      "url": "https://ru.wikipedia.org/wiki/Сражение_при_Добром"
+    }
+  ],
+  "forces": [
+    {
+      "id": "malatitze-swedish",
+      "nationId": "swedish-1700",
+      "name": "Roos's Column",
+      "side": "Swedish",
+      "summary": "Roos's column of four regiments of foot and the Östergötland Cavalry, camped apart from the main army among the marshes by Malatitze. At dawn Golitsyn's battalions came out of the fog into the Jönköping Regiment's camp; Skaraborg held them alone until Västerbotten, Närke-Värmland and the horse came up, and the king's reinforcements made the Russians fall back the way they had come.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle, one unit to each battalion, or each regiment of horse or dragoons: a Swedish regiment of eight squadrons and a Russian one of five were each some 600 men, as strong as a battalion.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Life Guards are Swedish Guards, the regiments of the line Swedish Infantry; the cavalry regiments are Swedish Horse and the dragoons Swedish Dragoons.",
+        "Swedish and Russian Wikipedia give the regiments in Roos's column and those the king sent to help. One unit to each battalion and regiment of horse.",
+        "Swedish Wikipedia also lists the Hälsinge Regiment as there, without saying what it did: it isn't here.",
+        "The column had no guns. The Swedish Infantry is more than half the force, the Horse more than the list allows beside one regiment of dragoons."
+      ],
+      "command": [
+        {
+          "unit": "lks-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Carl Gustaf Roos"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lks-brigade",
+          "name": "Roos's column",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Carl Gustaf Roos"
+          },
+          "units": [
+            {
+              "unit": "lks-infantry",
+              "name": "Jönköping Regiment (1)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Jönköping Regiment (2)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Skaraborg Regiment (1)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Skaraborg Regiment (2)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Västerbotten Regiment (1)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Västerbotten Regiment (2)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Närke-Värmland Regiment (1)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Närke-Värmland Regiment (2)"
+            },
+            {
+              "unit": "lks-horse",
+              "name": "Östergötland Cavalry"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "The king's reinforcements",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lks-infantry",
+              "name": "Dalarna Regiment (1)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Dalarna Regiment (2)"
+            },
+            {
+              "unit": "lks-horse",
+              "name": "Nyland and Tavastehus Cavalry"
+            },
+            {
+              "unit": "lks-dragoons",
+              "name": "Hjelm's Dragoons"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "malatitze-russian",
+      "nationId": "russian-1700",
+      "name": "Golitsyn's Attack",
       "side": "Russian",
-      "name": "Golitsyn's attack",
-      "summary": "About 13,000 Russians, foot and dragoons.",
-      "flag": "/flags/russia.svg"
+      "summary": "The eight battalions Peter sent under Prince Golitsyn to fall on Roos's column, the Guards among them. They crossed two rivers and the marshes in the dark, up to their chests in water, and at dawn five of them came into the Swedish camp. Flug's 30 squadrons, meant to come round the Swedish flank, came too late.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle, one unit to each battalion, or each regiment of horse or dragoons: a Swedish regiment of eight squadrons and a Russian one of five were each some 600 men, as strong as a battalion.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Preobrazhensky and Semyonovsky regiments are Russian Guards, the other foot Russian Infantry, who may take the list's Pike upgrade; the horse grenadiers and the General's Squadron are Horse Guards, as the list allows.",
+        "The list wants a Staff Rating 7 and a 6 among the Russian commanders, and no more than two 8s: the ratings here are for how each did, so a force may break that rule.",
+        "Russian Wikipedia names Golitsyn's eight battalions. Three were left to hold the bridge over the Black Natopa for the way back; it doesn't say which.",
+        "A force of foot alone: more Guards and Russian Infantry than the list's shares."
+      ],
+      "missing": [
+        {
+          "name": "Flug's 30 squadrons",
+          "reason": "too late for the fight"
+        }
+      ],
+      "command": [
+        {
+          "unit": "lkr-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Mikhail Golitsyn"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkr-brigade",
+          "name": "Golitsyn's battalions",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Mikhail Golitsyn"
+          },
+          "units": [
+            {
+              "unit": "lkr-guards",
+              "name": "Preobrazhensky Guards"
+            },
+            {
+              "unit": "lkr-guards",
+              "name": "Semyonovsky Guards"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Ingermanland Regiment"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Astrakhan Regiment"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Kiev Regiment"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Narva Regiment"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Schlüsselburg Regiment"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "The Grenadier Regiment"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
