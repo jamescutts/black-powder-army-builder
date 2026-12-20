@@ -18,6 +18,28 @@ export interface SideStrength {
 }
 
 export const battleStrengths: Record<string, SideStrength[]> = {
+  // The Wars of the Roses
+  towton: [
+    { label: "Yorkist", men: "50,000" },
+    { label: "Lancastrian", men: "50,000" },
+  ],
+  barnet: [
+    { label: "Yorkist", men: "7,000–15,000" },
+    { label: "Lancastrian", men: "10,000–30,000" },
+  ],
+  tewkesbury: [
+    { label: "Yorkist", men: "5,000–6,000" },
+    { label: "Lancastrian", men: "6,000" },
+  ],
+  bosworth: [
+    { label: "Yorkist", men: "7,500–12,000" },
+    { label: "Tudor", men: "5,000–8,000", extra: "including 2,000 French and 1,000 Scots" },
+    { label: "Stanley", men: "4,000–6,000" },
+  ],
+  "stoke-field": [
+    { label: "Tudor", men: "12,000" },
+    { label: "Yorkist", men: "8,000" },
+  ],
   // The Great Northern War
   narva: [
     { label: "Swedish", men: "10,500", guns: "37", extra: "and the Narva garrison of 1,800" },

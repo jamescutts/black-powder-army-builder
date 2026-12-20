@@ -1,0 +1,355 @@
+{
+  "id": "bosworth",
+  "name": "Bosworth",
+  "date": "22 August 1485",
+  "campaign": "wars-of-the-roses",
+  "art": {
+    "src": "/art/james-doyle-battle-of-bosworth-960.jpg",
+    "title": "The Battle of Bosworth, 1485",
+    "artist": "James William Edmund Doyle",
+    "date": "1864",
+    "page": "https://commons.wikimedia.org/wiki/File:James_Doyle%27s_Battle_of_Bosworth.jpg"
+  },
+  "sides": {
+    "Yorkist": {
+      "commander": "Richard III"
+    },
+    "Tudor": {
+      "commander": "Henry Tudor"
+    },
+    "Stanley": {
+      "commander": "Lord Stanley"
+    }
+  },
+  "summary": "Richard III had taken the throne from his nephews in 1483 and put down Buckingham's rising that autumn, but Henry Tudor, the last Lancastrian claimant, landed at Milford Haven in August 1485 with French help and marched through Wales gathering men. Richard met him near Market Bosworth, with the Stanleys and their thousands waiting on the flank to see who would win. Oxford's vanguard beat off Norfolk's, and Norfolk was killed. Seeing Henry with only a small guard, Richard charged with his household knights, killed his standard-bearer and came close to Henry himself, until Sir William Stanley's men fell on him. Richard died fighting, the last English king killed in battle, and Henry was crowned on the field.",
+  "sources": [
+    {
+      "label": "Battle of Bosworth Field (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Bosworth_Field"
+    }
+  ],
+  "forces": [
+    {
+      "id": "bosworth-yorkist",
+      "nationId": "wars-of-the-roses",
+      "name": "Richard III's Army",
+      "side": "Yorkist",
+      "period": "yorkist",
+      "flag": "/flags/rose-york.svg",
+      "summary": "The king's army, on and around Ambion Hill: Norfolk's vanguard of archers and spearmen with the guns, the king's own battle, and Northumberland's rearguard, which never moved. When Norfolk fell, Richard saw Henry Tudor apart from his army and charged him with his household knights; Sir William Stanley's men rode in and he was killed.",
+      "notes": [
+        "Built on The Wars of the Roses' one list, which serves every side. The chronicles name each army's battles (divisions) and who led them, but rarely what was in them, so the units are ours: the lords' retinues as Households, their men-at-arms on foot as the With men-at-arms upgrade, and the rest longbowmen and billmen, at least half of the foot archers as the list asks. One unit stands for about 700 men.",
+        "Commanders the book names have its profiles for them; the rest roll their Leadership before the battle, as the list has it.",
+        "The book's Richard III is the young Duke of Gloucester of Barnet and Tewkesbury; as king at Bosworth he rolls his Leadership. Northumberland here is Henry Percy, the fourth earl, who fought for Richard, not the Lancastrian third earl the book names.",
+        "Northumberland's men, many of them mounted, stood off and took no part: keep his division out of the fight. With them and Richard's knights the army has two cavalry units, one more than the list allows an army of its size."
+      ],
+      "brigades": [
+        {
+          "type": "wr-division",
+          "name": "The Vanguard",
+          "commander": {
+            "variant": "John Howard, Duke of Norfolk (Yorkist, Leadership 8)",
+            "name": "Duke of Norfolk"
+          },
+          "units": [
+            {
+              "unit": "wr-household",
+              "name": "Norfolk's household",
+              "options": [
+                "men-at-arms-household"
+              ]
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Norfolk's archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Norfolk's archers (2)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Norfolk's archers (3)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Norfolk's spearmen and billmen (1)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Norfolk's spearmen and billmen (2)"
+            },
+            {
+              "unit": "wr-gun",
+              "name": "The king's guns (1)"
+            },
+            {
+              "unit": "wr-gun",
+              "name": "The king's guns (2)"
+            }
+          ]
+        },
+        {
+          "type": "wr-division",
+          "name": "The Main Battle",
+          "commander": {
+            "variant": "Rolled Leadership: 7 on 1, 8 on 2-5, 9 on 6",
+            "name": "King Richard III"
+          },
+          "units": [
+            {
+              "unit": "wr-household",
+              "name": "The king's household",
+              "options": [
+                "men-at-arms-household"
+              ]
+            },
+            {
+              "unit": "wr-household",
+              "name": "The Ricardian lords",
+              "options": [
+                "men-at-arms-household"
+              ]
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The king's archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The king's archers (2)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "The king's billmen"
+            },
+            {
+              "unit": "wr-men-at-arms",
+              "name": "The king's household knights"
+            }
+          ]
+        },
+        {
+          "type": "wr-division",
+          "name": "The Rearguard",
+          "commander": {
+            "variant": "Rolled Leadership: 7 on 1, 8 on 2-5, 9 on 6",
+            "name": "Henry Percy, Earl of Northumberland"
+          },
+          "units": [
+            {
+              "unit": "wr-longbowmen",
+              "name": "The Northumberland archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The Northumberland archers (2)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "The Northumberland billmen"
+            },
+            {
+              "unit": "wr-light-horse",
+              "name": "The Northumberland horse"
+            }
+          ]
+        }
+      ],
+      "generalBrigade": 1
+    },
+    {
+      "id": "bosworth-tudor",
+      "nationId": "wars-of-the-roses",
+      "name": "Henry Tudor's Army",
+      "side": "Tudor",
+      "period": "tudor",
+      "flag": "/flags/rose-tudor.svg",
+      "summary": "Henry Tudor's army of exiles, French and Scots soldiers and the Welshmen who joined on the march, nearly all of it in Oxford's vanguard. Oxford kept his men close about their standards and beat Norfolk's attack, while Henry waited behind with a small guard; his French pikemen closed round him when Richard charged.",
+      "notes": [
+        "Built on The Wars of the Roses' one list, which serves every side. The chronicles name each army's battles (divisions) and who led them, but rarely what was in them, so the units are ours: the lords' retinues as Households, their men-at-arms on foot as the With men-at-arms upgrade, and the rest longbowmen and billmen, at least half of the foot archers as the list asks. One unit stands for about 700 men.",
+        "Commanders the book names have its profiles for them; the rest roll their Leadership before the battle, as the list has it.",
+        "The French, trained in the Swiss way, are Continental pikemen; some 1,800 of them made up a third of Henry's army."
+      ],
+      "brigades": [
+        {
+          "type": "wr-division",
+          "name": "The Vanguard",
+          "commander": {
+            "variant": "John de Vere, Earl of Oxford (Lancastrian, Leadership 9)",
+            "name": "Earl of Oxford"
+          },
+          "units": [
+            {
+              "unit": "wr-household",
+              "name": "Oxford's retinue",
+              "options": [
+                "men-at-arms-household"
+              ]
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The English exiles' archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The English exiles' archers (2)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The English exiles' archers (3)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Sir Gilbert Talbot's billmen"
+            },
+            {
+              "unit": "wr-pikemen",
+              "name": "Philibert de Chandée's French pikemen (1)",
+              "options": [
+                "veterans-pikemen"
+              ]
+            },
+            {
+              "unit": "wr-pikemen",
+              "name": "Philibert de Chandée's French pikemen (2)",
+              "options": [
+                "veterans-pikemen"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "wr-division",
+          "name": "Henry Tudor's guard",
+          "commander": {
+            "variant": "Henry VII, King of England (Tudor, Leadership 7)",
+            "name": "Henry Tudor"
+          },
+          "units": [
+            {
+              "unit": "wr-household",
+              "name": "Henry's household",
+              "options": [
+                "men-at-arms-household"
+              ]
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Henry's archers"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Henry's billmen"
+            },
+            {
+              "unit": "wr-men-at-arms",
+              "name": "Henry's horse, with Sir William Brandon"
+            }
+          ]
+        },
+        {
+          "type": "wr-division",
+          "name": "Rhys ap Thomas's Welsh",
+          "commander": {
+            "variant": "Rolled Leadership: 7 on 1, 8 on 2-5, 9 on 6",
+            "name": "Rhys ap Thomas"
+          },
+          "units": [
+            {
+              "unit": "wr-longbowmen",
+              "name": "Rhys ap Thomas's archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Rhys ap Thomas's archers (2)"
+            },
+            {
+              "unit": "wr-spearmen",
+              "name": "Rhys ap Thomas's spearmen (1)"
+            },
+            {
+              "unit": "wr-spearmen",
+              "name": "Rhys ap Thomas's spearmen (2)"
+            }
+          ]
+        }
+      ],
+      "generalBrigade": 1
+    },
+    {
+      "id": "bosworth-stanley",
+      "nationId": "wars-of-the-roses",
+      "name": "The Stanleys",
+      "side": "Stanley",
+      "period": "tudor",
+      "flag": "/flags/rose-tudor.svg",
+      "summary": "Lord Stanley and his brother Sir William, with some 4,000 to 6,000 men, drawn up apart from both armies. Stanley's son was Richard's hostage and his wife Henry's mother, and he waited to see who would win. When Richard charged Henry, Sir William's men rode down on him from the side.",
+      "notes": [
+        "Built on The Wars of the Roses' one list, which serves every side. The chronicles name each army's battles (divisions) and who led them, but rarely what was in them, so the units are ours: the lords' retinues as Households, their men-at-arms on foot as the With men-at-arms upgrade, and the rest longbowmen and billmen, at least half of the foot archers as the list asks. One unit stands for about 700 men.",
+        "Commanders the book names have its profiles for them; the rest roll their Leadership before the battle, as the list has it.",
+        "Lord Stanley's Wait and See rule is the book's: his men won't move until a division breaks. Sir William's red-coated men who fell on Richard are on foot here; the list's cavalry cap leaves them no horse."
+      ],
+      "brigades": [
+        {
+          "type": "wr-division",
+          "name": "Lord Stanley's men",
+          "commander": {
+            "variant": "Thomas Stanley, Lord Stanley (His own side, Leadership 8)",
+            "name": "Lord Stanley"
+          },
+          "units": [
+            {
+              "unit": "wr-longbowmen",
+              "name": "Lord Stanley's archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Lord Stanley's archers (2)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Lord Stanley's billmen (1)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Lord Stanley's billmen (2)"
+            }
+          ]
+        },
+        {
+          "type": "wr-division",
+          "name": "Sir William Stanley's men",
+          "commander": {
+            "variant": "Rolled Leadership: 7 on 1, 8 on 2-5, 9 on 6",
+            "name": "Sir William Stanley"
+          },
+          "units": [
+            {
+              "unit": "wr-household",
+              "name": "Sir William's retinue",
+              "options": [
+                "men-at-arms-household"
+              ]
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Sir William's archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Sir William's archers (2)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Sir William's billmen",
+              "options": [
+                "men-at-arms-billmen"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

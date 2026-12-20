@@ -854,6 +854,9 @@ export interface HistoricalForce {
   missing?: { name: string; reason: string }[];
   command?: ForceUnit[];
   brigades: ForceBrigade[];
+  /** Where the general leads a division of his own (`Nation.generalLeadsBrigade`): which of `brigades` is his, by
+   *  its place; the first when left out */
+  generalBrigade?: number;
 }
 
 /** A public-domain painting from Wikimedia Commons, credited where it's shown */

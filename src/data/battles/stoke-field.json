@@ -1,0 +1,261 @@
+{
+  "id": "stoke-field",
+  "name": "Stoke Field",
+  "date": "16 June 1487",
+  "campaign": "wars-of-the-roses",
+  "art": {
+    "src": "/art/paget-last-stand-of-schwarz-960.jpg",
+    "title": "The Last Stand of Schwarz and his Germans",
+    "artist": "Henry Marriott Paget",
+    "date": "c. 1910",
+    "page": "https://commons.wikimedia.org/wiki/File:Henry_Marriott_Paget_-_The_last_stand_of_Schwarz_and_his_Germans_(c._191%CC%A50).jpg"
+  },
+  "sides": {
+    "Tudor": {
+      "commander": "Henry VII"
+    },
+    "Yorkist": {
+      "commander": "Earl of Lincoln"
+    }
+  },
+  "summary": "Two years after Bosworth, the Earl of Lincoln, Richard III's nephew and chosen heir, fled to Margaret of Burgundy. With her money he hired 2,000 German and Swiss mercenaries under Martin Schwartz and sailed to Ireland, where the Earl of Kildare's people crowned the boy Lambert Simnel as Edward VI and gave him 4,500 Irish. They landed in Lancashire and marched for York, then south to the Trent, where Henry VII's army met them near East Stoke. The rebels charged down onto Oxford's vanguard and held it for three hours, but the Irish, with little armour, were shot down, and the line broke. Lincoln, Schwartz and FitzGerald were killed, Lovell vanished, and Simnel was put to work in the royal kitchens: the last battle of the Wars of the Roses.",
+  "sources": [
+    {
+      "label": "Battle of Stoke Field (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Stoke_Field"
+    }
+  ],
+  "forces": [
+    {
+      "id": "stoke-field-tudor",
+      "nationId": "wars-of-the-roses",
+      "name": "Henry VII's Army",
+      "side": "Tudor",
+      "period": "tudor",
+      "flag": "/flags/rose-tudor.svg",
+      "summary": "Henry VII's army, its vanguard of some 6,000 foot under Oxford with wings of horse, far ahead of the rest. It took the rebels' charge alone for three hours, and its archers wore down the unarmoured Irish until the rebel line broke.",
+      "notes": [
+        "Built on The Wars of the Roses' one list, which serves every side. The chronicles name each army's battles (divisions) and who led them, but rarely what was in them, so the units are ours: the lords' retinues as Households, their men-at-arms on foot as the With men-at-arms upgrade, and the rest longbowmen and billmen, at least half of the foot archers as the list asks. One unit stands for about 800 men.",
+        "Commanders the book names have its profiles for them; the rest roll their Leadership before the battle, as the list has it.",
+        "Only Oxford's vanguard fought; the main battle and Lord Strange's men, come in at Nottingham, were behind on the road. The wings of horse under Lord Scales and Sir John Savage are one unit of mounted men-at-arms, all the list allows."
+      ],
+      "brigades": [
+        {
+          "type": "wr-division",
+          "name": "The Vanguard",
+          "commander": {
+            "variant": "John de Vere, Earl of Oxford (Lancastrian, Leadership 9)",
+            "name": "Earl of Oxford"
+          },
+          "units": [
+            {
+              "unit": "wr-household",
+              "name": "Oxford's retinue",
+              "options": [
+                "men-at-arms-household"
+              ]
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The vanguard's archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The vanguard's archers (2)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The vanguard's archers (3)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The vanguard's archers (4)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "The vanguard's billmen (1)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "The vanguard's billmen (2)"
+            },
+            {
+              "unit": "wr-men-at-arms",
+              "name": "The horse of Lord Scales and Sir John Savage"
+            }
+          ]
+        },
+        {
+          "type": "wr-division",
+          "name": "The Main Battle",
+          "commander": {
+            "variant": "Henry VII, King of England (Tudor, Leadership 7)",
+            "name": "Henry VII"
+          },
+          "units": [
+            {
+              "unit": "wr-joint",
+              "name": "Jasper Tudor, Duke of Bedford"
+            },
+            {
+              "unit": "wr-household",
+              "name": "The king's household",
+              "options": [
+                "men-at-arms-household"
+              ]
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The king's archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The king's archers (2)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "The king's billmen"
+            }
+          ]
+        },
+        {
+          "type": "wr-division",
+          "name": "Lord Strange's men",
+          "commander": {
+            "variant": "Rolled Leadership: 7 on 1, 8 on 2-5, 9 on 6",
+            "name": "George Stanley, Lord Strange"
+          },
+          "units": [
+            {
+              "unit": "wr-longbowmen",
+              "name": "Lord Strange's archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Lord Strange's archers (2)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Lord Strange's billmen (1)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Lord Strange's billmen (2)"
+            }
+          ]
+        }
+      ],
+      "generalBrigade": 1
+    },
+    {
+      "id": "stoke-field-yorkist",
+      "nationId": "wars-of-the-roses",
+      "name": "The Earl of Lincoln's Army",
+      "side": "Yorkist",
+      "period": "yorkist",
+      "flag": "/flags/rose-york.svg",
+      "summary": "The army that crowned the boy Lambert Simnel as Edward VI in Dublin: Martin Schwartz's German and Swiss mercenaries, paid by Margaret of Burgundy, Thomas FitzGerald's Irish, and the English rebels of Lincoln and Lovell. It came down the hill onto Oxford's vanguard and fought for three hours; the Germans stood to the end, but the Irish, with little armour, were shot down by the archers.",
+      "notes": [
+        "Built on The Wars of the Roses' one list, which serves every side. The chronicles name each army's battles (divisions) and who led them, but rarely what was in them, so the units are ours: the lords' retinues as Households, their men-at-arms on foot as the With men-at-arms upgrade, and the rest longbowmen and billmen, at least half of the foot archers as the list asks. One unit stands for about 800 men.",
+        "Commanders the book names have its profiles for them; the rest roll their Leadership before the battle, as the list has it.",
+        "The list wants at least half the foot to be longbowmen. Lincoln's army was mostly Irish and German, so it has far fewer: the 2,000 mercenaries are Continental pikemen, halberdiers and handgunners, and the 4,500 Irish kerns."
+      ],
+      "brigades": [
+        {
+          "type": "wr-division",
+          "name": "The English rebels",
+          "commander": {
+            "variant": "Rolled Leadership: 7 on 1, 8 on 2-5, 9 on 6",
+            "name": "John de la Pole, Earl of Lincoln"
+          },
+          "units": [
+            {
+              "unit": "wr-joint",
+              "name": "Francis, Viscount Lovell"
+            },
+            {
+              "unit": "wr-household",
+              "name": "Lincoln's retinue",
+              "options": [
+                "men-at-arms-household"
+              ]
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The rebel archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The rebel archers (2)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "The rebel billmen"
+            }
+          ]
+        },
+        {
+          "type": "wr-division",
+          "name": "Schwartz's mercenaries",
+          "commander": {
+            "variant": "Rolled Leadership: 7 on 1, 8 on 2-5, 9 on 6",
+            "name": "Martin Schwartz"
+          },
+          "units": [
+            {
+              "unit": "wr-pikemen",
+              "name": "Schwartz's Landsknechts (1)",
+              "options": [
+                "veterans-pikemen"
+              ]
+            },
+            {
+              "unit": "wr-pikemen",
+              "name": "Schwartz's Landsknechts (2)",
+              "options": [
+                "veterans-pikemen"
+              ]
+            },
+            {
+              "unit": "wr-halberdiers",
+              "name": "Schwartz's halberdiers",
+              "options": [
+                "veterans-halberdiers"
+              ]
+            },
+            {
+              "unit": "wr-handgunners",
+              "name": "Schwartz's handgunners"
+            }
+          ]
+        },
+        {
+          "type": "wr-division",
+          "name": "The Irish",
+          "commander": {
+            "variant": "Rolled Leadership: 7 on 1, 8 on 2-5, 9 on 6",
+            "name": "Sir Thomas FitzGerald"
+          },
+          "units": [
+            {
+              "unit": "wr-kerns",
+              "name": "FitzGerald's kerns (1)"
+            },
+            {
+              "unit": "wr-kerns",
+              "name": "FitzGerald's kerns (2)"
+            },
+            {
+              "unit": "wr-kerns",
+              "name": "FitzGerald's kerns (3)"
+            },
+            {
+              "unit": "wr-kerns",
+              "name": "FitzGerald's kerns (4)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

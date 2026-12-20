@@ -1,0 +1,257 @@
+{
+  "id": "tewkesbury",
+  "name": "Tewkesbury",
+  "date": "4 May 1471",
+  "campaign": "wars-of-the-roses",
+  "art": {
+    "src": "/art/ms-ghent-battle-of-tewkesbury-960.jpg",
+    "title": "The Battle of Tewkesbury",
+    "artist": "unknown, from the Ghent manuscript of the Arrivall",
+    "date": "late 15th century",
+    "page": "https://commons.wikimedia.org/wiki/File:MS_Ghent_-_Battle_of_Tewkesbury.jpg",
+    "focus": "center 55%"
+  },
+  "sides": {
+    "Yorkist": {
+      "commander": "Edward IV"
+    },
+    "Lancastrian": {
+      "commander": "Duke of Somerset"
+    }
+  },
+  "summary": "Queen Margaret landed at Weymouth on the day of Barnet and, too late to join Warwick, marched for Wales to raise Jasper Tudor's Welshmen. Gloucester shut the gates of Gloucester and its bridge against her, and Edward caught her army after a forced march at Tewkesbury. Somerset led his men round by hidden lanes to strike Edward's flank, but was thrown back, and the spears Edward had hidden in the park fell on him. Lord Wenlock in the centre had not moved, and Somerset is said to have killed him for it. The Lancastrian line collapsed, the Prince of Wales was killed, and Somerset was taken from the abbey and beheaded. Henry VI died in the Tower within the month.",
+  "sources": [
+    {
+      "label": "Battle of Tewkesbury (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Tewkesbury"
+    }
+  ],
+  "forces": [
+    {
+      "id": "tewkesbury-yorkist",
+      "nationId": "wars-of-the-roses",
+      "name": "Edward IV's Army",
+      "side": "Yorkist",
+      "period": "yorkist",
+      "flag": "/flags/rose-york.svg",
+      "summary": "The army that had won at Barnet three weeks before, marched hard across the Cotswolds to catch the Lancastrians short of the Severn. Its guns and archers drove Somerset's men out of their position into an attack on Edward's battle, which threw them back, and the spearmen Edward had hidden in the park took them in the flank.",
+      "notes": [
+        "Built on The Wars of the Roses' one list, which serves every side. The chronicles name each army's battles (divisions) and who led them, but rarely what was in them, so the units are ours: the lords' retinues as Households, their men-at-arms on foot as the With men-at-arms upgrade, and the rest longbowmen and billmen, at least half of the foot archers as the list asks. One unit stands for about 400 men.",
+        "Commanders the book names have its profiles for them; the rest roll their Leadership before the battle, as the list has it.",
+        "The Arrivall has Edward post 200 mounted spears in the wooded park on his left, which charged Somerset's flank: a unit of Light horse."
+      ],
+      "brigades": [
+        {
+          "type": "wr-division",
+          "name": "The Vaward, on the left",
+          "commander": {
+            "variant": "Richard III, at Barnet and Tewkesbury (Yorkist, Leadership 8)",
+            "name": "Duke of Gloucester"
+          },
+          "units": [
+            {
+              "unit": "wr-household",
+              "name": "Gloucester's household",
+              "options": [
+                "men-at-arms-household"
+              ]
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Gloucester's archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Gloucester's archers (2)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Gloucester's billmen"
+            },
+            {
+              "unit": "wr-gun",
+              "name": "Gloucester's guns"
+            },
+            {
+              "unit": "wr-light-horse",
+              "name": "The 200 spears in Tewkesbury Park"
+            }
+          ]
+        },
+        {
+          "type": "wr-division",
+          "name": "The Main Battle",
+          "commander": {
+            "variant": "Edward IV, Towton onwards (Yorkist, Leadership 9)",
+            "name": "Edward IV"
+          },
+          "units": [
+            {
+              "unit": "wr-joint",
+              "name": "George, Duke of Clarence"
+            },
+            {
+              "unit": "wr-household",
+              "name": "The king's household",
+              "options": [
+                "men-at-arms-household"
+              ]
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The king's archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The king's archers (2)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "The king's billmen"
+            },
+            {
+              "unit": "wr-gun",
+              "name": "The king's guns"
+            }
+          ]
+        },
+        {
+          "type": "wr-division",
+          "name": "The Rearward, on the right",
+          "commander": {
+            "variant": "William Hastings, Lord Hastings (Yorkist, Leadership 8)",
+            "name": "Lord Hastings"
+          },
+          "units": [
+            {
+              "unit": "wr-longbowmen",
+              "name": "Hastings's archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Hastings's archers (2)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Hastings's billmen (1)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Hastings's billmen (2)"
+            }
+          ]
+        }
+      ],
+      "generalBrigade": 1
+    },
+    {
+      "id": "tewkesbury-lancastrian",
+      "nationId": "wars-of-the-roses",
+      "name": "Queen Margaret's Army",
+      "side": "Lancastrian",
+      "period": "lancastrian",
+      "flag": "/flags/rose-lancaster.svg",
+      "summary": "Margaret of Anjou's army, with her son Edward, Prince of Wales, raised in the West Country and cut off from Wales at Tewkesbury. It stood behind lanes, hedges and dykes south of the town; Somerset led his battle round to strike the Yorkist flank, was driven back, and the line broke when the centre under Wenlock failed to come to his aid.",
+      "notes": [
+        "Built on The Wars of the Roses' one list, which serves every side. The chronicles name each army's battles (divisions) and who led them, but rarely what was in them, so the units are ours: the lords' retinues as Households, their men-at-arms on foot as the With men-at-arms upgrade, and the rest longbowmen and billmen, at least half of the foot archers as the list asks. One unit stands for about 400 men.",
+        "Commanders the book names have its profiles for them; the rest roll their Leadership before the battle, as the list has it.",
+        "Somerset here is Edmund Beaufort, the fourth duke, Henry Beaufort's younger brother, not the duke the book names, so he rolls his Leadership; he commanded the army, and leads it as general.",
+        "Wenlock, who led the centre, is its commander, with the seventeen-year-old prince as joint commander."
+      ],
+      "brigades": [
+        {
+          "type": "wr-division",
+          "name": "The Vaward, on the right",
+          "commander": {
+            "variant": "Henry Beaufort, Duke of Somerset (Lancastrian, Leadership 9)",
+            "name": "Edmund Beaufort, Duke of Somerset"
+          },
+          "units": [
+            {
+              "unit": "wr-household",
+              "name": "Somerset's household",
+              "options": [
+                "men-at-arms-household"
+              ]
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Somerset's archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Somerset's archers (2)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Somerset's billmen (1)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Somerset's billmen (2)"
+            }
+          ]
+        },
+        {
+          "type": "wr-division",
+          "name": "The Main Battle",
+          "commander": {
+            "variant": "Rolled Leadership: 7 on 1, 8 on 2-5, 9 on 6",
+            "name": "Lord Wenlock"
+          },
+          "units": [
+            {
+              "unit": "wr-joint",
+              "name": "Edward, Prince of Wales"
+            },
+            {
+              "unit": "wr-household",
+              "name": "The prince's household",
+              "options": [
+                "men-at-arms-household"
+              ]
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The prince's archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The prince's archers (2)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "The prince's billmen"
+            }
+          ]
+        },
+        {
+          "type": "wr-division",
+          "name": "The Rearward, on the left",
+          "commander": {
+            "variant": "Rolled Leadership: 7 on 1, 8 on 2-5, 9 on 6",
+            "name": "John Courtenay, Earl of Devon"
+          },
+          "units": [
+            {
+              "unit": "wr-longbowmen",
+              "name": "The West Country archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The West Country archers (2)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "The West Country billmen (1)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "The West Country billmen (2)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

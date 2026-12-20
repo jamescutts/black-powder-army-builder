@@ -53,6 +53,11 @@ import kalisz from "./kalisz.json";
 import kliszow from "./kliszow.json";
 import lesnaya from "./lesnaya.json";
 import veprik from "./veprik.json";
+import towton from "./towton.json";
+import barnet from "./barnet.json";
+import tewkesbury from "./tewkesbury.json";
+import bosworth from "./bosworth.json";
+import stokeField from "./stoke-field.json";
 import malatitze from "./malatitze.json";
 import napue from "./napue.json";
 import palkane from "./palkane.json";
@@ -342,15 +347,10 @@ import {
   wakefield,
   mortimersCross,
   stAlbans1461,
-  towton,
   hedgeleyMoor,
   hexham,
   edgcote,
   losecoatField,
-  barnet,
-  tewkesbury,
-  bosworth,
-  stokeField,
 } from "./planned";
 
 const FRANCE = { name: "France", src: "/flags/france.svg" };
@@ -974,8 +974,13 @@ const allBattles: HistoricalBattle[] = [
   // Arthurian Britain
   alleluia, aylesford, crayford, pevensey, badon, charford, camlann,
   // The Wars of the Roses
-  stAlbans1455, bloreHeath, northampton, wakefield, mortimersCross, stAlbans1461, towton, hedgeleyMoor, hexham, edgcote,
-  losecoatField, barnet, tewkesbury, bosworth, stokeField,
+  stAlbans1455, bloreHeath, northampton, wakefield, mortimersCross, stAlbans1461,
+  towton as HistoricalBattle,
+  hedgeleyMoor, hexham, edgcote, losecoatField,
+  barnet as HistoricalBattle,
+  tewkesbury as HistoricalBattle,
+  bosworth as HistoricalBattle,
+  stokeField as HistoricalBattle,
   // The War of the Spanish Succession
   schellenberg,
   blenheim,

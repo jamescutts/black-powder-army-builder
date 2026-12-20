@@ -1,0 +1,291 @@
+{
+  "id": "barnet",
+  "name": "Barnet",
+  "date": "14 April 1471",
+  "campaign": "wars-of-the-roses",
+  "art": {
+    "src": "/art/ms-ghent-battle-of-barnet-960.jpg",
+    "title": "The Battle of Barnet",
+    "artist": "unknown, from the Ghent manuscript of the Arrivall",
+    "date": "late 15th century",
+    "page": "https://commons.wikimedia.org/wiki/File:MS_Ghent_-_Battle_of_Barnet.jpg",
+    "focus": "center 60%"
+  },
+  "sides": {
+    "Yorkist": {
+      "commander": "Edward IV"
+    },
+    "Lancastrian": {
+      "commander": "Earl of Warwick"
+    }
+  },
+  "summary": "Warwick, the Kingmaker, had fallen out with Edward IV, driven him into exile and put Henry VI back on the throne. Edward came back with Burgundian money, landed in Yorkshire, won over his brother Clarence and took London, then marched out to meet Warwick north of Barnet. He drew up close in the dark, and on Easter morning the armies fought in a thick fog, each overlapping the other's left. Oxford routed Hastings's wing and chased it into Barnet, but when his men came back they were shot at by Montagu's in the fog, and cries of treason ran through the Lancastrian line. It broke; Montagu was killed, and Warwick cut down as he made for his horse.",
+  "sources": [
+    {
+      "label": "Battle of Barnet (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Barnet"
+    }
+  ],
+  "forces": [
+    {
+      "id": "barnet-yorkist",
+      "nationId": "wars-of-the-roses",
+      "name": "Edward IV's Army",
+      "side": "Yorkist",
+      "period": "yorkist",
+      "flag": "/flags/rose-york.svg",
+      "summary": "The army Edward brought back from exile in Burgundy, grown on the march south. It closed up on Warwick in the dark, too close and too far to the west, so that each army's right overlapped the other's left. In the fog Hastings's wing was routed by Oxford, but Gloucester turned Exeter's flank on the right, and Edward's battle broke the Lancastrian centre when it turned on its own men.",
+      "notes": [
+        "Built on The Wars of the Roses' one list, which serves every side. The chronicles name each army's battles (divisions) and who led them, but rarely what was in them, so the units are ours: the lords' retinues as Households, their men-at-arms on foot as the With men-at-arms upgrade, and the rest longbowmen and billmen, at least half of the foot archers as the list asks. One unit stands for about 700 men.",
+        "Commanders the book names have its profiles for them; the rest roll their Leadership before the battle, as the list has it.",
+        "Edward landed with some 300 Flemish handgunners, here a unit of Handgunners with Gloucester."
+      ],
+      "brigades": [
+        {
+          "type": "wr-division",
+          "name": "The Vaward, on the right",
+          "commander": {
+            "variant": "Richard III, at Barnet and Tewkesbury (Yorkist, Leadership 8)",
+            "name": "Duke of Gloucester"
+          },
+          "units": [
+            {
+              "unit": "wr-household",
+              "name": "Gloucester's household",
+              "options": [
+                "men-at-arms-household"
+              ]
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Gloucester's archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Gloucester's archers (2)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Gloucester's billmen"
+            },
+            {
+              "unit": "wr-handgunners",
+              "name": "Burgundian handgunners"
+            }
+          ]
+        },
+        {
+          "type": "wr-division",
+          "name": "The Main Battle",
+          "commander": {
+            "variant": "Edward IV, Towton onwards (Yorkist, Leadership 9)",
+            "name": "Edward IV"
+          },
+          "units": [
+            {
+              "unit": "wr-joint",
+              "name": "George, Duke of Clarence"
+            },
+            {
+              "unit": "wr-household",
+              "name": "The king's household",
+              "options": [
+                "men-at-arms-household"
+              ]
+            },
+            {
+              "unit": "wr-household",
+              "name": "Clarence's retinue"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The king's archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The king's archers (2)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The king's archers (3)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "The king's billmen"
+            },
+            {
+              "unit": "wr-gun",
+              "name": "The king's guns"
+            }
+          ]
+        },
+        {
+          "type": "wr-division",
+          "name": "The Rearward, on the left",
+          "commander": {
+            "variant": "William Hastings, Lord Hastings (Yorkist, Leadership 8)",
+            "name": "Lord Hastings"
+          },
+          "units": [
+            {
+              "unit": "wr-longbowmen",
+              "name": "Hastings's archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Hastings's archers (2)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Hastings's billmen (1)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Hastings's billmen (2)"
+            }
+          ]
+        }
+      ],
+      "generalBrigade": 1
+    },
+    {
+      "id": "barnet-lancastrian",
+      "nationId": "wars-of-the-roses",
+      "name": "Warwick's Army",
+      "side": "Lancastrian",
+      "period": "lancastrian",
+      "flag": "/flags/rose-lancaster.svg",
+      "summary": "Warwick's army, for the restored Henry VI, drawn up across the London road on the ridge north of Barnet. Its guns fired all night over the Yorkists' heads. Oxford's right routed Hastings, but coming back through the fog his men were shot at by Montagu's, who took his badge of a star with streams for Edward's sun; crying treason, the line broke, and Warwick was killed making for the horses.",
+      "notes": [
+        "Built on The Wars of the Roses' one list, which serves every side. The chronicles name each army's battles (divisions) and who led them, but rarely what was in them, so the units are ours: the lords' retinues as Households, their men-at-arms on foot as the With men-at-arms upgrade, and the rest longbowmen and billmen, at least half of the foot archers as the list asks. One unit stands for about 700 men.",
+        "Commanders the book names have its profiles for them; the rest roll their Leadership before the battle, as the list has it.",
+        "Warwick, who commanded, held the reserve behind the centre; he is here on the Lancastrian side, as the book lets him be."
+      ],
+      "brigades": [
+        {
+          "type": "wr-division",
+          "name": "The right",
+          "commander": {
+            "variant": "John de Vere, Earl of Oxford (Lancastrian, Leadership 9)",
+            "name": "Earl of Oxford"
+          },
+          "units": [
+            {
+              "unit": "wr-household",
+              "name": "Oxford's retinue"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Oxford's archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Oxford's archers (2)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Oxford's archers (3)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Oxford's billmen"
+            }
+          ]
+        },
+        {
+          "type": "wr-division",
+          "name": "The centre",
+          "commander": {
+            "variant": "John Neville, Marquess Montagu (Yorkist, then a Neville rebel, Leadership 8)",
+            "name": "Marquess Montagu"
+          },
+          "units": [
+            {
+              "unit": "wr-household",
+              "name": "Montagu's retinue",
+              "options": [
+                "men-at-arms-household"
+              ]
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Montagu's archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Montagu's archers (2)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Montagu's billmen (1)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Montagu's billmen (2)"
+            }
+          ]
+        },
+        {
+          "type": "wr-division",
+          "name": "The left",
+          "commander": {
+            "variant": "Henry Holland, Duke of Exeter (Lancastrian, Leadership 8)",
+            "name": "Duke of Exeter"
+          },
+          "units": [
+            {
+              "unit": "wr-longbowmen",
+              "name": "Exeter's archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Exeter's archers (2)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Exeter's billmen (1)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Exeter's billmen (2)"
+            }
+          ]
+        },
+        {
+          "type": "wr-division",
+          "name": "The reserve",
+          "commander": {
+            "variant": "Richard Neville, Earl of Warwick (Warwick's own, Leadership 8)",
+            "name": "Earl of Warwick"
+          },
+          "units": [
+            {
+              "unit": "wr-household",
+              "name": "Warwick's household",
+              "options": [
+                "men-at-arms-household"
+              ]
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Warwick's archers"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Warwick's billmen"
+            },
+            {
+              "unit": "wr-men-at-arms",
+              "name": "Warwick's mounted men-at-arms"
+            },
+            {
+              "unit": "wr-gun",
+              "name": "Warwick's guns"
+            }
+          ]
+        }
+      ],
+      "generalBrigade": 3
+    }
+  ]
+}

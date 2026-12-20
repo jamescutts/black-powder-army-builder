@@ -101,6 +101,9 @@ export function rosterFromForce(nation: Nation, force: HistoricalForce): { roste
     return l ? [l] : [];
   });
 
+  if (nation.generalLeadsBrigade && !brigadeInstances.some((b) => b.key === `${force.id}-b${force.generalBrigade ?? 0}`)) {
+    problems.push(`no division ${force.generalBrigade ?? 0} for the general to lead`);
+  }
   if (force.period && !nation.periods?.some((p) => p.id === force.period)) {
     problems.push(`${nation.name} has no period "${force.period}"`);
   }
@@ -113,6 +116,9 @@ export function rosterFromForce(nation: Nation, force: HistoricalForce): { roste
       sourceForceId: force.id,
       commandItems,
       brigadeInstances,
+      ...(nation.generalLeadsBrigade && brigadeInstances.length > 0
+        ? { generalBrigadeKey: `${force.id}-b${force.generalBrigade ?? 0}` }
+        : {}),
     },
     problems,
   };

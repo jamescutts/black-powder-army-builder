@@ -10,6 +10,12 @@ const win = (victor: string, detail?: string): BattleResult => (detail ? { victo
 const draw = (outcome = "Inconclusive", detail?: string): BattleResult => (detail ? { outcome, detail } : { outcome });
 
 export const battleResults: Record<string, BattleResult> = {
+  // The Wars of the Roses
+  towton: win("Yorkist"),
+  barnet: win("Yorkist"),
+  tewkesbury: win("Yorkist"),
+  bosworth: win("Tudor", "Richard III killed; the Stanleys joined Henry"),
+  "stoke-field": win("Tudor"),
   // The Great Northern War
   narva: win("Swedish"),
   duna: win("Swedish"),

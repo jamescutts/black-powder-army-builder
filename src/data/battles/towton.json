@@ -1,0 +1,363 @@
+{
+  "id": "towton",
+  "name": "Towton",
+  "date": "29 March 1461",
+  "campaign": "wars-of-the-roses",
+  "art": {
+    "src": "/art/woodville-battle-of-towton-960.jpg",
+    "title": "The Battle of Towton",
+    "artist": "Richard Caton Woodville Jr.",
+    "date": "1922",
+    "page": "https://commons.wikimedia.org/wiki/File:Richard_Caton_Woodville%27s_The_Battle_of_Towton.jpg"
+  },
+  "sides": {
+    "Yorkist": {
+      "commander": "Edward IV"
+    },
+    "Lancastrian": {
+      "commander": "Duke of Somerset"
+    }
+  },
+  "summary": "Three weeks after he was proclaimed king in London, Edward IV marched north to settle with the Lancastrian army that had killed his father at Wakefield. Lord Clifford was killed holding the Aire at Ferrybridge, and on Palm Sunday the armies met on the plateau between Towton and Saxton, the largest ever to fight on English soil. Snow blew in the Lancastrians' faces; Fauconberg's archers outranged theirs and goaded them into attacking. For hours the lines fought hand to hand, the Yorkists slowly pushed back, until the Duke of Norfolk's men arrived on their right. The Lancastrian line broke towards the Cock Beck, and thousands were killed in the rout or drowned. Henry VI fled to Scotland, and the crown was Edward's.",
+  "sources": [
+    {
+      "label": "Battle of Towton (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Towton"
+    }
+  ],
+  "forces": [
+    {
+      "id": "towton-yorkist",
+      "nationId": "wars-of-the-roses",
+      "name": "Edward IV's Army",
+      "side": "Yorkist",
+      "period": "yorkist",
+      "flag": "/flags/rose-york.svg",
+      "summary": "The new king's army, outnumbered until Norfolk's men came up. Fauconberg's archers opened the battle, shooting with the snow and wind at their backs and gathering up the Lancastrians' spent arrows to shoot back; Edward rode to his left when the horsemen from Castle Hill Wood broke it, and the line held for hours, giving ground, until Norfolk's men came in on the right.",
+      "notes": [
+        "Built on The Wars of the Roses' one list, which serves every side. The chronicles name each army's battles (divisions) and who led them, but rarely what was in them, so the units are ours: the lords' retinues as Households, their men-at-arms on foot as the With men-at-arms upgrade, and the rest longbowmen and billmen, at least half of the foot archers as the list asks. One unit stands for about 1,500 men.",
+        "Commanders the book names have its profiles for them; the rest roll their Leadership before the battle, as the list has it.",
+        "Hall names Wenlock and Dinham as leaders of the rearward. Norfolk himself was ill; his men were led by Sir Walter Blount and Robert Horne, and came onto the field in the afternoon, on the Yorkist right: keep their division off the table until then.",
+        "Warwick, wounded at Ferrybridge the day before, is left out."
+      ],
+      "missing": [
+        {
+          "name": "The Earl of Warwick",
+          "reason": "wounded at Ferrybridge the day before, and not in the fight"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "wr-division",
+          "name": "The Vaward",
+          "commander": {
+            "variant": "William Neville, Lord Fauconberg (Yorkist, Leadership 9)",
+            "name": "Lord Fauconberg"
+          },
+          "units": [
+            {
+              "unit": "wr-household",
+              "name": "Fauconberg's retinue, from Calais",
+              "options": [
+                "garrison-household"
+              ]
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Fauconberg's archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Fauconberg's archers (2)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Fauconberg's archers (3)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Fauconberg's archers (4)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Fauconberg's billmen"
+            }
+          ]
+        },
+        {
+          "type": "wr-division",
+          "name": "The Main Battle",
+          "commander": {
+            "variant": "Edward IV, Towton onwards (Yorkist, Leadership 9)",
+            "name": "Edward IV"
+          },
+          "units": [
+            {
+              "unit": "wr-household",
+              "name": "The king's household",
+              "options": [
+                "men-at-arms-household"
+              ]
+            },
+            {
+              "unit": "wr-household",
+              "name": "The Marcher retinues",
+              "options": [
+                "men-at-arms-household"
+              ]
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "The king's billmen (1)",
+              "options": [
+                "men-at-arms-billmen"
+              ]
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "The king's billmen (2)",
+              "options": [
+                "men-at-arms-billmen"
+              ]
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The king's archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The king's archers (2)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The king's archers (3)"
+            }
+          ]
+        },
+        {
+          "type": "wr-division",
+          "name": "The Rearward",
+          "commander": {
+            "variant": "Rolled Leadership: 7 on 1, 8 on 2-5, 9 on 6",
+            "name": "Sir John Wenlock"
+          },
+          "units": [
+            {
+              "unit": "wr-joint",
+              "name": "Sir John Dinham"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Wenlock's billmen (1)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Wenlock's billmen (2)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Wenlock's archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Wenlock's archers (2)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Wenlock's archers (3)"
+            }
+          ]
+        },
+        {
+          "type": "wr-division",
+          "name": "Norfolk's men",
+          "commander": {
+            "variant": "Rolled Leadership: 7 on 1, 8 on 2-5, 9 on 6",
+            "name": "Sir Walter Blount"
+          },
+          "units": [
+            {
+              "unit": "wr-joint",
+              "name": "Robert Horne"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "The East Anglian levies (1)",
+              "options": [
+                "levies-billmen"
+              ]
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "The East Anglian levies (2)",
+              "options": [
+                "levies-billmen"
+              ]
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The East Anglian archers (1)",
+              "options": [
+                "levies-longbowmen"
+              ]
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The East Anglian archers (2)",
+              "options": [
+                "levies-longbowmen"
+              ]
+            }
+          ]
+        }
+      ],
+      "generalBrigade": 1
+    },
+    {
+      "id": "towton-lancastrian",
+      "nationId": "wars-of-the-roses",
+      "name": "Henry VI's Army",
+      "side": "Lancastrian",
+      "period": "lancastrian",
+      "flag": "/flags/rose-lancaster.svg",
+      "summary": "The larger army, drawn up by Somerset on the plateau north of the dale with the Cock Beck on its right. Blinded by the snow, its archers shot short; stung by the Yorkist arrows, it came down to fight hand to hand, its spearmen hidden in Castle Hill Wood falling on the Yorkist left. It pushed the Yorkists back for hours, then broke when Norfolk's fresh men came up, and was cut down in thousands at the beck.",
+      "notes": [
+        "Built on The Wars of the Roses' one list, which serves every side. The chronicles name each army's battles (divisions) and who led them, but rarely what was in them, so the units are ours: the lords' retinues as Households, their men-at-arms on foot as the With men-at-arms upgrade, and the rest longbowmen and billmen, at least half of the foot archers as the list asks. One unit stands for about 1,500 men.",
+        "Commanders the book names have its profiles for them; the rest roll their Leadership before the battle, as the list has it.",
+        "The sources agree that Somerset, Northumberland, Trollope and Exeter led the Lancastrians but not which led where: Somerset is in the centre as the general, Northumberland and Trollope on the right by the wood, as Gravett has it, and Exeter on the left.",
+        "Waurin's mounted spearmen in Castle Hill Wood are Light horse, as many as the list allows."
+      ],
+      "brigades": [
+        {
+          "type": "wr-division",
+          "name": "The right",
+          "commander": {
+            "variant": "Henry Percy, Earl of Northumberland (Lancastrian, Leadership 8)",
+            "name": "Earl of Northumberland"
+          },
+          "units": [
+            {
+              "unit": "wr-joint",
+              "name": "Sir Andrew Trollope"
+            },
+            {
+              "unit": "wr-household",
+              "name": "The Percy retinue"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The Northumberland archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The Northumberland archers (2)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The Northumberland archers (3)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "The Northumberland billmen (1)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "The Northumberland billmen (2)"
+            },
+            {
+              "unit": "wr-light-horse",
+              "name": "Mounted spearmen in Castle Hill Wood (1)"
+            },
+            {
+              "unit": "wr-light-horse",
+              "name": "Mounted spearmen in Castle Hill Wood (2)"
+            }
+          ]
+        },
+        {
+          "type": "wr-division",
+          "name": "The Main Battle",
+          "commander": {
+            "variant": "Henry Beaufort, Duke of Somerset (Lancastrian, Leadership 9)",
+            "name": "Duke of Somerset"
+          },
+          "units": [
+            {
+              "unit": "wr-household",
+              "name": "Somerset's household",
+              "options": [
+                "men-at-arms-household"
+              ]
+            },
+            {
+              "unit": "wr-household",
+              "name": "The lords' retinues",
+              "options": [
+                "men-at-arms-household"
+              ]
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The archers of the main battle (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The archers of the main battle (2)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The archers of the main battle (3)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The archers of the main battle (4)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "The billmen of the main battle (1)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "The billmen of the main battle (2)"
+            }
+          ]
+        },
+        {
+          "type": "wr-division",
+          "name": "The left",
+          "commander": {
+            "variant": "Henry Holland, Duke of Exeter (Lancastrian, Leadership 8)",
+            "name": "Duke of Exeter"
+          },
+          "units": [
+            {
+              "unit": "wr-household",
+              "name": "Exeter's retinue"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Exeter's archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Exeter's archers (2)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Exeter's archers (3)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Exeter's billmen (1)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Exeter's billmen (2)"
+            }
+          ]
+        }
+      ],
+      "generalBrigade": 1
+    }
+  ]
+}
