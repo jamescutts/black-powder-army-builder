@@ -776,7 +776,121 @@ def narva():
         {"label": "Russian Uniforms in the Battle of Narva (tacitus.nu)", "url": TACITUS + "narva-russians.htm"},
         wiki_source("Slaget vid Narva", "sv")]
 
-FORCES = {"narva": narva, "poltava": poltava}
+
+# ─── Lesnaya, 9 October 1708 ──────────────────────────────────────────────────────────────────────────────────
+
+LESNAYA_SOURCES = ("tacitus.nu gives the groups the Swedes fought in and the Russian divisions, after Lyth's and "
+                   "Konovalchuk's Vägen till Poltava; Wikipedia's order of battle each regiment's strength, from "
+                   "Petre's diary and the Russian returns of October 1708.")
+
+
+def lesnaya():
+    swedes = force(
+        "lesnaya-swedish", S, "Lewenhaupt's Convoy", SW,
+        "The army Lewenhaupt brought from Riga with Charles XII's supplies, 17 battalions and some 5,000 horse, many "
+        "of them third-man reserve regiments. Half of it had crossed the Lesnyanka when Peter attacked from the woods; "
+        "the rearguard and Stackelberg's battalions took the first blows, and the rest were called back over the "
+        "bridge through the afternoon to hold the field until dark.",
+        general(S, "Adam Ludwig Lewenhaupt", 8),
+        [bde(S, "Freijbourg's rearguard", "Claes Jürgen Freijbourg", 8, [
+            *many(2, S.infantry, "De la Gardie's Livonian Regiment"),
+            u(S.garrison, "Närke-Värmland Third-Man Regiment"),
+            *many(2, S.artillery, "The artillery regiment's guns"),
+        ]),
+         bde(S, "Stackelberg's force", "Berndt Otto Stackelberg", 7, [
+             *many(2, S.infantry, "Hälsinge Regiment"),
+             *many(2, S.garrison, "Uppland Third-Man Regiment"),
+             u(S.infantry, "Åbo Regiment"),
+         ]),
+         bde(S, "The rest of the foot", None, 8, [
+             *many(2, S.garrison, "Småland Third-Man Regiment"),
+             *many(2, S.garrison, "Åbo, Björneborg and Nyland Third-Man Regiment"),
+             u(S.infantry, "Ösel Battalion"),
+             u(S.infantry, "Österbotten Regiment"),
+         ]),
+         bde(S, "The horse", None, 8, [
+             u(S.horse, "Karelian Cavalry"),
+             u(S.horse, "Livonian Adelsfana"),
+             u(S.dragoons, "Schlippenbach's Dragoons"),
+             u(S.dragoons, "Uppland Dragoons"),
+             u(S.dragoons, "Ösel Land Dragoons"),
+         ]),
+         bde(S, "The reinforcements from over the Lesnyanka", None, 8, [
+             u(S.horse, "Åbo and Björneborg Cavalry, at 1 pm"),
+             u(S.dragoons, "Skogh's Dragoons, at 1 pm"),
+             u(S.infantry, "Nyland Regiment, at 1 pm"),
+             u(S.infantry, "Björneborg Regiment (1), at 5 pm"),
+             u(S.infantry, "Björneborg Regiment (2), at 5 pm"),
+             u(S.dragoons, "Karelian Dragoons, at 6 pm"),
+             u(S.dragoons, "Schreiterfelt's Dragoons, at 6 pm"),
+         ])],
+        SWEDISH_TROOPS + " The third-man reserve regiments are Swedish Garrison Regiments, the list's Untested "
+        "infantry; the Livonian and Ösel battalions, enlisted men, are Swedish Infantry.",
+        notes=[LESNAYA_SOURCES + " One unit to each battalion, regiment of horse or squadron, which were 200 to 1,160 "
+               "men by Petre's count.",
+               "The brigades are tacitus.nu's groups as the battle began, and the reinforcements in the order they "
+               "came over the bridge; their commanders are unnamed where it gives none, and Lewenhaupt led the horse "
+               "himself. Stackelberg is rated 7: he fell back from the crossroads against Lewenhaupt's wishes.",
+               "Sixteen guns, two units: tacitus.nu has sixteen 3-pounders, Wikipedia six 8-pounders and ten or "
+               "eleven 4-pounders.",
+               "Some 2,900 men guarded the 4,500 wagons, and a vanguard had gone ahead towards Propoysk; only about "
+               "9,000 fought, so a player may leave units out."])
+
+    russians = force(
+        "lesnaya-russian", R, "Peter the Great's Flying Corps", RU,
+        "The corps volant Peter led after the convoy: the Guards and Ingermanland foot riding with ten regiments of "
+        "dragoons and eight light horse guns, 13,000 regulars in two columns through the woods, with Cossacks and "
+        "Kalmyks. Bauer's 5,000 dragoons came up at four in the afternoon and charged without waiting for orders.",
+        general(R, "Peter the Great", PETER),
+        [bde(R, "Golitsyn's column", "Mikhail Golitsyn", 8, [
+            *many(3, R.guards, "Preobrazhensky Guards"),
+            *many(3, R.guards, "Semyonovsky Guards"),
+            u(R.infantry, "Astrakhan Regiment"),
+            u(R.dragoons, "Troitsk Dragoons"),
+            u(R.dragoons, "Tver Dragoons"),
+            u(R.dragoons, "Nizhny Novgorod Dragoons"),
+            u(R.artillery, "The horse artillery's 2-pounders"),
+        ]),
+         bde(R, "Menshikov's column", "Alexander Menshikov", 8, [
+             *many(3, R.infantry, "Ingermanland Regiment"),
+             u(R.horse_guards, "Menshikov's Life Squadron"),
+             u(R.dragoons, "Vladimir Dragoons"),
+             u(R.dragoons, "Siberia Dragoons"),
+             u(R.dragoons, "Smolensk Dragoons"),
+             u(R.dragoons, "Nevsky Dragoons"),
+             u(R.dragoons, "Rostov Dragoons"),
+             u(R.dragoons, "Vyatka Dragoons"),
+             u(R.artillery, "Menshikov's guns"),
+         ]),
+         bde(R, "Bauer's dragoons (at 4 pm)", "Rudolf Felix Bauer", 8, [
+             u(R.dragoons, "Kiev Dragoons"),
+             u(R.dragoons, "Novgorod Dragoons"),
+             u(R.dragoons, "Perm Dragoons"),
+             u(R.dragoons, "Narva Dragoons"),
+             u(R.dragoons, "Yamburg Dragoons"),
+             u(R.dragoons, "Kargopol Dragoons"),
+             u(R.dragoons, "Ustyuzhna Dragoons"),
+             u(R.dragoons, "Koporye Dragoons"),
+         ]),
+         bde(R, "Cossacks and Kalmyks", None, 7, [
+             *many(4, R.cossacks, "Cossacks and Kalmyks"),
+         ])],
+        RUSSIAN_TROOPS + " The Cossacks and Kalmyks are Cossacks/Hussars.",
+        notes=[LESNAYA_SOURCES + " One unit to each battalion and regiment of dragoons; Menshikov's Life Squadron, "
+               "604 men, is Horse Guards.",
+               "tacitus.nu gives the Astrakhan Regiment two battalions, but the returns only 319 men: one unit here. "
+               "The columns are tacitus.nu's divisions: Peter rode with Golitsyn's.",
+               "Some 30 guns by Wikipedia's count, eight of them light horse guns: two units, one with each column. "
+               "The 2,500 to 5,000 Cossacks and Kalmyks are four units.",
+               "A corps of dragoons and picked foot has more cavalry and Guards than the list's shares allow."],
+        missing=[("Werden's division", "8,000 foot marching from Patskovo, who didn't arrive in time"),
+                 ("Some 900 of Bauer's dragoons", "sent ahead to block the crossing at Propoysk")])
+    return [swedes, russians], [
+        wiki_source("Battle of Lesnaya order of battle"),
+        {"label": "Swedish Uniforms in the Battle of Lesnaya (tacitus.nu)", "url": TACITUS + "lesnaya-swedes.htm"},
+        {"label": "Russian Uniforms in the Battle of Lesnaya (tacitus.nu)", "url": TACITUS + "lesnaya-russians.htm"}]
+
+FORCES = {"narva": narva, "lesnaya": lesnaya, "poltava": poltava}
 
 if __name__ == "__main__":
     PUBLIC.mkdir(parents=True, exist_ok=True)

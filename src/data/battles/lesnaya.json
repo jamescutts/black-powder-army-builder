@@ -38,21 +38,430 @@
     {
       "label": "Battle of Lesnaya (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Battle_of_Lesnaya"
-    }
-  ],
-  "forces": [],
-  "toCome": [
-    {
-      "side": "Swedish",
-      "name": "Lewenhaupt's convoy",
-      "summary": "11,000 to 13,000 Swedes with the train, some 9,000 of them at Lesnaya.",
-      "flag": "/flags/sweden.svg"
     },
     {
+      "label": "Battle of Lesnaya order of battle (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Lesnaya_order_of_battle"
+    },
+    {
+      "label": "Swedish Uniforms in the Battle of Lesnaya (tacitus.nu)",
+      "url": "https://tacitus.nu/gnw/battles/lesnaya-swedes.htm"
+    },
+    {
+      "label": "Russian Uniforms in the Battle of Lesnaya (tacitus.nu)",
+      "url": "https://tacitus.nu/gnw/battles/lesnaya-russians.htm"
+    }
+  ],
+  "forces": [
+    {
+      "id": "lesnaya-swedish",
+      "nationId": "swedish-1700",
+      "name": "Lewenhaupt's Convoy",
+      "side": "Swedish",
+      "summary": "The army Lewenhaupt brought from Riga with Charles XII's supplies, 17 battalions and some 5,000 horse, many of them third-man reserve regiments. Half of it had crossed the Lesnyanka when Peter attacked from the woods; the rearguard and Stackelberg's battalions took the first blows, and the rest were called back over the bridge through the afternoon to hold the field until dark.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle, one unit to each battalion, or each regiment of horse or dragoons: a Swedish regiment of eight squadrons and a Russian one of five were each some 600 men, as strong as a battalion.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Life Guards are Swedish Guards, the regiments of the line Swedish Infantry; the cavalry regiments are Swedish Horse and the dragoons Swedish Dragoons. The third-man reserve regiments are Swedish Garrison Regiments, the list's Untested infantry; the Livonian and Ösel battalions, enlisted men, are Swedish Infantry.",
+        "tacitus.nu gives the groups the Swedes fought in and the Russian divisions, after Lyth's and Konovalchuk's Vägen till Poltava; Wikipedia's order of battle each regiment's strength, from Petre's diary and the Russian returns of October 1708. One unit to each battalion, regiment of horse or squadron, which were 200 to 1,160 men by Petre's count.",
+        "The brigades are tacitus.nu's groups as the battle began, and the reinforcements in the order they came over the bridge; their commanders are unnamed where it gives none, and Lewenhaupt led the horse himself. Stackelberg is rated 7: he fell back from the crossroads against Lewenhaupt's wishes.",
+        "Sixteen guns, two units: tacitus.nu has sixteen 3-pounders, Wikipedia six 8-pounders and ten or eleven 4-pounders.",
+        "Some 2,900 men guarded the 4,500 wagons, and a vanguard had gone ahead towards Propoysk; only about 9,000 fought, so a player may leave units out."
+      ],
+      "portrait": {
+        "src": "/portraits/adam-ludvig-lewenhaupt-2-250.jpg",
+        "title": "Adam Ludwig Lewenhaupt",
+        "artist": "David von Krafft",
+        "page": "https://commons.wikimedia.org/wiki/File:Adam_Ludvig_Lewenhaupt_2.jpg",
+        "focus": "50% 16%"
+      },
+      "command": [
+        {
+          "unit": "lks-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Adam Ludwig Lewenhaupt"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lks-brigade",
+          "name": "Freijbourg's rearguard",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Claes Jürgen Freijbourg"
+          },
+          "units": [
+            {
+              "unit": "lks-infantry",
+              "name": "De la Gardie's Livonian Regiment (1)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "De la Gardie's Livonian Regiment (2)"
+            },
+            {
+              "unit": "lks-garrison",
+              "name": "Närke-Värmland Third-Man Regiment"
+            },
+            {
+              "unit": "lks-artillery",
+              "name": "The artillery regiment's guns (1)"
+            },
+            {
+              "unit": "lks-artillery",
+              "name": "The artillery regiment's guns (2)"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "Stackelberg's force",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Berndt Otto Stackelberg"
+          },
+          "units": [
+            {
+              "unit": "lks-infantry",
+              "name": "Hälsinge Regiment (1)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Hälsinge Regiment (2)"
+            },
+            {
+              "unit": "lks-garrison",
+              "name": "Uppland Third-Man Regiment (1)"
+            },
+            {
+              "unit": "lks-garrison",
+              "name": "Uppland Third-Man Regiment (2)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Åbo Regiment"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "The rest of the foot",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lks-garrison",
+              "name": "Småland Third-Man Regiment (1)"
+            },
+            {
+              "unit": "lks-garrison",
+              "name": "Småland Third-Man Regiment (2)"
+            },
+            {
+              "unit": "lks-garrison",
+              "name": "Åbo, Björneborg and Nyland Third-Man Regiment (1)"
+            },
+            {
+              "unit": "lks-garrison",
+              "name": "Åbo, Björneborg and Nyland Third-Man Regiment (2)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Ösel Battalion"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Österbotten Regiment"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "The horse",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lks-horse",
+              "name": "Karelian Cavalry"
+            },
+            {
+              "unit": "lks-horse",
+              "name": "Livonian Adelsfana"
+            },
+            {
+              "unit": "lks-dragoons",
+              "name": "Schlippenbach's Dragoons"
+            },
+            {
+              "unit": "lks-dragoons",
+              "name": "Uppland Dragoons"
+            },
+            {
+              "unit": "lks-dragoons",
+              "name": "Ösel Land Dragoons"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "The reinforcements from over the Lesnyanka",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lks-horse",
+              "name": "Åbo and Björneborg Cavalry, at 1 pm"
+            },
+            {
+              "unit": "lks-dragoons",
+              "name": "Skogh's Dragoons, at 1 pm"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Nyland Regiment, at 1 pm"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Björneborg Regiment (1), at 5 pm"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Björneborg Regiment (2), at 5 pm"
+            },
+            {
+              "unit": "lks-dragoons",
+              "name": "Karelian Dragoons, at 6 pm"
+            },
+            {
+              "unit": "lks-dragoons",
+              "name": "Schreiterfelt's Dragoons, at 6 pm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesnaya-russian",
+      "nationId": "russian-1700",
+      "name": "Peter the Great's Flying Corps",
       "side": "Russian",
-      "name": "Peter's flying corps",
-      "summary": "17,000 Russians at Lesnaya, with some 3,000 Cossacks and Kalmyks.",
-      "flag": "/flags/russia.svg"
+      "summary": "The corps volant Peter led after the convoy: the Guards and Ingermanland foot riding with ten regiments of dragoons and eight light horse guns, 13,000 regulars in two columns through the woods, with Cossacks and Kalmyks. Bauer's 5,000 dragoons came up at four in the afternoon and charged without waiting for orders.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle, one unit to each battalion, or each regiment of horse or dragoons: a Swedish regiment of eight squadrons and a Russian one of five were each some 600 men, as strong as a battalion.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Preobrazhensky and Semyonovsky regiments are Russian Guards, the other foot Russian Infantry, who may take the list's Pike upgrade; the horse grenadiers and the General's Squadron are Horse Guards, as the list allows. The Cossacks and Kalmyks are Cossacks/Hussars.",
+        "The list wants a Staff Rating 7 and a 6 among the Russian commanders, and no more than two 8s: the ratings here are for how each did, so a force may break that rule.",
+        "tacitus.nu gives the groups the Swedes fought in and the Russian divisions, after Lyth's and Konovalchuk's Vägen till Poltava; Wikipedia's order of battle each regiment's strength, from Petre's diary and the Russian returns of October 1708. One unit to each battalion and regiment of dragoons; Menshikov's Life Squadron, 604 men, is Horse Guards.",
+        "tacitus.nu gives the Astrakhan Regiment two battalions, but the returns only 319 men: one unit here. The columns are tacitus.nu's divisions: Peter rode with Golitsyn's.",
+        "Some 30 guns by Wikipedia's count, eight of them light horse guns: two units, one with each column. The 2,500 to 5,000 Cossacks and Kalmyks are four units.",
+        "A corps of dragoons and picked foot has more cavalry and Guards than the list's shares allow."
+      ],
+      "portrait": {
+        "src": "/portraits/inconnu-d-apres-j-m-nattier-portrait-de-pierre-ier-musee-de-l-ermitage-250.jpg",
+        "title": "Peter I, Tsar of Russia",
+        "artist": "after Jean-Marc Nattier",
+        "page": "https://commons.wikimedia.org/wiki/File:Inconnu_d%27apr%C3%A8s_J.-M._Nattier%2C_Portrait_de_Pierre_Ier_%28mus%C3%A9e_de_l%E2%80%99Ermitage%29.jpg",
+        "focus": "50% 16%",
+        "date": "1717"
+      },
+      "missing": [
+        {
+          "name": "Werden's division",
+          "reason": "8,000 foot marching from Patskovo, who didn't arrive in time"
+        },
+        {
+          "name": "Some 900 of Bauer's dragoons",
+          "reason": "sent ahead to block the crossing at Propoysk"
+        }
+      ],
+      "command": [
+        {
+          "unit": "lkr-cinc",
+          "variant": "Peter the Great (Staff Rating 9, 1700-1730 only)",
+          "name": "Peter the Great"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkr-brigade",
+          "name": "Golitsyn's column",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Mikhail Golitsyn"
+          },
+          "units": [
+            {
+              "unit": "lkr-guards",
+              "name": "Preobrazhensky Guards (1)"
+            },
+            {
+              "unit": "lkr-guards",
+              "name": "Preobrazhensky Guards (2)"
+            },
+            {
+              "unit": "lkr-guards",
+              "name": "Preobrazhensky Guards (3)"
+            },
+            {
+              "unit": "lkr-guards",
+              "name": "Semyonovsky Guards (1)"
+            },
+            {
+              "unit": "lkr-guards",
+              "name": "Semyonovsky Guards (2)"
+            },
+            {
+              "unit": "lkr-guards",
+              "name": "Semyonovsky Guards (3)"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Astrakhan Regiment"
+            },
+            {
+              "unit": "lkr-dragoons",
+              "name": "Troitsk Dragoons"
+            },
+            {
+              "unit": "lkr-dragoons",
+              "name": "Tver Dragoons"
+            },
+            {
+              "unit": "lkr-dragoons",
+              "name": "Nizhny Novgorod Dragoons"
+            },
+            {
+              "unit": "lkr-artillery",
+              "name": "The horse artillery's 2-pounders"
+            }
+          ]
+        },
+        {
+          "type": "lkr-brigade",
+          "name": "Menshikov's column",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Alexander Menshikov"
+          },
+          "units": [
+            {
+              "unit": "lkr-infantry",
+              "name": "Ingermanland Regiment (1)"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Ingermanland Regiment (2)"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Ingermanland Regiment (3)"
+            },
+            {
+              "unit": "lkr-horse-guards",
+              "name": "Menshikov's Life Squadron"
+            },
+            {
+              "unit": "lkr-dragoons",
+              "name": "Vladimir Dragoons"
+            },
+            {
+              "unit": "lkr-dragoons",
+              "name": "Siberia Dragoons"
+            },
+            {
+              "unit": "lkr-dragoons",
+              "name": "Smolensk Dragoons"
+            },
+            {
+              "unit": "lkr-dragoons",
+              "name": "Nevsky Dragoons"
+            },
+            {
+              "unit": "lkr-dragoons",
+              "name": "Rostov Dragoons"
+            },
+            {
+              "unit": "lkr-dragoons",
+              "name": "Vyatka Dragoons"
+            },
+            {
+              "unit": "lkr-artillery",
+              "name": "Menshikov's guns"
+            }
+          ]
+        },
+        {
+          "type": "lkr-brigade",
+          "name": "Bauer's dragoons (at 4 pm)",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Rudolf Felix Bauer"
+          },
+          "units": [
+            {
+              "unit": "lkr-dragoons",
+              "name": "Kiev Dragoons"
+            },
+            {
+              "unit": "lkr-dragoons",
+              "name": "Novgorod Dragoons"
+            },
+            {
+              "unit": "lkr-dragoons",
+              "name": "Perm Dragoons"
+            },
+            {
+              "unit": "lkr-dragoons",
+              "name": "Narva Dragoons"
+            },
+            {
+              "unit": "lkr-dragoons",
+              "name": "Yamburg Dragoons"
+            },
+            {
+              "unit": "lkr-dragoons",
+              "name": "Kargopol Dragoons"
+            },
+            {
+              "unit": "lkr-dragoons",
+              "name": "Ustyuzhna Dragoons"
+            },
+            {
+              "unit": "lkr-dragoons",
+              "name": "Koporye Dragoons"
+            }
+          ]
+        },
+        {
+          "type": "lkr-brigade",
+          "name": "Cossacks and Kalmyks",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkr-cossacks",
+              "name": "Cossacks and Kalmyks (1)"
+            },
+            {
+              "unit": "lkr-cossacks",
+              "name": "Cossacks and Kalmyks (2)"
+            },
+            {
+              "unit": "lkr-cossacks",
+              "name": "Cossacks and Kalmyks (3)"
+            },
+            {
+              "unit": "lkr-cossacks",
+              "name": "Cossacks and Kalmyks (4)"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
