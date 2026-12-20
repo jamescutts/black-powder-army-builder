@@ -31,21 +31,596 @@
     {
       "label": "Battle of Narva (1700) (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Battle_of_Narva_(1700)"
-    }
-  ],
-  "forces": [],
-  "toCome": [
-    {
-      "side": "Swedish",
-      "name": "Charles XII's relief army",
-      "summary": "Some 10,500 Swedes, with 37 guns, who marched from Pernau through the autumn mud, and the 1,800 men of the Narva garrison.",
-      "flag": "/flags/sweden.svg"
     },
     {
+      "label": "Swedish Uniforms in the Battle of Narva (tacitus.nu)",
+      "url": "https://tacitus.nu/gnw/battles/narva-swedes.htm"
+    },
+    {
+      "label": "Russian Uniforms in the Battle of Narva (tacitus.nu)",
+      "url": "https://tacitus.nu/gnw/battles/narva-russians.htm"
+    },
+    {
+      "label": "Slaget vid Narva (Swedish Wikipedia)",
+      "url": "https://sv.wikipedia.org/wiki/Slaget_vid_Narva"
+    }
+  ],
+  "forces": [
+    {
+      "id": "narva-swedish",
+      "nationId": "swedish-1700",
+      "name": "Charles XII's Relief Army",
+      "side": "Swedish",
+      "summary": "The 10,537 men Charles XII brought from Pernau through the November mud: 21 battalions, 43 squadrons and 37 guns. In the afternoon, a snowstorm at their backs, they went at the Russian siege lines in two columns, grenadiers with fascines leading, to break through the centre and roll the Russians up against the river.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle, one unit to each battalion, or each regiment of horse or dragoons: a Swedish regiment of eight squadrons and a Russian one of five were each some 600 men, as strong as a battalion.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Life Guards are Swedish Guards, the regiments of the line Swedish Infantry; the cavalry regiments are Swedish Horse and the dragoons Swedish Dragoons. The third-man regiments, raised from every third farm of Finland the year before, are Swedish Garrison Regiments: the list's Untested infantry.",
+        "Örjan Martinsson's tacitus.nu gives the order of battle from the Swedish General Staff's Karl XII på slagfältet, with Laidre's and Megorsky's strengths: the battalions in each group from left to right, and the squadrons of horse. Units are named for their regiment and the officer who led each battalion.",
+        "Vellingk led the right column and Rehnskiöld the left under the king: their foot and horse are the brigades. The four battalions of the combined Finnish regiment were drawn from all six Finnish regiments.",
+        "tacitus.nu lists the Karelian Dragoons and the Nyland third-man cavalry, two squadrons each, with both Wachtmeister's horse and Rehnskiöld's: they are with Wachtmeister here, whose 24 squadrons they complete, and Rehnskiöld's horse is the Life Dragoons' other four squadrons and the Drabants.",
+        "37 guns in two batteries, 21 for the left column and 16 for the right: five units. The Drabants' two squadrons of picked men have Determined Charge and Tough Fighters.",
+        "The Life Guards' six battalions and the Swedish Horse are more than the list's shares, and the Horse outnumber the dragoons: the army Charles XII had in 1700."
+      ],
+      "portrait": {
+        "src": "/portraits/copy-charles-xii-nationalmuseum-17886-250.jpg",
+        "title": "Charles XII, King of Sweden",
+        "artist": "workshop of Hyacinthe Rigaud",
+        "page": "https://commons.wikimedia.org/wiki/File:Copy_Charles_XII_-_Nationalmuseum_-_17886.png",
+        "focus": "50% 18%",
+        "date": "1715"
+      },
+      "missing": [
+        {
+          "name": "The Narva garrison",
+          "reason": "some 1,800 men under Horn, the Ingermanland garrison regiment and Estonian horse, who fired on the siege works and later sallied"
+        }
+      ],
+      "command": [
+        {
+          "unit": "lks-cinc",
+          "variant": "King Charles XII (Staff Rating 9, 1700-1718 only)",
+          "name": "Charles XII"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lks-brigade",
+          "name": "Posse's foot, of Vellingk's column",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Knut Posse"
+          },
+          "units": [
+            {
+              "unit": "lks-infantry",
+              "name": "Västmanland Regiment (Kurck's battalion)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Västmanland Regiment (Wrangel's battalion)"
+            },
+            {
+              "unit": "lks-guards",
+              "name": "Life Guards (Sparre's battalion)"
+            },
+            {
+              "unit": "lks-guards",
+              "name": "Life Guards (Ehrensteen's battalion)"
+            },
+            {
+              "unit": "lks-guards",
+              "name": "Life Guards' grenadier battalion"
+            },
+            {
+              "unit": "lks-garrison",
+              "name": "Tiesenhausen's Regiment (Åbo, Björneborg and Nyland third-men)"
+            },
+            {
+              "unit": "lks-guards",
+              "name": "Life Guards' 1st battalion"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Hälsinge Regiment (1)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Hälsinge Regiment (2)"
+            },
+            {
+              "unit": "lks-guards",
+              "name": "Life Guards (Posse's battalion)"
+            },
+            {
+              "unit": "lks-guards",
+              "name": "Life Guards (von Numers' battalion)"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "Wachtmeister's horse, of Vellingk's column",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Bleckert Wachtmeister"
+          },
+          "units": [
+            {
+              "unit": "lks-horse",
+              "name": "Nyland Cavalry"
+            },
+            {
+              "unit": "lks-dragoons",
+              "name": "Life Dragoons (four squadrons)"
+            },
+            {
+              "unit": "lks-horse",
+              "name": "Karelian Cavalry"
+            },
+            {
+              "unit": "lks-dragoons",
+              "name": "Karelian Dragoons"
+            },
+            {
+              "unit": "lks-horse",
+              "name": "Nyland Third-Man Cavalry"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "Maidel's foot, of Rehnskiöld's column",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Georg Johan Maidel"
+          },
+          "units": [
+            {
+              "unit": "lks-infantry",
+              "name": "Finnish battalion (Berg's)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Finnish battalion (Lode's)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Finnish battalion (Mellin's)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Dalarna Regiment (2nd battalion)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Finnish battalion (Sass's)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Västmanland Regiment (Feilitzen's battalion)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Närke-Värmland Regiment (Fock's battalion)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Närke-Värmland Regiment (Roos's battalion)"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "Stenbock's foot, of Rehnskiöld's column",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Magnus Stenbock"
+          },
+          "units": [
+            {
+              "unit": "lks-infantry",
+              "name": "Dalarna Regiment (1st battalion)"
+            },
+            {
+              "unit": "lks-garrison",
+              "name": "Lode's Regiment (Tavastehus, Viborg and Savolax third-men)"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "Rehnskiöld's horse",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Carl Gustaf Rehnskiöld"
+          },
+          "units": [
+            {
+              "unit": "lks-dragoons",
+              "name": "Life Dragoons (four squadrons)"
+            },
+            {
+              "unit": "lks-horse",
+              "name": "The Drabants",
+              "options": [
+                "determined-charge-horse",
+                "tough-fighters-horse"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "Ribbing's reserve of horse",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Johan Ribbing"
+          },
+          "units": [
+            {
+              "unit": "lks-horse",
+              "name": "Estonian Adelsfana"
+            },
+            {
+              "unit": "lks-horse",
+              "name": "Estonian Cavalry"
+            },
+            {
+              "unit": "lks-horse",
+              "name": "Åbo and Björneborg Cavalry"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "The guns on the Hermansberg",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Johan Siöblad"
+          },
+          "units": [
+            {
+              "unit": "lks-artillery",
+              "name": "Siöblad's battery, for the left column (1)"
+            },
+            {
+              "unit": "lks-artillery",
+              "name": "Siöblad's battery, for the left column (2)"
+            },
+            {
+              "unit": "lks-artillery",
+              "name": "Siöblad's battery, for the left column (3)"
+            },
+            {
+              "unit": "lks-artillery",
+              "name": "Appelman's battery, for the right column (1)"
+            },
+            {
+              "unit": "lks-artillery",
+              "name": "Appelman's battery, for the right column (2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "narva-russian",
+      "nationId": "russian-1700",
+      "name": "The Duke de Croÿ's Besieging Army",
       "side": "Russian",
-      "name": "Peter the Great's besieging army",
-      "summary": "33,000 to 37,000 Russians, with 195 guns, the old army of streltsy and new regiments alike, strung out along their siege lines.",
-      "flag": "/flags/russia.svg"
+      "summary": "Peter's army before Narva, some 33,000 men strung out in a single line along seven versts of double earthworks round the town, both ends on the river, with no reserve. Peter had left the day before and given the command to the Duke de Croÿ, a stranger to his officers and men; only the two Guards regiments and the old regiments of Lefort and Gordon had seen war before.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle, one unit to each battalion, or each regiment of horse or dragoons: a Swedish regiment of eight squadrons and a Russian one of five were each some 600 men, as strong as a battalion.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Preobrazhensky and Semyonovsky regiments are Russian Guards, the other foot Russian Infantry, who may take the list's Pike upgrade; the horse grenadiers and the General's Squadron are Horse Guards, as the list allows. The streltsy and the soldier regiments raised in 1699 and 1700 are Russian Garrison Regiments, the list's Untested infantry; Lefort's and Gordon's old regiments, veterans of Azov, are Russian Infantry. Sheremetev's noble levy and Cossacks are Cossacks/Hussars.",
+        "The list wants a Staff Rating 7 and a 6 among the Russian commanders, and no more than two 8s: the ratings here are for how each did, so a force may break that rule.",
+        "Örjan Martinsson's tacitus.nu gives the order of battle from the Swedish General Staff's Karl XII på slagfältet, with Laidre's and Megorsky's strengths: each regiment by its colonel's name, which it went by in 1700, and its strength. Units here: one to each regiment, two to one of 900 men or more and three to the Preobrazhensky's 1,766. Weide's fourteen regiments are two brigades, split by us.",
+        "De Croÿ is rated 6: he spread the army in one thin line without a reserve, refused Sheremetev's advice to march out and fight, and surrendered once the line broke. Golovin's and Trubetskoy's divisions broke and fled for the Kamperholm bridge, which collapsed under them, though the Guards held out behind their wagons; Weide's fought on until dark. Sheremetev's horse fled along the river without fighting.",
+        "Some 70 field guns along the line, 25 with Golovin, 17 with Trubetskoy and 28 with Weide: eight units. The siege artillery's guns aren't counted.",
+        "The General Staff counts 9,000 irregular horse with the army, 5,000 of them on the right; only Sheremetev's 4,000 or so are here, about one unit to 700 men.",
+        "So few Russian Infantry are short of the list's 40%: the army of 1700 was mostly the new and raw."
+      ],
+      "missing": [
+        {
+          "name": "The siege works' garrison",
+          "reason": "4,000 men facing the Narva garrison: the regiments of F. Bajov, J. Westhof, von Belt and Kosadavlev"
+        },
+        {
+          "name": "The siege artillery",
+          "reason": "125 guns in the batteries against the town"
+        },
+        {
+          "name": "The irregular horse of the right",
+          "reason": "5,000 men by the General Staff's count, not named"
+        }
+      ],
+      "command": [
+        {
+          "unit": "lkr-cinc",
+          "variant": "Idiot Commander (Staff Rating 6)",
+          "name": "Duke de Croÿ"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkr-brigade",
+          "name": "Golovin's division, the right",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Avtonom Golovin"
+          },
+          "units": [
+            {
+              "unit": "lkr-guards",
+              "name": "Preobrazhensky Guards (1)"
+            },
+            {
+              "unit": "lkr-guards",
+              "name": "Preobrazhensky Guards (2)"
+            },
+            {
+              "unit": "lkr-guards",
+              "name": "Preobrazhensky Guards (3)"
+            },
+            {
+              "unit": "lkr-guards",
+              "name": "Semyonovsky Guards (1)"
+            },
+            {
+              "unit": "lkr-guards",
+              "name": "Semyonovsky Guards (2)"
+            },
+            {
+              "unit": "lkr-garrison",
+              "name": "Fliwerk's Regiment"
+            },
+            {
+              "unit": "lkr-dragoons",
+              "name": "Schnewentz's Dragoons"
+            },
+            {
+              "unit": "lkr-garrison",
+              "name": "Ivanitsky's Regiment"
+            },
+            {
+              "unit": "lkr-garrison",
+              "name": "Mewes's Regiment"
+            },
+            {
+              "unit": "lkr-garrison",
+              "name": "Bieltz's Regiment"
+            },
+            {
+              "unit": "lkr-garrison",
+              "name": "Bohlmann's Regiment (1)"
+            },
+            {
+              "unit": "lkr-garrison",
+              "name": "Bohlmann's Regiment (2)"
+            },
+            {
+              "unit": "lkr-garrison",
+              "name": "M. Treiden's Regiment (1)"
+            },
+            {
+              "unit": "lkr-garrison",
+              "name": "M. Treiden's Regiment (2)"
+            },
+            {
+              "unit": "lkr-artillery",
+              "name": "Golovin's guns (1)"
+            },
+            {
+              "unit": "lkr-artillery",
+              "name": "Golovin's guns (2)"
+            },
+            {
+              "unit": "lkr-artillery",
+              "name": "Golovin's guns (3)"
+            }
+          ]
+        },
+        {
+          "type": "lkr-brigade",
+          "name": "Trubetskoy's division, the centre",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Ivan Trubetskoy"
+          },
+          "units": [
+            {
+              "unit": "lkr-garrison",
+              "name": "Colomb's Regiment"
+            },
+            {
+              "unit": "lkr-garrison",
+              "name": "Dewitzon's Regiment (1)"
+            },
+            {
+              "unit": "lkr-garrison",
+              "name": "Dewitzon's Regiment (2)"
+            },
+            {
+              "unit": "lkr-garrison",
+              "name": "Bruce's Regiment"
+            },
+            {
+              "unit": "lkr-garrison",
+              "name": "Z. Westhof's Streltsy, from Novgorod"
+            },
+            {
+              "unit": "lkr-garrison",
+              "name": "Amirov's Streltsy"
+            },
+            {
+              "unit": "lkr-garrison",
+              "name": "M. Bajov's Streltsy"
+            },
+            {
+              "unit": "lkr-artillery",
+              "name": "Trubetskoy's guns (1)"
+            },
+            {
+              "unit": "lkr-artillery",
+              "name": "Trubetskoy's guns (2)"
+            }
+          ]
+        },
+        {
+          "type": "lkr-brigade",
+          "name": "Weide's division, the left",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Adam Weide"
+          },
+          "units": [
+            {
+              "unit": "lkr-garrison",
+              "name": "Strekalov's Streltsy"
+            },
+            {
+              "unit": "lkr-garrison",
+              "name": "Jeltjaninov's Streltsy"
+            },
+            {
+              "unit": "lkr-garrison",
+              "name": "Sukharev's Streltsy"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Lefort's Regiment (1)"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Lefort's Regiment (2)"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Gordon's Regiment (1)"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Gordon's Regiment (2)"
+            },
+            {
+              "unit": "lkr-dragoons",
+              "name": "Gulitz's Dragoons"
+            },
+            {
+              "unit": "lkr-garrison",
+              "name": "I. Treiden's Regiment (1)"
+            },
+            {
+              "unit": "lkr-garrison",
+              "name": "I. Treiden's Regiment (2)"
+            },
+            {
+              "unit": "lkr-artillery",
+              "name": "Weide's guns (1)"
+            },
+            {
+              "unit": "lkr-artillery",
+              "name": "Weide's guns (2)"
+            },
+            {
+              "unit": "lkr-artillery",
+              "name": "Weide's guns (3)"
+            }
+          ]
+        },
+        {
+          "type": "lkr-brigade",
+          "name": "Weide's division, the river end",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkr-garrison",
+              "name": "von Werden's Regiment"
+            },
+            {
+              "unit": "lkr-garrison",
+              "name": "N. Balk's Regiment (1)"
+            },
+            {
+              "unit": "lkr-garrison",
+              "name": "N. Balk's Regiment (2)"
+            },
+            {
+              "unit": "lkr-garrison",
+              "name": "von Schweden's Regiment (1)"
+            },
+            {
+              "unit": "lkr-garrison",
+              "name": "von Schweden's Regiment (2)"
+            },
+            {
+              "unit": "lkr-garrison",
+              "name": "Junger's Regiment (1)"
+            },
+            {
+              "unit": "lkr-garrison",
+              "name": "Junger's Regiment (2)"
+            },
+            {
+              "unit": "lkr-garrison",
+              "name": "F. Balk's Regiment"
+            },
+            {
+              "unit": "lkr-garrison",
+              "name": "W. von Delden's Regiment (1)"
+            },
+            {
+              "unit": "lkr-garrison",
+              "name": "W. von Delden's Regiment (2)"
+            },
+            {
+              "unit": "lkr-garrison",
+              "name": "I. von Delden's Regiment (1)"
+            },
+            {
+              "unit": "lkr-garrison",
+              "name": "I. von Delden's Regiment (2)"
+            }
+          ]
+        },
+        {
+          "type": "lkr-brigade",
+          "name": "Sheremetev's horse",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Boris Sheremetev"
+          },
+          "units": [
+            {
+              "unit": "lkr-cossacks",
+              "name": "Noble cavalry and Cossacks (1)"
+            },
+            {
+              "unit": "lkr-cossacks",
+              "name": "Noble cavalry and Cossacks (2)"
+            },
+            {
+              "unit": "lkr-cossacks",
+              "name": "Noble cavalry and Cossacks (3)"
+            },
+            {
+              "unit": "lkr-cossacks",
+              "name": "Noble cavalry and Cossacks (4)"
+            },
+            {
+              "unit": "lkr-cossacks",
+              "name": "Noble cavalry and Cossacks (5)"
+            },
+            {
+              "unit": "lkr-cossacks",
+              "name": "Noble cavalry and Cossacks (6)"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

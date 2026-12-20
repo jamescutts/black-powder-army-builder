@@ -624,7 +624,159 @@ def poltava():
     return [swedes, russians, redoubts, dragoons, rentzel], [wiki_source("Slaget vid Poltava", "sv")]
 
 
-FORCES = {"poltava": poltava}
+
+# ─── Narva, 30 November 1700 ──────────────────────────────────────────────────────────────────────────────────
+
+TACITUS = "https://tacitus.nu/gnw/battles/"
+NARVA_TACITUS = ("Örjan Martinsson's tacitus.nu gives the order of battle from the Swedish General Staff's Karl XII "
+                 "på slagfältet, with Laidre's and Megorsky's strengths: ")
+
+
+def narva():
+    swedes = force(
+        "narva-swedish", S, "Charles XII's Relief Army", SW,
+        "The 10,537 men Charles XII brought from Pernau through the November mud: 21 battalions, 43 squadrons and 37 "
+        "guns. In the afternoon, a snowstorm at their backs, they went at the Russian siege lines in two columns, "
+        "grenadiers with fascines leading, to break through the centre and roll the Russians up against the river.",
+        general(S, "Charles XII", CHARLES),
+        [bde(S, "Posse's foot, of Vellingk's column", "Knut Posse", 8, [
+            u(S.infantry, "Västmanland Regiment (Kurck's battalion)"),
+            u(S.infantry, "Västmanland Regiment (Wrangel's battalion)"),
+            u(S.guards, "Life Guards (Sparre's battalion)"),
+            u(S.guards, "Life Guards (Ehrensteen's battalion)"),
+            u(S.guards, "Life Guards' grenadier battalion"),
+            u(S.garrison, "Tiesenhausen's Regiment (Åbo, Björneborg and Nyland third-men)"),
+            u(S.guards, "Life Guards' 1st battalion"),
+            *many(2, S.infantry, "Hälsinge Regiment"),
+            u(S.guards, "Life Guards (Posse's battalion)"),
+            u(S.guards, "Life Guards (von Numers' battalion)"),
+        ]),
+         bde(S, "Wachtmeister's horse, of Vellingk's column", "Bleckert Wachtmeister", 8, [
+             u(S.horse, "Nyland Cavalry"),
+             u(S.dragoons, "Life Dragoons (four squadrons)"),
+             u(S.horse, "Karelian Cavalry"),
+             u(S.dragoons, "Karelian Dragoons"),
+             u(S.horse, "Nyland Third-Man Cavalry"),
+         ]),
+         bde(S, "Maidel's foot, of Rehnskiöld's column", "Georg Johan Maidel", 8, [
+             u(S.infantry, "Finnish battalion (Berg's)"),
+             u(S.infantry, "Finnish battalion (Lode's)"),
+             u(S.infantry, "Finnish battalion (Mellin's)"),
+             u(S.infantry, "Dalarna Regiment (2nd battalion)"),
+             u(S.infantry, "Finnish battalion (Sass's)"),
+             u(S.infantry, "Västmanland Regiment (Feilitzen's battalion)"),
+             u(S.infantry, "Närke-Värmland Regiment (Fock's battalion)"),
+             u(S.infantry, "Närke-Värmland Regiment (Roos's battalion)"),
+         ]),
+         bde(S, "Stenbock's foot, of Rehnskiöld's column", "Magnus Stenbock", 8, [
+             u(S.infantry, "Dalarna Regiment (1st battalion)"),
+             u(S.garrison, "Lode's Regiment (Tavastehus, Viborg and Savolax third-men)"),
+         ]),
+         bde(S, "Rehnskiöld's horse", "Carl Gustaf Rehnskiöld", 8, [
+             u(S.dragoons, "Life Dragoons (four squadrons)"),
+             u(S.horse, "The Drabants", "determined-charge-horse", "tough-fighters-horse"),
+         ]),
+         bde(S, "Ribbing's reserve of horse", "Johan Ribbing", 8, [
+             u(S.horse, "Estonian Adelsfana"),
+             u(S.horse, "Estonian Cavalry"),
+             u(S.horse, "Åbo and Björneborg Cavalry"),
+         ]),
+         bde(S, "The guns on the Hermansberg", "Johan Siöblad", 8, [
+             *many(3, S.artillery, "Siöblad's battery, for the left column"),
+             *many(2, S.artillery, "Appelman's battery, for the right column"),
+         ])],
+        SWEDISH_TROOPS + " The third-man regiments, raised from every third farm of Finland the year before, are "
+        "Swedish Garrison Regiments: the list's Untested infantry.",
+        notes=[NARVA_TACITUS + "the battalions in each group from left to right, and the squadrons of horse. Units are "
+               "named for their regiment and the officer who led each battalion.",
+               "Vellingk led the right column and Rehnskiöld the left under the king: their foot and horse are the "
+               "brigades. The four battalions of the combined Finnish regiment were drawn from all six Finnish "
+               "regiments.",
+               "tacitus.nu lists the Karelian Dragoons and the Nyland third-man cavalry, two squadrons each, with both "
+               "Wachtmeister's horse and Rehnskiöld's: they are with Wachtmeister here, whose 24 squadrons they "
+               "complete, and Rehnskiöld's horse is the Life Dragoons' other four squadrons and the Drabants.",
+               "37 guns in two batteries, 21 for the left column and 16 for the right: five units. The Drabants' two "
+               "squadrons of picked men have Determined Charge and Tough Fighters.",
+               "The Life Guards' six battalions and the Swedish Horse are more than the list's shares, and the Horse "
+               "outnumber the dragoons: the army Charles XII had in 1700."],
+        missing=[("The Narva garrison", "some 1,800 men under Horn, the Ingermanland garrison regiment and Estonian "
+                                        "horse, who fired on the siege works and later sallied")])
+
+    russians = force(
+        "narva-russian", R, "The Duke de Croÿ's Besieging Army", RU,
+        "Peter's army before Narva, some 33,000 men strung out in a single line along seven versts of double "
+        "earthworks round the town, both ends on the river, with no reserve. Peter had left the day before and given "
+        "the command to the Duke de Croÿ, a stranger to his officers and men; only the two Guards regiments and the old "
+        "regiments of Lefort and Gordon had seen war before.",
+        general(R, "Duke de Croÿ", 6),
+        [bde(R, "Golovin's division, the right", "Avtonom Golovin", 7, [
+            *many(3, R.guards, "Preobrazhensky Guards"),
+            *many(2, R.guards, "Semyonovsky Guards"),
+            u(R.garrison, "Fliwerk's Regiment"),
+            u(R.dragoons, "Schnewentz's Dragoons"),
+            u(R.garrison, "Ivanitsky's Regiment"),
+            u(R.garrison, "Mewes's Regiment"),
+            u(R.garrison, "Bieltz's Regiment"),
+            *many(2, R.garrison, "Bohlmann's Regiment"),
+            *many(2, R.garrison, "M. Treiden's Regiment"),
+            *many(3, R.artillery, "Golovin's guns"),
+        ]),
+         bde(R, "Trubetskoy's division, the centre", "Ivan Trubetskoy", 7, [
+             u(R.garrison, "Colomb's Regiment"),
+             *many(2, R.garrison, "Dewitzon's Regiment"),
+             u(R.garrison, "Bruce's Regiment"),
+             u(R.garrison, "Z. Westhof's Streltsy, from Novgorod"),
+             u(R.garrison, "Amirov's Streltsy"),
+             u(R.garrison, "M. Bajov's Streltsy"),
+             *many(2, R.artillery, "Trubetskoy's guns"),
+         ]),
+         bde(R, "Weide's division, the left", "Adam Weide", 8, [
+             u(R.garrison, "Strekalov's Streltsy"),
+             u(R.garrison, "Jeltjaninov's Streltsy"),
+             u(R.garrison, "Sukharev's Streltsy"),
+             *many(2, R.infantry, "Lefort's Regiment"),
+             *many(2, R.infantry, "Gordon's Regiment"),
+             u(R.dragoons, "Gulitz's Dragoons"),
+             *many(2, R.garrison, "I. Treiden's Regiment"),
+             *many(3, R.artillery, "Weide's guns"),
+         ]),
+         bde(R, "Weide's division, the river end", None, 8, [
+             u(R.garrison, "von Werden's Regiment"),
+             *many(2, R.garrison, "N. Balk's Regiment"),
+             *many(2, R.garrison, "von Schweden's Regiment"),
+             *many(2, R.garrison, "Junger's Regiment"),
+             u(R.garrison, "F. Balk's Regiment"),
+             *many(2, R.garrison, "W. von Delden's Regiment"),
+             *many(2, R.garrison, "I. von Delden's Regiment"),
+         ]),
+         bde(R, "Sheremetev's horse", "Boris Sheremetev", 7, [
+             *many(6, R.cossacks, "Noble cavalry and Cossacks"),
+         ])],
+        RUSSIAN_TROOPS + " The streltsy and the soldier regiments raised in 1699 and 1700 are Russian Garrison "
+        "Regiments, the list's Untested infantry; Lefort's and Gordon's old regiments, veterans of Azov, are Russian "
+        "Infantry. Sheremetev's noble levy and Cossacks are Cossacks/Hussars.",
+        notes=[NARVA_TACITUS + "each regiment by its colonel's name, which it went by in 1700, and its strength. "
+               "Units here: one to each regiment, two to one of 900 men or more and three to the Preobrazhensky's "
+               "1,766. Weide's fourteen regiments are two brigades, split by us.",
+               "De Croÿ is rated 6: he spread the army in one thin line without a reserve, refused Sheremetev's advice "
+               "to march out and fight, and surrendered once the line broke. Golovin's and Trubetskoy's divisions broke "
+               "and fled for the Kamperholm bridge, which collapsed under them, though the Guards held out behind their "
+               "wagons; Weide's fought on until dark. Sheremetev's horse fled along the river without fighting.",
+               "Some 70 field guns along the line, 25 with Golovin, 17 with Trubetskoy and 28 with Weide: eight units. "
+               "The siege artillery's guns aren't counted.",
+               "The General Staff counts 9,000 irregular horse with the army, 5,000 of them on the right; only "
+               "Sheremetev's 4,000 or so are here, about one unit to 700 men.",
+               "So few Russian Infantry are short of the list's 40%: the army of 1700 was mostly the new and raw."],
+        missing=[("The siege works' garrison", "4,000 men facing the Narva garrison: the regiments of F. Bajov, J. "
+                                               "Westhof, von Belt and Kosadavlev"),
+                 ("The siege artillery", "125 guns in the batteries against the town"),
+                 ("The irregular horse of the right", "5,000 men by the General Staff's count, not named")])
+    return [swedes, russians], [
+        {"label": "Swedish Uniforms in the Battle of Narva (tacitus.nu)", "url": TACITUS + "narva-swedes.htm"},
+        {"label": "Russian Uniforms in the Battle of Narva (tacitus.nu)", "url": TACITUS + "narva-russians.htm"},
+        wiki_source("Slaget vid Narva", "sv")]
+
+FORCES = {"narva": narva, "poltava": poltava}
 
 if __name__ == "__main__":
     PUBLIC.mkdir(parents=True, exist_ok=True)
