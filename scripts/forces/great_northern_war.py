@@ -220,8 +220,8 @@ def battles():
                 army(RU, "Sheremetev's army", "Some 18,000 Russians, regulars and Cossacks, with 20 or 30 guns.",
                      RUSSIA)]),
         battle("kliszow", "Kliszów", "19 July 1702", "Battle of Kliszów",
-               art("/art/battle-of-kliszow-litheim-960.jpg", "The Battle of Kliszów", "Johan Litheim", "1703",
-                   C + "Battle_of_Klisz%C3%B3w.png"),
+               art("/art/battle-of-kliszow-1702-960.jpg", "The Battle of Kliszów", "unknown", "18th century",
+                   C + "Battle_of_Kliszow_1702.JPG"),
                {SW: "Charles XII", "Saxon": "Augustus II"},
                "Having taken Warsaw, Charles XII followed Augustus the Strong towards Kraków and found his Saxon army, "
                "twice the size of his own, in a strong position behind marshes at Kliszów, with the Polish Crown Army "
@@ -275,10 +275,8 @@ def battles():
                [army(SW, "Lewenhaupt's Courland army", "7,000 to 8,900 Swedes, with 17 regimental guns.", SWEDEN),
                 army(RU, "Sheremetev's army", "10,000 to 20,000 Russians, with 16 guns.", RUSSIA)]),
         battle("fraustadt", "Fraustadt", "13 February 1706", "Battle of Fraustadt",
-               art("/art/plan-de-la-bataille-de-fraustadt-960.jpg",
-                   "Plan de la bataille de Fraustadt entre les troupes de Charles XII de Suède et les Saxons", "unknown",
-                   "1706", C + "Plan_de_la_bataille_de_Fraustadt_entre_les_troupes_de_Charles_XII_de_Su%C3%A8de_et_"
-                               "les_Saxons_le_13_f%C3%A9vrier_1706_-_btv1b84418571.jpg"),
+               art("/art/regementets-kalk-960.jpg", "Regementets kalk (The Regiment's Chalice)",
+                   "Gustaf Cederström", "1900", C + "Regementets_Kalk.jpg"),
                {SW: "Carl Gustaf Rehnskiöld", "Saxon": "Johann Matthias von der Schulenburg"},
                "While Charles XII watched the Russians shut up in Grodno, Rehnskiöld with 9,400 men faced Schulenburg's "
                "army of Saxons, Russians and German mercenaries, twice his number, entrenched behind chevaux de frise "
@@ -290,8 +288,8 @@ def battles():
                 army("Saxon", "Schulenburg's Saxons and Russians", "18,000 to 20,000 Saxons, Germans and Russians, "
                      "with 32 guns.", SAXONY)]),
         battle("kalisz", "Kalisz", "29 October 1706", "Battle of Kalisz",
-               art("/art/die-schlacht-bey-kalisch-960.jpg", "Die Schlacht bey Kalisch", "Johann Christian Martini",
-                   "1726", C + "Die_Schlacht_bey_Kalisch.jpg"),
+               art("/art/battle-of-kalisz-1706-960.jpg", "The Battle of Kalisz", "unknown", "18th century",
+                   C + "Battle_of_Kalisz_1706.png", focus="50% 40%"),
                {SW: "Arvid Axel Mardefelt", "Russian and Saxon": "Alexander Menshikov"},
                "Augustus had already signed away the Polish crown in secret at Altranstädt when Menshikov's Russians "
                "brought him to battle against Mardefelt's Swedes and Stanisław's Poles at Kalisz. He could not refuse "
@@ -373,8 +371,8 @@ def battles():
                [army(SW, "Stenbock's army", "14,000 Swedes, many of them newly raised.", SWEDEN),
                 army("Danish", "Rantzau's Danes", "14,000 Danes, landed in Scania the autumn before.", DENMARK)]),
         battle("gadebusch", "Gadebusch", "20 December 1712", "Battle of Gadebusch",
-               art("/art/magnus-stenbock-vid-gadebusch-960.jpg", "Magnus Stenbock at Gadebusch", "unknown", None,
-                   C + "Magnus_Stenbock_vid_Gadebusch.png"),
+               art("/art/battleofgadebusch-960.jpg", "Swedes at the Battle of Gadebusch", "Magnus Rommel",
+                   "c. 1712", C + "BattleofGadebusch.jpg"),
                {SW: "Magnus Stenbock", "Danish": "Frederick IV"},
                "Stenbock had crossed to Pomerania with a new army to relieve Stralsund. Hearing that the Danes were "
                "marching to join the Saxons, he struck the Danish army at Gadebusch in Mecklenburg before they could "
