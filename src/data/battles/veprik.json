@@ -1,0 +1,227 @@
+{
+  "id": "veprik",
+  "name": "Veprik",
+  "date": "17 January 1709",
+  "campaign": "great-northern-war",
+  "art": {
+    "src": "/art/assault-of-veprik-lissner-960.jpg",
+    "title": "The Heroic Defence of Veprik",
+    "artist": "Ernst Lissner",
+    "page": "https://commons.wikimedia.org/wiki/File:Assault_of_Veprik.jpg"
+  },
+  "sides": {
+    "Swedish": {
+      "commander": "Charles XII",
+      "portrait": {
+        "src": "/portraits/copy-charles-xii-nationalmuseum-17886-250.jpg",
+        "title": "Charles XII, King of Sweden",
+        "artist": "workshop of Hyacinthe Rigaud",
+        "page": "https://commons.wikimedia.org/wiki/File:Copy_Charles_XII_-_Nationalmuseum_-_17886.png",
+        "focus": "50% 18%",
+        "date": "1715"
+      }
+    },
+    "Russian": {
+      "commander": "Wilhelm Fermor"
+    }
+  },
+  "summary": "In the terrible winter of 1708–09 Charles XII, in Ukraine with Mazepa, found the little town of Veprik held against him by Colonel Fermor with three battalions, some dragoons and Kharkov Cossacks, and the townspeople, who had heaped up the ramparts and poured water over them until they were walls of ice. Fermor refused to surrender, and on 17 January the Swedes stormed in three columns with ladders. After two hours they were thrown back with heavy loss; but the garrison had almost no powder left, and surrendered the next day.",
+  "sources": [
+    {
+      "label": "Siege of Vepryk (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Vepryk"
+    },
+    {
+      "label": "Оборона Веприка (Russian Wikipedia)",
+      "url": "https://ru.wikipedia.org/wiki/Оборона_Веприка"
+    }
+  ],
+  "forces": [
+    {
+      "id": "veprik-swedish",
+      "nationId": "swedish-1700",
+      "name": "The Storming Columns",
+      "side": "Swedish",
+      "summary": "The regiments Charles XII sent against Veprik, the foot of eight regiments worn down by the march and the frost and two regiments of dragoons on foot, some 3,000 to 3,500 men, with 20 guns in four batteries. They came at the town from three sides, Sperling's and Fritzke's foot on the flanks and Albedyl's dismounted dragoons in the middle, and climbed the iced ramparts on ladders under musketry, grenades and boiling water. After two hours they gave up; Fritzke was killed, and the king's own entourage lost heavily.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle, one unit to each battalion, or each regiment of horse or dragoons: a Swedish regiment of eight squadrons and a Russian one of five were each some 600 men, as strong as a battalion.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Life Guards are Swedish Guards, the regiments of the line Swedish Infantry; the cavalry regiments are Swedish Horse and the dragoons Swedish Dragoons.",
+        "Russian Wikipedia's account (after Bespalov, Makarov and Gyllenkrok) names the Swedish regiments in the storm, and the garrison battalion by battalion. The Skaraborg and Uppland regiments, under Sperling and Fritzke, blockaded the town from the first day; six more regiments of foot and two of dragoons, one of them ten companies of German enlisted dragoons, took part in the storm or stood in its reserve. One unit to each.",
+        "Which regiments went in each column, and which were the reserve, isn't said: the split is ours, with the two that blockaded the town leading the flank columns. Meijerfeldt was with the dragoons; the commanders are rated 7 for the failed storm.",
+        "The dragoons fought on foot: play them dismounted. 20 guns in four batteries: two units.",
+        "The regiments were far under strength after the winter: a player may play them small.",
+        "More Swedish Infantry than the list's half: a storm is work for the foot."
+      ],
+      "portrait": {
+        "src": "/portraits/copy-charles-xii-nationalmuseum-17886-250.jpg",
+        "title": "Charles XII, King of Sweden",
+        "artist": "workshop of Hyacinthe Rigaud",
+        "page": "https://commons.wikimedia.org/wiki/File:Copy_Charles_XII_-_Nationalmuseum_-_17886.png",
+        "focus": "50% 18%",
+        "date": "1715"
+      },
+      "command": [
+        {
+          "unit": "lks-cinc",
+          "variant": "King Charles XII (Staff Rating 9, 1700-1718 only)",
+          "name": "Charles XII"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lks-brigade",
+          "name": "Sperling's column",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Caspar Otto Sperling"
+          },
+          "units": [
+            {
+              "unit": "lks-infantry",
+              "name": "Skaraborg Regiment"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Västmanland Regiment"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Kronoberg Regiment"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "Albedyl's dismounted dragoons",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Henrik Otto von Albedyl"
+          },
+          "units": [
+            {
+              "unit": "lks-dragoons",
+              "name": "Albedyl's German Dragoons, on foot"
+            },
+            {
+              "unit": "lks-dragoons",
+              "name": "A second regiment of dragoons, on foot"
+            },
+            {
+              "unit": "lks-artillery",
+              "name": "Two batteries of five guns (1)"
+            },
+            {
+              "unit": "lks-artillery",
+              "name": "Two batteries of five guns (2)"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "Fritzke's column",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Georg Friedrich von Fritzke"
+          },
+          "units": [
+            {
+              "unit": "lks-infantry",
+              "name": "Uppland Regiment"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Jönköping Regiment"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Östergötland Regiment"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "The reserve",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lks-infantry",
+              "name": "Närke-Värmland Regiment"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Dalarna Regiment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "veprik-russian",
+      "nationId": "russian-1700",
+      "name": "Fermor's Garrison",
+      "side": "Russian",
+      "summary": "The garrison of Veprik: two battalions of the Pereyaslavl Regiment and one of the Ivangorod, some 100 dragoons, 1,100 in all, 400 Kharkov Cossacks, three regimental guns on platforms at the corners of the stockade, and the townspeople and peasants of the villages round about with home-made sabres and pikes. They threw back the storm, but had shot away almost all their powder, and surrendered on terms the next day.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle, one unit to each battalion, or each regiment of horse or dragoons: a Swedish regiment of eight squadrons and a Russian one of five were each some 600 men, as strong as a battalion.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Preobrazhensky and Semyonovsky regiments are Russian Guards, the other foot Russian Infantry, who may take the list's Pike upgrade; the horse grenadiers and the General's Squadron are Horse Guards, as the list allows. The townspeople and peasants, with home-made sabres and pikes, are a Russian Garrison Regiment, the list's Untested infantry.",
+        "The list wants a Staff Rating 7 and a 6 among the Russian commanders, and no more than two 8s: the ratings here are for how each did, so a force may break that rule.",
+        "Russian Wikipedia's account (after Bespalov, Makarov and Gyllenkrok) names the Swedish regiments in the storm, and the garrison battalion by battalion. One unit to each battalion, and one to the Cossacks.",
+        "Fermor, a Scot, was the commandant; Lieutenant Colonel Yurlov of the Ivangorod battalion, his second, has the brigade here.",
+        "The defenders stand behind an iced rampart and stockade: play the town as a fortified position."
+      ],
+      "missing": [
+        {
+          "name": "About 100 dragoons",
+          "reason": "too few for a unit"
+        }
+      ],
+      "command": [
+        {
+          "unit": "lkr-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Wilhelm Fermor"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkr-brigade",
+          "name": "The garrison",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "S. Ya. Yurlov"
+          },
+          "units": [
+            {
+              "unit": "lkr-infantry",
+              "name": "Pereyaslavl Regiment (1)"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Pereyaslavl Regiment (2)"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Ivangorod Regiment"
+            },
+            {
+              "unit": "lkr-cossacks",
+              "name": "Kharkov Cossacks"
+            },
+            {
+              "unit": "lkr-artillery",
+              "name": "Three regimental guns"
+            },
+            {
+              "unit": "lkr-garrison",
+              "name": "The townspeople of Veprik and the villages"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

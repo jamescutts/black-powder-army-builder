@@ -385,6 +385,19 @@ def battles():
                      "Lesnaya.", SWEDEN),
                 army(RU, "Peter's flying corps", "17,000 Russians at Lesnaya, with some 3,000 Cossacks and Kalmyks.",
                      RUSSIA)]),
+        battle("veprik", "Veprik", "17 January 1709", "Siege of Vepryk",
+               art("/art/assault-of-veprik-lissner-960.jpg", "The Heroic Defence of Veprik", "Ernst Lissner", None,
+                   C + "Assault_of_Veprik.jpg"),
+               {SW: "Charles XII", RU: "Wilhelm Fermor"},
+               "In the terrible winter of 1708–09 Charles XII, in Ukraine with Mazepa, found the little town of "
+               "Veprik held against him by Colonel Fermor with three battalions, some dragoons and Kharkov Cossacks, "
+               "and the townspeople, who had heaped up the ramparts and poured water over them until they were walls "
+               "of ice. Fermor refused to surrender, and on 17 January the Swedes stormed in three columns with "
+               "ladders. After two hours they were thrown back with heavy loss; but the garrison had almost no "
+               "powder left, and surrendered the next day.",
+               [army(SW, "Charles XII's storming columns", "3,000 to 3,500 Swedes, with 20 guns.", SWEDEN),
+                army(RU, "Fermor's garrison", "1,500 Russians and Cossacks, and the townspeople, with 3 guns.",
+                     RUSSIA)]),
         battle("poltava", "Poltava", "8 July 1709", "Battle of Poltava",
                art("/art/marten-s-poltava-960.jpg", "The Battle of Poltava", "Pierre-Denis Martin", "1726",
                    C + "Marten%27s_Poltava.jpg"),
@@ -462,6 +475,77 @@ def battles():
                      "with 26 guns.", PRUSSIA)]),
     ]
 
+
+
+# ─── Veprik, 17 January 1709 ──────────────────────────────────────────────────────────────────────────────────
+
+VEPRIK_RU = ("Russian Wikipedia's account (after Bespalov, Makarov and Gyllenkrok) names the Swedish regiments in "
+             "the storm, and the garrison battalion by battalion.")
+
+
+def veprik():
+    swedes = force(
+        "veprik-swedish", S, "The Storming Columns", SW,
+        "The regiments Charles XII sent against Veprik, the foot of eight regiments worn down by the march and the "
+        "frost and two regiments of dragoons on foot, some 3,000 to 3,500 men, with 20 guns in four batteries. "
+        "They came at the town from three sides, Sperling's and Fritzke's foot on the flanks and Albedyl's "
+        "dismounted dragoons in the middle, and climbed the iced ramparts on ladders under musketry, grenades and "
+        "boiling water. After two hours they gave up; Fritzke was killed, and the king's own entourage lost "
+        "heavily.",
+        general(S, "Charles XII", CHARLES),
+        [bde(S, "Sperling's column", "Caspar Otto Sperling", 7, [
+            u(S.infantry, "Skaraborg Regiment"),
+            u(S.infantry, "Västmanland Regiment"),
+            u(S.infantry, "Kronoberg Regiment"),
+        ]),
+         bde(S, "Albedyl's dismounted dragoons", "Henrik Otto von Albedyl", 7, [
+             u(S.dragoons, "Albedyl's German Dragoons, on foot"),
+             u(S.dragoons, "A second regiment of dragoons, on foot"),
+             *many(2, S.artillery, "Two batteries of five guns"),
+         ]),
+         bde(S, "Fritzke's column", "Georg Friedrich von Fritzke", 7, [
+             u(S.infantry, "Uppland Regiment"),
+             u(S.infantry, "Jönköping Regiment"),
+             u(S.infantry, "Östergötland Regiment"),
+         ]),
+         bde(S, "The reserve", None, 8, [
+             u(S.infantry, "Närke-Värmland Regiment"),
+             u(S.infantry, "Dalarna Regiment"),
+         ])],
+        SWEDISH_TROOPS,
+        notes=[VEPRIK_RU + " The Skaraborg and Uppland regiments, under Sperling and Fritzke, blockaded the town "
+               "from the first day; six more regiments of foot and two of dragoons, one of them ten companies of "
+               "German enlisted dragoons, took part in the storm or stood in its reserve. One unit to each.",
+               "Which regiments went in each column, and which were the reserve, isn't said: the split is ours, "
+               "with the two that blockaded the town leading the flank columns. Meijerfeldt was with the "
+               "dragoons; the commanders are rated 7 for the failed storm.",
+               "The dragoons fought on foot: play them dismounted. 20 guns in four batteries: two units.",
+               "The regiments were far under strength after the winter: a player may play them small.",
+               "More Swedish Infantry than the list's half: a storm is work for the foot."])
+
+    russians = force(
+        "veprik-russian", R, "Fermor's Garrison", RU,
+        "The garrison of Veprik: two battalions of the Pereyaslavl Regiment and one of the Ivangorod, some 100 "
+        "dragoons, 1,100 in all, 400 Kharkov Cossacks, three regimental guns on platforms at the corners of the "
+        "stockade, and the townspeople and peasants of the villages round about with home-made sabres and pikes. "
+        "They threw back the storm, but had shot away almost all their powder, and surrendered on terms the next "
+        "day.",
+        general(R, "Wilhelm Fermor", 8),
+        [bde(R, "The garrison", "S. Ya. Yurlov", 8, [
+            *many(2, R.infantry, "Pereyaslavl Regiment"),
+            u(R.infantry, "Ivangorod Regiment"),
+            u(R.cossacks, "Kharkov Cossacks"),
+            u(R.artillery, "Three regimental guns"),
+            u(R.garrison, "The townspeople of Veprik and the villages"),
+        ])],
+        RUSSIAN_TROOPS + " The townspeople and peasants, with home-made sabres and pikes, are a Russian Garrison "
+        "Regiment, the list's Untested infantry.",
+        notes=[VEPRIK_RU + " One unit to each battalion, and one to the Cossacks.",
+               "Fermor, a Scot, was the commandant; Lieutenant Colonel Yurlov of the Ivangorod battalion, his "
+               "second, has the brigade here.",
+               "The defenders stand behind an iced rampart and stockade: play the town as a fortified position."],
+        missing=[("About 100 dragoons", "too few for a unit")])
+    return [swedes, russians], [wiki_source("Оборона Веприка", "ru")]
 
 
 # ─── Poltava, 8 July 1709 ─────────────────────────────────────────────────────────────────────────────────────
@@ -2741,7 +2825,7 @@ def stresow():
 FORCES = {"narva": narva, "duna": duna, "erastfer": erastfer, "kliszow": kliszow, "hummelshof": hummelshof,
           "saladen": saladen, "pultusk-1703": pultusk, "jakobstadt": jakobstadt, "poniec": poniec,
           "gemauerthof": gemauerthof, "warsaw-1705": warsaw, "fraustadt": fraustadt, "kalisz": kalisz,
-          "holowczyn": holowczyn, "malatitze": malatitze, "lesnaya": lesnaya, "poltava": poltava,
+          "holowczyn": holowczyn, "malatitze": malatitze, "lesnaya": lesnaya, "veprik": veprik, "poltava": poltava,
           "helsingborg": helsingborg, "gadebusch": gadebusch, "palkane": palkane, "napue": napue, "stresow": stresow}
 
 if __name__ == "__main__":

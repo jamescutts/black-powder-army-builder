@@ -83,6 +83,10 @@ export const battleStrengths: Record<string, SideStrength[]> = {
     { label: "Swedish", men: "c. 9,000", engaged: true },
     { label: "Russian", men: "17,000", engaged: true, extra: "and c. 3,000 Kalmyks" },
   ],
+  veprik: [
+    { label: "Swedish", men: "3,000", guns: "20" },
+    { label: "Russian", men: "1,500", guns: "3" },
+  ],
   poltava: [
     { label: "Swedish", men: "16,500", guns: "4", engaged: true },
     { label: "Russian", men: "42,660", guns: "86", engaged: true },

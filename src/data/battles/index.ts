@@ -51,6 +51,7 @@ import jakobstadt from "./jakobstadt.json";
 import kalisz from "./kalisz.json";
 import kliszow from "./kliszow.json";
 import lesnaya from "./lesnaya.json";
+import veprik from "./veprik.json";
 import malatitze from "./malatitze.json";
 import napue from "./napue.json";
 import palkane from "./palkane.json";
@@ -859,6 +860,7 @@ const allBattles: HistoricalBattle[] = [
   holowczyn as HistoricalBattle,
   malatitze as HistoricalBattle,
   lesnaya as HistoricalBattle,
+  veprik as HistoricalBattle,
   poltava as HistoricalBattle,
   perevolochna,
   riga1710,

@@ -94,6 +94,7 @@ export const battlePlaces: Record<string, BattlePlace> = {
   fraustadt: { at: [51.8, 16.317], engaged: 28400, label: "left" },
   holowczyn: { at: [54.058, 29.913], engaged: 45500, label: "left" },
   lesnaya: { at: [53.542, 30.915], engaged: 29000, label: "bottom" },
+  veprik: { at: [50.199, 34.088], engaged: 4500, label: "top" },
   poltava: { at: [49.631, 34.553], engaged: 109000, label: "left" },
   helsingborg: { at: [56.065, 12.701], engaged: 28000, label: "top" },
   gadebusch: { at: [53.672, 11.112], engaged: 29500, label: "bottom" },

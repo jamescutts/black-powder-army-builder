@@ -27,6 +27,7 @@ export const battleResults: Record<string, BattleResult> = {
   holowczyn: win("Swedish"),
   malatitze: draw("Inconclusive", "Golitsyn withdrew when Charles came up"),
   lesnaya: win("Russian"),
+  veprik: win("Swedish", "the garrison surrendered the day after the storm failed"),
   poltava: win("Russian"),
   helsingborg: win("Swedish"),
   gadebusch: win("Swedish"),
