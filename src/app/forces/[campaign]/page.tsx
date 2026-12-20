@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { CampaignBattles } from "@/components/HistoricalForces";
 import { PreviewGate } from "@/components/PreviewGate";
-import { campaignsWithBattles, getCampaign, scheduleIn } from "@/data/battles";
+import { campaignRuleset, campaignsWithBattles, getCampaign, scheduleIn } from "@/data/battles";
 import { campaignHref } from "@/lib/forces";
 import { pageMeta } from "@/lib/meta";
 
@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<{ campaign:
   const battles = scheduleIn(campaign.id);
   return pageMeta({
     title: `${campaign.name} · Historical forces`,
-    description: `Black Powder forces from ${campaign.name} (${campaign.dates}) at ${battles.map((b) => b.name).join(", ")}, ready to open as lists of your own.`,
+    description: `${campaignRuleset(campaign).name} forces from ${campaign.name} (${campaign.dates}) at ${battles.map((b) => b.name).join(", ")}, ready to open as lists of your own.`,
     path: campaignHref(campaign.id),
     noindex: !!campaign.preview,
   });

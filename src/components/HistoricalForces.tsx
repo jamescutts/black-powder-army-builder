@@ -245,6 +245,12 @@ export function CampaignBattles({ campaignId }: { campaignId: string }) {
   );
 }
 
+/** A supplement's page, under its rule set's */
+function bookHref(id: string): string {
+  const s = getSupplement(id);
+  return s ? supplementHref(s) : `/rules/black-powder/${id}`;
+}
+
 /**
  * The foot of a campaign's page: the supplements its forces' lists come from, each a button to its army lists, to build
  * an army of one's own after looking through the history
@@ -270,7 +276,7 @@ function BuildYourOwn({ books }: { books: { id: string; name: string }[] }) {
         </Stack>
         <Group gap="sm">
           {books.map((b) => (
-            <Button key={b.id} component={Link} href={`/black-powder/${b.id}`} color="brown.7" rightSection={<IconArrowRight size={16} aria-hidden />}>
+            <Button key={b.id} component={Link} href={bookHref(b.id)} color="brown.7" rightSection={<IconArrowRight size={16} aria-hidden />}>
               {b.name}
             </Button>
           ))}
@@ -794,7 +800,7 @@ function BorrowedListsNote({ books }: { books: { id: string; name: string; soon:
       {b.soon ? (
         <em>{b.name}</em>
       ) : (
-        <Anchor component={Link} href={`/black-powder/${b.id}`} c="brown.7" fs="italic" underline="always" inherit>
+        <Anchor component={Link} href={bookHref(b.id)} c="brown.7" fs="italic" underline="always" inherit>
           {b.name}
         </Anchor>
       )}

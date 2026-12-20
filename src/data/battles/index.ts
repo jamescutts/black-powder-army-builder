@@ -1,5 +1,6 @@
 import type { HistoricalBattle, HistoricalCampaign, HistoricalEra, HistoricalForce } from "../types";
 import { getNation, getSupplement, previewOf, upcomingSupplements } from "../index";
+import { getRuleset, type Ruleset } from "../rulesets";
 import campaignCommanders from "./campaign-commanders.json";
 import albuera from "./albuera.json";
 import pyramids from "./pyramids.json";
@@ -319,6 +320,86 @@ const FRANCE = { name: "France", src: "/flags/france.svg" };
  * it breaks of its list's rules.
  */
 const allCampaigns: HistoricalCampaign[] = [
+  // From Hail Caesar's supplements: each campaign is the war one of them covers, its battles still to come
+  {
+    id: "pyrrhic-wars",
+    supplements: ["the-pyrrhic-wars"],
+    name: "The Pyrrhic Wars",
+    dates: "280–272 BC",
+    art: {
+      src: "/art/bertholet-flemal-death-of-pyrrhus-960.jpg",
+      title: "The Death of Pyrrhus",
+      artist: "Bertholet Flémal",
+      date: "before 1675",
+      page: "https://commons.wikimedia.org/wiki/File:Bertholet_Fl%C3%A9mal_-_La_Mort_de_Pyrrhus_(avant_1675).jpg",
+      focus: "center 45%",
+    },
+    sides: [
+      { name: "Pyrrhus and the Greeks of Italy", flags: [{ name: "Epirus", src: "/flags/epirus-thunderbolt.svg" }, { name: "Tarentum", src: "/flags/taras-trident.svg" }, { name: "The Samnites", src: "/flags/samnite-discs.svg" }] },
+      { name: "Rome, Carthage and Macedon", flags: [{ name: "Rome", src: "/flags/spqr.svg" }, { name: "Carthage", src: "/flags/tanit.svg" }, { name: "Macedon", src: "/flags/antigonid-shield.svg" }] },
+    ],
+    summary:
+      "Tarentum called Pyrrhus of Epirus over the sea to fight Rome, and his phalanx and elephants won at Heraclea and Asculum at such a cost that a victory like his still bears his name. He crossed to Sicily to drive out the Carthaginians, came back to be held at Beneventum, and turned on Macedon and Sparta, to be killed in the streets of Argos.",
+  },
+  {
+    id: "gallic-wars",
+    supplements: ["caesars-gallic-wars"],
+    name: "Caesar's Gallic Wars",
+    dates: "58–50 BC",
+    art: {
+      src: "/art/melchior-feselen-siege-of-alesia-960.jpg",
+      title: "The Siege of Alesia",
+      artist: "Melchior Feselen",
+      date: "1533",
+      page: "https://commons.wikimedia.org/wiki/File:Melchior_Feselen_-_Belagerung_der_Stadt_Alesia_(1533).jpg",
+      // The battle before the walls, under the camp and the town
+      focus: "center 62%",
+    },
+    sides: [
+      { name: "Rome", flags: [{ name: "Caesar's legions", src: "/flags/spqr.svg" }] },
+      { name: "The Gauls, Belgae, Germans and Britons", flags: [{ name: "Gauls", src: "/flags/boar-standard.svg" }, { name: "Helvetii", src: "/flags/torc.svg" }, { name: "Belgae", src: "/flags/belgic-horse.svg" }, { name: "Germani", src: "/flags/stag.svg" }, { name: "Britons", src: "/flags/uffington-horse.svg" }] },
+    ],
+    summary:
+      "Caesar turned back the migrating Helvetii and Ariovistus's Germans, broke the Belgae on the Sabis and twice crossed to Britain, conquering Gaul tribe by tribe. When Vercingetorix raised the whole country against him he was beaten off at Gergovia, but shut the Gallic army up in Alesia and held his double ring of walls against the host that came to relieve it.",
+  },
+  {
+    id: "arthurian-britain",
+    supplements: ["once-and-future-king"],
+    name: "Arthurian Britain",
+    dates: "c. 410–537",
+    art: {
+      src: "/art/burne-jones-last-sleep-of-arthur-960.jpg",
+      title: "The Last Sleep of Arthur in Avalon",
+      artist: "Edward Burne-Jones",
+      date: "1881–1898",
+      page: "https://commons.wikimedia.org/wiki/File:Burne-Jones_Last_Sleep_of_Arthur_in_Avalon_v2.jpg",
+    },
+    sides: [
+      { name: "The Britons", flags: [{ name: "Arthurian British", src: "/flags/pendragon.svg" }, { name: "Britons of the Age of Tyrants", src: "/flags/arthur-crowns.svg" }, { name: "Welsh", src: "/flags/wales.svg" }] },
+      { name: "Saxons, Picts and Scots", flags: [{ name: "Saxons", src: "/flags/saxon-white-dragon.svg" }, { name: "Picts", src: "/flags/pictish-symbol.svg" }, { name: "Scots and Irish", src: "/flags/green-harp.svg" }] },
+    ],
+    summary:
+      "With the legions gone, the Britons' kings hired Saxons to hold off the Picts and the Scots, only for the Saxons to turn on them and take the east. The chronicles tell of Ambrosius rallying the Britons and Arthur leading them through twelve battles to the victory of Mount Badon, which held the Saxons back for a generation, until he fell with Mordred at Camlann.",
+  },
+  {
+    id: "wars-of-the-roses",
+    supplements: ["the-wars-of-the-roses"],
+    name: "The Wars of the Roses",
+    dates: "1455–1487",
+    art: {
+      src: "/art/battle-of-bosworth-cooper-960.jpg",
+      title: "The Battle of Bosworth",
+      artist: "Abraham Cooper",
+      page: "https://commons.wikimedia.org/wiki/File:Abraham_Cooper_-_Battle_of_Bosworth_-_1959.9_-_Dallas_Museum_of_Art.jpg",
+      focus: "center 60%",
+    },
+    sides: [
+      { name: "The House of York", flags: [{ name: "York", src: "/flags/rose-york.svg" }] },
+      { name: "Lancaster and Tudor", flags: [{ name: "Lancaster", src: "/flags/rose-lancaster.svg" }, { name: "Tudor", src: "/flags/rose-tudor.svg" }] },
+    ],
+    summary:
+      "Under the feeble Henry VI, Richard of York and his Neville allies took up arms against the king's favourites, and the crown passed back and forth in thirty years of battles between the houses of York and Lancaster. Edward IV won it at Towton and kept it at Barnet and Tewkesbury; his brother Richard III lost it to Henry Tudor at Bosworth, and Stoke ended the last Yorkist rising.",
+  },
   // From Black Powder's The Last Argument of Kings (and, for the French and Indian War, A Dark and Bloody Ground):
   // the Jacobite Rising's battles are written (scripts/forces/jacobite.py), its sieges listed in planned.ts, and the War of the Austrian Succession's written (scripts/forces/austrian_succession.py) where there are orders of battle, the rest listed in planned.ts; the Great Northern War's battles written (scripts/forces/great_northern_war.py) with their armies still to come, its sieges listed in planned.ts; the War of the Spanish Succession's major battles are listed in planned.ts, without forces yet; the rest are placeholders still to come
   {
@@ -792,6 +873,20 @@ export const campaigns: HistoricalCampaign[] = everyCampaign.filter((c) => !c.pr
  */
 const allEras: HistoricalEra[] = [
   {
+    id: "ancient-world",
+    name: "The Ancient World",
+    years: "280–50 BC",
+    summary: "Phalanxes, elephants and legions: Pyrrhus of Epirus against Rome and Carthage, and Caesar's conquest of Gaul.",
+    campaignIds: ["pyrrhic-wars", "gallic-wars"],
+  },
+  {
+    id: "middle-ages",
+    name: "The Middle Ages",
+    years: "c. 410–1487",
+    summary: "Shield walls and longbows: the Britons against the Saxons in the age of Arthur, and York against Lancaster for the English crown.",
+    campaignIds: ["arthurian-britain", "wars-of-the-roses"],
+  },
+  {
     id: "age-of-kings",
     name: "The Age of Kings",
     years: "1700–1763",
@@ -1174,6 +1269,12 @@ export function scheduleIn(campaignId: string): HistoricalBattle[] {
  *  linked to on Fleet Ledger, isn't to come) */
 export function isPlanned(battle: HistoricalBattle): boolean {
   return !battle.fleet && battle.forces.length === 0 && (battle.toCome?.length ?? 0) === 0;
+}
+
+/** The rule set a campaign's forces are built for: that of the supplements written for it (Black Powder when it has none) */
+export function campaignRuleset(c: Pick<HistoricalCampaign, "supplements">): Ruleset {
+  const books = (c.supplements ?? []).map((id) => getSupplement(id) ?? upcomingSupplements.find((u) => u.id === id));
+  return getRuleset(books.find(Boolean)?.ruleset);
 }
 
 /** A campaign by id, one in preview included (its pages check the visitor has unlocked it) */

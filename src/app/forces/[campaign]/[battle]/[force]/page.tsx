@@ -3,7 +3,8 @@ import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import { ArmyBuilder } from "@/components/ArmyBuilder";
 import { PreviewGate } from "@/components/PreviewGate";
-import { getNation } from "@/data";
+import { getNation, getSupplement } from "@/data";
+import { getRuleset } from "@/data/rulesets";
 import { getBattle, getCampaign } from "@/data/battles";
 import type { HistoricalForce } from "@/data/types";
 import { battleImageUrl, forceHref } from "@/lib/forces";
@@ -31,7 +32,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const nation = getNation(force.nationId);
   return pageMeta({
     title: `${force.name} at ${battle.name} · Historical forces`,
-    description: `${force.name} as it fought at ${battle.name} (${battle.date})${campaign ? `, in ${campaign.name}` : ""}: a Black Powder force built from the ${nation?.name ?? ""} army list. ${force.summary}`,
+    description: `${force.name} as it fought at ${battle.name} (${battle.date})${campaign ? `, in ${campaign.name}` : ""}: a ${getRuleset(nation ? getSupplement(nation.supplementId)?.ruleset : undefined).name} force built from the ${nation?.name ?? ""} army list. ${force.summary}`,
     path: forceHref(battle, force),
     noindex: !!campaign?.preview,
     // Too many forces to draw each a card ahead of time, so each shares its battle's
