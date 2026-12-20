@@ -154,7 +154,7 @@ def force(fid, L, name, side, summary, command, brigades, troops, notes=(), miss
 
 
 WIKIPEDIAS = {"en": "Wikipedia", "sv": "Swedish Wikipedia", "ru": "Russian Wikipedia", "fi": "Finnish Wikipedia",
-              "de": "German Wikipedia"}
+              "de": "German Wikipedia", "et": "Estonian Wikipedia"}
 
 
 def wiki_source(title, lang="en"):
@@ -1651,6 +1651,39 @@ def duna():
 # ─── Erastfer, 9 January 1702 ─────────────────────────────────────────────────────────────────────────────────
 
 def erastfer():
+    swedes = force(
+        "erastfer-swedish", S, "Schlippenbach's Livonian Corps", SW,
+        "The small field army left to hold Livonia when Charles XII went south: three battalions, a battalion of "
+        "land militia, three regiments of horse and dragoons, the Estonian Adelsfana and six guns, gathered at "
+        "Erastfer when Sheremetev crossed the frozen Lake Peipus. Twice it drove back the Russian vanguard, and the "
+        "foot held at the guns and a crossroads until the Russian artillery came up. Then the horse panicked and "
+        "fled, and the foot and guns, left behind, were destroyed.",
+        general(S, "Wolmar Anton von Schlippenbach", 7),
+        [bde(S, "The foot and guns", None, 7, [
+            u(S.infantry, "Skytte's battalion"),
+            u(S.infantry, "Stackelberg's battalion"),
+            u(S.infantry, "Liewen's battalion"),
+            u(S.garrison, "Plater's Sangaste land battalion"),
+            u(S.artillery, "Sonnenberg's six guns"),
+        ]),
+         bde(S, "The horse", "Fritz Wachtmeister", 7, [
+             u(S.dragoons, "Livonian Dragoons"),
+             u(S.horse, "Åbo and Björneborg Cavalry"),
+             u(S.horse, "Karelian Cavalry"),
+             u(S.horse, "Estonian Adelsfana"),
+         ])],
+        SWEDISH_TROOPS + " The land battalion, militia, is a Swedish Garrison Regiment.",
+        notes=["Estonian Wikipedia lists the Swedish units, after Kelch's Livonian chronicle and the regimental "
+               "histories, with their commanders: 2,200 men, or 1,600 to 2,000 in the fight by Kelch's count. One "
+               "unit to each battalion and regiment.",
+               "Kelch calls the dragoons Erik Gustaf Stenbock's: they fought bravely under Major Horn when the rest "
+               "of the horse broke. Wachtmeister led the Adelsfana; he and Schlippenbach tried and failed to rally "
+               "the horse, and both are rated 7 for it.",
+               "Three units of Swedish Horse to one of dragoons, beyond the list's share: as Schlippenbach's "
+               "corps was."],
+        missing=[("Campenhausen's regiment", "waiting at Sangaste, it never reached the battle"),
+                 ("Reinhold von Liewen's 300 horse", "cut off and taken before the battle")])
+
     russians = force(
         "erastfer-russian", R, "Sheremetev's Army", RU,
         "The 18,800 men Sheremetev led into Livonia at the turn of the year, in three columns: the dragoons and "
@@ -1692,7 +1725,8 @@ def erastfer():
                "Far more Cossacks and horse, and less foot, than the list allows: over 6,000 of the army were irregular "
                "horse."],
         missing=[("Nazimov's vanguard, 661 men, and the Novgorod gentry", "too few for units of their own")])
-    return [russians], [wiki_source("Битва при Эрестфере", "ru")]
+    return [swedes, russians], [wiki_source("Битва при Эрестфере", "ru"),
+                                wiki_source("Erastvere lahing", "et")]
 
 
 # ─── Hummelshof, 29 July 1702 ─────────────────────────────────────────────────────────────────────────────────

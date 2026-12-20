@@ -35,9 +35,102 @@
     {
       "label": "Битва при Эрестфере (Russian Wikipedia)",
       "url": "https://ru.wikipedia.org/wiki/Битва_при_Эрестфере"
+    },
+    {
+      "label": "Erastvere lahing (Estonian Wikipedia)",
+      "url": "https://et.wikipedia.org/wiki/Erastvere_lahing"
     }
   ],
   "forces": [
+    {
+      "id": "erastfer-swedish",
+      "nationId": "swedish-1700",
+      "name": "Schlippenbach's Livonian Corps",
+      "side": "Swedish",
+      "summary": "The small field army left to hold Livonia when Charles XII went south: three battalions, a battalion of land militia, three regiments of horse and dragoons, the Estonian Adelsfana and six guns, gathered at Erastfer when Sheremetev crossed the frozen Lake Peipus. Twice it drove back the Russian vanguard, and the foot held at the guns and a crossroads until the Russian artillery came up. Then the horse panicked and fled, and the foot and guns, left behind, were destroyed.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle, one unit to each battalion, or each regiment of horse or dragoons: a Swedish regiment of eight squadrons and a Russian one of five were each some 600 men, as strong as a battalion.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Life Guards are Swedish Guards, the regiments of the line Swedish Infantry; the cavalry regiments are Swedish Horse and the dragoons Swedish Dragoons. The land battalion, militia, is a Swedish Garrison Regiment.",
+        "Estonian Wikipedia lists the Swedish units, after Kelch's Livonian chronicle and the regimental histories, with their commanders: 2,200 men, or 1,600 to 2,000 in the fight by Kelch's count. One unit to each battalion and regiment.",
+        "Kelch calls the dragoons Erik Gustaf Stenbock's: they fought bravely under Major Horn when the rest of the horse broke. Wachtmeister led the Adelsfana; he and Schlippenbach tried and failed to rally the horse, and both are rated 7 for it.",
+        "Three units of Swedish Horse to one of dragoons, beyond the list's share: as Schlippenbach's corps was."
+      ],
+      "missing": [
+        {
+          "name": "Campenhausen's regiment",
+          "reason": "waiting at Sangaste, it never reached the battle"
+        },
+        {
+          "name": "Reinhold von Liewen's 300 horse",
+          "reason": "cut off and taken before the battle"
+        }
+      ],
+      "command": [
+        {
+          "unit": "lks-cinc",
+          "variant": "Poor Commander (Staff Rating 7)",
+          "name": "Wolmar Anton von Schlippenbach"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lks-brigade",
+          "name": "The foot and guns",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lks-infantry",
+              "name": "Skytte's battalion"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Stackelberg's battalion"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Liewen's battalion"
+            },
+            {
+              "unit": "lks-garrison",
+              "name": "Plater's Sangaste land battalion"
+            },
+            {
+              "unit": "lks-artillery",
+              "name": "Sonnenberg's six guns"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "The horse",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Fritz Wachtmeister"
+          },
+          "units": [
+            {
+              "unit": "lks-dragoons",
+              "name": "Livonian Dragoons"
+            },
+            {
+              "unit": "lks-horse",
+              "name": "Åbo and Björneborg Cavalry"
+            },
+            {
+              "unit": "lks-horse",
+              "name": "Karelian Cavalry"
+            },
+            {
+              "unit": "lks-horse",
+              "name": "Estonian Adelsfana"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "erastfer-russian",
       "nationId": "russian-1700",
@@ -213,14 +306,6 @@
           ]
         }
       ]
-    }
-  ],
-  "toCome": [
-    {
-      "side": "Swedish",
-      "name": "Schlippenbach's Livonian corps",
-      "summary": "About 3,470 Swedes, with 6 guns, though perhaps only 2,200 to 2,470 were in the ranks that day.",
-      "flag": "/flags/sweden.svg"
     }
   ]
 }
