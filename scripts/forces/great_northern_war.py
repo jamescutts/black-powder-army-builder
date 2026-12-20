@@ -77,6 +77,13 @@ class R:
     horse_guards, dragoons, cossacks, artillery = "lkr-horse-guards", "lkr-dragoons", "lkr-cossacks", "lkr-artillery"
 
 
+class A:
+    """The Austrian Army (austrian-1700), standing in for the Saxons, Poles and Danes, who have no list"""
+    nation, brigade, cinc = "austrian-1700", "lka-brigade", "lka-cinc"
+    grenadiers, infantry, light = "lka-grenadiers", "lka-infantry", "lka-light-infantry"
+    cuirassiers, dragoons, hussars, artillery = "lka-cuirassiers", "lka-dragoons", "lka-hussars", "lka-artillery"
+
+
 RATED = {9: "Excellent Commander (Staff Rating 9)", 8: "Average Commander (Staff Rating 8)",
          7: "Poor Commander (Staff Rating 7)", 6: "Idiot Commander (Staff Rating 6)"}
 CHARLES = "King Charles XII (Staff Rating 9, 1700-1718 only)"
@@ -94,6 +101,9 @@ SWEDISH_TROOPS = ("The Life Guards are Swedish Guards, the regiments of the line
 RUSSIAN_TROOPS = ("The Preobrazhensky and Semyonovsky regiments are Russian Guards, the other foot Russian Infantry, "
                   "who may take the list's Pike upgrade; the horse grenadiers and the General's Squadron are Horse "
                   "Guards, as the list allows.")
+STAND_IN = ("The Last Argument of Kings has no list for this army. It is built on the Austrian list, the nearest "
+            "to a German army of the 1700s: its regular foot, cuirassiers and dragoons, Hussars for Polish and "
+            "Wallachian horse, and the Reichsarmee's Untested upgrade for raw troops.")
 RUSSIAN_SIX = ("The list wants a Staff Rating 7 and a 6 among the Russian commanders, and no more than two 8s: the "
                "ratings here are for how each did, so a force may break that rule.")
 
@@ -129,11 +139,13 @@ def general(L, name, r):
     return [d]
 
 
-def force(fid, L, name, side, summary, command, brigades, troops, notes=(), missing=()):
+def force(fid, L, name, side, summary, command, brigades, troops, notes=(), missing=(), flag=None):
     d = {"id": fid, "nationId": L.nation, "name": name, "side": side, "summary": summary,
          "notes": [*NOTES, troops, *([RUSSIAN_SIX] if L is R else []), *notes]}
     if (who := command[0].get("name")) in PORTRAITS:
         d["portrait"] = PORTRAITS[who]
+    if flag:
+        d["flag"] = flag
     if missing:
         d["missing"] = [{"name": n, "reason": r} for n, r in missing]
     d["command"] = command
@@ -1013,7 +1025,150 @@ def holowczyn():
                                      wiki_source("Битва при Головчине", "ru")]
 
 
-FORCES = {"narva": narva, "holowczyn": holowczyn, "lesnaya": lesnaya, "poltava": poltava}
+
+# ─── Kliszów, 19 July 1702 ────────────────────────────────────────────────────────────────────────────────────
+
+KLISZOW_EN = ("English Wikipedia's account of the battle gives both armies regiment by regiment, by wing and line, "
+              "with their commanders and squadrons; tacitus.nu's order of battle (after Karl XII på slagfältet) "
+              "agrees.")
+SAXON_TROOPS = (STAND_IN + " The Saxon and Polish Guards are Austrian Regular Infantry, the Saxon horse Austrian "
+                "Cuirassiers and Dragoons.")
+POLISH_TROOPS = (STAND_IN + " The Crown Army's regiments of horse are Hussars; its winged hussars, 1,350 to 1,450 of "
+                 "them, served in those regiments, and a player may make two of the units Austrian Cuirassiers for "
+                 "them.")
+
+
+def kliszow():
+    swedes = force(
+        "kliszow-swedish", S, "Charles XII's Army", SW,
+        "The Swedish army that came on Augustus's camp at Kliszów out of the woods to the north: 17 battalions in "
+        "two lines in the centre and 40 squadrons on the wings, with only four regimental guns. Mörner's and "
+        "Stenbock's men had joined the evening before, worn out from a five-week march from Vilnius. The king led "
+        "the right wing himself.",
+        general(S, "Charles XII", CHARLES),
+        [bde(S, "Mörner's first line, right wing", "Carl Mörner", 8, [
+            u(S.horse, "The Drabants", "determined-charge-horse", "tough-fighters-horse"),
+            u(S.horse, "Life Regiment of Horse (seven squadrons)"),
+            u(S.dragoons, "Life Dragoons (three squadrons)"),
+            u(S.horse, "Östergötland Cavalry (four squadrons)"),
+        ]),
+         bde(S, "Spens's second line, right wing", "Jakob Spens", 8, [
+             u(S.horse, "Life Regiment of Horse (three squadrons)"),
+             u(S.horse, "Östergötland Cavalry (four more squadrons)"),
+         ]),
+         bde(S, "Stenbock's first line of foot", "Magnus Stenbock", 8, [
+             *many(4, S.guards, "Life Guards"),
+             *many(2, S.infantry, "Uppland Regiment"),
+             *many(2, S.infantry, "Närke-Värmland Regiment"),
+             *many(2, S.infantry, "Västmanland Regiment"),
+             *many(2, S.infantry, "Dalarna Regiment"),
+         ]),
+         bde(S, "Posse's second line of foot", "Knut Posse", 8, [
+             *many(2, S.infantry, "Västerbotten Regiment"),
+             u(S.garrison, "Östergötland Third-Man Regiment"),
+             *many(2, S.infantry, "Kalmar Regiment"),
+             u(S.artillery, "The four regimental guns"),
+         ]),
+         bde(S, "Holstein-Gottorp's left wing", "Frederick IV, Duke of Holstein-Gottorp", 8, [
+             u(S.horse, "Life Regiment of Horse (two squadrons)"),
+             u(S.dragoons, "Life Dragoons (a squadron)"),
+             u(S.horse, "South Scanian Cavalry (six squadrons)"),
+             u(S.horse, "Småland Cavalry (three squadrons)"),
+             u(S.horse, "South Scanian Cavalry (two more squadrons)"),
+             u(S.horse, "Småland Cavalry (four more squadrons)"),
+         ])],
+        SWEDISH_TROOPS + " The Östergötland third-man battalion, raised in 1700, is a Swedish Garrison Regiment.",
+        notes=[KLISZOW_EN + " One unit to each battalion, and to each regiment's squadrons in a line, two to seven "
+               "squadrons; the left wing's two lines, under Stromberg and Nieroth, are one brigade here.",
+               "Liewen commanded the centre over Stenbock and Posse, and Vellingk served under the Duke of "
+               "Holstein-Gottorp, who was killed by a cannonball as the left wing advanced: he leads it here.",
+               "The army had more horse than dragoons, and more Guards than the list's tenth: as it was in 1702."],
+        missing=[("The Uppland third-man battalion and 100 of Albedyll's dragoons", "guarding the baggage")])
+
+    saxons = force(
+        "kliszow-saxon", A, "Augustus's Saxons", "Saxon",
+        "The Saxon army Augustus the Strong brought from Kraków, 16 battalions in two lines in the centre and 68 "
+        "squadrons of cuirassiers and dragoons on the wings, with 46 guns, in a strong position behind the marshes of "
+        "the Nida. Its horse charged again and again and was driven off; the foot under Schulenburg fell back in "
+        "good order, but lost its camp and nearly all the guns.",
+        general(A, "Augustus II", 7),
+        [bde(A, "Flemming's right wing", "Jacob Heinrich von Flemming", 7, [
+            u(A.cuirassiers, "Garde du Corps"),
+            u(A.dragoons, "Life Dragoons"),
+            u(A.dragoons, "Goltz's Dragoons"),
+            u(A.cuirassiers, "Elector's Cuirassiers"),
+            u(A.cuirassiers, "Eichstädt's Cuirassiers"),
+        ]),
+         bde(A, "Schulenburg's first line", "Johann Matthias von der Schulenburg", 8, [
+             *many(4, A.infantry, "Saxon and Polish Guards"),
+             *many(2, A.infantry, "Elector's Regiment"),
+             *many(2, A.infantry, "Beichlingen's Regiment"),
+             *many(2, A.infantry, "Queen's Regiment"),
+         ]),
+         bde(A, "The second line of foot", None, 8, [
+             *many(2, A.infantry, "Steinau's Regiment"),
+             *many(2, A.infantry, "Görtz's Regiment"),
+             *many(2, A.infantry, "Pistoris's Regiment"),
+             *many(3, A.artillery, "The 12-pounders"),
+             *many(2, A.artillery, "The regimental guns"),
+         ]),
+         bde(A, "Steinau's left wing", "Adam Heinrich von Steinau", 7, [
+             u(A.cuirassiers, "Steinau's Cuirassiers"),
+             u(A.cuirassiers, "Jordan's Cuirassiers"),
+             u(A.cuirassiers, "Queen's Cuirassiers"),
+             u(A.cuirassiers, "Horse Life Guard"),
+             u(A.dragoons, "Milkau's Dragoons"),
+             u(A.dragoons, "Crown Prince's Dragoons"),
+         ])],
+        SAXON_TROOPS,
+        notes=[KLISZOW_EN + " One unit to each battalion and regiment of horse, of four to ten squadrons.",
+               "Augustus commanded, and is rated 7, with Flemming and Steinau whose wings were beaten; Schulenburg is "
+               "rated 8 for bringing the foot off the field. Trampe and Plessis led the left wing's lines under "
+               "Steinau, Marschewitz and Beust the right's under Flemming.",
+               "46 guns, half of them 12-pounders and half 4-pounder regimental guns: five units.",
+               "The Saxon cuirassiers are more than the list's tenth: most of the Saxon horse were cuirassiers."],
+        flag=SAXONY)
+
+    poles = force(
+        "kliszow-polish", A, "The Polish Crown Army", "Saxon",
+        "Hetman Lubomirski's Crown Army, 6,500 to 6,800 men, nearly all horse, which arrived on the Saxon right as "
+        "the battle began. Its winged hussars charged the Swedish left wing and were thrown back by its volleys; "
+        "after that the Poles took little part, and left the field.",
+        general(A, "Hieronim Lubomirski", 7),
+        [bde(A, "Lubomirski's first line", "Hieronim Lubomirski", 7, [
+            u(A.hussars, "King Augustus's Regiment"),
+            u(A.hussars, "Prince August's Regiment"),
+            u(A.hussars, "Hetman Lubomirski's Regiment"),
+            u(A.hussars, "Jerzy Dominik Lubomirski's Regiment"),
+            u(A.hussars, "Radziwiłł's Regiment"),
+            u(A.hussars, "The Wallachian Regiment"),
+        ]),
+         bde(A, "Sieniawski's second line", "Adam Mikołaj Sieniawski", 7, [
+             u(A.hussars, "Sieniawski's Regiment"),
+             u(A.hussars, "Kątski's Regiment"),
+             u(A.hussars, "Leszczyński's Regiment"),
+             u(A.hussars, "Miączyński's Regiment"),
+             u(A.hussars, "Potocki's Regiment"),
+             u(A.hussars, "Sobieski's Regiment"),
+         ]),
+         bde(A, "The foot and guns", "Marcin Kątski", 8, [
+             u(A.infantry, "Lubomirski's Hungarian Infantry and Kątski's mercenaries"),
+             u(A.artillery, "The Crown Army's guns"),
+         ])],
+        POLISH_TROOPS,
+        notes=["English Wikipedia names the Crown Army's twelve regiments of horse, from eight to thirteen squadrons, "
+               "and its 560 to 600 foot and four or five guns. It gives the first line under Lubomirski and the second "
+               "under Sieniawski but not which regiments stood in each: that split is ours.",
+               "A force of Polish horse has far more Hussars than the list's share, and too little foot for its "
+               "guns."],
+        flag="/flags/poland.svg")
+    return [swedes, saxons, poles], [{"label": "Swedish Uniforms in the Battle of Kliszow (tacitus.nu)",
+                                      "url": TACITUS + "kliszow-swedes.htm"},
+                                     {"label": "Saxon Uniforms in the Battle of Kliszow (tacitus.nu)",
+                                      "url": TACITUS + "kliszow-saxons.htm"}]
+
+
+FORCES = {"narva": narva, "kliszow": kliszow, "holowczyn": holowczyn, "lesnaya": lesnaya, "poltava": poltava}
 
 if __name__ == "__main__":
     PUBLIC.mkdir(parents=True, exist_ok=True)

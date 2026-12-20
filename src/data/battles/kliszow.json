@@ -38,21 +38,538 @@
     {
       "label": "Battle of Kliszów (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Battle_of_Kliszów"
-    }
-  ],
-  "forces": [],
-  "toCome": [
-    {
-      "side": "Swedish",
-      "name": "Charles XII's army",
-      "summary": "12,000 Swedes, with only 4 guns.",
-      "flag": "/flags/sweden.svg"
     },
     {
+      "label": "Swedish Uniforms in the Battle of Kliszow (tacitus.nu)",
+      "url": "https://tacitus.nu/gnw/battles/kliszow-swedes.htm"
+    },
+    {
+      "label": "Saxon Uniforms in the Battle of Kliszow (tacitus.nu)",
+      "url": "https://tacitus.nu/gnw/battles/kliszow-saxons.htm"
+    }
+  ],
+  "forces": [
+    {
+      "id": "kliszow-swedish",
+      "nationId": "swedish-1700",
+      "name": "Charles XII's Army",
+      "side": "Swedish",
+      "summary": "The Swedish army that came on Augustus's camp at Kliszów out of the woods to the north: 17 battalions in two lines in the centre and 40 squadrons on the wings, with only four regimental guns. Mörner's and Stenbock's men had joined the evening before, worn out from a five-week march from Vilnius. The king led the right wing himself.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle, one unit to each battalion, or each regiment of horse or dragoons: a Swedish regiment of eight squadrons and a Russian one of five were each some 600 men, as strong as a battalion.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Life Guards are Swedish Guards, the regiments of the line Swedish Infantry; the cavalry regiments are Swedish Horse and the dragoons Swedish Dragoons. The Östergötland third-man battalion, raised in 1700, is a Swedish Garrison Regiment.",
+        "English Wikipedia's account of the battle gives both armies regiment by regiment, by wing and line, with their commanders and squadrons; tacitus.nu's order of battle (after Karl XII på slagfältet) agrees. One unit to each battalion, and to each regiment's squadrons in a line, two to seven squadrons; the left wing's two lines, under Stromberg and Nieroth, are one brigade here.",
+        "Liewen commanded the centre over Stenbock and Posse, and Vellingk served under the Duke of Holstein-Gottorp, who was killed by a cannonball as the left wing advanced: he leads it here.",
+        "The army had more horse than dragoons, and more Guards than the list's tenth: as it was in 1702."
+      ],
+      "portrait": {
+        "src": "/portraits/copy-charles-xii-nationalmuseum-17886-250.jpg",
+        "title": "Charles XII, King of Sweden",
+        "artist": "workshop of Hyacinthe Rigaud",
+        "page": "https://commons.wikimedia.org/wiki/File:Copy_Charles_XII_-_Nationalmuseum_-_17886.png",
+        "focus": "50% 18%",
+        "date": "1715"
+      },
+      "missing": [
+        {
+          "name": "The Uppland third-man battalion and 100 of Albedyll's dragoons",
+          "reason": "guarding the baggage"
+        }
+      ],
+      "command": [
+        {
+          "unit": "lks-cinc",
+          "variant": "King Charles XII (Staff Rating 9, 1700-1718 only)",
+          "name": "Charles XII"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lks-brigade",
+          "name": "Mörner's first line, right wing",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Carl Mörner"
+          },
+          "units": [
+            {
+              "unit": "lks-horse",
+              "name": "The Drabants",
+              "options": [
+                "determined-charge-horse",
+                "tough-fighters-horse"
+              ]
+            },
+            {
+              "unit": "lks-horse",
+              "name": "Life Regiment of Horse (seven squadrons)"
+            },
+            {
+              "unit": "lks-dragoons",
+              "name": "Life Dragoons (three squadrons)"
+            },
+            {
+              "unit": "lks-horse",
+              "name": "Östergötland Cavalry (four squadrons)"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "Spens's second line, right wing",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Jakob Spens"
+          },
+          "units": [
+            {
+              "unit": "lks-horse",
+              "name": "Life Regiment of Horse (three squadrons)"
+            },
+            {
+              "unit": "lks-horse",
+              "name": "Östergötland Cavalry (four more squadrons)"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "Stenbock's first line of foot",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Magnus Stenbock"
+          },
+          "units": [
+            {
+              "unit": "lks-guards",
+              "name": "Life Guards (1)"
+            },
+            {
+              "unit": "lks-guards",
+              "name": "Life Guards (2)"
+            },
+            {
+              "unit": "lks-guards",
+              "name": "Life Guards (3)"
+            },
+            {
+              "unit": "lks-guards",
+              "name": "Life Guards (4)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Uppland Regiment (1)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Uppland Regiment (2)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Närke-Värmland Regiment (1)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Närke-Värmland Regiment (2)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Västmanland Regiment (1)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Västmanland Regiment (2)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Dalarna Regiment (1)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Dalarna Regiment (2)"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "Posse's second line of foot",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Knut Posse"
+          },
+          "units": [
+            {
+              "unit": "lks-infantry",
+              "name": "Västerbotten Regiment (1)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Västerbotten Regiment (2)"
+            },
+            {
+              "unit": "lks-garrison",
+              "name": "Östergötland Third-Man Regiment"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Kalmar Regiment (1)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Kalmar Regiment (2)"
+            },
+            {
+              "unit": "lks-artillery",
+              "name": "The four regimental guns"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "Holstein-Gottorp's left wing",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Frederick IV, Duke of Holstein-Gottorp"
+          },
+          "units": [
+            {
+              "unit": "lks-horse",
+              "name": "Life Regiment of Horse (two squadrons)"
+            },
+            {
+              "unit": "lks-dragoons",
+              "name": "Life Dragoons (a squadron)"
+            },
+            {
+              "unit": "lks-horse",
+              "name": "South Scanian Cavalry (six squadrons)"
+            },
+            {
+              "unit": "lks-horse",
+              "name": "Småland Cavalry (three squadrons)"
+            },
+            {
+              "unit": "lks-horse",
+              "name": "South Scanian Cavalry (two more squadrons)"
+            },
+            {
+              "unit": "lks-horse",
+              "name": "Småland Cavalry (four more squadrons)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kliszow-saxon",
+      "nationId": "austrian-1700",
+      "name": "Augustus's Saxons",
       "side": "Saxon",
-      "name": "Augustus's Saxons and Poles",
-      "summary": "23,300 men, 16,500 Saxons and 6,800 of the Polish Crown Army under Lubomirski, with 50 guns.",
-      "flag": "/flags/saxony.svg"
+      "summary": "The Saxon army Augustus the Strong brought from Kraków, 16 battalions in two lines in the centre and 68 squadrons of cuirassiers and dragoons on the wings, with 46 guns, in a strong position behind the marshes of the Nida. Its horse charged again and again and was driven off; the foot under Schulenburg fell back in good order, but lost its camp and nearly all the guns.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle, one unit to each battalion, or each regiment of horse or dragoons: a Swedish regiment of eight squadrons and a Russian one of five were each some 600 men, as strong as a battalion.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Last Argument of Kings has no list for this army. It is built on the Austrian list, the nearest to a German army of the 1700s: its regular foot, cuirassiers and dragoons, Hussars for Polish and Wallachian horse, and the Reichsarmee's Untested upgrade for raw troops. The Saxon and Polish Guards are Austrian Regular Infantry, the Saxon horse Austrian Cuirassiers and Dragoons.",
+        "English Wikipedia's account of the battle gives both armies regiment by regiment, by wing and line, with their commanders and squadrons; tacitus.nu's order of battle (after Karl XII på slagfältet) agrees. One unit to each battalion and regiment of horse, of four to ten squadrons.",
+        "Augustus commanded, and is rated 7, with Flemming and Steinau whose wings were beaten; Schulenburg is rated 8 for bringing the foot off the field. Trampe and Plessis led the left wing's lines under Steinau, Marschewitz and Beust the right's under Flemming.",
+        "46 guns, half of them 12-pounders and half 4-pounder regimental guns: five units.",
+        "The Saxon cuirassiers are more than the list's tenth: most of the Saxon horse were cuirassiers."
+      ],
+      "portrait": {
+        "src": "/portraits/louis-de-silvestre-august-ii-250.jpg",
+        "title": "Augustus II, Elector of Saxony and King of Poland",
+        "artist": "Louis de Silvestre",
+        "page": "https://commons.wikimedia.org/wiki/File:Louis_de_Silvestre-August_II.jpg",
+        "focus": "50% 14%"
+      },
+      "flag": "/flags/saxony.svg",
+      "command": [
+        {
+          "unit": "lka-cinc",
+          "variant": "Poor Commander (Staff Rating 7)",
+          "name": "Augustus II"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lka-brigade",
+          "name": "Flemming's right wing",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Jacob Heinrich von Flemming"
+          },
+          "units": [
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Garde du Corps"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Life Dragoons"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Goltz's Dragoons"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Elector's Cuirassiers"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Eichstädt's Cuirassiers"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "Schulenburg's first line",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Johann Matthias von der Schulenburg"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Saxon and Polish Guards (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Saxon and Polish Guards (2)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Saxon and Polish Guards (3)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Saxon and Polish Guards (4)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Elector's Regiment (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Elector's Regiment (2)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Beichlingen's Regiment (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Beichlingen's Regiment (2)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Queen's Regiment (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Queen's Regiment (2)"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "The second line of foot",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Steinau's Regiment (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Steinau's Regiment (2)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Görtz's Regiment (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Görtz's Regiment (2)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Pistoris's Regiment (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Pistoris's Regiment (2)"
+            },
+            {
+              "unit": "lka-artillery",
+              "name": "The 12-pounders (1)"
+            },
+            {
+              "unit": "lka-artillery",
+              "name": "The 12-pounders (2)"
+            },
+            {
+              "unit": "lka-artillery",
+              "name": "The 12-pounders (3)"
+            },
+            {
+              "unit": "lka-artillery",
+              "name": "The regimental guns (1)"
+            },
+            {
+              "unit": "lka-artillery",
+              "name": "The regimental guns (2)"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "Steinau's left wing",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Adam Heinrich von Steinau"
+          },
+          "units": [
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Steinau's Cuirassiers"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Jordan's Cuirassiers"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Queen's Cuirassiers"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Horse Life Guard"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Milkau's Dragoons"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Crown Prince's Dragoons"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kliszow-polish",
+      "nationId": "austrian-1700",
+      "name": "The Polish Crown Army",
+      "side": "Saxon",
+      "summary": "Hetman Lubomirski's Crown Army, 6,500 to 6,800 men, nearly all horse, which arrived on the Saxon right as the battle began. Its winged hussars charged the Swedish left wing and were thrown back by its volleys; after that the Poles took little part, and left the field.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle, one unit to each battalion, or each regiment of horse or dragoons: a Swedish regiment of eight squadrons and a Russian one of five were each some 600 men, as strong as a battalion.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Last Argument of Kings has no list for this army. It is built on the Austrian list, the nearest to a German army of the 1700s: its regular foot, cuirassiers and dragoons, Hussars for Polish and Wallachian horse, and the Reichsarmee's Untested upgrade for raw troops. The Crown Army's regiments of horse are Hussars; its winged hussars, 1,350 to 1,450 of them, served in those regiments, and a player may make two of the units Austrian Cuirassiers for them.",
+        "English Wikipedia names the Crown Army's twelve regiments of horse, from eight to thirteen squadrons, and its 560 to 600 foot and four or five guns. It gives the first line under Lubomirski and the second under Sieniawski but not which regiments stood in each: that split is ours.",
+        "A force of Polish horse has far more Hussars than the list's share, and too little foot for its guns."
+      ],
+      "flag": "/flags/poland.svg",
+      "command": [
+        {
+          "unit": "lka-cinc",
+          "variant": "Poor Commander (Staff Rating 7)",
+          "name": "Hieronim Lubomirski"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lka-brigade",
+          "name": "Lubomirski's first line",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Hieronim Lubomirski"
+          },
+          "units": [
+            {
+              "unit": "lka-hussars",
+              "name": "King Augustus's Regiment"
+            },
+            {
+              "unit": "lka-hussars",
+              "name": "Prince August's Regiment"
+            },
+            {
+              "unit": "lka-hussars",
+              "name": "Hetman Lubomirski's Regiment"
+            },
+            {
+              "unit": "lka-hussars",
+              "name": "Jerzy Dominik Lubomirski's Regiment"
+            },
+            {
+              "unit": "lka-hussars",
+              "name": "Radziwiłł's Regiment"
+            },
+            {
+              "unit": "lka-hussars",
+              "name": "The Wallachian Regiment"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "Sieniawski's second line",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Adam Mikołaj Sieniawski"
+          },
+          "units": [
+            {
+              "unit": "lka-hussars",
+              "name": "Sieniawski's Regiment"
+            },
+            {
+              "unit": "lka-hussars",
+              "name": "Kątski's Regiment"
+            },
+            {
+              "unit": "lka-hussars",
+              "name": "Leszczyński's Regiment"
+            },
+            {
+              "unit": "lka-hussars",
+              "name": "Miączyński's Regiment"
+            },
+            {
+              "unit": "lka-hussars",
+              "name": "Potocki's Regiment"
+            },
+            {
+              "unit": "lka-hussars",
+              "name": "Sobieski's Regiment"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "The foot and guns",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Marcin Kątski"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Lubomirski's Hungarian Infantry and Kątski's mercenaries"
+            },
+            {
+              "unit": "lka-artillery",
+              "name": "The Crown Army's guns"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
