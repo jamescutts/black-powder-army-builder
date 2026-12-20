@@ -1,0 +1,245 @@
+{
+  "id": "poniec",
+  "name": "Poniec",
+  "date": "7 November 1704",
+  "campaign": "great-northern-war",
+  "art": {
+    "src": "/art/rawicz-1705-swedish-cavalry-960.jpg",
+    "title": "Swedish cavalry at Rawicz, where the army wintered after Poniec",
+    "artist": "unknown",
+    "date": "early 18th century",
+    "page": "https://commons.wikimedia.org/wiki/File:Rawicz_in_1705_(cropped).png"
+  },
+  "sides": {
+    "Swedish": {
+      "commander": "Charles XII",
+      "portrait": {
+        "src": "/portraits/copy-charles-xii-nationalmuseum-17886-250.jpg",
+        "title": "Charles XII, King of Sweden",
+        "artist": "workshop of Hyacinthe Rigaud",
+        "page": "https://commons.wikimedia.org/wiki/File:Copy_Charles_XII_-_Nationalmuseum_-_17886.png",
+        "focus": "50% 18%",
+        "date": "1715"
+      }
+    },
+    "Saxon": {
+      "commander": "Johann Matthias von der Schulenburg"
+    }
+  },
+  "summary": "In the autumn of 1704 Schulenburg tried to bring Augustus's Saxon foot home over the Oder, and Charles XII rode after him with his horse and dragoons. He caught him at Poniec (Punitz) with only four regiments up, and charged at once: the Saxon horse was swept from both wings, but Schulenburg's twelve battalions formed squares behind their wagons and guns and beat off every attack as the rest of the Swedish horse came up. In the dark Schulenburg slipped away, wounded, and crossed the Oder: a Swedish victory, and a famous retreat.",
+  "sources": [
+    {
+      "label": "Battle of Poniec (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Poniec"
+    },
+    {
+      "label": "Slaget vid Punitz (Swedish Wikipedia)",
+      "url": "https://sv.wikipedia.org/wiki/Slaget_vid_Punitz"
+    },
+    {
+      "label": "Bitwa pod Poniecem (Polish Wikipedia)",
+      "url": "https://pl.wikipedia.org/wiki/Bitwa_pod_Poniecem"
+    }
+  ],
+  "forces": [
+    {
+      "id": "poniec-swedish",
+      "nationId": "swedish-1700",
+      "name": "Charles XII's Horse",
+      "side": "Swedish",
+      "summary": "The four regiments that kept up with Charles XII in the chase, the Life Dragoons, Krassow's and Dücker's dragoons and the South Scanian Cavalry, 2,700 men, and the five that came up through the evening. The first charge, at a full gallop, swept away the Saxon horse on both wings and broke two battalions; the rest of the Saxon foot stood in squares, and when the last regiments arrived after dark their attacks were thrown back by volleys.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle, one unit to each battalion, or each regiment of horse or dragoons: a Swedish regiment of eight squadrons and a Russian one of five were each some 600 men, as strong as a battalion.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Life Guards are Swedish Guards, the regiments of the line Swedish Infantry; the cavalry regiments are Swedish Horse and the dragoons Swedish Dragoons.",
+        "Swedish Wikipedia's account (after Sjöström's study for Northern Wars) names the Swedish regiments, with their strengths, and gives Schulenburg twelve battalions, four squadrons and six to nine guns; English Wikipedia's (after Kling and Plowy) agrees. The first four regiments had 420 to 750 men each; the five later ones 420 to 750. One unit to each regiment.",
+        "The later regiments came up one by one, and some not in time: a player may bring them on as reinforcements.",
+        "A force of horse and dragoons alone, with far more Swedish Horse than the list allows and no foot: as the king's pursuit was."
+      ],
+      "portrait": {
+        "src": "/portraits/copy-charles-xii-nationalmuseum-17886-250.jpg",
+        "title": "Charles XII, King of Sweden",
+        "artist": "workshop of Hyacinthe Rigaud",
+        "page": "https://commons.wikimedia.org/wiki/File:Copy_Charles_XII_-_Nationalmuseum_-_17886.png",
+        "focus": "50% 18%",
+        "date": "1715"
+      },
+      "command": [
+        {
+          "unit": "lks-cinc",
+          "variant": "King Charles XII (Staff Rating 9, 1700-1718 only)",
+          "name": "Charles XII"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lks-brigade",
+          "name": "The king's regiments",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lks-dragoons",
+              "name": "Life Dragoons"
+            },
+            {
+              "unit": "lks-dragoons",
+              "name": "Krassow's Dragoons"
+            },
+            {
+              "unit": "lks-dragoons",
+              "name": "Dücker's Dragoons"
+            },
+            {
+              "unit": "lks-horse",
+              "name": "South Scanian Cavalry"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "The regiments that came up later",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lks-horse",
+              "name": "The Adelsfana"
+            },
+            {
+              "unit": "lks-horse",
+              "name": "Nyland and Tavastehus Cavalry"
+            },
+            {
+              "unit": "lks-dragoons",
+              "name": "Uppland Estates Dragoons"
+            },
+            {
+              "unit": "lks-horse",
+              "name": "Pomeranian Cavalry"
+            },
+            {
+              "unit": "lks-horse",
+              "name": "Bremen Cavalry"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poniec-saxon",
+      "nationId": "austrian-1700",
+      "name": "Schulenburg's Saxons",
+      "side": "Saxon",
+      "summary": "The Saxon foot that Schulenburg was taking home over the Oder: twelve small battalions, some 4,000 men, with four squadrons of horse and nine guns. Caught west of Poniec, he drew up between the village and a marsh with a ditch and his wagons in front and the guns between them. His horse was swept away and two battalions gave way, but the rest formed squares, beat off the Swedes, and slipped off in the dark.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle, one unit to each battalion, or each regiment of horse or dragoons: a Swedish regiment of eight squadrons and a Russian one of five were each some 600 men, as strong as a battalion.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Last Argument of Kings has no list for this army. It is built on the Austrian list, the nearest to a German army of the 1700s: its regular foot, cuirassiers and dragoons, Hussars for Polish and Wallachian horse, and the Reichsarmee's Untested upgrade for raw troops. The Saxon and Polish Guards are Austrian Regular Infantry, the Saxon horse Austrian Cuirassiers and Dragoons.",
+        "Swedish Wikipedia's account (after Sjöström's study for Northern Wars) names the Swedish regiments, with their strengths, and gives Schulenburg twelve battalions, four squadrons and six to nine guns; English Wikipedia's (after Kling and Plowy) agrees. The sources we have don't name the Saxon regiments, so the units here are named for what they were: one to each battalion, and one to each wing of two squadrons.",
+        "Polish Wikipedia puts most of the foot in the centre in two lines, with the few horse on the wings; the split into lines is ours. The horse may have been dragoons: the sources don't say.",
+        "Schulenburg is rated 8: beaten and wounded, he got his foot away, a retreat Charles XII himself admired. His horse, swept away at once, is rated 7.",
+        "Far more Regular Infantry than the list allows: Schulenburg's was a column of foot."
+      ],
+      "flag": "/flags/saxony.svg",
+      "command": [
+        {
+          "unit": "lka-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Johann Matthias von der Schulenburg"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lka-brigade",
+          "name": "The first line",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Saxon battalion (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Saxon battalion (2)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Saxon battalion (3)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Saxon battalion (4)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Saxon battalion (5)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Saxon battalion (6)"
+            },
+            {
+              "unit": "lka-artillery",
+              "name": "Nine guns"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "The second line",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Saxon battalion (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Saxon battalion (2)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Saxon battalion (3)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Saxon battalion (4)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Saxon battalion (5)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Saxon battalion (6)"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "The horse",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Saxon horse (two squadrons, left)"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Saxon horse (two squadrons, right)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

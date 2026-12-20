@@ -18,6 +18,7 @@ export const battleResults: Record<string, BattleResult> = {
   hummelshof: win("Russian"),
   "pultusk-1703": win("Swedish"),
   jakobstadt: win("Swedish"),
+  poniec: win("Swedish"),
   gemauerthof: win("Swedish"),
   "warsaw-1705": win("Swedish"),
   fraustadt: win("Swedish"),

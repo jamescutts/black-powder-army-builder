@@ -105,6 +105,7 @@ export const battlePlaces: Record<string, BattlePlace> = {
   "thorn-1703": { at: [53.017, 18.617], engaged: 15000, siege: true, label: "left" },
   "narva-1704": { at: [59.39, 28.25], engaged: 50000, siege: true, label: "left" },
   jakobstadt: { at: [56.504, 25.871], engaged: 20000, label: "bottom" },
+  poniec: { at: [51.762, 16.79], engaged: 11000, label: "left" },
   gemauerthof: { at: [56.434, 23.525], engaged: 20000, label: "left" },
   "warsaw-1705": { at: [52.205, 20.97], engaged: 11500, label: "bottom" },
   kalisz: { at: [51.758, 18.08], engaged: 48000, label: "top" },

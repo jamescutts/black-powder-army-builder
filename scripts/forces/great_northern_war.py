@@ -154,7 +154,8 @@ def force(fid, L, name, side, summary, command, brigades, troops, notes=(), miss
 
 
 WIKIPEDIAS = {"en": "Wikipedia", "sv": "Swedish Wikipedia", "ru": "Russian Wikipedia", "fi": "Finnish Wikipedia",
-              "de": "German Wikipedia", "et": "Estonian Wikipedia"}
+              "de": "German Wikipedia", "et": "Estonian Wikipedia",
+              "pl": "Polish Wikipedia"}
 
 
 def wiki_source(title, lang="en"):
@@ -265,6 +266,19 @@ def battles():
                      "Lithuanians.", SWEDEN),
                 army("Polish and Russian", "Wiśniowiecki's army", "15,000 men: 10,000 Poles and Lithuanians and "
                      "5,000 Russians.", RUSSIA)]),
+        battle("poniec", "Poniec", "7 November 1704", "Battle of Poniec",
+               art("/art/rawicz-1705-swedish-cavalry-960.jpg", "Swedish cavalry at Rawicz, where the army wintered "
+                   "after Poniec", "unknown", "early 18th century", C + "Rawicz_in_1705_(cropped).png"),
+               {SW: "Charles XII", "Saxon": "Johann Matthias von der Schulenburg"},
+               "In the autumn of 1704 Schulenburg tried to bring Augustus's Saxon foot home over the Oder, and Charles "
+               "XII rode after him with his horse and dragoons. He caught him at Poniec (Punitz) with only four "
+               "regiments up, and charged at once: the Saxon horse was swept from both wings, but Schulenburg's "
+               "twelve battalions formed squares behind their wagons and guns and beat off every attack as the rest "
+               "of the Swedish horse came up. In the dark Schulenburg slipped away, wounded, and crossed the Oder: a "
+               "Swedish victory, and a famous retreat.",
+               [army(SW, "Charles XII's horse", "2,700 to 5,600 Swedish horse and dragoons.", SWEDEN),
+                army("Saxon", "Schulenburg's Saxons", "5,500 to 6,000 Saxons: twelve battalions, four squadrons "
+                     "and nine guns.", SAXONY)]),
         battle("gemauerthof", "Gemauerthof", "26 July 1705", "Battle of Gemauerthof",
                art("/art/murmuizas-kauja-brotze-960.jpg", "The Battle of Gemauerthof, 1705",
                    "Johann Christoph Brotze", None, C + "M%C5%ABrmui%C5%BEas_kauja_(Johans_Kristofs_Broce;_1705).jpg"),
@@ -2279,6 +2293,73 @@ def jakobstadt():
          "url": "https://sv.wikisource.org/wiki/Kort_ber%C3%A4ttelse_om_slaget_vid_Jakobstadt"}]
 
 
+# ─── Poniec, 7 November 1704 ──────────────────────────────────────────────────────────────────────────────────
+
+PONIEC_SV = ("Swedish Wikipedia's account (after Sjöström's study for Northern Wars) names the Swedish regiments, "
+             "with their strengths, and gives Schulenburg twelve battalions, four squadrons and six to nine guns; "
+             "English Wikipedia's (after Kling and Plowy) agrees.")
+
+
+def poniec():
+    swedes = force(
+        "poniec-swedish", S, "Charles XII's Horse", SW,
+        "The four regiments that kept up with Charles XII in the chase, the Life Dragoons, Krassow's and Dücker's "
+        "dragoons and the South Scanian Cavalry, 2,700 men, and the five that came up through the evening. The "
+        "first charge, at a full gallop, swept away the Saxon horse on both wings and broke two battalions; the "
+        "rest of the Saxon foot stood in squares, and when the last regiments arrived after dark their attacks "
+        "were thrown back by volleys.",
+        general(S, "Charles XII", CHARLES),
+        [bde(S, "The king's regiments", None, 8, [
+            u(S.dragoons, "Life Dragoons"),
+            u(S.dragoons, "Krassow's Dragoons"),
+            u(S.dragoons, "Dücker's Dragoons"),
+            u(S.horse, "South Scanian Cavalry"),
+        ]),
+         bde(S, "The regiments that came up later", None, 8, [
+             u(S.horse, "The Adelsfana"),
+             u(S.horse, "Nyland and Tavastehus Cavalry"),
+             u(S.dragoons, "Uppland Estates Dragoons"),
+             u(S.horse, "Pomeranian Cavalry"),
+             u(S.horse, "Bremen Cavalry"),
+         ])],
+        SWEDISH_TROOPS,
+        notes=[PONIEC_SV + " The first four regiments had 420 to 750 men each; the five later ones 420 to 750. One "
+               "unit to each regiment.",
+               "The later regiments came up one by one, and some not in time: a player may bring them on as "
+               "reinforcements.",
+               "A force of horse and dragoons alone, with far more Swedish Horse than the list allows and no foot: "
+               "as the king's pursuit was."])
+
+    saxons = force(
+        "poniec-saxon", A, "Schulenburg's Saxons", "Saxon",
+        "The Saxon foot that Schulenburg was taking home over the Oder: twelve small battalions, some 4,000 men, "
+        "with four squadrons of horse and nine guns. Caught west of Poniec, he drew up between the village and a "
+        "marsh with a ditch and his wagons in front and the guns between them. His horse was swept away and two "
+        "battalions gave way, but the rest formed squares, beat off the Swedes, and slipped off in the dark.",
+        general(A, "Johann Matthias von der Schulenburg", 8),
+        [bde(A, "The first line", None, 8, [
+            *many(6, A.infantry, "Saxon battalion"),
+            u(A.artillery, "Nine guns"),
+        ]),
+         bde(A, "The second line", None, 8, [
+             *many(6, A.infantry, "Saxon battalion"),
+         ]),
+         bde(A, "The horse", None, 7, [
+             u(A.cuirassiers, "Saxon horse (two squadrons, left)"),
+             u(A.cuirassiers, "Saxon horse (two squadrons, right)"),
+         ])],
+        SAXON_TROOPS,
+        notes=[PONIEC_SV + " The sources we have don't name the Saxon regiments, so the units here are named for "
+               "what they were: one to each battalion, and one to each wing of two squadrons.",
+               "Polish Wikipedia puts most of the foot in the centre in two lines, with the few horse on the wings; "
+               "the split into lines is ours. The horse may have been dragoons: the sources don't say.",
+               "Schulenburg is rated 8: beaten and wounded, he got his foot away, a retreat Charles XII himself "
+               "admired. His horse, swept away at once, is rated 7.",
+               "Far more Regular Infantry than the list allows: Schulenburg's was a column of foot."],
+        flag=SAXONY)
+    return [swedes, saxons], [wiki_source("Slaget vid Punitz", "sv"), wiki_source("Bitwa pod Poniecem", "pl")]
+
+
 # ─── Warsaw, 31 July 1705 ─────────────────────────────────────────────────────────────────────────────────────
 
 WARSAW_EN = ("English Wikipedia's account (after Stenhammar, Kling and Sjöström, and Visocki-Hochmuth) gives both "
@@ -2495,10 +2576,10 @@ def stresow():
 
 
 FORCES = {"narva": narva, "duna": duna, "erastfer": erastfer, "kliszow": kliszow, "hummelshof": hummelshof,
-          "pultusk-1703": pultusk, "jakobstadt": jakobstadt, "gemauerthof": gemauerthof, "warsaw-1705": warsaw,
-          "fraustadt": fraustadt, "kalisz": kalisz, "holowczyn": holowczyn, "malatitze": malatitze,
-          "lesnaya": lesnaya, "poltava": poltava, "helsingborg": helsingborg, "gadebusch": gadebusch, "napue": napue,
-          "stresow": stresow}
+          "pultusk-1703": pultusk, "jakobstadt": jakobstadt, "poniec": poniec, "gemauerthof": gemauerthof,
+          "warsaw-1705": warsaw, "fraustadt": fraustadt, "kalisz": kalisz, "holowczyn": holowczyn,
+          "malatitze": malatitze, "lesnaya": lesnaya, "poltava": poltava, "helsingborg": helsingborg,
+          "gadebusch": gadebusch, "napue": napue, "stresow": stresow}
 
 if __name__ == "__main__":
     PUBLIC.mkdir(parents=True, exist_ok=True)
