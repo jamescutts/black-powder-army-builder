@@ -29,6 +29,7 @@ export const battleResults: Record<string, BattleResult> = {
   poltava: win("Russian"),
   helsingborg: win("Swedish"),
   gadebusch: win("Swedish"),
+  palkane: win("Russian"),
   napue: win("Russian"),
   stresow: win("Prussian", "with the Danes and Saxons"),
   // The War of the Austrian Succession

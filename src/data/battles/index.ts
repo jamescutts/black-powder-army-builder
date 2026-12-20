@@ -53,6 +53,7 @@ import kliszow from "./kliszow.json";
 import lesnaya from "./lesnaya.json";
 import malatitze from "./malatitze.json";
 import napue from "./napue.json";
+import palkane from "./palkane.json";
 import narva from "./narva.json";
 import poltava from "./poltava.json";
 import pultusk1703 from "./pultusk-1703.json";
@@ -864,6 +865,7 @@ const allBattles: HistoricalBattle[] = [
   gadebusch as HistoricalBattle,
   bender,
   tonning1713,
+  palkane as HistoricalBattle,
   napue as HistoricalBattle,
   stresow as HistoricalBattle,
   stralsund1715,

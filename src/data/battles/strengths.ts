@@ -91,6 +91,10 @@ export const battleStrengths: Record<string, SideStrength[]> = {
     { label: "Swedish", men: "12,500", guns: "20–30", cavalry: "6,000" },
     { label: "Danish", men: "17,000", guns: "14", cavalry: "8,700", extra: "13,200 Danes and 3,800 Saxon horse" },
   ],
+  palkane: [
+    { label: "Swedish", men: "3,700", guns: "28", cavalry: "1,500" },
+    { label: "Russian", men: "14,400", guns: "22", cavalry: "5,400" },
+  ],
   napue: [
     { label: "Swedish", men: "4,500–5,680", engaged: true },
     { label: "Russian", men: "c. 9,000–10,000", guns: "12" },

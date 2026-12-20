@@ -115,6 +115,7 @@ export const battlePlaces: Record<string, BattlePlace> = {
   "viborg-1710": { at: [60.709, 28.744], engaged: 17000, siege: true, label: "top" },
   bender: { at: [46.833, 29.483], engaged: 12000, label: "right" },
   "tonning-1713": { at: [54.317, 8.95], engaged: 47000, siege: true, label: "left" },
+  palkane: { at: [61.337, 24.27], engaged: 18000, label: "right" },
   napue: { at: [63.0, 22.317], engaged: 15000, label: "right" },
   stresow: { at: [54.353, 13.573], engaged: 13500, label: "right" },
   "stralsund-1715": { at: [54.3, 13.083], engaged: 65000, siege: true, label: "bottom" },

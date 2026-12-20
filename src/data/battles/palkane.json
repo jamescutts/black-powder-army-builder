@@ -1,0 +1,168 @@
+{
+  "id": "palkane",
+  "name": "Pälkäne",
+  "date": "17 October 1713",
+  "campaign": "great-northern-war",
+  "art": {
+    "src": "/art/battle-of-tavasthus-1713-schenk-960.jpg",
+    "title": "Inneming van Tavasthus in Finlant",
+    "artist": "Pieter Schenk the Elder",
+    "date": "c. 1720",
+    "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Tavasthus,_6_(17)_October_1713_(P._Schenk).jpg",
+    "focus": "30% 80%"
+  },
+  "sides": {
+    "Swedish": {
+      "commander": "Carl Gustaf Armfeldt",
+      "portrait": {
+        "src": "/portraits/carl-gustaf-armfeldt-250.jpg",
+        "title": "Carl Gustaf Armfeldt",
+        "artist": "David von Krafft",
+        "page": "https://commons.wikimedia.org/wiki/File:Carl_Gustaf_Armfeldt.jpg",
+        "focus": "50% 18%"
+      }
+    },
+    "Russian": {
+      "commander": "Fyodor Apraksin"
+    }
+  },
+  "summary": "With Finland falling, Armfeldt dug in behind the Kostianvirta, the strait between two lakes at Pälkäne, and for a month held off Apraksin's army, four times his size, across the water. Before dawn on 17 October Golitsyn ferried 6,000 men over the lake on rafts, hidden by fog, while Apraksin attacked the crossings. Armfeldt rode to meet the landing with his horse and what foot he could spare, but half the horse would not follow him; the line on the river gave way, and the Finnish army fell back to Ostrobothnia.",
+  "sources": [
+    {
+      "label": "Battle of Pälkäne (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Pälkäne"
+    },
+    {
+      "label": "Slaget vid Pälkäne (Swedish Wikipedia)",
+      "url": "https://sv.wikipedia.org/wiki/Slaget_vid_Pälkäne"
+    },
+    {
+      "label": "Kostianvirran taistelu (Finnish Wikipedia)",
+      "url": "https://fi.wikipedia.org/wiki/Kostianvirran_taistelu"
+    }
+  ],
+  "forces": [
+    {
+      "id": "palkane-swedish",
+      "nationId": "swedish-1700",
+      "name": "Armfeldt's Finnish Army",
+      "side": "Swedish",
+      "summary": "The Finnish army, eight regiments of foot and four of horse, all of them Finnish but for the Ingrian dragoons, and most of them far under strength, spread across Tavastland: only some 3,700 were at the Kostianvirta. De la Barre held the entrenchments on the strait and beat off the attacks across it; Armfeldt took the horse and 2,000 men to Mälkilä to meet Golitsyn's landing. The foot fought hard, but only half the horse followed Armfeldt's charge, and the army retreated, the Savolax and Tavastehus regiments all but lost.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle, one unit to each battalion, or each regiment of horse or dragoons: a Swedish regiment of eight squadrons and a Russian one of five were each some 600 men, as strong as a battalion.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Life Guards are Swedish Guards, the regiments of the line Swedish Infantry; the cavalry regiments are Swedish Horse and the dragoons Swedish Dragoons.",
+        "Swedish Wikipedia lists the regiments with their strengths for the campaign: foot of 240 to 792 men, 4,479 in all, and horse of 484 to 803, 2,664. Only some 2,200 foot and 1,500 horse fought, so a player may leave out units, or play them small. One unit to each regiment.",
+        "Finnish Wikipedia has Armfeldt take the horse and 2,000 men to meet the landing at Mälkilä and de la Barre hold the strait; it doesn't say which regiments of foot went with Armfeldt, so all are with de la Barre here. Armfeldt and his horse are rated 7: half of it would not charge, and some fled.",
+        "28 guns by the infobox, though Finnish Wikipedia says the army lost all nine it had: two units, with Colonel Stiernschantz, who built the entrenchments.",
+        "Three units of Swedish Horse to one of dragoons, and one unit of Swedish Infantry more than the list's half: as Armfeldt's army was."
+      ],
+      "portrait": {
+        "src": "/portraits/carl-gustaf-armfeldt-250.jpg",
+        "title": "Carl Gustaf Armfeldt",
+        "artist": "David von Krafft",
+        "page": "https://commons.wikimedia.org/wiki/File:Carl_Gustaf_Armfeldt.jpg",
+        "focus": "50% 18%"
+      },
+      "missing": [
+        {
+          "name": "The land dragoon squadron, 58 men",
+          "reason": "too few for a unit"
+        }
+      ],
+      "command": [
+        {
+          "unit": "lks-cinc",
+          "variant": "Poor Commander (Staff Rating 7)",
+          "name": "Carl Gustaf Armfeldt"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lks-brigade",
+          "name": "De la Barre's line on the Kostianvirta",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Johan de la Barre"
+          },
+          "units": [
+            {
+              "unit": "lks-infantry",
+              "name": "Åbo Regiment"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Björneborg Regiment"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Tavastehus Regiment"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Viborg Regiment"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Savolax Regiment"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Nyland Regiment"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Österbotten Regiment"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Finnish enlisted battalions"
+            },
+            {
+              "unit": "lks-artillery",
+              "name": "Stiernschantz's guns (1)"
+            },
+            {
+              "unit": "lks-artillery",
+              "name": "Stiernschantz's guns (2)"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "Armfeldt's horse",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Carl Gustaf Armfeldt"
+          },
+          "units": [
+            {
+              "unit": "lks-horse",
+              "name": "Åbo and Björneborg Cavalry"
+            },
+            {
+              "unit": "lks-horse",
+              "name": "Nyland and Tavastehus Cavalry"
+            },
+            {
+              "unit": "lks-horse",
+              "name": "Viborg and Nyslott Cavalry"
+            },
+            {
+              "unit": "lks-dragoons",
+              "name": "Ingrian Dragoons"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "toCome": [
+    {
+      "side": "Russian",
+      "name": "Apraksin's army",
+      "summary": "14,400 Russians, 9,000 foot and 5,400 horse, with 22 guns.",
+      "flag": "/flags/russia.svg"
+    }
+  ]
+}

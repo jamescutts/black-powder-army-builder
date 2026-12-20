@@ -410,6 +410,20 @@ def battles():
                      SWEDEN),
                 army("Danish", "The Danes and Saxons", "17,000 men: 8,300 Danish foot, 4,900 Danish horse and 3,800 "
                      "Saxon horse, with 14 guns.", DENMARK)]),
+        battle("palkane", "Pälkäne", "17 October 1713", "Battle of Pälkäne",
+               art("/art/battle-of-tavasthus-1713-schenk-960.jpg", "Inneming van Tavasthus in Finlant",
+                   "Pieter Schenk the Elder", "c. 1720",
+                   C + "Battle_of_Tavasthus,_6_(17)_October_1713_(P._Schenk).jpg", focus="30% 80%"),
+               {SW: "Carl Gustaf Armfeldt", RU: "Fyodor Apraksin"},
+               "With Finland falling, Armfeldt dug in behind the Kostianvirta, the strait between two lakes at "
+               "Pälkäne, and for a month held off Apraksin's army, four times his size, across the water. Before "
+               "dawn on 17 October Golitsyn ferried 6,000 men over the lake on rafts, hidden by fog, while Apraksin "
+               "attacked the crossings. Armfeldt rode to meet the landing with his horse and what foot he could "
+               "spare, but half the horse would not follow him; the line on the river gave way, and the Finnish "
+               "army fell back to Ostrobothnia.",
+               [army(SW, "Armfeldt's Finnish army", "3,700 men in the battle, 2,200 foot and 1,500 horse, with 28 "
+                     "guns.", SWEDEN),
+                army(RU, "Apraksin's army", "14,400 Russians, 9,000 foot and 5,400 horse, with 22 guns.", RUSSIA)]),
         battle("napue", "Napue", "2 March 1714", "Battle of Napue",
                art("/art/slaget-vid-storkyro-skiss-960.jpg", "Sketch of the Battle of Storkyro",
                    "Carl Gustaf Armfeldt", "1714", C + "Slaget_vid_Storkyro_skiss.jpg"),
@@ -2438,6 +2452,50 @@ def warsaw():
     return [swedes, saxons], []
 
 
+# ─── Pälkäne, 17 October 1713 ─────────────────────────────────────────────────────────────────────────────────
+
+def palkane():
+    swedes = force(
+        "palkane-swedish", S, "Armfeldt's Finnish Army", SW,
+        "The Finnish army, eight regiments of foot and four of horse, all of them Finnish but for the Ingrian "
+        "dragoons, and most of them far under strength, spread across Tavastland: only some 3,700 were at the "
+        "Kostianvirta. De la Barre held the entrenchments on the strait and beat off the attacks across it; "
+        "Armfeldt took the horse and 2,000 men to Mälkilä to meet Golitsyn's landing. The foot fought hard, but "
+        "only half the horse followed Armfeldt's charge, and the army retreated, the Savolax and Tavastehus "
+        "regiments all but lost.",
+        general(S, "Carl Gustaf Armfeldt", 7),
+        [bde(S, "De la Barre's line on the Kostianvirta", "Johan de la Barre", 8, [
+            u(S.infantry, "Åbo Regiment"),
+            u(S.infantry, "Björneborg Regiment"),
+            u(S.infantry, "Tavastehus Regiment"),
+            u(S.infantry, "Viborg Regiment"),
+            u(S.infantry, "Savolax Regiment"),
+            u(S.infantry, "Nyland Regiment"),
+            u(S.infantry, "Österbotten Regiment"),
+            u(S.infantry, "Finnish enlisted battalions"),
+            *many(2, S.artillery, "Stiernschantz's guns"),
+        ]),
+         bde(S, "Armfeldt's horse", "Carl Gustaf Armfeldt", 7, [
+             u(S.horse, "Åbo and Björneborg Cavalry"),
+             u(S.horse, "Nyland and Tavastehus Cavalry"),
+             u(S.horse, "Viborg and Nyslott Cavalry"),
+             u(S.dragoons, "Ingrian Dragoons"),
+         ])],
+        SWEDISH_TROOPS,
+        notes=["Swedish Wikipedia lists the regiments with their strengths for the campaign: foot of 240 to 792 "
+               "men, 4,479 in all, and horse of 484 to 803, 2,664. Only some 2,200 foot and 1,500 horse fought, "
+               "so a player may leave out units, or play them small. One unit to each regiment.",
+               "Finnish Wikipedia has Armfeldt take the horse and 2,000 men to meet the landing at Mälkilä and de la "
+               "Barre hold the strait; it doesn't say which regiments of foot went with Armfeldt, so all are with "
+               "de la Barre here. Armfeldt and his horse are rated 7: half of it would not charge, and some fled.",
+               "28 guns by the infobox, though Finnish Wikipedia says the army lost all nine it had: two units, "
+               "with Colonel Stiernschantz, who built the entrenchments.",
+               "Three units of Swedish Horse to one of dragoons, and one unit of Swedish Infantry more than the "
+               "list's half: as Armfeldt's army was."],
+        missing=[("The land dragoon squadron, 58 men", "too few for a unit")])
+    return [swedes], [wiki_source("Slaget vid Pälkäne", "sv"), wiki_source("Kostianvirran taistelu", "fi")]
+
+
 # ─── Stresow, 16 November 1715 ────────────────────────────────────────────────────────────────────────────────
 
 STRESOW_TACITUS = ("tacitus.nu's account (after the Swedish and Danish General Staffs' histories and Voges) gives "
@@ -2579,7 +2637,7 @@ FORCES = {"narva": narva, "duna": duna, "erastfer": erastfer, "kliszow": kliszow
           "pultusk-1703": pultusk, "jakobstadt": jakobstadt, "poniec": poniec, "gemauerthof": gemauerthof,
           "warsaw-1705": warsaw, "fraustadt": fraustadt, "kalisz": kalisz, "holowczyn": holowczyn,
           "malatitze": malatitze, "lesnaya": lesnaya, "poltava": poltava, "helsingborg": helsingborg,
-          "gadebusch": gadebusch, "napue": napue, "stresow": stresow}
+          "gadebusch": gadebusch, "palkane": palkane, "napue": napue, "stresow": stresow}
 
 if __name__ == "__main__":
     PUBLIC.mkdir(parents=True, exist_ok=True)
