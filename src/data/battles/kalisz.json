@@ -47,6 +47,107 @@
   ],
   "forces": [
     {
+      "id": "kalisz-swedish",
+      "nationId": "swedish-1700",
+      "name": "Mardefelt's Corps",
+      "side": "Swedish",
+      "summary": "The corps Charles XII left in Poland when he marched into Saxony, 4,000 to 4,360 Swedes, only one regiment of them raised in Sweden: the rest were Germans, and Frenchmen, Swiss and Bavarians taken at Fraustadt and now in Swedish pay. Marching to support Potocki's Poles, Mardefelt was persuaded to stand at Kalisz. The Poles were overturned at once; the Swedish horse broke out, but the foot were surrounded by Menshikov's dragoons, some fighting on foot, and most of them were taken, Mardefelt with them.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle, one unit to each battalion, or each regiment of horse or dragoons: a Swedish regiment of eight squadrons and a Russian one of five were each some 600 men, as strong as a battalion.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Life Guards are Swedish Guards, the regiments of the line Swedish Infantry; the cavalry regiments are Swedish Horse and the dragoons Swedish Dragoons. The German, French, Swiss and Bavarian battalions in Swedish pay are Swedish Infantry.",
+        "English Wikipedia, after Englund, gives the corps regiment by regiment, roughly: the North Scanian Cavalry, 880 men in eight squadrons; Krassow's Dragoons 500 in four, Müller's and Marschalck's 600 in five each; the Pomeranian and Görtz's regiments, 600 men in two battalions each; and the French grenadier and Swiss battalions, 290 each. One unit to each battalion and regiment of horse.",
+        "Englund's breakdown names no guns, though 10 are counted on the Swedish side, so there are none here. Krassow, a major general, got the horse away after the battle; who commanded the foot isn't said.",
+        "One unit of Swedish Infantry more than the list's half: the battalions were small, but each is a unit here."
+      ],
+      "portrait": {
+        "src": "/portraits/arvid-axel-mardefelt-250.jpg",
+        "title": "Arvid Axel Mardefelt",
+        "artist": "unknown",
+        "page": "https://commons.wikimedia.org/wiki/File:Arvid_Axel_Mardefelt.jpg",
+        "focus": "50% 20%",
+        "date": "1847"
+      },
+      "missing": [
+        {
+          "name": "A regiment left in Poznań",
+          "reason": "not at the battle"
+        },
+        {
+          "name": "Potocki's Poles and Lithuanians, 9,000 to 12,000",
+          "reason": "the sources we have don't name their regiments"
+        }
+      ],
+      "command": [
+        {
+          "unit": "lks-cinc",
+          "variant": "Poor Commander (Staff Rating 7)",
+          "name": "Arvid Axel Mardefelt"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lks-brigade",
+          "name": "The foot",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lks-infantry",
+              "name": "Pomeranian Regiment (1)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Pomeranian Regiment (2)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Görtz's Bavarian Regiment (1)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Görtz's Bavarian Regiment (2)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "The French grenadier battalion"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "The Swiss battalion"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "Krassow's horse",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Ernst Detlof von Krassow"
+          },
+          "units": [
+            {
+              "unit": "lks-horse",
+              "name": "North Scanian Cavalry"
+            },
+            {
+              "unit": "lks-dragoons",
+              "name": "Krassow's Dragoons"
+            },
+            {
+              "unit": "lks-dragoons",
+              "name": "Müller's Dragoons"
+            },
+            {
+              "unit": "lks-dragoons",
+              "name": "Marschalck's Dragoons"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "kalisz-russian",
       "nationId": "russian-1700",
       "name": "Menshikov's Dragoons",
@@ -219,14 +320,6 @@
           ]
         }
       ]
-    }
-  ],
-  "toCome": [
-    {
-      "side": "Swedish",
-      "name": "Mardefelt's Swedes and Poles",
-      "summary": "12,000 to 16,000 men: some 4,000 Swedes and 9,000 to 12,000 Poles and Lithuanians of Stanisław's party, with 10 guns.",
-      "flag": "/flags/sweden.svg"
     }
   ]
 }

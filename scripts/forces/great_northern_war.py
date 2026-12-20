@@ -1910,6 +1910,39 @@ def gemauerthof():
 # ─── Kalisz, 29 October 1706 ──────────────────────────────────────────────────────────────────────────────────
 
 def kalisz():
+    swedes = force(
+        "kalisz-swedish", S, "Mardefelt's Corps", SW,
+        "The corps Charles XII left in Poland when he marched into Saxony, 4,000 to 4,360 Swedes, only one regiment "
+        "of them raised in Sweden: the rest were Germans, and Frenchmen, Swiss and Bavarians taken at Fraustadt and "
+        "now in Swedish pay. Marching to support Potocki's Poles, Mardefelt was persuaded to stand at Kalisz. The "
+        "Poles were overturned at once; the Swedish horse broke out, but the foot were surrounded by Menshikov's "
+        "dragoons, some fighting on foot, and most of them were taken, Mardefelt with them.",
+        general(S, "Arvid Axel Mardefelt", 7),
+        [bde(S, "The foot", None, 8, [
+            *many(2, S.infantry, "Pomeranian Regiment"),
+            *many(2, S.infantry, "Görtz's Bavarian Regiment"),
+            u(S.infantry, "The French grenadier battalion"),
+            u(S.infantry, "The Swiss battalion"),
+        ]),
+         bde(S, "Krassow's horse", "Ernst Detlof von Krassow", 8, [
+             u(S.horse, "North Scanian Cavalry"),
+             u(S.dragoons, "Krassow's Dragoons"),
+             u(S.dragoons, "Müller's Dragoons"),
+             u(S.dragoons, "Marschalck's Dragoons"),
+         ])],
+        SWEDISH_TROOPS + " The German, French, Swiss and Bavarian battalions in Swedish pay are Swedish Infantry.",
+        notes=["English Wikipedia, after Englund, gives the corps regiment by regiment, roughly: the North Scanian "
+               "Cavalry, 880 men in eight squadrons; Krassow's Dragoons 500 in four, Müller's and Marschalck's 600 "
+               "in five each; the Pomeranian and Görtz's regiments, 600 men in two battalions each; and the French "
+               "grenadier and Swiss battalions, 290 each. One unit to each battalion and regiment of horse.",
+               "Englund's breakdown names no guns, though 10 are counted on the Swedish side, so there are none "
+               "here. Krassow, a major general, got the horse away after the battle; who "
+               "commanded the foot isn't said.",
+               "One unit of Swedish Infantry more than the list's half: the battalions were small, but each is a "
+               "unit here."],
+        missing=[("A regiment left in Poznań", "not at the battle"),
+                 ("Potocki's Poles and Lithuanians, 9,000 to 12,000", "the sources we have don't name their regiments")])
+
     russians = force(
         "kalisz-russian", R, "Menshikov's Dragoons", "Russian and Saxon",
         "The 80 squadrons of Russian dragoons Menshikov led on the right of the allied line, in three lines with a "
@@ -1952,7 +1985,7 @@ def kalisz():
                "A corps of dragoons and Cossacks alone, far beyond the list's shares of both."],
         missing=[("Augustus's 42 Saxon squadrons, Brandt's Saxon foot and the Polish horse of Sieniawski and "
                   "Rzewuski", "the sources we have don't name their regiments")])
-    return [russians], [wiki_source("Битва при Калише", "ru")]
+    return [swedes, russians], [wiki_source("Битва при Калише", "ru")]
 
 
 # ─── Malatitze, 10 September 1708 ─────────────────────────────────────────────────────────────────────────────
