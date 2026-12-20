@@ -2020,6 +2020,145 @@ def napue():
 
 
 
+# ─── Jakobstadt, 5 August 1704 ────────────────────────────────────────────────────────────────────────────────
+
+JAKOBSTADT_VM = ("Velikanov and Mekhnev's study of the war in Courland (the source of Russian Wikipedia's account) "
+                 "gives Lewenhaupt's corps detachment by detachment, Korsak's regiments with their strengths, and "
+                 "what is known of the Lithuanians, after Lewenhaupt's reports and Robert Petre's diary.")
+LITHUANIAN_TROOPS = (STAND_IN + " The pancerni and cossack banners are Hussars; the winged hussars and the reiters "
+                     "Austrian Cuirassiers; the dragoons Austrian Dragoons.")
+
+
+def jakobstadt():
+    swedes = force(
+        "jakobstadt-swedish", S, "Lewenhaupt's Corps", SW,
+        "The Swedish corps that held Courland, 3,080 men fit for duty: companies of five regiments of foot sent out "
+        "from Sweden and Finland, a regiment made up from the Riga garrison, the Åbo and Björneborg Cavalry and "
+        "squadrons of five more, and 16 guns. Marching to relieve Selburg, Lewenhaupt caught the allies drawn up "
+        "with the Düna at their backs. Stackelberg's first attack on the right was thrown back; the second, by "
+        "Brückner's and Mentzer's foot, broke the Lithuanians and took the Russian foot in the flank.",
+        general(S, "Adam Ludwig Lewenhaupt", 8),
+        [bde(S, "Stackelberg's right", "Stackelberg", 8, [
+            u(S.garrison, "Stackelberg's regiment from the Riga garrison"),
+        ]),
+         bde(S, "Wennerstedt's centre", "Wennerstedt", 8, [
+             u(S.infantry, "Hälsinge Regiment (companies)"),
+             u(S.infantry, "Companies of the Uppland, Småland, Åbo and Närke-Värmland third-levy regiments"),
+             *many(2, S.artillery, "Sixteen guns"),
+         ]),
+         bde(S, "The horse", None, 8, [
+             u(S.horse, "Åbo and Björneborg Cavalry"),
+             u(S.horse, "Squadrons of the Adelsfana, Nyland and South Scania Cavalry"),
+             u(S.dragoons, "Uppland Estates Dragoons"),
+             u(S.dragoons, "Schreiterfelt's Dragoons"),
+         ])],
+        SWEDISH_TROOPS + " The regiment made up from the Riga garrison is a Swedish Garrison Regiment.",
+        notes=[JAKOBSTADT_VM + " 1,597 foot: Hälsinge companies 300 to 400 men, Uppland 200, Småland 100, Åbo 100, "
+               "Närke-Värmland 150, and Stackelberg's 700; 1,406 horse: Åbo and Björneborg 600 to 700, Adelsfana 50, "
+               "Nyland 125, South Scania 50, Uppland Estates Dragoons 240, Schreiterfelt's 300.",
+               "One unit to each regiment's detachment of 500 or more; the smaller detachments of foot and of horse "
+               "are a unit each together. 16 guns: two units.",
+               "The Swedish newsletter from Mitau puts Lewenhaupt on the left, Colonel Wennerstedt in the centre and "
+               "Colonel Stackelberg on the right; it doesn't say where the horse stood.",
+               "Little Swedish Infantry, two units of Swedish Horse, and more guns than the list allows for the "
+               "foot: as Lewenhaupt's corps was."],
+        missing=[("About 400 sick", "sent back to Mitau before the march")])
+
+    sapieha = force(
+        "jakobstadt-lithuanian", A, "Sapieha's Lithuanians", SW,
+        "The Lithuanians of Sapieha's party, Augustus's enemies, who rode with Lewenhaupt: by Robert Petre's count "
+        "5,000 horse, 400 dragoons under Lieutenant Colonel Buda, and 600 janissaries and Hungarian foot. They led "
+        "the march and made the first attack, and were driven off by the allied guns; Zawisza's horse went in with "
+        "Stackelberg on the right, and in the centre the Russian foot drove back Sapieha's and took two guns. "
+        "When the allies broke, the Lithuanian horse pursued them till dark.",
+        general(A, "Kazimierz Jan Sapieha", 8),
+        [bde(A, "Zawisza's horse", "Krzysztof Zawisza", 7, [
+            *many(4, A.hussars, "Lithuanian horse"),
+        ]),
+         bde(A, "Sapieha's horse", None, 8, [
+             *many(4, A.hussars, "Lithuanian horse"),
+             u(A.dragoons, "Buda's Dragoons"),
+         ]),
+         bde(A, "The foot", None, 7, [
+             u(A.infantry, "Janissaries and Hungarian foot"),
+         ])],
+        LITHUANIAN_TROOPS,
+        notes=[JAKOBSTADT_VM + " One unit to each 600 or so men, as for the Polish horse at Kliszów; Krasikov "
+               "has only 2,700 Lithuanians on the Swedish side, and the battle's page 2,000.",
+               "The sources don't say how the horse was divided: the split between Zawisza and Sapieha is ours. "
+               "Zawisza's attack is rated 7 for being thrown back, and so is the foot.",
+               "A force of horse has far more Hussars than the list's share."],
+        missing=[("Two guns", "too few for a unit")],
+        flag="/flags/poland.svg")
+
+    russians = force(
+        "jakobstadt-russian", R, "Korsak's Russians", "Polish and Russian",
+        "The Russian corps Peter sent to help Wiśniowiecki: two regiments of streltsy who had come with 20 guns to "
+        "batter Selburg, and Korsak's four regiments of Smolensk horse, which joined on the morning of the battle "
+        "after Peter threatened Korsak with death for his delays. The streltsy stood in the centre, advanced and "
+        "drove back Sapieha's foot, and fired three volleys before the Swedes came round their flank; they lost "
+        "half their men.",
+        general(R, "Bogdan Korsak", 7),
+        [bde(R, "The streltsy and guns", None, 7, [
+            u(R.garrison, "Nechaev's Streltsy"),
+            u(R.garrison, "Protopopov's Streltsy"),
+            *many(3, R.artillery, "The guns from Smolensk"),
+        ]),
+         bde(R, "Korsak's horse", "Bogdan Korsak", 7, [
+             u(R.cossacks, "Smolensk Szlachta"),
+             u(R.dragoons, "Rydvansky's Smolensk Reiters"),
+             u(R.dragoons, "Stankevich's Smolensk Dragoons"),
+             u(R.dragoons, "Sukhotin's Dragoons"),
+         ])],
+        RUSSIAN_TROOPS + " The streltsy are Russian Garrison Regiments, the list's Untested infantry; the Smolensk "
+        "szlachta, a noble levy, are Cossacks/Hussars, and the reiters, the list having no other horse, Russian "
+        "Dragoons.",
+        notes=[JAKOBSTADT_VM + " Nechaev's regiment left Birze with 814 men and Protopopov's with 846; the Smolensk "
+               "szlachta had 742, Rydvansky's reiters 660, Stankevich's dragoons 572 and Sukhotin's 711. One unit "
+               "to each.",
+               "21 guns, eight of them 12-pounders, stood in the centre, and very likely all were Russian: three "
+               "units.",
+               "Korsak's horse stood on the left with Ogiński's Lithuanians; the commander of the streltsy isn't "
+               "named. Korsak is rated 7: he had wanted to avoid a battle and was beaten.",
+               "No Russian Infantry, and three units of guns with only the streltsy: as Korsak's corps was."],
+        flag=RUSSIA)
+
+    lithuanians = force(
+        "jakobstadt-lithuanian-allied", A, "Wiśniowiecki's Lithuanians", "Polish and Russian",
+        "The Lithuanian army of Augustus's party, under the Grand Hetman Wiśniowiecki and the Field Hetman "
+        "Ogiński: the Swedes reckoned 7,000 horse and 650 foot. Wiśniowiecki held the right by the river with his "
+        "winged hussars, pancerni and cossacks, reiters and dragoons; Ogiński the left by the forest. When the "
+        "Lithuanians on the right broke, Wiśniowiecki took five banners from the left to stop the Swedes and was "
+        "beaten off.",
+        general(A, "Michał Wiśniowiecki", 7),
+        [bde(A, "Wiśniowiecki's right", "Michał Wiśniowiecki", 7, [
+            u(A.cuirassiers, "Winged hussars (two banners)"),
+            *many(5, A.hussars, "Pancerni and cossack banners"),
+            u(A.cuirassiers, "Lithuanian reiters"),
+            *many(2, A.dragoons, "Lithuanian dragoons"),
+        ]),
+         bde(A, "The foot", "Sinicki", 7, [
+             u(A.infantry, "Wiśniowiecki's Regiment of Foot"),
+         ]),
+         bde(A, "Ogiński's left", "Grzegorz Antoni Ogiński", 7, [
+             *many(3, A.hussars, "Pancerni and cossack banners"),
+         ])],
+        LITHUANIAN_TROOPS,
+        notes=[JAKOBSTADT_VM + " On the right, 2 hussar banners, some 30 of pancerni and cossacks, 800 reiters and "
+               "1,200 dragoons; on the left, 20 banners of pancerni and cossacks; in the centre the Lithuanian "
+               "foot. One unit to each 600 or so men, the banners at about a hundred each.",
+               "Petre names General Sinicki over the foot; 12 of the 13 Lithuanian colours taken were of "
+               "Wiśniowiecki's regiment.",
+               "A force of horse has far more Hussars than the list's share."],
+        flag="/flags/poland.svg")
+    return [swedes, sapieha, russians, lithuanians], [
+        wiki_source("Сражение у Якобштадта", "ru"),
+        {"label": "Velikanov and Mekhnev, The Courland Operation of 1701-1704 (rushrono.ru)",
+         "url": "https://rushrono.ru/kurlyandskaya_operaziya002.html"},
+        {"label": "En kort berättelse om slaget vid Jakobstadt, 1704 (Swedish Wikisource)",
+         "url": "https://sv.wikisource.org/wiki/Kort_ber%C3%A4ttelse_om_slaget_vid_Jakobstadt"}]
+
+
 # ─── Stresow, 16 November 1715 ────────────────────────────────────────────────────────────────────────────────
 
 STRESOW_TACITUS = ("tacitus.nu's account (after the Swedish and Danish General Staffs' histories and Voges) gives "
@@ -2158,7 +2297,7 @@ def stresow():
 
 
 FORCES = {"narva": narva, "duna": duna, "erastfer": erastfer, "kliszow": kliszow, "hummelshof": hummelshof,
-          "pultusk-1703": pultusk, "gemauerthof": gemauerthof, "fraustadt": fraustadt, "kalisz": kalisz,
+          "pultusk-1703": pultusk, "jakobstadt": jakobstadt, "gemauerthof": gemauerthof, "fraustadt": fraustadt, "kalisz": kalisz,
           "holowczyn": holowczyn, "malatitze": malatitze, "lesnaya": lesnaya, "poltava": poltava,
           "helsingborg": helsingborg, "gadebusch": gadebusch, "napue": napue,
           "stresow": stresow}

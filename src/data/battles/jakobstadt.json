@@ -37,21 +37,419 @@
     {
       "label": "Battle of Jakobstadt (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Battle_of_Jakobstadt"
-    }
-  ],
-  "forces": [],
-  "toCome": [
-    {
-      "side": "Swedish",
-      "name": "Lewenhaupt's Swedes and Lithuanians",
-      "summary": "5,000 men: 3,000 Swedes and 2,000 of Sapieha's Lithuanians.",
-      "flag": "/flags/sweden.svg"
     },
     {
+      "label": "Сражение у Якобштадта (Russian Wikipedia)",
+      "url": "https://ru.wikipedia.org/wiki/Сражение_у_Якобштадта"
+    },
+    {
+      "label": "Velikanov and Mekhnev, The Courland Operation of 1701-1704 (rushrono.ru)",
+      "url": "https://rushrono.ru/kurlyandskaya_operaziya002.html"
+    },
+    {
+      "label": "En kort berättelse om slaget vid Jakobstadt, 1704 (Swedish Wikisource)",
+      "url": "https://sv.wikisource.org/wiki/Kort_ber%C3%A4ttelse_om_slaget_vid_Jakobstadt"
+    }
+  ],
+  "forces": [
+    {
+      "id": "jakobstadt-swedish",
+      "nationId": "swedish-1700",
+      "name": "Lewenhaupt's Corps",
+      "side": "Swedish",
+      "summary": "The Swedish corps that held Courland, 3,080 men fit for duty: companies of five regiments of foot sent out from Sweden and Finland, a regiment made up from the Riga garrison, the Åbo and Björneborg Cavalry and squadrons of five more, and 16 guns. Marching to relieve Selburg, Lewenhaupt caught the allies drawn up with the Düna at their backs. Stackelberg's first attack on the right was thrown back; the second, by Brückner's and Mentzer's foot, broke the Lithuanians and took the Russian foot in the flank.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle, one unit to each battalion, or each regiment of horse or dragoons: a Swedish regiment of eight squadrons and a Russian one of five were each some 600 men, as strong as a battalion.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Life Guards are Swedish Guards, the regiments of the line Swedish Infantry; the cavalry regiments are Swedish Horse and the dragoons Swedish Dragoons. The regiment made up from the Riga garrison is a Swedish Garrison Regiment.",
+        "Velikanov and Mekhnev's study of the war in Courland (the source of Russian Wikipedia's account) gives Lewenhaupt's corps detachment by detachment, Korsak's regiments with their strengths, and what is known of the Lithuanians, after Lewenhaupt's reports and Robert Petre's diary. 1,597 foot: Hälsinge companies 300 to 400 men, Uppland 200, Småland 100, Åbo 100, Närke-Värmland 150, and Stackelberg's 700; 1,406 horse: Åbo and Björneborg 600 to 700, Adelsfana 50, Nyland 125, South Scania 50, Uppland Estates Dragoons 240, Schreiterfelt's 300.",
+        "One unit to each regiment's detachment of 500 or more; the smaller detachments of foot and of horse are a unit each together. 16 guns: two units.",
+        "The Swedish newsletter from Mitau puts Lewenhaupt on the left, Colonel Wennerstedt in the centre and Colonel Stackelberg on the right; it doesn't say where the horse stood.",
+        "Little Swedish Infantry, two units of Swedish Horse, and more guns than the list allows for the foot: as Lewenhaupt's corps was."
+      ],
+      "portrait": {
+        "src": "/portraits/adam-ludvig-lewenhaupt-2-250.jpg",
+        "title": "Adam Ludwig Lewenhaupt",
+        "artist": "David von Krafft",
+        "page": "https://commons.wikimedia.org/wiki/File:Adam_Ludvig_Lewenhaupt_2.jpg",
+        "focus": "50% 16%"
+      },
+      "missing": [
+        {
+          "name": "About 400 sick",
+          "reason": "sent back to Mitau before the march"
+        }
+      ],
+      "command": [
+        {
+          "unit": "lks-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Adam Ludwig Lewenhaupt"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lks-brigade",
+          "name": "Stackelberg's right",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Stackelberg"
+          },
+          "units": [
+            {
+              "unit": "lks-garrison",
+              "name": "Stackelberg's regiment from the Riga garrison"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "Wennerstedt's centre",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Wennerstedt"
+          },
+          "units": [
+            {
+              "unit": "lks-infantry",
+              "name": "Hälsinge Regiment (companies)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Companies of the Uppland, Småland, Åbo and Närke-Värmland third-levy regiments"
+            },
+            {
+              "unit": "lks-artillery",
+              "name": "Sixteen guns (1)"
+            },
+            {
+              "unit": "lks-artillery",
+              "name": "Sixteen guns (2)"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "The horse",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lks-horse",
+              "name": "Åbo and Björneborg Cavalry"
+            },
+            {
+              "unit": "lks-horse",
+              "name": "Squadrons of the Adelsfana, Nyland and South Scania Cavalry"
+            },
+            {
+              "unit": "lks-dragoons",
+              "name": "Uppland Estates Dragoons"
+            },
+            {
+              "unit": "lks-dragoons",
+              "name": "Schreiterfelt's Dragoons"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jakobstadt-lithuanian",
+      "nationId": "austrian-1700",
+      "name": "Sapieha's Lithuanians",
+      "side": "Swedish",
+      "summary": "The Lithuanians of Sapieha's party, Augustus's enemies, who rode with Lewenhaupt: by Robert Petre's count 5,000 horse, 400 dragoons under Lieutenant Colonel Buda, and 600 janissaries and Hungarian foot. They led the march and made the first attack, and were driven off by the allied guns; Zawisza's horse went in with Stackelberg on the right, and in the centre the Russian foot drove back Sapieha's and took two guns. When the allies broke, the Lithuanian horse pursued them till dark.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle, one unit to each battalion, or each regiment of horse or dragoons: a Swedish regiment of eight squadrons and a Russian one of five were each some 600 men, as strong as a battalion.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Last Argument of Kings has no list for this army. It is built on the Austrian list, the nearest to a German army of the 1700s: its regular foot, cuirassiers and dragoons, Hussars for Polish and Wallachian horse, and the Reichsarmee's Untested upgrade for raw troops. The pancerni and cossack banners are Hussars; the winged hussars and the reiters Austrian Cuirassiers; the dragoons Austrian Dragoons.",
+        "Velikanov and Mekhnev's study of the war in Courland (the source of Russian Wikipedia's account) gives Lewenhaupt's corps detachment by detachment, Korsak's regiments with their strengths, and what is known of the Lithuanians, after Lewenhaupt's reports and Robert Petre's diary. One unit to each 600 or so men, as for the Polish horse at Kliszów; Krasikov has only 2,700 Lithuanians on the Swedish side, and the battle's page 2,000.",
+        "The sources don't say how the horse was divided: the split between Zawisza and Sapieha is ours. Zawisza's attack is rated 7 for being thrown back, and so is the foot.",
+        "A force of horse has far more Hussars than the list's share."
+      ],
+      "flag": "/flags/poland.svg",
+      "missing": [
+        {
+          "name": "Two guns",
+          "reason": "too few for a unit"
+        }
+      ],
+      "command": [
+        {
+          "unit": "lka-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Kazimierz Jan Sapieha"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lka-brigade",
+          "name": "Zawisza's horse",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Krzysztof Zawisza"
+          },
+          "units": [
+            {
+              "unit": "lka-hussars",
+              "name": "Lithuanian horse (1)"
+            },
+            {
+              "unit": "lka-hussars",
+              "name": "Lithuanian horse (2)"
+            },
+            {
+              "unit": "lka-hussars",
+              "name": "Lithuanian horse (3)"
+            },
+            {
+              "unit": "lka-hussars",
+              "name": "Lithuanian horse (4)"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "Sapieha's horse",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lka-hussars",
+              "name": "Lithuanian horse (1)"
+            },
+            {
+              "unit": "lka-hussars",
+              "name": "Lithuanian horse (2)"
+            },
+            {
+              "unit": "lka-hussars",
+              "name": "Lithuanian horse (3)"
+            },
+            {
+              "unit": "lka-hussars",
+              "name": "Lithuanian horse (4)"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Buda's Dragoons"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "The foot",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Janissaries and Hungarian foot"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jakobstadt-russian",
+      "nationId": "russian-1700",
+      "name": "Korsak's Russians",
       "side": "Polish and Russian",
-      "name": "Wiśniowiecki's army",
-      "summary": "15,000 men: 10,000 Poles and Lithuanians and 5,000 Russians.",
-      "flag": "/flags/russia.svg"
+      "summary": "The Russian corps Peter sent to help Wiśniowiecki: two regiments of streltsy who had come with 20 guns to batter Selburg, and Korsak's four regiments of Smolensk horse, which joined on the morning of the battle after Peter threatened Korsak with death for his delays. The streltsy stood in the centre, advanced and drove back Sapieha's foot, and fired three volleys before the Swedes came round their flank; they lost half their men.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle, one unit to each battalion, or each regiment of horse or dragoons: a Swedish regiment of eight squadrons and a Russian one of five were each some 600 men, as strong as a battalion.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Preobrazhensky and Semyonovsky regiments are Russian Guards, the other foot Russian Infantry, who may take the list's Pike upgrade; the horse grenadiers and the General's Squadron are Horse Guards, as the list allows. The streltsy are Russian Garrison Regiments, the list's Untested infantry; the Smolensk szlachta, a noble levy, are Cossacks/Hussars, and the reiters, the list having no other horse, Russian Dragoons.",
+        "The list wants a Staff Rating 7 and a 6 among the Russian commanders, and no more than two 8s: the ratings here are for how each did, so a force may break that rule.",
+        "Velikanov and Mekhnev's study of the war in Courland (the source of Russian Wikipedia's account) gives Lewenhaupt's corps detachment by detachment, Korsak's regiments with their strengths, and what is known of the Lithuanians, after Lewenhaupt's reports and Robert Petre's diary. Nechaev's regiment left Birze with 814 men and Protopopov's with 846; the Smolensk szlachta had 742, Rydvansky's reiters 660, Stankevich's dragoons 572 and Sukhotin's 711. One unit to each.",
+        "21 guns, eight of them 12-pounders, stood in the centre, and very likely all were Russian: three units.",
+        "Korsak's horse stood on the left with Ogiński's Lithuanians; the commander of the streltsy isn't named. Korsak is rated 7: he had wanted to avoid a battle and was beaten.",
+        "No Russian Infantry, and three units of guns with only the streltsy: as Korsak's corps was."
+      ],
+      "flag": "/flags/russia.svg",
+      "command": [
+        {
+          "unit": "lkr-cinc",
+          "variant": "Poor Commander (Staff Rating 7)",
+          "name": "Bogdan Korsak"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkr-brigade",
+          "name": "The streltsy and guns",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkr-garrison",
+              "name": "Nechaev's Streltsy"
+            },
+            {
+              "unit": "lkr-garrison",
+              "name": "Protopopov's Streltsy"
+            },
+            {
+              "unit": "lkr-artillery",
+              "name": "The guns from Smolensk (1)"
+            },
+            {
+              "unit": "lkr-artillery",
+              "name": "The guns from Smolensk (2)"
+            },
+            {
+              "unit": "lkr-artillery",
+              "name": "The guns from Smolensk (3)"
+            }
+          ]
+        },
+        {
+          "type": "lkr-brigade",
+          "name": "Korsak's horse",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Bogdan Korsak"
+          },
+          "units": [
+            {
+              "unit": "lkr-cossacks",
+              "name": "Smolensk Szlachta"
+            },
+            {
+              "unit": "lkr-dragoons",
+              "name": "Rydvansky's Smolensk Reiters"
+            },
+            {
+              "unit": "lkr-dragoons",
+              "name": "Stankevich's Smolensk Dragoons"
+            },
+            {
+              "unit": "lkr-dragoons",
+              "name": "Sukhotin's Dragoons"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jakobstadt-lithuanian-allied",
+      "nationId": "austrian-1700",
+      "name": "Wiśniowiecki's Lithuanians",
+      "side": "Polish and Russian",
+      "summary": "The Lithuanian army of Augustus's party, under the Grand Hetman Wiśniowiecki and the Field Hetman Ogiński: the Swedes reckoned 7,000 horse and 650 foot. Wiśniowiecki held the right by the river with his winged hussars, pancerni and cossacks, reiters and dragoons; Ogiński the left by the forest. When the Lithuanians on the right broke, Wiśniowiecki took five banners from the left to stop the Swedes and was beaten off.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle, one unit to each battalion, or each regiment of horse or dragoons: a Swedish regiment of eight squadrons and a Russian one of five were each some 600 men, as strong as a battalion.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Last Argument of Kings has no list for this army. It is built on the Austrian list, the nearest to a German army of the 1700s: its regular foot, cuirassiers and dragoons, Hussars for Polish and Wallachian horse, and the Reichsarmee's Untested upgrade for raw troops. The pancerni and cossack banners are Hussars; the winged hussars and the reiters Austrian Cuirassiers; the dragoons Austrian Dragoons.",
+        "Velikanov and Mekhnev's study of the war in Courland (the source of Russian Wikipedia's account) gives Lewenhaupt's corps detachment by detachment, Korsak's regiments with their strengths, and what is known of the Lithuanians, after Lewenhaupt's reports and Robert Petre's diary. On the right, 2 hussar banners, some 30 of pancerni and cossacks, 800 reiters and 1,200 dragoons; on the left, 20 banners of pancerni and cossacks; in the centre the Lithuanian foot. One unit to each 600 or so men, the banners at about a hundred each.",
+        "Petre names General Sinicki over the foot; 12 of the 13 Lithuanian colours taken were of Wiśniowiecki's regiment.",
+        "A force of horse has far more Hussars than the list's share."
+      ],
+      "portrait": {
+        "src": "/portraits/micha-servacy-visniaviecki-g-busch-1730-250.jpg",
+        "title": "Michał Serwacy Wiśniowiecki, Grand Hetman of Lithuania",
+        "artist": "Georg Paul Busch",
+        "page": "https://commons.wikimedia.org/wiki/File:Micha%C5%82_Servacy_Vi%C5%A1niaviecki._%D0%9C%D1%96%D1%85%D0%B0%D0%BB_%D0%A1%D1%8D%D1%80%D0%B2%D0%B0%D1%86%D1%8B_%D0%92%D1%96%D1%88%D0%BD%D1%8F%D0%B2%D0%B5%D1%86%D0%BA%D1%96_%28G._Busch%2C_1730%29.jpg",
+        "focus": "50% 16%",
+        "date": "1730"
+      },
+      "flag": "/flags/poland.svg",
+      "command": [
+        {
+          "unit": "lka-cinc",
+          "variant": "Poor Commander (Staff Rating 7)",
+          "name": "Michał Wiśniowiecki"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lka-brigade",
+          "name": "Wiśniowiecki's right",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Michał Wiśniowiecki"
+          },
+          "units": [
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Winged hussars (two banners)"
+            },
+            {
+              "unit": "lka-hussars",
+              "name": "Pancerni and cossack banners (1)"
+            },
+            {
+              "unit": "lka-hussars",
+              "name": "Pancerni and cossack banners (2)"
+            },
+            {
+              "unit": "lka-hussars",
+              "name": "Pancerni and cossack banners (3)"
+            },
+            {
+              "unit": "lka-hussars",
+              "name": "Pancerni and cossack banners (4)"
+            },
+            {
+              "unit": "lka-hussars",
+              "name": "Pancerni and cossack banners (5)"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Lithuanian reiters"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Lithuanian dragoons (1)"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Lithuanian dragoons (2)"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "The foot",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Sinicki"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Wiśniowiecki's Regiment of Foot"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "Ogiński's left",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Grzegorz Antoni Ogiński"
+          },
+          "units": [
+            {
+              "unit": "lka-hussars",
+              "name": "Pancerni and cossack banners (1)"
+            },
+            {
+              "unit": "lka-hussars",
+              "name": "Pancerni and cossack banners (2)"
+            },
+            {
+              "unit": "lka-hussars",
+              "name": "Pancerni and cossack banners (3)"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
