@@ -309,6 +309,48 @@ import {
   tonning1713,
   stralsund1715,
   fredriksten,
+  heraclea,
+  asculum,
+  lilybaeum,
+  beneventum,
+  aous,
+  sparta,
+  argos,
+  arar,
+  bibracte,
+  vosges,
+  axona,
+  sabis,
+  britain55,
+  britain54,
+  atuatuca,
+  avaricum,
+  gergovia,
+  lutetia,
+  alesia,
+  uxellodunum,
+  alleluia,
+  aylesford,
+  crayford,
+  pevensey,
+  badon,
+  charford,
+  camlann,
+  stAlbans1455,
+  bloreHeath,
+  northampton,
+  wakefield,
+  mortimersCross,
+  stAlbans1461,
+  towton,
+  hedgeleyMoor,
+  hexham,
+  edgcote,
+  losecoatField,
+  barnet,
+  tewkesbury,
+  bosworth,
+  stokeField,
 } from "./planned";
 
 const FRANCE = { name: "France", src: "/flags/france.svg" };
@@ -925,6 +967,15 @@ export const eras: (HistoricalEra & { campaigns: HistoricalCampaign[] })[] = all
 
 // Every battle, in the order fought: those with forces written, and those still to come (planned.ts)
 const allBattles: HistoricalBattle[] = [
+  // The Pyrrhic Wars
+  heraclea, asculum, lilybaeum, beneventum, aous, sparta, argos,
+  // Caesar's Gallic Wars
+  arar, bibracte, vosges, axona, sabis, britain55, britain54, atuatuca, avaricum, gergovia, lutetia, alesia, uxellodunum,
+  // Arthurian Britain
+  alleluia, aylesford, crayford, pevensey, badon, charford, camlann,
+  // The Wars of the Roses
+  stAlbans1455, bloreHeath, northampton, wakefield, mortimersCross, stAlbans1461, towton, hedgeleyMoor, hexham, edgcote,
+  losecoatField, barnet, tewkesbury, bosworth, stokeField,
   // The War of the Spanish Succession
   schellenberg,
   blenheim,

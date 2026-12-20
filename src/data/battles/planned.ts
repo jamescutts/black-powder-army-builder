@@ -641,3 +641,113 @@ stralsund1715.art = { src: "/art/belagerung-von-stralsund-1715-960.jpg", title: 
 export const fredriksten = planned("fredriksten", "Siege of Fredriksten", "11 December 1718", GNW,
   "Charles XII invaded Norway to force Denmark to peace and laid siege to the fortress of Fredriksten above Fredrikshald. Inspecting his trenches at night, he was killed by a shot to the head; the siege was given up and his army carried his body home over the mountains.");
 fredriksten.art = { src: "/art/cederstrom-karl-xiis-likfard-960.jpg", title: "Bringing Home the Body of King Karl XII of Sweden", artist: "Gustaf Cederström", date: "1884", page: C + "Bringing_Home_the_Body_of_King_Karl_XII_of_Sweden_(Gustaf_Cederstr%C3%B6m)_-_Nationalmuseum_-_18366.tif" };
+
+// Hail Caesar's campaigns: their battles, to come, with forces on the supplements' lists. Ancient dates are BC, and
+// some of the Pyrrhic and Gallic years and most of the Arthurian ones are the chroniclers', not certain
+
+// The Pyrrhic Wars (The Pyrrhic Wars)
+const PYR = "pyrrhic-wars";
+
+export const heraclea = planned("heraclea", "Heraclea", "280 BC", PYR,
+  "Pyrrhus met the consul Laevinus on the river Siris, near Tarentum's colony of Heraclea. The legions crossed, and the fight swayed back and forth seven times until Pyrrhus loosed his elephants, beasts the Romans had never seen, and their horse broke. Rome lost some 7,000 men, but Pyrrhus lost several thousand of his veterans too.");
+export const asculum = planned("asculum", "Asculum", "279 BC", PYR,
+  "Two days' fighting in rough, wooded country in Apulia: on the first the Romans held the broken ground against the phalanx, on the second Pyrrhus drew them onto the level and broke them with his elephants. It was so dear a victory, Plutarch says, that he told a friend another like it would ruin him.");
+export const lilybaeum = planned("lilybaeum", "Siege of Lilybaeum", "277–276 BC", PYR,
+  "Called to Sicily by the Greek cities, Pyrrhus swept the Carthaginians from the island but for Lilybaeum, their fortress on the western cape, supplied by sea. After two months of failed assaults he gave the siege up, and with it the Sicilian Greeks' goodwill.");
+export const beneventum = planned("beneventum", "Beneventum", "275 BC", PYR,
+  "Back in Italy, Pyrrhus tried to fall on the camp of Manius Curius Dentatus by a night march over the hills, but his column lost its way and came down tired in the morning. The Romans drove off his elephants with javelins, turning them back through his own ranks, and Pyrrhus sailed home to Epirus.");
+export const aous = planned("aous", "Aous", "274 BC", PYR,
+  "Home from Italy with little but his veterans, Pyrrhus invaded Macedon and caught Antigonus Gonatas in the narrows of the Aous. Antigonus's Gallic mercenaries fought to the last, his elephants were cut off and taken, and his Macedonian phalanx went over to Pyrrhus, who made himself king of Macedon.");
+export const sparta = planned("sparta", "Sparta", "272 BC", PYR,
+  "Pyrrhus marched on Sparta with 25,000 foot and his elephants while its king was away, but the Spartans, women and old men among them, dug a trench across his path in a night and held it for two days of assaults until help came.");
+export const argos = planned("argos", "Argos", "272 BC", PYR,
+  "Invited into Argos by one faction, Pyrrhus got into the city at night, but his elephants jammed in the gateway and Antigonus's troops came to the defence. In the press of the streets an old woman threw a roof tile down onto him from a rooftop, and an enemy soldier cut off his head as he lay stunned.");
+
+// Caesar's Gallic Wars (Caesar's Gallic Wars)
+const GAL = "gallic-wars";
+
+export const arar = planned("arar", "The Arar", "June 58 BC", GAL,
+  "The Helvetii, marching west to new lands with their families and wagons, took twenty days to cross the Saône. Caesar fell on the Tigurini, the quarter still on the east bank, and cut them to pieces, then bridged the river in a day. Their old leader Divico came to parley, but would give no hostages.");
+arar.art = { src: "/art/divico-und-caesar-960.jpg", title: "Divico and Caesar", artist: "Karl Jauslin", page: C + "Divico_und_Caesar.jpg" };
+export const bibracte = planned("bibracte", "Bibracte", "58 BC", GAL,
+  "Short of grain, Caesar turned off towards the Aedui's town of Bibracte, and the Helvetii turned to follow him. He drew up his legions on a hillside; the Helvetii came up against them in a phalanx, were thrown back, and then the Boii and Tulingi took the Romans in flank. The fight went on into the night around their wagon laager; the survivors surrendered and were sent home.");
+export const vosges = planned("vosges", "Vosges", "September 58 BC", GAL,
+  "Ariovistus, the Suebi's king, had crossed the Rhine to fight for the Sequani and stayed to rule them. Caesar marched on him in Alsace; when he learned the Germans' wise women had forbidden battle before the new moon, he forced one on them. Their wagons were drawn up behind them, the women urging them on, but they broke and were cut down as they fled to the Rhine.");
+export const axona = planned("axona", "The Axona", "57 BC", GAL,
+  "The Belgae gathered against Caesar under Galba of the Suessiones. He held a camp above the Aisne with trenches at either flank, and the Belgae, unable to bring him to battle, tried to cross the river below him and were shot down in the fords by his light troops and cavalry. Short of food, their army broke up and went home, and he took their tribes one by one.");
+export const sabis = planned("sabis", "The Sabis", "57 BC", GAL,
+  "The Nervii, the fiercest of the Belgae, waited in the woods across the Sambre as the legions made camp, and charged across the river before they could form, catching them with their shields still covered. On the right two legions were surrounded; Caesar seized a shield and went into the front rank himself, and his reserve and the Tenth, sent back by Labienus, saved the day. Few of the Nervii lived.");
+export const britain55 = planned("britain-55", "The landing in Britain", "August 55 BC", GAL,
+  "Caesar crossed to Britain with two legions, to find the Britons waiting on the cliffs and the beach. His ships rode too deep to come close in, and his men hung back until the eagle-bearer of the Tenth leapt into the sea. They fought their way ashore, but with his cavalry storm-bound in Gaul, he could not follow up the victory.");
+export const britain54 = planned("britain-54", "Cassivellaunus's stronghold", "54 BC", GAL,
+  "Caesar came back with five legions and 2,000 horse. The Britons chose Cassivellaunus to lead them, who fought in chariots and harried his columns, but Caesar forced the Thames and stormed his stronghold in the woods; his allies came over, and he gave hostages and tribute.");
+export const atuatuca = planned("atuatuca", "Atuatuca", "Winter 54 BC", GAL,
+  "Ambiorix of the Eburones talked Sabinus and Cotta into leaving their winter camp with a legion and a half, then ambushed the column in a wooded valley two miles out. The Romans fought from a circle all day; at last Sabinus went to parley and was killed, and almost all the rest died with Cotta or by their own hands in the camp that night.");
+export const avaricum = planned("avaricum", "Siege of Avaricum", "52 BC", GAL,
+  "In the rising of Vercingetorix the Bituriges could not bear to burn their finest town, and Caesar besieged it, building a great siege terrace in the cold and rain while the Gauls undermined it and set it alight. He took it in a storm of rain, and of some 40,000 inside, 800 reached Vercingetorix.");
+export const gergovia = planned("gergovia", "Gergovia", "52 BC", GAL,
+  "Caesar besieged Vercingetorix in Gergovia, the Arverni's hill town. A surprise attack on the camps below the walls succeeded, but the legionaries pressed on against orders up to the walls themselves, where the Gauls came back on them; Caesar lost 46 centurions and 700 men, and gave up the siege, his only defeat by Vercingetorix.");
+export const lutetia = planned("lutetia", "Lutetia", "52 BC", GAL,
+  "Caesar's lieutenant Labienus, sent against the Parisii with four legions, found the aged Camulogenus waiting behind the marshes at Lutetia. He crossed the Seine by night, with his boats making feints up and down the river, and beat the Gauls on the plain; Camulogenus died with his men.");
+export const alesia = planned("alesia", "Alesia", "September 52 BC", GAL,
+  "Caesar penned Vercingetorix and some 80,000 men in Alesia behind eleven miles of ditches, ramparts and towers, then built a second ring facing out. A relieving army said to be a quarter of a million strong came, and for days the Gauls attacked both lines at once, until Caesar's cavalry came round behind them. Vercingetorix surrendered, and Gaul's resistance was broken.");
+alesia.art = { src: "/art/lionel-royer-vercingetorix-throwing-down-his-weapons-at-the-feet-of-julius-caesar-960.jpg", title: "Vercingetorix Throws Down His Arms at the Feet of Julius Caesar", artist: "Lionel Royer", date: "1899", page: C + "Lionel_Royer_-_Vercingetorix_Throwing_down_His_Weapons_at_the_feet_of_Julius_Caesar.jpg" };
+export const uxellodunum = planned("uxellodunum", "Siege of Uxellodunum", "51 BC", GAL,
+  "The last holdouts of the revolt shut themselves up in the cliff-top town of Uxellodunum, with a great store of grain. Caesar cut them off from the river with archers and slingers, then tunnelled to their spring and drained it; they surrendered thinking the gods had dried it, and he cut off the hands of every man who had borne arms.");
+
+// Arthurian Britain (Once and Future King): the years are the chronicles' (the Anglo-Saxon Chronicle, the Annales
+// Cambriae, Gildas and Bede), and the Arthurian battles may be legend
+const ART = "arthurian-britain";
+
+export const alleluia = planned("alleluia", "The Alleluia Victory", "c. 429", ART,
+  "Bishop Germanus of Auxerre, come to Britain to fight heresy, led a British army against a raid of Picts and Saxons. He hid it in a valley and had his men shout Alleluia three times as the raiders came on; the echo from the hills made them think a great host was upon them, and they fled without a blow, many drowning in a river.");
+export const aylesford = planned("aylesford", "Aylesford", "455", ART,
+  "Hengist and Horsa, brought over by Vortigern to fight the Picts, turned on him and fought the Britons at Aegelesthrep on the Medway, by the chronicle's account. Horsa was killed, and Hengist took the kingdom of Kent with his son Aesc.");
+export const crayford = planned("crayford", "Crayford", "456", ART,
+  "At Crecganford, the chronicle says, Hengist and Aesc killed 4,000 Britons, who abandoned Kent and fled to London in great fear.");
+export const pevensey = planned("pevensey", "Andredes ceaster", "491", ART,
+  "Aelle of the South Saxons and his son Cissa besieged the Britons in the old Saxon Shore fort of Anderitum at Pevensey and killed every one of them, the chronicle says, so that not a single Briton was left.");
+export const badon = planned("badon", "Mount Badon", "c. 500", ART,
+  "The Britons' great victory, fought in the year he was born, Gildas says, and the Saxons held off ever since. He names no general; later writers make it the last of Arthur's twelve battles, in which he carried the cross of Christ on his shoulders, says the Annales Cambriae, and killed 960 men in a single charge, says the Historia Brittonum. No one knows where it was.");
+export const charford = planned("charford", "Cerdicesford", "519", ART,
+  "Cerdic and Cynric, the founders of the West Saxons, beat the Britons at Cerdicesford, said to be Charford on the Avon, and from that day, the chronicle says, ruled the kingdom of the West Saxons.");
+export const camlann = planned("camlann", "Camlann", "537", ART,
+  "The strife of Camlann, in which Arthur and Medraut fell, says the Annales Cambriae, in a single line. The later romances make Mordred his traitor nephew, who seized the kingdom and the queen while Arthur was overseas, and their last battle the end of the Round Table.");
+camlann.art = { src: "/art/battle-between-king-arthur-and-sir-mordred-by-william-hatherell-960.jpg", title: "The Battle Between King Arthur and Sir Mordred", artist: "William Hatherell", page: C + "Battle_Between_King_Arthur_and_Sir_Mordred_by_William_Hatherell.jpg" };
+
+// The Wars of the Roses (The Wars of the Roses)
+const WOR = "wars-of-the-roses";
+
+export const stAlbans1455 = planned("st-albans-1455", "First St Albans", "22 May 1455", WOR,
+  "Richard of York and the Nevilles, Salisbury and his son Warwick, marched on the king at St Albans to rid him of the Duke of Somerset. While York's men attacked the barricades, Warwick led his through the back gardens into the market place and took the royal household in the rear. Somerset died fighting, Henry VI was wounded by an arrow in the neck, and York took him back to London in his keeping.");
+export const bloreHeath = planned("blore-heath", "Blore Heath", "23 September 1459", WOR,
+  "Lord Audley was sent with a Lancastrian army to stop Salisbury joining York at Ludlow. Salisbury drew up behind a brook on the heath and drew Audley's knights into charging him across it; they were cut down twice, Audley was killed, and Salisbury marched on.");
+export const northampton = planned("northampton", "Northampton", "10 July 1460", WOR,
+  "The Yorkist earls, back from exile in Calais, found the king entrenched by the Nene with guns. Rain drowned the guns, and Lord Grey of Ruthin's men on the Lancastrian flank helped the Yorkists over the ramparts. In half an hour Buckingham and the other lords about the king were dead, and Henry was a prisoner again.");
+export const wakefield = planned("wakefield", "Wakefield", "30 December 1460", WOR,
+  "York, recognised as Henry's heir, went north against Queen Margaret's army and kept Christmas in Sandal Castle. For reasons no one knows he came out to fight a much larger force, which closed round his army; he was killed, his son Rutland cut down as he fled over Wakefield bridge, and Salisbury beheaded the next day. York's head was set on Micklegate Bar in a paper crown.");
+export const mortimersCross = planned("mortimers-cross", "Mortimer's Cross", "2 February 1461", WOR,
+  "York's eldest son Edward, eighteen years old, caught the Earls of Pembroke and Wiltshire's army of Welsh, Irish and French by the Lugg in Herefordshire. Three suns rose in the morning sky, which he told his men was the Trinity, and took the sun in splendour as his badge. He won, and Owen Tudor, the king's step-father, was beheaded at Hereford.");
+export const stAlbans1461 = planned("st-albans-1461", "Second St Albans", "17 February 1461", WOR,
+  "Warwick held the road to London north of St Albans, facing north with his guns and traps, when Margaret's army marched through the night and came at him through the town. His line was rolled up from the flank and broke; he got away with the rest, but left King Henry, found sitting under a tree, to his wife.");
+export const towton = planned("towton", "Towton", "29 March 1461", WOR,
+  "The largest and bloodiest battle ever fought in England, on Palm Sunday in a snowstorm. Edward, now proclaimed king, met Somerset's army on the plateau above the Cock Beck; the wind blew the snow in the Lancastrians' faces and carried the Yorkist arrows. After hours of slaughter Norfolk's men came up on the Yorkist right and the Lancastrians broke, many drowned or killed in the beck. Edward IV's throne was won.");
+export const hedgeleyMoor = planned("hedgeley-moor", "Hedgeley Moor", "25 April 1464", WOR,
+  "Somerset, who had made his peace with Edward and gone back to Henry, tried to stop Lord Montagu on his way to bring the Scots' envoys south. The Lancastrian wings melted away; Sir Ralph Percy fought on with his household and was killed, at the place still called Percy's Leap.");
+export const hexham = planned("hexham", "Hexham", "15 May 1464", WOR,
+  "Montagu marched on Somerset's camp by the Devil's Water and broke it in a short fight, most of the Lancastrians running before blows were struck. Somerset was beheaded that day, and the other Lancastrian leaders over the following weeks; Henry VI, in hiding, was taken a year later.");
+export const edgcote = planned("edgcote", "Edgcote", "26 July 1469", WOR,
+  "Warwick, fallen out with Edward, raised the north under the name of Robin of Redesdale. The Earl of Pembroke's Welsh army met the rebels at Edgcote, without its archers, who had marched off with the Earl of Devon after a quarrel over lodgings; when Warwick's vanguard came up the Welsh broke. Pembroke was beheaded, and Edward was Warwick's prisoner for a time.");
+export const losecoatField = planned("losecoat-field", "Losecoat Field", "12 March 1470", WOR,
+  "Sir Robert Welles's Lincolnshire rising, stirred up by Warwick and Clarence, was broken in moments by Edward's guns at Empingham. The rebels threw away their coats in the rout to hide whose livery they wore, it is said, and evidence of Warwick's part in it was found on the field, sending him and Clarence into exile in France.");
+export const barnet = planned("barnet", "Barnet", "14 April 1471", WOR,
+  "Edward came back from exile and met Warwick, now fighting for Henry, north of Barnet on Easter Sunday in fog. The lines were offset, each overlapping the other's left; Oxford's Lancastrians broke Hastings's wing and came back in the fog to be shot at by their own side, whose cry of treason ran down the line. Warwick was killed as he made for his horse.");
+barnet.art = { src: "/art/ms-ghent-battle-of-barnet-960.jpg", title: "The Battle of Barnet", artist: "unknown, from the Ghent manuscript of the Arrivall", date: "late 15th century", page: C + "MS_Ghent_-_Battle_of_Barnet.jpg", focus: "center 60%" };
+export const tewkesbury = planned("tewkesbury", "Tewkesbury", "4 May 1471", WOR,
+  "Margaret of Anjou landed the day of Barnet and marched for Wales, but Edward caught her army at Tewkesbury before it could cross the Severn. Somerset's flank attack through the lanes was beaten off, he came back and killed Lord Wenlock for failing to support him, it is said, and the Lancastrian line collapsed. Henry's son Edward, Prince of Wales, was killed, and Henry died in the Tower within weeks.");
+tewkesbury.art = { src: "/art/ms-ghent-battle-of-tewkesbury-960.jpg", title: "The Battle of Tewkesbury", artist: "unknown, from the Ghent manuscript of the Arrivall", date: "late 15th century", page: C + "MS_Ghent_-_Battle_of_Tewkesbury.jpg", focus: "center 55%" };
+export const bosworth = planned("bosworth", "Bosworth", "22 August 1485", WOR,
+  "Henry Tudor landed in Wales with French mercenaries and marched on Richard III, who had taken the throne from his nephews. Northumberland's men in Richard's rear never moved, and the Stanleys watched from the side. Richard charged Henry's bodyguard to end it, and when Sir William Stanley's men rode in against him he was killed, the last English king to die in battle.");
+bosworth.art = { src: "/art/james-doyle-battle-of-bosworth-960.jpg", title: "The Battle of Bosworth, 1485", artist: "James William Edmund Doyle", date: "1864", page: C + "James_Doyle%27s_Battle_of_Bosworth.jpg" };
+export const stokeField = planned("stoke-field", "Stoke Field", "16 June 1487", WOR,
+  "The Earl of Lincoln crowned the boy Lambert Simnel in Dublin as Edward VI, and crossed with Irish kerns and 2,000 German mercenaries under Martin Schwartz. They attacked Henry VII's vanguard on the ridge above the Trent; the Germans fought hard, but the unarmoured Irish were shot down, and Lincoln and Schwartz were killed. It was the last battle of the wars.");
