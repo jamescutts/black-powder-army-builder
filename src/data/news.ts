@@ -28,6 +28,17 @@ export interface NewsItem {
 
 export const NEWS: NewsItem[] = [
   {
+    id: "great-northern-war",
+    date: "2026-12-20",
+    kind: "Battles",
+    title: "The Great Northern War",
+    short: "23 battles, from Narva to Stresow",
+    summary:
+      "Charles XII's war against Russia, Saxony, Poland and Denmark: 23 battles, from Narva and Kliszów to Poltava, Gadebusch and Stresow, with the forces of almost every side, from the orders of battle, on The Last Argument of Kings' lists, the Saxons, Danes, Poles and Prussians on the Austrian list under their own flags. New among them are Saladen, Poniec, Warsaw, Veprik and Pälkäne.",
+    href: campaignHref("great-northern-war"),
+    art: "/art/marten-s-poltava-960.jpg",
+  },
+  {
     id: "jacobite-rising",
     date: "2026-12-13",
     kind: "Battles",
