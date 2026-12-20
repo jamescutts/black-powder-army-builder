@@ -39,21 +39,464 @@
     {
       "label": "Battle of Holowczyn (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Battle_of_Holowczyn"
-    }
-  ],
-  "forces": [],
-  "toCome": [
-    {
-      "side": "Swedish",
-      "name": "Charles XII's army",
-      "summary": "12,500 Swedes engaged.",
-      "flag": "/flags/sweden.svg"
     },
     {
+      "label": "Slaget vid Holowczyn (Swedish Wikipedia)",
+      "url": "https://sv.wikipedia.org/wiki/Slaget_vid_Holowczyn"
+    },
+    {
+      "label": "Битва при Головчине (Russian Wikipedia)",
+      "url": "https://ru.wikipedia.org/wiki/Битва_при_Головчине"
+    }
+  ],
+  "forces": [
+    {
+      "id": "holowczyn-swedish",
+      "nationId": "swedish-1700",
+      "name": "Charles XII's Army",
+      "side": "Swedish",
+      "summary": "The battalions Charles XII led himself across the Vabich and its marsh before dawn, in rain and fog, wading chest-deep under fire with fascines and leather pontoons, and Rehnskiöld's squadrons who followed them over and rode into the Russian dragoons a few at a time as they got across. Bünow's guns on the bank covered them.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle, one unit to each battalion, or each regiment of horse or dragoons: a Swedish regiment of eight squadrons and a Russian one of five were each some 600 men, as strong as a battalion.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Life Guards are Swedish Guards, the regiments of the line Swedish Infantry; the cavalry regiments are Swedish Horse and the dragoons Swedish Dragoons.",
+        "Russian Wikipedia's order of battle gives both armies by brigade, with each Russian regiment's battalions; Swedish Wikipedia names the same Swedish regiments. One unit to each battalion; the Life Dragoons' four squadrons are two units, the Livregementet's six one, and the other regiments of horse had four squadrons each.",
+        "Charles XII led the foot in person, and Rehnskiöld the horse: the list's King Charles XII commands, and the cavalry's two lines are the brigades under him. The first Swedish charges were made by two squadrons of Life Dragoons and the Drabants against a whole brigade of Russian dragoons.",
+        "Bünow had 28 guns, 22 in the battery on the bank and six placed to cut Repnin off from Sheremetev: four units.",
+        "The Life Guards' four battalions and the Swedish Horse are more than the list's tenth, and the Horse outnumber the dragoons: the king kept his Guards and best horse with him in 1708."
+      ],
+      "portrait": {
+        "src": "/portraits/copy-charles-xii-nationalmuseum-17886-250.jpg",
+        "title": "Charles XII, King of Sweden",
+        "artist": "workshop of Hyacinthe Rigaud",
+        "page": "https://commons.wikimedia.org/wiki/File:Copy_Charles_XII_-_Nationalmuseum_-_17886.png",
+        "focus": "50% 18%",
+        "date": "1715"
+      },
+      "missing": [
+        {
+          "name": "The Vlach Regiment",
+          "reason": "posted at Rublevo"
+        },
+        {
+          "name": "Two squadrons of the Life Dragoons, with two guns",
+          "reason": "left at Holowczyn facing Sheremetev"
+        },
+        {
+          "name": "The rest of the army",
+          "reason": "still on the march; some 12,500 Swedes fought"
+        }
+      ],
+      "command": [
+        {
+          "unit": "lks-cinc",
+          "variant": "King Charles XII (Staff Rating 9, 1700-1718 only)",
+          "name": "Charles XII"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lks-brigade",
+          "name": "The king's column",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lks-guards",
+              "name": "Life Guards' grenadier battalion"
+            },
+            {
+              "unit": "lks-guards",
+              "name": "Life Guards' Life battalion"
+            },
+            {
+              "unit": "lks-guards",
+              "name": "Life Guards' 2nd battalion"
+            },
+            {
+              "unit": "lks-guards",
+              "name": "Life Guards' 3rd battalion"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Dalarna Regiment (2nd battalion)"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "Sparre's column",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Axel Sparre"
+          },
+          "units": [
+            {
+              "unit": "lks-infantry",
+              "name": "Dalarna Regiment (1st battalion)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Västmanland Regiment (1)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Västmanland Regiment (2)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Uppland Regiment (1)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Uppland Regiment (2)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Östergötland Regiment (1)"
+            },
+            {
+              "unit": "lks-infantry",
+              "name": "Östergötland Regiment (2)"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "Creutz's first line of horse",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Carl Gustaf Creutz"
+          },
+          "units": [
+            {
+              "unit": "lks-dragoons",
+              "name": "Life Dragoons (two squadrons)"
+            },
+            {
+              "unit": "lks-horse",
+              "name": "The Drabants",
+              "options": [
+                "determined-charge-horse",
+                "tough-fighters-horse"
+              ]
+            },
+            {
+              "unit": "lks-horse",
+              "name": "Life Regiment of Horse"
+            },
+            {
+              "unit": "lks-dragoons",
+              "name": "Life Dragoons (two more squadrons)"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "The second line of horse",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lks-horse",
+              "name": "Småland Cavalry"
+            },
+            {
+              "unit": "lks-horse",
+              "name": "Östergötland Cavalry"
+            },
+            {
+              "unit": "lks-horse",
+              "name": "Nyland Cavalry"
+            }
+          ]
+        },
+        {
+          "type": "lks-brigade",
+          "name": "Bünow's guns",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Rudolf von Bünow"
+          },
+          "units": [
+            {
+              "unit": "lks-artillery",
+              "name": "The battery on the Vabich (1)"
+            },
+            {
+              "unit": "lks-artillery",
+              "name": "The battery on the Vabich (2)"
+            },
+            {
+              "unit": "lks-artillery",
+              "name": "The battery on the Vabich (3)"
+            },
+            {
+              "unit": "lks-artillery",
+              "name": "The six guns against Sheremetev"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "holowczyn-repnin",
+      "nationId": "russian-1700",
+      "name": "Repnin's Division",
       "side": "Russian",
-      "name": "Sheremetev's, Menshikov's and Repnin's divisions",
-      "summary": "28,000 to 39,000 Russians along the river, most of whom never came into action.",
-      "flag": "/flags/russia.svg"
+      "summary": "The seventeen battalions dug in behind the Vabich below Holowczyn, cut off from Sheremetev's division by three kilometres of marsh and wood. They fired off all their ammunition at the Swedes coming out of the swamp, then left their battery and fell back through the woods; Repnin was court-martialled for it.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle, one unit to each battalion, or each regiment of horse or dragoons: a Swedish regiment of eight squadrons and a Russian one of five were each some 600 men, as strong as a battalion.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Preobrazhensky and Semyonovsky regiments are Russian Guards, the other foot Russian Infantry, who may take the list's Pike upgrade; the horse grenadiers and the General's Squadron are Horse Guards, as the list allows.",
+        "The list wants a Staff Rating 7 and a 6 among the Russian commanders, and no more than two 8s: the ratings here are for how each did, so a force may break that rule.",
+        "Russian Wikipedia's order of battle gives both armies by brigade, with each Russian regiment's battalions; Swedish Wikipedia names the same Swedish regiments. One unit to each battalion; the division was some 7,500 men.",
+        "Repnin is rated 7, and leads his own brigade: unnamed here. Schweden was killed in the fighting.",
+        "The army had 45 guns in six batteries along the river; Repnin abandoned his battery of six as the Swedes came over. Two units.",
+        "A division of foot alone has more Russian Infantry than the list's share."
+      ],
+      "missing": [
+        {
+          "name": "Rönne's relief",
+          "reason": "a dragoon and two infantry regiments Sheremetev sent, held up by the Swedish guns and the Östergötland Regiment"
+        }
+      ],
+      "command": [
+        {
+          "unit": "lkr-cinc",
+          "variant": "Poor Commander (Staff Rating 7)",
+          "name": "Anikita Repnin"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkr-brigade",
+          "name": "Repnin's brigade",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkr-infantry",
+              "name": "Grenadier Regiment (1)"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Grenadier Regiment (2)"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Tobolsk Regiment (1)"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Tobolsk Regiment (2)"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Vyatka Regiment (1)"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Vyatka Regiment (2)"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Koporye Regiment (1)"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Koporye Regiment (2)"
+            },
+            {
+              "unit": "lkr-artillery",
+              "name": "Repnin's battery of six guns"
+            }
+          ]
+        },
+        {
+          "type": "lkr-brigade",
+          "name": "Chambers's brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Ivan Chambers"
+          },
+          "units": [
+            {
+              "unit": "lkr-infantry",
+              "name": "Rostov Regiment (1)"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Rostov Regiment (2)"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Narva Regiment (1)"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Narva Regiment (2)"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Narva Regiment (3)"
+            },
+            {
+              "unit": "lkr-artillery",
+              "name": "The regimental guns"
+            }
+          ]
+        },
+        {
+          "type": "lkr-brigade",
+          "name": "Schweden's brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Wilhelm von Schweden"
+          },
+          "units": [
+            {
+              "unit": "lkr-infantry",
+              "name": "Lefort's Regiment (1)"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Lefort's Regiment (2)"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Ryazan Regiment (1)"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Ryazan Regiment (2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "holowczyn-goltz",
+      "nationId": "russian-1700",
+      "name": "Goltz's Dragoons",
+      "side": "Russian",
+      "summary": "The ten dragoon regiments and 4,000 Cossacks and Kalmyks camped south of Repnin. Ifland's brigade came up first and was broken by a handful of Swedish squadrons; Rehnskiöld, his strength growing as more crossed, beat Heinske's next and caught the Prince of Hesse-Darmstadt's before it could form.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war. The force is built from Wikipedia's order of battle, one unit to each battalion, or each regiment of horse or dragoons: a Swedish regiment of eight squadrons and a Russian one of five were each some 600 men, as strong as a battalion.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down, and the book's own for its famous generals.",
+        "The Preobrazhensky and Semyonovsky regiments are Russian Guards, the other foot Russian Infantry, who may take the list's Pike upgrade; the horse grenadiers and the General's Squadron are Horse Guards, as the list allows. The Cossacks and Kalmyks are Cossacks/Hussars.",
+        "The list wants a Staff Rating 7 and a 6 among the Russian commanders, and no more than two 8s: the ratings here are for how each did, so a force may break that rule.",
+        "Russian Wikipedia's order of battle gives both armies by brigade, with each Russian regiment's battalions; Swedish Wikipedia names the same Swedish regiments. One unit to each regiment of dragoons; the 4,000 Cossacks and Kalmyks are four. The division was some 10,000 men.",
+        "Goltz is rated 7: he fell into such disfavour that he left the Russian service. The Prince of Hesse-Darmstadt is rated 6: his brigade was surprised and broke before it formed. Accounts differ: Russian Wikipedia has Goltz withdrawing in good order.",
+        "A force of dragoons alone breaks the list's rules on infantry, and has more dragoons than its share."
+      ],
+      "command": [
+        {
+          "unit": "lkr-cinc",
+          "variant": "Poor Commander (Staff Rating 7)",
+          "name": "Heinrich von der Goltz"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkr-brigade",
+          "name": "Ifland's brigade",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Nikolai Ifland"
+          },
+          "units": [
+            {
+              "unit": "lkr-dragoons",
+              "name": "Pskov Dragoons"
+            },
+            {
+              "unit": "lkr-dragoons",
+              "name": "Tver Dragoons"
+            },
+            {
+              "unit": "lkr-dragoons",
+              "name": "Belgorod Dragoons"
+            }
+          ]
+        },
+        {
+          "type": "lkr-brigade",
+          "name": "Heinske's brigade",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Johann Christian Heinske"
+          },
+          "units": [
+            {
+              "unit": "lkr-dragoons",
+              "name": "St Petersburg Dragoons"
+            },
+            {
+              "unit": "lkr-dragoons",
+              "name": "Azov Dragoons"
+            },
+            {
+              "unit": "lkr-dragoons",
+              "name": "Ryazan Dragoons"
+            }
+          ]
+        },
+        {
+          "type": "lkr-brigade",
+          "name": "Hesse-Darmstadt's brigade",
+          "commander": {
+            "variant": "Idiot Commander (Staff Rating 6)",
+            "name": "Prince Friedrich of Hesse-Darmstadt"
+          },
+          "units": [
+            {
+              "unit": "lkr-dragoons",
+              "name": "Troitsk Dragoons"
+            },
+            {
+              "unit": "lkr-dragoons",
+              "name": "Astrakhan Dragoons"
+            },
+            {
+              "unit": "lkr-dragoons",
+              "name": "Novgorod Dragoons"
+            },
+            {
+              "unit": "lkr-dragoons",
+              "name": "Nizhny Novgorod Dragoons"
+            }
+          ]
+        },
+        {
+          "type": "lkr-brigade",
+          "name": "Cossacks and Kalmyks",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkr-cossacks",
+              "name": "Cossacks and Kalmyks (1)"
+            },
+            {
+              "unit": "lkr-cossacks",
+              "name": "Cossacks and Kalmyks (2)"
+            },
+            {
+              "unit": "lkr-cossacks",
+              "name": "Cossacks and Kalmyks (3)"
+            },
+            {
+              "unit": "lkr-cossacks",
+              "name": "Cossacks and Kalmyks (4)"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

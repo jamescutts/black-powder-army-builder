@@ -890,7 +890,130 @@ def lesnaya():
         {"label": "Swedish Uniforms in the Battle of Lesnaya (tacitus.nu)", "url": TACITUS + "lesnaya-swedes.htm"},
         {"label": "Russian Uniforms in the Battle of Lesnaya (tacitus.nu)", "url": TACITUS + "lesnaya-russians.htm"}]
 
-FORCES = {"narva": narva, "lesnaya": lesnaya, "poltava": poltava}
+
+# ─── Holowczyn, 14 July 1708 ──────────────────────────────────────────────────────────────────────────────────
+
+HOLOWCZYN_RU = ("Russian Wikipedia's order of battle gives both armies by brigade, with each Russian regiment's "
+                "battalions; Swedish Wikipedia names the same Swedish regiments.")
+
+
+def holowczyn():
+    swedes = force(
+        "holowczyn-swedish", S, "Charles XII's Army", SW,
+        "The battalions Charles XII led himself across the Vabich and its marsh before dawn, in rain and fog, wading "
+        "chest-deep under fire with fascines and leather pontoons, and Rehnskiöld's squadrons who followed them over "
+        "and rode into the Russian dragoons a few at a time as they got across. Bünow's guns on the bank covered them.",
+        general(S, "Charles XII", CHARLES),
+        [bde(S, "The king's column", None, 8, [
+            u(S.guards, "Life Guards' grenadier battalion"),
+            u(S.guards, "Life Guards' Life battalion"),
+            u(S.guards, "Life Guards' 2nd battalion"),
+            u(S.guards, "Life Guards' 3rd battalion"),
+            u(S.infantry, "Dalarna Regiment (2nd battalion)"),
+        ]),
+         bde(S, "Sparre's column", "Axel Sparre", 8, [
+             u(S.infantry, "Dalarna Regiment (1st battalion)"),
+             *many(2, S.infantry, "Västmanland Regiment"),
+             *many(2, S.infantry, "Uppland Regiment"),
+             *many(2, S.infantry, "Östergötland Regiment"),
+         ]),
+         bde(S, "Creutz's first line of horse", "Carl Gustaf Creutz", 8, [
+             u(S.dragoons, "Life Dragoons (two squadrons)"),
+             u(S.horse, "The Drabants", "determined-charge-horse", "tough-fighters-horse"),
+             u(S.horse, "Life Regiment of Horse"),
+             u(S.dragoons, "Life Dragoons (two more squadrons)"),
+         ]),
+         bde(S, "The second line of horse", None, 8, [
+             u(S.horse, "Småland Cavalry"),
+             u(S.horse, "Östergötland Cavalry"),
+             u(S.horse, "Nyland Cavalry"),
+         ]),
+         bde(S, "Bünow's guns", "Rudolf von Bünow", 8, [
+             *many(3, S.artillery, "The battery on the Vabich"),
+             u(S.artillery, "The six guns against Sheremetev"),
+         ])],
+        SWEDISH_TROOPS,
+        notes=[HOLOWCZYN_RU + " One unit to each battalion; the Life Dragoons' four squadrons are two units, the "
+               "Livregementet's six one, and the other regiments of horse had four squadrons each.",
+               "Charles XII led the foot in person, and Rehnskiöld the horse: the list's King Charles XII commands, "
+               "and the cavalry's two lines are the brigades under him. The first Swedish charges were made by two "
+               "squadrons of Life Dragoons and the Drabants against a whole brigade of Russian dragoons.",
+               "Bünow had 28 guns, 22 in the battery on the bank and six placed to cut Repnin off from Sheremetev: four "
+               "units.",
+               "The Life Guards' four battalions and the Swedish Horse are more than the list's tenth, and the Horse "
+               "outnumber the dragoons: the king kept his Guards and best horse with him in 1708."],
+        missing=[("The Vlach Regiment", "posted at Rublevo"),
+                 ("Two squadrons of the Life Dragoons, with two guns", "left at Holowczyn facing Sheremetev"),
+                 ("The rest of the army", "still on the march; some 12,500 Swedes fought")])
+
+    repnin = force(
+        "holowczyn-repnin", R, "Repnin's Division", RU,
+        "The seventeen battalions dug in behind the Vabich below Holowczyn, cut off from Sheremetev's division by "
+        "three kilometres of marsh and wood. They fired off all their ammunition at the Swedes coming out of the "
+        "swamp, then left their battery and fell back through the woods; Repnin was court-martialled for it.",
+        general(R, "Anikita Repnin", 7),
+        [bde(R, "Repnin's brigade", None, 7, [
+            *many(2, R.infantry, "Grenadier Regiment"),
+            *many(2, R.infantry, "Tobolsk Regiment"),
+            *many(2, R.infantry, "Vyatka Regiment"),
+            *many(2, R.infantry, "Koporye Regiment"),
+            u(R.artillery, "Repnin's battery of six guns"),
+        ]),
+         bde(R, "Chambers's brigade", "Ivan Chambers", 8, [
+             *many(2, R.infantry, "Rostov Regiment"),
+             *many(3, R.infantry, "Narva Regiment"),
+             u(R.artillery, "The regimental guns"),
+         ]),
+         bde(R, "Schweden's brigade", "Wilhelm von Schweden", 8, [
+             *many(2, R.infantry, "Lefort's Regiment"),
+             *many(2, R.infantry, "Ryazan Regiment"),
+         ])],
+        RUSSIAN_TROOPS,
+        notes=[HOLOWCZYN_RU + " One unit to each battalion; the division was some 7,500 men.",
+               "Repnin is rated 7, and leads his own brigade: unnamed here. Schweden was killed in the fighting.",
+               "The army had 45 guns in six batteries along the river; Repnin abandoned his battery of six as the "
+               "Swedes came over. Two units.",
+               "A division of foot alone has more Russian Infantry than the list's share."],
+        missing=[("Rönne's relief", "a dragoon and two infantry regiments Sheremetev sent, held up by the Swedish guns "
+                                    "and the Östergötland Regiment")])
+
+    goltz = force(
+        "holowczyn-goltz", R, "Goltz's Dragoons", RU,
+        "The ten dragoon regiments and 4,000 Cossacks and Kalmyks camped south of Repnin. Ifland's brigade came up "
+        "first and was broken by a handful of Swedish squadrons; Rehnskiöld, his strength growing as more crossed, "
+        "beat Heinske's next and caught the Prince of Hesse-Darmstadt's before it could form.",
+        general(R, "Heinrich von der Goltz", 7),
+        [bde(R, "Ifland's brigade", "Nikolai Ifland", 7, [
+            u(R.dragoons, "Pskov Dragoons"),
+            u(R.dragoons, "Tver Dragoons"),
+            u(R.dragoons, "Belgorod Dragoons"),
+        ]),
+         bde(R, "Heinske's brigade", "Johann Christian Heinske", 7, [
+             u(R.dragoons, "St Petersburg Dragoons"),
+             u(R.dragoons, "Azov Dragoons"),
+             u(R.dragoons, "Ryazan Dragoons"),
+         ]),
+         bde(R, "Hesse-Darmstadt's brigade", "Prince Friedrich of Hesse-Darmstadt", 6, [
+             u(R.dragoons, "Troitsk Dragoons"),
+             u(R.dragoons, "Astrakhan Dragoons"),
+             u(R.dragoons, "Novgorod Dragoons"),
+             u(R.dragoons, "Nizhny Novgorod Dragoons"),
+         ]),
+         bde(R, "Cossacks and Kalmyks", None, 7, [
+             *many(4, R.cossacks, "Cossacks and Kalmyks"),
+         ])],
+        RUSSIAN_TROOPS + " The Cossacks and Kalmyks are Cossacks/Hussars.",
+        notes=[HOLOWCZYN_RU + " One unit to each regiment of dragoons; the 4,000 Cossacks and Kalmyks are four. The "
+               "division was some 10,000 men.",
+               "Goltz is rated 7: he fell into such disfavour that he left the Russian service. The Prince of "
+               "Hesse-Darmstadt is rated 6: his brigade was surprised and broke before it formed. Accounts differ: "
+               "Russian Wikipedia has Goltz withdrawing in good order.",
+               "A force of dragoons alone breaks the list's rules on infantry, and has more dragoons than its share."])
+    return [swedes, repnin, goltz], [wiki_source("Slaget vid Holowczyn", "sv"),
+                                     wiki_source("Битва при Головчине", "ru")]
+
+
+FORCES = {"narva": narva, "holowczyn": holowczyn, "lesnaya": lesnaya, "poltava": poltava}
 
 if __name__ == "__main__":
     PUBLIC.mkdir(parents=True, exist_ok=True)
