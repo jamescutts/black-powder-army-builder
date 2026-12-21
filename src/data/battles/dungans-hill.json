@@ -1,0 +1,250 @@
+{
+  "id": "dungans-hill",
+  "name": "Dungan's Hill",
+  "date": "8 August 1647",
+  "campaign": "british-civil-wars",
+  "sides": {
+    "Parliamentarian": {
+      "commander": "Michael Jones"
+    },
+    "Confederate": {
+      "commander": "Thomas Preston"
+    }
+  },
+  "summary": "By 1647 the Confederates held all Ireland but a few enclaves, and in August Thomas Preston's Leinster army moved against Dublin while its Parliamentarian garrison under Michael Jones was away relieving Trim. Jones turned back and caught Preston at Dungan's Hill, near Summerhill. Preston, a veteran of sieges rather than battles, sent his horse along a narrow lane where they were shot down without reply, and drew up much of his foot in wheat taller than a man. Jones's horse drove off the Irish cavalry, and the foot, left alone in a walled field, were surrounded. The Highland redshanks charged through and escaped to a bog, with Preston and 2,000 or 3,000 more; the rest, who perhaps tried to surrender, were cut down. Some 3,000 died, and the Leinster army was finished.",
+  "sources": [
+    {
+      "label": "Battle of Dungan's Hill (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Dungan's_Hill"
+    }
+  ],
+  "forces": [
+    {
+      "id": "dungans-hill-parliamentarian",
+      "nationId": "anglo-scots",
+      "name": "Colonel Michael Jones's Army",
+      "side": "Parliamentarian",
+      "flag": "/flags/parliament.svg",
+      "summary": "Parliament's army from Dublin, 5,000 foot and 1,500 horse, under a former cavalry officer of the English war. Coming back from relieving Trim, it caught Preston's army strung out in a lane and among tall wheat, drove off its horse, and then surrounded its foot in a walled field.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A regiment of about 800 foot is a pike block with its two units of musketeers, and about 375 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Jones led his horse himself; its battalia commander stands for him, for him to give it orders as the army's commander.",
+        "Parliament's Dublin army is on the book's Anglo-Scots list for the Protestant armies in Ireland."
+      ],
+      "command": [
+        {
+          "unit": "tkas-overall",
+          "variant": "Michael Jones (Command Rating 8)",
+          "name": "Michael Jones"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkas-battalia",
+          "name": "The horse",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 7",
+            "name": "Under Jones himself"
+          },
+          "units": [
+            {
+              "unit": "tkas-cavalry",
+              "name": "Jones's horse (1)",
+              "options": [
+                "carbines-cavalry"
+              ]
+            },
+            {
+              "unit": "tkas-cavalry",
+              "name": "Jones's horse (2)"
+            },
+            {
+              "unit": "tkas-cavalry",
+              "name": "Jones's horse (3)"
+            },
+            {
+              "unit": "tkas-cavalry",
+              "name": "Jones's horse (4)"
+            }
+          ]
+        },
+        {
+          "type": "tkas-battalia",
+          "name": "The foot",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "The foot's commander"
+          },
+          "units": [
+            {
+              "unit": "tkas-pike",
+              "name": "The Dublin foot (1), pikes"
+            },
+            {
+              "unit": "tkas-musket",
+              "name": "The Dublin foot (1), musketeers (1)"
+            },
+            {
+              "unit": "tkas-musket",
+              "name": "The Dublin foot (1), musketeers (2)"
+            },
+            {
+              "unit": "tkas-pike",
+              "name": "The Dublin foot (2), pikes"
+            },
+            {
+              "unit": "tkas-musket",
+              "name": "The Dublin foot (2), musketeers (1)"
+            },
+            {
+              "unit": "tkas-musket",
+              "name": "The Dublin foot (2), musketeers (2)"
+            },
+            {
+              "unit": "tkas-pike",
+              "name": "Colonel Anthony Hungerford's Regiment, pikes"
+            },
+            {
+              "unit": "tkas-musket",
+              "name": "Colonel Anthony Hungerford's Regiment, musketeers (1)"
+            },
+            {
+              "unit": "tkas-musket",
+              "name": "Colonel Anthony Hungerford's Regiment, musketeers (2)"
+            },
+            {
+              "unit": "tkas-commanded",
+              "name": "Commanded musketeers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dungans-hill-confederate",
+      "nationId": "irish-confederate",
+      "name": "Thomas Preston's Leinster Army",
+      "side": "Confederate",
+      "flag": "/flags/confederate-ireland.svg",
+      "summary": "The Confederates' Leinster army, 7,000 foot and 1,000 horse, trained to fight in tercios in the Spanish manner, under a general who had defended Leuven but had never handled horse in the field. Caught on its way to Dublin, its horse were trapped in a covered lane and fled, its foot were penned in a walled field and among wheat taller than a man; only the Highland redshanks broke out to the bog, and the rest were destroyed.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A tercio of about 1,500 foot is a pike block with its two units of musketeers, and about 250 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "The redshanks had been brought to Ireland by Alasdair MacColla, but Wikipedia doesn't put him at Dungan's Hill: they fight without him or his Bodyguard.",
+        "Preston put his horse in a narrow lane and much of his foot in wheat over seven feet tall: lay out the table so they can see little and move less."
+      ],
+      "command": [
+        {
+          "unit": "tkic-overall",
+          "variant": "Thomas Preston (Command Rating 8)",
+          "name": "Thomas Preston"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkic-battalia",
+          "name": "The foot in the walled field",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "The foot's commander"
+          },
+          "units": [
+            {
+              "unit": "tkic-pike",
+              "name": "The Leinster tercios (1), pikes"
+            },
+            {
+              "unit": "tkic-musket",
+              "name": "The Leinster tercios (1), musketeers (1)"
+            },
+            {
+              "unit": "tkic-musket",
+              "name": "The Leinster tercios (1), musketeers (2)"
+            },
+            {
+              "unit": "tkic-pike",
+              "name": "The Leinster tercios (2), pikes"
+            },
+            {
+              "unit": "tkic-musket",
+              "name": "The Leinster tercios (2), musketeers (1)"
+            },
+            {
+              "unit": "tkic-musket",
+              "name": "The Leinster tercios (2), musketeers (2)"
+            },
+            {
+              "unit": "tkic-pike",
+              "name": "The Leinster tercios (3), pikes"
+            },
+            {
+              "unit": "tkic-musket",
+              "name": "The Leinster tercios (3), musketeers (1)"
+            },
+            {
+              "unit": "tkic-musket",
+              "name": "The Leinster tercios (3), musketeers (2)"
+            },
+            {
+              "unit": "tkic-medium-gun",
+              "name": "Preston's guns"
+            }
+          ]
+        },
+        {
+          "type": "tkic-battalia",
+          "name": "The foot in the wheat",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "The second line's commander"
+          },
+          "units": [
+            {
+              "unit": "tkic-pike",
+              "name": "The Leinster tercios (4), pikes"
+            },
+            {
+              "unit": "tkic-musket",
+              "name": "The Leinster tercios (4), musketeers (1)"
+            },
+            {
+              "unit": "tkic-musket",
+              "name": "The Leinster tercios (4), musketeers (2)"
+            },
+            {
+              "unit": "tkic-redshanks",
+              "name": "MacColla's Highland redshanks"
+            }
+          ]
+        },
+        {
+          "type": "tkic-battalia",
+          "name": "The horse in the lane",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 7",
+            "name": "The horse's commander"
+          },
+          "units": [
+            {
+              "unit": "tkic-cavalry",
+              "name": "The Leinster horse (1)"
+            },
+            {
+              "unit": "tkic-cavalry",
+              "name": "The Leinster horse (2)"
+            },
+            {
+              "unit": "tkic-cavalry",
+              "name": "The Leinster horse (3)"
+            },
+            {
+              "unit": "tkic-cavalry",
+              "name": "The Leinster horse (4)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

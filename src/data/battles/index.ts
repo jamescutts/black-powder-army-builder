@@ -92,6 +92,10 @@ import lostwithiel from "./lostwithiel.json";
 import langport from "./langport.json";
 import rowtonHeath from "./rowton-heath.json";
 import stowOnTheWold from "./stow-on-the-wold.json";
+import benburb from "./benburb.json";
+import dungansHill from "./dungans-hill.json";
+import rathmines from "./rathmines.json";
+import drogheda from "./drogheda.json";
 import towton from "./towton.json";
 import barnet from "./barnet.json";
 import tewkesbury from "./tewkesbury.json";
@@ -382,13 +386,9 @@ import {
   camlann,
   wakefield,
   losecoatField,
-  benburb,
-  dungansHill,
   stFagans,
   colchester1648,
   preston1648,
-  rathmines,
-  drogheda,
   carbisdale,
   dunbar1650,
   inverkeithing,
@@ -1090,13 +1090,13 @@ const allBattles: HistoricalBattle[] = [
   philiphaugh as HistoricalBattle,
   rowtonHeath as HistoricalBattle,
   stowOnTheWold as HistoricalBattle,
-  benburb,
-  dungansHill,
+  benburb as HistoricalBattle,
+  dungansHill as HistoricalBattle,
   stFagans,
   colchester1648,
   preston1648,
-  rathmines,
-  drogheda,
+  rathmines as HistoricalBattle,
+  drogheda as HistoricalBattle,
   carbisdale,
   dunbar1650,
   inverkeithing,

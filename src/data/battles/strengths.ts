@@ -23,6 +23,22 @@ export const battleStrengths: Record<string, SideStrength[]> = {
     { label: "Royalist", men: "15,000", guns: "20" },
     { label: "Parliamentarian", men: "14,700", guns: "30" },
   ],
+  benburb: [
+    { label: "Confederate", men: "5,000" },
+    { label: "Covenanter", men: "6,000", guns: "6" },
+  ],
+  "dungans-hill": [
+    { label: "Parliamentarian", men: "6,500" },
+    { label: "Confederate", men: "8,000" },
+  ],
+  rathmines: [
+    { label: "Parliamentarian", men: "5,200" },
+    { label: "Royalist", men: "11,000" },
+  ],
+  drogheda: [
+    { label: "Parliamentarian", men: "12,000", guns: "11 siege guns" },
+    { label: "Royalist", men: "2,547" },
+  ],
   newburn: [
     { label: "Covenanter", men: "20,000" },
     { label: "English", men: "5,000", guns: "8" },

@@ -1,0 +1,318 @@
+{
+  "id": "benburb",
+  "name": "Benburb",
+  "date": "5 June 1646",
+  "campaign": "british-civil-wars",
+  "sides": {
+    "Confederate": {
+      "commander": "Owen Roe O'Neill"
+    },
+    "Covenanter": {
+      "commander": "Robert Monro"
+    }
+  },
+  "summary": "The Scots army sent to Ulster after the rising of 1641 had cleared the north-east but could get no further than mid-Ulster, held by Owen Roe O'Neill's Confederate army. In 1646 Robert Monro marched into Confederate country with 6,000 men, and O'Neill, a cautious general but just paid and armed by the Papal Nuncio, chose to fight. Monro forced a long march to catch him at Benburb and drew up with the Blackwater behind him. His guns and his horse made no impression on the Irish foot, who then advanced and pushed the exhausted Scots back into a loop of the river until their formation collapsed; a volley at point-blank range and a charge with swords broke them, and thousands were cut down or drowned. The Scots were never again a threat to the Confederates, but O'Neill did not follow up his victory.",
+  "sources": [
+    {
+      "label": "Battle of Benburb (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Benburb"
+    }
+  ],
+  "forces": [
+    {
+      "id": "benburb-confederate",
+      "nationId": "irish-confederate",
+      "name": "Owen Roe O'Neill's Ulster Army",
+      "side": "Confederate",
+      "flag": "/flags/confederate-ireland.svg",
+      "summary": "The Confederates' Ulster army, newly paid and armed with muskets and powder from the Papal Nuncio, 5,000 strong, drawn up on a rise above the Blackwater with no guns at all. It held against Monro's horse, then advanced and pushed the tired Scots back into a loop of the river at push of pike, its longer pikes outreaching theirs, until Rory Maguire's foot fired a volley at point-blank range and fell on them with swords and long knives.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A regiment of about 1,000 foot is a pike block with its two units of musketeers, and about 250 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "O'Neill commanded the main body of foot himself; its battalia commander stands for him, for him to give it orders as the army's commander.",
+        "The Confederates had no guns at Benburb.",
+        "Wikipedia gives no figure for O'Neill's horse; two units are ours."
+      ],
+      "command": [
+        {
+          "unit": "tkic-overall",
+          "variant": "Owen Roe O'Neill (Command Rating 9)",
+          "name": "Owen Roe O'Neill"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkic-battalia",
+          "name": "The foot that pushed the Scots back",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Under O'Neill himself"
+          },
+          "units": [
+            {
+              "unit": "tkic-pike",
+              "name": "The Ulster foot (1), pikes",
+              "options": [
+                "reliable-pike"
+              ]
+            },
+            {
+              "unit": "tkic-musket",
+              "name": "The Ulster foot (1), musketeers (1)"
+            },
+            {
+              "unit": "tkic-musket",
+              "name": "The Ulster foot (1), musketeers (2)"
+            },
+            {
+              "unit": "tkic-pike",
+              "name": "The Ulster foot (2), pikes"
+            },
+            {
+              "unit": "tkic-musket",
+              "name": "The Ulster foot (2), musketeers (1)"
+            },
+            {
+              "unit": "tkic-musket",
+              "name": "The Ulster foot (2), musketeers (2)"
+            },
+            {
+              "unit": "tkic-pike",
+              "name": "The Ulster foot (3), pikes"
+            },
+            {
+              "unit": "tkic-musket",
+              "name": "The Ulster foot (3), musketeers (1)"
+            },
+            {
+              "unit": "tkic-musket",
+              "name": "The Ulster foot (3), musketeers (2)"
+            }
+          ]
+        },
+        {
+          "type": "tkic-battalia",
+          "name": "Maguire's foot",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Rory Maguire"
+          },
+          "units": [
+            {
+              "unit": "tkic-pike",
+              "name": "Rory Maguire's foot (1), pikes",
+              "options": [
+                "reliable-pike"
+              ]
+            },
+            {
+              "unit": "tkic-musket",
+              "name": "Rory Maguire's foot (1), musketeers (1)"
+            },
+            {
+              "unit": "tkic-musket",
+              "name": "Rory Maguire's foot (1), musketeers (2)"
+            },
+            {
+              "unit": "tkic-pike",
+              "name": "Rory Maguire's foot (2), pikes"
+            },
+            {
+              "unit": "tkic-musket",
+              "name": "Rory Maguire's foot (2), musketeers (1)"
+            },
+            {
+              "unit": "tkic-musket",
+              "name": "Rory Maguire's foot (2), musketeers (2)"
+            }
+          ]
+        },
+        {
+          "type": "tkic-battalia",
+          "name": "The horse",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 7",
+            "name": "The horse's commander"
+          },
+          "units": [
+            {
+              "unit": "tkic-cavalry",
+              "name": "The Ulster horse (1)"
+            },
+            {
+              "unit": "tkic-cavalry",
+              "name": "The Ulster horse (2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "benburb-covenanter",
+      "nationId": "anglo-scots",
+      "name": "Major-General Monro's Army",
+      "side": "Covenanter",
+      "flag": "/flags/covenanter.svg",
+      "summary": "The Scots army in Ulster with the settlers' regiments: ten regiments of foot, six Scots and four English or Anglo-Irish, 600 Ulster Protestant horse and six guns, worn out by a march of 24 kilometres to catch O'Neill. Drawn up with its back to the Blackwater, its guns did little and its horse could not break the Irish foot; then it was pushed back on itself and broke, and great numbers were cut down or drowned.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A regiment of about 500 foot is a pike block with its two units of musketeers, and about 200 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Monro commanded the Scots regiments himself; its battalia commander stands for him, for him to give it orders as the army's commander.",
+        "The list makes Scots units Bad War and Untested. Monro's men had marched 24 kilometres before the battle: players may want to begin them Shaken or tired.",
+        "Monro had six guns; the list allows three pieces."
+      ],
+      "missing": [
+        {
+          "name": "Sir Robert Stewart's Laggan Army",
+          "reason": "meant to join Monro, but nearly 30 kilometres away at Clogher on the day"
+        }
+      ],
+      "command": [
+        {
+          "unit": "tkas-overall",
+          "variant": "Major-General Robert Monro (Command Rating 8)",
+          "name": "Robert Monro"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkas-battalia",
+          "name": "The Scots regiments",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Under Monro himself"
+          },
+          "units": [
+            {
+              "unit": "tkas-pike",
+              "name": "The Scots regiments (1), pikes",
+              "options": [
+                "scots-pike"
+              ]
+            },
+            {
+              "unit": "tkas-musket",
+              "name": "The Scots regiments (1), musketeers (1)",
+              "options": [
+                "scots-musket"
+              ]
+            },
+            {
+              "unit": "tkas-musket",
+              "name": "The Scots regiments (1), musketeers (2)",
+              "options": [
+                "scots-musket"
+              ]
+            },
+            {
+              "unit": "tkas-pike",
+              "name": "The Scots regiments (2), pikes",
+              "options": [
+                "scots-pike"
+              ]
+            },
+            {
+              "unit": "tkas-musket",
+              "name": "The Scots regiments (2), musketeers (1)",
+              "options": [
+                "scots-musket"
+              ]
+            },
+            {
+              "unit": "tkas-musket",
+              "name": "The Scots regiments (2), musketeers (2)",
+              "options": [
+                "scots-musket"
+              ]
+            },
+            {
+              "unit": "tkas-pike",
+              "name": "The Scots regiments (3), pikes",
+              "options": [
+                "scots-pike"
+              ]
+            },
+            {
+              "unit": "tkas-musket",
+              "name": "The Scots regiments (3), musketeers (1)",
+              "options": [
+                "scots-musket"
+              ]
+            },
+            {
+              "unit": "tkas-musket",
+              "name": "The Scots regiments (3), musketeers (2)",
+              "options": [
+                "scots-musket"
+              ]
+            },
+            {
+              "unit": "tkas-medium-gun",
+              "name": "Monro's guns (1)"
+            }
+          ]
+        },
+        {
+          "type": "tkas-battalia",
+          "name": "The English and Anglo-Irish regiments",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "The foot's commander"
+          },
+          "units": [
+            {
+              "unit": "tkas-pike",
+              "name": "The British regiments (1), pikes"
+            },
+            {
+              "unit": "tkas-musket",
+              "name": "The British regiments (1), musketeers (1)"
+            },
+            {
+              "unit": "tkas-musket",
+              "name": "The British regiments (1), musketeers (2)"
+            },
+            {
+              "unit": "tkas-pike",
+              "name": "The British regiments (2), pikes"
+            },
+            {
+              "unit": "tkas-musket",
+              "name": "The British regiments (2), musketeers (1)"
+            },
+            {
+              "unit": "tkas-musket",
+              "name": "The British regiments (2), musketeers (2)"
+            },
+            {
+              "unit": "tkas-light-gun",
+              "name": "Monro's guns (2)"
+            }
+          ]
+        },
+        {
+          "type": "tkas-battalia",
+          "name": "The Ulster horse",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 7",
+            "name": "The horse's commander"
+          },
+          "units": [
+            {
+              "unit": "tkas-lancers",
+              "name": "The Scots lancers"
+            },
+            {
+              "unit": "tkas-cavalry",
+              "name": "The Ulster Protestant horse (1)"
+            },
+            {
+              "unit": "tkas-cavalry",
+              "name": "The Ulster Protestant horse (2)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

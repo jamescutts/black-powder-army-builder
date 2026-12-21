@@ -757,11 +757,7 @@ const BCW = "british-civil-wars";
 
 
 
-export const benburb = planned("benburb", "Benburb", "5 June 1646", BCW,
-  "Owen Roe O'Neill's Ulster army of the Irish Confederation met Major-General Robert Monro's Scots near Benburb on the Blackwater. Monro's horse could not break O'Neill's pike and shot, and then the Irish foot advanced and drove the tired Scots back into a loop of the river at push of pike; between 2,000 and 3,000 of them were killed or wounded, for some 300 of the Irish.");
 
-export const dungansHill = planned("dungans-hill", "Dungan's Hill", "8 August 1647", BCW,
-  "Thomas Preston's Leinster army of the Irish Confederation, marching on Dublin, was caught by Michael Jones's Parliamentarians near Trim. Preston's horse, trapped in a narrow lane, broke, and his foot, penned in a walled field and in wheat taller than a man, were surrounded and cut down; only the Redshanks, the Highlanders Alasdair Mac Colla had brought to Ireland, charged through and escaped into a bog.");
 
 export const stFagans = planned("st-fagans", "St Fagans", "8 May 1648", BCW,
   "The biggest battle fought in Wales, in the Second Civil War: Parliamentarian officers in South Wales, unpaid and about to be disbanded, declared for the king under Rowland Laugharne. Colonel Horton's smaller force of New Model veterans met them by St Fagans; the Welsh foot fought hard along the hedges, but Horton's horse and dragoons broke them, and some 3,000 were taken.");
@@ -779,11 +775,7 @@ preston1648.art = {
   "page": "https://commons.wikimedia.org/wiki/File:Charles_Cattermole_-_The_Battle_of_Preston_and_Walton_August_17th_1648_1877.jpg"
 };
 
-export const rathmines = planned("rathmines", "Rathmines", "2 August 1649", BCW,
-  "The Marquess of Ormond's Royalist and Confederate coalition was besieging Michael Jones's Parliamentarian garrison in Dublin. As Ormond's men pushed forward to Baggotrath Castle in the night, Jones came out against them at dawn and routed his army; Ormond lost his guns, his baggage and thousands of men, and Cromwell landed at Dublin unopposed two weeks later.");
 
-export const drogheda = planned("drogheda", "Siege of Drogheda", "3\u201311 September 1649", BCW,
-  "Cromwell's first blow in Ireland: Sir Arthur Aston's garrison refused his summons, and after his guns had breached the walls the New Model stormed the town at the third attempt. Cromwell ordered that no quarter be given; the garrison, Aston and the town's Catholic clergy were killed, and many of its people with them.");
 
 export const carbisdale = planned("carbisdale", "Carbisdale", "27 April 1650", BCW,
   "Montrose came back from exile to raise Scotland for Charles II, landing in Orkney with foreign mercenaries and Orcadian levies. At Carbisdale, waiting for the clans that never came, he was ambushed by Colonel Strachan's horse; his levies fled, many drowned in the Kyle of Sutherland, and he was betrayed days later and hanged in Edinburgh.");

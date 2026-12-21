@@ -1,0 +1,308 @@
+{
+  "id": "rathmines",
+  "name": "Rathmines",
+  "date": "2 August 1649",
+  "campaign": "british-civil-wars",
+  "sides": {
+    "Parliamentarian": {
+      "commander": "Michael Jones"
+    },
+    "Royalist": {
+      "commander": "Marquess of Ormond"
+    }
+  },
+  "summary": "In 1649 the Marquess of Ormond's alliance of Royalists and Confederates held most of Ireland, and in July it laid siege to Dublin, Parliament's last foothold, before Cromwell could land there. Michael Jones held the city with fewer than 3,000 men until Venables brought him four more regiments from Chester. Hurrying, Ormond sent Major-General Purcell in the night to occupy Baggotrath Castle, from which guns could command the harbour; Purcell was slow, and Jones attacked him at dawn, scattering his men and killing Sir William Vaughan. Jones kept going, sent his horse round Ormond's flanks and took the artillery train, and by midday Ormond's army had broken, the left without firing a shot. On 15 August Cromwell landed unopposed at Ringsend, and the conquest of Ireland began.",
+  "sources": [
+    {
+      "label": "Battle of Rathmines (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Rathmines"
+    }
+  ],
+  "forces": [
+    {
+      "id": "rathmines-parliamentarian",
+      "nationId": "anglo-scots",
+      "name": "Colonel Michael Jones's Army",
+      "side": "Parliamentarian",
+      "flag": "/flags/commonwealth-1649.svg",
+      "summary": "The Commonwealth's garrison of Dublin, reinforced from Chester by four regiments under Robert Venables to 4,000 foot and 1,200 horse, nearly all veterans. When Purcell's men came to occupy Baggotrath Castle in the night, Jones attacked them at dawn and kept going, sending his horse round the flanks of Ormond's army until it broke.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A regiment of about 800 foot is a pike block with its two units of musketeers, and about 300 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Jones led the foot himself; its battalia commander stands for him, for him to give it orders as the army's commander.",
+        "The Commonwealth's Dublin army is on the book's Anglo-Scots list for the Protestant armies in Ireland."
+      ],
+      "command": [
+        {
+          "unit": "tkas-overall",
+          "variant": "Michael Jones (Command Rating 8)",
+          "name": "Michael Jones"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkas-battalia",
+          "name": "The foot",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Under Jones himself"
+          },
+          "units": [
+            {
+              "unit": "tkas-pike",
+              "name": "The Dublin regiments (1), pikes"
+            },
+            {
+              "unit": "tkas-musket",
+              "name": "The Dublin regiments (1), musketeers (1)"
+            },
+            {
+              "unit": "tkas-musket",
+              "name": "The Dublin regiments (1), musketeers (2)"
+            },
+            {
+              "unit": "tkas-pike",
+              "name": "The Dublin regiments (2), pikes"
+            },
+            {
+              "unit": "tkas-musket",
+              "name": "The Dublin regiments (2), musketeers (1)"
+            },
+            {
+              "unit": "tkas-musket",
+              "name": "The Dublin regiments (2), musketeers (2)"
+            },
+            {
+              "unit": "tkas-commanded",
+              "name": "The party that retook Baggotrath"
+            }
+          ]
+        },
+        {
+          "type": "tkas-battalia",
+          "name": "Venables' regiments from Chester",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Colonel Robert Venables"
+          },
+          "units": [
+            {
+              "unit": "tkas-pike",
+              "name": "Venables' regiments (1), pikes"
+            },
+            {
+              "unit": "tkas-musket",
+              "name": "Venables' regiments (1), musketeers (1)"
+            },
+            {
+              "unit": "tkas-musket",
+              "name": "Venables' regiments (1), musketeers (2)"
+            },
+            {
+              "unit": "tkas-pike",
+              "name": "Venables' regiments (2), pikes"
+            },
+            {
+              "unit": "tkas-musket",
+              "name": "Venables' regiments (2), musketeers (1)"
+            },
+            {
+              "unit": "tkas-musket",
+              "name": "Venables' regiments (2), musketeers (2)"
+            }
+          ]
+        },
+        {
+          "type": "tkas-battalia",
+          "name": "The horse",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 7",
+            "name": "The horse's commander"
+          },
+          "units": [
+            {
+              "unit": "tkas-cavalry",
+              "name": "The Dublin horse (1)",
+              "options": [
+                "carbines-cavalry"
+              ]
+            },
+            {
+              "unit": "tkas-cavalry",
+              "name": "The Dublin horse (2)"
+            },
+            {
+              "unit": "tkas-cavalry",
+              "name": "The Dublin horse (3)"
+            },
+            {
+              "unit": "tkas-cavalry",
+              "name": "The Dublin horse (4)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rathmines-royalist",
+      "nationId": "ormond",
+      "name": "The Marquess of Ormond's Army",
+      "side": "Royalist",
+      "flag": "/flags/royal-standard-england-1603.svg",
+      "summary": "The army of Ormond's alliance, Royalists, Protestants of Munster and Confederate Catholics, over 11,000 men besieging Dublin, though of much poorer quality than Jones's. Purcell's 1,500 sent to Baggotrath took hours to get there and were scattered at dawn, Vaughan killed with them; then the left of the main army broke without firing a shot, and only Gifford's regiment stood for a while.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A regiment of about 1,000 foot is a pike block with its two units of musketeers, and about 400 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Ormond commanded the main army himself; its battalia commander stands for him, for him to give it orders as the army's commander.",
+        "Sir William Vaughan, the list's named commander, was killed with Purcell's men; here his horse are under Purcell.",
+        "Armstrong's horse covered Dillon's retreat to Drogheda."
+      ],
+      "missing": [
+        {
+          "name": "Viscount Dillon's 2,500",
+          "reason": "investing Dublin from the north side of the Liffey"
+        }
+      ],
+      "command": [
+        {
+          "unit": "tkor-overall",
+          "variant": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "name": "Marquess of Ormond"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkor-battalia",
+          "name": "Purcell's men at Baggotrath",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Major-General Patrick Purcell"
+          },
+          "units": [
+            {
+              "unit": "tkor-pike",
+              "name": "Purcell's foot, pikes"
+            },
+            {
+              "unit": "tkor-musket",
+              "name": "Purcell's foot, musketeers (1)"
+            },
+            {
+              "unit": "tkor-musket",
+              "name": "Purcell's foot, musketeers (2)"
+            },
+            {
+              "unit": "tkor-cavalry",
+              "name": "Vaughan's horse"
+            }
+          ]
+        },
+        {
+          "type": "tkor-battalia",
+          "name": "The left of the main army",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "The left's commander"
+          },
+          "units": [
+            {
+              "unit": "tkor-pike",
+              "name": "The alliance foot (1), pikes"
+            },
+            {
+              "unit": "tkor-musket",
+              "name": "The alliance foot (1), musketeers (1)"
+            },
+            {
+              "unit": "tkor-musket",
+              "name": "The alliance foot (1), musketeers (2)"
+            },
+            {
+              "unit": "tkor-pike",
+              "name": "The alliance foot (2), pikes"
+            },
+            {
+              "unit": "tkor-musket",
+              "name": "The alliance foot (2), musketeers (1)"
+            },
+            {
+              "unit": "tkor-musket",
+              "name": "The alliance foot (2), musketeers (2)"
+            },
+            {
+              "unit": "tkor-tories",
+              "name": "Irish irregulars"
+            }
+          ]
+        },
+        {
+          "type": "tkor-battalia",
+          "name": "The main army",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Under Ormond himself"
+          },
+          "units": [
+            {
+              "unit": "tkor-pike",
+              "name": "Colonel John Gifford's Regiment, pikes",
+              "options": [
+                "tough-fighters-pike"
+              ]
+            },
+            {
+              "unit": "tkor-musket",
+              "name": "Colonel John Gifford's Regiment, musketeers (1)"
+            },
+            {
+              "unit": "tkor-musket",
+              "name": "Colonel John Gifford's Regiment, musketeers (2)"
+            },
+            {
+              "unit": "tkor-pike",
+              "name": "The alliance foot (3), pikes"
+            },
+            {
+              "unit": "tkor-musket",
+              "name": "The alliance foot (3), musketeers (1)"
+            },
+            {
+              "unit": "tkor-musket",
+              "name": "The alliance foot (3), musketeers (2)"
+            },
+            {
+              "unit": "tkor-medium-gun",
+              "name": "The artillery train"
+            },
+            {
+              "unit": "tkor-cavalry",
+              "name": "The alliance horse (1)"
+            },
+            {
+              "unit": "tkor-cavalry",
+              "name": "The alliance horse (2)"
+            }
+          ]
+        },
+        {
+          "type": "tkor-battalia",
+          "name": "Armstrong's horse",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 7",
+            "name": "Sir Thomas Armstrong"
+          },
+          "units": [
+            {
+              "unit": "tkor-cavalry",
+              "name": "Sir Thomas Armstrong's horse (1)"
+            },
+            {
+              "unit": "tkor-cavalry",
+              "name": "Sir Thomas Armstrong's horse (2)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

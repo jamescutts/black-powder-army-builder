@@ -24,6 +24,8 @@ PARLIAMENT = "/flags/parliament.svg"
 ROYAL = "/flags/royal-standard-england-1603.svg"
 COVENANT = "/flags/covenanter.svg"
 ROYAL_SCOTS = "/flags/royal-banner-scotland.svg"
+CONFEDERATE = "/flags/confederate-ireland.svg"
+COMMONWEALTH = "/flags/commonwealth-1649.svg"
 
 INF = "Infantry/Artillery Commander, Command Rating 8"
 CAV = "Cavalry Commander, Command Rating 8"
@@ -2772,8 +2774,317 @@ def stow_on_the_wold():
         [royalist, parliament])
 
 
+# ─── Ireland, 1646-49 ─────────────────────────────────────────────────────────────────────────────────────────
+
+IC = "Confederate"
+
+
+def benburb():
+    k = "tkic"
+    irish = force(
+        "benburb-confederate", "irish-confederate", "Owen Roe O'Neill's Ulster Army", IC,
+        "The Confederates' Ulster army, newly paid and armed with muskets and powder from the Papal Nuncio, "
+        "5,000 strong, drawn up on a rise above the Blackwater with no guns at all. It held against Monro's horse, "
+        "then advanced and pushed the tired Scots back into a loop of the river at push of pike, its longer pikes "
+        "outreaching theirs, until Rory Maguire's foot fired a volley at point-blank range and fell on them with "
+        "swords and long knives.",
+        "A regiment of about 1,000 foot is a pike block with its two units of musketeers, and about 250 horse a "
+        "unit of horse.",
+        (f"{k}-overall", "Owen Roe O'Neill (Command Rating 9)", "Owen Roe O'Neill"),
+        [battalia(k, "The foot that pushed the Scots back", "Under O'Neill himself", INF, [
+            *regiment(f"{k}-pike", f"{k}-musket", "The Ulster foot (1)", ("reliable-pike",)),
+            *regiment(f"{k}-pike", f"{k}-musket", "The Ulster foot (2)"),
+            *regiment(f"{k}-pike", f"{k}-musket", "The Ulster foot (3)"),
+        ]),
+         battalia(k, "Maguire's foot", "Rory Maguire", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "Rory Maguire's foot (1)", ("reliable-pike",)),
+             *regiment(f"{k}-pike", f"{k}-musket", "Rory Maguire's foot (2)"),
+         ]),
+         battalia(k, "The horse", "The horse's commander", "Cavalry Commander, Command Rating 7", [
+             u(f"{k}-cavalry", "The Ulster horse (1)"),
+             u(f"{k}-cavalry", "The Ulster horse (2)"),
+         ])],
+        flag=CONFEDERATE,
+        notes=["O'Neill commanded the main body of foot himself; its battalia commander stands for him, for him to "
+               "give it orders as the army's commander.",
+               "The Confederates had no guns at Benburb.",
+               "Wikipedia gives no figure for O'Neill's horse; two units are ours."])
+    k = "tkas"
+    scots = force(
+        "benburb-covenanter", "anglo-scots", "Major-General Monro's Army", CV,
+        "The Scots army in Ulster with the settlers' regiments: ten regiments of foot, six Scots and four English "
+        "or Anglo-Irish, 600 Ulster Protestant horse and six guns, worn out by a march of 24 kilometres to catch "
+        "O'Neill. Drawn up with its back to the Blackwater, its guns did little and its horse could not break the "
+        "Irish foot; then it was pushed back on itself and broke, and great numbers were cut down or drowned.",
+        "A regiment of about 500 foot is a pike block with its two units of musketeers, and about 200 horse a "
+        "unit of horse.",
+        (f"{k}-overall", "Major-General Robert Monro (Command Rating 8)", "Robert Monro"),
+        [battalia(k, "The Scots regiments", "Under Monro himself", INF, [
+            *regiment(f"{k}-pike", f"{k}-musket", "The Scots regiments (1)", ("scots-pike",), ("scots-musket",)),
+            *regiment(f"{k}-pike", f"{k}-musket", "The Scots regiments (2)", ("scots-pike",), ("scots-musket",)),
+            *regiment(f"{k}-pike", f"{k}-musket", "The Scots regiments (3)", ("scots-pike",), ("scots-musket",)),
+            u(f"{k}-medium-gun", "Monro's guns (1)"),
+        ]),
+         battalia(k, "The English and Anglo-Irish regiments", "The foot's commander", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "The British regiments (1)"),
+             *regiment(f"{k}-pike", f"{k}-musket", "The British regiments (2)"),
+             u(f"{k}-light-gun", "Monro's guns (2)"),
+         ]),
+         battalia(k, "The Ulster horse", "The horse's commander", "Cavalry Commander, Command Rating 7", [
+             u(f"{k}-lancers", "The Scots lancers"),
+             u(f"{k}-cavalry", "The Ulster Protestant horse (1)"),
+             u(f"{k}-cavalry", "The Ulster Protestant horse (2)"),
+         ])],
+        flag=COVENANT,
+        notes=["Monro commanded the Scots regiments himself; its battalia commander stands for him, for him to "
+               "give it orders as the army's commander.",
+               "The list makes Scots units Bad War and Untested. Monro's men had marched 24 kilometres before the "
+               "battle: players may want to begin them Shaken or tired.",
+               "Monro had six guns; the list allows three pieces."],
+        missing=[("Sir Robert Stewart's Laggan Army", "meant to join Monro, but nearly 30 kilometres away at "
+                  "Clogher on the day")])
+    return battle(
+        "benburb", "Benburb", "5 June 1646", ["Battle of Benburb"], None,
+        {IC: "Owen Roe O'Neill", CV: "Robert Monro"},
+        "The Scots army sent to Ulster after the rising of 1641 had cleared the north-east but could get no "
+        "further than mid-Ulster, held by Owen Roe O'Neill's Confederate army. In 1646 Robert Monro marched into "
+        "Confederate country with 6,000 men, and O'Neill, a cautious general but just paid and armed by the Papal "
+        "Nuncio, chose to fight. Monro forced a long march to catch him at Benburb and drew up with the Blackwater "
+        "behind him. His guns and his horse made no impression on the Irish foot, who then advanced and pushed the "
+        "exhausted Scots back into a loop of the river until their formation collapsed; a volley at point-blank "
+        "range and a charge with swords broke them, and thousands were cut down or drowned. The Scots were never "
+        "again a threat to the Confederates, but O'Neill did not follow up his victory.",
+        [irish, scots])
+
+
+def dungans_hill():
+    k = "tkas"
+    jones = force(
+        "dungans-hill-parliamentarian", "anglo-scots", "Colonel Michael Jones's Army", P,
+        "Parliament's army from Dublin, 5,000 foot and 1,500 horse, under a former cavalry officer of the English "
+        "war. Coming back from relieving Trim, it caught Preston's army strung out in a lane and among tall wheat, "
+        "drove off its horse, and then surrounded its foot in a walled field.",
+        "A regiment of about 800 foot is a pike block with its two units of musketeers, and about 375 horse a "
+        "unit of horse.",
+        (f"{k}-overall", "Michael Jones (Command Rating 8)", "Michael Jones"),
+        [battalia(k, "The horse", "Under Jones himself", "Cavalry Commander, Command Rating 7", [
+            u(f"{k}-cavalry", "Jones's horse (1)", "carbines-cavalry"),
+            u(f"{k}-cavalry", "Jones's horse (2)"),
+            u(f"{k}-cavalry", "Jones's horse (3)"),
+            u(f"{k}-cavalry", "Jones's horse (4)"),
+        ]),
+         battalia(k, "The foot", "The foot's commander", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "The Dublin foot (1)"),
+             *regiment(f"{k}-pike", f"{k}-musket", "The Dublin foot (2)"),
+             *regiment(f"{k}-pike", f"{k}-musket", "Colonel Anthony Hungerford's Regiment"),
+             u(f"{k}-commanded", "Commanded musketeers"),
+         ])],
+        flag=PARLIAMENT,
+        notes=["Jones led his horse himself; its battalia commander stands for him, for him to give it orders as "
+               "the army's commander.",
+               "Parliament's Dublin army is on the book's Anglo-Scots list for the Protestant armies in Ireland."])
+    k = "tkic"
+    preston = force(
+        "dungans-hill-confederate", "irish-confederate", "Thomas Preston's Leinster Army", IC,
+        "The Confederates' Leinster army, 7,000 foot and 1,000 horse, trained to fight in tercios in the Spanish "
+        "manner, under a general who had defended Leuven but had never handled horse in the field. Caught on its "
+        "way to Dublin, its horse were trapped in a covered lane and fled, its foot were penned in a walled field "
+        "and among wheat taller than a man; only the Highland redshanks broke out to the bog, and the rest were "
+        "destroyed.",
+        "A tercio of about 1,500 foot is a pike block with its two units of musketeers, and about 250 horse a "
+        "unit of horse.",
+        (f"{k}-overall", "Thomas Preston (Command Rating 8)", "Thomas Preston"),
+        [battalia(k, "The foot in the walled field", "The foot's commander", INF, [
+            *regiment(f"{k}-pike", f"{k}-musket", "The Leinster tercios (1)"),
+            *regiment(f"{k}-pike", f"{k}-musket", "The Leinster tercios (2)"),
+            *regiment(f"{k}-pike", f"{k}-musket", "The Leinster tercios (3)"),
+            u(f"{k}-medium-gun", "Preston's guns"),
+        ]),
+         battalia(k, "The foot in the wheat", "The second line's commander", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "The Leinster tercios (4)"),
+             u(f"{k}-redshanks", "MacColla's Highland redshanks"),
+         ]),
+         battalia(k, "The horse in the lane", "The horse's commander", "Cavalry Commander, Command Rating 7", [
+             u(f"{k}-cavalry", "The Leinster horse (1)"),
+             u(f"{k}-cavalry", "The Leinster horse (2)"),
+             u(f"{k}-cavalry", "The Leinster horse (3)"),
+             u(f"{k}-cavalry", "The Leinster horse (4)"),
+         ])],
+        flag=CONFEDERATE,
+        notes=["The redshanks had been brought to Ireland by Alasdair MacColla, but Wikipedia doesn't put him at "
+               "Dungan's Hill: they fight without him or his Bodyguard.",
+               "Preston put his horse in a narrow lane and much of his foot in wheat over seven feet tall: lay "
+               "out the table so they can see little and move less."])
+    return battle(
+        "dungans-hill", "Dungan's Hill", "8 August 1647", ["Battle of Dungan's Hill"], None,
+        {P: "Michael Jones", IC: "Thomas Preston"},
+        "By 1647 the Confederates held all Ireland but a few enclaves, and in August Thomas Preston's Leinster "
+        "army moved against Dublin while its Parliamentarian garrison under Michael Jones was away relieving Trim. "
+        "Jones turned back and caught Preston at Dungan's Hill, near Summerhill. Preston, a veteran of sieges "
+        "rather than battles, sent his horse along a narrow lane where they were shot down without reply, and "
+        "drew up much of his foot in wheat taller than a man. Jones's horse drove off the Irish cavalry, and the "
+        "foot, left alone in a walled field, were surrounded. The Highland redshanks charged through and escaped "
+        "to a bog, with Preston and 2,000 or 3,000 more; the rest, who perhaps tried to surrender, were cut down. "
+        "Some 3,000 died, and the Leinster army was finished.",
+        [jones, preston])
+
+
+def rathmines():
+    k = "tkas"
+    jones = force(
+        "rathmines-parliamentarian", "anglo-scots", "Colonel Michael Jones's Army", P,
+        "The Commonwealth's garrison of Dublin, reinforced from Chester by four regiments under Robert Venables to "
+        "4,000 foot and 1,200 horse, nearly all veterans. When Purcell's men came to occupy Baggotrath Castle in "
+        "the night, Jones attacked them at dawn and kept going, sending his horse round the flanks of Ormond's "
+        "army until it broke.",
+        "A regiment of about 800 foot is a pike block with its two units of musketeers, and about 300 horse a "
+        "unit of horse.",
+        (f"{k}-overall", "Michael Jones (Command Rating 8)", "Michael Jones"),
+        [battalia(k, "The foot", "Under Jones himself", INF, [
+            *regiment(f"{k}-pike", f"{k}-musket", "The Dublin regiments (1)"),
+            *regiment(f"{k}-pike", f"{k}-musket", "The Dublin regiments (2)"),
+            u(f"{k}-commanded", "The party that retook Baggotrath"),
+        ]),
+         battalia(k, "Venables' regiments from Chester", "Colonel Robert Venables", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "Venables' regiments (1)"),
+             *regiment(f"{k}-pike", f"{k}-musket", "Venables' regiments (2)"),
+         ]),
+         battalia(k, "The horse", "The horse's commander", "Cavalry Commander, Command Rating 7", [
+             u(f"{k}-cavalry", "The Dublin horse (1)", "carbines-cavalry"),
+             u(f"{k}-cavalry", "The Dublin horse (2)"),
+             u(f"{k}-cavalry", "The Dublin horse (3)"),
+             u(f"{k}-cavalry", "The Dublin horse (4)"),
+         ])],
+        flag=COMMONWEALTH,
+        notes=["Jones led the foot himself; its battalia commander stands for him, for him to give it orders as "
+               "the army's commander.",
+               "The Commonwealth's Dublin army is on the book's Anglo-Scots list for the Protestant armies in "
+               "Ireland."])
+    k = "tkor"
+    ormond = force(
+        "rathmines-royalist", "ormond", "The Marquess of Ormond's Army", R,
+        "The army of Ormond's alliance, Royalists, Protestants of Munster and Confederate Catholics, over 11,000 "
+        "men besieging Dublin, though of much poorer quality than Jones's. Purcell's 1,500 sent to Baggotrath "
+        "took hours to get there and were scattered at dawn, Vaughan killed with them; then the left of the main "
+        "army broke without firing a shot, and only Gifford's regiment stood for a while.",
+        "A regiment of about 1,000 foot is a pike block with its two units of musketeers, and about 400 horse a "
+        "unit of horse.",
+        (f"{k}-overall", ROLLED, "Marquess of Ormond"),
+        [battalia(k, "Purcell's men at Baggotrath", "Major-General Patrick Purcell", INF, [
+            *regiment(f"{k}-pike", f"{k}-musket", "Purcell's foot"),
+            u(f"{k}-cavalry", "Vaughan's horse"),
+        ]),
+         battalia(k, "The left of the main army", "The left's commander", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "The alliance foot (1)"),
+             *regiment(f"{k}-pike", f"{k}-musket", "The alliance foot (2)"),
+             u(f"{k}-tories", "Irish irregulars"),
+         ]),
+         battalia(k, "The main army", "Under Ormond himself", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "Colonel John Gifford's Regiment", ("tough-fighters-pike",)),
+             *regiment(f"{k}-pike", f"{k}-musket", "The alliance foot (3)"),
+             u(f"{k}-medium-gun", "The artillery train"),
+             u(f"{k}-cavalry", "The alliance horse (1)"),
+             u(f"{k}-cavalry", "The alliance horse (2)"),
+         ]),
+         battalia(k, "Armstrong's horse", "Sir Thomas Armstrong", "Cavalry Commander, Command Rating 7", [
+             u(f"{k}-cavalry", "Sir Thomas Armstrong's horse (1)"),
+             u(f"{k}-cavalry", "Sir Thomas Armstrong's horse (2)"),
+         ])],
+        flag=ROYAL,
+        notes=["Ormond commanded the main army himself; its battalia commander stands for him, for him to give it "
+               "orders as the army's commander.",
+               "Sir William Vaughan, the list's named commander, was killed with Purcell's men; here his horse are "
+               "under Purcell.",
+               "Armstrong's horse covered Dillon's retreat to Drogheda."],
+        missing=[("Viscount Dillon's 2,500", "investing Dublin from the north side of the Liffey")])
+    return battle(
+        "rathmines", "Rathmines", "2 August 1649", ["Battle of Rathmines"], None,
+        {P: "Michael Jones", R: "Marquess of Ormond"},
+        "In 1649 the Marquess of Ormond's alliance of Royalists and Confederates held most of Ireland, and in "
+        "July it laid siege to Dublin, Parliament's last foothold, before Cromwell could land there. Michael Jones "
+        "held the city with fewer than 3,000 men until Venables brought him four more regiments from Chester. "
+        "Hurrying, Ormond sent Major-General Purcell in the night to occupy Baggotrath Castle, from which guns "
+        "could command the harbour; Purcell was slow, and Jones attacked him at dawn, scattering his men and "
+        "killing Sir William Vaughan. Jones kept going, sent his horse round Ormond's flanks and took the "
+        "artillery train, and by midday Ormond's army had broken, the left without firing a shot. On 15 August "
+        "Cromwell landed unopposed at Ringsend, and the conquest of Ireland began.",
+        [jones, ormond])
+
+
+def drogheda():
+    k = "tknm"
+    cromwell = force(
+        "drogheda-parliamentarian", "new-model-army", "Cromwell's Army", P,
+        "The army Cromwell brought to Ireland, about 12,000 men, with eleven heavy siege guns landed from the sea. "
+        "Its batteries opened two breaches near St Mary's church, and at five in the afternoon of 11 September "
+        "three regiments stormed them; the eastern attack was thrown back and had to be renewed with two more "
+        "regiments over the bodies of the first.",
+        "A regiment of about 1,000 foot is a pike block with its three units of musketeers.",
+        (f"{k}-overall", "Oliver Cromwell (Command Rating 9)", "Oliver Cromwell"),
+        [battalia(k, "The assault on the southern breach", "Colonel Castle", INF, [
+            *regiment(f"{k}-pike", f"{k}-musket", "Colonel Castle's Regiment", sleeves=3),
+            u(f"{k}-storming", "The storming party at the south breach", "grenades-storming"),
+        ]),
+         battalia(k, "The assault on the eastern breach", "Colonel John Hewson", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "The first wave", sleeves=3),
+             *regiment(f"{k}-pike", f"{k}-musket", "The second wave (1)", sleeves=3),
+             *regiment(f"{k}-pike", f"{k}-musket", "The second wave (2)", sleeves=3),
+             u(f"{k}-storming", "The storming party at the east breach"),
+         ]),
+         battalia(k, "The batteries by St Mary's church", "The artillery's commander", INF, [
+             u(f"{k}-siege", "The eleven siege guns"),
+             u(f"{k}-heavy-gun", "The battery's other guns"),
+         ]),
+         battalia(k, "The horse north of the Boyne", "The horse's commander", CAV, [
+             u(f"{k}-horse", "The screen of horse"),
+         ])],
+        period="late", flag=COMMONWEALTH,
+        notes=["Castle was killed at the southern breach. Hewson led the burning of St Peter's steeple; that he "
+               "led the eastern attack is ours."])
+    k = "tkor"
+    garrison = force(
+        "drogheda-royalist", "ormond", "The Garrison of Drogheda", R,
+        "Drogheda's garrison under Sir Arthur Aston: 2,221 foot in four regiments, under Colonels Byrne and Wall, "
+        "Sir Edmund Verney and Colonel Warren, and about 320 horse, short of powder and hoping for Ormond to come "
+        "to their relief. They threw back the first attack on the eastern breach; at the southern breach they "
+        "counter-attacked until Colonel Wall was killed.",
+        "A regiment of about 550 foot is a pike block with its two units of musketeers, and about 160 horse a "
+        "unit of horse.",
+        (f"{k}-overall", ROLLED, "Sir Arthur Aston"),
+        [battalia(k, "The southern breach", "Colonel Wall", INF, [
+            *regiment(f"{k}-pike", f"{k}-musket", "Colonel Wall's Regiment"),
+            *regiment(f"{k}-pike", f"{k}-musket", "Colonel Byrne's Regiment"),
+        ]),
+         battalia(k, "The eastern breach", "Sir Edmund Verney", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "Sir Edmund Verney's Regiment"),
+             *regiment(f"{k}-pike", f"{k}-musket", "Colonel Warren's Regiment"),
+         ]),
+         battalia(k, "Millmount Fort", "Under Aston himself", INF, [
+             u(f"{k}-commanded", "The men in Millmount Fort"),
+             u(f"{k}-medium-gun", "The fort's guns"),
+             u(f"{k}-cavalry", "The garrison horse (1)"),
+             u(f"{k}-cavalry", "The garrison horse (2)"),
+         ])],
+        flag=ROYAL,
+        notes=["Aston held Millmount Fort himself; its battalia commander stands for him, for him to give it "
+               "orders as the army's commander.",
+               "Which breach each regiment held, beyond Wall's at the south, is ours."])
+    return battle(
+        "drogheda", "Siege of Drogheda", "3–11 September 1649", ["Siege of Drogheda"], None,
+        {P: "Oliver Cromwell", R: "Sir Arthur Aston"},
+        "Cromwell landed at Dublin in August 1649, and needing ports to supply his army through the winter, "
+        "marched first on Drogheda, held for Ormond by Sir Arthur Aston with some 2,500 men. His siege guns came "
+        "by sea, and by 10 September they had opened two breaches in the old walls near St Mary's church. Aston "
+        "refused to surrender, hoping for relief. The next evening Cromwell's regiments stormed both breaches; "
+        "the attack in the east was beaten back and renewed, and in the south the defenders gave way when "
+        "Colonel Wall was killed. Enraged by his losses, Cromwell forbade his men to spare any in arms. About "
+        "2,000 of the garrison were killed, Aston and his men in Millmount Fort after they had surrendered, and "
+        "between 700 and 800 civilians with them.",
+        [cromwell, garrison])
+
+
 BATTLES = [newburn, powick_bridge, edgehill, braddock_down, hopton_heath, stratton, chalgrove_field, adwalton_moor, lansdown, roundway_down, bristol_1643, gloucester_1643, newbury_1643, winceby, nantwich, cheriton, cropredy_bridge,
-           marston_moor, lostwithiel, tippermuir, aberdeen_1644, inverlochy, auldearn, alford, kilsyth, philiphaugh, naseby, newbury_1644, langport, rowton_heath, stow_on_the_wold]
+           marston_moor, lostwithiel, tippermuir, aberdeen_1644, inverlochy, auldearn, alford, kilsyth, philiphaugh, naseby, newbury_1644, langport, rowton_heath, stow_on_the_wold, benburb, dungans_hill, rathmines, drogheda]
 
 
 def write(b):
