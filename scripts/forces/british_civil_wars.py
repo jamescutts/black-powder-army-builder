@@ -504,7 +504,8 @@ def naseby():
         missing=[("Pride's reserve", "a third line behind the foot, Pride's own regiment's reserve, too small to "
                                      "show")])
     return battle(
-        "naseby", "Naseby", "14 June 1645", ["Battle of Naseby", "Battle of Naseby order of battle"], None,
+        "naseby", "Naseby", "14 June 1645", ["Battle of Naseby", "Battle of Naseby order of battle"],
+        art("/art/charles-i-and-rupert-before-naseby-960.jpg", "King Charles I and Prince Rupert before the Battle of Naseby", "unknown artist", "19th century", C + "King_Charles_I_and_Prince_Rupert_before_the_Battle_of_Naseby.jpg"),
         {R: "Charles I", P: "Sir Thomas Fairfax"},
         "In the spring of 1645 Parliament put its armies together as the New Model, under Sir Thomas Fairfax with "
         "Cromwell as his general of horse. The king, having stormed Leicester, turned back towards Oxford and was "
@@ -1341,7 +1342,8 @@ def inverlochy():
                "orders as the army's commander.",
                "Argyll had hurt his arm in a fall and watched from his galley: he is not on the field.", HOME_NOTE])
     return battle(
-        "inverlochy", "Inverlochy", "2 February 1645", ["Battle of Inverlochy (1645)"], None,
+        "inverlochy", "Inverlochy", "2 February 1645", ["Battle of Inverlochy (1645)"],
+        art("/art/dy-cameron-inverlochy-960.jpg", "Inverlochy", "D. Y. Cameron", None, C + "Inverlochy_-_DPLA_-_10cab82e6c549fdf3ad1ac5c3f5fd0f8.jpg"),
         {R: "Marquis of Montrose", CV: "Sir Duncan Campbell of Auchinbreck"},
         "Over the winter of 1644 Montrose and MacColla burned and plundered the lands of Argyll himself, and at the end of "
         "January found themselves trapped in the Great Glen, with Seaforth's levies at Inverness to the north and "
@@ -1581,7 +1583,8 @@ def kilsyth():
                "Baillie's orders had to be approved by the Committee of Estates, who rode with the army: it was "
                "they who ordered the flank march."])
     return battle(
-        "kilsyth", "Kilsyth", "15 August 1645", ["Battle of Kilsyth"], None,
+        "kilsyth", "Kilsyth", "15 August 1645", ["Battle of Kilsyth"],
+        art("/art/attack-on-montroses-cavalry-kilsyth-960.jpg", "The attack on Montrose's cavalry at Kilsyth", "C. R., in James Grant's British Battles on Land and Sea", "1873", C + "The_attack_on_Montrose's_cavalry.jpg"),
         {R: "Marquis of Montrose", CV: "William Baillie"},
         "With MacColla back from the west and Aboyne's horse returned, Montrose came south over the Forth in "
         "August 1645 to strike at Baillie's army before the Earl of Lanark's levies could join it. Baillie caught "
@@ -1645,7 +1648,8 @@ def philiphaugh():
                "Wikipedia has Montrose charge 2,000 Covenanter dragoons; the list allows one unit of dragoons, so "
                "the rest are horse here."])
     return battle(
-        "philiphaugh", "Philiphaugh", "13 September 1645", ["Battle of Philiphaugh"], None,
+        "philiphaugh", "Philiphaugh", "13 September 1645", ["Battle of Philiphaugh"],
+        art("/art/cattermole-retreat-of-montrose-960.jpg", "The Retreat of Montrose", "George Cattermole", "1852", C + "The_retreat_of_Montrose_(G._Cattermole).jpg"),
         {R: "Marquis of Montrose", CV: "Sir David Leslie"},
         "After Kilsyth Montrose's army melted away: MacColla went west to fight the Campbells, the Highlanders "
         "went home, and the Gordons left in a quarrel. With barely 500 Irish musketeers and a few horse, Montrose "
@@ -1845,7 +1849,8 @@ def hopton_heath():
                "Brereton reached the heath at two in the afternoon, after Gell: both were in line when the "
                "Royalists arrived an hour later."])
     return battle(
-        "hopton-heath", "Hopton Heath", "19 March 1643", ["Battle of Hopton Heath"], None,
+        "hopton-heath", "Hopton Heath", "19 March 1643", ["Battle of Hopton Heath"],
+        art("/art/cattermole-battle-of-hopton-heath-960.jpg", "The Battle of Hopton Heath", "J. T. Willmore, after George Cattermole", "1852", C + "Battle_of_Hopton_Heath.png"),
         {R: "Earl of Northampton", P: "Sir John Gell and Sir William Brereton"},
         "In March 1643 Sir John Gell and Sir William Brereton joined forces to take Stafford, while the king sent "
         "the Earl of Northampton to hold Staffordshire, joining Henry Hastings's men at Tamworth on the way. The "
@@ -1909,7 +1914,8 @@ def chalgrove_field():
                "Stapleton arrived when the fighting was over, as most accounts have it: bring his battalia on "
                "late, or leave it off."])
     return battle(
-        "chalgrove-field", "Chalgrove Field", "18 June 1643", ["Battle of Chalgrove Field"], None,
+        "chalgrove-field", "Chalgrove Field", "18 June 1643", ["Battle of Chalgrove Field"],
+        art("/art/paget-hampden-mortally-wounded-at-chalgrove-960.jpg", "Hampden mortally wounded at Chalgrove", "Henry Marriott Paget", "c. 1909", C + "Henry_Marriott_Paget_-_Hampden_mortally_wounded_at_Chalgrove.jpg", focus="50% 35%"),
         {R: "Prince Rupert", P: "John Hampden"},
         "In June 1643 Essex's army lay around Thame, its quarters spread out. When a Scots officer, Sir John "
         "Urry, deserted to the king with news of a convoy from London and of Essex's positions, Prince Rupert left "
@@ -2273,7 +2279,8 @@ def newburn():
                "Up to half the commissioned foot may lose Freshly Raised: Astley's first body has, as the men he "
                "had trained."])
     return battle(
-        "newburn", "Newburn", "28 August 1640", ["Battle of Newburn"], None,
+        "newburn", "Newburn", "28 August 1640", ["Battle of Newburn"],
+        art("/art/passage-of-newburn-ford-960.jpg", "The Passage of Newburn Ford", "in James Grant's British Battles on Land and Sea", "1873", C + "Passage_of_Newburn_Ford.jpg"),
         {CV: "Alexander Leslie", E: "Viscount Conway"},
         "In the Second Bishops' War the Covenanters struck first: in August 1640 Alexander Leslie led some 20,000 "
         "men over the Tweed and marched on Newcastle, the source of London's coal. Lord Conway, commanding the "
@@ -2376,7 +2383,8 @@ def bristol_1643():
                "Bristol had been the base of Waller's army, and its garrison is on his list. Wikipedia gives it "
                "a hundred guns: the forts' and walls' guns stand for them."])
     return battle(
-        "bristol-1643", "Storming of Bristol", "23–26 July 1643", ["Storming of Bristol"], None,
+        "bristol-1643", "Storming of Bristol", "23–26 July 1643", ["Storming of Bristol"],
+        art("/art/cattermole-storming-of-bristol-960.jpg", "Prince Rupert at the Storming of Bristol, 1643", "George Cattermole", "1852", C + "Storming_of_Bristol,_1643_(G._Cattermole).jpg"),
         {R: "Prince Rupert", P: "Nathaniel Fiennes"},
         "After Roundway Down had destroyed Waller's army, Bristol, the second city of the kingdom, was left with a "
         "garrison of fewer than 2,000 men under Nathaniel Fiennes. Prince Rupert brought the Oxford army's foot "
@@ -2452,7 +2460,8 @@ def gloucester_1643():
                "The book has no list for Massey's garrison; it is on the list for Essex's army, which relieved it.",
                "Essex's relief army of 15,000 ended the siege without a battle on 5 September."])
     return battle(
-        "gloucester-1643", "Siege of Gloucester", "10 August – 5 September 1643", ["Siege of Gloucester"], None,
+        "gloucester-1643", "Siege of Gloucester", "10 August – 5 September 1643", ["Siege of Gloucester"],
+        art("/art/cope-train-bands-setting-out-to-relieve-gloucester-960.jpg", "Sketch for The Setting Out of the Train Bands from London to Raise the Siege of Gloucester", "Charles West Cope", None, C + "Charles_West_Cope_(1811-1890)_-_Sketch_for_'The_Setting_Out_of_the_Train_Bands_from_London_to_Raise_the_Siege_of_Gloucester'_-_WOA_6279_-_Parliamentary_Art_Collection.jpg"),
         {R: "Charles I", P: "Edward Massey"},
         "After taking Bristol the king turned on Gloucester, the last Parliamentarian stronghold in the Severn "
         "valley, expecting it to surrender. The garrison of 1,500 under Colonel Edward Massey refused, burned the "
@@ -2846,7 +2855,8 @@ def benburb():
         missing=[("Sir Robert Stewart's Laggan Army", "meant to join Monro, but nearly 30 kilometres away at "
                   "Clogher on the day")])
     return battle(
-        "benburb", "Benburb", "5 June 1646", ["Battle of Benburb"], None,
+        "benburb", "Benburb", "5 June 1646", ["Battle of Benburb"],
+        art("/art/battle-of-benburb-1877-960.jpg", "Owen Roe O'Neill's charge at Benburb", "in Thomas Clarke Luby's The Story of Ireland", "1877", C + "Painting_of_the_Battle_of_Benburb.jpg"),
         {IC: "Owen Roe O'Neill", CV: "Robert Monro"},
         "The Scots army sent to Ulster after the rising of 1641 had cleared the north-east but could get no "
         "further than mid-Ulster, held by Owen Roe O'Neill's Confederate army. In 1646 Robert Monro marched into "
@@ -3072,7 +3082,8 @@ def drogheda():
                "orders as the army's commander.",
                "Which breach each regiment held, beyond Wall's at the south, is ours."])
     return battle(
-        "drogheda", "Siege of Drogheda", "3–11 September 1649", ["Siege of Drogheda"], None,
+        "drogheda", "Siege of Drogheda", "3–11 September 1649", ["Siege of Drogheda"],
+        art("/art/cromwell-besieges-drogheda-960.jpg", "Oliver Cromwell besieges Drogheda", "unknown engraver", "17th century", C + "Oliver_Cromwell_besieges_the_Drogheda_in_1649-1650.jpg"),
         {P: "Oliver Cromwell", R: "Sir Arthur Aston"},
         "Cromwell landed at Dublin in August 1649, and needing ports to supply his army through the winter, "
         "marched first on Drogheda, held for Ormond by Sir Arthur Aston with some 2,500 men. His siege guns came "
@@ -3228,7 +3239,8 @@ def colchester_1648():
         notes=["Fairfax commanded the foot from Kent himself; its battalia commander stands for him, for him to "
                "give it orders as the army's commander."])
     return battle(
-        "colchester-1648", "Siege of Colchester", "12 June – 28 August 1648", ["Siege of Colchester"], None,
+        "colchester-1648", "Siege of Colchester", "12 June – 28 August 1648", ["Siege of Colchester"],
+        art("/art/cooper-lord-capel-at-colchester-960.jpg", "Lord Capel at the Siege of Colchester, 1648", "Abraham Cooper", None, C + "Lord_Cappell_at_the_Siege_of_Colchester_1648.jpg"),
         {R: "Earl of Norwich", P: "Sir Thomas Fairfax"},
         "In the Second Civil War, risings in Kent and Essex brought the Earl of Norwich, Sir Charles Lucas and Sir "
         "George Lisle to Colchester with some 4,000 men, meaning to raise East Anglia for the king. Fairfax, fresh "
@@ -3581,7 +3593,8 @@ def inverkeithing():
                "The English had more horse on their right than their left; how the three regiments divided is "
                "ours."])
     return battle(
-        "inverkeithing", "Inverkeithing", "20 July 1651", ["Battle of Inverkeithing"], None,
+        "inverkeithing", "Inverkeithing", "20 July 1651", ["Battle of Inverkeithing"],
+        art("/art/sir-hector-macleans-charge-inverkeithing-960.jpg", "Sir Hector Maclean's charge at Inverkeithing", "in James Grant's British Battles on Land and Sea", "1873", C + "Sir_Hector_MacLean's_charge.jpg"),
         {SC: "James Holborne", E: "John Lambert"},
         "After Dunbar the Scots held the line of the Forth at Stirling, and Cromwell could not get round them. In "
         "July 1651 the English crossed the Firth in flat-bottomed boats to North Queensferry, and over four days "
