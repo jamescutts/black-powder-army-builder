@@ -1,0 +1,223 @@
+{
+  "id": "blore-heath",
+  "name": "Blore Heath",
+  "date": "23 September 1459",
+  "campaign": "wars-of-the-roses",
+  "sides": {
+    "Yorkist": {
+      "commander": "Earl of Salisbury"
+    },
+    "Lancastrian": {
+      "commander": "Lord Audley"
+    }
+  },
+  "summary": "When war broke out again in 1459, the Earl of Salisbury marched from Yorkshire to join York at Ludlow. Queen Margaret sent Lord Audley with an army raised in Cheshire to stop him, and it waited for him on Blore Heath, behind a steep-sided brook. Salisbury, outnumbered two to one, formed up with his wagons on his flank. After an exchange of arrows he drew back his centre as though retreating, and the Lancastrian horse charged across the brook, to be caught as they scrambled up the bank. A second charge did no better; Audley led his foot across and was killed, and his army broke. Salisbury marched on to Ludlow, where the Yorkists' army fell apart a month later at Ludford Bridge.",
+  "sources": [
+    {
+      "label": "Battle of Blore Heath (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Blore_Heath"
+    }
+  ],
+  "forces": [
+    {
+      "id": "blore-heath-yorkist",
+      "nationId": "wars-of-the-roses",
+      "name": "Salisbury's Army",
+      "side": "Yorkist",
+      "period": "yorkist",
+      "flag": "/flags/rose-york.svg",
+      "summary": "Salisbury's northern retinue, marching from Middleham to join York at Ludlow, found its way barred on the heath. He drew up out of bowshot behind the brook, his wagons in a laager on his right, then pulled back his centre as if to retreat; the Lancastrian horse charged across the brook and were shot down and cut up as they climbed out of it.",
+      "notes": [
+        "Built on The Wars of the Roses' one list, which serves every side. The chronicles name each army's battles (divisions) and who led them, but rarely what was in them, so the units are ours: the lords' retinues as Households, their men-at-arms on foot as the With men-at-arms upgrade, and the rest longbowmen and billmen, at least half of the foot archers as the list asks. One unit stands for about 500 men.",
+        "Commanders the book names have its profiles for them; the rest roll their Leadership before the battle, as the list has it.",
+        "Salisbury's sons Thomas and John fought with him; they lead his second division here."
+      ],
+      "brigades": [
+        {
+          "type": "wr-division",
+          "name": "Salisbury's battle",
+          "commander": {
+            "variant": "Richard Neville, Earl of Salisbury (Yorkist, Leadership 8)",
+            "name": "Earl of Salisbury"
+          },
+          "units": [
+            {
+              "unit": "wr-household",
+              "name": "Salisbury's household",
+              "options": [
+                "men-at-arms-household"
+              ]
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Salisbury's archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Salisbury's archers (2)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Salisbury's archers (3)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Salisbury's billmen (1)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Salisbury's billmen (2)"
+            }
+          ]
+        },
+        {
+          "type": "wr-division",
+          "name": "The Neville brothers' battle",
+          "commander": {
+            "variant": "Rolled Leadership: 7 on 1, 8 on 2-5, 9 on 6",
+            "name": "Sir Thomas Neville"
+          },
+          "units": [
+            {
+              "unit": "wr-joint",
+              "name": "Sir John Neville"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The Nevilles' archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The Nevilles' archers (2)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "The Nevilles' billmen (1)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "The Nevilles' billmen (2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blore-heath-lancastrian",
+      "nationId": "wars-of-the-roses",
+      "name": "Lord Audley's Army",
+      "side": "Lancastrian",
+      "period": "lancastrian",
+      "flag": "/flags/rose-lancaster.svg",
+      "summary": "The army raised for the queen in Cheshire and Shropshire, twice the size of Salisbury's, waiting behind a hedge on the far side of the brook. Its mounted knights charged twice across the stream and were cut up; then Audley led the foot across, was killed, and the rest broke, some 500 going over to Salisbury.",
+      "notes": [
+        "Built on The Wars of the Roses' one list, which serves every side. The chronicles name each army's battles (divisions) and who led them, but rarely what was in them, so the units are ours: the lords' retinues as Households, their men-at-arms on foot as the With men-at-arms upgrade, and the rest longbowmen and billmen, at least half of the foot archers as the list asks. One unit stands for about 500 men.",
+        "Commanders the book names have its profiles for them; the rest roll their Leadership before the battle, as the list has it.",
+        "The mounted men-at-arms who charged twice across the brook are two units of Mounted men-at-arms, one more than the list allows an army of this size."
+      ],
+      "brigades": [
+        {
+          "type": "wr-division",
+          "name": "Audley's battle",
+          "commander": {
+            "variant": "Rolled Leadership: 7 on 1, 8 on 2-5, 9 on 6",
+            "name": "James Tuchet, Lord Audley"
+          },
+          "units": [
+            {
+              "unit": "wr-household",
+              "name": "Audley's retinue",
+              "options": [
+                "men-at-arms-household"
+              ]
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The Cheshire archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The Cheshire archers (2)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The Cheshire archers (3)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "The Cheshire billmen (1)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "The Cheshire billmen (2)"
+            },
+            {
+              "unit": "wr-men-at-arms",
+              "name": "The queen's knights and squires (1)"
+            },
+            {
+              "unit": "wr-men-at-arms",
+              "name": "The queen's knights and squires (2)"
+            }
+          ]
+        },
+        {
+          "type": "wr-division",
+          "name": "Dudley's battle",
+          "commander": {
+            "variant": "Rolled Leadership: 7 on 1, 8 on 2-5, 9 on 6",
+            "name": "John Sutton, Lord Dudley"
+          },
+          "units": [
+            {
+              "unit": "wr-household",
+              "name": "Dudley's retinue"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The Shropshire archers (1)",
+              "options": [
+                "levies-longbowmen"
+              ]
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The Shropshire archers (2)",
+              "options": [
+                "levies-longbowmen"
+              ]
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The Shropshire archers (3)",
+              "options": [
+                "levies-longbowmen"
+              ]
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "The Shropshire billmen (1)",
+              "options": [
+                "levies-billmen"
+              ]
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "The Shropshire billmen (2)",
+              "options": [
+                "levies-billmen"
+              ]
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "The Shropshire billmen (3)",
+              "options": [
+                "levies-billmen"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

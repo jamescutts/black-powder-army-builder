@@ -19,6 +19,38 @@ export interface SideStrength {
 
 export const battleStrengths: Record<string, SideStrength[]> = {
   // The Wars of the Roses
+  "st-albans-1455": [
+    { label: "Yorkist", men: "3,000–7,000" },
+    { label: "Lancastrian", men: "2,000" },
+  ],
+  "blore-heath": [
+    { label: "Yorkist", men: "5,000" },
+    { label: "Lancastrian", men: "10,000" },
+  ],
+  northampton: [
+    { label: "Yorkist", men: "unknown" },
+    { label: "Lancastrian", men: "5,000" },
+  ],
+  "mortimers-cross": [
+    { label: "Yorkist", men: "5,000" },
+    { label: "Lancastrian", men: "unknown" },
+  ],
+  "st-albans-1461": [
+    { label: "Lancastrian", men: "15,000" },
+    { label: "Yorkist", men: "10,000" },
+  ],
+  "hedgeley-moor": [
+    { label: "Yorkist", men: "6,000" },
+    { label: "Lancastrian", men: "5,000" },
+  ],
+  hexham: [
+    { label: "Yorkist", men: "3,000–4,000" },
+    { label: "Lancastrian", men: "unknown" },
+  ],
+  edgcote: [
+    { label: "Royal", men: "3,800–6,500", extra: "Pembroke's 3,000–5,000 and Devon's 800–1,500" },
+    { label: "Rebel", men: "3,000–5,000" },
+  ],
   towton: [
     { label: "Yorkist", men: "50,000" },
     { label: "Lancastrian", men: "50,000" },

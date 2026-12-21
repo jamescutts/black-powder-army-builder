@@ -1,0 +1,271 @@
+{
+  "id": "northampton",
+  "name": "Northampton",
+  "date": "10 July 1460",
+  "campaign": "wars-of-the-roses",
+  "sides": {
+    "Yorkist": {
+      "commander": "Earl of Warwick"
+    },
+    "Lancastrian": {
+      "commander": "Duke of Buckingham"
+    }
+  },
+  "summary": "After the rout at Ludford Bridge, Warwick, Salisbury and York's son Edward, Earl of March, fled to Calais. In June 1460 they landed in Kent and were let into London, then marched north to find the king, who had entrenched his army in the meadows south of Northampton with the river behind him and guns along the ramparts. Talks failed, and in the afternoon the Yorkists attacked through driving rain that soaked the Lancastrian powder. On the Lancastrian left Lord Grey of Ruthin's men helped them over the rampart; the defenders, unable to turn in their works, were rolled up in half an hour. Buckingham, Shrewsbury, Beaumont and Egremont were killed defending the king's tent, and Henry was taken back to London.",
+  "sources": [
+    {
+      "label": "Battle of Northampton (1460) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Northampton_(1460)"
+    }
+  ],
+  "forces": [
+    {
+      "id": "northampton-yorkist",
+      "nationId": "wars-of-the-roses",
+      "name": "The Earls' Army",
+      "side": "Yorkist",
+      "period": "yorkist",
+      "flag": "/flags/rose-york.svg",
+      "summary": "The Yorkist earls back from Calais, with the Kentishmen and Londoners who joined them: Fauconberg's vanguard, Warwick's battle and the young Earl of March's. They came on through the rain in three columns, and Warwick's men were let over the ramparts by Lord Grey's.",
+      "notes": [
+        "Built on The Wars of the Roses' one list, which serves every side. The chronicles name each army's battles (divisions) and who led them, but rarely what was in them, so the units are ours: the lords' retinues as Households, their men-at-arms on foot as the With men-at-arms upgrade, and the rest longbowmen and billmen, at least half of the foot archers as the list asks. One unit stands for about 500 men.",
+        "Commanders the book names have its profiles for them; the rest roll their Leadership before the battle, as the list has it.",
+        "Edward, Earl of March, eighteen years old and not yet king, is the book's Edward IV before Towton.",
+        "Wikipedia doesn't say which of the three earls led which column: Fauconberg had the vanguard, as he did again at Towton, and Warwick the main battle as the army's commander."
+      ],
+      "brigades": [
+        {
+          "type": "wr-division",
+          "name": "The Vaward",
+          "commander": {
+            "variant": "William Neville, Lord Fauconberg (Yorkist, Leadership 9)",
+            "name": "Lord Fauconberg"
+          },
+          "units": [
+            {
+              "unit": "wr-household",
+              "name": "Fauconberg's Calais men",
+              "options": [
+                "garrison-household"
+              ]
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Fauconberg's archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Fauconberg's archers (2)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Fauconberg's archers (3)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "The Kentish billmen (1)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "The Kentish billmen (2)"
+            }
+          ]
+        },
+        {
+          "type": "wr-division",
+          "name": "The Main Battle",
+          "commander": {
+            "variant": "Richard Neville, Earl of Warwick (Warwick's own, Leadership 8)",
+            "name": "Earl of Warwick"
+          },
+          "units": [
+            {
+              "unit": "wr-household",
+              "name": "Warwick's Calais garrison",
+              "options": [
+                "garrison-household"
+              ]
+            },
+            {
+              "unit": "wr-household",
+              "name": "Warwick's retinue",
+              "options": [
+                "men-at-arms-household"
+              ]
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Warwick's archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Warwick's archers (2)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Warwick's archers (3)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "The London billmen (1)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "The London billmen (2)"
+            }
+          ]
+        },
+        {
+          "type": "wr-division",
+          "name": "The Rearward",
+          "commander": {
+            "variant": "Edward IV, before Towton (Yorkist, Leadership 8)",
+            "name": "Edward, Earl of March"
+          },
+          "units": [
+            {
+              "unit": "wr-household",
+              "name": "March's retinue",
+              "options": [
+                "men-at-arms-household"
+              ]
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "March's archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "March's archers (2)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "March's billmen (1)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "March's billmen (2)"
+            }
+          ]
+        }
+      ],
+      "generalBrigade": 1
+    },
+    {
+      "id": "northampton-lancastrian",
+      "nationId": "wars-of-the-roses",
+      "name": "Henry VI's Army",
+      "side": "Lancastrian",
+      "period": "lancastrian",
+      "flag": "/flags/rose-lancaster.svg",
+      "summary": "The king's army, mostly men-at-arms, about 5,000, entrenched in the meadows by Delapré Abbey with the Nene behind it and guns along its rampart. The rain drowned the guns; when Lord Grey's men on the left let the Yorkists in, the defenders could not turn in their works and were rolled up in half an hour.",
+      "notes": [
+        "Built on The Wars of the Roses' one list, which serves every side. The chronicles name each army's battles (divisions) and who led them, but rarely what was in them, so the units are ours: the lords' retinues as Households, their men-at-arms on foot as the With men-at-arms upgrade, and the rest longbowmen and billmen, at least half of the foot archers as the list asks. One unit stands for about 500 men.",
+        "Commanders the book names have its profiles for them; the rest roll their Leadership before the battle, as the list has it.",
+        "Lord Grey had promised Warwick and March to change sides. Play his division as the Lancastrians' but let it go over to the Yorkists when they reach it, or test its loyalty with the book's Treachery rules.",
+        "The army fought behind a palisade and ditch, with the Nene at its back: give it the defences."
+      ],
+      "brigades": [
+        {
+          "type": "wr-division",
+          "name": "The king's battle",
+          "commander": {
+            "variant": "Humphrey Stafford, Duke of Buckingham (Lancastrian, Leadership 8)",
+            "name": "Duke of Buckingham"
+          },
+          "units": [
+            {
+              "unit": "wr-household",
+              "name": "The king's household",
+              "options": [
+                "men-at-arms-household"
+              ]
+            },
+            {
+              "unit": "wr-household",
+              "name": "Buckingham's retinue",
+              "options": [
+                "men-at-arms-household"
+              ]
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The king's archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The king's archers (2)"
+            },
+            {
+              "unit": "wr-gun",
+              "name": "The guns on the rampart"
+            }
+          ]
+        },
+        {
+          "type": "wr-division",
+          "name": "The right",
+          "commander": {
+            "variant": "Rolled Leadership: 7 on 1, 8 on 2-5, 9 on 6",
+            "name": "John Talbot, Earl of Shrewsbury"
+          },
+          "units": [
+            {
+              "unit": "wr-joint",
+              "name": "Viscount Beaumont"
+            },
+            {
+              "unit": "wr-household",
+              "name": "Shrewsbury's and Egremont's retinues",
+              "options": [
+                "men-at-arms-household"
+              ]
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The right's archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The right's archers (2)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "The right's billmen"
+            },
+            {
+              "unit": "wr-gun",
+              "name": "The guns on the right"
+            }
+          ]
+        },
+        {
+          "type": "wr-division",
+          "name": "The left",
+          "commander": {
+            "variant": "Rolled Leadership: 7 on 1, 8 on 2-5, 9 on 6",
+            "name": "Edmund Grey, Lord Grey of Ruthin"
+          },
+          "units": [
+            {
+              "unit": "wr-household",
+              "name": "Grey's retinue"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Grey's archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Grey's archers (2)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Grey's billmen"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

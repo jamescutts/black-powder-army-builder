@@ -1,0 +1,287 @@
+{
+  "id": "st-albans-1461",
+  "name": "Second St Albans",
+  "date": "17 February 1461",
+  "campaign": "wars-of-the-roses",
+  "sides": {
+    "Lancastrian": {
+      "commander": "Duke of Somerset"
+    },
+    "Yorkist": {
+      "commander": "Earl of Warwick"
+    }
+  },
+  "summary": "After Wakefield, Queen Margaret's northern army marched south on London, plundering as it went. Warwick, with Henry VI in his keeping, blocked the road north of St Albans, his army dug in facing north with guns, nets and caltrops. But the Lancastrians marched through the night by way of Dunstable and came at the town from the west. Beaten back once by archers in the streets, they found another way in, then turned north on Montagu's battle on Bernards Heath and broke it before Warwick could swing his others round to help. As dusk fell Warwick withdrew, leaving the king to be found sitting under a tree. London shut its gates on the queen, and a fortnight later it proclaimed Edward king.",
+  "sources": [
+    {
+      "label": "Second Battle of St Albans (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Second_Battle_of_St_Albans"
+    }
+  ],
+  "forces": [
+    {
+      "id": "st-albans-1461-lancastrian",
+      "nationId": "wars-of-the-roses",
+      "name": "Queen Margaret's Army",
+      "side": "Lancastrian",
+      "period": "lancastrian",
+      "flag": "/flags/rose-lancaster.svg",
+      "summary": "The army that had won at Wakefield, with Scots and Borderers who came south with the queen, plundering as it marched. It came at St Albans from the west in the dark, was beaten back by archers in the town, found another way in, then turned north up the road and took Warwick's battles one by one as they tried to turn about in their works.",
+      "notes": [
+        "Built on The Wars of the Roses' one list, which serves every side. The chronicles name each army's battles (divisions) and who led them, but rarely what was in them, so the units are ours: the lords' retinues as Households, their men-at-arms on foot as the With men-at-arms upgrade, and the rest longbowmen and billmen, at least half of the foot archers as the list asks. One unit stands for about 600 men.",
+        "Commanders the book names have its profiles for them; the rest roll their Leadership before the battle, as the list has it.",
+        "Trollope, who is said to have planned the victories at Wakefield and St Albans, is Somerset's joint commander.",
+        "The Scots and Border horse are two units of Light horse, as many as the list allows."
+      ],
+      "brigades": [
+        {
+          "type": "wr-division",
+          "name": "The Main Battle",
+          "commander": {
+            "variant": "Henry Beaufort, Duke of Somerset (Lancastrian, Leadership 9)",
+            "name": "Duke of Somerset"
+          },
+          "units": [
+            {
+              "unit": "wr-joint",
+              "name": "Sir Andrew Trollope"
+            },
+            {
+              "unit": "wr-household",
+              "name": "Somerset's household",
+              "options": [
+                "men-at-arms-household"
+              ]
+            },
+            {
+              "unit": "wr-household",
+              "name": "Trollope's Calais veterans",
+              "options": [
+                "garrison-household"
+              ]
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The main battle's archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The main battle's archers (2)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The main battle's archers (3)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "The main battle's billmen (1)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "The main battle's billmen (2)"
+            }
+          ]
+        },
+        {
+          "type": "wr-division",
+          "name": "Northumberland's battle",
+          "commander": {
+            "variant": "Henry Percy, Earl of Northumberland (Lancastrian, Leadership 8)",
+            "name": "Earl of Northumberland"
+          },
+          "units": [
+            {
+              "unit": "wr-household",
+              "name": "The Percy retinue"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The northern archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The northern archers (2)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The northern archers (3)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "The northern billmen (1)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "The northern billmen (2)"
+            }
+          ]
+        },
+        {
+          "type": "wr-division",
+          "name": "Clifford's battle",
+          "commander": {
+            "variant": "Rolled Leadership: 7 on 1, 8 on 2-5, 9 on 6",
+            "name": "John, Lord Clifford"
+          },
+          "units": [
+            {
+              "unit": "wr-household",
+              "name": "Clifford's retinue"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Clifford's archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Clifford's archers (2)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Clifford's billmen (1)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Clifford's billmen (2)"
+            },
+            {
+              "unit": "wr-light-horse",
+              "name": "The Scots and Borderers (1)"
+            },
+            {
+              "unit": "wr-light-horse",
+              "name": "The Scots and Borderers (2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st-albans-1461-yorkist",
+      "nationId": "wars-of-the-roses",
+      "name": "Warwick's Army",
+      "side": "Yorkist",
+      "period": "yorkist",
+      "flag": "/flags/rose-york.svg",
+      "summary": "Warwick's army, with the captive Henry VI, dug in facing north across the London road with guns, handguns, nets and caltrops. Attacked from the flank through the town, the battles came into action one at a time: Montagu's on Bernards Heath was broken first, and as darkness fell Warwick drew off what was left, some 4,000 men, leaving the king behind.",
+      "notes": [
+        "Built on The Wars of the Roses' one list, which serves every side. The chronicles name each army's battles (divisions) and who led them, but rarely what was in them, so the units are ours: the lords' retinues as Households, their men-at-arms on foot as the With men-at-arms upgrade, and the rest longbowmen and billmen, at least half of the foot archers as the list asks. One unit stands for about 600 men.",
+        "Commanders the book names have its profiles for them; the rest roll their Leadership before the battle, as the list has it.",
+        "Montagu, Warwick's brother, was only Lord Montagu in 1461; he is the book's Marquess Montagu.",
+        "Warwick had Burgundian handgunners with him, a unit of Handgunners here; much of their powder, and the guns', was too damp to fire.",
+        "The army had laid out its defences facing north: set them up so, with the Lancastrians coming from the town to the south."
+      ],
+      "brigades": [
+        {
+          "type": "wr-division",
+          "name": "The Rear Battle, on Bernards Heath",
+          "commander": {
+            "variant": "John Neville, Marquess Montagu (Yorkist, then a Neville rebel, Leadership 8)",
+            "name": "John Neville, Lord Montagu"
+          },
+          "units": [
+            {
+              "unit": "wr-household",
+              "name": "Montagu's retinue",
+              "options": [
+                "men-at-arms-household"
+              ]
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The archers in the town (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The archers in the town (2)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Montagu's billmen"
+            },
+            {
+              "unit": "wr-gun",
+              "name": "Montagu's guns"
+            }
+          ]
+        },
+        {
+          "type": "wr-division",
+          "name": "The Main Battle",
+          "commander": {
+            "variant": "Richard Neville, Earl of Warwick (Warwick's own, Leadership 8)",
+            "name": "Earl of Warwick"
+          },
+          "units": [
+            {
+              "unit": "wr-household",
+              "name": "Warwick's retinue",
+              "options": [
+                "men-at-arms-household"
+              ]
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Warwick's archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Warwick's archers (2)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Warwick's archers (3)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "The Kentish billmen, under the Lovelaces"
+            },
+            {
+              "unit": "wr-handgunners",
+              "name": "Warwick's Burgundian handgunners"
+            },
+            {
+              "unit": "wr-gun",
+              "name": "Warwick's guns"
+            }
+          ]
+        },
+        {
+          "type": "wr-division",
+          "name": "The Vaward",
+          "commander": {
+            "variant": "John de Mowbray, 3rd Duke of Norfolk (Yorkist, Leadership 8)",
+            "name": "John de Mowbray, Duke of Norfolk"
+          },
+          "units": [
+            {
+              "unit": "wr-household",
+              "name": "Norfolk's retinue"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The East Anglian archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The East Anglian archers (2)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "The East Anglian billmen (1)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "The East Anglian billmen (2)"
+            },
+            {
+              "unit": "wr-gun",
+              "name": "Norfolk's guns"
+            }
+          ]
+        }
+      ],
+      "generalBrigade": 1
+    }
+  ]
+}

@@ -53,6 +53,14 @@ import kalisz from "./kalisz.json";
 import kliszow from "./kliszow.json";
 import lesnaya from "./lesnaya.json";
 import veprik from "./veprik.json";
+import stAlbans1455 from "./st-albans-1455.json";
+import bloreHeath from "./blore-heath.json";
+import northampton from "./northampton.json";
+import mortimersCross from "./mortimers-cross.json";
+import stAlbans1461 from "./st-albans-1461.json";
+import hedgeleyMoor from "./hedgeley-moor.json";
+import hexham from "./hexham.json";
+import edgcote from "./edgcote.json";
 import towton from "./towton.json";
 import barnet from "./barnet.json";
 import tewkesbury from "./tewkesbury.json";
@@ -341,15 +349,7 @@ import {
   badon,
   charford,
   camlann,
-  stAlbans1455,
-  bloreHeath,
-  northampton,
   wakefield,
-  mortimersCross,
-  stAlbans1461,
-  hedgeleyMoor,
-  hexham,
-  edgcote,
   losecoatField,
 } from "./planned";
 
@@ -974,9 +974,17 @@ const allBattles: HistoricalBattle[] = [
   // Arthurian Britain
   alleluia, aylesford, crayford, pevensey, badon, charford, camlann,
   // The Wars of the Roses
-  stAlbans1455, bloreHeath, northampton, wakefield, mortimersCross, stAlbans1461,
+  stAlbans1455 as HistoricalBattle,
+  bloreHeath as HistoricalBattle,
+  northampton as HistoricalBattle,
+  wakefield,
+  mortimersCross as HistoricalBattle,
+  stAlbans1461 as HistoricalBattle,
   towton as HistoricalBattle,
-  hedgeleyMoor, hexham, edgcote, losecoatField,
+  hedgeleyMoor as HistoricalBattle,
+  hexham as HistoricalBattle,
+  edgcote as HistoricalBattle,
+  losecoatField,
   barnet as HistoricalBattle,
   tewkesbury as HistoricalBattle,
   bosworth as HistoricalBattle,

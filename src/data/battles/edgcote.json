@@ -1,0 +1,227 @@
+{
+  "id": "edgcote",
+  "name": "Edgcote",
+  "date": "24 July 1469",
+  "campaign": "wars-of-the-roses",
+  "sides": {
+    "Royal": {
+      "commander": "Earl of Pembroke"
+    },
+    "Rebel": {
+      "commander": "Robin of Redesdale"
+    }
+  },
+  "summary": "By 1469 Warwick had fallen out with Edward IV over his marriage to Elizabeth Woodville and the favour shown her family. While he and the king's brother Clarence gathered men in the south, a rising broke out in Yorkshire under the name of Robin of Redesdale and marched south. Edward called on the Earl of Pembroke and the Earl of Devon to join him; they quarrelled, and Pembroke's Welshmen met the rebels at Edgcote without most of their archers. After a morning's hard fighting they had taken the river crossing, when Warwick's vanguard arrived, and then more rebels under John Clapham. Thinking Warwick's whole army was upon them, Pembroke's men broke. He and his brother were beheaded at Northampton, Devon soon after, and Edward was for a time Warwick's prisoner.",
+  "sources": [
+    {
+      "label": "Battle of Edgcote (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Edgcote"
+    }
+  ],
+  "forces": [
+    {
+      "id": "edgcote-royal",
+      "nationId": "wars-of-the-roses",
+      "name": "The Earl of Pembroke's Army",
+      "side": "Royal",
+      "period": "yorkist",
+      "flag": "/flags/rose-york.svg",
+      "summary": "The Welsh army Pembroke brought from Raglan at Edward IV's call, knights and spearmen with few archers, camped on the high ground by Edgcote. Under the rebels' arrows it came down to fight at close quarters and won the river crossing, but broke when Warwick's vanguard came up, taking it for Warwick's whole army.",
+      "notes": [
+        "Built on The Wars of the Roses' one list, which serves every side. The chronicles name each army's battles (divisions) and who led them, but rarely what was in them, so the units are ours: the lords' retinues as Households, their men-at-arms on foot as the With men-at-arms upgrade, and the rest longbowmen and billmen, at least half of the foot archers as the list asks. One unit stands for about 500 men.",
+        "Commanders the book names have its profiles for them; the rest roll their Leadership before the battle, as the list has it.",
+        "Pembroke's Welsh were nearly all spearmen, so the army has far fewer longbowmen than the list asks: most of the archers were with the Earl of Devon.",
+        "Sir Richard Herbert, Pembroke's brother, who was said to have cut his way twice through the rebel army, leads the second division."
+      ],
+      "missing": [
+        {
+          "name": "The Earl of Devon's archers",
+          "reason": "800 to 1,500 men, most of the army's archers, who were not in the fight: Devon had quarrelled with Pembroke over lodgings, and in one account fled as Warwick's men arrived"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "wr-division",
+          "name": "Pembroke's battle",
+          "commander": {
+            "variant": "William Herbert, Earl of Pembroke (Yorkist, Leadership 8)",
+            "name": "William Herbert, Earl of Pembroke"
+          },
+          "units": [
+            {
+              "unit": "wr-household",
+              "name": "Pembroke's household",
+              "options": [
+                "men-at-arms-household"
+              ]
+            },
+            {
+              "unit": "wr-spearmen",
+              "name": "Pembroke's Welsh spearmen (1)"
+            },
+            {
+              "unit": "wr-spearmen",
+              "name": "Pembroke's Welsh spearmen (2)"
+            },
+            {
+              "unit": "wr-spearmen",
+              "name": "Pembroke's Welsh spearmen (3)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Pembroke's archers"
+            }
+          ]
+        },
+        {
+          "type": "wr-division",
+          "name": "Sir Richard Herbert's battle",
+          "commander": {
+            "variant": "Rolled Leadership: 7 on 1, 8 on 2-5, 9 on 6",
+            "name": "Sir Richard Herbert"
+          },
+          "units": [
+            {
+              "unit": "wr-joint",
+              "name": "Sir Richard Vaughan"
+            },
+            {
+              "unit": "wr-spearmen",
+              "name": "The Herberts' Welsh spearmen (1)"
+            },
+            {
+              "unit": "wr-spearmen",
+              "name": "The Herberts' Welsh spearmen (2)"
+            },
+            {
+              "unit": "wr-spearmen",
+              "name": "The Herberts' Welsh spearmen (3)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The Herberts' archers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edgcote-rebel",
+      "nationId": "wars-of-the-roses",
+      "name": "Robin of Redesdale's Army",
+      "side": "Rebel",
+      "period": "yorkist",
+      "flag": "/flags/rose-york.svg",
+      "summary": "The northern rising stirred up by Warwick under the name of Robin of Redesdale, rich in archers, which was being pushed back from the crossing when Warwick's vanguard under Gates and Parr came up, and then John Clapham's men, and the royal army broke.",
+      "notes": [
+        "Built on The Wars of the Roses' one list, which serves every side. The chronicles name each army's battles (divisions) and who led them, but rarely what was in them, so the units are ours: the lords' retinues as Households, their men-at-arms on foot as the With men-at-arms upgrade, and the rest longbowmen and billmen, at least half of the foot archers as the list asks. One unit stands for about 500 men.",
+        "Commanders the book names have its profiles for them; the rest roll their Leadership before the battle, as the list has it.",
+        "Warwick's vanguard and Clapham's men came onto the field in the early afternoon: keep their divisions off the table until then.",
+        "Who Robin of Redesdale was is not certain; Sir William Conyers is his joint commander."
+      ],
+      "brigades": [
+        {
+          "type": "wr-division",
+          "name": "The northern rebels",
+          "commander": {
+            "variant": "Rolled Leadership: 7 on 1, 8 on 2-5, 9 on 6",
+            "name": "Robin of Redesdale"
+          },
+          "units": [
+            {
+              "unit": "wr-joint",
+              "name": "Sir William Conyers"
+            },
+            {
+              "unit": "wr-household",
+              "name": "The Conyers retinue"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The northern archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The northern archers (2)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The northern archers (3)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The northern archers (4)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "The northern billmen (1)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "The northern billmen (2)"
+            }
+          ]
+        },
+        {
+          "type": "wr-division",
+          "name": "Warwick's vanguard",
+          "commander": {
+            "variant": "Rolled Leadership: 7 on 1, 8 on 2-5, 9 on 6",
+            "name": "Sir Geoffrey Gates"
+          },
+          "units": [
+            {
+              "unit": "wr-joint",
+              "name": "Sir William Parr"
+            },
+            {
+              "unit": "wr-household",
+              "name": "Warwick's Calais men",
+              "options": [
+                "garrison-household"
+              ]
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Gates's archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Gates's archers (2)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Gates's billmen"
+            }
+          ]
+        },
+        {
+          "type": "wr-division",
+          "name": "Clapham's men",
+          "commander": {
+            "variant": "Rolled Leadership: 7 on 1, 8 on 2-5, 9 on 6",
+            "name": "John Clapham"
+          },
+          "units": [
+            {
+              "unit": "wr-longbowmen",
+              "name": "Clapham's archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Clapham's archers (2)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Clapham's billmen (1)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Clapham's billmen (2)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -11,6 +11,14 @@ const draw = (outcome = "Inconclusive", detail?: string): BattleResult => (detai
 
 export const battleResults: Record<string, BattleResult> = {
   // The Wars of the Roses
+  "st-albans-1455": win("Yorkist"),
+  "blore-heath": win("Yorkist"),
+  northampton: win("Yorkist"),
+  "mortimers-cross": win("Yorkist"),
+  "st-albans-1461": win("Lancastrian"),
+  "hedgeley-moor": win("Yorkist"),
+  hexham: win("Yorkist"),
+  edgcote: win("Rebel"),
   towton: win("Yorkist"),
   barnet: win("Yorkist"),
   tewkesbury: win("Yorkist"),

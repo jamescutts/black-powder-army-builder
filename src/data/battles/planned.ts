@@ -718,23 +718,7 @@ camlann.art = { src: "/art/battle-between-king-arthur-and-sir-mordred-by-william
 // The Wars of the Roses (The Wars of the Roses)
 const WOR = "wars-of-the-roses";
 
-export const stAlbans1455 = planned("st-albans-1455", "First St Albans", "22 May 1455", WOR,
-  "Richard of York and the Nevilles, Salisbury and his son Warwick, marched on the king at St Albans to rid him of the Duke of Somerset. While York's men attacked the barricades, Warwick led his through the back gardens into the market place and took the royal household in the rear. Somerset died fighting, Henry VI was wounded by an arrow in the neck, and York took him back to London in his keeping.");
-export const bloreHeath = planned("blore-heath", "Blore Heath", "23 September 1459", WOR,
-  "Lord Audley was sent with a Lancastrian army to stop Salisbury joining York at Ludlow. Salisbury drew up behind a brook on the heath and drew Audley's knights into charging him across it; they were cut down twice, Audley was killed, and Salisbury marched on.");
-export const northampton = planned("northampton", "Northampton", "10 July 1460", WOR,
-  "The Yorkist earls, back from exile in Calais, found the king entrenched by the Nene with guns. Rain drowned the guns, and Lord Grey of Ruthin's men on the Lancastrian flank helped the Yorkists over the ramparts. In half an hour Buckingham and the other lords about the king were dead, and Henry was a prisoner again.");
-export const wakefield = planned("wakefield", "Wakefield", "30 December 1460", WOR,
-  "York, recognised as Henry's heir, went north against Queen Margaret's army and kept Christmas in Sandal Castle. For reasons no one knows he came out to fight a much larger force, which closed round his army; he was killed, his son Rutland cut down as he fled over Wakefield bridge, and Salisbury beheaded the next day. York's head was set on Micklegate Bar in a paper crown.");
-export const mortimersCross = planned("mortimers-cross", "Mortimer's Cross", "2 February 1461", WOR,
-  "York's eldest son Edward, eighteen years old, caught the Earls of Pembroke and Wiltshire's army of Welsh, Irish and French by the Lugg in Herefordshire. Three suns rose in the morning sky, which he told his men was the Trinity, and took the sun in splendour as his badge. He won, and Owen Tudor, the king's step-father, was beheaded at Hereford.");
-export const stAlbans1461 = planned("st-albans-1461", "Second St Albans", "17 February 1461", WOR,
-  "Warwick held the road to London north of St Albans, facing north with his guns and traps, when Margaret's army marched through the night and came at him through the town. His line was rolled up from the flank and broke; he got away with the rest, but left King Henry, found sitting under a tree, to his wife.");
-export const hedgeleyMoor = planned("hedgeley-moor", "Hedgeley Moor", "25 April 1464", WOR,
-  "Somerset, who had made his peace with Edward and gone back to Henry, tried to stop Lord Montagu on his way to bring the Scots' envoys south. The Lancastrian wings melted away; Sir Ralph Percy fought on with his household and was killed, at the place still called Percy's Leap.");
-export const hexham = planned("hexham", "Hexham", "15 May 1464", WOR,
-  "Montagu marched on Somerset's camp by the Devil's Water and broke it in a short fight, most of the Lancastrians running before blows were struck. Somerset was beheaded that day, and the other Lancastrian leaders over the following weeks; Henry VI, in hiding, was taken a year later.");
-export const edgcote = planned("edgcote", "Edgcote", "26 July 1469", WOR,
-  "Warwick, fallen out with Edward, raised the north under the name of Robin of Redesdale. The Earl of Pembroke's Welsh army met the rebels at Edgcote, without its archers, who had marched off with the Earl of Devon after a quarrel over lodgings; when Warwick's vanguard came up the Welsh broke. Pembroke was beheaded, and Edward was Warwick's prisoner for a time.");
+export const wakefield = planned("wakefield", "Wakefield", "29 December 1460", WOR,
+  "York, recognised as Henry's heir, went north against the Lancastrians gathering in Yorkshire and kept Christmas at Wakefield. Later accounts have him come out of Sandal Castle to fight a much larger army for reasons no one can explain; the earliest say he and his men were ambushed, probably as they left Wakefield for York. York was killed, his son Rutland cut down by Lord Clifford, and Salisbury beheaded at Pontefract. York's head was set on Micklegate Bar in a paper crown.");
 export const losecoatField = planned("losecoat-field", "Losecoat Field", "12 March 1470", WOR,
   "Sir Robert Welles's Lincolnshire rising, stirred up by Warwick and Clarence, was broken in moments by Edward's guns at Empingham. The rebels threw away their coats in the rout to hide whose livery they wore, it is said, and evidence of Warwick's part in it was found on the field, sending him and Clarence into exile in France.");

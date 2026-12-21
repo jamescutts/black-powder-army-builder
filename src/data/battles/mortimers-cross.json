@@ -1,0 +1,232 @@
+{
+  "id": "mortimers-cross",
+  "name": "Mortimer's Cross",
+  "date": "2 February 1461",
+  "campaign": "wars-of-the-roses",
+  "sides": {
+    "Yorkist": {
+      "commander": "Edward, Earl of March"
+    },
+    "Lancastrian": {
+      "commander": "Jasper Tudor"
+    }
+  },
+  "summary": "A month after his father and brother were killed at Wakefield, Edward, Earl of March, eighteen years old and now Duke of York, was in the Welsh Marches when a Lancastrian army came out of Wales under Jasper Tudor, Earl of Pembroke, his father Owen Tudor and the Earl of Wiltshire, marching to join the queen. Edward barred its way where the roads cross by the River Lugg. That morning three suns rose in the sky, a parhelion, which he told his frightened men stood for the Holy Trinity. Wiltshire's attack broke Edward's right, but his centre held, and Owen Tudor's men, trying to go round his left, were beaten and fled. Jasper and Wiltshire escaped; Owen Tudor was beheaded in Hereford market place.",
+  "sources": [
+    {
+      "label": "Battle of Mortimer's Cross (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Mortimer's_Cross"
+    }
+  ],
+  "forces": [
+    {
+      "id": "mortimers-cross-yorkist",
+      "nationId": "wars-of-the-roses",
+      "name": "Edward, Earl of March's Army",
+      "side": "Yorkist",
+      "period": "yorkist",
+      "flag": "/flags/rose-york.svg",
+      "summary": "The army of the Welsh Marches the young Edward raised after his father's death, drawn up across the Lugg valley by the crossroads with archers posted there on Sir Richard Croft's advice. Its right gave way to Wiltshire's attack, but the centre held, and Owen Tudor's attempt to turn its left was beaten and became a rout.",
+      "notes": [
+        "Built on The Wars of the Roses' one list, which serves every side. The chronicles name each army's battles (divisions) and who led them, but rarely what was in them, so the units are ours: the lords' retinues as Households, their men-at-arms on foot as the With men-at-arms upgrade, and the rest longbowmen and billmen, at least half of the foot archers as the list asks. One unit stands for about 400 men.",
+        "Commanders the book names have its profiles for them; the rest roll their Leadership before the battle, as the list has it.",
+        "Herbert and Ferrers were Edward's chief captains, but Wikipedia doesn't say which wing each led: the placing is ours. Herbert is the book's William Herbert, made Earl of Pembroke in 1468.",
+        "Edward is the book's Edward IV before Towton."
+      ],
+      "brigades": [
+        {
+          "type": "wr-division",
+          "name": "The right",
+          "commander": {
+            "variant": "William Herbert, Earl of Pembroke (Yorkist, Leadership 8)",
+            "name": "Sir William Herbert"
+          },
+          "units": [
+            {
+              "unit": "wr-household",
+              "name": "Herbert's Welsh retinue"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Herbert's archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Herbert's archers (2)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Herbert's billmen"
+            }
+          ]
+        },
+        {
+          "type": "wr-division",
+          "name": "The centre",
+          "commander": {
+            "variant": "Edward IV, before Towton (Yorkist, Leadership 8)",
+            "name": "Edward, Earl of March"
+          },
+          "units": [
+            {
+              "unit": "wr-household",
+              "name": "Edward's household",
+              "options": [
+                "men-at-arms-household"
+              ]
+            },
+            {
+              "unit": "wr-household",
+              "name": "The Marcher lords' retinues"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The Marcher archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The Marcher archers (2)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "The Marcher billmen"
+            }
+          ]
+        },
+        {
+          "type": "wr-division",
+          "name": "The left",
+          "commander": {
+            "variant": "Rolled Leadership: 7 on 1, 8 on 2-5, 9 on 6",
+            "name": "Walter Devereux, Lord Ferrers"
+          },
+          "units": [
+            {
+              "unit": "wr-joint",
+              "name": "Sir Richard Croft"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Croft's archers at the crossroads (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Croft's archers at the crossroads (2)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Ferrers's billmen (1)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Ferrers's billmen (2)"
+            }
+          ]
+        }
+      ],
+      "generalBrigade": 1
+    },
+    {
+      "id": "mortimers-cross-lancastrian",
+      "nationId": "wars-of-the-roses",
+      "name": "Jasper Tudor's Army",
+      "side": "Lancastrian",
+      "period": "lancastrian",
+      "flag": "/flags/rose-lancaster.svg",
+      "summary": "The Lancastrian army from Wales, marching to join the queen: Welshmen of the Tudor lands, French and Breton mercenaries, and the Earl of Wiltshire's Irish, untried in battle. Wiltshire's battle drove in the Yorkist right, Pembroke's was held in the centre, and Owen Tudor's, trying to go round the Yorkist left, was broken and chased as far as Hereford.",
+      "notes": [
+        "Built on The Wars of the Roses' one list, which serves every side. The chronicles name each army's battles (divisions) and who led them, but rarely what was in them, so the units are ours: the lords' retinues as Households, their men-at-arms on foot as the With men-at-arms upgrade, and the rest longbowmen and billmen, at least half of the foot archers as the list asks. One unit stands for about 400 men.",
+        "Commanders the book names have its profiles for them; the rest roll their Leadership before the battle, as the list has it.",
+        "Jasper Tudor commanded the army, and leads it as general.",
+        "Wiltshire's Irish are Kerns, the French and Bretons Continental crossbowmen, and the Welsh of the Tudor lands archers and spearmen."
+      ],
+      "brigades": [
+        {
+          "type": "wr-division",
+          "name": "Wiltshire's battle",
+          "commander": {
+            "variant": "James Butler, Earl of Ormond and Wiltshire (Lancastrian, Leadership 8)",
+            "name": "Earl of Wiltshire"
+          },
+          "units": [
+            {
+              "unit": "wr-longbowmen",
+              "name": "Wiltshire's archers"
+            },
+            {
+              "unit": "wr-kerns",
+              "name": "Wiltshire's Irish (1)"
+            },
+            {
+              "unit": "wr-kerns",
+              "name": "Wiltshire's Irish (2)"
+            },
+            {
+              "unit": "wr-crossbowmen",
+              "name": "The Breton crossbowmen",
+              "options": [
+                "continental-crossbowmen"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "wr-division",
+          "name": "Pembroke's battle",
+          "commander": {
+            "variant": "Jasper Tudor, Earl of Pembroke (Lancastrian, Leadership 8)",
+            "name": "Jasper Tudor"
+          },
+          "units": [
+            {
+              "unit": "wr-household",
+              "name": "Jasper Tudor's household",
+              "options": [
+                "men-at-arms-household"
+              ]
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The Pembrokeshire archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The Pembrokeshire archers (2)"
+            },
+            {
+              "unit": "wr-spearmen",
+              "name": "The Carmarthenshire spearmen"
+            }
+          ]
+        },
+        {
+          "type": "wr-division",
+          "name": "Owen Tudor's battle",
+          "commander": {
+            "variant": "Rolled Leadership: 7 on 1, 8 on 2-5, 9 on 6",
+            "name": "Owen Tudor"
+          },
+          "units": [
+            {
+              "unit": "wr-longbowmen",
+              "name": "Owen Tudor's Welsh archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Owen Tudor's Welsh archers (2)"
+            },
+            {
+              "unit": "wr-spearmen",
+              "name": "Owen Tudor's Welsh spearmen (1)"
+            },
+            {
+              "unit": "wr-spearmen",
+              "name": "Owen Tudor's Welsh spearmen (2)"
+            }
+          ]
+        }
+      ],
+      "generalBrigade": 1
+    }
+  ]
+}

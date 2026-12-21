@@ -1,0 +1,209 @@
+{
+  "id": "hexham",
+  "name": "Hexham",
+  "date": "15 May 1464",
+  "campaign": "wars-of-the-roses",
+  "sides": {
+    "Yorkist": {
+      "commander": "Lord Montagu"
+    },
+    "Lancastrian": {
+      "commander": "Duke of Somerset"
+    }
+  },
+  "summary": "Three weeks after Hedgeley Moor, Montagu marched from Newcastle against Somerset, who had camped by the Devil's Water south of Hexham with Henry VI nearby. Somerset hurried his men into three bodies in a meadow by the river, but the Yorkists charged down from the high ground before they were ready. Lord Ros's men on the right fled across the stream without striking a blow; the rest, hemmed in, were driven into the river or trapped in the woods. Montagu had Somerset beheaded that evening, and Ros, Hungerford and some thirty others in the days that followed. Henry VI escaped into hiding, and Lancastrian resistance in the north was over.",
+  "sources": [
+    {
+      "label": "Battle of Hexham (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Hexham"
+    }
+  ],
+  "forces": [
+    {
+      "id": "hexham-yorkist",
+      "nationId": "wars-of-the-roses",
+      "name": "Lord Montagu's Army",
+      "side": "Yorkist",
+      "period": "yorkist",
+      "flag": "/flags/rose-york.svg",
+      "summary": "Montagu's 3,000 or 4,000 men, who marched out of Newcastle to find the Lancastrians camped by the Devil's Water and charged down on them from the high ground before they had finished forming.",
+      "notes": [
+        "Built on The Wars of the Roses' one list, which serves every side. The chronicles name each army's battles (divisions) and who led them, but rarely what was in them, so the units are ours: the lords' retinues as Households, their men-at-arms on foot as the With men-at-arms upgrade, and the rest longbowmen and billmen, at least half of the foot archers as the list asks. One unit stands for about 300 men.",
+        "Commanders the book names have its profiles for them; the rest roll their Leadership before the battle, as the list has it.",
+        "Wikipedia names no other Yorkist commander, so the army is one division under Montagu."
+      ],
+      "brigades": [
+        {
+          "type": "wr-division",
+          "name": "Montagu's battle",
+          "commander": {
+            "variant": "John Neville, Marquess Montagu (Yorkist, then a Neville rebel, Leadership 8)",
+            "name": "John Neville, Lord Montagu"
+          },
+          "units": [
+            {
+              "unit": "wr-household",
+              "name": "Montagu's retinue",
+              "options": [
+                "men-at-arms-household"
+              ]
+            },
+            {
+              "unit": "wr-household",
+              "name": "The East March garrison",
+              "options": [
+                "garrison-household"
+              ]
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Montagu's archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Montagu's archers (2)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Montagu's archers (3)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Montagu's archers (4)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Montagu's archers (5)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Montagu's billmen (1)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Montagu's billmen (2)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Montagu's billmen (3)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Montagu's billmen (4)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hexham-lancastrian",
+      "nationId": "wars-of-the-roses",
+      "name": "The Duke of Somerset's Army",
+      "side": "Lancastrian",
+      "period": "lancastrian",
+      "flag": "/flags/rose-lancaster.svg",
+      "summary": "What Somerset had left after Hedgeley Moor, unpaid and disheartened, drawn up in three bodies in a meadow by the Devil's Water. Lord Ros's men on the right fled before a blow was struck; the rest were pushed into the river or trapped in the woods, and Somerset, Ros and Hungerford were beheaded.",
+      "notes": [
+        "Built on The Wars of the Roses' one list, which serves every side. The chronicles name each army's battles (divisions) and who led them, but rarely what was in them, so the units are ours: the lords' retinues as Households, their men-at-arms on foot as the With men-at-arms upgrade, and the rest longbowmen and billmen, at least half of the foot archers as the list asks. One unit stands for about 300 men.",
+        "Commanders the book names have its profiles for them; the rest roll their Leadership before the battle, as the list has it.",
+        "Wikipedia gives no strength for the Lancastrians; they are shown at about Montagu's size, in the three bodies they drew up in. Ros's men, who ran at once, are Shire levies."
+      ],
+      "brigades": [
+        {
+          "type": "wr-division",
+          "name": "The right",
+          "commander": {
+            "variant": "Rolled Leadership: 7 on 1, 8 on 2-5, 9 on 6",
+            "name": "Thomas, Lord Ros"
+          },
+          "units": [
+            {
+              "unit": "wr-longbowmen",
+              "name": "Ros's archers (1)",
+              "options": [
+                "levies-longbowmen"
+              ]
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Ros's archers (2)",
+              "options": [
+                "levies-longbowmen"
+              ]
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Ros's billmen (1)",
+              "options": [
+                "levies-billmen"
+              ]
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Ros's billmen (2)",
+              "options": [
+                "levies-billmen"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "wr-division",
+          "name": "The centre",
+          "commander": {
+            "variant": "Henry Beaufort, Duke of Somerset (Lancastrian, Leadership 9)",
+            "name": "Duke of Somerset"
+          },
+          "units": [
+            {
+              "unit": "wr-household",
+              "name": "Somerset's household",
+              "options": [
+                "men-at-arms-household"
+              ]
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Somerset's archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Somerset's archers (2)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Somerset's billmen"
+            }
+          ]
+        },
+        {
+          "type": "wr-division",
+          "name": "The left",
+          "commander": {
+            "variant": "Rolled Leadership: 7 on 1, 8 on 2-5, 9 on 6",
+            "name": "Robert, Lord Hungerford"
+          },
+          "units": [
+            {
+              "unit": "wr-longbowmen",
+              "name": "Hungerford's archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Hungerford's archers (2)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Hungerford's billmen (1)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Hungerford's billmen (2)"
+            }
+          ]
+        }
+      ],
+      "generalBrigade": 1
+    }
+  ]
+}

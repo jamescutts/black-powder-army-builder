@@ -1,0 +1,221 @@
+{
+  "id": "hedgeley-moor",
+  "name": "Hedgeley Moor",
+  "date": "25 April 1464",
+  "campaign": "wars-of-the-roses",
+  "sides": {
+    "Yorkist": {
+      "commander": "Lord Montagu"
+    },
+    "Lancastrian": {
+      "commander": "Duke of Somerset"
+    }
+  },
+  "summary": "In 1464 the last Lancastrians held out in the castles of Northumberland, and Edward IV was making peace with the Scots, who had sheltered them. Lord Montagu, Warwick's brother, was sent north to bring the Scottish envoys safely to York. Somerset, who had made his peace with Edward and then gone back to Henry, tried to ambush him near Newcastle and missed, then met him on Hedgeley Moor. As Montagu advanced, the Lancastrian left under Lords Ros and Hungerford broke and fled; Somerset withdrew, and Sir Ralph Percy fought on with his household until he was killed, at a place still marked by Percy's Cross.",
+  "sources": [
+    {
+      "label": "Battle of Hedgeley Moor (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Hedgeley_Moor"
+    }
+  ],
+  "forces": [
+    {
+      "id": "hedgeley-moor-yorkist",
+      "nationId": "wars-of-the-roses",
+      "name": "Lord Montagu's Army",
+      "side": "Yorkist",
+      "period": "yorkist",
+      "flag": "/flags/rose-york.svg",
+      "summary": "The force Montagu gathered on his way north to escort the Scottish envoys, five or six thousand by the time he reached the moor. It advanced across 1,500 yards of moorland, stopped to re-form when the Lancastrian left ran, and closed round Sir Ralph Percy's men.",
+      "notes": [
+        "Built on The Wars of the Roses' one list, which serves every side. The chronicles name each army's battles (divisions) and who led them, but rarely what was in them, so the units are ours: the lords' retinues as Households, their men-at-arms on foot as the With men-at-arms upgrade, and the rest longbowmen and billmen, at least half of the foot archers as the list asks. One unit stands for about 500 men.",
+        "Commanders the book names have its profiles for them; the rest roll their Leadership before the battle, as the list has it.",
+        "Wikipedia names no other Yorkist commander, so the army is one division under Montagu, whom the book names as the later Marquess Montagu."
+      ],
+      "brigades": [
+        {
+          "type": "wr-division",
+          "name": "Montagu's battle",
+          "commander": {
+            "variant": "John Neville, Marquess Montagu (Yorkist, then a Neville rebel, Leadership 8)",
+            "name": "John Neville, Lord Montagu"
+          },
+          "units": [
+            {
+              "unit": "wr-household",
+              "name": "Montagu's retinue",
+              "options": [
+                "men-at-arms-household"
+              ]
+            },
+            {
+              "unit": "wr-household",
+              "name": "The East March garrison",
+              "options": [
+                "garrison-household"
+              ]
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Montagu's archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Montagu's archers (2)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Montagu's archers (3)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Montagu's archers (4)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Montagu's billmen (1)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Montagu's billmen (2)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Montagu's billmen (3)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The levies raised on the march (1)",
+              "options": [
+                "levies-longbowmen"
+              ]
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The levies raised on the march (2)",
+              "options": [
+                "levies-longbowmen"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hedgeley-moor-lancastrian",
+      "nationId": "wars-of-the-roses",
+      "name": "The Duke of Somerset's Army",
+      "side": "Lancastrian",
+      "period": "lancastrian",
+      "flag": "/flags/rose-lancaster.svg",
+      "summary": "The Lancastrian army of the north, 5,000 men under Somerset, who had gone back to Henry VI after making his peace with Edward. Its left under Ros and Hungerford broke and fled before the fighting began; Somerset drew off, and Sir Ralph Percy, left with his household, was killed.",
+      "notes": [
+        "Built on The Wars of the Roses' one list, which serves every side. The chronicles name each army's battles (divisions) and who led them, but rarely what was in them, so the units are ours: the lords' retinues as Households, their men-at-arms on foot as the With men-at-arms upgrade, and the rest longbowmen and billmen, at least half of the foot archers as the list asks. One unit stands for about 500 men.",
+        "Commanders the book names have its profiles for them; the rest roll their Leadership before the battle, as the list has it.",
+        "Ros's and Hungerford's 2,000 men on the left ran before they were attacked: they are Shire levies here."
+      ],
+      "brigades": [
+        {
+          "type": "wr-division",
+          "name": "The centre",
+          "commander": {
+            "variant": "Henry Beaufort, Duke of Somerset (Lancastrian, Leadership 9)",
+            "name": "Duke of Somerset"
+          },
+          "units": [
+            {
+              "unit": "wr-household",
+              "name": "Somerset's household",
+              "options": [
+                "men-at-arms-household"
+              ]
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Somerset's archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Somerset's archers (2)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Somerset's billmen"
+            }
+          ]
+        },
+        {
+          "type": "wr-division",
+          "name": "The left",
+          "commander": {
+            "variant": "Rolled Leadership: 7 on 1, 8 on 2-5, 9 on 6",
+            "name": "Thomas, Lord Ros"
+          },
+          "units": [
+            {
+              "unit": "wr-joint",
+              "name": "Lord Hungerford"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The left's archers (1)",
+              "options": [
+                "levies-longbowmen"
+              ]
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "The left's archers (2)",
+              "options": [
+                "levies-longbowmen"
+              ]
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "The left's billmen (1)",
+              "options": [
+                "levies-billmen"
+              ]
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "The left's billmen (2)",
+              "options": [
+                "levies-billmen"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "wr-division",
+          "name": "Percy's men",
+          "commander": {
+            "variant": "Rolled Leadership: 7 on 1, 8 on 2-5, 9 on 6",
+            "name": "Sir Ralph Percy"
+          },
+          "units": [
+            {
+              "unit": "wr-household",
+              "name": "Sir Ralph Percy's household",
+              "options": [
+                "men-at-arms-household"
+              ]
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Percy's archers (1)"
+            },
+            {
+              "unit": "wr-longbowmen",
+              "name": "Percy's archers (2)"
+            },
+            {
+              "unit": "wr-billmen",
+              "name": "Percy's billmen"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
