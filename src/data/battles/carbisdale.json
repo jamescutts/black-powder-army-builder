@@ -1,0 +1,194 @@
+{
+  "id": "carbisdale",
+  "name": "Carbisdale",
+  "date": "27 April 1650",
+  "campaign": "british-civil-wars",
+  "sides": {
+    "Royalist": {
+      "commander": "Marquis of Montrose"
+    },
+    "Covenanter": {
+      "commander": "Archibald Strachan"
+    }
+  },
+  "summary": "After the king's execution Montrose came back from exile for Charles II, and in the spring of 1650 landed in Caithness with Danish and German mercenaries and levies raised in Orkney, hoping the clans of the north would rise for him. They did not. Waiting at Carbisdale for the Mackenzies, he was found by Colonel Archibald Strachan's horse, who hid in the broom and showed his scouts a single troop. Montrose advanced carelessly; Strachan charged, the Orcadians broke and many drowned in the Kyle of Sutherland, and only the mercenaries stood. Montrose, wounded and his horse shot under him, escaped, but within days was handed over to his enemies, and on 21 May he was hanged in Edinburgh.",
+  "sources": [
+    {
+      "label": "Battle of Carbisdale (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Carbisdale"
+    }
+  ],
+  "forces": [
+    {
+      "id": "carbisdale-royalist",
+      "nationId": "montrose-1645",
+      "name": "Montrose's Last Army",
+      "side": "Royalist",
+      "flag": "/flags/royal-banner-scotland.svg",
+      "summary": "The army Montrose landed in the far north in 1650 for Charles II: 400 Danish and German mercenaries, 800 raw levies from Orkney, mostly fishermen and farmers, and 40 horse, waiting at Carbisdale for the Mackenzies who never came. Told there was only one troop of horse before them, Montrose advanced without deploying; when Strachan charged, the mercenaries held and fired, the Orcadians fell back in disorder, and the army was destroyed.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. About 400 foot are a pike block with its two units of musketeers.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "The book has no list for Montrose's army of 1650; it is on his 1645 list, the Danes and Germans and the Orcadians as Scottish pike and shot, though the Orcadians were raw levies who broke at the first charge.",
+        "Urry, who had fought against Montrose at Auldearn, was now with him and was taken at Carbisdale; his command of the Orcadians is ours."
+      ],
+      "command": [
+        {
+          "unit": "tkm5-overall",
+          "variant": "James Graham, Marquis of Montrose (Command Rating 10)",
+          "name": "Marquis of Montrose"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkm5-battalia",
+          "name": "The Danes and Germans",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "The mercenaries' commander"
+          },
+          "units": [
+            {
+              "unit": "tkm5-pike",
+              "name": "The Danish and German mercenaries, pikes"
+            },
+            {
+              "unit": "tkm5-musket",
+              "name": "The Danish and German mercenaries, musketeers (1)"
+            },
+            {
+              "unit": "tkm5-musket",
+              "name": "The Danish and German mercenaries, musketeers (2)"
+            }
+          ]
+        },
+        {
+          "type": "tkm5-battalia",
+          "name": "The Orcadians",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Sir John Urry"
+          },
+          "units": [
+            {
+              "unit": "tkm5-pike",
+              "name": "The Orkney levies (1), pikes"
+            },
+            {
+              "unit": "tkm5-musket",
+              "name": "The Orkney levies (1), musketeers (1)"
+            },
+            {
+              "unit": "tkm5-musket",
+              "name": "The Orkney levies (1), musketeers (2)"
+            },
+            {
+              "unit": "tkm5-pike",
+              "name": "The Orkney levies (2), pikes"
+            },
+            {
+              "unit": "tkm5-musket",
+              "name": "The Orkney levies (2), musketeers (1)"
+            },
+            {
+              "unit": "tkm5-musket",
+              "name": "The Orkney levies (2), musketeers (2)"
+            }
+          ]
+        },
+        {
+          "type": "tkm5-battalia",
+          "name": "The horse",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 7",
+            "name": "Major Lisle"
+          },
+          "units": [
+            {
+              "unit": "tkm5-lowland-horse",
+              "name": "Major Lisle's 40 horse"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "carbisdale-covenanter",
+      "nationId": "scots-covenanter",
+      "name": "Colonel Strachan's Force",
+      "side": "Covenanter",
+      "period": "engager",
+      "flag": "/flags/covenanter.svg",
+      "summary": "The force Colonel Archibald Strachan led out from Tain: 220 veteran horse, 36 musketeers and a reserve of 400 Munro and Ross clansmen. Strachan hid most of his horse in the long broom at Wester Fearn, showed Montrose a single troop, and then charged with his own hundred, followed by Hacket's and Hutcheson's divisions and the musketeers.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. About 80 horse are a unit, and the 400 clansmen a unit of Highlanders.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Strachan led the first division himself; its battalia commander stands for him, for him to give it orders as the army's commander.",
+        "The force is on the list's Engager option for its years, 1648-51, though Strachan was of the Kirk party that had purged the Engagers; it has no pike blocks for the option's Freshly Raised rule to touch.",
+        "Whether the Munros and Rosses joined the fighting is disputed."
+      ],
+      "command": [
+        {
+          "unit": "tksc-overall",
+          "variant": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "name": "Archibald Strachan"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tksc-battalia",
+          "name": "Strachan's division",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 7",
+            "name": "Under Strachan himself"
+          },
+          "units": [
+            {
+              "unit": "tksc-cavalry",
+              "name": "Strachan's own hundred",
+              "options": [
+                "first-fire-cavalry"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tksc-battalia",
+          "name": "The other two divisions",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 7",
+            "name": "General Hacket"
+          },
+          "units": [
+            {
+              "unit": "tksc-cavalry",
+              "name": "Hacket's division"
+            },
+            {
+              "unit": "tksc-cavalry",
+              "name": "Captain Hutcheson's division"
+            }
+          ]
+        },
+        {
+          "type": "tksc-battalia",
+          "name": "The musketeers and clansmen",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Colonel John Munro of Lemlair"
+          },
+          "units": [
+            {
+              "unit": "tksc-commanded",
+              "name": "The 36 musketeers"
+            },
+            {
+              "unit": "tksc-highlanders",
+              "name": "The Munros and Rosses"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

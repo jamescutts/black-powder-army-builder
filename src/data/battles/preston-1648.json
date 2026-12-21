@@ -1,0 +1,417 @@
+{
+  "id": "preston-1648",
+  "name": "Preston",
+  "date": "17–19 August 1648",
+  "campaign": "british-civil-wars",
+  "art": {
+    "src": "/art/cattermole-battle-of-preston-960.jpg",
+    "title": "The Battle of Preston and Walton, August 17th 1648",
+    "artist": "Charles Cattermole",
+    "date": "1877",
+    "page": "https://commons.wikimedia.org/wiki/File:Charles_Cattermole_-_The_Battle_of_Preston_and_Walton_August_17th_1648_1877.jpg"
+  },
+  "sides": {
+    "Royalist": {
+      "commander": "Sir Marmaduke Langdale"
+    },
+    "Scottish": {
+      "commander": "Duke of Hamilton"
+    },
+    "Parliamentarian": {
+      "commander": "Oliver Cromwell"
+    }
+  },
+  "summary": "In 1648 the Engagers, the Scots who had made a treaty with the captive king, sent an army under the Duke of Hamilton into England, joined by Sir Marmaduke Langdale's English Royalists. Cromwell, back from Wales, joined Lambert and came over the Pennines onto their flank. On 17 August the invaders were strung out along the road south: Langdale's corps north-east of Preston, the Scots foot crossing the Ribble, their horse foraging far ahead and Monro's corps far behind. Hamilton took Langdale's warnings for exaggeration. Langdale's men held the hedges on Ribbleton Moor for hours against Cromwell's attack, until the Parliamentarian horse broke the Scots rearguard and came round on their flank and rear. Preston fell that evening; in the pursuit that followed the Scots foot surrendered at Warrington, and Hamilton with the horse at Uttoxeter. The Second Civil War was decided.",
+  "sources": [
+    {
+      "label": "Battle of Preston (1648) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Preston_(1648)"
+    }
+  ],
+  "forces": [
+    {
+      "id": "preston-1648-langdale",
+      "nationId": "late-oxford",
+      "name": "Sir Marmaduke Langdale's English Royalists",
+      "side": "Royalist",
+      "flag": "/flags/royal-standard-england-1603.svg",
+      "summary": "Langdale's corps of English Royalists from the north, marching ahead of the Scots: about 3,000 foot and 700 horse near Preston. Its foot held a line of hedges and a deep brook on Ribbleton Moor for hours against Cromwell's attack, stopping a charge down the road with their pikes, while Hamilton led the Scots across the Ribble behind them; then, outflanked, they fell apart.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A body of about 700 foot is a pike block with its two sleeves of musketeers, and about 350 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Langdale commanded the foot astride the road himself; its battalia commander stands for him, for him to give it orders as the army's commander.",
+        "The book has no list for the English Royalists of 1648; they are on the Late Oxford list. Their inexperienced musketeers often fired high: the list's Stubborn, First Fire musketeers flatter them.",
+        "Langdale's horse were never engaged on 17 August."
+      ],
+      "command": [
+        {
+          "unit": "tklo-overall",
+          "variant": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "name": "Sir Marmaduke Langdale"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tklo-battalia",
+          "name": "The foot astride the road",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Under Langdale himself"
+          },
+          "units": [
+            {
+              "unit": "tklo-pike",
+              "name": "The pikemen who blocked the road, pikes"
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "The pikemen who blocked the road, musketeers (1)"
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "The pikemen who blocked the road, musketeers (2)"
+            },
+            {
+              "unit": "tklo-pike",
+              "name": "Langdale's foot (2), pikes"
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "Langdale's foot (2), musketeers (1)"
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "Langdale's foot (2), musketeers (2)"
+            }
+          ]
+        },
+        {
+          "type": "tklo-battalia",
+          "name": "The foot on the flanks",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "The foot's commander"
+          },
+          "units": [
+            {
+              "unit": "tklo-pike",
+              "name": "Langdale's foot (3), pikes"
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "Langdale's foot (3), musketeers (1)"
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "Langdale's foot (3), musketeers (2)"
+            },
+            {
+              "unit": "tklo-pike",
+              "name": "Langdale's foot (4), pikes"
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "Langdale's foot (4), musketeers (1)"
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "Langdale's foot (4), musketeers (2)"
+            },
+            {
+              "unit": "tklo-commanded",
+              "name": "The skirmishers behind the brook"
+            }
+          ]
+        },
+        {
+          "type": "tklo-battalia",
+          "name": "Langdale's horse",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "The horse's commander"
+          },
+          "units": [
+            {
+              "unit": "tklo-cavalry",
+              "name": "Langdale's horse (1)"
+            },
+            {
+              "unit": "tklo-cavalry",
+              "name": "Langdale's horse (2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "preston-1648-scots",
+      "nationId": "scots-covenanter",
+      "name": "The Duke of Hamilton's Scots",
+      "side": "Scottish",
+      "period": "engager",
+      "flag": "/flags/covenanter.svg",
+      "summary": "The Engagers' army that invaded England for the king, some 20,000 men, strung out on the march: Monro's corps and the guns far behind at Kirkby Lonsdale, most of the horse with Middleton foraging miles to the south. On 17 August Hamilton kept his foot crossing the Ribble while Langdale fought, sent a few lancers to help him, and left two brigades of foot and a rearguard of horse north of the bridge.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A brigade of about 1,500 foot is a pike block with its two units of musketeers, and about 300 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Hamilton stayed with the rearguard at the bridge; its battalia commander stands for him, for him to give it orders as the army's commander.",
+        "Most of the Scots army was across the Ribble, with Middleton, or with Monro miles behind; only these took part on 17 August.",
+        "The Scots are on the Scots Covenanter list's Engager option, for the armies raised for the Stuarts in 1648-51, which makes half the pike blocks Freshly Raised: which ones are ours."
+      ],
+      "missing": [
+        {
+          "name": "Monro's corps and the Scots artillery",
+          "reason": "at Kirkby Lonsdale, waiting for ammunition"
+        },
+        {
+          "name": "The Earl of Middleton's horse",
+          "reason": "dispersed foraging to the south"
+        }
+      ],
+      "command": [
+        {
+          "unit": "tksc-overall",
+          "variant": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "name": "Duke of Hamilton"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tksc-battalia",
+          "name": "The lancers sent to Langdale",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 7",
+            "name": "The lancers' commander"
+          },
+          "units": [
+            {
+              "unit": "tksc-lancers",
+              "name": "The Scots lancers"
+            }
+          ]
+        },
+        {
+          "type": "tksc-battalia",
+          "name": "The rearguard north of the Ribble",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Under Hamilton himself"
+          },
+          "units": [
+            {
+              "unit": "tksc-pike",
+              "name": "The rearguard brigade (1), pikes"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "The rearguard brigade (1), musketeers (1)",
+              "options": [
+                "standard-musket"
+              ]
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "The rearguard brigade (1), musketeers (2)",
+              "options": [
+                "standard-musket"
+              ]
+            },
+            {
+              "unit": "tksc-pike",
+              "name": "The rearguard brigade (2), pikes",
+              "options": [
+                "raw-pike"
+              ]
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "The rearguard brigade (2), musketeers (1)"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "The rearguard brigade (2), musketeers (2)"
+            },
+            {
+              "unit": "tksc-cavalry",
+              "name": "The rearguard of horse"
+            },
+            {
+              "unit": "tksc-lancers",
+              "name": "More lancers of the rearguard"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "preston-1648-parliamentarian",
+      "nationId": "new-model-army",
+      "name": "Cromwell's Army",
+      "side": "Parliamentarian",
+      "period": "late",
+      "flag": "/flags/parliament.svg",
+      "summary": "Cromwell's army, joined from Wales and the north with Lambert's, 9,000 of whom were engaged: five regiments of New Model foot, about 3,500 men, three on the right of the road and two on the left; a brigade of Lancashire militia; and the New Model horse, which charged down the road, worked round the Royalist left and finally broke through.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A regiment of about 700 foot is a pike block with its three units of musketeers, and about 450 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Cromwell led the horse himself; its battalia commander stands for him, for him to give it orders as the army's commander.",
+        "The Lancashire militia went past the end of the Royalist line towards the bridge rather than turning on Langdale's flank.",
+        "The fight is the first day, 17 August; the pursuit to Wigan and Warrington followed."
+      ],
+      "command": [
+        {
+          "unit": "tknm-overall",
+          "variant": "Oliver Cromwell (Command Rating 9)",
+          "name": "Oliver Cromwell"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tknm-battalia",
+          "name": "The foot right of the road",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "The right's commander"
+          },
+          "units": [
+            {
+              "unit": "tknm-pike",
+              "name": "New Model foot (1), pikes"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "New Model foot (1), musketeers (1)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "New Model foot (1), musketeers (2)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "New Model foot (1), musketeers (3)"
+            },
+            {
+              "unit": "tknm-pike",
+              "name": "New Model foot (2), pikes"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "New Model foot (2), musketeers (1)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "New Model foot (2), musketeers (2)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "New Model foot (2), musketeers (3)"
+            },
+            {
+              "unit": "tknm-pike",
+              "name": "New Model foot (3), pikes"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "New Model foot (3), musketeers (1)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "New Model foot (3), musketeers (2)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "New Model foot (3), musketeers (3)"
+            }
+          ]
+        },
+        {
+          "type": "tknm-battalia",
+          "name": "The foot left of the road",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "John Lambert"
+          },
+          "units": [
+            {
+              "unit": "tknm-pike",
+              "name": "New Model foot (4), pikes"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "New Model foot (4), musketeers (1)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "New Model foot (4), musketeers (2)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "New Model foot (4), musketeers (3)"
+            },
+            {
+              "unit": "tknm-pike",
+              "name": "Lambert's regiment, pikes"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Lambert's regiment, musketeers (1)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Lambert's regiment, musketeers (2)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Lambert's regiment, musketeers (3)"
+            },
+            {
+              "unit": "tknm-new-pike",
+              "name": "The Lancashire militia brigade, pikes",
+              "options": [
+                "trained-new-pike"
+              ]
+            },
+            {
+              "unit": "tknm-new-musket",
+              "name": "The Lancashire militia brigade, musketeers (1)"
+            },
+            {
+              "unit": "tknm-new-musket",
+              "name": "The Lancashire militia brigade, musketeers (2)"
+            }
+          ]
+        },
+        {
+          "type": "tknm-battalia",
+          "name": "The horse",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Under Cromwell himself"
+          },
+          "units": [
+            {
+              "unit": "tknm-ironsides",
+              "name": "The advance guard's horse"
+            },
+            {
+              "unit": "tknm-ironsides",
+              "name": "The regiments that charged down the road"
+            },
+            {
+              "unit": "tknm-ironsides",
+              "name": "The two regiments that went round the right (1)"
+            },
+            {
+              "unit": "tknm-ironsides",
+              "name": "The two regiments that went round the right (2)"
+            },
+            {
+              "unit": "tknm-horse",
+              "name": "More horse"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

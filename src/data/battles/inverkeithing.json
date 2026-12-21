@@ -1,0 +1,279 @@
+{
+  "id": "inverkeithing",
+  "name": "Inverkeithing",
+  "date": "20 July 1651",
+  "campaign": "british-civil-wars",
+  "sides": {
+    "Scottish": {
+      "commander": "James Holborne"
+    },
+    "English": {
+      "commander": "John Lambert"
+    }
+  },
+  "summary": "After Dunbar the Scots held the line of the Forth at Stirling, and Cromwell could not get round them. In July 1651 the English crossed the Firth in flat-bottomed boats to North Queensferry, and over four days John Lambert brought some 4,000 men across. The Scots sent James Holborne with a force of about the same size. Each side thought itself outnumbered; Holborne began to withdraw, then turned to fight on the slopes of Castland Hill. After an hour and a half's standoff, with Scots reinforcements on the way, Lambert attacked. Browne's Scots horse routed the weaker English flank but had no reserve, and Lambert's reserves broke them in turn on both flanks; the Scots foot, never engaged, retreated, and Duart's Highlanders were wiped out. The English were across the Forth, and six weeks later Charles II and the Scots were beaten at Worcester.",
+  "sources": [
+    {
+      "label": "Battle of Inverkeithing (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Inverkeithing"
+    }
+  ],
+  "forces": [
+    {
+      "id": "inverkeithing-scottish",
+      "nationId": "scots-covenanter",
+      "name": "Major-General Holborne's Force",
+      "side": "Scottish",
+      "period": "engager",
+      "flag": "/flags/covenanter.svg",
+      "summary": "The Scots force sent to throw the English back into the Forth: three regiments of foot under James Holborne, 500 Highlanders under Hector Maclean of Duart, three regiments of horse under John Browne of Fordell with smaller mounted units, and much of the Burntisland garrison, over 4,000 in all. Its horse won the first clash on both flanks and were routed by the English reserves; its foot never engaged, and Duart's Highlanders and one regiment were wiped out.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A regiment of about 800 foot is a pike block with its two units of musketeers, about 500 Highlanders a unit, and about 300 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Holborne commanded the foot himself; its battalia commander stands for him, for him to give it orders as the army's commander. He was court-martialled for not advancing them, and acquitted.",
+        "The Scots are on the Scots Covenanter list's Engager option, for the armies raised for the Stuarts in 1648-51, which makes half the pike blocks Freshly Raised: which ones are ours."
+      ],
+      "command": [
+        {
+          "unit": "tksc-overall",
+          "variant": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "name": "James Holborne"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tksc-battalia",
+          "name": "Browne's cavalry, on the right",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 7",
+            "name": "John Browne of Fordell"
+          },
+          "units": [
+            {
+              "unit": "tksc-lancers",
+              "name": "Browne's regiments (1)"
+            },
+            {
+              "unit": "tksc-cavalry",
+              "name": "Browne's regiments (2)"
+            },
+            {
+              "unit": "tksc-cavalry",
+              "name": "Browne's regiments (3)"
+            }
+          ]
+        },
+        {
+          "type": "tksc-battalia",
+          "name": "Holborne's foot, in the centre",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Under Holborne himself"
+          },
+          "units": [
+            {
+              "unit": "tksc-pike",
+              "name": "Holborne's regiments (1), pikes"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "Holborne's regiments (1), musketeers (1)"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "Holborne's regiments (1), musketeers (2)"
+            },
+            {
+              "unit": "tksc-pike",
+              "name": "Holborne's regiments (2), pikes",
+              "options": [
+                "raw-pike"
+              ]
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "Holborne's regiments (2), musketeers (1)"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "Holborne's regiments (2), musketeers (2)"
+            },
+            {
+              "unit": "tksc-pike",
+              "name": "Holborne's regiments (3), pikes",
+              "options": [
+                "raw-pike"
+              ]
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "Holborne's regiments (3), musketeers (1)"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "Holborne's regiments (3), musketeers (2)"
+            }
+          ]
+        },
+        {
+          "type": "tksc-battalia",
+          "name": "The left",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Sir Hector Maclean of Duart"
+          },
+          "units": [
+            {
+              "unit": "tksc-highlanders",
+              "name": "Duart's Highlanders"
+            },
+            {
+              "unit": "tksc-cavalry",
+              "name": "The smaller mounted units"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inverkeithing-english",
+      "nationId": "new-model-army",
+      "name": "Major-General Lambert's Force",
+      "side": "English",
+      "period": "late",
+      "flag": "/flags/commonwealth-1649.svg",
+      "summary": "The force ferried across the Forth in flat-bottomed boats, landing first at North Queensferry under Overton and then commanded by Lambert: four regiments of foot and three of horse, about 4,000 men, a mixture of veterans and fresh troops. Lambert kept a reserve of horse, which routed the Scots cavalry on each flank after they had won the first clash.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A regiment of about 800 foot is a pike block with its three units of musketeers, and about 400 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Lambert led the reserve of horse himself; its battalia commander stands for him, for him to give it orders as the army's commander. He found two spent bullets in his coat after the battle.",
+        "The English had more horse on their right than their left; how the three regiments divided is ours."
+      ],
+      "command": [
+        {
+          "unit": "tknm-overall",
+          "variant": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "name": "John Lambert"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tknm-battalia",
+          "name": "The horse on the right",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Colonel Robert Overton"
+          },
+          "units": [
+            {
+              "unit": "tknm-horse",
+              "name": "Overton's Regiment of Horse"
+            },
+            {
+              "unit": "tknm-horse",
+              "name": "The horse of the right (2)"
+            }
+          ]
+        },
+        {
+          "type": "tknm-battalia",
+          "name": "The foot",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "The foot's commander"
+          },
+          "units": [
+            {
+              "unit": "tknm-pike",
+              "name": "Daniel's Regiment of Foot, pikes"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Daniel's Regiment of Foot, musketeers (1)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Daniel's Regiment of Foot, musketeers (2)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Daniel's Regiment of Foot, musketeers (3)"
+            },
+            {
+              "unit": "tknm-pike",
+              "name": "The Leith garrison, pikes"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "The Leith garrison, musketeers (1)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "The Leith garrison, musketeers (2)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "The Leith garrison, musketeers (3)"
+            },
+            {
+              "unit": "tknm-new-pike",
+              "name": "The newer foot (1), pikes"
+            },
+            {
+              "unit": "tknm-new-musket",
+              "name": "The newer foot (1), musketeers (1)"
+            },
+            {
+              "unit": "tknm-new-musket",
+              "name": "The newer foot (1), musketeers (2)"
+            },
+            {
+              "unit": "tknm-new-pike",
+              "name": "The newer foot (2), pikes"
+            },
+            {
+              "unit": "tknm-new-musket",
+              "name": "The newer foot (2), musketeers (1)"
+            },
+            {
+              "unit": "tknm-new-musket",
+              "name": "The newer foot (2), musketeers (2)"
+            }
+          ]
+        },
+        {
+          "type": "tknm-battalia",
+          "name": "The horse on the left",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "The left's commander"
+          },
+          "units": [
+            {
+              "unit": "tknm-horse",
+              "name": "The militia horse"
+            }
+          ]
+        },
+        {
+          "type": "tknm-battalia",
+          "name": "The reserve of horse",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Under Lambert himself"
+          },
+          "units": [
+            {
+              "unit": "tknm-ironsides",
+              "name": "The reserve (1)"
+            },
+            {
+              "unit": "tknm-ironsides",
+              "name": "The reserve (2)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

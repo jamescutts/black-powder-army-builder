@@ -23,6 +23,34 @@ export const battleStrengths: Record<string, SideStrength[]> = {
     { label: "Royalist", men: "15,000", guns: "20" },
     { label: "Parliamentarian", men: "14,700", guns: "30" },
   ],
+  "st-fagans": [
+    { label: "Royalist", men: "8,000" },
+    { label: "Parliamentarian", men: "2,700" },
+  ],
+  "colchester-1648": [
+    { label: "Royalist", men: "4,000" },
+    { label: "Parliamentarian", men: "5,000", extra: "plus reinforcements" },
+  ],
+  "preston-1648": [
+    { label: "Royalist", men: "24,000", extra: "not all engaged" },
+    { label: "Parliamentarian", men: "11,100", extra: "9,000 engaged" },
+  ],
+  carbisdale: [
+    { label: "Royalist", men: "1,240" },
+    { label: "Covenanter", men: "656" },
+  ],
+  "dunbar-1650": [
+    { label: "Scottish", men: "10,000–12,500", guns: "32" },
+    { label: "English", men: "11,000", guns: "22" },
+  ],
+  inverkeithing: [
+    { label: "Scottish", men: "4,000+" },
+    { label: "English", men: "4,000" },
+  ],
+  "worcester-1651": [
+    { label: "Royalist", men: "16,000" },
+    { label: "Parliamentarian", men: "28,000" },
+  ],
   benburb: [
     { label: "Confederate", men: "5,000" },
     { label: "Covenanter", men: "6,000", guns: "6" },

@@ -3083,8 +3083,618 @@ def drogheda():
         [cromwell, garrison])
 
 
+# ─── 1648-51 ──────────────────────────────────────────────────────────────────────────────────────────────────
+
+SC = "Scottish"
+ENGAGER_NOTE = ("The Scots are on the Scots Covenanter list's Engager option, for the armies raised for the Stuarts "
+                "in 1648-51, which makes half the pike blocks Freshly Raised: which ones are ours.")
+
+
+def st_fagans():
+    k = "tkcl"
+    royalist = force(
+        "st-fagans-royalist", "clubmen", "Major-General Laugharne's Army", R,
+        "The rising in South Wales led by Parliament's own former officers, Laugharne, Poyer and Powell, angry at "
+        "being disbanded unpaid: some 7,500 foot and 500 horse, the core of them old Parliamentarian soldiers and "
+        "up to half of them poorly armed and trained countrymen. Drawn up on a wooded ridge, it sent 500 foot "
+        "across the stream to surprise Horton, who routed them, and then broke when Bethel's horse got round its "
+        "left.",
+        "A regiment of about 1,000 foot is a pike block with its musketeers, about 600 countrymen a unit of "
+        "Clubmen, and the 500 horse one unit.",
+        (f"{k}-overall", "Random Command Rating: 6 on a 1, 7 on 2-5, 8 on a 6", "Major-General Rowland Laugharne"),
+        [battalia(k, "Laugharne's old soldiers", "Colonel John Poyer", "'Allied' Commander, Command Rating 9", [
+            *regiment(f"{k}-allied-pike", f"{k}-allied-musket", "The old Parliamentarian regiments"),
+            u(f"{k}-allied-horse", "Laugharne's horse"),
+        ]),
+         battalia(k, "The new foot", "Colonel Rice Powell", "Infantry/Artillery Commander, Command Rating 7", [
+             u(f"{k}-pike", "The new levies, pikes"), u(f"{k}-musket", "The new levies, musketeers"),
+             u(f"{k}-clubmen", "The 500 who crossed the Nant Dowlais"),
+             u(f"{k}-clubmen", "The countrymen (1)"),
+             u(f"{k}-clubmen", "The countrymen (2)"),
+         ]),
+         battalia(k, "The rest of the countrymen", "The levies' commander", "Infantry/Artillery Commander, Command Rating 7", [
+             u(f"{k}-clubmen", "The countrymen (3)"),
+             u(f"{k}-clubmen", "The countrymen (4)"),
+             u(f"{k}-clubmen", "The countrymen (5)"),
+         ])],
+        flag=ROYAL,
+        notes=["The book has no list for the Welsh rising of 1648; it is on the Clubmen list, whose 'Allied' "
+               "regulars and ill-armed countrymen match Laugharne's army of former Parliamentarian soldiers and "
+               "raw levies.",
+               "Poyer and Powell were Laugharne's fellow leaders; which part of the army each led is ours."])
+    k = "tknm"
+    parliament = force(
+        "st-fagans-parliamentarian", "new-model-army", "Colonel Horton's Brigade", P,
+        "The New Model Army brigade Colonel Thomas Horton brought into South Wales, 3,000 veterans: 1,000 foot in "
+        "the centre, and 900 horse and 800 dragoons split between Okey on the left and Barton on the right, with "
+        "two small forlorn hopes in front. Its horse routed the first Royalist attack, Okey's dragoons pushed back "
+        "both Royalist wings, and Major Bethel's horse charged their left and rear.",
+        "A regiment of about 1,000 foot is a pike block with its three units of musketeers, and about 300 horse "
+        "or 400 dragoons a unit.",
+        (f"{k}-overall", ROLLED, "Colonel Thomas Horton"),
+        [battalia(k, "The left wing", "Colonel John Okey", "John Okey (Command Rating 8)", [
+            u(f"{k}-dragoons", "Okey's dragoons"),
+            u(f"{k}-horse", "The horse of the left wing"),
+        ]),
+         battalia(k, "The foot in the centre", "Under Horton himself", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "Horton's foot", sleeves=3),
+             u(f"{k}-commanded", "The forlorn hope"),
+         ]),
+         battalia(k, "The right wing", "Nathaniel Barton", CAV, [
+             u(f"{k}-ironsides", "Major Bethel's horse"),
+             u(f"{k}-horse", "The horse of the right wing"),
+             u(f"{k}-dragoons", "The dragoons of the right wing"),
+         ])],
+        period="late", flag=PARLIAMENT,
+        notes=["Horton commanded the foot in the centre himself; its battalia commander stands for him, for him to "
+               "give it orders as the army's commander."])
+    return battle(
+        "st-fagans", "St Fagans", "8 May 1648", ["Battle of St Fagans"], None,
+        {R: "Rowland Laugharne", P: "Thomas Horton"},
+        "In the spring of 1648 Parliament's own soldiers in South Wales, unpaid for months and fearing to be "
+        "disbanded without their wages, rose under Colonel John Poyer and Major-General Rowland Laugharne and declared for the king, starting the "
+        "Second Civil War. Laugharne gathered some 8,000 men and marched on Cardiff, where Colonel Thomas Horton's "
+        "brigade of the New Model Army lay at St Fagans. Hearing that Cromwell was coming, Laugharne attacked "
+        "first, but half his men were raw and ill-armed. His first attack across the stream was routed by "
+        "Horton's horse; in the general fight that followed in the hedged fields, Okey's dragoons pushed back both "
+        "Royalist wings, and Major Bethel's horse charged the Royalist left and rear. Laugharne's army broke, 3,000 "
+        "of it taken prisoner, and the survivors fell back to Pembroke, which Cromwell besieged.",
+        [royalist, parliament])
+
+
+def colchester_1648():
+    k = "tklo"
+    royalist = force(
+        "colchester-1648-royalist", "late-oxford", "The Earl of Norwich's Army", R,
+        "The Royalists of the Kent and Essex risings, about 4,000 men under the Earl of Norwich with veterans of "
+        "the first war, Sir Charles Lucas and Sir George Lisle, at their head. On 13 June they held the outskirts "
+        "of Colchester in the orchards and hedges along the Maldon road, threw back Barkstead's foot three times, "
+        "and then fell back inside the walls, where Lucas had guns and musketeers waiting at the gate and horse "
+        "to charge after the volley.",
+        "A body of about 700 foot is a pike block with its two sleeves of musketeers, and about 300 horse a unit "
+        "of horse.",
+        (f"{k}-overall", ROLLED, "Earl of Norwich"),
+        [battalia(k, "The foot in the orchards and hedges", "Sir George Lisle", INF, [
+            *regiment(f"{k}-pike", f"{k}-musket", "The Kentish foot", ("reliable-pike",)),
+            *regiment(f"{k}-pike", f"{k}-musket", "The Essex regiment"),
+            u(f"{k}-commanded", "Musketeers in the hedges"),
+        ]),
+         battalia(k, "The ambush at the gate", "Sir Charles Lucas", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "Lucas's foot"),
+             u(f"{k}-commanded", "The musketeers covering the gate"),
+             u(f"{k}-light-gun", "The guns at the gate"),
+             u(f"{k}-cavalry", "Lucas's horse (1)"),
+             u(f"{k}-cavalry", "Lucas's horse (2)"),
+         ]),
+         battalia(k, "The reserve", "Lord Capel", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "The rest of the foot"),
+             u(f"{k}-cavalry", "The rest of the horse"),
+         ])],
+        flag=ROYAL,
+        notes=["The book has no list for the Royalists of 1648; they are on the Late Oxford list, as the king's "
+               "last army in the first war, which Lucas and Lisle had fought in.",
+               "The fight here is Fairfax's assault of 13 June; the siege that followed lasted until 28 August, "
+               "when the starving town surrendered and Lucas and Lisle were shot."])
+    k = "tknm"
+    parliament = force(
+        "colchester-1648-parliamentarian", "new-model-army", "Sir Thomas Fairfax's Army", P,
+        "The New Model Army forces Fairfax brought on from Kent, joined outside Colchester by the Essex Trained "
+        "Bands and Colonel John Barkstead's brigade from London: more than 5,000 experienced foot and over 1,000 "
+        "horse. Fairfax attacked at once, as he had at Maidstone; Barkstead's men were thrown back three times, "
+        "followed the Royalists through the gate into an ambush, and by midnight Fairfax had lost between 500 and "
+        "1,000 men.",
+        "A regiment of about 1,000 foot is a pike block with its three units of musketeers, and about 350 horse a "
+        "unit of horse.",
+        (f"{k}-overall", "Sir Thomas Fairfax (Command Rating 9)", "Sir Thomas Fairfax"),
+        [battalia(k, "Barkstead's brigade", "Colonel John Barkstead", INF, [
+            *regiment(f"{k}-pike", f"{k}-musket", "Barkstead's brigade (1)", sleeves=3),
+            *regiment(f"{k}-pike", f"{k}-musket", "Barkstead's brigade (2)", sleeves=3),
+            u(f"{k}-storming", "The men who followed through the gate"),
+        ]),
+         battalia(k, "Fairfax's foot from Kent", "Under Fairfax himself", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "The New Model foot (1)", sleeves=3),
+             *regiment(f"{k}-pike", f"{k}-musket", "The New Model foot (2)", sleeves=3),
+             u(f"{k}-medium-gun", "The guns"),
+         ]),
+         battalia(k, "The Essex forces and the horse", "Sir Thomas Honywood", INF, [
+             *regiment(f"{k}-new-pike", f"{k}-new-musket", "The Essex Trained Bands"),
+             u(f"{k}-horse", "The horse (1)"),
+             u(f"{k}-horse", "The horse (2)"),
+             u(f"{k}-horse", "The horse (3)"),
+         ])],
+        period="late", flag=PARLIAMENT,
+        notes=["Fairfax commanded the foot from Kent himself; its battalia commander stands for him, for him to "
+               "give it orders as the army's commander."])
+    return battle(
+        "colchester-1648", "Siege of Colchester", "12 June – 28 August 1648", ["Siege of Colchester"], None,
+        {R: "Earl of Norwich", P: "Sir Thomas Fairfax"},
+        "In the Second Civil War, risings in Kent and Essex brought the Earl of Norwich, Sir Charles Lucas and Sir "
+        "George Lisle to Colchester with some 4,000 men, meaning to raise East Anglia for the king. Fairfax, fresh "
+        "from crushing the Kentish rising at Maidstone, followed and attacked at once on 13 June. The Royalists "
+        "held the hedges and orchards outside the town against three assaults, then fell back inside, where Lucas "
+        "had laid an ambush at the gate for Barkstead's men following them in; by midnight Fairfax had lost "
+        "hundreds and called off the attack. He ringed the town with forts instead, and for eleven weeks soldiers "
+        "and townspeople starved. When Colchester surrendered on 28 August, after the news of Preston, Lucas and "
+        "Lisle were shot.",
+        [royalist, parliament])
+
+
+def preston_1648():
+    k = "tklo"
+    langdale = force(
+        "preston-1648-langdale", "late-oxford", "Sir Marmaduke Langdale's English Royalists", R,
+        "Langdale's corps of English Royalists from the north, marching ahead of the Scots: about 3,000 foot and "
+        "700 horse near Preston. Its foot held a line of hedges and a deep brook on Ribbleton Moor for hours "
+        "against Cromwell's attack, stopping a charge down the road with their pikes, while Hamilton led the Scots "
+        "across the Ribble behind them; then, outflanked, they fell apart.",
+        "A body of about 700 foot is a pike block with its two sleeves of musketeers, and about 350 horse a unit "
+        "of horse.",
+        (f"{k}-overall", ROLLED, "Sir Marmaduke Langdale"),
+        [battalia(k, "The foot astride the road", "Under Langdale himself", INF, [
+            *regiment(f"{k}-pike", f"{k}-musket", "The pikemen who blocked the road"),
+            *regiment(f"{k}-pike", f"{k}-musket", "Langdale's foot (2)"),
+        ]),
+         battalia(k, "The foot on the flanks", "The foot's commander", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "Langdale's foot (3)"),
+             *regiment(f"{k}-pike", f"{k}-musket", "Langdale's foot (4)"),
+             u(f"{k}-commanded", "The skirmishers behind the brook"),
+         ]),
+         battalia(k, "Langdale's horse", "The horse's commander", CAV, [
+             u(f"{k}-cavalry", "Langdale's horse (1)"),
+             u(f"{k}-cavalry", "Langdale's horse (2)"),
+         ])],
+        flag=ROYAL,
+        notes=["Langdale commanded the foot astride the road himself; its battalia commander stands for him, for "
+               "him to give it orders as the army's commander.",
+               "The book has no list for the English Royalists of 1648; they are on the Late Oxford list. Their "
+               "inexperienced musketeers often fired high: the list's Stubborn, First Fire musketeers flatter them.",
+               "Langdale's horse were never engaged on 17 August."])
+    k = "tksc"
+    scots = force(
+        "preston-1648-scots", "scots-covenanter", "The Duke of Hamilton's Scots", SC,
+        "The Engagers' army that invaded England for the king, some 20,000 men, strung out on the march: Monro's "
+        "corps and the guns far behind at Kirkby Lonsdale, most of the horse with Middleton foraging miles to the "
+        "south. On 17 August Hamilton kept his foot crossing the Ribble while Langdale fought, sent a few lancers "
+        "to help him, and left two brigades of foot and a rearguard of horse north of the bridge.",
+        "A brigade of about 1,500 foot is a pike block with its two units of musketeers, and about 300 horse a "
+        "unit of horse.",
+        (f"{k}-overall", ROLLED, "Duke of Hamilton"),
+        [battalia(k, "The lancers sent to Langdale", "The lancers' commander", "Cavalry Commander, Command Rating 7", [
+            u(f"{k}-lancers", "The Scots lancers"),
+        ]),
+         battalia(k, "The rearguard north of the Ribble", "Under Hamilton himself", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "The rearguard brigade (1)", musket_opts=("standard-musket",)),
+             *regiment(f"{k}-pike", f"{k}-musket", "The rearguard brigade (2)", ("raw-pike",)),
+             u(f"{k}-cavalry", "The rearguard of horse"),
+             u(f"{k}-lancers", "More lancers of the rearguard"),
+         ])],
+        period="engager", flag=COVENANT,
+        notes=["Hamilton stayed with the rearguard at the bridge; its battalia commander stands for him, for him to "
+               "give it orders as the army's commander.",
+               "Most of the Scots army was across the Ribble, with Middleton, or with Monro miles behind; only "
+               "these took part on 17 August.", ENGAGER_NOTE],
+        missing=[("Monro's corps and the Scots artillery", "at Kirkby Lonsdale, waiting for ammunition"),
+                 ("The Earl of Middleton's horse", "dispersed foraging to the south")])
+    k = "tknm"
+    parliament = force(
+        "preston-1648-parliamentarian", "new-model-army", "Cromwell's Army", P,
+        "Cromwell's army, joined from Wales and the north with Lambert's, 9,000 of whom were engaged: five "
+        "regiments of New Model foot, about 3,500 men, three on the right of the road and two on the left; a "
+        "brigade of Lancashire militia; and the New Model horse, which charged down the road, worked round the "
+        "Royalist left and finally broke through.",
+        "A regiment of about 700 foot is a pike block with its three units of musketeers, and about 450 horse a "
+        "unit of horse.",
+        (f"{k}-overall", "Oliver Cromwell (Command Rating 9)", "Oliver Cromwell"),
+        [battalia(k, "The foot right of the road", "The right's commander", INF, [
+            *regiment(f"{k}-pike", f"{k}-musket", "New Model foot (1)", sleeves=3),
+            *regiment(f"{k}-pike", f"{k}-musket", "New Model foot (2)", sleeves=3),
+            *regiment(f"{k}-pike", f"{k}-musket", "New Model foot (3)", sleeves=3),
+        ]),
+         battalia(k, "The foot left of the road", "John Lambert", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "New Model foot (4)", sleeves=3),
+             *regiment(f"{k}-pike", f"{k}-musket", "Lambert's regiment", sleeves=3),
+             *regiment(f"{k}-new-pike", f"{k}-new-musket", "The Lancashire militia brigade", ("trained-new-pike",)),
+         ]),
+         battalia(k, "The horse", "Under Cromwell himself", CAV, [
+             u(f"{k}-ironsides", "The advance guard's horse"),
+             u(f"{k}-ironsides", "The regiments that charged down the road"),
+             u(f"{k}-ironsides", "The two regiments that went round the right (1)"),
+             u(f"{k}-ironsides", "The two regiments that went round the right (2)"),
+             u(f"{k}-horse", "More horse"),
+         ])],
+        period="late", flag=PARLIAMENT,
+        notes=["Cromwell led the horse himself; its battalia commander stands for him, for him to give it orders "
+               "as the army's commander.",
+               "The Lancashire militia went past the end of the Royalist line towards the bridge rather than "
+               "turning on Langdale's flank.",
+               "The fight is the first day, 17 August; the pursuit to Wigan and Warrington followed."])
+    return battle(
+        "preston-1648", "Preston", "17–19 August 1648", ["Battle of Preston (1648)"],
+        art("/art/cattermole-battle-of-preston-960.jpg", "The Battle of Preston and Walton, August 17th 1648",
+            "Charles Cattermole", "1877",
+            C + "Charles_Cattermole_-_The_Battle_of_Preston_and_Walton_August_17th_1648_1877.jpg"),
+        {R: "Sir Marmaduke Langdale", SC: "Duke of Hamilton", P: "Oliver Cromwell"},
+        "In 1648 the Engagers, the Scots who had made a treaty with the captive king, sent an army under the Duke "
+        "of Hamilton into England, joined by Sir Marmaduke Langdale's English Royalists. Cromwell, back from "
+        "Wales, joined Lambert and came over the Pennines onto their flank. On 17 August the invaders were strung "
+        "out along the road south: Langdale's corps north-east of Preston, the Scots foot crossing the Ribble, "
+        "their horse foraging far ahead and Monro's corps far behind. Hamilton took Langdale's warnings for "
+        "exaggeration. Langdale's men held the hedges on Ribbleton Moor for hours against Cromwell's attack, until "
+        "the Parliamentarian horse broke the Scots rearguard and came round on their flank and rear. Preston fell "
+        "that evening; in the pursuit that followed the Scots foot surrendered at Warrington, and Hamilton with the "
+        "horse at Uttoxeter. The Second Civil War was decided.",
+        [langdale, scots, parliament])
+
+
+def carbisdale():
+    k = "tkm5"
+    royalist = force(
+        "carbisdale-royalist", "montrose-1645", "Montrose's Last Army", R,
+        "The army Montrose landed in the far north in 1650 for Charles II: 400 Danish and German mercenaries, "
+        "800 raw levies from Orkney, mostly fishermen and farmers, and 40 horse, waiting at Carbisdale for "
+        "the Mackenzies who never came. Told there was only one troop of horse before them, Montrose advanced "
+        "without deploying; when Strachan charged, the mercenaries held and fired, the Orcadians fell back in "
+        "disorder, and the army was destroyed.",
+        "About 400 foot are a pike block with its two units of musketeers.",
+        (f"{k}-overall", MONTROSE, "Marquis of Montrose"),
+        [battalia(k, "The Danes and Germans", "The mercenaries' commander", INF, [
+            *regiment(f"{k}-pike", f"{k}-musket", "The Danish and German mercenaries"),
+        ]),
+         battalia(k, "The Orcadians", "Sir John Urry", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "The Orkney levies (1)"),
+             *regiment(f"{k}-pike", f"{k}-musket", "The Orkney levies (2)"),
+         ]),
+         battalia(k, "The horse", "Major Lisle", CAV7, [
+             u(f"{k}-lowland-horse", "Major Lisle's 40 horse"),
+         ])],
+        flag=ROYAL_SCOTS,
+        notes=["The book has no list for Montrose's army of 1650; it is on his 1645 list, the Danes and Germans "
+               "and the Orcadians as Scottish pike and shot, though the Orcadians were raw levies who broke at the "
+               "first charge.",
+               "Urry, who had fought against Montrose at Auldearn, was now with him and was taken at Carbisdale; "
+               "his command of the Orcadians is ours."])
+    k = "tksc"
+    covenanter = force(
+        "carbisdale-covenanter", "scots-covenanter", "Colonel Strachan's Force", CV,
+        "The force Colonel Archibald Strachan led out from Tain: 220 veteran horse, 36 musketeers and a reserve "
+        "of 400 Munro and Ross clansmen. Strachan hid most of his horse in the long broom at Wester Fearn, showed "
+        "Montrose a single troop, and then charged with his own hundred, followed by Hacket's and Hutcheson's "
+        "divisions and the musketeers.",
+        "About 80 horse are a unit, and the 400 clansmen a unit of Highlanders.",
+        (f"{k}-overall", ROLLED, "Archibald Strachan"),
+        [battalia(k, "Strachan's division", "Under Strachan himself", "Cavalry Commander, Command Rating 7", [
+            u(f"{k}-cavalry", "Strachan's own hundred", "first-fire-cavalry"),
+        ]),
+         battalia(k, "The other two divisions", "General Hacket", "Cavalry Commander, Command Rating 7", [
+             u(f"{k}-cavalry", "Hacket's division"),
+             u(f"{k}-cavalry", "Captain Hutcheson's division"),
+         ]),
+         battalia(k, "The musketeers and clansmen", "Colonel John Munro of Lemlair", INF, [
+             u(f"{k}-commanded", "The 36 musketeers"),
+             u(f"{k}-highlanders", "The Munros and Rosses"),
+         ])],
+        period="engager", flag=COVENANT,
+        notes=["Strachan led the first division himself; its battalia commander stands for him, for him to give it "
+               "orders as the army's commander.",
+               "The force is on the list's Engager option for its years, 1648-51, though Strachan was of the "
+               "Kirk party that had purged the Engagers; it has no pike blocks for the option's Freshly Raised "
+               "rule to touch.",
+               "Whether the Munros and Rosses joined the fighting is disputed."])
+    return battle(
+        "carbisdale", "Carbisdale", "27 April 1650", ["Battle of Carbisdale"], None,
+        {R: "Marquis of Montrose", CV: "Archibald Strachan"},
+        "After the king's execution Montrose came back from exile for Charles II, and in the spring of 1650 "
+        "landed in Caithness with Danish and German mercenaries and levies raised in Orkney, hoping the clans of "
+        "the north would rise for him. They did not. Waiting at Carbisdale for the Mackenzies, he was found by "
+        "Colonel Archibald Strachan's horse, who hid in the broom and showed his scouts a single troop. Montrose "
+        "advanced carelessly; Strachan charged, the Orcadians broke and many drowned in the Kyle of Sutherland, and "
+        "only the mercenaries stood. Montrose, wounded and his horse shot under him, escaped, but within days was handed over "
+        "to his enemies, and on 21 May he was hanged in Edinburgh.",
+        [royalist, covenanter])
+
+
+def dunbar_1650():
+    k = "tksc"
+    scots = force(
+        "dunbar-1650-scottish", "scots-covenanter", "David Leslie's Army", SC,
+        "The Covenanters' army raised to defend Scotland and Charles II against the English invasion, purged of "
+        "Engagers and full of new recruits. Having come down off Doon Hill, it lay along the Brox Burn in a wet "
+        "night, its horse unsaddled and foraging and its musketeers' matches out, when Cromwell attacked at "
+        "dawn: Montgomerie's horse were scattered, Lumsden's and Lawers' brigades fought hard, and then the army "
+        "broke.",
+        "A brigade of about 1,000 foot is a pike block with its two units of musketeers, and about 400 horse a "
+        "unit of horse.",
+        (f"{k}-overall", ROLLED, "David Leslie"),
+        [battalia(k, "The horse of the first line", "Robert Montgomerie", "Cavalry Commander, Command Rating 7", [
+            u(f"{k}-lancers", "Montgomerie's lancers (1)"),
+            u(f"{k}-lancers", "Montgomerie's lancers (2)"),
+            u(f"{k}-cavalry", "Montgomerie's horse"),
+            u(f"{k}-light-gun", "The light guns with the horse"),
+        ]),
+         battalia(k, "The horse of the second line", "Archibald Strachan", "Cavalry Commander, Command Rating 7", [
+             u(f"{k}-lancers", "Strachan's lancers"),
+             u(f"{k}-cavalry", "Strachan's horse (1)"),
+             u(f"{k}-cavalry", "Strachan's horse (2)"),
+             u(f"{k}-dragoons", "John Douglas's dragoons"),
+         ]),
+         battalia(k, "Lawers' and Lumsden's brigades, facing Brand's Mill", "James Lumsden", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "James Campbell of Lawers' brigade", musket_opts=("standard-musket",)),
+             *regiment(f"{k}-pike", f"{k}-musket", "Lumsden's brigade", ("raw-pike",)),
+             u(f"{k}-medium-gun", "The Scots guns"),
+         ]),
+         battalia(k, "The foot of the centre and left", "James Holborne", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "John Innes' brigade"),
+             *regiment(f"{k}-pike", f"{k}-musket", "Colin Pitscottie's brigade", ("raw-pike",)),
+             *regiment(f"{k}-pike", f"{k}-musket", "Holborne's brigade (1)"),
+             *regiment(f"{k}-pike", f"{k}-musket", "Holborne's brigade (2)", ("raw-pike",)),
+         ]),
+         battalia(k, "The horse on the far left", "William Stewart", "Cavalry Commander, Command Rating 7", [
+             u(f"{k}-cavalry", "William Stewart's horse"),
+         ])],
+        period="engager", flag=COVENANT,
+        notes=["Montgomerie was probably not with his men when the attack came, and the Scots were surprised: "
+               "players may want to begin the first line of horse unready.",
+               "Wikipedia gives the Scots 32 guns: the guns here stand for them.", ENGAGER_NOTE])
+    k = "tknm"
+    english = force(
+        "dunbar-1650-english", "new-model-army", "Cromwell's Army", E,
+        "Cromwell's army, 11,000 men short of food and hemmed in at Dunbar, which spent the night moving into "
+        "position for a dawn attack across the Brox Burn: Lambert's and Lilburne's cavalry brigades astride the "
+        "road, Monck's foot to cross at Brand's Mill, Pride's lower down at Broxmouth, the guns on a spur, "
+        "Overton's brigade facing the Scots centre, and Cromwell's own regiment in reserve.",
+        "A regiment of about 800 foot is a pike block with its three units of musketeers, and about 600 horse a "
+        "unit of horse.",
+        (f"{k}-overall", "Oliver Cromwell (Command Rating 9)", "Oliver Cromwell"),
+        [battalia(k, "Lambert's brigade of horse", "John Lambert", CAV, [
+            u(f"{k}-ironsides", "Lambert's brigade (1)"),
+            u(f"{k}-ironsides", "Lambert's brigade (2)"),
+            u(f"{k}-ironsides", "Lambert's brigade (3)"),
+        ]),
+         battalia(k, "Lilburne's brigade of horse", "Robert Lilburne", CAV, [
+             u(f"{k}-horse", "Lilburne's brigade (1)"),
+             u(f"{k}-horse", "Lilburne's brigade (2)"),
+             u(f"{k}-horse", "Lilburne's brigade (3)"),
+         ]),
+         battalia(k, "Monck's brigade, at Brand's Mill", "George Monck", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "Monck's brigade (1)", sleeves=3),
+             *regiment(f"{k}-pike", f"{k}-musket", "Monck's brigade (2)", sleeves=3),
+             u(f"{k}-medium-gun", "The field guns on the spur"),
+         ]),
+         battalia(k, "Pride's brigade, at Broxmouth", "Thomas Pride", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "Pride's brigade (1)", sleeves=3),
+             *regiment(f"{k}-pike", f"{k}-musket", "Pride's brigade (2)", sleeves=3),
+             *regiment(f"{k}-pike", f"{k}-musket", "Pride's brigade (3)", sleeves=3),
+         ]),
+         battalia(k, "Overton's brigade, facing the Scots centre", "Robert Overton", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "Overton's brigade (1)", sleeves=3),
+             *regiment(f"{k}-pike", f"{k}-musket", "Overton's brigade (2)", sleeves=3),
+             u(f"{k}-dragoons", "The dragoon pickets along the burn"),
+         ]),
+         battalia(k, "The reserve", "Under Cromwell himself", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "The Lord General's Regiment", sleeves=3),
+             u(f"{k}-horse", "Cromwell's own horse"),
+         ])],
+        period="late", flag=COMMONWEALTH,
+        notes=["Cromwell kept his own regiment in reserve; its battalia commander stands for him, for him to give "
+               "it orders as the army's commander.",
+               "The list keeps the Ironsides in one battalia, led by Cromwell if he's fielded; here they are "
+               "Lambert's brigade, which led the attack, so Cromwell's own horse are ordinary horse."])
+    return battle(
+        "dunbar-1650", "Dunbar", "3 September 1650", ["Battle of Dunbar (1650)"],
+        art("/art/gow-cromwell-at-dunbar-960.jpg", "Cromwell at Dunbar", "Andrew Carrick Gow", "1886",
+            C + "Cromwell_at_Dunbar_Andrew_Carrick_Gow.jpg"),
+        {SC: "David Leslie", E: "Oliver Cromwell"},
+        "When the Scots proclaimed Charles II king, the Commonwealth sent Cromwell to invade Scotland. David "
+        "Leslie kept his army behind the defences of Edinburgh and refused battle, until Cromwell, his men sick "
+        "and hungry, fell back to Dunbar, where Leslie cut him off, blocking the road to England at the "
+        "Cockburnspath defile and holding Doon Hill above the town. On 2 September the Scots came down off the hill to close in. That night, in "
+        "wind and rain, Cromwell moved his army into position, and at dawn Lambert's horse crossed the Brox Burn "
+        "and scattered the unready Scots cavalry while Monck's foot attacked at Brand's Mill. The Scots foot "
+        "fought back hard until Pride's brigade and the English horse came round on their flank; then the army "
+        "broke. Some 6,000 Scots were taken, and many of them died on the march south or in captivity at "
+        "Durham.",
+        [scots, english])
+
+
+def inverkeithing():
+    k = "tksc"
+    scots = force(
+        "inverkeithing-scottish", "scots-covenanter", "Major-General Holborne's Force", SC,
+        "The Scots force sent to throw the English back into the Forth: three regiments of foot under James "
+        "Holborne, 500 Highlanders under Hector Maclean of Duart, three regiments of horse under John Browne of "
+        "Fordell with smaller mounted units, and much of the Burntisland garrison, over 4,000 in all. Its horse "
+        "won the first clash on both flanks and were routed by the English reserves; its foot never engaged, and "
+        "Duart's Highlanders and one regiment were wiped out.",
+        "A regiment of about 800 foot is a pike block with its two units of musketeers, about 500 Highlanders a "
+        "unit, and about 300 horse a unit of horse.",
+        (f"{k}-overall", ROLLED, "James Holborne"),
+        [battalia(k, "Browne's cavalry, on the right", "John Browne of Fordell", "Cavalry Commander, Command Rating 7", [
+            u(f"{k}-lancers", "Browne's regiments (1)"),
+            u(f"{k}-cavalry", "Browne's regiments (2)"),
+            u(f"{k}-cavalry", "Browne's regiments (3)"),
+        ]),
+         battalia(k, "Holborne's foot, in the centre", "Under Holborne himself", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "Holborne's regiments (1)"),
+             *regiment(f"{k}-pike", f"{k}-musket", "Holborne's regiments (2)", ("raw-pike",)),
+             *regiment(f"{k}-pike", f"{k}-musket", "Holborne's regiments (3)", ("raw-pike",)),
+         ]),
+         battalia(k, "The left", "Sir Hector Maclean of Duart", INF, [
+             u(f"{k}-highlanders", "Duart's Highlanders"),
+             u(f"{k}-cavalry", "The smaller mounted units"),
+         ])],
+        period="engager", flag=COVENANT,
+        notes=["Holborne commanded the foot himself; its battalia commander stands for him, for him to give it "
+               "orders as the army's commander. He was court-martialled for not advancing them, and acquitted.",
+               ENGAGER_NOTE])
+    k = "tknm"
+    english = force(
+        "inverkeithing-english", "new-model-army", "Major-General Lambert's Force", E,
+        "The force ferried across the Forth in flat-bottomed boats, landing first at North Queensferry under "
+        "Overton and then commanded by Lambert: four regiments of foot and three of horse, about 4,000 men, a "
+        "mixture of veterans and fresh troops. Lambert kept a reserve of horse, which routed the Scots cavalry on "
+        "each flank after they had won the first clash.",
+        "A regiment of about 800 foot is a pike block with its three units of musketeers, and about 400 horse a "
+        "unit of horse.",
+        (f"{k}-overall", ROLLED, "John Lambert"),
+        [battalia(k, "The horse on the right", "Colonel Robert Overton", CAV, [
+            u(f"{k}-horse", "Overton's Regiment of Horse"),
+            u(f"{k}-horse", "The horse of the right (2)"),
+        ]),
+         battalia(k, "The foot", "The foot's commander", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "Daniel's Regiment of Foot", sleeves=3),
+             *regiment(f"{k}-pike", f"{k}-musket", "The Leith garrison", sleeves=3),
+             *regiment(f"{k}-new-pike", f"{k}-new-musket", "The newer foot (1)"),
+             *regiment(f"{k}-new-pike", f"{k}-new-musket", "The newer foot (2)"),
+         ]),
+         battalia(k, "The horse on the left", "The left's commander", CAV, [
+             u(f"{k}-horse", "The militia horse", ),
+         ]),
+         battalia(k, "The reserve of horse", "Under Lambert himself", CAV, [
+             u(f"{k}-ironsides", "The reserve (1)"),
+             u(f"{k}-ironsides", "The reserve (2)"),
+         ])],
+        period="late", flag=COMMONWEALTH,
+        notes=["Lambert led the reserve of horse himself; its battalia commander stands for him, for him to give "
+               "it orders as the army's commander. He found two spent bullets in his coat after the battle.",
+               "The English had more horse on their right than their left; how the three regiments divided is "
+               "ours."])
+    return battle(
+        "inverkeithing", "Inverkeithing", "20 July 1651", ["Battle of Inverkeithing"], None,
+        {SC: "James Holborne", E: "John Lambert"},
+        "After Dunbar the Scots held the line of the Forth at Stirling, and Cromwell could not get round them. In "
+        "July 1651 the English crossed the Firth in flat-bottomed boats to North Queensferry, and over four days "
+        "John Lambert brought some 4,000 men across. The Scots sent James Holborne with a force of about the same "
+        "size. Each side thought itself outnumbered; Holborne began to withdraw, then turned to fight on the "
+        "slopes of Castland Hill. After an hour and a half's standoff, with Scots reinforcements on the way, "
+        "Lambert attacked. Browne's Scots horse routed the weaker English flank but had no reserve, and Lambert's "
+        "reserves broke them in turn on both flanks; the Scots foot, never engaged, retreated, and Duart's "
+        "Highlanders were wiped out. The English were across the Forth, and six weeks later Charles II and the Scots "
+        "were beaten at Worcester.",
+        [scots, english])
+
+
+def worcester_1651():
+    k = "tksc"
+    royalist = force(
+        "worcester-1651-royalist", "scots-covenanter", "King Charles II's Army", R,
+        "The army Charles II led into England in 1651, nearly all Scots, with a few English Royalists who rallied "
+        "to him: 16,000 men holding Worcester and the line of the Teme. Montgomery's men contested every hedge "
+        "west of the Severn; then the king led one sortie against Red Hill and Hamilton another against Perry "
+        "Wood, while Leslie's horse on Pitchcroft never moved, and in the end the Earl of Cleveland's English "
+        "horse charged down the streets to let the king escape.",
+        "A brigade of about 1,500 foot is a pike block with its two units of musketeers, and about 600 horse a "
+        "unit of horse.",
+        (f"{k}-overall", ROLLED, "Charles II"),
+        [battalia(k, "Montgomery's men on the Teme", "Major General Robert Montgomery", INF, [
+            *regiment(f"{k}-pike", f"{k}-musket", "Montgomery's foot", ("halberds-pike",)),
+            u(f"{k}-highlanders", "Colonel Keith's Highlanders at Powick Bridge"),
+            u(f"{k}-commanded", "The musketeers in the Powick hedges"),
+        ]),
+         battalia(k, "The king's sortie from Sidbury Gate", "Under the king himself", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "The king's foot (1)"),
+             *regiment(f"{k}-pike", f"{k}-musket", "The king's foot (2)", ("raw-pike",)),
+             u(f"{k}-medium-gun", "The guns of Fort Royal"),
+         ]),
+         battalia(k, "Hamilton's sortie from St Martin's Gate", "Duke of Hamilton", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "Hamilton's foot (1)"),
+             *regiment(f"{k}-pike", f"{k}-musket", "Hamilton's foot (2)", ("raw-pike",)),
+         ]),
+         battalia(k, "Leslie's horse on Pitchcroft", "David Leslie", "Cavalry Commander, Command Rating 7", [
+             u(f"{k}-lancers", "Leslie's lancers (1)"),
+             u(f"{k}-lancers", "Leslie's lancers (2)"),
+             u(f"{k}-cavalry", "Leslie's horse (1)"),
+             u(f"{k}-cavalry", "Leslie's horse (2)"),
+         ]),
+         battalia(k, "The English horse", "Earl of Cleveland", "Cavalry Commander, Command Rating 7", [
+             u(f"{k}-cavalry", "Lord Talbot's troop and the Midland Royalists"),
+         ])],
+        period="engager", flag=ROYAL_SCOTS,
+        notes=["Charles II led the Sidbury sortie himself; its battalia commander stands for him, for him to give "
+               "it orders as the army's commander.",
+               "Leslie's horse were given no orders to support the sorties and did not move: keep them on "
+               "Pitchcroft unless the king's player spends an order on them.",
+               ENGAGER_NOTE])
+    k = "tknm"
+    parliament = force(
+        "worcester-1651-parliamentarian", "new-model-army", "Cromwell's Army", P,
+        "The Commonwealth's army, the New Model joined by militia from all over England, 28,000 men closing on "
+        "Worcester from both sides of the Severn over pontoon bridges: Fleetwood forcing the Teme on the west, "
+        "Deane at Powick Bridge, Lambert east of the city, and Cromwell moving brigades across the river to "
+        "whichever side needed them. The Essex militia stormed Fort Royal and turned its guns on the town.",
+        "A regiment of about 1,200 foot is a pike block with its three units of musketeers, and about 600 horse a "
+        "unit of horse.",
+        (f"{k}-overall", "Oliver Cromwell (Command Rating 9)", "Oliver Cromwell"),
+        [battalia(k, "Fleetwood's wing, west of the Severn", "Charles Fleetwood", INF, [
+            *regiment(f"{k}-pike", f"{k}-musket", "Fleetwood's foot (1)", sleeves=3),
+            *regiment(f"{k}-pike", f"{k}-musket", "Fleetwood's foot (2)", sleeves=3),
+            *regiment(f"{k}-pike", f"{k}-musket", "Colonel Richard Deane's men at Powick Bridge", sleeves=3),
+            u(f"{k}-horse", "Fleetwood's horse"),
+        ]),
+         battalia(k, "Lambert's wing, east of the city", "John Lambert", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "Lambert's foot at Perry Wood", sleeves=3),
+             *regiment(f"{k}-pike", f"{k}-musket", "Lambert's foot at Red Hill", sleeves=3),
+             *regiment(f"{k}-new-pike", f"{k}-new-musket", "The Essex militia", ("trained-new-pike",)),
+             u(f"{k}-storming", "The storming party at Fort Royal"),
+             u(f"{k}-horse", "Lambert's horse"),
+         ]),
+         battalia(k, "Cromwell's three brigades", "Under Cromwell himself", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "Cromwell's brigades (1)", sleeves=3),
+             *regiment(f"{k}-pike", f"{k}-musket", "Cromwell's brigades (2)", sleeves=3),
+             *regiment(f"{k}-pike", f"{k}-musket", "Cromwell's brigades (3)", sleeves=3),
+             u(f"{k}-ironsides", "Cromwell's horse", "large-ironsides"),
+             u(f"{k}-ironsides", "More veteran horse"),
+             u(f"{k}-siege", "The siege guns"),
+         ]),
+         battalia(k, "The militia", "The militia's commander", INF, [
+             *regiment(f"{k}-new-pike", f"{k}-new-musket", "The county militia (1)"),
+             *regiment(f"{k}-new-pike", f"{k}-new-musket", "The county militia (2)"),
+             u(f"{k}-horse", "The militia horse"),
+         ])],
+        period="late", flag=COMMONWEALTH,
+        notes=["Cromwell led his three brigades back and forth across the Severn; their battalia commander stands "
+               "for him, for him to give it orders as the army's commander."],
+        missing=[("Robert Lilburne's and Major Mercer's horse", "holding Bewdley Bridge on the Royalist line of "
+                  "retreat")])
+    return battle(
+        "worcester-1651", "Worcester", "3 September 1651", ["Battle of Worcester"],
+        art("/art/cromwell-at-worcester-english-school-960.jpg", "Oliver Cromwell at the Battle of Worcester",
+            "English School", "17th century", C + "Oliver_Cromwell_Battle_of_Worcester.jpg"),
+        {R: "Charles II", P: "Oliver Cromwell"},
+        "With Cromwell across the Forth, Charles II led the Scots army south into England in August 1651, hoping "
+        "the English Royalists would rise. Few did, and the king stopped at Worcester, where Cromwell's army, "
+        "swollen by militia to nearly twice his strength, closed in from both banks of the Severn. On 3 September "
+        "Fleetwood forced the Teme over pontoon bridges and the Royalists were pushed "
+        "back hedge by hedge. Seeing Cromwell's men drawn to the west bank, the king led a sortie against Lambert "
+        "on the east; it drove the Parliamentarians back for an hour, until Cromwell brought three brigades back "
+        "across the river and the Royalists were routed into the city. The Essex militia stormed Fort Royal and "
+        "turned its guns on the town, a charge of English horse down the streets let the king escape, and by "
+        "nightfall the army was destroyed. Cromwell called it a crowning mercy; the wars were over.",
+        [royalist, parliament])
+
+
 BATTLES = [newburn, powick_bridge, edgehill, braddock_down, hopton_heath, stratton, chalgrove_field, adwalton_moor, lansdown, roundway_down, bristol_1643, gloucester_1643, newbury_1643, winceby, nantwich, cheriton, cropredy_bridge,
-           marston_moor, lostwithiel, tippermuir, aberdeen_1644, inverlochy, auldearn, alford, kilsyth, philiphaugh, naseby, newbury_1644, langport, rowton_heath, stow_on_the_wold, benburb, dungans_hill, rathmines, drogheda]
+           marston_moor, lostwithiel, tippermuir, aberdeen_1644, inverlochy, auldearn, alford, kilsyth, philiphaugh, naseby, newbury_1644, langport, rowton_heath, stow_on_the_wold, benburb, dungans_hill, rathmines, drogheda,
+           st_fagans, colchester_1648, preston_1648, carbisdale, dunbar_1650, inverkeithing, worcester_1651]
 
 
 def write(b):

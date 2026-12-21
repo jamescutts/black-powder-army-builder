@@ -1,0 +1,300 @@
+{
+  "id": "colchester-1648",
+  "name": "Siege of Colchester",
+  "date": "12 June – 28 August 1648",
+  "campaign": "british-civil-wars",
+  "sides": {
+    "Royalist": {
+      "commander": "Earl of Norwich"
+    },
+    "Parliamentarian": {
+      "commander": "Sir Thomas Fairfax"
+    }
+  },
+  "summary": "In the Second Civil War, risings in Kent and Essex brought the Earl of Norwich, Sir Charles Lucas and Sir George Lisle to Colchester with some 4,000 men, meaning to raise East Anglia for the king. Fairfax, fresh from crushing the Kentish rising at Maidstone, followed and attacked at once on 13 June. The Royalists held the hedges and orchards outside the town against three assaults, then fell back inside, where Lucas had laid an ambush at the gate for Barkstead's men following them in; by midnight Fairfax had lost hundreds and called off the attack. He ringed the town with forts instead, and for eleven weeks soldiers and townspeople starved. When Colchester surrendered on 28 August, after the news of Preston, Lucas and Lisle were shot.",
+  "sources": [
+    {
+      "label": "Siege of Colchester (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Colchester"
+    }
+  ],
+  "forces": [
+    {
+      "id": "colchester-1648-royalist",
+      "nationId": "late-oxford",
+      "name": "The Earl of Norwich's Army",
+      "side": "Royalist",
+      "flag": "/flags/royal-standard-england-1603.svg",
+      "summary": "The Royalists of the Kent and Essex risings, about 4,000 men under the Earl of Norwich with veterans of the first war, Sir Charles Lucas and Sir George Lisle, at their head. On 13 June they held the outskirts of Colchester in the orchards and hedges along the Maldon road, threw back Barkstead's foot three times, and then fell back inside the walls, where Lucas had guns and musketeers waiting at the gate and horse to charge after the volley.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A body of about 700 foot is a pike block with its two sleeves of musketeers, and about 300 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "The book has no list for the Royalists of 1648; they are on the Late Oxford list, as the king's last army in the first war, which Lucas and Lisle had fought in.",
+        "The fight here is Fairfax's assault of 13 June; the siege that followed lasted until 28 August, when the starving town surrendered and Lucas and Lisle were shot."
+      ],
+      "command": [
+        {
+          "unit": "tklo-overall",
+          "variant": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "name": "Earl of Norwich"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tklo-battalia",
+          "name": "The foot in the orchards and hedges",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Sir George Lisle"
+          },
+          "units": [
+            {
+              "unit": "tklo-pike",
+              "name": "The Kentish foot, pikes",
+              "options": [
+                "reliable-pike"
+              ]
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "The Kentish foot, musketeers (1)"
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "The Kentish foot, musketeers (2)"
+            },
+            {
+              "unit": "tklo-pike",
+              "name": "The Essex regiment, pikes"
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "The Essex regiment, musketeers (1)"
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "The Essex regiment, musketeers (2)"
+            },
+            {
+              "unit": "tklo-commanded",
+              "name": "Musketeers in the hedges"
+            }
+          ]
+        },
+        {
+          "type": "tklo-battalia",
+          "name": "The ambush at the gate",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Sir Charles Lucas"
+          },
+          "units": [
+            {
+              "unit": "tklo-pike",
+              "name": "Lucas's foot, pikes"
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "Lucas's foot, musketeers (1)"
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "Lucas's foot, musketeers (2)"
+            },
+            {
+              "unit": "tklo-commanded",
+              "name": "The musketeers covering the gate"
+            },
+            {
+              "unit": "tklo-light-gun",
+              "name": "The guns at the gate"
+            },
+            {
+              "unit": "tklo-cavalry",
+              "name": "Lucas's horse (1)"
+            },
+            {
+              "unit": "tklo-cavalry",
+              "name": "Lucas's horse (2)"
+            }
+          ]
+        },
+        {
+          "type": "tklo-battalia",
+          "name": "The reserve",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Lord Capel"
+          },
+          "units": [
+            {
+              "unit": "tklo-pike",
+              "name": "The rest of the foot, pikes"
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "The rest of the foot, musketeers (1)"
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "The rest of the foot, musketeers (2)"
+            },
+            {
+              "unit": "tklo-cavalry",
+              "name": "The rest of the horse"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "colchester-1648-parliamentarian",
+      "nationId": "new-model-army",
+      "name": "Sir Thomas Fairfax's Army",
+      "side": "Parliamentarian",
+      "period": "late",
+      "flag": "/flags/parliament.svg",
+      "summary": "The New Model Army forces Fairfax brought on from Kent, joined outside Colchester by the Essex Trained Bands and Colonel John Barkstead's brigade from London: more than 5,000 experienced foot and over 1,000 horse. Fairfax attacked at once, as he had at Maidstone; Barkstead's men were thrown back three times, followed the Royalists through the gate into an ambush, and by midnight Fairfax had lost between 500 and 1,000 men.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A regiment of about 1,000 foot is a pike block with its three units of musketeers, and about 350 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Fairfax commanded the foot from Kent himself; its battalia commander stands for him, for him to give it orders as the army's commander."
+      ],
+      "command": [
+        {
+          "unit": "tknm-overall",
+          "variant": "Sir Thomas Fairfax (Command Rating 9)",
+          "name": "Sir Thomas Fairfax"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tknm-battalia",
+          "name": "Barkstead's brigade",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Colonel John Barkstead"
+          },
+          "units": [
+            {
+              "unit": "tknm-pike",
+              "name": "Barkstead's brigade (1), pikes"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Barkstead's brigade (1), musketeers (1)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Barkstead's brigade (1), musketeers (2)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Barkstead's brigade (1), musketeers (3)"
+            },
+            {
+              "unit": "tknm-pike",
+              "name": "Barkstead's brigade (2), pikes"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Barkstead's brigade (2), musketeers (1)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Barkstead's brigade (2), musketeers (2)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Barkstead's brigade (2), musketeers (3)"
+            },
+            {
+              "unit": "tknm-storming",
+              "name": "The men who followed through the gate"
+            }
+          ]
+        },
+        {
+          "type": "tknm-battalia",
+          "name": "Fairfax's foot from Kent",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Under Fairfax himself"
+          },
+          "units": [
+            {
+              "unit": "tknm-pike",
+              "name": "The New Model foot (1), pikes"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "The New Model foot (1), musketeers (1)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "The New Model foot (1), musketeers (2)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "The New Model foot (1), musketeers (3)"
+            },
+            {
+              "unit": "tknm-pike",
+              "name": "The New Model foot (2), pikes"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "The New Model foot (2), musketeers (1)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "The New Model foot (2), musketeers (2)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "The New Model foot (2), musketeers (3)"
+            },
+            {
+              "unit": "tknm-medium-gun",
+              "name": "The guns"
+            }
+          ]
+        },
+        {
+          "type": "tknm-battalia",
+          "name": "The Essex forces and the horse",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Sir Thomas Honywood"
+          },
+          "units": [
+            {
+              "unit": "tknm-new-pike",
+              "name": "The Essex Trained Bands, pikes"
+            },
+            {
+              "unit": "tknm-new-musket",
+              "name": "The Essex Trained Bands, musketeers (1)"
+            },
+            {
+              "unit": "tknm-new-musket",
+              "name": "The Essex Trained Bands, musketeers (2)"
+            },
+            {
+              "unit": "tknm-horse",
+              "name": "The horse (1)"
+            },
+            {
+              "unit": "tknm-horse",
+              "name": "The horse (2)"
+            },
+            {
+              "unit": "tknm-horse",
+              "name": "The horse (3)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

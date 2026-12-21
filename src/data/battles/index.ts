@@ -96,6 +96,13 @@ import benburb from "./benburb.json";
 import dungansHill from "./dungans-hill.json";
 import rathmines from "./rathmines.json";
 import drogheda from "./drogheda.json";
+import stFagans from "./st-fagans.json";
+import colchester1648 from "./colchester-1648.json";
+import preston1648 from "./preston-1648.json";
+import carbisdale from "./carbisdale.json";
+import dunbar1650 from "./dunbar-1650.json";
+import inverkeithing from "./inverkeithing.json";
+import worcester1651 from "./worcester-1651.json";
 import towton from "./towton.json";
 import barnet from "./barnet.json";
 import tewkesbury from "./tewkesbury.json";
@@ -386,13 +393,6 @@ import {
   camlann,
   wakefield,
   losecoatField,
-  stFagans,
-  colchester1648,
-  preston1648,
-  carbisdale,
-  dunbar1650,
-  inverkeithing,
-  worcester1651,
 } from "./planned";
 
 const FRANCE = { name: "France", src: "/flags/france.svg" };
@@ -1092,15 +1092,15 @@ const allBattles: HistoricalBattle[] = [
   stowOnTheWold as HistoricalBattle,
   benburb as HistoricalBattle,
   dungansHill as HistoricalBattle,
-  stFagans,
-  colchester1648,
-  preston1648,
+  stFagans as HistoricalBattle,
+  colchester1648 as HistoricalBattle,
+  preston1648 as HistoricalBattle,
   rathmines as HistoricalBattle,
   drogheda as HistoricalBattle,
-  carbisdale,
-  dunbar1650,
-  inverkeithing,
-  worcester1651,
+  carbisdale as HistoricalBattle,
+  dunbar1650 as HistoricalBattle,
+  inverkeithing as HistoricalBattle,
+  worcester1651 as HistoricalBattle,
   // The War of the Spanish Succession
   schellenberg,
   blenheim,

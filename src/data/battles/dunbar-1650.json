@@ -1,0 +1,480 @@
+{
+  "id": "dunbar-1650",
+  "name": "Dunbar",
+  "date": "3 September 1650",
+  "campaign": "british-civil-wars",
+  "art": {
+    "src": "/art/gow-cromwell-at-dunbar-960.jpg",
+    "title": "Cromwell at Dunbar",
+    "artist": "Andrew Carrick Gow",
+    "date": "1886",
+    "page": "https://commons.wikimedia.org/wiki/File:Cromwell_at_Dunbar_Andrew_Carrick_Gow.jpg"
+  },
+  "sides": {
+    "Scottish": {
+      "commander": "David Leslie"
+    },
+    "English": {
+      "commander": "Oliver Cromwell"
+    }
+  },
+  "summary": "When the Scots proclaimed Charles II king, the Commonwealth sent Cromwell to invade Scotland. David Leslie kept his army behind the defences of Edinburgh and refused battle, until Cromwell, his men sick and hungry, fell back to Dunbar, where Leslie cut him off, blocking the road to England at the Cockburnspath defile and holding Doon Hill above the town. On 2 September the Scots came down off the hill to close in. That night, in wind and rain, Cromwell moved his army into position, and at dawn Lambert's horse crossed the Brox Burn and scattered the unready Scots cavalry while Monck's foot attacked at Brand's Mill. The Scots foot fought back hard until Pride's brigade and the English horse came round on their flank; then the army broke. Some 6,000 Scots were taken, and many of them died on the march south or in captivity at Durham.",
+  "sources": [
+    {
+      "label": "Battle of Dunbar (1650) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Dunbar_(1650)"
+    }
+  ],
+  "forces": [
+    {
+      "id": "dunbar-1650-scottish",
+      "nationId": "scots-covenanter",
+      "name": "David Leslie's Army",
+      "side": "Scottish",
+      "period": "engager",
+      "flag": "/flags/covenanter.svg",
+      "summary": "The Covenanters' army raised to defend Scotland and Charles II against the English invasion, purged of Engagers and full of new recruits. Having come down off Doon Hill, it lay along the Brox Burn in a wet night, its horse unsaddled and foraging and its musketeers' matches out, when Cromwell attacked at dawn: Montgomerie's horse were scattered, Lumsden's and Lawers' brigades fought hard, and then the army broke.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A brigade of about 1,000 foot is a pike block with its two units of musketeers, and about 400 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Montgomerie was probably not with his men when the attack came, and the Scots were surprised: players may want to begin the first line of horse unready.",
+        "Wikipedia gives the Scots 32 guns: the guns here stand for them.",
+        "The Scots are on the Scots Covenanter list's Engager option, for the armies raised for the Stuarts in 1648-51, which makes half the pike blocks Freshly Raised: which ones are ours."
+      ],
+      "command": [
+        {
+          "unit": "tksc-overall",
+          "variant": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "name": "David Leslie"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tksc-battalia",
+          "name": "The horse of the first line",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 7",
+            "name": "Robert Montgomerie"
+          },
+          "units": [
+            {
+              "unit": "tksc-lancers",
+              "name": "Montgomerie's lancers (1)"
+            },
+            {
+              "unit": "tksc-lancers",
+              "name": "Montgomerie's lancers (2)"
+            },
+            {
+              "unit": "tksc-cavalry",
+              "name": "Montgomerie's horse"
+            },
+            {
+              "unit": "tksc-light-gun",
+              "name": "The light guns with the horse"
+            }
+          ]
+        },
+        {
+          "type": "tksc-battalia",
+          "name": "The horse of the second line",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 7",
+            "name": "Archibald Strachan"
+          },
+          "units": [
+            {
+              "unit": "tksc-lancers",
+              "name": "Strachan's lancers"
+            },
+            {
+              "unit": "tksc-cavalry",
+              "name": "Strachan's horse (1)"
+            },
+            {
+              "unit": "tksc-cavalry",
+              "name": "Strachan's horse (2)"
+            },
+            {
+              "unit": "tksc-dragoons",
+              "name": "John Douglas's dragoons"
+            }
+          ]
+        },
+        {
+          "type": "tksc-battalia",
+          "name": "Lawers' and Lumsden's brigades, facing Brand's Mill",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "James Lumsden"
+          },
+          "units": [
+            {
+              "unit": "tksc-pike",
+              "name": "James Campbell of Lawers' brigade, pikes"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "James Campbell of Lawers' brigade, musketeers (1)",
+              "options": [
+                "standard-musket"
+              ]
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "James Campbell of Lawers' brigade, musketeers (2)",
+              "options": [
+                "standard-musket"
+              ]
+            },
+            {
+              "unit": "tksc-pike",
+              "name": "Lumsden's brigade, pikes",
+              "options": [
+                "raw-pike"
+              ]
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "Lumsden's brigade, musketeers (1)"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "Lumsden's brigade, musketeers (2)"
+            },
+            {
+              "unit": "tksc-medium-gun",
+              "name": "The Scots guns"
+            }
+          ]
+        },
+        {
+          "type": "tksc-battalia",
+          "name": "The foot of the centre and left",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "James Holborne"
+          },
+          "units": [
+            {
+              "unit": "tksc-pike",
+              "name": "John Innes' brigade, pikes"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "John Innes' brigade, musketeers (1)"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "John Innes' brigade, musketeers (2)"
+            },
+            {
+              "unit": "tksc-pike",
+              "name": "Colin Pitscottie's brigade, pikes",
+              "options": [
+                "raw-pike"
+              ]
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "Colin Pitscottie's brigade, musketeers (1)"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "Colin Pitscottie's brigade, musketeers (2)"
+            },
+            {
+              "unit": "tksc-pike",
+              "name": "Holborne's brigade (1), pikes"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "Holborne's brigade (1), musketeers (1)"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "Holborne's brigade (1), musketeers (2)"
+            },
+            {
+              "unit": "tksc-pike",
+              "name": "Holborne's brigade (2), pikes",
+              "options": [
+                "raw-pike"
+              ]
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "Holborne's brigade (2), musketeers (1)"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "Holborne's brigade (2), musketeers (2)"
+            }
+          ]
+        },
+        {
+          "type": "tksc-battalia",
+          "name": "The horse on the far left",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 7",
+            "name": "William Stewart"
+          },
+          "units": [
+            {
+              "unit": "tksc-cavalry",
+              "name": "William Stewart's horse"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dunbar-1650-english",
+      "nationId": "new-model-army",
+      "name": "Cromwell's Army",
+      "side": "English",
+      "period": "late",
+      "flag": "/flags/commonwealth-1649.svg",
+      "summary": "Cromwell's army, 11,000 men short of food and hemmed in at Dunbar, which spent the night moving into position for a dawn attack across the Brox Burn: Lambert's and Lilburne's cavalry brigades astride the road, Monck's foot to cross at Brand's Mill, Pride's lower down at Broxmouth, the guns on a spur, Overton's brigade facing the Scots centre, and Cromwell's own regiment in reserve.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A regiment of about 800 foot is a pike block with its three units of musketeers, and about 600 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Cromwell kept his own regiment in reserve; its battalia commander stands for him, for him to give it orders as the army's commander.",
+        "The list keeps the Ironsides in one battalia, led by Cromwell if he's fielded; here they are Lambert's brigade, which led the attack, so Cromwell's own horse are ordinary horse."
+      ],
+      "command": [
+        {
+          "unit": "tknm-overall",
+          "variant": "Oliver Cromwell (Command Rating 9)",
+          "name": "Oliver Cromwell"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tknm-battalia",
+          "name": "Lambert's brigade of horse",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "John Lambert"
+          },
+          "units": [
+            {
+              "unit": "tknm-ironsides",
+              "name": "Lambert's brigade (1)"
+            },
+            {
+              "unit": "tknm-ironsides",
+              "name": "Lambert's brigade (2)"
+            },
+            {
+              "unit": "tknm-ironsides",
+              "name": "Lambert's brigade (3)"
+            }
+          ]
+        },
+        {
+          "type": "tknm-battalia",
+          "name": "Lilburne's brigade of horse",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Robert Lilburne"
+          },
+          "units": [
+            {
+              "unit": "tknm-horse",
+              "name": "Lilburne's brigade (1)"
+            },
+            {
+              "unit": "tknm-horse",
+              "name": "Lilburne's brigade (2)"
+            },
+            {
+              "unit": "tknm-horse",
+              "name": "Lilburne's brigade (3)"
+            }
+          ]
+        },
+        {
+          "type": "tknm-battalia",
+          "name": "Monck's brigade, at Brand's Mill",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "George Monck"
+          },
+          "units": [
+            {
+              "unit": "tknm-pike",
+              "name": "Monck's brigade (1), pikes"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Monck's brigade (1), musketeers (1)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Monck's brigade (1), musketeers (2)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Monck's brigade (1), musketeers (3)"
+            },
+            {
+              "unit": "tknm-pike",
+              "name": "Monck's brigade (2), pikes"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Monck's brigade (2), musketeers (1)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Monck's brigade (2), musketeers (2)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Monck's brigade (2), musketeers (3)"
+            },
+            {
+              "unit": "tknm-medium-gun",
+              "name": "The field guns on the spur"
+            }
+          ]
+        },
+        {
+          "type": "tknm-battalia",
+          "name": "Pride's brigade, at Broxmouth",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Thomas Pride"
+          },
+          "units": [
+            {
+              "unit": "tknm-pike",
+              "name": "Pride's brigade (1), pikes"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Pride's brigade (1), musketeers (1)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Pride's brigade (1), musketeers (2)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Pride's brigade (1), musketeers (3)"
+            },
+            {
+              "unit": "tknm-pike",
+              "name": "Pride's brigade (2), pikes"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Pride's brigade (2), musketeers (1)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Pride's brigade (2), musketeers (2)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Pride's brigade (2), musketeers (3)"
+            },
+            {
+              "unit": "tknm-pike",
+              "name": "Pride's brigade (3), pikes"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Pride's brigade (3), musketeers (1)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Pride's brigade (3), musketeers (2)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Pride's brigade (3), musketeers (3)"
+            }
+          ]
+        },
+        {
+          "type": "tknm-battalia",
+          "name": "Overton's brigade, facing the Scots centre",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Robert Overton"
+          },
+          "units": [
+            {
+              "unit": "tknm-pike",
+              "name": "Overton's brigade (1), pikes"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Overton's brigade (1), musketeers (1)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Overton's brigade (1), musketeers (2)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Overton's brigade (1), musketeers (3)"
+            },
+            {
+              "unit": "tknm-pike",
+              "name": "Overton's brigade (2), pikes"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Overton's brigade (2), musketeers (1)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Overton's brigade (2), musketeers (2)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Overton's brigade (2), musketeers (3)"
+            },
+            {
+              "unit": "tknm-dragoons",
+              "name": "The dragoon pickets along the burn"
+            }
+          ]
+        },
+        {
+          "type": "tknm-battalia",
+          "name": "The reserve",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Under Cromwell himself"
+          },
+          "units": [
+            {
+              "unit": "tknm-pike",
+              "name": "The Lord General's Regiment, pikes"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "The Lord General's Regiment, musketeers (1)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "The Lord General's Regiment, musketeers (2)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "The Lord General's Regiment, musketeers (3)"
+            },
+            {
+              "unit": "tknm-horse",
+              "name": "Cromwell's own horse"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

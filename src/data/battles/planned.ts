@@ -759,46 +759,11 @@ const BCW = "british-civil-wars";
 
 
 
-export const stFagans = planned("st-fagans", "St Fagans", "8 May 1648", BCW,
-  "The biggest battle fought in Wales, in the Second Civil War: Parliamentarian officers in South Wales, unpaid and about to be disbanded, declared for the king under Rowland Laugharne. Colonel Horton's smaller force of New Model veterans met them by St Fagans; the Welsh foot fought hard along the hedges, but Horton's horse and dragoons broke them, and some 3,000 were taken.");
-
-export const colchester1648 = planned("colchester-1648", "Siege of Colchester", "12 June \u2013 28 August 1648", BCW,
-  "Royalists risen in Kent and Essex, under the Earl of Norwich, Lord Capel and Sir Charles Lucas, were chased into Colchester by Fairfax and besieged there for eleven weeks. Starving, and hearing of Preston, they surrendered at mercy; Lucas and Sir George Lisle were shot in the castle yard.");
-
-export const preston1648 = planned("preston-1648", "Preston", "17\u201319 August 1648", BCW,
-  "The Duke of Hamilton led the Engagers' Scots army into England for the king, joining Sir Marmaduke Langdale's English Royalists, and strung it out along the road south through Lancashire. Cromwell came over the Pennines and fell on Langdale's men, unsupported, on Ribbleton Moor outside Preston, then pushed over the Ribble bridge and harried the Scots south, until their foot surrendered at Warrington and Hamilton, with the horse, at Uttoxeter.");
-preston1648.art = {
-  "src": "/art/cattermole-battle-of-preston-960.jpg",
-  "title": "The Battle of Preston and Walton, August 17th 1648",
-  "artist": "Charles Cattermole",
-  "date": "1877",
-  "page": "https://commons.wikimedia.org/wiki/File:Charles_Cattermole_-_The_Battle_of_Preston_and_Walton_August_17th_1648_1877.jpg"
-};
 
 
 
-export const carbisdale = planned("carbisdale", "Carbisdale", "27 April 1650", BCW,
-  "Montrose came back from exile to raise Scotland for Charles II, landing in Orkney with foreign mercenaries and Orcadian levies. At Carbisdale, waiting for the clans that never came, he was ambushed by Colonel Strachan's horse; his levies fled, many drowned in the Kyle of Sutherland, and he was betrayed days later and hanged in Edinburgh.");
 
-export const dunbar1650 = planned("dunbar-1650", "Dunbar", "3 September 1650", BCW,
-  "Cromwell's army, sick, outmanoeuvred and penned against the sea at Dunbar by David Leslie's Scots on Doon Hill, seemed lost. But when the Scots came down to the narrow ground by the Brock Burn, Cromwell attacked their right before dawn, rolled up their line against the burn and broke the whole army in an hour; thousands of prisoners were marched south, many to die.");
-dunbar1650.art = {
-  "src": "/art/gow-cromwell-at-dunbar-960.jpg",
-  "title": "Cromwell at Dunbar",
-  "artist": "Andrew Carrick Gow",
-  "date": "1886",
-  "page": "https://commons.wikimedia.org/wiki/File:Cromwell_at_Dunbar_Andrew_Carrick_Gow.jpg"
-};
 
-export const inverkeithing = planned("inverkeithing", "Inverkeithing", "20 July 1651", BCW,
-  "Cromwell's army sent Lambert across the Forth to land in Fife, behind the Scots army at Stirling. At Inverkeithing he met a Scots force under Holborne and Brown, broke its horse and destroyed its foot, the Highlanders of Maclean of Duart dying around their chief. Cromwell marched north on Perth, and Charles II and the Scots went south into England.");
 
-export const worcester1651 = planned("worcester-1651", "Worcester", "3 September 1651", BCW,
-  "Charles II marched the Scots army into England hoping for a Royalist rising that never came, and was caught at Worcester by Cromwell with twice his men. Fleetwood forced the crossing of the Teme while Cromwell bridged the Severn; Charles led a sally from the city against the Parliamentarian east, which was beaten back, and the battle ended in the streets. The king escaped, hiding in an oak tree on his way into exile, and the wars were over.");
-worcester1651.art = {
-  "src": "/art/cromwell-at-worcester-english-school-960.jpg",
-  "title": "Oliver Cromwell at the Battle of Worcester",
-  "artist": "English School",
-  "date": "17th century",
-  "page": "https://commons.wikimedia.org/wiki/File:Oliver_Cromwell_Battle_of_Worcester.jpg"
-};
+
+

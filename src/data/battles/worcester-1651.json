@@ -1,0 +1,473 @@
+{
+  "id": "worcester-1651",
+  "name": "Worcester",
+  "date": "3 September 1651",
+  "campaign": "british-civil-wars",
+  "art": {
+    "src": "/art/cromwell-at-worcester-english-school-960.jpg",
+    "title": "Oliver Cromwell at the Battle of Worcester",
+    "artist": "English School",
+    "date": "17th century",
+    "page": "https://commons.wikimedia.org/wiki/File:Oliver_Cromwell_Battle_of_Worcester.jpg"
+  },
+  "sides": {
+    "Royalist": {
+      "commander": "Charles II"
+    },
+    "Parliamentarian": {
+      "commander": "Oliver Cromwell"
+    }
+  },
+  "summary": "With Cromwell across the Forth, Charles II led the Scots army south into England in August 1651, hoping the English Royalists would rise. Few did, and the king stopped at Worcester, where Cromwell's army, swollen by militia to nearly twice his strength, closed in from both banks of the Severn. On 3 September Fleetwood forced the Teme over pontoon bridges and the Royalists were pushed back hedge by hedge. Seeing Cromwell's men drawn to the west bank, the king led a sortie against Lambert on the east; it drove the Parliamentarians back for an hour, until Cromwell brought three brigades back across the river and the Royalists were routed into the city. The Essex militia stormed Fort Royal and turned its guns on the town, a charge of English horse down the streets let the king escape, and by nightfall the army was destroyed. Cromwell called it a crowning mercy; the wars were over.",
+  "sources": [
+    {
+      "label": "Battle of Worcester (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Worcester"
+    }
+  ],
+  "forces": [
+    {
+      "id": "worcester-1651-royalist",
+      "nationId": "scots-covenanter",
+      "name": "King Charles II's Army",
+      "side": "Royalist",
+      "period": "engager",
+      "flag": "/flags/royal-banner-scotland.svg",
+      "summary": "The army Charles II led into England in 1651, nearly all Scots, with a few English Royalists who rallied to him: 16,000 men holding Worcester and the line of the Teme. Montgomery's men contested every hedge west of the Severn; then the king led one sortie against Red Hill and Hamilton another against Perry Wood, while Leslie's horse on Pitchcroft never moved, and in the end the Earl of Cleveland's English horse charged down the streets to let the king escape.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A brigade of about 1,500 foot is a pike block with its two units of musketeers, and about 600 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Charles II led the Sidbury sortie himself; its battalia commander stands for him, for him to give it orders as the army's commander.",
+        "Leslie's horse were given no orders to support the sorties and did not move: keep them on Pitchcroft unless the king's player spends an order on them.",
+        "The Scots are on the Scots Covenanter list's Engager option, for the armies raised for the Stuarts in 1648-51, which makes half the pike blocks Freshly Raised: which ones are ours."
+      ],
+      "command": [
+        {
+          "unit": "tksc-overall",
+          "variant": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "name": "Charles II"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tksc-battalia",
+          "name": "Montgomery's men on the Teme",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Major General Robert Montgomery"
+          },
+          "units": [
+            {
+              "unit": "tksc-pike",
+              "name": "Montgomery's foot, pikes",
+              "options": [
+                "halberds-pike"
+              ]
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "Montgomery's foot, musketeers (1)"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "Montgomery's foot, musketeers (2)"
+            },
+            {
+              "unit": "tksc-highlanders",
+              "name": "Colonel Keith's Highlanders at Powick Bridge"
+            },
+            {
+              "unit": "tksc-commanded",
+              "name": "The musketeers in the Powick hedges"
+            }
+          ]
+        },
+        {
+          "type": "tksc-battalia",
+          "name": "The king's sortie from Sidbury Gate",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Under the king himself"
+          },
+          "units": [
+            {
+              "unit": "tksc-pike",
+              "name": "The king's foot (1), pikes"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "The king's foot (1), musketeers (1)"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "The king's foot (1), musketeers (2)"
+            },
+            {
+              "unit": "tksc-pike",
+              "name": "The king's foot (2), pikes",
+              "options": [
+                "raw-pike"
+              ]
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "The king's foot (2), musketeers (1)"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "The king's foot (2), musketeers (2)"
+            },
+            {
+              "unit": "tksc-medium-gun",
+              "name": "The guns of Fort Royal"
+            }
+          ]
+        },
+        {
+          "type": "tksc-battalia",
+          "name": "Hamilton's sortie from St Martin's Gate",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Duke of Hamilton"
+          },
+          "units": [
+            {
+              "unit": "tksc-pike",
+              "name": "Hamilton's foot (1), pikes"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "Hamilton's foot (1), musketeers (1)"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "Hamilton's foot (1), musketeers (2)"
+            },
+            {
+              "unit": "tksc-pike",
+              "name": "Hamilton's foot (2), pikes",
+              "options": [
+                "raw-pike"
+              ]
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "Hamilton's foot (2), musketeers (1)"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "Hamilton's foot (2), musketeers (2)"
+            }
+          ]
+        },
+        {
+          "type": "tksc-battalia",
+          "name": "Leslie's horse on Pitchcroft",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 7",
+            "name": "David Leslie"
+          },
+          "units": [
+            {
+              "unit": "tksc-lancers",
+              "name": "Leslie's lancers (1)"
+            },
+            {
+              "unit": "tksc-lancers",
+              "name": "Leslie's lancers (2)"
+            },
+            {
+              "unit": "tksc-cavalry",
+              "name": "Leslie's horse (1)"
+            },
+            {
+              "unit": "tksc-cavalry",
+              "name": "Leslie's horse (2)"
+            }
+          ]
+        },
+        {
+          "type": "tksc-battalia",
+          "name": "The English horse",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 7",
+            "name": "Earl of Cleveland"
+          },
+          "units": [
+            {
+              "unit": "tksc-cavalry",
+              "name": "Lord Talbot's troop and the Midland Royalists"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "worcester-1651-parliamentarian",
+      "nationId": "new-model-army",
+      "name": "Cromwell's Army",
+      "side": "Parliamentarian",
+      "period": "late",
+      "flag": "/flags/commonwealth-1649.svg",
+      "summary": "The Commonwealth's army, the New Model joined by militia from all over England, 28,000 men closing on Worcester from both sides of the Severn over pontoon bridges: Fleetwood forcing the Teme on the west, Deane at Powick Bridge, Lambert east of the city, and Cromwell moving brigades across the river to whichever side needed them. The Essex militia stormed Fort Royal and turned its guns on the town.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A regiment of about 1,200 foot is a pike block with its three units of musketeers, and about 600 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Cromwell led his three brigades back and forth across the Severn; their battalia commander stands for him, for him to give it orders as the army's commander."
+      ],
+      "missing": [
+        {
+          "name": "Robert Lilburne's and Major Mercer's horse",
+          "reason": "holding Bewdley Bridge on the Royalist line of retreat"
+        }
+      ],
+      "command": [
+        {
+          "unit": "tknm-overall",
+          "variant": "Oliver Cromwell (Command Rating 9)",
+          "name": "Oliver Cromwell"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tknm-battalia",
+          "name": "Fleetwood's wing, west of the Severn",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Charles Fleetwood"
+          },
+          "units": [
+            {
+              "unit": "tknm-pike",
+              "name": "Fleetwood's foot (1), pikes"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Fleetwood's foot (1), musketeers (1)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Fleetwood's foot (1), musketeers (2)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Fleetwood's foot (1), musketeers (3)"
+            },
+            {
+              "unit": "tknm-pike",
+              "name": "Fleetwood's foot (2), pikes"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Fleetwood's foot (2), musketeers (1)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Fleetwood's foot (2), musketeers (2)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Fleetwood's foot (2), musketeers (3)"
+            },
+            {
+              "unit": "tknm-pike",
+              "name": "Colonel Richard Deane's men at Powick Bridge, pikes"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Colonel Richard Deane's men at Powick Bridge, musketeers (1)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Colonel Richard Deane's men at Powick Bridge, musketeers (2)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Colonel Richard Deane's men at Powick Bridge, musketeers (3)"
+            },
+            {
+              "unit": "tknm-horse",
+              "name": "Fleetwood's horse"
+            }
+          ]
+        },
+        {
+          "type": "tknm-battalia",
+          "name": "Lambert's wing, east of the city",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "John Lambert"
+          },
+          "units": [
+            {
+              "unit": "tknm-pike",
+              "name": "Lambert's foot at Perry Wood, pikes"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Lambert's foot at Perry Wood, musketeers (1)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Lambert's foot at Perry Wood, musketeers (2)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Lambert's foot at Perry Wood, musketeers (3)"
+            },
+            {
+              "unit": "tknm-pike",
+              "name": "Lambert's foot at Red Hill, pikes"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Lambert's foot at Red Hill, musketeers (1)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Lambert's foot at Red Hill, musketeers (2)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Lambert's foot at Red Hill, musketeers (3)"
+            },
+            {
+              "unit": "tknm-new-pike",
+              "name": "The Essex militia, pikes",
+              "options": [
+                "trained-new-pike"
+              ]
+            },
+            {
+              "unit": "tknm-new-musket",
+              "name": "The Essex militia, musketeers (1)"
+            },
+            {
+              "unit": "tknm-new-musket",
+              "name": "The Essex militia, musketeers (2)"
+            },
+            {
+              "unit": "tknm-storming",
+              "name": "The storming party at Fort Royal"
+            },
+            {
+              "unit": "tknm-horse",
+              "name": "Lambert's horse"
+            }
+          ]
+        },
+        {
+          "type": "tknm-battalia",
+          "name": "Cromwell's three brigades",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Under Cromwell himself"
+          },
+          "units": [
+            {
+              "unit": "tknm-pike",
+              "name": "Cromwell's brigades (1), pikes"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Cromwell's brigades (1), musketeers (1)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Cromwell's brigades (1), musketeers (2)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Cromwell's brigades (1), musketeers (3)"
+            },
+            {
+              "unit": "tknm-pike",
+              "name": "Cromwell's brigades (2), pikes"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Cromwell's brigades (2), musketeers (1)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Cromwell's brigades (2), musketeers (2)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Cromwell's brigades (2), musketeers (3)"
+            },
+            {
+              "unit": "tknm-pike",
+              "name": "Cromwell's brigades (3), pikes"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Cromwell's brigades (3), musketeers (1)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Cromwell's brigades (3), musketeers (2)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Cromwell's brigades (3), musketeers (3)"
+            },
+            {
+              "unit": "tknm-ironsides",
+              "name": "Cromwell's horse",
+              "options": [
+                "large-ironsides"
+              ]
+            },
+            {
+              "unit": "tknm-ironsides",
+              "name": "More veteran horse"
+            },
+            {
+              "unit": "tknm-siege",
+              "name": "The siege guns"
+            }
+          ]
+        },
+        {
+          "type": "tknm-battalia",
+          "name": "The militia",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "The militia's commander"
+          },
+          "units": [
+            {
+              "unit": "tknm-new-pike",
+              "name": "The county militia (1), pikes"
+            },
+            {
+              "unit": "tknm-new-musket",
+              "name": "The county militia (1), musketeers (1)"
+            },
+            {
+              "unit": "tknm-new-musket",
+              "name": "The county militia (1), musketeers (2)"
+            },
+            {
+              "unit": "tknm-new-pike",
+              "name": "The county militia (2), pikes"
+            },
+            {
+              "unit": "tknm-new-musket",
+              "name": "The county militia (2), musketeers (1)"
+            },
+            {
+              "unit": "tknm-new-musket",
+              "name": "The county militia (2), musketeers (2)"
+            },
+            {
+              "unit": "tknm-horse",
+              "name": "The militia horse"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

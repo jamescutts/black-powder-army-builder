@@ -1,0 +1,217 @@
+{
+  "id": "st-fagans",
+  "name": "St Fagans",
+  "date": "8 May 1648",
+  "campaign": "british-civil-wars",
+  "sides": {
+    "Royalist": {
+      "commander": "Rowland Laugharne"
+    },
+    "Parliamentarian": {
+      "commander": "Thomas Horton"
+    }
+  },
+  "summary": "In the spring of 1648 Parliament's own soldiers in South Wales, unpaid for months and fearing to be disbanded without their wages, rose under Colonel John Poyer and Major-General Rowland Laugharne and declared for the king, starting the Second Civil War. Laugharne gathered some 8,000 men and marched on Cardiff, where Colonel Thomas Horton's brigade of the New Model Army lay at St Fagans. Hearing that Cromwell was coming, Laugharne attacked first, but half his men were raw and ill-armed. His first attack across the stream was routed by Horton's horse; in the general fight that followed in the hedged fields, Okey's dragoons pushed back both Royalist wings, and Major Bethel's horse charged the Royalist left and rear. Laugharne's army broke, 3,000 of it taken prisoner, and the survivors fell back to Pembroke, which Cromwell besieged.",
+  "sources": [
+    {
+      "label": "Battle of St Fagans (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_St_Fagans"
+    }
+  ],
+  "forces": [
+    {
+      "id": "st-fagans-royalist",
+      "nationId": "clubmen",
+      "name": "Major-General Laugharne's Army",
+      "side": "Royalist",
+      "flag": "/flags/royal-standard-england-1603.svg",
+      "summary": "The rising in South Wales led by Parliament's own former officers, Laugharne, Poyer and Powell, angry at being disbanded unpaid: some 7,500 foot and 500 horse, the core of them old Parliamentarian soldiers and up to half of them poorly armed and trained countrymen. Drawn up on a wooded ridge, it sent 500 foot across the stream to surprise Horton, who routed them, and then broke when Bethel's horse got round its left.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A regiment of about 1,000 foot is a pike block with its musketeers, about 600 countrymen a unit of Clubmen, and the 500 horse one unit.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "The book has no list for the Welsh rising of 1648; it is on the Clubmen list, whose 'Allied' regulars and ill-armed countrymen match Laugharne's army of former Parliamentarian soldiers and raw levies.",
+        "Poyer and Powell were Laugharne's fellow leaders; which part of the army each led is ours."
+      ],
+      "command": [
+        {
+          "unit": "tkcl-overall",
+          "variant": "Random Command Rating: 6 on a 1, 7 on 2-5, 8 on a 6",
+          "name": "Major-General Rowland Laugharne"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkcl-battalia",
+          "name": "Laugharne's old soldiers",
+          "commander": {
+            "variant": "'Allied' Commander, Command Rating 9",
+            "name": "Colonel John Poyer"
+          },
+          "units": [
+            {
+              "unit": "tkcl-allied-pike",
+              "name": "The old Parliamentarian regiments, pikes"
+            },
+            {
+              "unit": "tkcl-allied-musket",
+              "name": "The old Parliamentarian regiments, musketeers (1)"
+            },
+            {
+              "unit": "tkcl-allied-musket",
+              "name": "The old Parliamentarian regiments, musketeers (2)"
+            },
+            {
+              "unit": "tkcl-allied-horse",
+              "name": "Laugharne's horse"
+            }
+          ]
+        },
+        {
+          "type": "tkcl-battalia",
+          "name": "The new foot",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 7",
+            "name": "Colonel Rice Powell"
+          },
+          "units": [
+            {
+              "unit": "tkcl-pike",
+              "name": "The new levies, pikes"
+            },
+            {
+              "unit": "tkcl-musket",
+              "name": "The new levies, musketeers"
+            },
+            {
+              "unit": "tkcl-clubmen",
+              "name": "The 500 who crossed the Nant Dowlais"
+            },
+            {
+              "unit": "tkcl-clubmen",
+              "name": "The countrymen (1)"
+            },
+            {
+              "unit": "tkcl-clubmen",
+              "name": "The countrymen (2)"
+            }
+          ]
+        },
+        {
+          "type": "tkcl-battalia",
+          "name": "The rest of the countrymen",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 7",
+            "name": "The levies' commander"
+          },
+          "units": [
+            {
+              "unit": "tkcl-clubmen",
+              "name": "The countrymen (3)"
+            },
+            {
+              "unit": "tkcl-clubmen",
+              "name": "The countrymen (4)"
+            },
+            {
+              "unit": "tkcl-clubmen",
+              "name": "The countrymen (5)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st-fagans-parliamentarian",
+      "nationId": "new-model-army",
+      "name": "Colonel Horton's Brigade",
+      "side": "Parliamentarian",
+      "period": "late",
+      "flag": "/flags/parliament.svg",
+      "summary": "The New Model Army brigade Colonel Thomas Horton brought into South Wales, 3,000 veterans: 1,000 foot in the centre, and 900 horse and 800 dragoons split between Okey on the left and Barton on the right, with two small forlorn hopes in front. Its horse routed the first Royalist attack, Okey's dragoons pushed back both Royalist wings, and Major Bethel's horse charged their left and rear.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A regiment of about 1,000 foot is a pike block with its three units of musketeers, and about 300 horse or 400 dragoons a unit.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Horton commanded the foot in the centre himself; its battalia commander stands for him, for him to give it orders as the army's commander."
+      ],
+      "command": [
+        {
+          "unit": "tknm-overall",
+          "variant": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "name": "Colonel Thomas Horton"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tknm-battalia",
+          "name": "The left wing",
+          "commander": {
+            "variant": "John Okey (Command Rating 8)",
+            "name": "Colonel John Okey"
+          },
+          "units": [
+            {
+              "unit": "tknm-dragoons",
+              "name": "Okey's dragoons"
+            },
+            {
+              "unit": "tknm-horse",
+              "name": "The horse of the left wing"
+            }
+          ]
+        },
+        {
+          "type": "tknm-battalia",
+          "name": "The foot in the centre",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Under Horton himself"
+          },
+          "units": [
+            {
+              "unit": "tknm-pike",
+              "name": "Horton's foot, pikes"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Horton's foot, musketeers (1)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Horton's foot, musketeers (2)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Horton's foot, musketeers (3)"
+            },
+            {
+              "unit": "tknm-commanded",
+              "name": "The forlorn hope"
+            }
+          ]
+        },
+        {
+          "type": "tknm-battalia",
+          "name": "The right wing",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Nathaniel Barton"
+          },
+          "units": [
+            {
+              "unit": "tknm-ironsides",
+              "name": "Major Bethel's horse"
+            },
+            {
+              "unit": "tknm-horse",
+              "name": "The horse of the right wing"
+            },
+            {
+              "unit": "tknm-dragoons",
+              "name": "The dragoons of the right wing"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
