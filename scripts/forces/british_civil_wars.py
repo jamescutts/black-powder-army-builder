@@ -1895,7 +1895,6 @@ def chalgrove_field():
             u(f"{k}-dragoons", "Colonel Dalbier's dragoons"),
         ]),
          battalia(k, "Stapleton's force from Thame", "Sir Philip Stapleton", CAV, [
-             u(f"{k}-lifeguard", "The Earl's Lifeguard, under Stapleton"),
              u(f"{k}-horse", "Stapleton's ad hoc troops (1)"),
              u(f"{k}-horse", "Stapleton's ad hoc troops (2)"),
              u(f"{k}-horse", "Stapleton's ad hoc troops (3)"),
@@ -1904,8 +1903,7 @@ def chalgrove_field():
         notes=["Hampden, who held no command here, rode with Gunter's troops; as the man the battle is "
                "remembered for, he is the force's commander.",
                "Stapleton arrived when the fighting was over, as most accounts have it: bring his battalia on "
-               "late, or leave it off.",
-               "Stapleton commanded the Earl of Essex's Lifeguard; that it rode with him Wikipedia doesn't say."])
+               "late, or leave it off."])
     return battle(
         "chalgrove-field", "Chalgrove Field", "18 June 1643", ["Battle of Chalgrove Field"], None,
         {R: "Prince Rupert", P: "John Hampden"},
@@ -2139,10 +2137,10 @@ def newbury_1644():
              *regiment(f"{k}-tb-pike", f"{k}-tb-musket", "The London brigade (2)"),
          ]),
          battalia(k, "The right wing of horse", "Sir William Balfour", CAV, [
-             u(f"{k}-lifeguard", "The Earl's Lifeguard"),
              u(f"{k}-horse", "Balfour's horse (1)"),
              u(f"{k}-horse", "Balfour's horse (2)"),
              u(f"{k}-horse", "Balfour's horse (3)"),
+             u(f"{k}-horse", "Balfour's horse (4)"),
          ])],
         period="late", flag=PARLIAMENT,
         notes=["Essex, taken ill, was not on the field; Waller commanded the flanking column, which is on the list "
@@ -2201,8 +2199,581 @@ def newbury_1644():
         [royalist, waller, cromwell, manchester])
 
 
-BATTLES = [powick_bridge, edgehill, braddock_down, hopton_heath, stratton, chalgrove_field, adwalton_moor, lansdown, roundway_down, newbury_1643, winceby, nantwich, cheriton, cropredy_bridge,
-           marston_moor, tippermuir, aberdeen_1644, inverlochy, auldearn, alford, kilsyth, philiphaugh, naseby, newbury_1644]
+# ─── Newburn, Bristol, Gloucester, Lostwithiel, Langport, Rowton Heath, Stow ──────────────────────────────────
+
+E = "English"
+
+
+def newburn():
+    k = "tkcb"
+    scots = force(
+        "newburn-covenanter", "scots-covenanter-1639", "General Leslie's Army", CV,
+        "The Covenanters' army of the Second Bishops' War, some 20,000 strong, led by veterans of the German wars. "
+        "At Newburn its artillery commander Alexander Hamilton placed his guns on the high ground north of the "
+        "Tyne, where they could fire down on the English defences around the ford while being almost out of "
+        "reach; when they had smashed them, the army crossed at low tide.",
+        "A regiment of about 1,200 foot is a pike block with its two sleeves of musketeers, and about 300 horse a "
+        "unit of horse.",
+        (f"{k}-overall", "Lord Leven (Command Rating 9)", "Alexander Leslie"),
+        [battalia(k, "Hamilton's batteries on the high ground", "Alexander Hamilton", INF, [
+            u(f"{k}-heavy-gun", "Hamilton's guns (1)"),
+            u(f"{k}-heavy-gun", "Hamilton's guns (2)"),
+            u(f"{k}-medium-gun", "Hamilton's guns (3)"),
+            u(f"{k}-commanded", "Musketeers covering the guns"),
+        ]),
+         battalia(k, "The horse at the ford", "The horse's commander", "Cavalry Commander, Command Rating 7", [
+             u(f"{k}-cavalry", "The 300 horse who first tried the ford"),
+             u(f"{k}-cavalry", "The Scots horse (2)"),
+             u(f"{k}-cavalry", "The Scots horse (3)"),
+         ]),
+         battalia(k, "The foot", "Under Leslie himself", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "The Covenanter foot (1)", ("tough-fighters-pike",)),
+             *regiment(f"{k}-pike", f"{k}-musket", "The Covenanter foot (2)"),
+             *regiment(f"{k}-pike", f"{k}-musket", "The Covenanter foot (3)"),
+         ])],
+        flag=COVENANT,
+        notes=["Leslie, made Earl of Leven only in 1641, commanded the foot himself; its battalia commander stands "
+               "for him, for him to give it orders as the army's commander.",
+               "Only part of the Scots army was needed at the ford; Montrose, named among its commanders, had led "
+               "its horse over the Tweed."])
+    k = "tken"
+    english = force(
+        "newburn-english", "english-1639", "Lord Conway's Army", E,
+        "The part of the king's northern army that Lord Conway could bring to Newburn: 1,000 horse and 2,000 "
+        "foot, joined next morning by 2,000 more under Sir Jacob Astley, many of them pressed men from the south, "
+        "unpaid and unwilling. Dug in around the ford with only eight light guns, the rest of the artillery "
+        "being at Hexham, the foot left their works under the Scots bombardment; the horse charged, did well, and "
+        "were driven back.",
+        "A body of about 1,000 foot is a pike block with its two sleeves of musketeers, and about 330 horse a "
+        "unit of horse.",
+        (f"{k}-overall", ROLLED, "Viscount Conway"),
+        [battalia(k, "Lunsford's foot in the works at the ford", "Colonel Thomas Lunsford", INF, [
+            *regiment(f"{k}-pike", f"{k}-musket", "Lunsford's foot (1)"),
+            *regiment(f"{k}-pike", f"{k}-musket", "Lunsford's foot (2)"),
+            u(f"{k}-commanded", "The musketeers in the sconces"),
+            u(f"{k}-light-gun", "The eight light guns (1)"),
+            u(f"{k}-light-gun", "The eight light guns (2)"),
+        ]),
+         battalia(k, "Astley's foot", "Sir Jacob Astley", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "Astley's foot (1)", ("trained-pike",), ("trained-musket",)),
+             *regiment(f"{k}-pike", f"{k}-musket", "Astley's foot (2)"),
+         ]),
+         battalia(k, "The horse", "Henry Wilmot", "Cavalry Commander, Command Rating 7", [
+             u(f"{k}-cuirassiers", "The cuirassiers"),
+             u(f"{k}-cavalry", "Wilmot's horse (1)"),
+             u(f"{k}-cavalry", "Wilmot's horse (2)"),
+         ])],
+        flag=ROYAL,
+        notes=["Wikipedia names Wilmot as the commander of the horse, taken prisoner in the counter-attack; the "
+               "rest of their places are ours.",
+               "Up to half the commissioned foot may lose Freshly Raised: Astley's first body has, as the men he "
+               "had trained."])
+    return battle(
+        "newburn", "Newburn", "28 August 1640", ["Battle of Newburn"], None,
+        {CV: "Alexander Leslie", E: "Viscount Conway"},
+        "In the Second Bishops' War the Covenanters struck first: in August 1640 Alexander Leslie led some 20,000 "
+        "men over the Tweed and marched on Newcastle, the source of London's coal. Lord Conway, commanding the "
+        "king's poorly paid and mutinous levies in the north, had too few men to hold both the town and the river, "
+        "and with his artillery left at Hexham he tried to stop the Scots at the ford at Newburn. Leslie's gunner "
+        "Alexander Hamilton put his guns on the heights above the river, where they pounded the English works "
+        "below; after a first attempt by the Scots horse was beaten back, the English foot abandoned their "
+        "positions, and the horse's counter-attack, though it began well, was driven off. Conway's army retreated "
+        "south, the Scots took Newcastle, and the king, unable to pay for another war, had to call the Long "
+        "Parliament.",
+        [scots, english])
+
+
+def bristol_1643():
+    k = "tkeo"
+    rupert = force(
+        "bristol-1643-rupert", "early-oxford", "Prince Rupert's Army", R,
+        "The Oxford army's foot that stormed Bristol from the north, three brigades and dragoons. Grandison's "
+        "brigade was beaten back from Prior's Hill Fort and Grandison killed, and Belasyse's at Colston's Mount; "
+        "but Wentworth's brigade, with Washington's dragoons, found dead ground between two forts, pulled down the "
+        "wall with halberds and partisans, and broke into the city.",
+        "A brigade of about 1,000 foot is a pike block with its two sleeves of musketeers, and about 600 horse a "
+        "unit of horse.",
+        (f"{k}-overall", "Prince Rupert (Command Rating 9)", "Prince Rupert"),
+        [battalia(k, "Grandison's brigade, at Prior's Hill Fort", "Viscount Grandison", INF, [
+            *regiment(f"{k}-pike", f"{k}-musket", "Grandison's brigade"),
+            u(f"{k}-heavy-gun", "The battery facing Prior's Hill Fort"),
+        ]),
+         battalia(k, "Belasyse's brigade, at Colston's Mount", "Sir John Belasyse", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "Belasyse's brigade"),
+         ]),
+         battalia(k, "Wentworth's brigade, between the forts", "Colonel Henry Wentworth", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "Wentworth's brigade"),
+             u(f"{k}-storming", "The party that pulled down the wall", "grenades-storming"),
+             u(f"{k}-dragoons", "Colonel Henry Washington's dragoons"),
+         ]),
+         battalia(k, "The horse", "The horse's commander", CAV, [
+             u(f"{k}-cavalry", "Colonel Arthur Aston's Regiment"),
+             u(f"{k}-cavalry", "The Oxford horse (2)"),
+             u(f"{k}-cavalry", "The Oxford horse (3)"),
+         ])],
+        flag=ROYAL,
+        notes=["Rupert rallied Belasyse's men himself, and had his horse killed under him.",
+               "Wikipedia gives the Royalists 4,500 horse; the horse here followed Wentworth's brigade into the "
+               "city, and the rest stood by."])
+    k = "tkco"
+    cornish = force(
+        "bristol-1643-cornish", "cornish-1643", "Prince Maurice's Cornish", R,
+        "The Cornish foot, facing the stronger southern defences, who would have preferred a formal siege. They "
+        "attacked at three in the morning, before the signal, in three columns, rolling carts into the ditch to "
+        "fill it; it was too deep, and they were driven back with heavy loss, all three column commanders "
+        "killed.",
+        "Each column is a Cornish pike block with its musketeers.",
+        (f"{k}-overall", ROLLED, "Prince Maurice"),
+        [battalia(k, "Slanning's column", "Sir Nicholas Slanning", INF, [
+            u(f"{k}-pike", "Slanning's column, pikes"), u(f"{k}-musket", "Slanning's column, musketeers"),
+            u(f"{k}-storming", "Slanning's men with faggots and ladders", "small-storming"),
+        ]),
+         battalia(k, "Trevanion's column", "John Trevanion", INF, [
+             u(f"{k}-pike", "Trevanion's column, pikes"), u(f"{k}-musket", "Trevanion's column, musketeers"),
+             u(f"{k}-storming", "Trevanion's men with faggots and ladders", "small-storming"),
+         ]),
+         battalia(k, "Buck's column", "Colonel Brutus Buck", INF, [
+             u(f"{k}-pike", "Buck's column, pikes"), u(f"{k}-musket", "Buck's column, musketeers"),
+             u(f"{k}-medium-gun", "The Cornish guns"),
+         ])],
+        flag=ROYAL,
+        notes=["Hopton, still recovering from the explosion after Lansdown, was not in command: Prince Maurice "
+               "led the Cornish, and rolls for his rating.",
+               "Rupert sent for the Cornish to reinforce the northern attack late in the day."])
+    k = "tkwa"
+    garrison = force(
+        "bristol-1643-parliamentarian", "waller", "The Garrison of Bristol", P,
+        "Bristol's garrison under Colonel Nathaniel Fiennes, 1,500 foot and 300 horse with some poorly armed town "
+        "militia, far too few for its five miles of walls and forts. They beat off the Cornish and two of the "
+        "northern brigades; when Wentworth's men broke in, Fiennes's horse charged them and shied away from their "
+        "fire-pikes, and after two hours' fighting at the Frome Gate Fiennes asked for terms.",
+        "About 300 foot or 300 horse are a unit.",
+        (f"{k}-overall", ROLLED, "Nathaniel Fiennes"),
+        [battalia(k, "The northern forts", "The forts' commander", INF, [
+            u(f"{k}-commanded", "The garrison of Prior's Hill Fort"),
+            u(f"{k}-commanded", "The garrison of Brandon Hill and Windmill Hill"),
+            u(f"{k}-heavy-gun", "The guns of the forts"),
+        ]),
+         battalia(k, "The inner defences", "The inner defences' commander", INF, [
+             u(f"{k}-commanded", "The defenders of the Essex Work and the Frome Gate"),
+             u(f"{k}-siege", "The great guns on the walls"),
+         ]),
+         battalia(k, "The southern defences", "The defences' commander", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "Fiennes's foot"),
+             *regiment(f"{k}-pike", f"{k}-musket", "The town militia", sleeves=1),
+             u(f"{k}-medium-gun", "The guns facing the Cornish"),
+         ]),
+         battalia(k, "The horse", "Under Fiennes himself", CAV, [
+             u(f"{k}-horse", "Fiennes's horse"),
+         ])],
+        period="1643", flag=PARLIAMENT,
+        notes=["Fiennes led his horse against Wentworth's men himself; its battalia commander stands for him, for "
+               "him to give it orders as the army's commander.",
+               "Bristol had been the base of Waller's army, and its garrison is on his list. Wikipedia gives it "
+               "a hundred guns: the forts' and walls' guns stand for them."])
+    return battle(
+        "bristol-1643", "Storming of Bristol", "23–26 July 1643", ["Storming of Bristol"], None,
+        {R: "Prince Rupert", P: "Nathaniel Fiennes"},
+        "After Roundway Down had destroyed Waller's army, Bristol, the second city of the kingdom, was left with a "
+        "garrison of fewer than 2,000 men under Nathaniel Fiennes. Prince Rupert brought the Oxford army's foot "
+        "from the north and Prince Maurice the Cornish from the south, and against the wishes of the Cornish "
+        "officers Rupert insisted on an assault. The Cornish attacked too early and were thrown back from the "
+        "southern wall with heavy loss, Slanning and Trevanion among the dead; in the north Grandison's and "
+        "Belasyse's brigades were repulsed too. But Colonel Wentworth's brigade broke in between two forts, and "
+        "after hard fighting in the streets Fiennes surrendered that evening. The king had his port and the "
+        "west, at the price of some of his best foot.",
+        [rupert, cornish, garrison])
+
+
+def gloucester_1643():
+    k = "tkeo"
+    royalist = force(
+        "gloucester-1643-royalist", "early-oxford", "The King's Army", R,
+        "The army the king brought to Gloucester after Bristol, some 6,000 foot and 2,500 horse, expecting the "
+        "city to surrender. Lord Forth's men dug in to the south, Astley's to the east and Vavasour's Welsh and "
+        "Herefordshire forces to the north; their guns ran out of powder before they could make a breach, and "
+        "their miners were still at work when Essex came.",
+        "A body of about 1,200 foot is a pike block with its two sleeves of musketeers, and about 600 horse a "
+        "unit of horse.",
+        (f"{k}-overall", "King Charles I (Command Rating 8)", "Charles I"),
+        [battalia(k, "Lord Forth's leaguer, south of the city", "Earl of Forth", INF, [
+            *regiment(f"{k}-pike", f"{k}-musket", "The Oxford foot at Gaudy Green (1)"),
+            *regiment(f"{k}-pike", f"{k}-musket", "The Oxford foot at Gaudy Green (2)"),
+            u(f"{k}-siege", "The larger guns on Gaudy Green"),
+        ]),
+         battalia(k, "Astley's lines, east of the city", "Sir Jacob Astley", "Infantry/Artillery Commander, Command Rating 8", [
+             *regiment(f"{k}-pike", f"{k}-musket", "Astley's foot"),
+             u(f"{k}-medium-gun", "The two 6-pounders opposite the east gate"),
+         ]),
+         battalia(k, "Vavasour's forces at Kingsholm", "Sir William Vavasour", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "Vavasour's Herefordshire and Worcester foot"),
+             u(f"{k}-commanded", "The 450 musketeers from Bristol"),
+             u(f"{k}-medium-gun", "Vavasour's four guns"),
+         ]),
+         battalia(k, "The horse", "The horse's commander", CAV, [
+             u(f"{k}-cavalry", "The king's horse (1)"),
+             u(f"{k}-cavalry", "The king's horse (2)"),
+             u(f"{k}-cavalry", "The king's horse (3)"),
+             u(f"{k}-cavalry", "The king's horse (4)"),
+         ])],
+        flag=ROYAL,
+        notes=["Lord Forth had overall command of the siege; the king, who came and went, is the army's "
+               "commander here.",
+               "The siege had no battle: for a game, the garrison's sallies against the Royalist guns and "
+               "trenches are the fighting there was."])
+    k = "tkes"
+    garrison = force(
+        "gloucester-1643-parliamentarian", "essex", "The Garrison of Gloucester", P,
+        "Colonel Edward Massey's garrison of about 1,500: the Earl of Stamford's regiment, the city's Town "
+        "Regiment, a company of trained band, 100 dragoons and a troop of horse, with a dozen guns. It answered "
+        "the king's summons insolently, burned its own suburbs, and spent the siege raiding the Royalist trenches "
+        "and batteries.",
+        "A regiment of about 600 foot is a pike block with its two sleeves of musketeers.",
+        (f"{k}-overall", ROLLED, "Edward Massey"),
+        [battalia(k, "The garrison", "Under Massey himself", INF, [
+            *regiment(f"{k}-pike", f"{k}-musket", "The Earl of Stamford's Regiment"),
+            *regiment(f"{k}-pike", f"{k}-musket", "The Town Regiment"),
+            *regiment(f"{k}-tb-pike", f"{k}-tb-musket", "The trained band company", sleeves=1),
+            u(f"{k}-light-gun", "The city's guns (1)"),
+            u(f"{k}-medium-gun", "The city's guns (2)"),
+        ]),
+         battalia(k, "The raiding parties", "The raids' commander", INF, [
+             u(f"{k}-commanded", "Stamford's musketeers sallying from the north gate"),
+             u(f"{k}-dragoons", "The hundred dragoons"),
+             u(f"{k}-horse", "The troop of horse"),
+         ])],
+        period="early", flag=PARLIAMENT,
+        notes=["Massey led the garrison himself; its battalia commander stands for him, for him to give it orders "
+               "as the army's commander.",
+               "The book has no list for Massey's garrison; it is on the list for Essex's army, which relieved it.",
+               "Essex's relief army of 15,000 ended the siege without a battle on 5 September."])
+    return battle(
+        "gloucester-1643", "Siege of Gloucester", "10 August – 5 September 1643", ["Siege of Gloucester"], None,
+        {R: "Charles I", P: "Edward Massey"},
+        "After taking Bristol the king turned on Gloucester, the last Parliamentarian stronghold in the Severn "
+        "valley, expecting it to surrender. The garrison of 1,500 under Colonel Edward Massey refused, burned the "
+        "suburbs, and was besieged by an army of 6,000 foot and 2,500 horse. The Royalist guns made a breach but "
+        "ran short of powder, attempts to cross the moat were beaten back, and Massey's men raided the trenches "
+        "again and again, disabling guns and taking prisoners. The Royalists turned to mining, but before the mine "
+        "was ready the Earl of Essex marched from London with 15,000 men, including the London Trained Bands, and "
+        "on 5 September the king raised the siege. The race back to London that followed ended at Newbury.",
+        [royalist, garrison])
+
+
+def lostwithiel():
+    k = "tkeo"
+    royalist = force(
+        "lostwithiel-royalist", "early-oxford", "The King's Army", R,
+        "The king's Oxford army, joined in Devon by Prince Maurice's western forces and in Cornwall by Sir Richard "
+        "Grenville's Cornish, 12,000 foot and 7,000 horse, which had boxed Essex into the peninsula between "
+        "Lostwithiel and Fowey. When Essex's foot began to retreat on 31 August, it followed them south through "
+        "the hedged fields, and by evening had them surrounded at Castle Dore.",
+        "A body of about 1,500 foot is a pike block with its two sleeves of musketeers, and about 700 horse a "
+        "unit of horse.",
+        (f"{k}-overall", "King Charles I (Command Rating 8)", "Charles I"),
+        [battalia(k, "Grenville's Cornish, from the north", "Sir Richard Grenville", INF, [
+            *regiment(f"{k}-pike", f"{k}-musket", "Grenville's Cornish (1)"),
+            *regiment(f"{k}-pike", f"{k}-musket", "Grenville's Cornish (2)"),
+        ]),
+         battalia(k, "The Oxford foot", "The foot's commander", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "The Oxford foot (1)"),
+             *regiment(f"{k}-pike", f"{k}-musket", "The Oxford foot (2)"),
+             *regiment(f"{k}-pike", f"{k}-musket", "The Oxford foot (3)"),
+             u(f"{k}-medium-gun", "The guns"),
+         ]),
+         battalia(k, "Prince Maurice's western army", "Prince Maurice", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "Maurice's foot (1)"),
+             *regiment(f"{k}-pike", f"{k}-musket", "Maurice's foot (2)"),
+             u(f"{k}-cavalry", "Maurice's horse"),
+         ]),
+         battalia(k, "The horse", "The horse's commander", CAV, [
+             u(f"{k}-cavalry", "The King's Life Guard", "kings-guard-cavalry"),
+             u(f"{k}-cavalry", "The Royalist horse (1)"),
+             u(f"{k}-cavalry", "The Royalist horse (2)"),
+             u(f"{k}-cavalry", "The Royalist horse (3)"),
+         ])],
+        flag=ROYAL,
+        notes=["Grenville's Cornish of 1644 are on the Oxford army's list, as Maurice's western troops are: the "
+               "book's Cornish list is for Hopton's army of 1643.",
+               "Lord Goring, sent to St Blazey earlier, commanded the Royalist horse; Wikipedia doesn't say who "
+               "led it on 31 August."])
+    k = "tkes"
+    essex = force(
+        "lostwithiel-parliamentarian", "essex", "The Earl of Essex's Army", P,
+        "Essex's army, led into Cornwall by the promise of support that never came and trapped there: 6,500 foot "
+        "and, until Balfour broke out with them in the night, 3,000 horse. On 31 August its foot retreated south "
+        "towards Fowey and the fleet, fighting rearguard actions in the hedged fields; Skippon counter-attacked at "
+        "St Veep, the last of the horse charged at four o'clock, and by evening it was surrounded at Castle Dore. "
+        "Essex got away, and Skippon surrendered the foot.",
+        "A body of about 1,300 foot is a pike block with its sleeves of musketeers, and about 500 horse a unit of "
+        "horse.",
+        (f"{k}-overall", "The Earl of Essex (Command Rating 8)", "Earl of Essex"),
+        [battalia(k, "The foot", "Philip Skippon", "Philip Skippon (Command Rating 8)", [
+            *regiment(f"{k}-pike", f"{k}-musket", "Essex's foot (1)", sleeves=3),
+            *regiment(f"{k}-pike", f"{k}-musket", "Essex's foot (2)", sleeves=3),
+            *regiment(f"{k}-pike", f"{k}-musket", "Essex's foot (3)", sleeves=3),
+            u(f"{k}-medium-gun", "The guns"),
+        ]),
+         battalia(k, "The rearguard", "The rearguard's commander", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "Essex's foot (4)", sleeves=3),
+             u(f"{k}-commanded", "Musketeers lining the hedges"),
+         ]),
+         battalia(k, "The horse left behind", "Under Essex himself", CAV, [
+             u(f"{k}-lifeguard", "The Earl's Lifeguard"),
+             u(f"{k}-horse", "The last of the horse"),
+         ])],
+        period="late", flag=PARLIAMENT,
+        notes=["Essex stayed with the remaining horse; its battalia commander stands for him, for him to give it "
+               "orders as the army's commander.",
+               "The second battle, 31 August to 2 September, is the one fought here."],
+        missing=[("Sir William Balfour and 2,000 horse", "broke out through the Royalist lines to Plymouth the "
+                  "night before")])
+    return battle(
+        "lostwithiel", "Lostwithiel", "21 August – 2 September 1644", ["Battle of Lostwithiel"], None,
+        {R: "Charles I", P: "Earl of Essex"},
+        "In the summer of 1644, instead of following the king, the Earl of Essex marched west into Cornwall, "
+        "persuaded by Lord Robartes that the county would rise for Parliament. It did not, and the king, fresh "
+        "from beating Waller at Cropredy Bridge, followed him and joined Prince Maurice and Sir Richard Grenville. "
+        "Essex fell back on Lostwithiel, hoping to be taken off by the fleet at Fowey, and was slowly surrounded; "
+        "on 21 August the Royalists took the high ground around the town. On the night of 30 August Balfour broke "
+        "out with the horse, and the next morning the foot began to retreat south, fighting through the hedged "
+        "fields until they were surrounded at Castle Dore. Essex escaped, and on 2 September Skippon "
+        "surrendered between 5,000 and 6,000 men, the worst defeat Parliament suffered in the war.",
+        [royalist, essex])
+
+
+def langport():
+    k = "tklo"
+    royalist = force(
+        "langport-royalist", "late-oxford", "Lord Goring's Western Army", R,
+        "Goring's army, the last the king had in the field after Naseby, holding a ridge east of Langport to "
+        "cover the retreat of its guns and baggage. Two light guns covered the lane across the marshy valley, "
+        "two raw Welsh regiments held its hedges, and three bodies of horse waited at the top; the rest of the "
+        "army, 7,000 in all, had no part in the fight.",
+        "A regiment of about 600 foot is a pike block with its two sleeves of musketeers, and about 500 horse a "
+        "unit of horse.",
+        (f"{k}-overall", ROLLED, "Lord Goring"),
+        [battalia(k, "The Welsh foot in the hedges", "The foot's commander", INF, [
+            *regiment(f"{k}-pike", f"{k}-musket", "Colonel Wise's Welsh Regiment"),
+            *regiment(f"{k}-pike", f"{k}-musket", "Colonel Slaughter's Welsh Regiment"),
+            u(f"{k}-light-gun", "The two light guns covering the lane"),
+        ]),
+         battalia(k, "The horse on the ridge", "Under Goring himself", CAV, [
+             u(f"{k}-cavalry", "Goring's Life Guard"),
+             u(f"{k}-cavalry", "Goring's Regiment"),
+             u(f"{k}-cavalry", "Sir Arthur Slingsby's Regiment"),
+         ]),
+         battalia(k, "The rest of the army", "The reserve's commander", CAV, [
+             u(f"{k}-cavalry", "The western horse (1)"),
+             u(f"{k}-cavalry", "The western horse (2)"),
+             *regiment(f"{k}-pike", f"{k}-musket", "The western foot"),
+         ])],
+        flag=ROYAL,
+        notes=["The book has no list for Goring's army; it is on the Late Oxford list, the king's last army.",
+               "Wise's and Slaughter's men were raw recruits: the list's Stubborn pikes and musketeers flatter "
+               "them.",
+               "Goring commanded the horse on the ridge himself; its battalia commander stands for him, for him "
+               "to give it orders as the army's commander."],
+        missing=[("George Porter's horse", "surprised and destroyed by Massey at Isle Abbots the night before")])
+    k = "tknm"
+    parliament = force(
+        "langport-parliamentarian", "new-model-army", "The New Model Army", P,
+        "Fairfax's New Model Army, 10,000 strong, fresh from Naseby. Its guns silenced Goring's two, Rainsborough's "
+        "1,500 commanded musketeers cleared the Welsh from the hedges, and two divisions of what had been Cromwell's "
+        "Ironsides rode up the lane four abreast and broke the Royalist horse at the top.",
+        "About 500 horse or 500 musketeers are a unit, and a regiment of about 1,000 foot a pike block with its "
+        "two sleeves of musketeers.",
+        (f"{k}-overall", "Sir Thomas Fairfax (Command Rating 9)", "Sir Thomas Fairfax"),
+        [battalia(k, "The horse that charged up the lane", "Oliver Cromwell", "Oliver Cromwell (Command Rating 9)", [
+            u(f"{k}-ironsides", "Major Bethel's division of Fairfax's Regiment"),
+            u(f"{k}-ironsides", "Major Desborough's division of Whalley's Regiment"),
+            u(f"{k}-ironsides", "The horse following up the lane"),
+        ]),
+         battalia(k, "Rainsborough's commanded musketeers", "Colonel Thomas Rainsborough", INF, [
+             u(f"{k}-commanded", "Rainsborough's musketeers (1)", "large-commanded"),
+             u(f"{k}-commanded", "Rainsborough's musketeers (2)", "large-commanded"),
+             u(f"{k}-commanded", "Rainsborough's musketeers (3)"),
+         ]),
+         battalia(k, "The foot and guns", "Under Fairfax himself", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "The New Model foot (1)"),
+             *regiment(f"{k}-new-pike", f"{k}-new-musket", "The New Model foot (2)"),
+             u(f"{k}-medium-gun", "The guns that silenced Goring's"),
+             u(f"{k}-medium-gun", "More guns"),
+         ]),
+         battalia(k, "The rest of the horse", "The horse's commander", CAV, [
+             u(f"{k}-horse", "The New Model horse (1)"),
+             u(f"{k}-horse", "The New Model horse (2)"),
+             u(f"{k}-horse", "The New Model horse (3)"),
+         ])],
+        period="early", flag=PARLIAMENT,
+        notes=["Fairfax kept the foot and guns under his own hand; its battalia commander stands for him, for him "
+               "to give it orders as the army's commander.",
+               "Cromwell halted the horse at the top of the ridge to re-form before the pursuit."])
+    return battle(
+        "langport", "Langport", "10 July 1645", ["Battle of Langport"], None,
+        {R: "Lord Goring", P: "Sir Thomas Fairfax"},
+        "After Naseby the New Model Army marched west against Lord Goring's army, the last the king had in the "
+        "field, which was besieging Taunton. Goring fell back along the River Yeo, and sent some of his horse "
+        "towards Taunton under George Porter, who was surprised and routed. At Langport he took up a strong "
+        "rearguard position on a ridge behind a marshy valley, crossed only by a single lane, with two guns "
+        "covering it and Welsh foot in the hedges. Fairfax's guns silenced the Royalist guns, 1,500 commanded "
+        "musketeers cleared the hedges, and then two divisions of horse charged up the lane four abreast, formed "
+        "at the top and broke the Royalist horse. Goring's army dissolved in the flight, many of its men set upon "
+        "by the local clubmen, and the west was open to Fairfax.",
+        [royalist, parliament])
+
+
+def rowton_heath():
+    k = "tklo"
+    langdale = force(
+        "rowton-heath-langdale", "late-oxford", "Sir Marmaduke Langdale's Horse", R,
+        "The king's horse, 3,000 of them outside Chester under Sir Marmaduke Langdale: his own Northern Horse, "
+        "and Sir William Vaughan's brigade. Experienced but worn down and dispirited, they beat off Poyntz's first "
+        "attack at Miller's Heath in the morning, then waited six hours for help from Chester that never came, "
+        "and were broken at Rowton Heath with Parliamentarian musketeers firing into their rear.",
+        "About 500 horse are a unit.",
+        (f"{k}-overall", ROLLED, "Sir Marmaduke Langdale"),
+        [battalia(k, "The Northern Horse", "Under Langdale himself", CAV, [
+            u(f"{k}-cavalry", "The Northern Horse (1)", "gallopers-cavalry"),
+            u(f"{k}-cavalry", "The Northern Horse (2)", "gallopers-cavalry"),
+            u(f"{k}-dragoons", "The dragoons who lined the hedges at Miller's Heath"),
+        ]),
+         battalia(k, "Vaughan's brigade", "Sir William Vaughan", CAV, [
+             u(f"{k}-cavalry", "Sir William Vaughan's brigade (1)"),
+             u(f"{k}-cavalry", "Sir William Vaughan's brigade (2)"),
+         ])],
+        flag=ROYAL,
+        notes=["Langdale commanded the Northern Horse himself; its battalia commander stands for him, for him to "
+               "give it orders as the army's commander."])
+    gerard = force(
+        "rowton-heath-gerard", "late-oxford", "Lord Gerard's Sortie from Chester", R,
+        "The force that went out of Chester to help Langdale: Lord Gerard's brigade, the King's Life Guard under "
+        "Lord Bernard Stewart, and 500 foot. It was stopped on Hoole Heath by a smaller Parliamentarian "
+        "detachment, Stewart was killed, and it never reached Langdale. The king watched from the walls.",
+        "About 500 horse or foot are a unit.",
+        (f"{k}-overall", ROLLED, "Lord Gerard"),
+        [battalia(k, "Gerard's brigade", "Under Gerard himself", CAV, [
+            u(f"{k}-cavalry", "Lord Gerard's brigade"),
+            u(f"{k}-cavalry", "The King's Life Guard", "kings-guard-cavalry"),
+        ]),
+         battalia(k, "The foot from Chester", "The foot's commander", INF, [
+             u(f"{k}-commanded", "The 500 foot", "large-commanded"),
+         ])],
+        flag=ROYAL,
+        notes=["Gerard's sortie and Langdale's horse never met: fight its clash on Hoole Heath as a side action, "
+               "or bring it on to Rowton Heath only if it gets past."])
+    k = "tknm"
+    parliament = force(
+        "rowton-heath-parliamentarian", "new-model-army", "Sydnam Poyntz's Army", P,
+        "The Northern Association's horse under Sydnam Poyntz, 3,000 of them, sent to follow the king, joined in "
+        "the afternoon by 350 horse and 400 musketeers from the siege of Chester under Colonels Michael Jones and "
+        "John Booth. Its musketeers opened the attack with a volley and then fired into the Royalist rear as "
+        "Poyntz's horse went round their flanks.",
+        "About 500 horse or 400 musketeers are a unit.",
+        (f"{k}-overall", ROLLED, "Sydnam Poyntz"),
+        [battalia(k, "Poyntz's horse", "Under Poyntz himself", CAV, [
+            u(f"{k}-horse", "Poyntz's horse (1)"),
+            u(f"{k}-horse", "Poyntz's horse (2)"),
+            u(f"{k}-horse", "Poyntz's horse (3)"),
+            u(f"{k}-horse", "Poyntz's horse (4)"),
+            u(f"{k}-horse", "Poyntz's horse (5)"),
+            u(f"{k}-horse", "Poyntz's horse (6)"),
+        ]),
+         battalia(k, "The force from the siege of Chester", "Colonel Michael Jones", CAV, [
+             u(f"{k}-horse", "Jones's and Booth's horse"),
+             u(f"{k}-commanded", "The 400 musketeers"),
+         ]),
+         battalia(k, "The detachment on Hoole Heath", "The detachment's commander", CAV, [
+             u(f"{k}-horse", "The 200 horse sent against Gerard"),
+             u(f"{k}-commanded", "The 200 foot sent against Gerard"),
+         ])],
+        period="early", flag=PARLIAMENT,
+        notes=["Poyntz's Northern Association horse are on the New Model Army's list, as the book has none for "
+               "them.",
+               "Jones and Booth came up in the afternoon: bring them on for the fight at Rowton Heath."])
+    return battle(
+        "rowton-heath", "Rowton Heath", "24 September 1645", ["Battle of Rowton Heath"], None,
+        {R: "Sir Marmaduke Langdale", P: "Sydnam Poyntz"},
+        "After Naseby the king tried to reach Montrose in Scotland, and in September turned instead to save "
+        "Chester, his last port for Ireland, where the Parliamentarian besiegers had broken into the suburbs. He "
+        "rode into the city with part of his horse, while Langdale with 3,000 more crossed the Dee to take the "
+        "besiegers from behind. But Sydnam Poyntz's horse, which had been following the king, came up from "
+        "Whitchurch. Langdale beat off his first attack at Miller's Heath in the morning and sent for help; none "
+        "came for six hours, while the besiegers sent Poyntz horse and musketeers. A sortie from Chester was "
+        "stopped on Hoole Heath, and in the afternoon Poyntz attacked Langdale at Rowton Heath, outflanked him, "
+        "and broke him, with the musketeers firing into the Royalist rear. The king, who watched from the city "
+        "walls, left Chester the next day.",
+        [langdale, gerard, parliament])
+
+
+def stow_on_the_wold():
+    k = "tklo"
+    royalist = force(
+        "stow-on-the-wold-royalist", "late-oxford", "Lord Astley's Army", R,
+        "The last Royalist field army, 3,000 men gathered from the garrisons of the West Midlands to relieve "
+        "Oxford, more than half of them 'reformado' officers whose regiments no longer existed. Astley "
+        "outmanoeuvred Morgan and got as far as Donnington, where, surrounded, he made his last stand on a low "
+        "hill and fought a running retreat into the streets of Stow before it surrendered.",
+        "About 750 foot are a pike block with its two sleeves of musketeers, and about 250 horse a unit of horse.",
+        (f"{k}-overall", "Lord Jacob Astley (Command Rating 9)", "Lord Astley"),
+        [battalia(k, "The foot on the hill", "Sir Charles Lucas", INF, [
+            *regiment(f"{k}-pike", f"{k}-musket", "The garrison foot (1)", ("tough-fighters-pike",)),
+            *regiment(f"{k}-pike", f"{k}-musket", "The garrison foot (2)"),
+            *regiment(f"{k}-pike", f"{k}-musket", "The garrison foot (3)"),
+        ]),
+         battalia(k, "The rearguard", "Richard Mustoe", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "The rearguard's foot"),
+             u(f"{k}-cavalry", "The horse (1)"),
+             u(f"{k}-cavalry", "The horse (2)"),
+         ])],
+        flag=ROYAL,
+        notes=["Sir Charles Lucas, taken with Astley, leads the foot here; Wikipedia gives him no command.",
+               "The book's Tough Fighters stand for the reformado officers who filled the ranks."])
+    k = "tknm"
+    parliament = force(
+        "stow-on-the-wold-parliamentarian", "new-model-army", "Morgan's, Birch's and Brereton's Forces", P,
+        "The Parliamentarian garrisons that closed on Astley: Colonel Thomas Morgan's from Gloucester, Colonel "
+        "John Birch's from Hereford, and Sir William Brereton's army, freed by the fall of Chester. Morgan "
+        "attacked two hours before dawn with 200 firelocks and 400 horse and was twice beaten back; then Birch "
+        "charged home in front, his horse shot under him, and the Royalist ring broke.",
+        "About 400 horse or 400 foot are a unit, and a body of about 800 foot a pike block with its two sleeves "
+        "of musketeers.",
+        (f"{k}-overall", ROLLED, "Sir William Brereton"),
+        [battalia(k, "Morgan's force, in the rear", "Colonel Thomas Morgan", CAV, [
+            u(f"{k}-commanded", "Morgan's 200 firelocks", "firelocks-commanded"),
+            u(f"{k}-horse", "Morgan's horse"),
+        ]),
+         battalia(k, "Birch's force, in front", "Colonel John Birch", CAV, [
+             u(f"{k}-horse", "Birch's Regiment"),
+             *regiment(f"{k}-new-pike", f"{k}-new-musket", "Birch's foot"),
+         ]),
+         battalia(k, "Brereton's army", "Under Brereton himself", INF, [
+             *regiment(f"{k}-new-pike", f"{k}-new-musket", "Brereton's foot (1)"),
+             *regiment(f"{k}-new-pike", f"{k}-new-musket", "Brereton's foot (2)"),
+         ])],
+        period="early", flag=PARLIAMENT,
+        notes=["Brereton commanded his own army; its battalia commander stands for him, for him to give it orders "
+               "as the army's commander.",
+               "The book has no list for Parliament's garrison forces of 1646; they are on the New Model Army's, "
+               "their foot Newly Raised and Militia."],
+        missing=[("Charles Fleetwood's dragoons", "waiting between Stow and Oxford, who cut down the Royalists "
+                  "who broke through")])
+    return battle(
+        "stow-on-the-wold", "Stow-on-the-Wold", "21 March 1646", ["Battle of Stow-on-the-Wold"], None,
+        {R: "Lord Astley", P: "Sir William Brereton"},
+        "In the last winter of the war Lord Astley went round the garrisons of the West Midlands to raise an army "
+        "to relieve Oxford, and by March 1646 had 3,000 men at Bridgnorth. With Morgan and Birch waiting in the "
+        "Cotswolds and Brereton, freed by the fall of Chester, pressing behind, Astley feinted towards Brereton, "
+        "then crossed the Avon and slipped past Morgan's flank towards Stow. Morgan harassed his rearguard until "
+        "Birch and Brereton came up, and Astley made his last stand on a hill near Donnington. Attacked before "
+        "dawn on 21 March, the Royalists twice beat Morgan back, but Birch charged home in front, and they fought "
+        "a running retreat into Stow until they surrendered. Sitting on a drum, Astley told his captors that "
+        "they had done their work and might go play, unless they fell out among themselves.",
+        [royalist, parliament])
+
+
+BATTLES = [newburn, powick_bridge, edgehill, braddock_down, hopton_heath, stratton, chalgrove_field, adwalton_moor, lansdown, roundway_down, bristol_1643, gloucester_1643, newbury_1643, winceby, nantwich, cheriton, cropredy_bridge,
+           marston_moor, lostwithiel, tippermuir, aberdeen_1644, inverlochy, auldearn, alford, kilsyth, philiphaugh, naseby, newbury_1644, langport, rowton_heath, stow_on_the_wold]
 
 
 def write(b):

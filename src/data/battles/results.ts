@@ -11,6 +11,7 @@ const draw = (outcome = "Inconclusive", detail?: string): BattleResult => (detai
 
 export const battleResults: Record<string, BattleResult> = {
   // The British Civil Wars
+  newburn: win("Covenanter"),
   "powick-bridge": win("Royalist"),
   edgehill: draw(),
   "braddock-down": win("Royalist"),
@@ -18,14 +19,20 @@ export const battleResults: Record<string, BattleResult> = {
   "chalgrove-field": win("Royalist"),
   winceby: win("Parliamentarian"),
   nantwich: win("Parliamentarian"),
+  langport: win("Parliamentarian"),
+  "rowton-heath": win("Parliamentarian"),
+  "stow-on-the-wold": win("Parliamentarian", "the last Royalist field army surrendered"),
   "newbury-1644": draw("Indecisive", "the king slipped away in the night"),
   stratton: win("Royalist"),
   "adwalton-moor": win("Royalist"),
   lansdown: win("Royalist", "Waller withdrew in the night, but Hopton's army was too battered to pursue"),
   "roundway-down": win("Royalist"),
+  "bristol-1643": win("Royalist", "Fiennes surrendered the city"),
+  "gloucester-1643": win("Parliamentarian", "the siege raised by Essex's relief army"),
   "newbury-1643": win("Parliamentarian", "the king withdrew in the night and Essex marched on to London"),
   cheriton: win("Parliamentarian"),
   "cropredy-bridge": win("Royalist"),
+  lostwithiel: win("Royalist", "Skippon surrendered 5,000 to 6,000 foot"),
   tippermuir: win("Royalist"),
   "aberdeen-1644": win("Royalist", "and the sack of the town"),
   inverlochy: win("Royalist"),

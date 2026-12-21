@@ -1,0 +1,337 @@
+{
+  "id": "lostwithiel",
+  "name": "Lostwithiel",
+  "date": "21 August – 2 September 1644",
+  "campaign": "british-civil-wars",
+  "sides": {
+    "Royalist": {
+      "commander": "Charles I"
+    },
+    "Parliamentarian": {
+      "commander": "Earl of Essex"
+    }
+  },
+  "summary": "In the summer of 1644, instead of following the king, the Earl of Essex marched west into Cornwall, persuaded by Lord Robartes that the county would rise for Parliament. It did not, and the king, fresh from beating Waller at Cropredy Bridge, followed him and joined Prince Maurice and Sir Richard Grenville. Essex fell back on Lostwithiel, hoping to be taken off by the fleet at Fowey, and was slowly surrounded; on 21 August the Royalists took the high ground around the town. On the night of 30 August Balfour broke out with the horse, and the next morning the foot began to retreat south, fighting through the hedged fields until they were surrounded at Castle Dore. Essex escaped, and on 2 September Skippon surrendered between 5,000 and 6,000 men, the worst defeat Parliament suffered in the war.",
+  "sources": [
+    {
+      "label": "Battle of Lostwithiel (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Lostwithiel"
+    }
+  ],
+  "forces": [
+    {
+      "id": "lostwithiel-royalist",
+      "nationId": "early-oxford",
+      "name": "The King's Army",
+      "side": "Royalist",
+      "flag": "/flags/royal-standard-england-1603.svg",
+      "summary": "The king's Oxford army, joined in Devon by Prince Maurice's western forces and in Cornwall by Sir Richard Grenville's Cornish, 12,000 foot and 7,000 horse, which had boxed Essex into the peninsula between Lostwithiel and Fowey. When Essex's foot began to retreat on 31 August, it followed them south through the hedged fields, and by evening had them surrounded at Castle Dore.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A body of about 1,500 foot is a pike block with its two sleeves of musketeers, and about 700 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Grenville's Cornish of 1644 are on the Oxford army's list, as Maurice's western troops are: the book's Cornish list is for Hopton's army of 1643.",
+        "Lord Goring, sent to St Blazey earlier, commanded the Royalist horse; Wikipedia doesn't say who led it on 31 August."
+      ],
+      "command": [
+        {
+          "unit": "tkeo-overall",
+          "variant": "King Charles I (Command Rating 8)",
+          "name": "Charles I"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkeo-battalia",
+          "name": "Grenville's Cornish, from the north",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Sir Richard Grenville"
+          },
+          "units": [
+            {
+              "unit": "tkeo-pike",
+              "name": "Grenville's Cornish (1), pikes"
+            },
+            {
+              "unit": "tkeo-musket",
+              "name": "Grenville's Cornish (1), musketeers (1)"
+            },
+            {
+              "unit": "tkeo-musket",
+              "name": "Grenville's Cornish (1), musketeers (2)"
+            },
+            {
+              "unit": "tkeo-pike",
+              "name": "Grenville's Cornish (2), pikes"
+            },
+            {
+              "unit": "tkeo-musket",
+              "name": "Grenville's Cornish (2), musketeers (1)"
+            },
+            {
+              "unit": "tkeo-musket",
+              "name": "Grenville's Cornish (2), musketeers (2)"
+            }
+          ]
+        },
+        {
+          "type": "tkeo-battalia",
+          "name": "The Oxford foot",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "The foot's commander"
+          },
+          "units": [
+            {
+              "unit": "tkeo-pike",
+              "name": "The Oxford foot (1), pikes"
+            },
+            {
+              "unit": "tkeo-musket",
+              "name": "The Oxford foot (1), musketeers (1)"
+            },
+            {
+              "unit": "tkeo-musket",
+              "name": "The Oxford foot (1), musketeers (2)"
+            },
+            {
+              "unit": "tkeo-pike",
+              "name": "The Oxford foot (2), pikes"
+            },
+            {
+              "unit": "tkeo-musket",
+              "name": "The Oxford foot (2), musketeers (1)"
+            },
+            {
+              "unit": "tkeo-musket",
+              "name": "The Oxford foot (2), musketeers (2)"
+            },
+            {
+              "unit": "tkeo-pike",
+              "name": "The Oxford foot (3), pikes"
+            },
+            {
+              "unit": "tkeo-musket",
+              "name": "The Oxford foot (3), musketeers (1)"
+            },
+            {
+              "unit": "tkeo-musket",
+              "name": "The Oxford foot (3), musketeers (2)"
+            },
+            {
+              "unit": "tkeo-medium-gun",
+              "name": "The guns"
+            }
+          ]
+        },
+        {
+          "type": "tkeo-battalia",
+          "name": "Prince Maurice's western army",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Prince Maurice"
+          },
+          "units": [
+            {
+              "unit": "tkeo-pike",
+              "name": "Maurice's foot (1), pikes"
+            },
+            {
+              "unit": "tkeo-musket",
+              "name": "Maurice's foot (1), musketeers (1)"
+            },
+            {
+              "unit": "tkeo-musket",
+              "name": "Maurice's foot (1), musketeers (2)"
+            },
+            {
+              "unit": "tkeo-pike",
+              "name": "Maurice's foot (2), pikes"
+            },
+            {
+              "unit": "tkeo-musket",
+              "name": "Maurice's foot (2), musketeers (1)"
+            },
+            {
+              "unit": "tkeo-musket",
+              "name": "Maurice's foot (2), musketeers (2)"
+            },
+            {
+              "unit": "tkeo-cavalry",
+              "name": "Maurice's horse"
+            }
+          ]
+        },
+        {
+          "type": "tkeo-battalia",
+          "name": "The horse",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "The horse's commander"
+          },
+          "units": [
+            {
+              "unit": "tkeo-cavalry",
+              "name": "The King's Life Guard",
+              "options": [
+                "kings-guard-cavalry"
+              ]
+            },
+            {
+              "unit": "tkeo-cavalry",
+              "name": "The Royalist horse (1)"
+            },
+            {
+              "unit": "tkeo-cavalry",
+              "name": "The Royalist horse (2)"
+            },
+            {
+              "unit": "tkeo-cavalry",
+              "name": "The Royalist horse (3)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lostwithiel-parliamentarian",
+      "nationId": "essex",
+      "name": "The Earl of Essex's Army",
+      "side": "Parliamentarian",
+      "period": "late",
+      "flag": "/flags/parliament.svg",
+      "summary": "Essex's army, led into Cornwall by the promise of support that never came and trapped there: 6,500 foot and, until Balfour broke out with them in the night, 3,000 horse. On 31 August its foot retreated south towards Fowey and the fleet, fighting rearguard actions in the hedged fields; Skippon counter-attacked at St Veep, the last of the horse charged at four o'clock, and by evening it was surrounded at Castle Dore. Essex got away, and Skippon surrendered the foot.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A body of about 1,300 foot is a pike block with its sleeves of musketeers, and about 500 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Essex stayed with the remaining horse; its battalia commander stands for him, for him to give it orders as the army's commander.",
+        "The second battle, 31 August to 2 September, is the one fought here."
+      ],
+      "missing": [
+        {
+          "name": "Sir William Balfour and 2,000 horse",
+          "reason": "broke out through the Royalist lines to Plymouth the night before"
+        }
+      ],
+      "command": [
+        {
+          "unit": "tkes-overall",
+          "variant": "The Earl of Essex (Command Rating 8)",
+          "name": "Earl of Essex"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkes-battalia",
+          "name": "The foot",
+          "commander": {
+            "variant": "Philip Skippon (Command Rating 8)",
+            "name": "Philip Skippon"
+          },
+          "units": [
+            {
+              "unit": "tkes-pike",
+              "name": "Essex's foot (1), pikes"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "Essex's foot (1), musketeers (1)"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "Essex's foot (1), musketeers (2)"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "Essex's foot (1), musketeers (3)"
+            },
+            {
+              "unit": "tkes-pike",
+              "name": "Essex's foot (2), pikes"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "Essex's foot (2), musketeers (1)"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "Essex's foot (2), musketeers (2)"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "Essex's foot (2), musketeers (3)"
+            },
+            {
+              "unit": "tkes-pike",
+              "name": "Essex's foot (3), pikes"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "Essex's foot (3), musketeers (1)"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "Essex's foot (3), musketeers (2)"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "Essex's foot (3), musketeers (3)"
+            },
+            {
+              "unit": "tkes-medium-gun",
+              "name": "The guns"
+            }
+          ]
+        },
+        {
+          "type": "tkes-battalia",
+          "name": "The rearguard",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "The rearguard's commander"
+          },
+          "units": [
+            {
+              "unit": "tkes-pike",
+              "name": "Essex's foot (4), pikes"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "Essex's foot (4), musketeers (1)"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "Essex's foot (4), musketeers (2)"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "Essex's foot (4), musketeers (3)"
+            },
+            {
+              "unit": "tkes-commanded",
+              "name": "Musketeers lining the hedges"
+            }
+          ]
+        },
+        {
+          "type": "tkes-battalia",
+          "name": "The horse left behind",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Under Essex himself"
+          },
+          "units": [
+            {
+              "unit": "tkes-lifeguard",
+              "name": "The Earl's Lifeguard"
+            },
+            {
+              "unit": "tkes-horse",
+              "name": "The last of the horse"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

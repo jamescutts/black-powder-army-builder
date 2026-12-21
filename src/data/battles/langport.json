@@ -1,0 +1,281 @@
+{
+  "id": "langport",
+  "name": "Langport",
+  "date": "10 July 1645",
+  "campaign": "british-civil-wars",
+  "sides": {
+    "Royalist": {
+      "commander": "Lord Goring"
+    },
+    "Parliamentarian": {
+      "commander": "Sir Thomas Fairfax"
+    }
+  },
+  "summary": "After Naseby the New Model Army marched west against Lord Goring's army, the last the king had in the field, which was besieging Taunton. Goring fell back along the River Yeo, and sent some of his horse towards Taunton under George Porter, who was surprised and routed. At Langport he took up a strong rearguard position on a ridge behind a marshy valley, crossed only by a single lane, with two guns covering it and Welsh foot in the hedges. Fairfax's guns silenced the Royalist guns, 1,500 commanded musketeers cleared the hedges, and then two divisions of horse charged up the lane four abreast, formed at the top and broke the Royalist horse. Goring's army dissolved in the flight, many of its men set upon by the local clubmen, and the west was open to Fairfax.",
+  "sources": [
+    {
+      "label": "Battle of Langport (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Langport"
+    }
+  ],
+  "forces": [
+    {
+      "id": "langport-royalist",
+      "nationId": "late-oxford",
+      "name": "Lord Goring's Western Army",
+      "side": "Royalist",
+      "flag": "/flags/royal-standard-england-1603.svg",
+      "summary": "Goring's army, the last the king had in the field after Naseby, holding a ridge east of Langport to cover the retreat of its guns and baggage. Two light guns covered the lane across the marshy valley, two raw Welsh regiments held its hedges, and three bodies of horse waited at the top; the rest of the army, 7,000 in all, had no part in the fight.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A regiment of about 600 foot is a pike block with its two sleeves of musketeers, and about 500 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "The book has no list for Goring's army; it is on the Late Oxford list, the king's last army.",
+        "Wise's and Slaughter's men were raw recruits: the list's Stubborn pikes and musketeers flatter them.",
+        "Goring commanded the horse on the ridge himself; its battalia commander stands for him, for him to give it orders as the army's commander."
+      ],
+      "missing": [
+        {
+          "name": "George Porter's horse",
+          "reason": "surprised and destroyed by Massey at Isle Abbots the night before"
+        }
+      ],
+      "command": [
+        {
+          "unit": "tklo-overall",
+          "variant": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "name": "Lord Goring"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tklo-battalia",
+          "name": "The Welsh foot in the hedges",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "The foot's commander"
+          },
+          "units": [
+            {
+              "unit": "tklo-pike",
+              "name": "Colonel Wise's Welsh Regiment, pikes"
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "Colonel Wise's Welsh Regiment, musketeers (1)"
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "Colonel Wise's Welsh Regiment, musketeers (2)"
+            },
+            {
+              "unit": "tklo-pike",
+              "name": "Colonel Slaughter's Welsh Regiment, pikes"
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "Colonel Slaughter's Welsh Regiment, musketeers (1)"
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "Colonel Slaughter's Welsh Regiment, musketeers (2)"
+            },
+            {
+              "unit": "tklo-light-gun",
+              "name": "The two light guns covering the lane"
+            }
+          ]
+        },
+        {
+          "type": "tklo-battalia",
+          "name": "The horse on the ridge",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Under Goring himself"
+          },
+          "units": [
+            {
+              "unit": "tklo-cavalry",
+              "name": "Goring's Life Guard"
+            },
+            {
+              "unit": "tklo-cavalry",
+              "name": "Goring's Regiment"
+            },
+            {
+              "unit": "tklo-cavalry",
+              "name": "Sir Arthur Slingsby's Regiment"
+            }
+          ]
+        },
+        {
+          "type": "tklo-battalia",
+          "name": "The rest of the army",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "The reserve's commander"
+          },
+          "units": [
+            {
+              "unit": "tklo-cavalry",
+              "name": "The western horse (1)"
+            },
+            {
+              "unit": "tklo-cavalry",
+              "name": "The western horse (2)"
+            },
+            {
+              "unit": "tklo-pike",
+              "name": "The western foot, pikes"
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "The western foot, musketeers (1)"
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "The western foot, musketeers (2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "langport-parliamentarian",
+      "nationId": "new-model-army",
+      "name": "The New Model Army",
+      "side": "Parliamentarian",
+      "period": "early",
+      "flag": "/flags/parliament.svg",
+      "summary": "Fairfax's New Model Army, 10,000 strong, fresh from Naseby. Its guns silenced Goring's two, Rainsborough's 1,500 commanded musketeers cleared the Welsh from the hedges, and two divisions of what had been Cromwell's Ironsides rode up the lane four abreast and broke the Royalist horse at the top.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. About 500 horse or 500 musketeers are a unit, and a regiment of about 1,000 foot a pike block with its two sleeves of musketeers.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Fairfax kept the foot and guns under his own hand; its battalia commander stands for him, for him to give it orders as the army's commander.",
+        "Cromwell halted the horse at the top of the ridge to re-form before the pursuit."
+      ],
+      "command": [
+        {
+          "unit": "tknm-overall",
+          "variant": "Sir Thomas Fairfax (Command Rating 9)",
+          "name": "Sir Thomas Fairfax"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tknm-battalia",
+          "name": "The horse that charged up the lane",
+          "commander": {
+            "variant": "Oliver Cromwell (Command Rating 9)",
+            "name": "Oliver Cromwell"
+          },
+          "units": [
+            {
+              "unit": "tknm-ironsides",
+              "name": "Major Bethel's division of Fairfax's Regiment"
+            },
+            {
+              "unit": "tknm-ironsides",
+              "name": "Major Desborough's division of Whalley's Regiment"
+            },
+            {
+              "unit": "tknm-ironsides",
+              "name": "The horse following up the lane"
+            }
+          ]
+        },
+        {
+          "type": "tknm-battalia",
+          "name": "Rainsborough's commanded musketeers",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Colonel Thomas Rainsborough"
+          },
+          "units": [
+            {
+              "unit": "tknm-commanded",
+              "name": "Rainsborough's musketeers (1)",
+              "options": [
+                "large-commanded"
+              ]
+            },
+            {
+              "unit": "tknm-commanded",
+              "name": "Rainsborough's musketeers (2)",
+              "options": [
+                "large-commanded"
+              ]
+            },
+            {
+              "unit": "tknm-commanded",
+              "name": "Rainsborough's musketeers (3)"
+            }
+          ]
+        },
+        {
+          "type": "tknm-battalia",
+          "name": "The foot and guns",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Under Fairfax himself"
+          },
+          "units": [
+            {
+              "unit": "tknm-pike",
+              "name": "The New Model foot (1), pikes"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "The New Model foot (1), musketeers (1)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "The New Model foot (1), musketeers (2)"
+            },
+            {
+              "unit": "tknm-new-pike",
+              "name": "The New Model foot (2), pikes"
+            },
+            {
+              "unit": "tknm-new-musket",
+              "name": "The New Model foot (2), musketeers (1)"
+            },
+            {
+              "unit": "tknm-new-musket",
+              "name": "The New Model foot (2), musketeers (2)"
+            },
+            {
+              "unit": "tknm-medium-gun",
+              "name": "The guns that silenced Goring's"
+            },
+            {
+              "unit": "tknm-medium-gun",
+              "name": "More guns"
+            }
+          ]
+        },
+        {
+          "type": "tknm-battalia",
+          "name": "The rest of the horse",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "The horse's commander"
+          },
+          "units": [
+            {
+              "unit": "tknm-horse",
+              "name": "The New Model horse (1)"
+            },
+            {
+              "unit": "tknm-horse",
+              "name": "The New Model horse (2)"
+            },
+            {
+              "unit": "tknm-horse",
+              "name": "The New Model horse (3)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,356 @@
+{
+  "id": "bristol-1643",
+  "name": "Storming of Bristol",
+  "date": "23–26 July 1643",
+  "campaign": "british-civil-wars",
+  "sides": {
+    "Royalist": {
+      "commander": "Prince Rupert"
+    },
+    "Parliamentarian": {
+      "commander": "Nathaniel Fiennes"
+    }
+  },
+  "summary": "After Roundway Down had destroyed Waller's army, Bristol, the second city of the kingdom, was left with a garrison of fewer than 2,000 men under Nathaniel Fiennes. Prince Rupert brought the Oxford army's foot from the north and Prince Maurice the Cornish from the south, and against the wishes of the Cornish officers Rupert insisted on an assault. The Cornish attacked too early and were thrown back from the southern wall with heavy loss, Slanning and Trevanion among the dead; in the north Grandison's and Belasyse's brigades were repulsed too. But Colonel Wentworth's brigade broke in between two forts, and after hard fighting in the streets Fiennes surrendered that evening. The king had his port and the west, at the price of some of his best foot.",
+  "sources": [
+    {
+      "label": "Storming of Bristol (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Storming_of_Bristol"
+    }
+  ],
+  "forces": [
+    {
+      "id": "bristol-1643-rupert",
+      "nationId": "early-oxford",
+      "name": "Prince Rupert's Army",
+      "side": "Royalist",
+      "flag": "/flags/royal-standard-england-1603.svg",
+      "summary": "The Oxford army's foot that stormed Bristol from the north, three brigades and dragoons. Grandison's brigade was beaten back from Prior's Hill Fort and Grandison killed, and Belasyse's at Colston's Mount; but Wentworth's brigade, with Washington's dragoons, found dead ground between two forts, pulled down the wall with halberds and partisans, and broke into the city.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A brigade of about 1,000 foot is a pike block with its two sleeves of musketeers, and about 600 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Rupert rallied Belasyse's men himself, and had his horse killed under him.",
+        "Wikipedia gives the Royalists 4,500 horse; the horse here followed Wentworth's brigade into the city, and the rest stood by."
+      ],
+      "command": [
+        {
+          "unit": "tkeo-overall",
+          "variant": "Prince Rupert (Command Rating 9)",
+          "name": "Prince Rupert"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkeo-battalia",
+          "name": "Grandison's brigade, at Prior's Hill Fort",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Viscount Grandison"
+          },
+          "units": [
+            {
+              "unit": "tkeo-pike",
+              "name": "Grandison's brigade, pikes"
+            },
+            {
+              "unit": "tkeo-musket",
+              "name": "Grandison's brigade, musketeers (1)"
+            },
+            {
+              "unit": "tkeo-musket",
+              "name": "Grandison's brigade, musketeers (2)"
+            },
+            {
+              "unit": "tkeo-heavy-gun",
+              "name": "The battery facing Prior's Hill Fort"
+            }
+          ]
+        },
+        {
+          "type": "tkeo-battalia",
+          "name": "Belasyse's brigade, at Colston's Mount",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Sir John Belasyse"
+          },
+          "units": [
+            {
+              "unit": "tkeo-pike",
+              "name": "Belasyse's brigade, pikes"
+            },
+            {
+              "unit": "tkeo-musket",
+              "name": "Belasyse's brigade, musketeers (1)"
+            },
+            {
+              "unit": "tkeo-musket",
+              "name": "Belasyse's brigade, musketeers (2)"
+            }
+          ]
+        },
+        {
+          "type": "tkeo-battalia",
+          "name": "Wentworth's brigade, between the forts",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Colonel Henry Wentworth"
+          },
+          "units": [
+            {
+              "unit": "tkeo-pike",
+              "name": "Wentworth's brigade, pikes"
+            },
+            {
+              "unit": "tkeo-musket",
+              "name": "Wentworth's brigade, musketeers (1)"
+            },
+            {
+              "unit": "tkeo-musket",
+              "name": "Wentworth's brigade, musketeers (2)"
+            },
+            {
+              "unit": "tkeo-storming",
+              "name": "The party that pulled down the wall",
+              "options": [
+                "grenades-storming"
+              ]
+            },
+            {
+              "unit": "tkeo-dragoons",
+              "name": "Colonel Henry Washington's dragoons"
+            }
+          ]
+        },
+        {
+          "type": "tkeo-battalia",
+          "name": "The horse",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "The horse's commander"
+          },
+          "units": [
+            {
+              "unit": "tkeo-cavalry",
+              "name": "Colonel Arthur Aston's Regiment"
+            },
+            {
+              "unit": "tkeo-cavalry",
+              "name": "The Oxford horse (2)"
+            },
+            {
+              "unit": "tkeo-cavalry",
+              "name": "The Oxford horse (3)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bristol-1643-cornish",
+      "nationId": "cornish-1643",
+      "name": "Prince Maurice's Cornish",
+      "side": "Royalist",
+      "flag": "/flags/royal-standard-england-1603.svg",
+      "summary": "The Cornish foot, facing the stronger southern defences, who would have preferred a formal siege. They attacked at three in the morning, before the signal, in three columns, rolling carts into the ditch to fill it; it was too deep, and they were driven back with heavy loss, all three column commanders killed.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. Each column is a Cornish pike block with its musketeers.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Hopton, still recovering from the explosion after Lansdown, was not in command: Prince Maurice led the Cornish, and rolls for his rating.",
+        "Rupert sent for the Cornish to reinforce the northern attack late in the day."
+      ],
+      "command": [
+        {
+          "unit": "tkco-overall",
+          "variant": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "name": "Prince Maurice"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkco-battalia",
+          "name": "Slanning's column",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Sir Nicholas Slanning"
+          },
+          "units": [
+            {
+              "unit": "tkco-pike",
+              "name": "Slanning's column, pikes"
+            },
+            {
+              "unit": "tkco-musket",
+              "name": "Slanning's column, musketeers"
+            },
+            {
+              "unit": "tkco-storming",
+              "name": "Slanning's men with faggots and ladders",
+              "options": [
+                "small-storming"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tkco-battalia",
+          "name": "Trevanion's column",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "John Trevanion"
+          },
+          "units": [
+            {
+              "unit": "tkco-pike",
+              "name": "Trevanion's column, pikes"
+            },
+            {
+              "unit": "tkco-musket",
+              "name": "Trevanion's column, musketeers"
+            },
+            {
+              "unit": "tkco-storming",
+              "name": "Trevanion's men with faggots and ladders",
+              "options": [
+                "small-storming"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tkco-battalia",
+          "name": "Buck's column",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Colonel Brutus Buck"
+          },
+          "units": [
+            {
+              "unit": "tkco-pike",
+              "name": "Buck's column, pikes"
+            },
+            {
+              "unit": "tkco-musket",
+              "name": "Buck's column, musketeers"
+            },
+            {
+              "unit": "tkco-medium-gun",
+              "name": "The Cornish guns"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bristol-1643-parliamentarian",
+      "nationId": "waller",
+      "name": "The Garrison of Bristol",
+      "side": "Parliamentarian",
+      "period": "1643",
+      "flag": "/flags/parliament.svg",
+      "summary": "Bristol's garrison under Colonel Nathaniel Fiennes, 1,500 foot and 300 horse with some poorly armed town militia, far too few for its five miles of walls and forts. They beat off the Cornish and two of the northern brigades; when Wentworth's men broke in, Fiennes's horse charged them and shied away from their fire-pikes, and after two hours' fighting at the Frome Gate Fiennes asked for terms.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. About 300 foot or 300 horse are a unit.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Fiennes led his horse against Wentworth's men himself; its battalia commander stands for him, for him to give it orders as the army's commander.",
+        "Bristol had been the base of Waller's army, and its garrison is on his list. Wikipedia gives it a hundred guns: the forts' and walls' guns stand for them."
+      ],
+      "command": [
+        {
+          "unit": "tkwa-overall",
+          "variant": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "name": "Nathaniel Fiennes"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkwa-battalia",
+          "name": "The northern forts",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "The forts' commander"
+          },
+          "units": [
+            {
+              "unit": "tkwa-commanded",
+              "name": "The garrison of Prior's Hill Fort"
+            },
+            {
+              "unit": "tkwa-commanded",
+              "name": "The garrison of Brandon Hill and Windmill Hill"
+            },
+            {
+              "unit": "tkwa-heavy-gun",
+              "name": "The guns of the forts"
+            }
+          ]
+        },
+        {
+          "type": "tkwa-battalia",
+          "name": "The inner defences",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "The inner defences' commander"
+          },
+          "units": [
+            {
+              "unit": "tkwa-commanded",
+              "name": "The defenders of the Essex Work and the Frome Gate"
+            },
+            {
+              "unit": "tkwa-siege",
+              "name": "The great guns on the walls"
+            }
+          ]
+        },
+        {
+          "type": "tkwa-battalia",
+          "name": "The southern defences",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "The defences' commander"
+          },
+          "units": [
+            {
+              "unit": "tkwa-pike",
+              "name": "Fiennes's foot, pikes"
+            },
+            {
+              "unit": "tkwa-musket",
+              "name": "Fiennes's foot, musketeers (1)"
+            },
+            {
+              "unit": "tkwa-musket",
+              "name": "Fiennes's foot, musketeers (2)"
+            },
+            {
+              "unit": "tkwa-pike",
+              "name": "The town militia, pikes"
+            },
+            {
+              "unit": "tkwa-musket",
+              "name": "The town militia, musketeers"
+            },
+            {
+              "unit": "tkwa-medium-gun",
+              "name": "The guns facing the Cornish"
+            }
+          ]
+        },
+        {
+          "type": "tkwa-battalia",
+          "name": "The horse",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Under Fiennes himself"
+          },
+          "units": [
+            {
+              "unit": "tkwa-horse",
+              "name": "Fiennes's horse"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

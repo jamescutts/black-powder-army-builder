@@ -23,6 +23,34 @@ export const battleStrengths: Record<string, SideStrength[]> = {
     { label: "Royalist", men: "15,000", guns: "20" },
     { label: "Parliamentarian", men: "14,700", guns: "30" },
   ],
+  newburn: [
+    { label: "Covenanter", men: "20,000" },
+    { label: "English", men: "5,000", guns: "8" },
+  ],
+  "bristol-1643": [
+    { label: "Royalist", men: "10,500", guns: "20" },
+    { label: "Parliamentarian", men: "1,800", guns: "100", extra: "and some town militia" },
+  ],
+  "gloucester-1643": [
+    { label: "Royalist", men: "15,650+" },
+    { label: "Parliamentarian", men: "1,500", extra: "and Essex's relief army of 15,000" },
+  ],
+  lostwithiel: [
+    { label: "Royalist", men: "19,000" },
+    { label: "Parliamentarian", men: "9,500" },
+  ],
+  langport: [
+    { label: "Royalist", men: "7,000" },
+    { label: "Parliamentarian", men: "10,000" },
+  ],
+  "rowton-heath": [
+    { label: "Royalist", men: "3,500 horse", extra: "and some foot" },
+    { label: "Parliamentarian", men: "3,850", extra: "3,350 horse and 500 musketeers" },
+  ],
+  "stow-on-the-wold": [
+    { label: "Royalist", men: "3,500" },
+    { label: "Parliamentarian", men: "3,100" },
+  ],
   "powick-bridge": [
     { label: "Royalist", men: "1,000 horse and dragoons" },
     { label: "Parliamentarian", men: "1,000 horse and dragoons" },

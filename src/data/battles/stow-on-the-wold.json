@@ -1,0 +1,236 @@
+{
+  "id": "stow-on-the-wold",
+  "name": "Stow-on-the-Wold",
+  "date": "21 March 1646",
+  "campaign": "british-civil-wars",
+  "sides": {
+    "Royalist": {
+      "commander": "Lord Astley"
+    },
+    "Parliamentarian": {
+      "commander": "Sir William Brereton"
+    }
+  },
+  "summary": "In the last winter of the war Lord Astley went round the garrisons of the West Midlands to raise an army to relieve Oxford, and by March 1646 had 3,000 men at Bridgnorth. With Morgan and Birch waiting in the Cotswolds and Brereton, freed by the fall of Chester, pressing behind, Astley feinted towards Brereton, then crossed the Avon and slipped past Morgan's flank towards Stow. Morgan harassed his rearguard until Birch and Brereton came up, and Astley made his last stand on a hill near Donnington. Attacked before dawn on 21 March, the Royalists twice beat Morgan back, but Birch charged home in front, and they fought a running retreat into Stow until they surrendered. Sitting on a drum, Astley told his captors that they had done their work and might go play, unless they fell out among themselves.",
+  "sources": [
+    {
+      "label": "Battle of Stow-on-the-Wold (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Stow-on-the-Wold"
+    }
+  ],
+  "forces": [
+    {
+      "id": "stow-on-the-wold-royalist",
+      "nationId": "late-oxford",
+      "name": "Lord Astley's Army",
+      "side": "Royalist",
+      "flag": "/flags/royal-standard-england-1603.svg",
+      "summary": "The last Royalist field army, 3,000 men gathered from the garrisons of the West Midlands to relieve Oxford, more than half of them 'reformado' officers whose regiments no longer existed. Astley outmanoeuvred Morgan and got as far as Donnington, where, surrounded, he made his last stand on a low hill and fought a running retreat into the streets of Stow before it surrendered.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. About 750 foot are a pike block with its two sleeves of musketeers, and about 250 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Sir Charles Lucas, taken with Astley, leads the foot here; Wikipedia gives him no command.",
+        "The book's Tough Fighters stand for the reformado officers who filled the ranks."
+      ],
+      "command": [
+        {
+          "unit": "tklo-overall",
+          "variant": "Lord Jacob Astley (Command Rating 9)",
+          "name": "Lord Astley"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tklo-battalia",
+          "name": "The foot on the hill",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Sir Charles Lucas"
+          },
+          "units": [
+            {
+              "unit": "tklo-pike",
+              "name": "The garrison foot (1), pikes",
+              "options": [
+                "tough-fighters-pike"
+              ]
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "The garrison foot (1), musketeers (1)"
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "The garrison foot (1), musketeers (2)"
+            },
+            {
+              "unit": "tklo-pike",
+              "name": "The garrison foot (2), pikes"
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "The garrison foot (2), musketeers (1)"
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "The garrison foot (2), musketeers (2)"
+            },
+            {
+              "unit": "tklo-pike",
+              "name": "The garrison foot (3), pikes"
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "The garrison foot (3), musketeers (1)"
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "The garrison foot (3), musketeers (2)"
+            }
+          ]
+        },
+        {
+          "type": "tklo-battalia",
+          "name": "The rearguard",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Richard Mustoe"
+          },
+          "units": [
+            {
+              "unit": "tklo-pike",
+              "name": "The rearguard's foot, pikes"
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "The rearguard's foot, musketeers (1)"
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "The rearguard's foot, musketeers (2)"
+            },
+            {
+              "unit": "tklo-cavalry",
+              "name": "The horse (1)"
+            },
+            {
+              "unit": "tklo-cavalry",
+              "name": "The horse (2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stow-on-the-wold-parliamentarian",
+      "nationId": "new-model-army",
+      "name": "Morgan's, Birch's and Brereton's Forces",
+      "side": "Parliamentarian",
+      "period": "early",
+      "flag": "/flags/parliament.svg",
+      "summary": "The Parliamentarian garrisons that closed on Astley: Colonel Thomas Morgan's from Gloucester, Colonel John Birch's from Hereford, and Sir William Brereton's army, freed by the fall of Chester. Morgan attacked two hours before dawn with 200 firelocks and 400 horse and was twice beaten back; then Birch charged home in front, his horse shot under him, and the Royalist ring broke.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. About 400 horse or 400 foot are a unit, and a body of about 800 foot a pike block with its two sleeves of musketeers.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Brereton commanded his own army; its battalia commander stands for him, for him to give it orders as the army's commander.",
+        "The book has no list for Parliament's garrison forces of 1646; they are on the New Model Army's, their foot Newly Raised and Militia."
+      ],
+      "missing": [
+        {
+          "name": "Charles Fleetwood's dragoons",
+          "reason": "waiting between Stow and Oxford, who cut down the Royalists who broke through"
+        }
+      ],
+      "command": [
+        {
+          "unit": "tknm-overall",
+          "variant": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "name": "Sir William Brereton"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tknm-battalia",
+          "name": "Morgan's force, in the rear",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Colonel Thomas Morgan"
+          },
+          "units": [
+            {
+              "unit": "tknm-commanded",
+              "name": "Morgan's 200 firelocks",
+              "options": [
+                "firelocks-commanded"
+              ]
+            },
+            {
+              "unit": "tknm-horse",
+              "name": "Morgan's horse"
+            }
+          ]
+        },
+        {
+          "type": "tknm-battalia",
+          "name": "Birch's force, in front",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Colonel John Birch"
+          },
+          "units": [
+            {
+              "unit": "tknm-horse",
+              "name": "Birch's Regiment"
+            },
+            {
+              "unit": "tknm-new-pike",
+              "name": "Birch's foot, pikes"
+            },
+            {
+              "unit": "tknm-new-musket",
+              "name": "Birch's foot, musketeers (1)"
+            },
+            {
+              "unit": "tknm-new-musket",
+              "name": "Birch's foot, musketeers (2)"
+            }
+          ]
+        },
+        {
+          "type": "tknm-battalia",
+          "name": "Brereton's army",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Under Brereton himself"
+          },
+          "units": [
+            {
+              "unit": "tknm-new-pike",
+              "name": "Brereton's foot (1), pikes"
+            },
+            {
+              "unit": "tknm-new-musket",
+              "name": "Brereton's foot (1), musketeers (1)"
+            },
+            {
+              "unit": "tknm-new-musket",
+              "name": "Brereton's foot (1), musketeers (2)"
+            },
+            {
+              "unit": "tknm-new-pike",
+              "name": "Brereton's foot (2), pikes"
+            },
+            {
+              "unit": "tknm-new-musket",
+              "name": "Brereton's foot (2), musketeers (1)"
+            },
+            {
+              "unit": "tknm-new-musket",
+              "name": "Brereton's foot (2), musketeers (2)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

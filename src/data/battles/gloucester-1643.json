@@ -1,0 +1,263 @@
+{
+  "id": "gloucester-1643",
+  "name": "Siege of Gloucester",
+  "date": "10 August – 5 September 1643",
+  "campaign": "british-civil-wars",
+  "sides": {
+    "Royalist": {
+      "commander": "Charles I"
+    },
+    "Parliamentarian": {
+      "commander": "Edward Massey"
+    }
+  },
+  "summary": "After taking Bristol the king turned on Gloucester, the last Parliamentarian stronghold in the Severn valley, expecting it to surrender. The garrison of 1,500 under Colonel Edward Massey refused, burned the suburbs, and was besieged by an army of 6,000 foot and 2,500 horse. The Royalist guns made a breach but ran short of powder, attempts to cross the moat were beaten back, and Massey's men raided the trenches again and again, disabling guns and taking prisoners. The Royalists turned to mining, but before the mine was ready the Earl of Essex marched from London with 15,000 men, including the London Trained Bands, and on 5 September the king raised the siege. The race back to London that followed ended at Newbury.",
+  "sources": [
+    {
+      "label": "Siege of Gloucester (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Gloucester"
+    }
+  ],
+  "forces": [
+    {
+      "id": "gloucester-1643-royalist",
+      "nationId": "early-oxford",
+      "name": "The King's Army",
+      "side": "Royalist",
+      "flag": "/flags/royal-standard-england-1603.svg",
+      "summary": "The army the king brought to Gloucester after Bristol, some 6,000 foot and 2,500 horse, expecting the city to surrender. Lord Forth's men dug in to the south, Astley's to the east and Vavasour's Welsh and Herefordshire forces to the north; their guns ran out of powder before they could make a breach, and their miners were still at work when Essex came.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A body of about 1,200 foot is a pike block with its two sleeves of musketeers, and about 600 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Lord Forth had overall command of the siege; the king, who came and went, is the army's commander here.",
+        "The siege had no battle: for a game, the garrison's sallies against the Royalist guns and trenches are the fighting there was."
+      ],
+      "command": [
+        {
+          "unit": "tkeo-overall",
+          "variant": "King Charles I (Command Rating 8)",
+          "name": "Charles I"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkeo-battalia",
+          "name": "Lord Forth's leaguer, south of the city",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Earl of Forth"
+          },
+          "units": [
+            {
+              "unit": "tkeo-pike",
+              "name": "The Oxford foot at Gaudy Green (1), pikes"
+            },
+            {
+              "unit": "tkeo-musket",
+              "name": "The Oxford foot at Gaudy Green (1), musketeers (1)"
+            },
+            {
+              "unit": "tkeo-musket",
+              "name": "The Oxford foot at Gaudy Green (1), musketeers (2)"
+            },
+            {
+              "unit": "tkeo-pike",
+              "name": "The Oxford foot at Gaudy Green (2), pikes"
+            },
+            {
+              "unit": "tkeo-musket",
+              "name": "The Oxford foot at Gaudy Green (2), musketeers (1)"
+            },
+            {
+              "unit": "tkeo-musket",
+              "name": "The Oxford foot at Gaudy Green (2), musketeers (2)"
+            },
+            {
+              "unit": "tkeo-siege",
+              "name": "The larger guns on Gaudy Green"
+            }
+          ]
+        },
+        {
+          "type": "tkeo-battalia",
+          "name": "Astley's lines, east of the city",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Sir Jacob Astley"
+          },
+          "units": [
+            {
+              "unit": "tkeo-pike",
+              "name": "Astley's foot, pikes"
+            },
+            {
+              "unit": "tkeo-musket",
+              "name": "Astley's foot, musketeers (1)"
+            },
+            {
+              "unit": "tkeo-musket",
+              "name": "Astley's foot, musketeers (2)"
+            },
+            {
+              "unit": "tkeo-medium-gun",
+              "name": "The two 6-pounders opposite the east gate"
+            }
+          ]
+        },
+        {
+          "type": "tkeo-battalia",
+          "name": "Vavasour's forces at Kingsholm",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Sir William Vavasour"
+          },
+          "units": [
+            {
+              "unit": "tkeo-pike",
+              "name": "Vavasour's Herefordshire and Worcester foot, pikes"
+            },
+            {
+              "unit": "tkeo-musket",
+              "name": "Vavasour's Herefordshire and Worcester foot, musketeers (1)"
+            },
+            {
+              "unit": "tkeo-musket",
+              "name": "Vavasour's Herefordshire and Worcester foot, musketeers (2)"
+            },
+            {
+              "unit": "tkeo-commanded",
+              "name": "The 450 musketeers from Bristol"
+            },
+            {
+              "unit": "tkeo-medium-gun",
+              "name": "Vavasour's four guns"
+            }
+          ]
+        },
+        {
+          "type": "tkeo-battalia",
+          "name": "The horse",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "The horse's commander"
+          },
+          "units": [
+            {
+              "unit": "tkeo-cavalry",
+              "name": "The king's horse (1)"
+            },
+            {
+              "unit": "tkeo-cavalry",
+              "name": "The king's horse (2)"
+            },
+            {
+              "unit": "tkeo-cavalry",
+              "name": "The king's horse (3)"
+            },
+            {
+              "unit": "tkeo-cavalry",
+              "name": "The king's horse (4)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloucester-1643-parliamentarian",
+      "nationId": "essex",
+      "name": "The Garrison of Gloucester",
+      "side": "Parliamentarian",
+      "period": "early",
+      "flag": "/flags/parliament.svg",
+      "summary": "Colonel Edward Massey's garrison of about 1,500: the Earl of Stamford's regiment, the city's Town Regiment, a company of trained band, 100 dragoons and a troop of horse, with a dozen guns. It answered the king's summons insolently, burned its own suburbs, and spent the siege raiding the Royalist trenches and batteries.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A regiment of about 600 foot is a pike block with its two sleeves of musketeers.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Massey led the garrison himself; its battalia commander stands for him, for him to give it orders as the army's commander.",
+        "The book has no list for Massey's garrison; it is on the list for Essex's army, which relieved it.",
+        "Essex's relief army of 15,000 ended the siege without a battle on 5 September."
+      ],
+      "command": [
+        {
+          "unit": "tkes-overall",
+          "variant": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "name": "Edward Massey"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkes-battalia",
+          "name": "The garrison",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Under Massey himself"
+          },
+          "units": [
+            {
+              "unit": "tkes-pike",
+              "name": "The Earl of Stamford's Regiment, pikes"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "The Earl of Stamford's Regiment, musketeers (1)"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "The Earl of Stamford's Regiment, musketeers (2)"
+            },
+            {
+              "unit": "tkes-pike",
+              "name": "The Town Regiment, pikes"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "The Town Regiment, musketeers (1)"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "The Town Regiment, musketeers (2)"
+            },
+            {
+              "unit": "tkes-tb-pike",
+              "name": "The trained band company, pikes"
+            },
+            {
+              "unit": "tkes-tb-musket",
+              "name": "The trained band company, musketeers"
+            },
+            {
+              "unit": "tkes-light-gun",
+              "name": "The city's guns (1)"
+            },
+            {
+              "unit": "tkes-medium-gun",
+              "name": "The city's guns (2)"
+            }
+          ]
+        },
+        {
+          "type": "tkes-battalia",
+          "name": "The raiding parties",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "The raids' commander"
+          },
+          "units": [
+            {
+              "unit": "tkes-commanded",
+              "name": "Stamford's musketeers sallying from the north gate"
+            },
+            {
+              "unit": "tkes-dragoons",
+              "name": "The hundred dragoons"
+            },
+            {
+              "unit": "tkes-horse",
+              "name": "The troop of horse"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

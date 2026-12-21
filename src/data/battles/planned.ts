@@ -726,8 +726,6 @@ export const losecoatField = planned("losecoat-field", "Losecoat Field", "12 Mar
 // The British Civil Wars, from To Kill a King
 const BCW = "british-civil-wars";
 
-export const newburn = planned("newburn", "Newburn", "28 August 1640", BCW,
-  "In the second Bishops' War Alexander Leslie's Covenanters marched into England and came to the Tyne at Newburn, where Lord Conway held the fords with a few thousand of the king's ill-paid levies. Scots guns on the high ground north of the river drove the English from their breastworks, the Scots crossed the ford at low tide, and Conway's army fell back past Newcastle, which the Scots occupied. Charles had to call the parliament that would make war on him.");
 
 
 
@@ -738,20 +736,6 @@ export const newburn = planned("newburn", "Newburn", "28 August 1640", BCW,
 
 
 
-export const bristol1643 = planned("bristol-1643", "Storming of Bristol", "23\u201326 July 1643", BCW,
-  "Prince Rupert and his brother Maurice stormed England's second city. The Cornish lost many men and their best officers attacking the walls in the south, but on the west side Colonel Wentworth's brigade and Washington's dragoons broke through the wall between the forts, and Nathaniel Fiennes surrendered the city with its guns and the ships in its harbour.");
-
-export const gloucester1643 = planned("gloucester-1643", "Siege of Gloucester", "10 August \u2013 5 September 1643", BCW,
-  "After Bristol, Charles laid siege to Gloucester himself, the last Parliamentarian town on the Severn. Edward Massey's garrison of 1,500 held out for a month against bombardment and mining, until the Earl of Essex marched across England with the London trained bands and the king drew off before him.");
-
-
-
-
-
-
-
-export const lostwithiel = planned("lostwithiel", "Lostwithiel", "21 August \u2013 2 September 1644", BCW,
-  "The Earl of Essex marched into Cornwall to cut it off from the king, who followed with his army and penned him in the valley of the Fowey round Lostwithiel. Essex's horse broke out through the Royalist lines at night; Essex himself escaped by boat from Fowey; and Skippon, left with the foot, surrendered with its guns and arms on 2 September, his men allowed to march away.");
 
 
 
@@ -760,16 +744,18 @@ export const lostwithiel = planned("lostwithiel", "Lostwithiel", "21 August \u20
 
 
 
-export const langport = planned("langport", "Langport", "10 July 1645", BCW,
-  "After Naseby Fairfax marched west to find Goring's army, the king's last in the field, holding a ford over a brook below Langport. The New Model's guns silenced the Royalist ones, Rainsborough's musketeers cleared the Welsh foot from the hedges, and Fairfax's horse charged up the narrow lane through the ford and broke Goring's at the top; Goring's army broke and fled through the burning town.");
 
 
 
-export const rowtonHeath = planned("rowton-heath", "Rowton Heath", "24 September 1645", BCW,
-  "The king brought what horse he had left to relieve Chester. Sydenham Poyntz's Parliamentarian horse, following them, attacked Sir Marmaduke Langdale's on Rowton Heath; after a first check, musketeers sent out from the siege lines helped Poyntz, and Langdale's men broke. Charles watched the rout from the city walls.");
 
-export const stowOnTheWold = planned("stow-on-the-wold", "Stow-on-the-Wold", "21 March 1646", BCW,
-  "The last battle of the first war: Lord Astley, bringing 3,000 men from Wales and the Marches to the king at Oxford, was caught on the Cotswolds by Brereton and Morgan. His horse were beaten and his foot surrounded in the town; sitting on a drum, he told his captors they had done their work and might go play, unless they would fall out among themselves.");
+
+
+
+
+
+
+
+
 
 export const benburb = planned("benburb", "Benburb", "5 June 1646", BCW,
   "Owen Roe O'Neill's Ulster army of the Irish Confederation met Major-General Robert Monro's Scots near Benburb on the Blackwater. Monro's horse could not break O'Neill's pike and shot, and then the Irish foot advanced and drove the tired Scots back into a loop of the river at push of pike; between 2,000 and 3,000 of them were killed or wounded, for some 300 of the Irish.");

@@ -1,0 +1,245 @@
+{
+  "id": "rowton-heath",
+  "name": "Rowton Heath",
+  "date": "24 September 1645",
+  "campaign": "british-civil-wars",
+  "sides": {
+    "Royalist": {
+      "commander": "Sir Marmaduke Langdale"
+    },
+    "Parliamentarian": {
+      "commander": "Sydnam Poyntz"
+    }
+  },
+  "summary": "After Naseby the king tried to reach Montrose in Scotland, and in September turned instead to save Chester, his last port for Ireland, where the Parliamentarian besiegers had broken into the suburbs. He rode into the city with part of his horse, while Langdale with 3,000 more crossed the Dee to take the besiegers from behind. But Sydnam Poyntz's horse, which had been following the king, came up from Whitchurch. Langdale beat off his first attack at Miller's Heath in the morning and sent for help; none came for six hours, while the besiegers sent Poyntz horse and musketeers. A sortie from Chester was stopped on Hoole Heath, and in the afternoon Poyntz attacked Langdale at Rowton Heath, outflanked him, and broke him, with the musketeers firing into the Royalist rear. The king, who watched from the city walls, left Chester the next day.",
+  "sources": [
+    {
+      "label": "Battle of Rowton Heath (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Rowton_Heath"
+    }
+  ],
+  "forces": [
+    {
+      "id": "rowton-heath-langdale",
+      "nationId": "late-oxford",
+      "name": "Sir Marmaduke Langdale's Horse",
+      "side": "Royalist",
+      "flag": "/flags/royal-standard-england-1603.svg",
+      "summary": "The king's horse, 3,000 of them outside Chester under Sir Marmaduke Langdale: his own Northern Horse, and Sir William Vaughan's brigade. Experienced but worn down and dispirited, they beat off Poyntz's first attack at Miller's Heath in the morning, then waited six hours for help from Chester that never came, and were broken at Rowton Heath with Parliamentarian musketeers firing into their rear.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. About 500 horse are a unit.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Langdale commanded the Northern Horse himself; its battalia commander stands for him, for him to give it orders as the army's commander."
+      ],
+      "command": [
+        {
+          "unit": "tklo-overall",
+          "variant": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "name": "Sir Marmaduke Langdale"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tklo-battalia",
+          "name": "The Northern Horse",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Under Langdale himself"
+          },
+          "units": [
+            {
+              "unit": "tklo-cavalry",
+              "name": "The Northern Horse (1)",
+              "options": [
+                "gallopers-cavalry"
+              ]
+            },
+            {
+              "unit": "tklo-cavalry",
+              "name": "The Northern Horse (2)",
+              "options": [
+                "gallopers-cavalry"
+              ]
+            },
+            {
+              "unit": "tklo-dragoons",
+              "name": "The dragoons who lined the hedges at Miller's Heath"
+            }
+          ]
+        },
+        {
+          "type": "tklo-battalia",
+          "name": "Vaughan's brigade",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Sir William Vaughan"
+          },
+          "units": [
+            {
+              "unit": "tklo-cavalry",
+              "name": "Sir William Vaughan's brigade (1)"
+            },
+            {
+              "unit": "tklo-cavalry",
+              "name": "Sir William Vaughan's brigade (2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rowton-heath-gerard",
+      "nationId": "late-oxford",
+      "name": "Lord Gerard's Sortie from Chester",
+      "side": "Royalist",
+      "flag": "/flags/royal-standard-england-1603.svg",
+      "summary": "The force that went out of Chester to help Langdale: Lord Gerard's brigade, the King's Life Guard under Lord Bernard Stewart, and 500 foot. It was stopped on Hoole Heath by a smaller Parliamentarian detachment, Stewart was killed, and it never reached Langdale. The king watched from the walls.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. About 500 horse or foot are a unit.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Gerard's sortie and Langdale's horse never met: fight its clash on Hoole Heath as a side action, or bring it on to Rowton Heath only if it gets past."
+      ],
+      "command": [
+        {
+          "unit": "tklo-overall",
+          "variant": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "name": "Lord Gerard"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tklo-battalia",
+          "name": "Gerard's brigade",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Under Gerard himself"
+          },
+          "units": [
+            {
+              "unit": "tklo-cavalry",
+              "name": "Lord Gerard's brigade"
+            },
+            {
+              "unit": "tklo-cavalry",
+              "name": "The King's Life Guard",
+              "options": [
+                "kings-guard-cavalry"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tklo-battalia",
+          "name": "The foot from Chester",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "The foot's commander"
+          },
+          "units": [
+            {
+              "unit": "tklo-commanded",
+              "name": "The 500 foot",
+              "options": [
+                "large-commanded"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rowton-heath-parliamentarian",
+      "nationId": "new-model-army",
+      "name": "Sydnam Poyntz's Army",
+      "side": "Parliamentarian",
+      "period": "early",
+      "flag": "/flags/parliament.svg",
+      "summary": "The Northern Association's horse under Sydnam Poyntz, 3,000 of them, sent to follow the king, joined in the afternoon by 350 horse and 400 musketeers from the siege of Chester under Colonels Michael Jones and John Booth. Its musketeers opened the attack with a volley and then fired into the Royalist rear as Poyntz's horse went round their flanks.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. About 500 horse or 400 musketeers are a unit.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Poyntz's Northern Association horse are on the New Model Army's list, as the book has none for them.",
+        "Jones and Booth came up in the afternoon: bring them on for the fight at Rowton Heath."
+      ],
+      "command": [
+        {
+          "unit": "tknm-overall",
+          "variant": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "name": "Sydnam Poyntz"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tknm-battalia",
+          "name": "Poyntz's horse",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Under Poyntz himself"
+          },
+          "units": [
+            {
+              "unit": "tknm-horse",
+              "name": "Poyntz's horse (1)"
+            },
+            {
+              "unit": "tknm-horse",
+              "name": "Poyntz's horse (2)"
+            },
+            {
+              "unit": "tknm-horse",
+              "name": "Poyntz's horse (3)"
+            },
+            {
+              "unit": "tknm-horse",
+              "name": "Poyntz's horse (4)"
+            },
+            {
+              "unit": "tknm-horse",
+              "name": "Poyntz's horse (5)"
+            },
+            {
+              "unit": "tknm-horse",
+              "name": "Poyntz's horse (6)"
+            }
+          ]
+        },
+        {
+          "type": "tknm-battalia",
+          "name": "The force from the siege of Chester",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Colonel Michael Jones"
+          },
+          "units": [
+            {
+              "unit": "tknm-horse",
+              "name": "Jones's and Booth's horse"
+            },
+            {
+              "unit": "tknm-commanded",
+              "name": "The 400 musketeers"
+            }
+          ]
+        },
+        {
+          "type": "tknm-battalia",
+          "name": "The detachment on Hoole Heath",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "The detachment's commander"
+          },
+          "units": [
+            {
+              "unit": "tknm-horse",
+              "name": "The 200 horse sent against Gerard"
+            },
+            {
+              "unit": "tknm-commanded",
+              "name": "The 200 foot sent against Gerard"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

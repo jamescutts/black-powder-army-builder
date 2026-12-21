@@ -85,6 +85,13 @@ import chalgroveField from "./chalgrove-field.json";
 import winceby from "./winceby.json";
 import nantwich from "./nantwich.json";
 import newbury1644 from "./newbury-1644.json";
+import newburn from "./newburn.json";
+import bristol1643 from "./bristol-1643.json";
+import gloucester1643 from "./gloucester-1643.json";
+import lostwithiel from "./lostwithiel.json";
+import langport from "./langport.json";
+import rowtonHeath from "./rowton-heath.json";
+import stowOnTheWold from "./stow-on-the-wold.json";
 import towton from "./towton.json";
 import barnet from "./barnet.json";
 import tewkesbury from "./tewkesbury.json";
@@ -375,13 +382,6 @@ import {
   camlann,
   wakefield,
   losecoatField,
-  newburn,
-  bristol1643,
-  gloucester1643,
-  lostwithiel,
-  langport,
-  rowtonHeath,
-  stowOnTheWold,
   benburb,
   dungansHill,
   stFagans,
@@ -1059,7 +1059,7 @@ const allBattles: HistoricalBattle[] = [
   bosworth as HistoricalBattle,
   stokeField as HistoricalBattle,
   // The British Civil Wars
-  newburn,
+  newburn as HistoricalBattle,
   powickBridge as HistoricalBattle,
   edgehill as HistoricalBattle,
   braddockDown as HistoricalBattle,
@@ -1069,15 +1069,15 @@ const allBattles: HistoricalBattle[] = [
   adwaltonMoor as HistoricalBattle,
   lansdown as HistoricalBattle,
   roundwayDown as HistoricalBattle,
-  bristol1643,
-  gloucester1643,
+  bristol1643 as HistoricalBattle,
+  gloucester1643 as HistoricalBattle,
   newbury1643 as HistoricalBattle,
   winceby as HistoricalBattle,
   nantwich as HistoricalBattle,
   cheriton as HistoricalBattle,
   cropredyBridge as HistoricalBattle,
   marstonMoor as HistoricalBattle,
-  lostwithiel,
+  lostwithiel as HistoricalBattle,
   tippermuir as HistoricalBattle,
   aberdeen1644 as HistoricalBattle,
   newbury1644 as HistoricalBattle,
@@ -1085,11 +1085,11 @@ const allBattles: HistoricalBattle[] = [
   auldearn as HistoricalBattle,
   naseby as HistoricalBattle,
   alford as HistoricalBattle,
-  langport,
+  langport as HistoricalBattle,
   kilsyth as HistoricalBattle,
   philiphaugh as HistoricalBattle,
-  rowtonHeath,
-  stowOnTheWold,
+  rowtonHeath as HistoricalBattle,
+  stowOnTheWold as HistoricalBattle,
   benburb,
   dungansHill,
   stFagans,
