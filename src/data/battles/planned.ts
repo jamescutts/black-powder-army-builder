@@ -722,3 +722,174 @@ export const wakefield = planned("wakefield", "Wakefield", "29 December 1460", W
   "York, recognised as Henry's heir, went north against the Lancastrians gathering in Yorkshire and kept Christmas at Wakefield. Later accounts have him come out of Sandal Castle to fight a much larger army for reasons no one can explain; the earliest say he and his men were ambushed, probably as they left Wakefield for York. York was killed, his son Rutland cut down by Lord Clifford, and Salisbury beheaded at Pontefract. York's head was set on Micklegate Bar in a paper crown.");
 export const losecoatField = planned("losecoat-field", "Losecoat Field", "12 March 1470", WOR,
   "Sir Robert Welles's Lincolnshire rising, stirred up by Warwick and Clarence, was broken in moments by Edward's guns at Empingham. The rebels threw away their coats in the rout to hide whose livery they wore, it is said, and evidence of Warwick's part in it was found on the field, sending him and Clarence into exile in France.");
+
+// The British Civil Wars, from To Kill a King
+const BCW = "british-civil-wars";
+
+export const newburn = planned("newburn", "Newburn", "28 August 1640", BCW,
+  "In the second Bishops' War Alexander Leslie's Covenanters marched into England and came to the Tyne at Newburn, where Lord Conway held the fords with a few thousand of the king's ill-paid levies. Scots guns on the high ground north of the river drove the English from their breastworks, the Scots crossed the ford at low tide, and Conway's army fell back past Newcastle, which the Scots occupied. Charles had to call the parliament that would make war on him.");
+
+export const powickBridge = planned("powick-bridge", "Powick Bridge", "23 September 1642", BCW,
+  "The first real fight of the war, a month before Edgehill: Parliamentarian horse under Colonel John Brown, crossing the Teme to cut off a convoy of silver bound for the king, ran into Prince Rupert's troopers resting in a field by Powick Bridge. Rupert charged before either side was ready and drove them back across the bridge in a rout, which made his name.");
+
+export const edgehill = planned("edgehill", "Edgehill", "23 October 1642", BCW,
+  "The first pitched battle of the war, fought below the Edgehill escarpment as Essex caught the king's army marching on London. Rupert's cavalry swept away the Parliamentarian horse on both wings and rode on to plunder the baggage, while in the centre Balfour's and Stapleton's horse broke into the Royalist foot, the Earl of Lindsey was mortally wounded and the royal standard was taken and retaken. Night ended a drawn fight, and the king's road to London stayed open.");
+edgehill.art = {
+  "src": "/art/landseer-eve-of-edgehill-960.jpg",
+  "title": "The Eve of the Battle of Edge Hill, 1642",
+  "artist": "Charles Landseer",
+  "date": "1845",
+  "page": "https://commons.wikimedia.org/wiki/File:Charles_Landseer_-_The_Eve_of_the_Battle_of_Edge_Hill,_1642_-_Google_Art_Project.jpg"
+};
+
+export const braddockDown = planned("braddock-down", "Braddock Down", "19 January 1643", BCW,
+  "Sir Ralph Hopton's Cornish army met the Scots professional Ruthven near Liskeard. After two hours of long-range musketry Hopton unmasked his two hidden light guns and sent Sir Bevil Grenville's Cornish foot charging across the down; Ruthven's newly raised men fired one volley and fled.");
+
+export const hoptonHeath = planned("hopton-heath", "Hopton Heath", "19 March 1643", BCW,
+  "Sir John Gell and Sir William Brereton, joining forces to take Stafford, were attacked on the heath outside it by the Earl of Northampton's horse. The Royalist charges took Gell's heavy gun, 'Roaring Meg', and broke his horse, but Northampton was unhorsed and killed when he refused to surrender, and his men drew off in the dark, leaving a drawn fight.");
+
+export const stratton = planned("stratton", "Stratton", "16 May 1643", BCW,
+  "The Earl of Stamford's army, twice the size of Hopton's, camped on the hill above Stratton. Hopton's Cornish foot came at it in four columns up the steep slopes and fought for hours, running short of powder; a charge of pikes under Major-General Chudleigh knocked Grenville over, but Sir John Berkeley's musketeers drove it back up the hill, Chudleigh was taken, and Stamford's army fled, leaving 1,700 prisoners.");
+
+export const chalgroveField = planned("chalgrove-field", "Chalgrove Field", "18 June 1643", BCW,
+  "Rupert raided out of Oxford through the Parliamentarian quarters to take a pay convoy, missed it, and turned at bay on Chalgrove Field against the horse that had followed him. His troopers charged through the hedge and scattered them. John Hampden, one of the five members Charles had tried to arrest, was shot in the shoulder and died six days later.");
+
+export const adwaltonMoor = planned("adwalton-moor", "Adwalton Moor", "30 June 1643", BCW,
+  "Lord Fairfax and his son Sir Thomas, outnumbered and short of everything, marched out of Bradford to attack the Earl of Newcastle's army on the moor. Their musketeers held the enclosures and threw back the Royalist horse, until a counter-charge of Royalist pikemen drove back their left, the Royalist horse came round its flank, and the whole line gave way. Yorkshire, Hull apart, was the king's.");
+
+export const lansdown = planned("lansdown", "Lansdown", "5 July 1643", BCW,
+  "Sir William Waller held the top of Lansdown Hill above Bath behind breastworks, against his old friend Hopton. The Cornish foot went up the steep slope under fire, Sir Bevil Grenville leading his pikemen, and took the crest, where Grenville was killed; Waller drew back behind a wall and slipped away in the night. The next day an ammunition cart blew up beside Hopton and blinded him for a time.");
+
+export const roundwayDown = planned("roundway-down", "Roundway Down", "13 July 1643", BCW,
+  "Waller had shut Hopton's foot up in Devizes, when Lord Wilmot came from Oxford with the horse alone. Waller turned to meet him on the down; Wilmot's and Byron's brigades charged and routed Haselrig's armoured cuirassiers, the 'Lobsters', and Waller's horse, driving many over a steep drop at the edge of the down, and Hopton's men came out of the town to finish off the foot. The Parliamentarians called it 'Runaway Down'.");
+
+export const bristol1643 = planned("bristol-1643", "Storming of Bristol", "23\u201326 July 1643", BCW,
+  "Prince Rupert and his brother Maurice stormed England's second city. The Cornish lost many men and their best officers attacking the walls in the south, but on the west side Colonel Wentworth's brigade and Washington's dragoons broke through the wall between the forts, and Nathaniel Fiennes surrendered the city with its guns and the ships in its harbour.");
+
+export const gloucester1643 = planned("gloucester-1643", "Siege of Gloucester", "10 August \u2013 5 September 1643", BCW,
+  "After Bristol, Charles laid siege to Gloucester himself, the last Parliamentarian town on the Severn. Edward Massey's garrison of 1,500 held out for a month against bombardment and mining, until the Earl of Essex marched across England with the London trained bands and the king drew off before him.");
+
+export const newbury1643 = planned("newbury-1643", "First Newbury", "20 September 1643", BCW,
+  "Coming back from Gloucester, Essex found the king's army across his road at Newbury. All day the Royalist horse charged the London trained bands on the open common in the south, and Byron's men fought for Round Hill in the north, where Lord Falkland rode to his death through a gap in a hedge; Essex's foot held their ground. Short of powder, the king withdrew in the night and Essex marched on to London.");
+newbury1643.art = {
+  "src": "/art/death-of-falkland-at-newbury-960.jpg",
+  "title": "The Death of Falkland at Newbury, 1643",
+  "artist": "unknown engraver",
+  "date": "c. 1873",
+  "page": "https://commons.wikimedia.org/wiki/File:Death_of_Falkland_at_Newbury,_1643.jpg"
+};
+
+export const winceby = planned("winceby", "Winceby", "11 October 1643", BCW,
+  "A fight of horsemen in Lincolnshire: the Eastern Association's cavalry under Cromwell and Sir Thomas Fairfax met the Royalist horse trying to relieve Bolingbroke Castle. Cromwell's horse was shot under him in the first charge, but Fairfax took the Royalists in the flank and they broke and fled; at Horncastle, at a place still called Slash Hollow, many were cut down.");
+
+export const nantwich = planned("nantwich", "Nantwich", "25 January 1644", BCW,
+  "Lord Byron was besieging Nantwich with regiments brought back from Ireland, when Sir Thomas Fairfax came over the Pennines to relieve it. A thaw had flooded the Weaver and split Byron's army in two; Fairfax attacked while the halves were apart, the garrison came out to join him, and most of Byron's foot surrendered, among them a young officer called George Monck.");
+
+export const cheriton = planned("cheriton", "Cheriton", "29 March 1644", BCW,
+  "Waller and Haselrig against Hopton and the Earl of Forth in the Hampshire downs. The Royalists had won the opening fight in Cheriton Wood, until a young colonel, Sir Henry Bard, charged without orders and his regiment was cut off and destroyed; the Royalist horse were then sent in piecemeal down a lane and beaten, and Hopton and Forth drew off to Basing. It ended the king's hopes in the south-east.");
+
+export const cropredyBridge = planned("cropredy-bridge", "Cropredy Bridge", "29 June 1644", BCW,
+  "The king's and Waller's armies marched up either side of the Cherwell, and when a gap opened in the Royalist column Waller pushed across Cropredy Bridge and the ford below to cut off its rear. The Earl of Cleveland's and the Earl of Northampton's horse turned and charged, and drove him back over the river, taking eleven of his guns. Waller's army fell apart from desertion soon after.");
+
+export const marstonMoor = planned("marston-moor", "Marston Moor", "2 July 1644", BCW,
+  "The largest battle ever fought in Britain: Prince Rupert came to relieve York, and the armies of the Scots, Parliament's Eastern Association and the Fairfaxes turned on his and the Marquess of Newcastle's west of the city. They attacked in a thunderstorm on a summer evening when Rupert thought the fighting done for the day. Goring broke the allied right and the generals fled the field, but on the left Cromwell's horse and David Leslie's Scots beat Rupert's and swung round behind the Royalist army. Newcastle's Whitecoats died where they stood, and the north was lost to the king.");
+marstonMoor.art = {
+  "src": "/art/cooper-marston-moor-960.jpg",
+  "title": "Marston Moor",
+  "artist": "Abraham Cooper",
+  "date": "1819",
+  "page": "https://commons.wikimedia.org/wiki/File:Abraham_Cooper_(1787-1868)_-_Marston_Moor_-_PRSMG_,_P909_-_Harris_Museum.jpg"
+};
+
+export const lostwithiel = planned("lostwithiel", "Lostwithiel", "21 August \u2013 2 September 1644", BCW,
+  "The Earl of Essex marched into Cornwall to cut it off from the king, who followed with his army and penned him in the valley of the Fowey round Lostwithiel. Essex's horse broke out through the Royalist lines at night; Essex himself escaped by boat from Fowey; and Skippon, left with the foot, surrendered with its guns and arms on 2 September, his men allowed to march away.");
+
+export const tippermuir = planned("tippermuir", "Tippermuir", "1 September 1644", BCW,
+  "The first of Montrose's victories in Scotland: with Alasdair Mac Colla's Irish and a few hundred Highlanders, and barely one horse to his name, he met Lord Elcho's Covenanter levies on the plain outside Perth. The Irish fired one volley and charged, the levies broke at once, and Perth opened its gates.");
+
+export const aberdeen1644 = planned("aberdeen-1644", "Aberdeen", "13 September 1644", BCW,
+  "Montrose came north to Aberdeen and summoned it to surrender; the town refused, and his drummer was shot dead by a Covenanter trooper on the way back. Lord Burleigh's army, drawn up outside the town, was beaten after a hard fight, and Montrose's men were let loose on the town for days of killing and plunder that turned the north-east against him.");
+
+export const newbury1644 = planned("newbury-1644", "Second Newbury", "27 October 1644", BCW,
+  "The armies of Essex, Manchester and Waller, together, caught the king's smaller army round Newbury, and tried to crush it from both sides at once: Waller and Cromwell's horse marched round by night to attack Speen from the west, while Manchester attacked Shaw House in the east. The two attacks never came in together, and the king slipped away in the night, his guns left in Donnington Castle, to come back for them unhindered.");
+
+export const inverlochy = planned("inverlochy", "Inverlochy", "2 February 1645", BCW,
+  "After a winter of raiding Campbell lands, Montrose turned back over the snowbound mountains and came down on the Marquess of Argyll's army at Inverlochy Castle, which had thought him far away. Argyll watched from his galley on the loch as the Irish and Highlanders broke his Campbells and their Lowland regiments; Campbell of Auchinbreck was killed with hundreds of his clansmen.");
+
+export const auldearn = planned("auldearn", "Auldearn", "9 May 1645", BCW,
+  "Sir John Hurry, with twice Montrose's men, tried to surprise him in the village of Auldearn. Alasdair Mac Colla held the enclosures in front of the village with the royal standard, to draw the whole attack, while Montrose's main force waited in a hollow on his left, then fell on Hurry's flank with the Gordon horse; the Covenanters broke, their regular regiments cut down where they stood.");
+
+export const naseby = planned("naseby", "Naseby", "14 June 1645", BCW,
+  "The New Model Army's first great battle. Rupert's horse broke Ireton's wing and chased it off the field, and the king's veteran foot pushed Skippon's back; but Cromwell's horse on the right routed Langdale's Northern Horse, and his reserves turned on the Royalist foot, which surrendered almost to a man. The king lost his infantry, his guns and his correspondence, which Parliament published to show him dealing with the Irish and foreign powers.");
+
+export const alford = planned("alford", "Alford", "2 July 1645", BCW,
+  "General Baillie, following Montrose through the north-east, crossed the Don by the ford at Alford to attack him, and was caught with the river behind him. The Gordon horse charged his cavalry and the Irish and Highlanders broke his foot; Montrose won, but Lord Gordon, his ablest ally, was killed in the charge.");
+
+export const langport = planned("langport", "Langport", "10 July 1645", BCW,
+  "After Naseby Fairfax marched west to find Goring's army, the king's last in the field, holding a ford over a brook below Langport. The New Model's guns silenced the Royalist ones, Rainsborough's musketeers cleared the Welsh foot from the hedges, and Fairfax's horse charged up the narrow lane through the ford and broke Goring's at the top; Goring's army broke and fled through the burning town.");
+
+export const kilsyth = planned("kilsyth", "Kilsyth", "15 August 1645", BCW,
+  "Montrose's greatest victory. Baillie, overruled by the Covenanter committee with his army, marched it across Montrose's front to cut off his retreat; the Highlanders went for it without orders, and the Covenanter army was broken in detail and cut down in the pursuit. For a few weeks Montrose held all Scotland for the king.");
+
+export const philiphaugh = planned("philiphaugh", "Philiphaugh", "13 September 1645", BCW,
+  "With the Highlanders gone home and Alasdair Mac Colla away in the west, Montrose came to the Borders with a few hundred Irish and some unreliable local horse. David Leslie, back from England with the Covenanters' veteran horse, came on him in the mist by Selkirk; the Borderers fled, and the Irish, surrendering on terms, were massacred with their women and camp followers.");
+
+export const rowtonHeath = planned("rowton-heath", "Rowton Heath", "24 September 1645", BCW,
+  "The king brought what horse he had left to relieve Chester. Sydenham Poyntz's Parliamentarian horse, following them, attacked Sir Marmaduke Langdale's on Rowton Heath; after a first check, musketeers sent out from the siege lines helped Poyntz, and Langdale's men broke. Charles watched the rout from the city walls.");
+
+export const stowOnTheWold = planned("stow-on-the-wold", "Stow-on-the-Wold", "21 March 1646", BCW,
+  "The last battle of the first war: Lord Astley, bringing 3,000 men from Wales and the Marches to the king at Oxford, was caught on the Cotswolds by Brereton and Morgan. His horse were beaten and his foot surrounded in the town; sitting on a drum, he told his captors they had done their work and might go play, unless they would fall out among themselves.");
+
+export const benburb = planned("benburb", "Benburb", "5 June 1646", BCW,
+  "Owen Roe O'Neill's Ulster army of the Irish Confederation met Major-General Robert Monro's Scots near Benburb on the Blackwater. Monro's horse could not break O'Neill's pike and shot, and then the Irish foot advanced and drove the tired Scots back into a loop of the river at push of pike; between 2,000 and 3,000 of them were killed or wounded, for some 300 of the Irish.");
+
+export const dungansHill = planned("dungans-hill", "Dungan's Hill", "8 August 1647", BCW,
+  "Thomas Preston's Leinster army of the Irish Confederation, marching on Dublin, was caught by Michael Jones's Parliamentarians near Trim. Preston's horse, trapped in a narrow lane, broke, and his foot, penned in a walled field and in wheat taller than a man, were surrounded and cut down; only the Redshanks, the Highlanders Alasdair Mac Colla had brought to Ireland, charged through and escaped into a bog.");
+
+export const stFagans = planned("st-fagans", "St Fagans", "8 May 1648", BCW,
+  "The biggest battle fought in Wales, in the Second Civil War: Parliamentarian officers in South Wales, unpaid and about to be disbanded, declared for the king under Rowland Laugharne. Colonel Horton's smaller force of New Model veterans met them by St Fagans; the Welsh foot fought hard along the hedges, but Horton's horse and dragoons broke them, and some 3,000 were taken.");
+
+export const colchester1648 = planned("colchester-1648", "Siege of Colchester", "12 June \u2013 28 August 1648", BCW,
+  "Royalists risen in Kent and Essex, under the Earl of Norwich, Lord Capel and Sir Charles Lucas, were chased into Colchester by Fairfax and besieged there for eleven weeks. Starving, and hearing of Preston, they surrendered at mercy; Lucas and Sir George Lisle were shot in the castle yard.");
+
+export const preston1648 = planned("preston-1648", "Preston", "17\u201319 August 1648", BCW,
+  "The Duke of Hamilton led the Engagers' Scots army into England for the king, joining Sir Marmaduke Langdale's English Royalists, and strung it out along the road south through Lancashire. Cromwell came over the Pennines and fell on Langdale's men, unsupported, on Ribbleton Moor outside Preston, then pushed over the Ribble bridge and harried the Scots south, until their foot surrendered at Warrington and Hamilton, with the horse, at Uttoxeter.");
+preston1648.art = {
+  "src": "/art/cattermole-battle-of-preston-960.jpg",
+  "title": "The Battle of Preston and Walton, August 17th 1648",
+  "artist": "Charles Cattermole",
+  "date": "1877",
+  "page": "https://commons.wikimedia.org/wiki/File:Charles_Cattermole_-_The_Battle_of_Preston_and_Walton_August_17th_1648_1877.jpg"
+};
+
+export const rathmines = planned("rathmines", "Rathmines", "2 August 1649", BCW,
+  "The Marquess of Ormond's Royalist and Confederate coalition was besieging Michael Jones's Parliamentarian garrison in Dublin. As Ormond's men pushed forward to Baggotrath Castle in the night, Jones came out against them at dawn and routed his army; Ormond lost his guns, his baggage and thousands of men, and Cromwell landed at Dublin unopposed two weeks later.");
+
+export const drogheda = planned("drogheda", "Siege of Drogheda", "3\u201311 September 1649", BCW,
+  "Cromwell's first blow in Ireland: Sir Arthur Aston's garrison refused his summons, and after his guns had breached the walls the New Model stormed the town at the third attempt. Cromwell ordered that no quarter be given; the garrison, Aston and the town's Catholic clergy were killed, and many of its people with them.");
+
+export const carbisdale = planned("carbisdale", "Carbisdale", "27 April 1650", BCW,
+  "Montrose came back from exile to raise Scotland for Charles II, landing in Orkney with foreign mercenaries and Orcadian levies. At Carbisdale, waiting for the clans that never came, he was ambushed by Colonel Strachan's horse; his levies fled, many drowned in the Kyle of Sutherland, and he was betrayed days later and hanged in Edinburgh.");
+
+export const dunbar1650 = planned("dunbar-1650", "Dunbar", "3 September 1650", BCW,
+  "Cromwell's army, sick, outmanoeuvred and penned against the sea at Dunbar by David Leslie's Scots on Doon Hill, seemed lost. But when the Scots came down to the narrow ground by the Brock Burn, Cromwell attacked their right before dawn, rolled up their line against the burn and broke the whole army in an hour; thousands of prisoners were marched south, many to die.");
+dunbar1650.art = {
+  "src": "/art/gow-cromwell-at-dunbar-960.jpg",
+  "title": "Cromwell at Dunbar",
+  "artist": "Andrew Carrick Gow",
+  "date": "1886",
+  "page": "https://commons.wikimedia.org/wiki/File:Cromwell_at_Dunbar_Andrew_Carrick_Gow.jpg"
+};
+
+export const inverkeithing = planned("inverkeithing", "Inverkeithing", "20 July 1651", BCW,
+  "Cromwell's army sent Lambert across the Forth to land in Fife, behind the Scots army at Stirling. At Inverkeithing he met a Scots force under Holborne and Brown, broke its horse and destroyed its foot, the Highlanders of Maclean of Duart dying around their chief. Cromwell marched north on Perth, and Charles II and the Scots went south into England.");
+
+export const worcester1651 = planned("worcester-1651", "Worcester", "3 September 1651", BCW,
+  "Charles II marched the Scots army into England hoping for a Royalist rising that never came, and was caught at Worcester by Cromwell with twice his men. Fleetwood forced the crossing of the Teme while Cromwell bridged the Severn; Charles led a sally from the city against the Parliamentarian east, which was beaten back, and the battle ended in the streets. The king escaped, hiding in an oak tree on his way into exile, and the wars were over.");
+worcester1651.art = {
+  "src": "/art/cromwell-at-worcester-english-school-960.jpg",
+  "title": "Oliver Cromwell at the Battle of Worcester",
+  "artist": "English School",
+  "date": "17th century",
+  "page": "https://commons.wikimedia.org/wiki/File:Oliver_Cromwell_Battle_of_Worcester.jpg"
+};
