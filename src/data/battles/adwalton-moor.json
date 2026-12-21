@@ -1,0 +1,251 @@
+{
+  "id": "adwalton-moor",
+  "name": "Adwalton Moor",
+  "date": "30 June 1643",
+  "campaign": "british-civil-wars",
+  "sides": {
+    "Royalist": {
+      "commander": "Earl of Newcastle"
+    },
+    "Parliamentarian": {
+      "commander": "Lord Fairfax"
+    }
+  },
+  "summary": "In the summer of 1643 the Earl of Newcastle marched on Bradford, the Fairfaxes' last stronghold in the West Riding, and Lord Fairfax, rather than be shut up in an unfortified town, went out to meet him. The armies ran into each other on the old Roman road at Adwalton. Fighting from the cover of the enclosures, the Parliamentarian foot pushed the Royalists back to their guns on the open moor and came close to overrunning them, until a counter-charge of Royalist pikemen drove back their left and the Royalist horse rode round its flank. Gifford's wing broke, Sir Thomas Fairfax on the right was cut off, and the army streamed back to Bradford, which fell the next day. The Fairfaxes escaped to Hull, all that was left to Parliament in the north, and Parliament turned to the Scots for help.",
+  "sources": [
+    {
+      "label": "Battle of Adwalton Moor (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Adwalton_Moor"
+    }
+  ],
+  "forces": [
+    {
+      "id": "adwalton-moor-royalist",
+      "nationId": "northern-royalist",
+      "name": "The Earl of Newcastle's Army",
+      "side": "Royalist",
+      "period": "1643",
+      "flag": "/flags/royal-standard-england-1603.svg",
+      "summary": "The Royalist army of the north, marching on Bradford with an artillery train that included two demi-cannon. Pushed back to its guns by the Parliamentarian foot, it was close to giving up the field when a body of its pikemen drove back the enemy left and its horse went round that flank.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A body of about 1,300 foot is a pike block with its musketeers, and about 600 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Wikipedia names no Royalist commander but Newcastle: the wings and their leaders are ours, as is which wing went round the Parliamentarian left."
+      ],
+      "command": [
+        {
+          "unit": "tkno-overall",
+          "variant": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "name": "Earl of Newcastle"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkno-battalia",
+          "name": "The horse on the right",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "The right wing's commander"
+          },
+          "units": [
+            {
+              "unit": "tkno-cavalry",
+              "name": "The northern horse (1)"
+            },
+            {
+              "unit": "tkno-cavalry",
+              "name": "The northern horse (2)"
+            }
+          ]
+        },
+        {
+          "type": "tkno-battalia",
+          "name": "The foot",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "The foot's commander"
+          },
+          "units": [
+            {
+              "unit": "tkno-pike",
+              "name": "The pikemen who turned the battle",
+              "options": [
+                "large-pike"
+              ]
+            },
+            {
+              "unit": "tkno-musket",
+              "name": "Their musketeers"
+            },
+            {
+              "unit": "tkno-pike",
+              "name": "The northern foot (1), pikes"
+            },
+            {
+              "unit": "tkno-musket",
+              "name": "The northern foot (1), musketeers"
+            },
+            {
+              "unit": "tkno-pike",
+              "name": "The northern foot (2), pikes"
+            },
+            {
+              "unit": "tkno-musket",
+              "name": "The northern foot (2), musketeers"
+            },
+            {
+              "unit": "tkno-heavy-gun",
+              "name": "The demi-cannon"
+            }
+          ]
+        },
+        {
+          "type": "tkno-battalia",
+          "name": "The horse on the left",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "The left wing's commander"
+          },
+          "units": [
+            {
+              "unit": "tkno-cavalry",
+              "name": "The northern horse (3)"
+            },
+            {
+              "unit": "tkno-cavalry",
+              "name": "The northern horse (4)"
+            },
+            {
+              "unit": "tkno-cavalry",
+              "name": "The northern horse (5)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adwalton-moor-parliamentarian",
+      "nationId": "fairfax-northern",
+      "name": "Lord Fairfax's Army",
+      "side": "Parliamentarian",
+      "flag": "/flags/parliament.svg",
+      "summary": "The Fairfaxes' Yorkshire army, 7,500 men with the countrymen who came out with them, marching out of Bradford to fight in the open. Its foot pushed the Royalists back across the enclosures to their guns, until Gifford's wing broke and Sir Thomas, cut off on the right, had to fall back to the south.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A body of about 1,500 foot is a pike block with its two sleeves of musketeers, and about 500 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Lord Fairfax commanded the centre himself; its battalia commander stands for him, for him to give it orders as the army's commander.",
+        "The countrymen who came out with the army, armed with whatever they had, are a unit of Cudgellers."
+      ],
+      "command": [
+        {
+          "unit": "tkfn-overall",
+          "variant": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "name": "Lord Fairfax"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkfn-battalia",
+          "name": "The right wing",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Sir Thomas Fairfax"
+          },
+          "units": [
+            {
+              "unit": "tkfn-horse",
+              "name": "Sir Thomas Fairfax's horse"
+            },
+            {
+              "unit": "tkfn-pike",
+              "name": "The foot of the right wing, pikes"
+            },
+            {
+              "unit": "tkfn-musket",
+              "name": "The foot of the right wing, musketeers (1)"
+            },
+            {
+              "unit": "tkfn-musket",
+              "name": "The foot of the right wing, musketeers (2)"
+            }
+          ]
+        },
+        {
+          "type": "tkfn-battalia",
+          "name": "The centre",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Under Lord Fairfax himself"
+          },
+          "units": [
+            {
+              "unit": "tkfn-pike",
+              "name": "Lord Fairfax's foot (1), pikes"
+            },
+            {
+              "unit": "tkfn-musket",
+              "name": "Lord Fairfax's foot (1), musketeers (1)"
+            },
+            {
+              "unit": "tkfn-musket",
+              "name": "Lord Fairfax's foot (1), musketeers (2)"
+            },
+            {
+              "unit": "tkfn-pike",
+              "name": "Lord Fairfax's foot (2), pikes"
+            },
+            {
+              "unit": "tkfn-musket",
+              "name": "Lord Fairfax's foot (2), musketeers (1)"
+            },
+            {
+              "unit": "tkfn-musket",
+              "name": "Lord Fairfax's foot (2), musketeers (2)"
+            },
+            {
+              "unit": "tkfn-cudgellers",
+              "name": "The countrymen",
+              "options": [
+                "large-cudgellers"
+              ]
+            },
+            {
+              "unit": "tkfn-light-gun",
+              "name": "The guns"
+            }
+          ]
+        },
+        {
+          "type": "tkfn-battalia",
+          "name": "The left wing",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Major General Gifford"
+          },
+          "units": [
+            {
+              "unit": "tkfn-horse",
+              "name": "Gifford's troopers (1)"
+            },
+            {
+              "unit": "tkfn-horse",
+              "name": "Gifford's troopers (2)"
+            },
+            {
+              "unit": "tkfn-pike",
+              "name": "The foot of the left wing, pikes"
+            },
+            {
+              "unit": "tkfn-musket",
+              "name": "The foot of the left wing, musketeers (1)"
+            },
+            {
+              "unit": "tkfn-musket",
+              "name": "The foot of the left wing, musketeers (2)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

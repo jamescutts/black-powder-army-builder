@@ -1,0 +1,269 @@
+{
+  "id": "stratton",
+  "name": "Stratton",
+  "date": "16 May 1643",
+  "campaign": "british-civil-wars",
+  "sides": {
+    "Royalist": {
+      "commander": "Sir Ralph Hopton"
+    },
+    "Parliamentarian": {
+      "commander": "Earl of Stamford"
+    }
+  },
+  "summary": "In the spring of 1643 the Earl of Stamford gathered every man Parliament had in Devon and marched into Cornwall, hoping to crush Sir Ralph Hopton's Cornish army before it could join the king's forces coming from the east. Hopton, with less than half his numbers, found him camped on a long hill above Stratton and attacked at five in the morning in four columns, from four sides at once. The fighting went on for eight hours; the Cornish ran short of powder, and a charge of pikes led by Major-General James Chudleigh nearly broke Grenville's men, until Berkeley's musketeers drove it back. By four in the afternoon the Cornish had reached the top, and Stamford's army fled. Chudleigh, taken prisoner, changed sides, and within days Hopton held most of Devon.",
+  "sources": [
+    {
+      "label": "Battle of Stratton (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Stratton"
+    }
+  ],
+  "forces": [
+    {
+      "id": "stratton-royalist",
+      "nationId": "cornish-1643",
+      "name": "Hopton's Cornish Army",
+      "side": "Royalist",
+      "flag": "/flags/royal-standard-england-1603.svg",
+      "summary": "The Cornish army, 2,400 foot and 500 horse, outnumbered two to one and short of powder. Hopton split his foot into four columns of 600 men and two guns each and sent them up the hill from four sides at dawn, keeping the horse in reserve. After eight hours' fighting, and a crisis when Chudleigh's pikes knocked Grenville over, they met at the top.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. Each column of 600 foot is a Cornish pike block and its musketeers, and the horse one unit.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Hopton led the first column himself; its battalia commander stands for him, for Hopton to give it orders as the army's commander.",
+        "Each column had two guns, but the list allows the army only two pieces: the other columns' guns are left out.",
+        "Berkeley's musketeers, who turned Chudleigh's charge back, are the musketeers of Grenville's column."
+      ],
+      "missing": [
+        {
+          "name": "Six more guns",
+          "reason": "the list allows the Cornish army two artillery pieces"
+        }
+      ],
+      "command": [
+        {
+          "unit": "tkco-overall",
+          "variant": "Lord Hopton (Command Rating 9)",
+          "name": "Sir Ralph Hopton"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkco-battalia",
+          "name": "Hopton's column, from the south-east",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Under Hopton himself"
+          },
+          "units": [
+            {
+              "unit": "tkco-pike",
+              "name": "Hopton's column, pikes"
+            },
+            {
+              "unit": "tkco-musket",
+              "name": "Hopton's column, musketeers"
+            },
+            {
+              "unit": "tkco-light-gun",
+              "name": "Hopton's two guns"
+            }
+          ]
+        },
+        {
+          "type": "tkco-battalia",
+          "name": "Bassett's column, from the north-west",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Sir Francis Bassett"
+          },
+          "units": [
+            {
+              "unit": "tkco-pike",
+              "name": "Bassett's column, pikes"
+            },
+            {
+              "unit": "tkco-musket",
+              "name": "Bassett's column, musketeers"
+            }
+          ]
+        },
+        {
+          "type": "tkco-battalia",
+          "name": "Grenville's column, from the south-west",
+          "commander": {
+            "variant": "Sir Bevil Grenville (Command Rating 8)",
+            "name": "Sir Bevil Grenville"
+          },
+          "units": [
+            {
+              "unit": "tkco-pike",
+              "name": "Grenville's column, pikes"
+            },
+            {
+              "unit": "tkco-musket",
+              "name": "Sir John Berkeley's musketeers"
+            },
+            {
+              "unit": "tkco-medium-gun",
+              "name": "Grenville's two guns"
+            }
+          ]
+        },
+        {
+          "type": "tkco-battalia",
+          "name": "Slanning's column, from the south-west",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Sir Nicholas Slanning"
+          },
+          "units": [
+            {
+              "unit": "tkco-pike",
+              "name": "Slanning's column, pikes"
+            },
+            {
+              "unit": "tkco-musket",
+              "name": "Slanning's column, musketeers"
+            }
+          ]
+        },
+        {
+          "type": "tkco-battalia",
+          "name": "The horse, in reserve",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 7 (not the Oxford Horse)",
+            "name": "The horse's commander"
+          },
+          "units": [
+            {
+              "unit": "tkco-local-horse",
+              "name": "The Cornish horse"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stratton-parliamentarian",
+      "nationId": "waller",
+      "name": "The Earl of Stamford's Army",
+      "side": "Parliamentarian",
+      "period": "1643",
+      "flag": "/flags/parliament.svg",
+      "summary": "Parliament's army of the west, raised by stripping the garrisons of Devon and Somerset: 5,400 foot and thirteen guns along the top of the hill, but only 200 horse, the rest sent off to raid Bodmin under Sir George Chudleigh. Its pikes under his son James nearly broke the Cornish; then it gave way, leaving 1,700 prisoners and its guns.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A body of about 1,100 foot is a pike block with its two sleeves of musketeers, and the horse one unit.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "The book has no list for Stamford's army of the west; it is on the list for Waller's, raised in the same counties later that year.",
+        "Wikipedia names only Stamford and Chudleigh; how the regiments stood along the hill is ours."
+      ],
+      "missing": [
+        {
+          "name": "Sir George Chudleigh's horse",
+          "reason": "most of the army's horse, away raiding Bodmin"
+        }
+      ],
+      "command": [
+        {
+          "unit": "tkwa-overall",
+          "variant": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "name": "Earl of Stamford"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkwa-battalia",
+          "name": "The line on the hilltop",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Under Stamford himself"
+          },
+          "units": [
+            {
+              "unit": "tkwa-pike",
+              "name": "The Devon regiments (1), pikes"
+            },
+            {
+              "unit": "tkwa-musket",
+              "name": "The Devon regiments (1), musketeers (1)"
+            },
+            {
+              "unit": "tkwa-musket",
+              "name": "The Devon regiments (1), musketeers (2)"
+            },
+            {
+              "unit": "tkwa-pike",
+              "name": "The Devon regiments (2), pikes"
+            },
+            {
+              "unit": "tkwa-musket",
+              "name": "The Devon regiments (2), musketeers (1)"
+            },
+            {
+              "unit": "tkwa-musket",
+              "name": "The Devon regiments (2), musketeers (2)"
+            },
+            {
+              "unit": "tkwa-pike",
+              "name": "The Somerset regiments, pikes"
+            },
+            {
+              "unit": "tkwa-musket",
+              "name": "The Somerset regiments, musketeers (1)"
+            },
+            {
+              "unit": "tkwa-musket",
+              "name": "The Somerset regiments, musketeers (2)"
+            },
+            {
+              "unit": "tkwa-medium-gun",
+              "name": "The guns on the hill"
+            }
+          ]
+        },
+        {
+          "type": "tkwa-battalia",
+          "name": "Chudleigh's foot",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Major-General James Chudleigh"
+          },
+          "units": [
+            {
+              "unit": "tkwa-pike",
+              "name": "Chudleigh's pikes and their shot, pikes"
+            },
+            {
+              "unit": "tkwa-musket",
+              "name": "Chudleigh's pikes and their shot, musketeers (1)"
+            },
+            {
+              "unit": "tkwa-musket",
+              "name": "Chudleigh's pikes and their shot, musketeers (2)"
+            },
+            {
+              "unit": "tkwa-pike",
+              "name": "The garrison companies, pikes"
+            },
+            {
+              "unit": "tkwa-musket",
+              "name": "The garrison companies, musketeers (1)"
+            },
+            {
+              "unit": "tkwa-musket",
+              "name": "The garrison companies, musketeers (2)"
+            },
+            {
+              "unit": "tkwa-horse",
+              "name": "The horse left with the army"
+            },
+            {
+              "unit": "tkwa-light-gun",
+              "name": "More guns on the hill"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

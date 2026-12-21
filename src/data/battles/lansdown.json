@@ -1,0 +1,258 @@
+{
+  "id": "lansdown",
+  "name": "Lansdown",
+  "date": "5 July 1643",
+  "campaign": "british-civil-wars",
+  "sides": {
+    "Royalist": {
+      "commander": "Sir Ralph Hopton"
+    },
+    "Parliamentarian": {
+      "commander": "Sir William Waller"
+    }
+  },
+  "summary": "After Stratton, Hopton's Cornish joined Prince Maurice and the Marquess of Hertford and marched east into Somerset, where Sir William Waller, Hopton's old friend, held Bath against them. Waller took up a strong position at the north end of Lansdown Hill, behind breastworks, and his horse twice routed the Royalist cavalry in the skirmishing below. But the Cornish foot went up the steep slope without waiting for orders, Sir Bevil Grenville leading his pikemen against the breastworks while musketeers worked round through the woods on either flank. Grenville was mortally wounded beating off a counter-charge of horse, but the Cornish took the crest. Waller's foot held a wall across the hilltop until dark, then slipped away to Bath. The next day an ammunition cart blew up beside Hopton, wounding and blinding him, and the Royalists, out of powder, fell back to Devizes.",
+  "sources": [
+    {
+      "label": "Battle of Lansdowne (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Lansdowne"
+    }
+  ],
+  "forces": [
+    {
+      "id": "lansdown-royalist",
+      "nationId": "cornish-1643",
+      "name": "Hopton's Army",
+      "side": "Royalist",
+      "flag": "/flags/royal-standard-england-1603.svg",
+      "summary": "The Cornish foot, joined in Somerset by Prince Maurice and the Marquess of Hertford with horse from Oxford. The horse were twice routed by Waller's, and as many as 1,400 fled; the Cornish foot went up the hill anyway, without orders, Grenville's pikemen at their head, while their musketeers worked round through the woods on either side.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A Cornish regiment (about 800 foot) is a pike block with its musketeers, and about 500 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Hertford, the king's lieutenant general in the west, was nominally in command; Hopton commanded the Cornish, and is the army's commander here.",
+        "Wikipedia gives the Royalists 2,000 horse, 4,000 foot, 300 dragoons and sixteen guns, of which the list allows the army two."
+      ],
+      "command": [
+        {
+          "unit": "tkco-overall",
+          "variant": "Lord Hopton (Command Rating 9)",
+          "name": "Sir Ralph Hopton"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkco-battalia",
+          "name": "Grenville's Cornish",
+          "commander": {
+            "variant": "Sir Bevil Grenville (Command Rating 8)",
+            "name": "Sir Bevil Grenville"
+          },
+          "units": [
+            {
+              "unit": "tkco-pike",
+              "name": "Grenville's pikemen",
+              "options": [
+                "large-pike"
+              ]
+            },
+            {
+              "unit": "tkco-musket",
+              "name": "Grenville's musketeers"
+            },
+            {
+              "unit": "tkco-pike",
+              "name": "The Cornish regiments (1), pikes"
+            },
+            {
+              "unit": "tkco-musket",
+              "name": "The Cornish regiments (1), musketeers, in the woods"
+            }
+          ]
+        },
+        {
+          "type": "tkco-battalia",
+          "name": "The rest of the Cornish foot",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "The foot's commander"
+          },
+          "units": [
+            {
+              "unit": "tkco-pike",
+              "name": "The Cornish regiments (2), pikes"
+            },
+            {
+              "unit": "tkco-musket",
+              "name": "The Cornish regiments (2), musketeers, in the woods"
+            },
+            {
+              "unit": "tkco-pike",
+              "name": "The Cornish regiments (3), pikes"
+            },
+            {
+              "unit": "tkco-musket",
+              "name": "The Cornish regiments (3), musketeers"
+            },
+            {
+              "unit": "tkco-commanded",
+              "name": "The Oxford musketeers"
+            },
+            {
+              "unit": "tkco-medium-gun",
+              "name": "The guns"
+            }
+          ]
+        },
+        {
+          "type": "tkco-battalia",
+          "name": "The horse from Oxford",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8 (Oxford Horse only)",
+            "name": "Prince Maurice"
+          },
+          "units": [
+            {
+              "unit": "tkco-oxford-horse",
+              "name": "Prince Maurice's Regiment"
+            },
+            {
+              "unit": "tkco-oxford-horse",
+              "name": "The Marquess of Hertford's horse (1)"
+            },
+            {
+              "unit": "tkco-oxford-horse",
+              "name": "The Marquess of Hertford's horse (2)"
+            }
+          ]
+        },
+        {
+          "type": "tkco-battalia",
+          "name": "The Cornish horse and dragoons",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 7 (not the Oxford Horse)",
+            "name": "The horse's commander"
+          },
+          "units": [
+            {
+              "unit": "tkco-local-horse",
+              "name": "The Cornish horse"
+            },
+            {
+              "unit": "tkco-dragoons",
+              "name": "The dragoons"
+            },
+            {
+              "unit": "tkco-light-gun",
+              "name": "Light guns"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lansdown-parliamentarian",
+      "nationId": "waller",
+      "name": "Sir William Waller's Army",
+      "side": "Parliamentarian",
+      "period": "1643",
+      "flag": "/flags/parliament.svg",
+      "summary": "The Western Association's army, strong in horse, with Sir Arthur Haselrig's armoured cuirassiers, behind breastworks at the north end of Lansdown Hill. Its horse twice routed the Royalist cavalry, but could not stop the Cornish foot; its own foot fell back to a wall across the hilltop and kept up their fire until dark, then slipped away, leaving their slow matches burning on the wall.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A body of about 750 foot is a pike block with its two sleeves of musketeers, and about 500 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Wikipedia names no Parliamentarian commander but Waller; Haselrig, his second, leads the cuirassiers of his own regiment, the rest of the commanders are ours."
+      ],
+      "command": [
+        {
+          "unit": "tkwa-overall",
+          "variant": "Sir William Waller (Command Rating 8)",
+          "name": "Sir William Waller"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkwa-battalia",
+          "name": "Haselrig's horse",
+          "commander": {
+            "variant": "Sir Arthur Haselrig (Command Rating 8)",
+            "name": "Sir Arthur Haselrig"
+          },
+          "units": [
+            {
+              "unit": "tkwa-cuirassiers",
+              "name": "Haselrig's Lobsters"
+            },
+            {
+              "unit": "tkwa-horse",
+              "name": "Haselrig's horse"
+            },
+            {
+              "unit": "tkwa-dragoons",
+              "name": "Waller's dragoons"
+            }
+          ]
+        },
+        {
+          "type": "tkwa-battalia",
+          "name": "The foot behind the breastworks",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "The foot's commander"
+          },
+          "units": [
+            {
+              "unit": "tkwa-pike",
+              "name": "Waller's foot (1), pikes"
+            },
+            {
+              "unit": "tkwa-musket",
+              "name": "Waller's foot (1), musketeers (1)"
+            },
+            {
+              "unit": "tkwa-musket",
+              "name": "Waller's foot (1), musketeers (2)"
+            },
+            {
+              "unit": "tkwa-pike",
+              "name": "Waller's foot (2), pikes"
+            },
+            {
+              "unit": "tkwa-musket",
+              "name": "Waller's foot (2), musketeers (1)"
+            },
+            {
+              "unit": "tkwa-musket",
+              "name": "Waller's foot (2), musketeers (2)"
+            },
+            {
+              "unit": "tkwa-medium-gun",
+              "name": "The guns on the hill"
+            }
+          ]
+        },
+        {
+          "type": "tkwa-battalia",
+          "name": "The rest of the horse",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "The horse's commander"
+          },
+          "units": [
+            {
+              "unit": "tkwa-horse",
+              "name": "Waller's horse (1)"
+            },
+            {
+              "unit": "tkwa-horse",
+              "name": "Waller's horse (2)"
+            },
+            {
+              "unit": "tkwa-horse",
+              "name": "Waller's horse (3)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

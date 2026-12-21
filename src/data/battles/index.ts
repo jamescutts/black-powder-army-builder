@@ -64,6 +64,13 @@ import edgcote from "./edgcote.json";
 import edgehill from "./edgehill.json";
 import marstonMoor from "./marston-moor.json";
 import naseby from "./naseby.json";
+import stratton from "./stratton.json";
+import adwaltonMoor from "./adwalton-moor.json";
+import lansdown from "./lansdown.json";
+import roundwayDown from "./roundway-down.json";
+import newbury1643 from "./newbury-1643.json";
+import cheriton from "./cheriton.json";
+import cropredyBridge from "./cropredy-bridge.json";
 import towton from "./towton.json";
 import barnet from "./barnet.json";
 import tewkesbury from "./tewkesbury.json";
@@ -358,18 +365,11 @@ import {
   powickBridge,
   braddockDown,
   hoptonHeath,
-  stratton,
   chalgroveField,
-  adwaltonMoor,
-  lansdown,
-  roundwayDown,
   bristol1643,
   gloucester1643,
-  newbury1643,
   winceby,
   nantwich,
-  cheriton,
-  cropredyBridge,
   lostwithiel,
   tippermuir,
   aberdeen1644,
@@ -1064,18 +1064,18 @@ const allBattles: HistoricalBattle[] = [
   edgehill as HistoricalBattle,
   braddockDown,
   hoptonHeath,
-  stratton,
+  stratton as HistoricalBattle,
   chalgroveField,
-  adwaltonMoor,
-  lansdown,
-  roundwayDown,
+  adwaltonMoor as HistoricalBattle,
+  lansdown as HistoricalBattle,
+  roundwayDown as HistoricalBattle,
   bristol1643,
   gloucester1643,
-  newbury1643,
+  newbury1643 as HistoricalBattle,
   winceby,
   nantwich,
-  cheriton,
-  cropredyBridge,
+  cheriton as HistoricalBattle,
+  cropredyBridge as HistoricalBattle,
   marstonMoor as HistoricalBattle,
   lostwithiel,
   tippermuir,

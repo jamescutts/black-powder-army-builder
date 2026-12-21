@@ -23,6 +23,34 @@ export const battleStrengths: Record<string, SideStrength[]> = {
     { label: "Royalist", men: "15,000", guns: "20" },
     { label: "Parliamentarian", men: "14,700", guns: "30" },
   ],
+  stratton: [
+    { label: "Royalist", men: "2,900", guns: "8" },
+    { label: "Parliamentarian", men: "5,600", guns: "13" },
+  ],
+  "adwalton-moor": [
+    { label: "Royalist", men: "7,000" },
+    { label: "Parliamentarian", men: "7,500", extra: "with local countrymen" },
+  ],
+  lansdown: [
+    { label: "Royalist", men: "6,300", guns: "16" },
+    { label: "Parliamentarian", men: "4,000" },
+  ],
+  "roundway-down": [
+    { label: "Royalist", men: "1,800 horse", extra: "and some 3,000 Cornish foot from Devizes" },
+    { label: "Parliamentarian", men: "5,000", guns: "8" },
+  ],
+  "newbury-1643": [
+    { label: "Royalist", men: "14,000", guns: "20" },
+    { label: "Parliamentarian", men: "14,000" },
+  ],
+  cheriton: [
+    { label: "Royalist", men: "6,000" },
+    { label: "Parliamentarian", men: "10,000" },
+  ],
+  "cropredy-bridge": [
+    { label: "Royalist", men: "9,000", extra: "only part engaged" },
+    { label: "Parliamentarian", men: "9,000", extra: "only part engaged" },
+  ],
   "marston-moor": [
     { label: "Royalist", men: "17,500" },
     { label: "Allied", men: "24,500" },

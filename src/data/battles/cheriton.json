@@ -1,0 +1,352 @@
+{
+  "id": "cheriton",
+  "name": "Cheriton",
+  "date": "29 March 1644",
+  "campaign": "british-civil-wars",
+  "sides": {
+    "Royalist": {
+      "commander": "Lord Hopton and the Earl of Forth"
+    },
+    "Parliamentarian": {
+      "commander": "Sir William Waller"
+    }
+  },
+  "summary": "In the spring of 1644 Waller's army was ordered to slip past Hopton's and retake the west. Hopton, reinforced from Oxford by the Earl of Forth, got between Waller and London at Alresford, and the next evening reported him retreating. But Waller turned back in the night, and at dawn the City of London Brigade was in Cheriton Wood. Hopton's commanded musketeers drove the Londoners out of the wood, and Forth and Hopton meant to stand on the defensive; but Sir Henry Bard led his regiment out against Waller's horse without orders and it was cut to pieces by Haselrig's cuirassiers. The Royalist horse, sent down narrow lanes to rescue it, were beaten as they came out, one body after another. In the evening Waller took the wood back, and Hopton and Forth drew off to Basing House. The king's hopes of a war in the south-east were over.",
+  "sources": [
+    {
+      "label": "Battle of Cheriton (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Cheriton"
+    }
+  ],
+  "forces": [
+    {
+      "id": "cheriton-royalist",
+      "nationId": "western-1644",
+      "name": "Hopton's and Forth's Army",
+      "side": "Royalist",
+      "flag": "/flags/royal-standard-england-1603.svg",
+      "summary": "Hopton's army of the west, joined by a detachment of the Oxford army under the old Scots general the Earl of Forth. It won the first fight for Cheriton Wood; then Bard's regiment attacked without orders and was destroyed, and the horse, sent down narrow lanes to help, were beaten one body at a time.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A body of about 1,000 foot is a pike block with its two sleeves of musketeers, and about 500 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "The list fields Hopton and Forth together, each rolling his rating; Forth's Oxford troops and Hopton's own can't share a battalia.",
+        "Lord John Stewart, killed leading the horse on the right, is its commander here; which wing was Forth's horse and which Hopton's is ours."
+      ],
+      "command": [
+        {
+          "unit": "tkwe-overall",
+          "variant": "Hopton and his second, Lord Forth: each a Random Command Rating, 7 on a 1, 8 on 2-5, 9 on a 6",
+          "name": "Lord Hopton and the Earl of Forth"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkwe-battalia",
+          "name": "Appleyard's commanded musketeers",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Colonel Matthew Appleyard"
+          },
+          "units": [
+            {
+              "unit": "tkwe-commanded",
+              "name": "Appleyard's thousand musketeers",
+              "options": [
+                "standard-commanded"
+              ]
+            },
+            {
+              "unit": "tkwe-light-gun",
+              "name": "The battery supporting them"
+            }
+          ]
+        },
+        {
+          "type": "tkwe-battalia",
+          "name": "Hopton's foot",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "The foot's commander"
+          },
+          "units": [
+            {
+              "unit": "tkwe-pike",
+              "name": "Hopton's foot (1), pikes"
+            },
+            {
+              "unit": "tkwe-musket",
+              "name": "Hopton's foot (1), musketeers (1)"
+            },
+            {
+              "unit": "tkwe-musket",
+              "name": "Hopton's foot (1), musketeers (2)"
+            },
+            {
+              "unit": "tkwe-pike",
+              "name": "Hopton's foot (2), pikes"
+            },
+            {
+              "unit": "tkwe-musket",
+              "name": "Hopton's foot (2), musketeers (1)"
+            },
+            {
+              "unit": "tkwe-musket",
+              "name": "Hopton's foot (2), musketeers (2)"
+            },
+            {
+              "unit": "tkwe-medium-gun",
+              "name": "Hopton's guns"
+            }
+          ]
+        },
+        {
+          "type": "tkwe-battalia",
+          "name": "Forth's foot from Oxford",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Sir Henry Bard"
+          },
+          "units": [
+            {
+              "unit": "tkwe-oxford-musket",
+              "name": "Sir Henry Bard's Regiment"
+            },
+            {
+              "unit": "tkwe-oxford-musket",
+              "name": "Forth's Oxford musketeers"
+            }
+          ]
+        },
+        {
+          "type": "tkwe-battalia",
+          "name": "The right wing of horse",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Lord John Stewart"
+          },
+          "units": [
+            {
+              "unit": "tkwe-cavalry",
+              "name": "The right wing (1)"
+            },
+            {
+              "unit": "tkwe-cavalry",
+              "name": "The right wing (2)"
+            },
+            {
+              "unit": "tkwe-cavalry",
+              "name": "The right wing (3)"
+            }
+          ]
+        },
+        {
+          "type": "tkwe-battalia",
+          "name": "The left wing of horse",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Sir Edward Stawell"
+          },
+          "units": [
+            {
+              "unit": "tkwe-cavalry",
+              "name": "Stawell's horse (1)",
+              "options": [
+                "not-gallopers-cavalry"
+              ]
+            },
+            {
+              "unit": "tkwe-cavalry",
+              "name": "Stawell's horse (2)",
+              "options": [
+                "not-gallopers-cavalry"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tkwe-battalia",
+          "name": "Hopton's dragoons",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "The dragoons' commander"
+          },
+          "units": [
+            {
+              "unit": "tkwe-dragoons",
+              "name": "Hopton's dragoons"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cheriton-parliamentarian",
+      "nationId": "waller",
+      "name": "Sir William Waller's Army",
+      "side": "Parliamentarian",
+      "period": "1644",
+      "flag": "/flags/parliament.svg",
+      "summary": "Waller's Army of the Southern Association, 10,000 strong, with the City of London Brigade and horse lent by Essex under Balfour. It had begun to retreat, then turned back in the night; the Londoners lost Cheriton Wood, but Haselrig's horse destroyed Bard's regiment and beat the Royalist horse as it came out of the lanes, and in the evening the army took the wood back.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A body of about 1,300 foot is a pike block with its sleeves of musketeers, and about 500 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Haselrig's cuirassiers had their armour still, but the list's 1644 army has no Cuirassiers: they are Tough Fighters.",
+        "Balfour came up with the Parliamentarian horse before the battle; which wing he led, and who led the City brigade, are ours."
+      ],
+      "command": [
+        {
+          "unit": "tkwa-overall",
+          "variant": "Sir William Waller (Command Rating 8)",
+          "name": "Sir William Waller"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkwa-battalia",
+          "name": "The left wing of horse",
+          "commander": {
+            "variant": "Sir Arthur Haselrig (Command Rating 8)",
+            "name": "Sir Arthur Haselrig"
+          },
+          "units": [
+            {
+              "unit": "tkwa-horse",
+              "name": "Haselrig's London Lobsters",
+              "options": [
+                "tough-fighters-horse"
+              ]
+            },
+            {
+              "unit": "tkwa-horse",
+              "name": "The left wing (1)"
+            },
+            {
+              "unit": "tkwa-horse",
+              "name": "The left wing (2)"
+            },
+            {
+              "unit": "tkwa-horse",
+              "name": "The left wing (3)"
+            }
+          ]
+        },
+        {
+          "type": "tkwa-battalia",
+          "name": "The City of London Brigade, in Cheriton Wood",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "The brigade's commander"
+          },
+          "units": [
+            {
+              "unit": "tkwa-tb-pike",
+              "name": "The London regiments (1), pikes",
+              "options": [
+                "large-tb-pike"
+              ]
+            },
+            {
+              "unit": "tkwa-tb-musket",
+              "name": "The London regiments (1), musketeers (1)"
+            },
+            {
+              "unit": "tkwa-tb-musket",
+              "name": "The London regiments (1), musketeers (2)"
+            },
+            {
+              "unit": "tkwa-tb-pike",
+              "name": "The London regiments (2), pikes",
+              "options": [
+                "large-tb-pike"
+              ]
+            },
+            {
+              "unit": "tkwa-tb-musket",
+              "name": "The London regiments (2), musketeers (1)"
+            },
+            {
+              "unit": "tkwa-tb-musket",
+              "name": "The London regiments (2), musketeers (2)"
+            }
+          ]
+        },
+        {
+          "type": "tkwa-battalia",
+          "name": "Waller's foot",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Under Waller himself"
+          },
+          "units": [
+            {
+              "unit": "tkwa-pike",
+              "name": "Waller's foot (1), pikes"
+            },
+            {
+              "unit": "tkwa-musket",
+              "name": "Waller's foot (1), musketeers (1)"
+            },
+            {
+              "unit": "tkwa-musket",
+              "name": "Waller's foot (1), musketeers (2)"
+            },
+            {
+              "unit": "tkwa-musket",
+              "name": "Waller's foot (1), musketeers (3)"
+            },
+            {
+              "unit": "tkwa-pike",
+              "name": "Waller's foot (2), pikes"
+            },
+            {
+              "unit": "tkwa-musket",
+              "name": "Waller's foot (2), musketeers (1)"
+            },
+            {
+              "unit": "tkwa-musket",
+              "name": "Waller's foot (2), musketeers (2)"
+            },
+            {
+              "unit": "tkwa-musket",
+              "name": "Waller's foot (2), musketeers (3)"
+            },
+            {
+              "unit": "tkwa-commanded",
+              "name": "Commanded musketeers"
+            },
+            {
+              "unit": "tkwa-medium-gun",
+              "name": "The guns"
+            }
+          ]
+        },
+        {
+          "type": "tkwa-battalia",
+          "name": "The right wing of horse",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Sir William Balfour"
+          },
+          "units": [
+            {
+              "unit": "tkwa-horse",
+              "name": "Balfour's horse (1)"
+            },
+            {
+              "unit": "tkwa-horse",
+              "name": "Balfour's horse (2)"
+            },
+            {
+              "unit": "tkwa-horse",
+              "name": "Balfour's horse (3)"
+            },
+            {
+              "unit": "tkwa-dragoons",
+              "name": "Waller's dragoons"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

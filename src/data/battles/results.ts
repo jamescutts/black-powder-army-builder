@@ -12,6 +12,13 @@ const draw = (outcome = "Inconclusive", detail?: string): BattleResult => (detai
 export const battleResults: Record<string, BattleResult> = {
   // The British Civil Wars
   edgehill: draw(),
+  stratton: win("Royalist"),
+  "adwalton-moor": win("Royalist"),
+  lansdown: win("Royalist", "Waller withdrew in the night, but Hopton's army was too battered to pursue"),
+  "roundway-down": win("Royalist"),
+  "newbury-1643": win("Parliamentarian", "the king withdrew in the night and Essex marched on to London"),
+  cheriton: win("Parliamentarian"),
+  "cropredy-bridge": win("Royalist"),
   "marston-moor": win("Allied"),
   naseby: win("Parliamentarian"),
   // The Wars of the Roses

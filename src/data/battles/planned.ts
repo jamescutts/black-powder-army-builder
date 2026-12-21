@@ -739,20 +739,12 @@ export const braddockDown = planned("braddock-down", "Braddock Down", "19 Januar
 export const hoptonHeath = planned("hopton-heath", "Hopton Heath", "19 March 1643", BCW,
   "Sir John Gell and Sir William Brereton, joining forces to take Stafford, were attacked on the heath outside it by the Earl of Northampton's horse. The Royalist charges took Gell's heavy gun, 'Roaring Meg', and broke his horse, but Northampton was unhorsed and killed when he refused to surrender, and his men drew off in the dark, leaving a drawn fight.");
 
-export const stratton = planned("stratton", "Stratton", "16 May 1643", BCW,
-  "The Earl of Stamford's army, twice the size of Hopton's, camped on the hill above Stratton. Hopton's Cornish foot came at it in four columns up the steep slopes and fought for hours, running short of powder; a charge of pikes under Major-General Chudleigh knocked Grenville over, but Sir John Berkeley's musketeers drove it back up the hill, Chudleigh was taken, and Stamford's army fled, leaving 1,700 prisoners.");
 
 export const chalgroveField = planned("chalgrove-field", "Chalgrove Field", "18 June 1643", BCW,
   "Rupert raided out of Oxford through the Parliamentarian quarters to take a pay convoy, missed it, and turned at bay on Chalgrove Field against the horse that had followed him. His troopers charged through the hedge and scattered them. John Hampden, one of the five members Charles had tried to arrest, was shot in the shoulder and died six days later.");
 
-export const adwaltonMoor = planned("adwalton-moor", "Adwalton Moor", "30 June 1643", BCW,
-  "Lord Fairfax and his son Sir Thomas, outnumbered and short of everything, marched out of Bradford to attack the Earl of Newcastle's army on the moor. Their musketeers held the enclosures and threw back the Royalist horse, until a counter-charge of Royalist pikemen drove back their left, the Royalist horse came round its flank, and the whole line gave way. Yorkshire, Hull apart, was the king's.");
 
-export const lansdown = planned("lansdown", "Lansdown", "5 July 1643", BCW,
-  "Sir William Waller held the top of Lansdown Hill above Bath behind breastworks, against his old friend Hopton. The Cornish foot went up the steep slope under fire, Sir Bevil Grenville leading his pikemen, and took the crest, where Grenville was killed; Waller drew back behind a wall and slipped away in the night. The next day an ammunition cart blew up beside Hopton and blinded him for a time.");
 
-export const roundwayDown = planned("roundway-down", "Roundway Down", "13 July 1643", BCW,
-  "Waller had shut Hopton's foot up in Devizes, when Lord Wilmot came from Oxford with the horse alone. Waller turned to meet him on the down; Wilmot's and Byron's brigades charged and routed Haselrig's armoured cuirassiers, the 'Lobsters', and Waller's horse, driving many over a steep drop at the edge of the down, and Hopton's men came out of the town to finish off the foot. The Parliamentarians called it 'Runaway Down'.");
 
 export const bristol1643 = planned("bristol-1643", "Storming of Bristol", "23\u201326 July 1643", BCW,
   "Prince Rupert and his brother Maurice stormed England's second city. The Cornish lost many men and their best officers attacking the walls in the south, but on the west side Colonel Wentworth's brigade and Washington's dragoons broke through the wall between the forts, and Nathaniel Fiennes surrendered the city with its guns and the ships in its harbour.");
@@ -760,15 +752,6 @@ export const bristol1643 = planned("bristol-1643", "Storming of Bristol", "23\u2
 export const gloucester1643 = planned("gloucester-1643", "Siege of Gloucester", "10 August \u2013 5 September 1643", BCW,
   "After Bristol, Charles laid siege to Gloucester himself, the last Parliamentarian town on the Severn. Edward Massey's garrison of 1,500 held out for a month against bombardment and mining, until the Earl of Essex marched across England with the London trained bands and the king drew off before him.");
 
-export const newbury1643 = planned("newbury-1643", "First Newbury", "20 September 1643", BCW,
-  "Coming back from Gloucester, Essex found the king's army across his road at Newbury. All day the Royalist horse charged the London trained bands on the open common in the south, and Byron's men fought for Round Hill in the north, where Lord Falkland rode to his death through a gap in a hedge; Essex's foot held their ground. Short of powder, the king withdrew in the night and Essex marched on to London.");
-newbury1643.art = {
-  "src": "/art/death-of-falkland-at-newbury-960.jpg",
-  "title": "The Death of Falkland at Newbury, 1643",
-  "artist": "unknown engraver",
-  "date": "c. 1873",
-  "page": "https://commons.wikimedia.org/wiki/File:Death_of_Falkland_at_Newbury,_1643.jpg"
-};
 
 export const winceby = planned("winceby", "Winceby", "11 October 1643", BCW,
   "A fight of horsemen in Lincolnshire: the Eastern Association's cavalry under Cromwell and Sir Thomas Fairfax met the Royalist horse trying to relieve Bolingbroke Castle. Cromwell's horse was shot under him in the first charge, but Fairfax took the Royalists in the flank and they broke and fled; at Horncastle, at a place still called Slash Hollow, many were cut down.");
@@ -776,11 +759,7 @@ export const winceby = planned("winceby", "Winceby", "11 October 1643", BCW,
 export const nantwich = planned("nantwich", "Nantwich", "25 January 1644", BCW,
   "Lord Byron was besieging Nantwich with regiments brought back from Ireland, when Sir Thomas Fairfax came over the Pennines to relieve it. A thaw had flooded the Weaver and split Byron's army in two; Fairfax attacked while the halves were apart, the garrison came out to join him, and most of Byron's foot surrendered, among them a young officer called George Monck.");
 
-export const cheriton = planned("cheriton", "Cheriton", "29 March 1644", BCW,
-  "Waller and Haselrig against Hopton and the Earl of Forth in the Hampshire downs. The Royalists had won the opening fight in Cheriton Wood, until a young colonel, Sir Henry Bard, charged without orders and his regiment was cut off and destroyed; the Royalist horse were then sent in piecemeal down a lane and beaten, and Hopton and Forth drew off to Basing. It ended the king's hopes in the south-east.");
 
-export const cropredyBridge = planned("cropredy-bridge", "Cropredy Bridge", "29 June 1644", BCW,
-  "The king's and Waller's armies marched up either side of the Cherwell, and when a gap opened in the Royalist column Waller pushed across Cropredy Bridge and the ford below to cut off its rear. The Earl of Cleveland's and the Earl of Northampton's horse turned and charged, and drove him back over the river, taking eleven of his guns. Waller's army fell apart from desertion soon after.");
 
 
 export const lostwithiel = planned("lostwithiel", "Lostwithiel", "21 August \u2013 2 September 1644", BCW,

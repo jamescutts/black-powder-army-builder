@@ -1,0 +1,378 @@
+{
+  "id": "newbury-1643",
+  "name": "First Newbury",
+  "date": "20 September 1643",
+  "campaign": "british-civil-wars",
+  "art": {
+    "src": "/art/death-of-falkland-at-newbury-960.jpg",
+    "title": "The Death of Falkland at Newbury, 1643",
+    "artist": "unknown engraver",
+    "date": "c. 1873",
+    "page": "https://commons.wikimedia.org/wiki/File:Death_of_Falkland_at_Newbury,_1643.jpg"
+  },
+  "sides": {
+    "Royalist": {
+      "commander": "Charles I"
+    },
+    "Parliamentarian": {
+      "commander": "Earl of Essex"
+    }
+  },
+  "summary": "Having relieved Gloucester, the Earl of Essex marched for London, and the king's army raced him and got across his road at Newbury. Essex attacked at dawn, and Skippon's foot took Round Hill, which the Royalists had left unguarded, while Stapleton's horse cleared Wash Common. All day the Royalists attacked: Rupert's horse charged again and again on the common and broke Stapleton's brigade, and Byron's horse and foot fought their way up the lanes to retake Round Hill, Lord Falkland among the dead. The London Trained Bands stood in the open under heavy gunfire to hold the gap between Essex's wings. At nightfall, almost out of powder, the king's army drew off, and Essex marched on to London the next day.",
+  "sources": [
+    {
+      "label": "First Battle of Newbury (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Battle_of_Newbury"
+    }
+  ],
+  "forces": [
+    {
+      "id": "newbury-1643-royalist",
+      "nationId": "early-oxford",
+      "name": "The King's Army",
+      "side": "Royalist",
+      "flag": "/flags/royal-standard-england-1603.svg",
+      "summary": "The Oxford army, back from Gloucester, which had got across Essex's road to London at Newbury. Caught napping when Skippon took Round Hill, it spent the day in piecemeal attacks: Rupert's horse on Wash Common, Byron's horse and foot at Round Hill along a narrow lane lined with musketeers, Vavasour's brigade on the other flank. By nightfall it had taken the hill but was almost out of powder.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A body of about 1,200 foot is a pike block with its two sleeves of musketeers, and about 800 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Wikipedia gives the Royalists 7,500 foot and 7,000 horse, with six heavy, six medium and eight light guns.",
+        "Gerard's two regiments were to push through the gap in Essex's line that the London Trained Bands closed."
+      ],
+      "missing": [
+        {
+          "name": "Lord Falkland",
+          "reason": "the king's secretary of state, killed riding with Byron's horse"
+        }
+      ],
+      "command": [
+        {
+          "unit": "tkeo-overall",
+          "variant": "King Charles I (Command Rating 8)",
+          "name": "Charles I"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkeo-battalia",
+          "name": "The left wing, on Wash Common",
+          "commander": {
+            "variant": "Prince Rupert (Command Rating 9)",
+            "name": "Prince Rupert"
+          },
+          "units": [
+            {
+              "unit": "tkeo-cavalry",
+              "name": "Rupert's horse (1)"
+            },
+            {
+              "unit": "tkeo-cavalry",
+              "name": "Rupert's horse (2)"
+            },
+            {
+              "unit": "tkeo-cavalry",
+              "name": "Rupert's horse (3)"
+            },
+            {
+              "unit": "tkeo-cavalry",
+              "name": "Rupert's horse (4)"
+            },
+            {
+              "unit": "tkeo-cavalry",
+              "name": "Rupert's horse (5)"
+            }
+          ]
+        },
+        {
+          "type": "tkeo-battalia",
+          "name": "The centre",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Sir John Byron"
+          },
+          "units": [
+            {
+              "unit": "tkeo-cavalry",
+              "name": "Byron's horse (1)"
+            },
+            {
+              "unit": "tkeo-cavalry",
+              "name": "Byron's horse (2)"
+            },
+            {
+              "unit": "tkeo-pike",
+              "name": "The three regiments that attacked Round Hill, pikes"
+            },
+            {
+              "unit": "tkeo-musket",
+              "name": "The three regiments that attacked Round Hill, musketeers (1)"
+            },
+            {
+              "unit": "tkeo-musket",
+              "name": "The three regiments that attacked Round Hill, musketeers (2)"
+            },
+            {
+              "unit": "tkeo-heavy-gun",
+              "name": "The battery of heavy guns"
+            }
+          ]
+        },
+        {
+          "type": "tkeo-battalia",
+          "name": "Belasyse's and Gerard's foot",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Sir John Belasyse"
+          },
+          "units": [
+            {
+              "unit": "tkeo-pike",
+              "name": "Belasyse's two regiments, pikes"
+            },
+            {
+              "unit": "tkeo-musket",
+              "name": "Belasyse's two regiments, musketeers (1)"
+            },
+            {
+              "unit": "tkeo-musket",
+              "name": "Belasyse's two regiments, musketeers (2)"
+            },
+            {
+              "unit": "tkeo-pike",
+              "name": "Charles Gerard's two regiments, pikes"
+            },
+            {
+              "unit": "tkeo-musket",
+              "name": "Charles Gerard's two regiments, musketeers (1)"
+            },
+            {
+              "unit": "tkeo-musket",
+              "name": "Charles Gerard's two regiments, musketeers (2)"
+            },
+            {
+              "unit": "tkeo-medium-gun",
+              "name": "Medium guns"
+            }
+          ]
+        },
+        {
+          "type": "tkeo-battalia",
+          "name": "The right wing",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Sir William Vavasour"
+          },
+          "units": [
+            {
+              "unit": "tkeo-pike",
+              "name": "Vavasour's brigade (1), pikes"
+            },
+            {
+              "unit": "tkeo-musket",
+              "name": "Vavasour's brigade (1), musketeers (1)"
+            },
+            {
+              "unit": "tkeo-musket",
+              "name": "Vavasour's brigade (1), musketeers (2)"
+            },
+            {
+              "unit": "tkeo-pike",
+              "name": "Vavasour's brigade (2), pikes"
+            },
+            {
+              "unit": "tkeo-musket",
+              "name": "Vavasour's brigade (2), musketeers (1)"
+            },
+            {
+              "unit": "tkeo-musket",
+              "name": "Vavasour's brigade (2), musketeers (2)"
+            },
+            {
+              "unit": "tkeo-cavalry",
+              "name": "The horse with Vavasour"
+            },
+            {
+              "unit": "tkeo-light-gun",
+              "name": "Light guns"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "newbury-1643-parliamentarian",
+      "nationId": "essex",
+      "name": "The Earl of Essex's Army",
+      "side": "Parliamentarian",
+      "period": "early",
+      "flag": "/flags/parliament.svg",
+      "summary": "Essex's army on its way home from relieving Gloucester, stiffened by a brigade of the London Trained Bands. It advanced at dawn in three bodies of foot lined and flanked with horse, took Round Hill, and held against attack after attack all day; the Red and Blue Regiments of the Trained Bands stood in the open under the fire of eight heavy guns to close the gap between its wings.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A body of about 1,200 foot is a pike block with its two sleeves of musketeers, and about 800 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Essex commanded the right wing himself; its battalia commander stands for him, for Essex to give it orders as the army's commander.",
+        "Wikipedia gives Essex about 14,000 men, 6,000 of them horse and dragoons, with two heavy guns and about twenty light ones."
+      ],
+      "command": [
+        {
+          "unit": "tkes-overall",
+          "variant": "The Earl of Essex (Command Rating 8)",
+          "name": "Earl of Essex"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkes-battalia",
+          "name": "The left wing of horse",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Sir Philip Stapleton"
+          },
+          "units": [
+            {
+              "unit": "tkes-lifeguard",
+              "name": "The Earl's Lifeguard"
+            },
+            {
+              "unit": "tkes-horse",
+              "name": "Stapleton's brigade (1)"
+            },
+            {
+              "unit": "tkes-horse",
+              "name": "Stapleton's brigade (2)"
+            },
+            {
+              "unit": "tkes-horse",
+              "name": "Stapleton's brigade (3)"
+            }
+          ]
+        },
+        {
+          "type": "tkes-battalia",
+          "name": "The right wing",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Under Essex himself"
+          },
+          "units": [
+            {
+              "unit": "tkes-pike",
+              "name": "Essex's foot (1), pikes"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "Essex's foot (1), musketeers (1)"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "Essex's foot (1), musketeers (2)"
+            },
+            {
+              "unit": "tkes-pike",
+              "name": "Essex's foot (2), pikes"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "Essex's foot (2), musketeers (1)"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "Essex's foot (2), musketeers (2)"
+            },
+            {
+              "unit": "tkes-horse",
+              "name": "The horse with Essex"
+            },
+            {
+              "unit": "tkes-light-gun",
+              "name": "Light guns"
+            }
+          ]
+        },
+        {
+          "type": "tkes-battalia",
+          "name": "Round Hill",
+          "commander": {
+            "variant": "Philip Skippon (Command Rating 8)",
+            "name": "Philip Skippon"
+          },
+          "units": [
+            {
+              "unit": "tkes-commanded",
+              "name": "Skippon's thousand musketeers on Round Hill",
+              "options": [
+                "large-commanded"
+              ]
+            },
+            {
+              "unit": "tkes-pike",
+              "name": "Skippon's foot, pikes"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "Skippon's foot, musketeers (1)"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "Skippon's foot, musketeers (2)"
+            },
+            {
+              "unit": "tkes-pike",
+              "name": "Mainwaring's Regiment, pikes"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "Mainwaring's Regiment, musketeers (1)"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "Mainwaring's Regiment, musketeers (2)"
+            },
+            {
+              "unit": "tkes-heavy-gun",
+              "name": "The two heavy guns"
+            }
+          ]
+        },
+        {
+          "type": "tkes-battalia",
+          "name": "The London Trained Bands",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Their commander"
+          },
+          "units": [
+            {
+              "unit": "tkes-tb-pike",
+              "name": "The Red Regiment, pikes"
+            },
+            {
+              "unit": "tkes-tb-musket",
+              "name": "The Red Regiment, musketeers (1)"
+            },
+            {
+              "unit": "tkes-tb-musket",
+              "name": "The Red Regiment, musketeers (2)"
+            },
+            {
+              "unit": "tkes-tb-pike",
+              "name": "The Blue Regiment, pikes"
+            },
+            {
+              "unit": "tkes-tb-musket",
+              "name": "The Blue Regiment, musketeers (1)"
+            },
+            {
+              "unit": "tkes-tb-musket",
+              "name": "The Blue Regiment, musketeers (2)"
+            },
+            {
+              "unit": "tkes-light-gun",
+              "name": "More light guns"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

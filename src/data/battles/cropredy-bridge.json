@@ -1,0 +1,320 @@
+{
+  "id": "cropredy-bridge",
+  "name": "Cropredy Bridge",
+  "date": "29 June 1644",
+  "campaign": "british-civil-wars",
+  "sides": {
+    "Royalist": {
+      "commander": "Charles I"
+    },
+    "Parliamentarian": {
+      "commander": "Sir William Waller"
+    }
+  },
+  "summary": "With Rupert gone north, the king slipped out of Oxford between the armies of Essex and Waller, who quarrelled and split up, Essex going west and Waller following the king. At the end of June the two armies marched north up either bank of the Cherwell, in sight of each other. When the king hurried his van on to cut off reinforcements coming to Waller, a gap opened, and Waller sent Middleton over Cropredy Bridge to cut off the Royalist rear while he himself crossed Slat Mill Ford to the south. The Earl of Cleveland's brigade charged Middleton's column, and the Earl of Northampton's drove Waller back over the ford; with the King's Lifeguard come back to help, Cleveland charged again and drove Middleton back over the bridge, taking eleven guns. Waller's army, beaten and unpaid, melted away by desertion, and the king was free to follow Essex into Cornwall.",
+  "sources": [
+    {
+      "label": "Battle of Cropredy Bridge (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Cropredy_Bridge"
+    }
+  ],
+  "forces": [
+    {
+      "id": "cropredy-bridge-royalist",
+      "nationId": "early-oxford",
+      "name": "The King's Army",
+      "side": "Royalist",
+      "flag": "/flags/royal-standard-england-1603.svg",
+      "summary": "The king's Oxford army, marching north up the Cherwell with Waller shadowing it on the far bank. When it hurried on to cut off some horse joining Waller, its rearguard, the Earl of Cleveland's and the Earl of Northampton's brigades with some foot, was left behind; it was enough to throw back Waller's two attacks and take eleven of his guns.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A body of about 1,300 foot is a pike block with its two sleeves of musketeers, and about 500 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "The vanguard and main body had crossed Hay's Bridge, a mile and more ahead, when Waller attacked: only Cleveland's and Northampton's brigades and the musketeers stand to meet him, and the King's Lifeguard and the main body come back later.",
+        "Forth, the Lord General, commanded under the king; who led the foot Wikipedia doesn't say."
+      ],
+      "command": [
+        {
+          "unit": "tkeo-overall",
+          "variant": "King Charles I (Command Rating 8)",
+          "name": "Charles I"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkeo-battalia",
+          "name": "Cleveland's brigade",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Earl of Cleveland"
+          },
+          "units": [
+            {
+              "unit": "tkeo-cavalry",
+              "name": "The Earl of Cleveland's brigade (1)"
+            },
+            {
+              "unit": "tkeo-cavalry",
+              "name": "The Earl of Cleveland's brigade (2)"
+            },
+            {
+              "unit": "tkeo-commanded",
+              "name": "The musketeers at Hay's Bridge"
+            }
+          ]
+        },
+        {
+          "type": "tkeo-battalia",
+          "name": "Northampton's brigade",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Earl of Northampton"
+          },
+          "units": [
+            {
+              "unit": "tkeo-cavalry",
+              "name": "The Earl of Northampton's brigade (1)"
+            },
+            {
+              "unit": "tkeo-cavalry",
+              "name": "The Earl of Northampton's brigade (2)"
+            }
+          ]
+        },
+        {
+          "type": "tkeo-battalia",
+          "name": "The King's Lifeguard",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Lord Bernard Stuart"
+          },
+          "units": [
+            {
+              "unit": "tkeo-cavalry",
+              "name": "The King's Lifeguard of Horse",
+              "options": [
+                "kings-guard-cavalry"
+              ]
+            },
+            {
+              "unit": "tkeo-dragoons",
+              "name": "The dragoons sent to the bridge"
+            }
+          ]
+        },
+        {
+          "type": "tkeo-battalia",
+          "name": "The main body",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Earl of Forth"
+          },
+          "units": [
+            {
+              "unit": "tkeo-pike",
+              "name": "The Oxford foot (1), pikes"
+            },
+            {
+              "unit": "tkeo-musket",
+              "name": "The Oxford foot (1), musketeers (1)"
+            },
+            {
+              "unit": "tkeo-musket",
+              "name": "The Oxford foot (1), musketeers (2)"
+            },
+            {
+              "unit": "tkeo-pike",
+              "name": "The Oxford foot (2), pikes"
+            },
+            {
+              "unit": "tkeo-musket",
+              "name": "The Oxford foot (2), musketeers (1)"
+            },
+            {
+              "unit": "tkeo-musket",
+              "name": "The Oxford foot (2), musketeers (2)"
+            },
+            {
+              "unit": "tkeo-pike",
+              "name": "The Oxford foot (3), pikes"
+            },
+            {
+              "unit": "tkeo-musket",
+              "name": "The Oxford foot (3), musketeers (1)"
+            },
+            {
+              "unit": "tkeo-musket",
+              "name": "The Oxford foot (3), musketeers (2)"
+            },
+            {
+              "unit": "tkeo-cavalry",
+              "name": "The horse of the vanguard (1)"
+            },
+            {
+              "unit": "tkeo-cavalry",
+              "name": "The horse of the vanguard (2)"
+            },
+            {
+              "unit": "tkeo-medium-gun",
+              "name": "The guns"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cropredy-bridge-parliamentarian",
+      "nationId": "waller",
+      "name": "Sir William Waller's Army",
+      "side": "Parliamentarian",
+      "period": "1644",
+      "flag": "/flags/parliament.svg",
+      "summary": "Waller's army, shadowing the king's from the high ground west of the Cherwell. Seeing the Royalist column open up, it attacked in two places: Middleton over Cropredy Bridge with two regiments of horse, nine companies of foot and the guns, Waller himself over Slat Mill Ford with 1,000 men. Both were thrown back, and only the two regiments of foot holding the bridge stopped the Royalists following them over.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A body of about 1,300 foot is a pike block with its sleeves of musketeers, and about 500 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Waller led the column over the ford himself; its battalia commander stands for him, for Waller to give it orders as the army's commander.",
+        "Only part of each army was engaged, as Wikipedia says; the rest of Waller's stands on the hill beyond the river."
+      ],
+      "command": [
+        {
+          "unit": "tkwa-overall",
+          "variant": "Sir William Waller (Command Rating 8)",
+          "name": "Sir William Waller"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkwa-battalia",
+          "name": "Middleton's column, over the bridge",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Lieutenant General John Middleton"
+          },
+          "units": [
+            {
+              "unit": "tkwa-horse",
+              "name": "Sir Arthur Haselrig's Regiment"
+            },
+            {
+              "unit": "tkwa-horse",
+              "name": "Colonel Vandruske's Regiment"
+            },
+            {
+              "unit": "tkwa-commanded",
+              "name": "Nine companies of foot",
+              "options": [
+                "large-commanded"
+              ]
+            },
+            {
+              "unit": "tkwa-medium-gun",
+              "name": "The train, under Sir James Wemyss"
+            }
+          ]
+        },
+        {
+          "type": "tkwa-battalia",
+          "name": "Waller's column, over Slat Mill Ford",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Under Waller himself"
+          },
+          "units": [
+            {
+              "unit": "tkwa-horse",
+              "name": "Waller's horse at the ford"
+            },
+            {
+              "unit": "tkwa-pike",
+              "name": "Waller's foot at the ford, pikes"
+            },
+            {
+              "unit": "tkwa-musket",
+              "name": "Waller's foot at the ford, musketeers (1)"
+            },
+            {
+              "unit": "tkwa-musket",
+              "name": "Waller's foot at the ford, musketeers (2)"
+            }
+          ]
+        },
+        {
+          "type": "tkwa-battalia",
+          "name": "The bridge guard",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Colonel Ralph Weldon"
+          },
+          "units": [
+            {
+              "unit": "tkwa-pike",
+              "name": "Colonel Weldon's Kentish Regiment, pikes"
+            },
+            {
+              "unit": "tkwa-musket",
+              "name": "Colonel Weldon's Kentish Regiment, musketeers (1)"
+            },
+            {
+              "unit": "tkwa-musket",
+              "name": "Colonel Weldon's Kentish Regiment, musketeers (2)"
+            },
+            {
+              "unit": "tkwa-tb-pike",
+              "name": "The Tower Hamlets Trained Bands, pikes"
+            },
+            {
+              "unit": "tkwa-tb-musket",
+              "name": "The Tower Hamlets Trained Bands, musketeers (1)"
+            },
+            {
+              "unit": "tkwa-tb-musket",
+              "name": "The Tower Hamlets Trained Bands, musketeers (2)"
+            }
+          ]
+        },
+        {
+          "type": "tkwa-battalia",
+          "name": "The rest of the army, on the high ground",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "The reserve's commander"
+          },
+          "units": [
+            {
+              "unit": "tkwa-horse",
+              "name": "Waller's horse (1)"
+            },
+            {
+              "unit": "tkwa-horse",
+              "name": "Waller's horse (2)"
+            },
+            {
+              "unit": "tkwa-horse",
+              "name": "Waller's horse (3)"
+            },
+            {
+              "unit": "tkwa-pike",
+              "name": "Waller's foot, pikes"
+            },
+            {
+              "unit": "tkwa-musket",
+              "name": "Waller's foot, musketeers (1)"
+            },
+            {
+              "unit": "tkwa-musket",
+              "name": "Waller's foot, musketeers (2)"
+            },
+            {
+              "unit": "tkwa-musket",
+              "name": "Waller's foot, musketeers (3)"
+            },
+            {
+              "unit": "tkwa-light-gun",
+              "name": "Guns on the hill"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
