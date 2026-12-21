@@ -30,6 +30,7 @@ export function rosterFromForce(nation: Nation, force: HistoricalForce): { roste
       qty: 1,
       options: fu.options?.length ? [...fu.options] : undefined,
       name: fu.name,
+      ...(fu.flag ? { flag: fu.flag } : {}),
     };
   };
 

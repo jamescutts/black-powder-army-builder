@@ -22,6 +22,7 @@ import { armyPortrait } from "@/lib/portraits";
 import { getNation, termsFor } from "@/data";
 import { alliesOf } from "@/lib/allies";
 import { capital } from "@/data/rulesets";
+import { RegimentFlag } from "./RegimentFlag";
 
 interface Props {
   nation: Nation;
@@ -81,6 +82,7 @@ function LineList({
               truncate
             >
               {commander ? "★ " : ""}
+              <RegimentFlag src={line.flag} />
               {line.qty > 1 ? `${line.qty}× ` : ""}
               {name}
               {sr !== undefined ? ` (${[`${termsFor(nation).rating} ${sr}`, ...choiceRules].join(", ")})` : ""}

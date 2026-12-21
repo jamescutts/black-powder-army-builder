@@ -5,6 +5,7 @@ import type { HistoricalArt } from "@/data/types";
 import type { RosterSheet, SheetBrigade, SheetCommander, SheetUnit } from "@/lib/rosterSheet";
 import type { StatColumn } from "@/data/rulesets";
 import { unitsText } from "@/lib/points";
+import { RegimentFlag } from "./RegimentFlag";
 
 /** A round portrait, with the army's flag on its corner when given one, as the force cards have */
 function Portrait({ art, flag, size }: { art: HistoricalArt; flag?: string; size: "lg" | "sm" }) {
@@ -60,6 +61,7 @@ function UnitRow({ u, stats, regiment, noPoints }: { u: SheetUnit; stats: StatCo
     <tr className="sheet-unit" data-regiment={regiment || undefined} data-stats={stats.length}>
       <td className="sheet-unit-name">
         <span className="sheet-unit-title">
+          <RegimentFlag src={u.flag} />
           {u.qty > 1 ? `${u.qty}× ` : ""}
           {u.name}
         </span>

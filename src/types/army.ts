@@ -14,6 +14,8 @@ export interface RosterUnitLine {
    * commander's, e.g. "Generalmajor v. Horn". Its type is always shown alongside.
    */
   name?: string;
+  /** Its regiment's own flag, from the historical force it was started from, shown beside its name */
+  flag?: string;
   /**
    * For a battery whose brigade type has `attachBatteries`: the key of the brigade instance it's
    * attached to, if any

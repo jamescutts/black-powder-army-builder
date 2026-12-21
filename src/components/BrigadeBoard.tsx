@@ -23,6 +23,7 @@ import { IconAlertTriangle, IconChevronDown, IconCircleDashed, IconCopy, IconPen
 import type { HistoricalForce, Nation, RegimentDef } from "@/data/types";
 import type { RosterBrigadeInstance, RosterRegimentInstance, RosterState, RosterUnitLine } from "@/types/army";
 import { UnitLineEditor } from "./UnitLineEditor";
+import { RegimentFlag } from "./RegimentFlag";
 import { InlineName } from "./InlineName";
 import { PeriodPicker } from "./PeriodPicker";
 import { CommanderPortrait } from "./CommanderPortrait";
@@ -221,7 +222,7 @@ export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false,
       return [...counts].map(([label, qty]) => (qty > 1 ? `${qty}\u00d7 ${label}` : label)).join(", ");
     };
 
-    const groups: { label: string; units: string }[] = [];
+    const groups: { label: string; units: string; flag?: string }[] = [];
     bt?.slots.forEach((slot, si) => {
       if (!slot.regiment) return;
       (bi.regimentSlots?.[si] ?? []).forEach((reg, ri) => {
@@ -237,7 +238,7 @@ export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false,
     for (const line of lines) {
       if (!line.name?.trim()) continue;
       const units = countUnits([{ line }]);
-      if (units) groups.push({ label: line.name.trim(), units });
+      if (units) groups.push({ label: line.name.trim(), units, flag: line.flag });
     }
     const others = countUnits(lines.filter((l) => !l.name?.trim()).map((line) => ({ line })));
     return { commander, groups, others, empty: groups.length === 0 && !others };
@@ -701,6 +702,7 @@ export function BrigadeBoard({ nation, roster, onChange, startCollapsed = false,
                       )}
                       {summary.groups.map((g, i) => (
                         <Text size="xs" key={i}>
+                          <RegimentFlag src={g.flag} />
                           <Text span size="xs" fw={600}>
                             {g.label}:
                           </Text>{" "}

@@ -15,6 +15,8 @@ without forces yet are in planned.ts.
 import json
 from pathlib import Path
 
+import regimental_flags
+
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "src" / "data" / "battles"
 CAMPAIGN = "british-civil-wars"
@@ -3697,7 +3699,11 @@ BATTLES = [newburn, powick_bridge, edgehill, braddock_down, hopton_heath, stratt
            st_fagans, colchester_1648, preston_1648, carbisdale, dunbar_1650, inverkeithing, worcester_1651]
 
 
+USED_FLAGS = set()
+
+
 def write(b):
+    regimental_flags.apply(b, USED_FLAGS)
     path = OUT / f"{b['id']}.json"
     path.write_text(json.dumps(b, indent=2, ensure_ascii=False) + "\n")
     print(f"wrote {path.relative_to(ROOT)}")
@@ -3706,3 +3712,5 @@ def write(b):
 if __name__ == "__main__":
     for make in BATTLES:
         write(make())
+    regimental_flags.write_flags()
+    regimental_flags.check(USED_FLAGS)

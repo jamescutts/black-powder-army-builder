@@ -10,6 +10,7 @@ import { newKey } from "@/lib/id";
 import { InlineName } from "@/components/InlineName";
 import { limitBadge, shownMax } from "@/lib/limitBadge";
 import { optionDelta, optionsForUnit, resolveLine, signedPoints, toggleLineOption, unitOptionBlocked } from "@/lib/options";
+import { RegimentFlag } from "@/components/RegimentFlag";
 
 interface Props {
   eligibleUnits: UnitEntry[];
@@ -251,6 +252,7 @@ export function UnitLineEditor({
                   ) : brigade ? (
                     // The unit's own name, typed in place; once it has one, its type follows
                     <Text size="sm" span>
+                      <RegimentFlag src={line.flag} />
                       <InlineName
                         value={line.name}
                         placeholder={`${name}${showVariantInName ? ` (${line.variantLabel})` : ""}`}

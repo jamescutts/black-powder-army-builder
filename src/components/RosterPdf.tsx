@@ -180,6 +180,8 @@ const s = StyleSheet.create({
 export interface SheetImages {
   flag?: string;
   portraits: Map<string, string>;
+  /** The regiments' own flags, by their SVGs' paths */
+  regimentFlags: Map<string, string>;
 }
 
 function Star() {
@@ -245,10 +247,12 @@ function Commander({
   );
 }
 
-function Unit({ u, stats, first, noPoints }: { u: SheetUnit; stats: StatColumn[]; first: boolean; noPoints?: boolean }) {
+function Unit({ u, stats, first, noPoints, flag }: { u: SheetUnit; stats: StatColumn[]; first: boolean; noPoints?: boolean; flag?: string }) {
   return (
     <View style={[s.row, first ? { borderTopWidth: 0 } : {}]} wrap={false}>
-      <View style={s.cName}>
+      <View style={[s.cName, { flexDirection: "row" }]}>
+        {flag && <Image src={flag} style={{ width: 13, height: 9, marginRight: 4, marginTop: 1.5 }} />}
+        <View style={{ flex: 1 }}>
         <Text>
           <Text style={s.unitName}>
             {u.qty > 1 ? `${u.qty}× ` : ""}
@@ -258,6 +262,7 @@ function Unit({ u, stats, first, noPoints }: { u: SheetUnit; stats: StatColumn[]
           {u.attached && <Text style={[s.dim, s.cell, { fontStyle: "italic" }]}> ({u.attached})</Text>}
         </Text>
         {u.special.length > 0 && <Text style={s.rules}>{u.special.join(", ")}</Text>}
+        </View>
       </View>
       <Text style={[s.cType, s.cell]}>{u.type}</Text>
       {stats.map(({ key }) => (
@@ -329,7 +334,7 @@ function Brigade({
               )}
               <View style={g.label ? s.regimentBlock : {}}>
                 {g.units.map((u, j) => (
-                  <Unit key={j} u={u} stats={stats} first={j === 0} noPoints={noPoints} />
+                  <Unit key={j} u={u} stats={stats} first={j === 0} noPoints={noPoints} flag={u.flag && images.regimentFlags.get(u.flag)} />
                 ))}
               </View>
             </View>
@@ -591,7 +596,20 @@ async function sheetImages(sheet: RosterSheet): Promise<SheetImages> {
     )
   );
   const flag = sheet.flag ? await flagPng(sheet.flag, !!sheet.portrait).catch(() => undefined) : undefined;
-  return { flag, portraits };
+  const regimentFlags = new Map<string, string>();
+  const srcs = new Set(
+    [...sheet.brigades, ...sheet.allyContingents.flatMap((c) => c.brigades)].flatMap((b) =>
+      b.groups.flatMap((g) => g.units.map((u) => u.flag)).filter((f): f is string => !!f)
+    )
+  );
+  await Promise.all(
+    [...srcs].map((src) =>
+      flagPng(src, false)
+        .then((png) => regimentFlags.set(src, png))
+        .catch(() => {})
+    )
+  );
+  return { flag, portraits, regimentFlags };
 }
 
 /** The roster as a PDF file */

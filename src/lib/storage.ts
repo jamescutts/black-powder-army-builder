@@ -3,6 +3,7 @@ import type { BrigadeType, Nation, UnitOption } from "@/data/types";
 import type { RosterRegimentInstance, RosterState, RosterUnitLine } from "@/types/army";
 import { newKey } from "@/lib/id";
 import { getForce } from "@/data/battles";
+import { rosterFromForce } from "@/lib/forces";
 import { getNation, nationHref } from "@/data";
 import { regimentOptionsOf, unitOptionsOf } from "@/lib/options";
 
@@ -197,6 +198,32 @@ function ownCommander(nation: Nation, commanderUnitId: string, line: RosterUnitL
   return { ...line, unitId: commanderUnitId, variantLabel: kept?.label };
 }
 
+/**
+ * A list started from a historical force before its regiments had flags gets them now: its lines keep the keys
+ * the force built them with, so each takes the flag of the force's unit with its key, while it's still that unit.
+ */
+function withForceFlags(nation: Nation, roster: RosterState): RosterState {
+  const force = roster.sourceForceId ? getForce(roster.sourceForceId) : undefined;
+  if (!force) return roster;
+  const flags = new Map<string, { unitId: string; flag: string }>();
+  const each = (bis: RosterState["brigadeInstances"], f: (l: RosterUnitLine) => RosterUnitLine) =>
+    bis.map((bi) => ({
+      ...bi,
+      slotLines: bi.slotLines.map((ls) => ls.map(f)),
+      regimentSlots: bi.regimentSlots.map((rs) => rs?.map((r) => ({ ...r, slotLines: r.slotLines.map((ls) => ls.map(f)) })) ?? null),
+    }));
+  each(rosterFromForce(nation, force).roster.brigadeInstances, (l) => {
+    if (l.flag) flags.set(l.key, { unitId: l.unitId, flag: l.flag });
+    return l;
+  });
+  if (!flags.size) return roster;
+  const give = (l: RosterUnitLine) => {
+    const f = l.flag ? undefined : flags.get(l.key);
+    return f && f.unitId === l.unitId ? { ...l, flag: f.flag } : l;
+  };
+  return { ...roster, brigadeInstances: each(roster.brigadeInstances, give) };
+}
+
 function tidy(nation: Nation, saved: RosterState): RosterState | null {
   const unitIds = new Set(nation.units.map((u) => u.id));
   const keepLines = (lines: RosterUnitLine[] | undefined) =>
@@ -337,7 +364,7 @@ function tidy(nation: Nation, saved: RosterState): RosterState | null {
       return own ? [{ key: c.key, nationId: ally.id, period: own.period, brigadeInstances: own.brigadeInstances }] : [];
     });
     if (allies.length) tidied.allies = allies;
-    return tidied;
+    return withForceFlags(nation, tidied);
   } catch {
     return null;
   }

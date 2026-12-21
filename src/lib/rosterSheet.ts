@@ -74,6 +74,8 @@ export interface SheetUnit {
   name: string;
   /** What it is, when the name above is the player's own: "Smoothbore Musket Infantry (Stamina 2)" */
   kind?: string;
+  /** Its regiment's own flag, from the historical force it was started from */
+  flag?: string;
   qty: number;
   /** Infantry, Cavalry, Artillery… */
   type: string;
@@ -126,6 +128,7 @@ function unitOf(nation: Nation, roster: RosterState, line: RosterUnitLine, ctx: 
   return {
     name: own || resolved.name,
     kind: own ? resolved.name : undefined,
+    flag: line.flag,
     qty: line.qty,
     type: resolved.unit.type,
     // Stats as upgraded, e.g. a veteran Dragoon's Hand-to-Hand 9

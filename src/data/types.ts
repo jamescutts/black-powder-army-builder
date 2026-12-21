@@ -800,6 +800,8 @@ export interface ForceUnit {
   options?: string[];
   /** The index of the brigade type's slot it goes in, when the first that takes it isn't the right one */
   slot?: number;
+  /** Its regiment's own flag, e.g. "/flags/regiments/skippon-foot.svg", shown beside its name (see regimental-flags.json) */
+  flag?: string;
 }
 
 /** A regiment in a historical force's brigade, for brigade types built of regiments */
