@@ -61,6 +61,9 @@ import stAlbans1461 from "./st-albans-1461.json";
 import hedgeleyMoor from "./hedgeley-moor.json";
 import hexham from "./hexham.json";
 import edgcote from "./edgcote.json";
+import edgehill from "./edgehill.json";
+import marstonMoor from "./marston-moor.json";
+import naseby from "./naseby.json";
 import towton from "./towton.json";
 import barnet from "./barnet.json";
 import tewkesbury from "./tewkesbury.json";
@@ -353,7 +356,6 @@ import {
   losecoatField,
   newburn,
   powickBridge,
-  edgehill,
   braddockDown,
   hoptonHeath,
   stratton,
@@ -368,14 +370,12 @@ import {
   nantwich,
   cheriton,
   cropredyBridge,
-  marstonMoor,
   lostwithiel,
   tippermuir,
   aberdeen1644,
   newbury1644,
   inverlochy,
   auldearn,
-  naseby,
   alford,
   langport,
   kilsyth,
@@ -1061,7 +1061,7 @@ const allBattles: HistoricalBattle[] = [
   // The British Civil Wars
   newburn,
   powickBridge,
-  edgehill,
+  edgehill as HistoricalBattle,
   braddockDown,
   hoptonHeath,
   stratton,
@@ -1076,14 +1076,14 @@ const allBattles: HistoricalBattle[] = [
   nantwich,
   cheriton,
   cropredyBridge,
-  marstonMoor,
+  marstonMoor as HistoricalBattle,
   lostwithiel,
   tippermuir,
   aberdeen1644,
   newbury1644,
   inverlochy,
   auldearn,
-  naseby,
+  naseby as HistoricalBattle,
   alford,
   langport,
   kilsyth,

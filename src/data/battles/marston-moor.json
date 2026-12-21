@@ -1,0 +1,777 @@
+{
+  "id": "marston-moor",
+  "name": "Marston Moor",
+  "date": "2 July 1644",
+  "campaign": "british-civil-wars",
+  "art": {
+    "src": "/art/cooper-marston-moor-960.jpg",
+    "title": "Marston Moor",
+    "artist": "Abraham Cooper",
+    "date": "1819",
+    "page": "https://commons.wikimedia.org/wiki/File:Abraham_Cooper_(1787-1868)_-_Marston_Moor_-_PRSMG_,_P909_-_Harris_Museum.jpg"
+  },
+  "sides": {
+    "Royalist": {
+      "commander": "Prince Rupert"
+    },
+    "Allied": {
+      "commander": "Earl of Leven"
+    }
+  },
+  "summary": "The armies of the Scots Covenanters, the Eastern Association and the Fairfaxes were besieging York when Prince Rupert came over the Pennines, outmarched them and relieved it. Joined by the Marquess of Newcastle's army from the city, he offered battle on the moor west of York the next day, but the York foot were late, and by evening Rupert thought it too late to fight. At seven, in a thunderstorm, the allies attacked down the slope. On their left Cromwell's horse, with David Leslie's Scots behind them, broke Byron's wing; on their right Goring routed Fairfax's horse, and in the centre six Scots regiments and all of Fairfax's foot ran, and Manchester, and perhaps Leven, left the field. But the Scots in the middle held, and Cromwell brought his horse round behind the Royalist army to beat Goring's. Newcastle's Whitecoats died where they stood. Some 4,000 Royalists were killed, York surrendered within the month, and the north was lost to the king.",
+  "sources": [
+    {
+      "label": "Battle of Marston Moor (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Marston_Moor"
+    },
+    {
+      "label": "Battle of Marston Moor order of battle (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Marston_Moor_order_of_battle"
+    }
+  ],
+  "forces": [
+    {
+      "id": "marston-moor-rupert",
+      "nationId": "welsh-marches",
+      "name": "Prince Rupert's Army",
+      "side": "Royalist",
+      "period": "rupert",
+      "flag": "/flags/royal-standard-england-1603.svg",
+      "summary": "The army Rupert brought over the Pennines to relieve York: his own regiments of horse and foot, Byron's small army from Cheshire and North Wales, regiments back from Ireland and new Lancashire levies. Caught at supper when the allies attacked at seven in the evening, its right wing of horse was broken by Cromwell's, and its foot, after driving back the allied centre, were taken in the rear.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A regiment or brigade of foot (about 1,500 men) is a pike block with its two sleeves of musketeers, and about 500 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Rupert led his reserve of 600 horse himself; it is a battalia of its own here, under Urry, his Sergeant Major General of Horse, for Rupert to join.",
+        "The regiments of each body of foot are those Wikipedia's order of battle groups together."
+      ],
+      "command": [
+        {
+          "unit": "tkwm-overall",
+          "variant": "Prince Rupert (Command Rating 9)",
+          "name": "Prince Rupert"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkwm-battalia",
+          "name": "The right wing, first line",
+          "commander": {
+            "variant": "Lord Byron (Command Rating 8)",
+            "name": "Lord Byron"
+          },
+          "units": [
+            {
+              "unit": "tkwm-cavalry",
+              "name": "Lord Byron's and Colonel Trevor's Regiments"
+            },
+            {
+              "unit": "tkwm-cavalry",
+              "name": "Sir John Urry's and Sir William Vaughan's Regiments"
+            },
+            {
+              "unit": "tkwm-commanded",
+              "name": "The musketeers between the horse"
+            },
+            {
+              "unit": "tkwm-dragoons",
+              "name": "Colonel Washington's Dragoons"
+            }
+          ]
+        },
+        {
+          "type": "tkwm-battalia",
+          "name": "The right wing, second line",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Lord Molyneux"
+          },
+          "units": [
+            {
+              "unit": "tkwm-cavalry",
+              "name": "Prince Rupert's Regiment of Horse"
+            },
+            {
+              "unit": "tkwm-cavalry",
+              "name": "Lord Molyneux's and Sir Thomas Tyldesley's Regiments"
+            },
+            {
+              "unit": "tkwm-cavalry",
+              "name": "Thomas Leveson's Regiment"
+            }
+          ]
+        },
+        {
+          "type": "tkwm-battalia",
+          "name": "Napier's brigade, at the ditch",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Lieutenant Colonel Robert Napier"
+          },
+          "units": [
+            {
+              "unit": "tkwm-pike",
+              "name": "Prince Rupert's and Lord Byron's Regiments, pikes",
+              "options": [
+                "ruperts-own-pike"
+              ]
+            },
+            {
+              "unit": "tkwm-musket",
+              "name": "Prince Rupert's and Lord Byron's Regiments, musketeers (1)"
+            },
+            {
+              "unit": "tkwm-musket",
+              "name": "Prince Rupert's and Lord Byron's Regiments, musketeers (2)"
+            },
+            {
+              "unit": "tkwm-commanded",
+              "name": "The forlorn hope along the ditch"
+            },
+            {
+              "unit": "tkwm-light-gun",
+              "name": "The guns at the ditch"
+            }
+          ]
+        },
+        {
+          "type": "tkwm-battalia",
+          "name": "The foot of Rupert's army",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Henry Tillier"
+          },
+          "units": [
+            {
+              "unit": "tkwm-pike",
+              "name": "Warren's, Erneley's and Gibson's Regiments, from Ireland, pikes"
+            },
+            {
+              "unit": "tkwm-musket",
+              "name": "Warren's, Erneley's and Gibson's Regiments, from Ireland, musketeers (1)"
+            },
+            {
+              "unit": "tkwm-musket",
+              "name": "Warren's, Erneley's and Gibson's Regiments, from Ireland, musketeers (2)"
+            },
+            {
+              "unit": "tkwm-pike",
+              "name": "Tillier's, Broughton's and Ellice's Regiments, pikes"
+            },
+            {
+              "unit": "tkwm-musket",
+              "name": "Tillier's, Broughton's and Ellice's Regiments, musketeers (1)"
+            },
+            {
+              "unit": "tkwm-musket",
+              "name": "Tillier's, Broughton's and Ellice's Regiments, musketeers (2)"
+            },
+            {
+              "unit": "tkwm-pike",
+              "name": "Sir John Girlington's and Henry Cheator's Regiments, pikes"
+            },
+            {
+              "unit": "tkwm-musket",
+              "name": "Sir John Girlington's and Henry Cheator's Regiments, musketeers (1)"
+            },
+            {
+              "unit": "tkwm-musket",
+              "name": "Sir John Girlington's and Henry Cheator's Regiments, musketeers (2)"
+            },
+            {
+              "unit": "tkwm-levy-pike",
+              "name": "Tyldesley's and Chisenall's Lancashire Regiments, pikes"
+            },
+            {
+              "unit": "tkwm-levy-musket",
+              "name": "Tyldesley's and Chisenall's Lancashire Regiments, musketeers (1)"
+            },
+            {
+              "unit": "tkwm-levy-musket",
+              "name": "Tyldesley's and Chisenall's Lancashire Regiments, musketeers (2)"
+            },
+            {
+              "unit": "tkwm-medium-gun",
+              "name": "The guns in the centre"
+            }
+          ]
+        },
+        {
+          "type": "tkwm-battalia",
+          "name": "Rupert's reserve",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Sir John Urry"
+          },
+          "units": [
+            {
+              "unit": "tkwm-lifeguard",
+              "name": "Prince Rupert's Lifeguard"
+            },
+            {
+              "unit": "tkwm-cavalry",
+              "name": "The reserve of horse"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "marston-moor-newcastle",
+      "nationId": "northern-royalist",
+      "name": "The Marquess of Newcastle's Army",
+      "side": "Royalist",
+      "period": "1644",
+      "flag": "/flags/royal-standard-england-1603.svg",
+      "summary": "Newcastle's Northern Horse under Goring, who had broken out of York and joined Rupert in Lancashire, and his foot from the York garrison, late onto the field. Goring's wing routed the allied right, but was broken in its turn by Cromwell's; at the end some of Newcastle's foot, the Whitecoats, made a last stand in a ditched enclosure, usually said to be White Sike Close, and died almost to a man.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A body of foot (about 1,500 men) is a pike block with its two sleeves of musketeers, and about 500 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Lord Eythin, Newcastle's lieutenant general, commanded the Royalist centre; Newcastle, who held no command in the battle, fought in the ranks of a troop of gentlemen volunteers. He is the army's commander here, and rolls.",
+        "Newcastle's foot were seven small divisions of many weak regiments; Newcastle's own Whitecoats, who fought to the last, are Valiant."
+      ],
+      "command": [
+        {
+          "unit": "tkno-overall",
+          "variant": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "name": "Marquess of Newcastle"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkno-battalia",
+          "name": "The left wing, first line",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Lord Goring"
+          },
+          "units": [
+            {
+              "unit": "tkno-cavalry",
+              "name": "Sir Richard Dacre's Brigade"
+            },
+            {
+              "unit": "tkno-cavalry",
+              "name": "Sir Edward Widdrington's Brigade"
+            },
+            {
+              "unit": "tkno-cavalry",
+              "name": "The Derbyshire Horse"
+            },
+            {
+              "unit": "tkno-commanded",
+              "name": "The musketeers between the horse"
+            }
+          ]
+        },
+        {
+          "type": "tkno-battalia",
+          "name": "The left wing, second line",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Sir Charles Lucas"
+          },
+          "units": [
+            {
+              "unit": "tkno-cavalry",
+              "name": "Sir Charles Lucas's Brigade"
+            },
+            {
+              "unit": "tkno-cavalry",
+              "name": "Colonel Tuke's and Colonel Carnaby's Regiments"
+            }
+          ]
+        },
+        {
+          "type": "tkno-battalia",
+          "name": "Blakiston's brigade",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Sir William Blakiston"
+          },
+          "units": [
+            {
+              "unit": "tkno-cavalry",
+              "name": "Sir William Blakiston's Brigade"
+            }
+          ]
+        },
+        {
+          "type": "tkno-battalia",
+          "name": "Newcastle's foot",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Sir Francis Mackworth"
+          },
+          "units": [
+            {
+              "unit": "tkno-pike",
+              "name": "The Whitecoats, pikes",
+              "options": [
+                "valiant-pike"
+              ]
+            },
+            {
+              "unit": "tkno-musket",
+              "name": "The Whitecoats, musketeers (1)"
+            },
+            {
+              "unit": "tkno-musket",
+              "name": "The Whitecoats, musketeers (2)"
+            },
+            {
+              "unit": "tkno-pike",
+              "name": "The other York regiments, pikes"
+            },
+            {
+              "unit": "tkno-musket",
+              "name": "The other York regiments, musketeers (1)"
+            },
+            {
+              "unit": "tkno-musket",
+              "name": "The other York regiments, musketeers (2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "marston-moor-scots",
+      "nationId": "scots-covenanter",
+      "name": "The Army of the Solemn League and Covenant",
+      "side": "Allied",
+      "period": "england",
+      "flag": "/flags/covenanter.svg",
+      "summary": "The Scots army that crossed into England in January under the Earl of Leven, 11,000 foot in nineteen regiments, its horse on small Scots 'nags'. Its foot in the centre were driven back and several regiments ran, but Lumsden's and Crawford-Lindsay's held, and David Leslie's horse, behind Cromwell's, helped break Rupert's right wing.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. Two regiments of foot (a brigade, about 1,500 men) are a pike block with its two sleeves of musketeers, and about 500 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Leven, the allies' commander in chief, drew up the whole army. Some accounts have him flee the field when the right wing and centre broke, as did Manchester, who came back; others say he stayed.",
+        "The rear's brigades are Peter Young's reconstruction, as Wikipedia gives it; Lumsden's own plan is too damaged to read.",
+        "Crawford-Lindsay's and Lord Loudon's (Lumsden's) brigades, which stood when the others ran, are Reliable."
+      ],
+      "command": [
+        {
+          "unit": "tksc-overall",
+          "variant": "Lord Leven (Command Rating 9)",
+          "name": "Earl of Leven"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tksc-battalia",
+          "name": "Horse behind Cromwell",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 7",
+            "name": "Sir David Leslie"
+          },
+          "units": [
+            {
+              "unit": "tksc-cavalry",
+              "name": "David Leslie's and the Earl of Balcarres's Regiments"
+            },
+            {
+              "unit": "tksc-cavalry",
+              "name": "Lord Kirkcudbright's Regiment"
+            },
+            {
+              "unit": "tksc-dragoons",
+              "name": "Colonel Fraser's Dragoons"
+            }
+          ]
+        },
+        {
+          "type": "tksc-battalia",
+          "name": "The vanguard",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "William Baillie"
+          },
+          "units": [
+            {
+              "unit": "tksc-pike",
+              "name": "The Earl of Crawford-Lindsay's brigade, pikes",
+              "options": [
+                "reliable-pike"
+              ]
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "The Earl of Crawford-Lindsay's brigade, musketeers (1)"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "The Earl of Crawford-Lindsay's brigade, musketeers (2)"
+            },
+            {
+              "unit": "tksc-pike",
+              "name": "Sir Alexander Hamilton's brigade, pikes"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "Sir Alexander Hamilton's brigade, musketeers (1)"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "Sir Alexander Hamilton's brigade, musketeers (2)"
+            },
+            {
+              "unit": "tksc-heavy-gun",
+              "name": "Hamilton's guns"
+            }
+          ]
+        },
+        {
+          "type": "tksc-battalia",
+          "name": "The main battle",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Sir James Lumsden"
+          },
+          "units": [
+            {
+              "unit": "tksc-pike",
+              "name": "The Earl of Loudon's brigade, pikes",
+              "options": [
+                "reliable-pike"
+              ]
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "The Earl of Loudon's brigade, musketeers (1)"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "The Earl of Loudon's brigade, musketeers (2)"
+            },
+            {
+              "unit": "tksc-pike",
+              "name": "The Earl of Cassillis's brigade, pikes"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "The Earl of Cassillis's brigade, musketeers (1)"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "The Earl of Cassillis's brigade, musketeers (2)"
+            },
+            {
+              "unit": "tksc-pike",
+              "name": "The Earl of Dunfermline's brigade, pikes"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "The Earl of Dunfermline's brigade, musketeers (1)"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "The Earl of Dunfermline's brigade, musketeers (2)"
+            },
+            {
+              "unit": "tksc-pike",
+              "name": "Lord Livingstone's brigade, pikes"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "Lord Livingstone's brigade, musketeers (1)"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "Lord Livingstone's brigade, musketeers (2)"
+            },
+            {
+              "unit": "tksc-medium-gun",
+              "name": "The guns of the main battle"
+            }
+          ]
+        },
+        {
+          "type": "tksc-battalia",
+          "name": "The rear",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Viscount Dudhope"
+          },
+          "units": [
+            {
+              "unit": "tksc-pike",
+              "name": "Viscount Dudhope's brigade, pikes"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "Viscount Dudhope's brigade, musketeers (1)"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "Viscount Dudhope's brigade, musketeers (2)"
+            },
+            {
+              "unit": "tksc-pike",
+              "name": "Lord Sinclair's and the Galloway Regiments, pikes"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "Lord Sinclair's and the Galloway Regiments, musketeers (1)"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "Lord Sinclair's and the Galloway Regiments, musketeers (2)"
+            },
+            {
+              "unit": "tksc-pike",
+              "name": "The Teviotdale and East Lothian Regiments, pikes"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "The Teviotdale and East Lothian Regiments, musketeers (1)"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "The Teviotdale and East Lothian Regiments, musketeers (2)"
+            }
+          ]
+        },
+        {
+          "type": "tksc-battalia",
+          "name": "Horse with Fairfax",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 7",
+            "name": "Earl of Eglinton"
+          },
+          "units": [
+            {
+              "unit": "tksc-cavalry",
+              "name": "The Earl of Eglinton's Regiment"
+            },
+            {
+              "unit": "tksc-lancers",
+              "name": "The Earl of Leven's Regiment, under Lord Balgonie"
+            },
+            {
+              "unit": "tksc-cavalry",
+              "name": "The Earl of Dalhousie's Regiment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "marston-moor-eastern-association",
+      "nationId": "eastern-association",
+      "name": "The Army of the Eastern Association",
+      "side": "Allied",
+      "flag": "/flags/parliament.svg",
+      "summary": "The Earl of Manchester's army from the eastern counties: the best horse in England under Oliver Cromwell, with his own double regiment of Ironsides, and foot under Lawrence Crawford. Cromwell's wing broke Byron's, was held by Rupert's reserve, then swung round behind the Royalist army to rout Goring's victorious horse in its turn.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A regiment or brigade of foot (about 1,300 men) is a pike block with its two sleeves of musketeers, and about 500 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Cromwell's regiment of fourteen troops is two units of Ironsides; Manchester's foot regiment of eighteen companies is a Large pike block."
+      ],
+      "command": [
+        {
+          "unit": "tkea-overall",
+          "variant": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "name": "Earl of Manchester"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkea-battalia",
+          "name": "The left wing of horse",
+          "commander": {
+            "variant": "Oliver Cromwell (Command Rating 9)",
+            "name": "Oliver Cromwell"
+          },
+          "units": [
+            {
+              "unit": "tkea-ironsides",
+              "name": "Cromwell's Regiment (1)"
+            },
+            {
+              "unit": "tkea-ironsides",
+              "name": "Cromwell's Regiment (2)"
+            },
+            {
+              "unit": "tkea-horse",
+              "name": "The Earl of Manchester's Regiment"
+            },
+            {
+              "unit": "tkea-horse",
+              "name": "Vermuyden's Regiment"
+            },
+            {
+              "unit": "tkea-horse",
+              "name": "Fleetwood's Regiment"
+            },
+            {
+              "unit": "tkea-commanded",
+              "name": "The musketeers between the horse"
+            },
+            {
+              "unit": "tkea-dragoons",
+              "name": "Lilburne's Dragoons"
+            }
+          ]
+        },
+        {
+          "type": "tkea-battalia",
+          "name": "The foot",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Lawrence Crawford"
+          },
+          "units": [
+            {
+              "unit": "tkea-pike",
+              "name": "The Earl of Manchester's Regiment, pikes",
+              "options": [
+                "large-pike"
+              ]
+            },
+            {
+              "unit": "tkea-musket",
+              "name": "The Earl of Manchester's Regiment, musketeers (1)"
+            },
+            {
+              "unit": "tkea-musket",
+              "name": "The Earl of Manchester's Regiment, musketeers (2)"
+            },
+            {
+              "unit": "tkea-pike",
+              "name": "Crawford's and Hobart's Regiments, pikes"
+            },
+            {
+              "unit": "tkea-musket",
+              "name": "Crawford's and Hobart's Regiments, musketeers (1)"
+            },
+            {
+              "unit": "tkea-musket",
+              "name": "Crawford's and Hobart's Regiments, musketeers (2)"
+            },
+            {
+              "unit": "tkea-pike",
+              "name": "Russell's, Montagu's and Pickering's Regiments, pikes"
+            },
+            {
+              "unit": "tkea-musket",
+              "name": "Russell's, Montagu's and Pickering's Regiments, musketeers (1)"
+            },
+            {
+              "unit": "tkea-musket",
+              "name": "Russell's, Montagu's and Pickering's Regiments, musketeers (2)"
+            },
+            {
+              "unit": "tkea-light-gun",
+              "name": "The Association's guns"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "marston-moor-fairfax",
+      "nationId": "fairfax-northern",
+      "name": "Lord Fairfax's Army",
+      "side": "Allied",
+      "flag": "/flags/parliament.svg",
+      "summary": "The Yorkshire army of Lord Fairfax and his son Sir Thomas, many of them new recruits. Sir Thomas's horse on the right had to come at Goring's down a narrow lane and over the ditch; his own charge broke through, but the rest were routed, and he took the field sign from his hat and rode alone through the Royalist army to find Cromwell.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A body of foot (about 1,000 men, from many weak regiments) is a pike block with its two sleeves of musketeers, and about 500 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Sir Thomas Fairfax, the list's overall commander, commanded only the right wing here; his father commanded the army, and rolls.",
+        "Wikipedia doesn't know who led Fairfax's foot, or where most of it stood: the brigade it names in the centre of the front line, the rest perhaps in the third line."
+      ],
+      "command": [
+        {
+          "unit": "tkfn-overall",
+          "variant": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "name": "Lord Fairfax"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkfn-battalia",
+          "name": "The right wing, first line",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Sir Thomas Fairfax"
+          },
+          "units": [
+            {
+              "unit": "tkfn-horse",
+              "name": "Sir Thomas Fairfax's Regiment"
+            },
+            {
+              "unit": "tkfn-horse",
+              "name": "Lord Fairfax's and Charles Fairfax's Regiments"
+            },
+            {
+              "unit": "tkfn-commanded",
+              "name": "The musketeers between the horse"
+            },
+            {
+              "unit": "tkfn-dragoons",
+              "name": "Morgan's Dragoons"
+            }
+          ]
+        },
+        {
+          "type": "tkfn-battalia",
+          "name": "The right wing, second line",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "John Lambert"
+          },
+          "units": [
+            {
+              "unit": "tkfn-horse",
+              "name": "Lambert's and Bethell's Regiments"
+            },
+            {
+              "unit": "tkfn-horse",
+              "name": "Copley's, Boynton's, Norcliff's and Dodding's Regiments"
+            }
+          ]
+        },
+        {
+          "type": "tkfn-battalia",
+          "name": "Fairfax's foot",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Lord Fairfax's foot"
+          },
+          "units": [
+            {
+              "unit": "tkfn-pike",
+              "name": "Lord Fairfax's brigade, in the front line, pikes"
+            },
+            {
+              "unit": "tkfn-musket",
+              "name": "Lord Fairfax's brigade, in the front line, musketeers (1)"
+            },
+            {
+              "unit": "tkfn-musket",
+              "name": "Lord Fairfax's brigade, in the front line, musketeers (2)"
+            },
+            {
+              "unit": "tkfn-pike",
+              "name": "The main body of Fairfax's foot, pikes"
+            },
+            {
+              "unit": "tkfn-musket",
+              "name": "The main body of Fairfax's foot, musketeers (1)"
+            },
+            {
+              "unit": "tkfn-musket",
+              "name": "The main body of Fairfax's foot, musketeers (2)"
+            },
+            {
+              "unit": "tkfn-light-gun",
+              "name": "Fairfax's guns"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

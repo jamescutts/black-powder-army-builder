@@ -18,6 +18,19 @@ export interface SideStrength {
 }
 
 export const battleStrengths: Record<string, SideStrength[]> = {
+  // The British Civil Wars
+  edgehill: [
+    { label: "Royalist", men: "15,000", guns: "20" },
+    { label: "Parliamentarian", men: "14,700", guns: "30" },
+  ],
+  "marston-moor": [
+    { label: "Royalist", men: "17,500" },
+    { label: "Allied", men: "24,500" },
+  ],
+  naseby: [
+    { label: "Royalist", men: "7,400" },
+    { label: "Parliamentarian", men: "13,676" },
+  ],
   // The Wars of the Roses
   "st-albans-1455": [
     { label: "Yorkist", men: "3,000–7,000" },

@@ -732,15 +732,6 @@ export const newburn = planned("newburn", "Newburn", "28 August 1640", BCW,
 export const powickBridge = planned("powick-bridge", "Powick Bridge", "23 September 1642", BCW,
   "The first real fight of the war, a month before Edgehill: Parliamentarian horse under Colonel John Brown, crossing the Teme to cut off a convoy of silver bound for the king, ran into Prince Rupert's troopers resting in a field by Powick Bridge. Rupert charged before either side was ready and drove them back across the bridge in a rout, which made his name.");
 
-export const edgehill = planned("edgehill", "Edgehill", "23 October 1642", BCW,
-  "The first pitched battle of the war, fought below the Edgehill escarpment as Essex caught the king's army marching on London. Rupert's cavalry swept away the Parliamentarian horse on both wings and rode on to plunder the baggage, while in the centre Balfour's and Stapleton's horse broke into the Royalist foot, the Earl of Lindsey was mortally wounded and the royal standard was taken and retaken. Night ended a drawn fight, and the king's road to London stayed open.");
-edgehill.art = {
-  "src": "/art/landseer-eve-of-edgehill-960.jpg",
-  "title": "The Eve of the Battle of Edge Hill, 1642",
-  "artist": "Charles Landseer",
-  "date": "1845",
-  "page": "https://commons.wikimedia.org/wiki/File:Charles_Landseer_-_The_Eve_of_the_Battle_of_Edge_Hill,_1642_-_Google_Art_Project.jpg"
-};
 
 export const braddockDown = planned("braddock-down", "Braddock Down", "19 January 1643", BCW,
   "Sir Ralph Hopton's Cornish army met the Scots professional Ruthven near Liskeard. After two hours of long-range musketry Hopton unmasked his two hidden light guns and sent Sir Bevil Grenville's Cornish foot charging across the down; Ruthven's newly raised men fired one volley and fled.");
@@ -791,15 +782,6 @@ export const cheriton = planned("cheriton", "Cheriton", "29 March 1644", BCW,
 export const cropredyBridge = planned("cropredy-bridge", "Cropredy Bridge", "29 June 1644", BCW,
   "The king's and Waller's armies marched up either side of the Cherwell, and when a gap opened in the Royalist column Waller pushed across Cropredy Bridge and the ford below to cut off its rear. The Earl of Cleveland's and the Earl of Northampton's horse turned and charged, and drove him back over the river, taking eleven of his guns. Waller's army fell apart from desertion soon after.");
 
-export const marstonMoor = planned("marston-moor", "Marston Moor", "2 July 1644", BCW,
-  "The largest battle ever fought in Britain: Prince Rupert came to relieve York, and the armies of the Scots, Parliament's Eastern Association and the Fairfaxes turned on his and the Marquess of Newcastle's west of the city. They attacked in a thunderstorm on a summer evening when Rupert thought the fighting done for the day. Goring broke the allied right and the generals fled the field, but on the left Cromwell's horse and David Leslie's Scots beat Rupert's and swung round behind the Royalist army. Newcastle's Whitecoats died where they stood, and the north was lost to the king.");
-marstonMoor.art = {
-  "src": "/art/cooper-marston-moor-960.jpg",
-  "title": "Marston Moor",
-  "artist": "Abraham Cooper",
-  "date": "1819",
-  "page": "https://commons.wikimedia.org/wiki/File:Abraham_Cooper_(1787-1868)_-_Marston_Moor_-_PRSMG_,_P909_-_Harris_Museum.jpg"
-};
 
 export const lostwithiel = planned("lostwithiel", "Lostwithiel", "21 August \u2013 2 September 1644", BCW,
   "The Earl of Essex marched into Cornwall to cut it off from the king, who followed with his army and penned him in the valley of the Fowey round Lostwithiel. Essex's horse broke out through the Royalist lines at night; Essex himself escaped by boat from Fowey; and Skippon, left with the foot, surrendered with its guns and arms on 2 September, his men allowed to march away.");
@@ -819,8 +801,6 @@ export const inverlochy = planned("inverlochy", "Inverlochy", "2 February 1645",
 export const auldearn = planned("auldearn", "Auldearn", "9 May 1645", BCW,
   "Sir John Hurry, with twice Montrose's men, tried to surprise him in the village of Auldearn. Alasdair Mac Colla held the enclosures in front of the village with the royal standard, to draw the whole attack, while Montrose's main force waited in a hollow on his left, then fell on Hurry's flank with the Gordon horse; the Covenanters broke, their regular regiments cut down where they stood.");
 
-export const naseby = planned("naseby", "Naseby", "14 June 1645", BCW,
-  "The New Model Army's first great battle. Rupert's horse broke Ireton's wing and chased it off the field, and the king's veteran foot pushed Skippon's back; but Cromwell's horse on the right routed Langdale's Northern Horse, and his reserves turned on the Royalist foot, which surrendered almost to a man. The king lost his infantry, his guns and his correspondence, which Parliament published to show him dealing with the Irish and foreign powers.");
 
 export const alford = planned("alford", "Alford", "2 July 1645", BCW,
   "General Baillie, following Montrose through the north-east, crossed the Don by the ford at Alford to attack him, and was caught with the river behind him. The Gordon horse charged his cavalry and the Irish and Highlanders broke his foot; Montrose won, but Lord Gordon, his ablest ally, was killed in the charge.");

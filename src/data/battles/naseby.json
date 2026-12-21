@@ -1,0 +1,451 @@
+{
+  "id": "naseby",
+  "name": "Naseby",
+  "date": "14 June 1645",
+  "campaign": "british-civil-wars",
+  "sides": {
+    "Royalist": {
+      "commander": "Charles I"
+    },
+    "Parliamentarian": {
+      "commander": "Sir Thomas Fairfax"
+    }
+  },
+  "summary": "In the spring of 1645 Parliament put its armies together as the New Model, under Sir Thomas Fairfax with Cromwell as his general of horse. The king, having stormed Leicester, turned back towards Oxford and was caught near Naseby. Though outnumbered, the Royalists attacked. Rupert's horse on the right broke Ireton's and rode off to the baggage at Naseby, and the veteran Royalist foot pushed back Skippon's line, wounding Skippon. But on the other wing Cromwell's horse routed Langdale's Northern Horse, and with Okey's dragoons on the other flank the Royalist foot were surrounded; when the king moved to lead his reserve to their help, a courtier turned his horse aside and the reserve went with him. The king lost his foot, over 4,500 of them taken, his guns, his baggage and his letters, and with them the war.",
+  "sources": [
+    {
+      "label": "Battle of Naseby (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Naseby"
+    },
+    {
+      "label": "Battle of Naseby order of battle (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Naseby_order_of_battle"
+    }
+  ],
+  "forces": [
+    {
+      "id": "naseby-royalist",
+      "nationId": "late-oxford",
+      "name": "The King's Army",
+      "side": "Royalist",
+      "flag": "/flags/royal-standard-england-1603.svg",
+      "summary": "The king's field army in the summer of 1645, outnumbered nearly two to one: veteran foot in three tertias under Astley, Rupert's and Maurice's horse on the right and the Northern Horse on the left. Rupert's charge broke Ireton's wing and went on to the baggage; the foot drove Skippon's first line back; but Langdale's horse were routed, and the infantry were surrounded and surrendered.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A tertia or regiment of foot (about 1,000 men) is a pike block with its two sleeves of musketeers, and about 400 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Prince Maurice commanded the right wing, but Rupert, the army's general, led its charge; he is its commander here, his brother's regiment in his line.",
+        "The king led the reserve himself; Lord Bernard Stuart, who commanded the Lifeguard, is its battalia commander, for the king to join.",
+        "Rupert's Bluecoats, who beat off the New Model horse until they were overwhelmed, are Steady."
+      ],
+      "command": [
+        {
+          "unit": "tklo-overall",
+          "variant": "King Charles I (Command Rating 8)",
+          "name": "Charles I"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tklo-battalia",
+          "name": "The right wing",
+          "commander": {
+            "variant": "Prince Rupert (Command Rating 9)",
+            "name": "Prince Rupert"
+          },
+          "units": [
+            {
+              "unit": "tklo-cavalry",
+              "name": "Prince Rupert's and Prince Maurice's Lifeguards",
+              "options": [
+                "steady-cavalry"
+              ]
+            },
+            {
+              "unit": "tklo-cavalry",
+              "name": "Prince Rupert's Regiment"
+            },
+            {
+              "unit": "tklo-cavalry",
+              "name": "The Queen's Regiment"
+            },
+            {
+              "unit": "tklo-cavalry",
+              "name": "Prince Maurice's Regiment"
+            },
+            {
+              "unit": "tklo-cavalry",
+              "name": "The Earl of Northampton's Regiment"
+            },
+            {
+              "unit": "tklo-cavalry",
+              "name": "Sir William Vaughan's Regiment"
+            }
+          ]
+        },
+        {
+          "type": "tklo-battalia",
+          "name": "The centre",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Lord Astley"
+          },
+          "units": [
+            {
+              "unit": "tklo-pike",
+              "name": "Sir George Lisle's Tertia, pikes"
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "Sir George Lisle's Tertia, musketeers (1)"
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "Sir George Lisle's Tertia, musketeers (2)"
+            },
+            {
+              "unit": "tklo-pike",
+              "name": "Sir Henry Bard's Tertia, pikes"
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "Sir Henry Bard's Tertia, musketeers (1)"
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "Sir Henry Bard's Tertia, musketeers (2)"
+            },
+            {
+              "unit": "tklo-pike",
+              "name": "Sir Bernard Astley's Tertia, pikes"
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "Sir Bernard Astley's Tertia, musketeers (1)"
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "Sir Bernard Astley's Tertia, musketeers (2)"
+            },
+            {
+              "unit": "tklo-cavalry",
+              "name": "Colonel Howard's Regiment of Horse"
+            },
+            {
+              "unit": "tklo-light-gun",
+              "name": "The field guns"
+            }
+          ]
+        },
+        {
+          "type": "tklo-battalia",
+          "name": "The left wing",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Sir Marmaduke Langdale"
+          },
+          "units": [
+            {
+              "unit": "tklo-cavalry",
+              "name": "The Northern Horse (1)"
+            },
+            {
+              "unit": "tklo-cavalry",
+              "name": "The Northern Horse (2)"
+            },
+            {
+              "unit": "tklo-cavalry",
+              "name": "The Northern Horse (3)"
+            },
+            {
+              "unit": "tklo-cavalry",
+              "name": "The Northern Horse (4)"
+            },
+            {
+              "unit": "tklo-cavalry",
+              "name": "Sir Horatio Cary's Regiment"
+            }
+          ]
+        },
+        {
+          "type": "tklo-battalia",
+          "name": "The reserve",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Lord Bernard Stuart"
+          },
+          "units": [
+            {
+              "unit": "tklo-cavalry",
+              "name": "The King's Lifeguard of Horse",
+              "options": [
+                "kings-guard-cavalry"
+              ]
+            },
+            {
+              "unit": "tklo-pike",
+              "name": "The King's Regiment of Foot, pikes",
+              "options": [
+                "kings-guard-pike"
+              ]
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "The King's Regiment of Foot, musketeers (1)"
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "The King's Regiment of Foot, musketeers (2)"
+            },
+            {
+              "unit": "tklo-pike",
+              "name": "Prince Rupert's Regiment of Foot, the Bluecoats, pikes",
+              "options": [
+                "steady-pike"
+              ]
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "Prince Rupert's Regiment of Foot, the Bluecoats, musketeers (1)"
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "Prince Rupert's Regiment of Foot, the Bluecoats, musketeers (2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "naseby-new-model",
+      "nationId": "new-model-army",
+      "name": "The New Model Army",
+      "side": "Parliamentarian",
+      "period": "early",
+      "flag": "/flags/parliament.svg",
+      "summary": "Parliament's new army, two months old: the best of Essex's, Waller's and Manchester's armies under Sir Thomas Fairfax, its foot filled up with pressed men, its horse the best in England. Ireton's wing was broken and Skippon wounded as his first line gave way, but Cromwell's horse on the right routed the Northern Horse and, keeping their order, turned on the Royalist foot with Okey's dragoons coming in on the other side.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A regiment of foot (about 1,000 men) is a pike block with its two sleeves of musketeers, and about 500 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Whalley's, Fairfax's and Fleetwood's regiments of horse came from Cromwell's own Ironsides, and are Ironsides here.",
+        "Skippon's and Fairfax's regiments, the army's veterans, have the list's two units of Veteran Pikemen; the rest are newly raised, as many of their men had been pressed that spring.",
+        "Wikipedia doesn't say who led the second line: Rainsborough, whose regiment was in it, is ours."
+      ],
+      "missing": [
+        {
+          "name": "Pride's reserve",
+          "reason": "a third line behind the foot, Pride's own regiment's reserve, too small to show"
+        }
+      ],
+      "command": [
+        {
+          "unit": "tknm-overall",
+          "variant": "Sir Thomas Fairfax (Command Rating 9)",
+          "name": "Sir Thomas Fairfax"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tknm-battalia",
+          "name": "Okey's Dragoons, on the left flank",
+          "commander": {
+            "variant": "John Okey (Command Rating 8)",
+            "name": "John Okey"
+          },
+          "units": [
+            {
+              "unit": "tknm-dragoons",
+              "name": "Colonel Okey's Regiment of Dragoons",
+              "options": [
+                "large-dragoons"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tknm-battalia",
+          "name": "The left wing",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Henry Ireton"
+          },
+          "units": [
+            {
+              "unit": "tknm-horse",
+              "name": "Colonel Butler's Regiment"
+            },
+            {
+              "unit": "tknm-horse",
+              "name": "Colonel Vermuyden's Regiment"
+            },
+            {
+              "unit": "tknm-horse",
+              "name": "Commissary General Ireton's Regiment"
+            },
+            {
+              "unit": "tknm-horse",
+              "name": "Colonel Rich's Regiment"
+            },
+            {
+              "unit": "tknm-ironsides",
+              "name": "Colonel Fleetwood's Regiment"
+            },
+            {
+              "unit": "tknm-horse",
+              "name": "The Eastern Association Horse"
+            }
+          ]
+        },
+        {
+          "type": "tknm-battalia",
+          "name": "The centre, first line",
+          "commander": {
+            "variant": "Philip Skippon (Command Rating 8)",
+            "name": "Philip Skippon"
+          },
+          "units": [
+            {
+              "unit": "tknm-pike",
+              "name": "Skippon's Regiment, pikes"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Skippon's Regiment, musketeers (1)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Skippon's Regiment, musketeers (2)"
+            },
+            {
+              "unit": "tknm-new-pike",
+              "name": "Sir Hardress Waller's Regiment, pikes"
+            },
+            {
+              "unit": "tknm-new-musket",
+              "name": "Sir Hardress Waller's Regiment, musketeers (1)"
+            },
+            {
+              "unit": "tknm-new-musket",
+              "name": "Sir Hardress Waller's Regiment, musketeers (2)"
+            },
+            {
+              "unit": "tknm-new-pike",
+              "name": "Pickering's Regiment, pikes"
+            },
+            {
+              "unit": "tknm-new-musket",
+              "name": "Pickering's Regiment, musketeers (1)"
+            },
+            {
+              "unit": "tknm-new-musket",
+              "name": "Pickering's Regiment, musketeers (2)"
+            },
+            {
+              "unit": "tknm-new-pike",
+              "name": "Montagu's Regiment, pikes"
+            },
+            {
+              "unit": "tknm-new-musket",
+              "name": "Montagu's Regiment, musketeers (1)"
+            },
+            {
+              "unit": "tknm-new-musket",
+              "name": "Montagu's Regiment, musketeers (2)"
+            },
+            {
+              "unit": "tknm-pike",
+              "name": "Sir Thomas Fairfax's Regiment, pikes"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Sir Thomas Fairfax's Regiment, musketeers (1)"
+            },
+            {
+              "unit": "tknm-musket",
+              "name": "Sir Thomas Fairfax's Regiment, musketeers (2)"
+            },
+            {
+              "unit": "tknm-commanded",
+              "name": "The forlorn hope"
+            },
+            {
+              "unit": "tknm-medium-gun",
+              "name": "The artillery"
+            }
+          ]
+        },
+        {
+          "type": "tknm-battalia",
+          "name": "The centre, second line",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Colonel Rainsborough"
+          },
+          "units": [
+            {
+              "unit": "tknm-new-pike",
+              "name": "Pride's and Hammond's Regiments, pikes"
+            },
+            {
+              "unit": "tknm-new-musket",
+              "name": "Pride's and Hammond's Regiments, musketeers (1)"
+            },
+            {
+              "unit": "tknm-new-musket",
+              "name": "Pride's and Hammond's Regiments, musketeers (2)"
+            },
+            {
+              "unit": "tknm-new-pike",
+              "name": "Rainsborough's Regiment, pikes"
+            },
+            {
+              "unit": "tknm-new-musket",
+              "name": "Rainsborough's Regiment, musketeers (1)"
+            },
+            {
+              "unit": "tknm-new-musket",
+              "name": "Rainsborough's Regiment, musketeers (2)"
+            }
+          ]
+        },
+        {
+          "type": "tknm-battalia",
+          "name": "The right wing",
+          "commander": {
+            "variant": "Oliver Cromwell (Command Rating 9)",
+            "name": "Oliver Cromwell"
+          },
+          "units": [
+            {
+              "unit": "tknm-ironsides",
+              "name": "Colonel Whalley's Regiment"
+            },
+            {
+              "unit": "tknm-ironsides",
+              "name": "Sir Thomas Fairfax's Regiment"
+            },
+            {
+              "unit": "tknm-horse",
+              "name": "Sir Robert Pye's Regiment"
+            },
+            {
+              "unit": "tknm-horse",
+              "name": "Colonel Rossiter's Regiment"
+            },
+            {
+              "unit": "tknm-horse",
+              "name": "Colonel Sheffield's Regiment"
+            },
+            {
+              "unit": "tknm-horse",
+              "name": "Colonel Fiennes's Regiment"
+            },
+            {
+              "unit": "tknm-horse",
+              "name": "The Suffolk Horse"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

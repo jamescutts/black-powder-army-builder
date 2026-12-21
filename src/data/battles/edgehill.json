@@ -1,0 +1,427 @@
+{
+  "id": "edgehill",
+  "name": "Edgehill",
+  "date": "23 October 1642",
+  "campaign": "british-civil-wars",
+  "art": {
+    "src": "/art/landseer-eve-of-edgehill-960.jpg",
+    "title": "The Eve of the Battle of Edge Hill, 1642",
+    "artist": "Charles Landseer",
+    "date": "1845",
+    "page": "https://commons.wikimedia.org/wiki/File:Charles_Landseer_-_The_Eve_of_the_Battle_of_Edge_Hill,_1642_-_Google_Art_Project.jpg"
+  },
+  "sides": {
+    "Royalist": {
+      "commander": "Charles I"
+    },
+    "Parliamentarian": {
+      "commander": "Earl of Essex"
+    }
+  },
+  "summary": "Marching from Shrewsbury on London, the king's army found the Earl of Essex's close behind it, and drew up on the Edgehill escarpment on a Sunday morning. Essex would not attack uphill, so in the afternoon the Royalists came down. Rupert's horse on the right charged, Ramsay's troopers fired once and fled, and Wilmot's did the same on the left; both Royalist wings galloped on to Kineton and the baggage. In the centre Balfour's and Stapleton's horse, which no one had beaten, charged into the Royalist foot with Essex's infantry behind them. The Earl of Lindsey was mortally wounded, Sir Edmund Verney killed holding the standard, and the king nearly taken before Rupert's men drifted back. Darkness ended a drawn battle; Essex fell back to Warwick, leaving the road to London open, and the war that both had hoped one battle would settle went on.",
+  "sources": [
+    {
+      "label": "Battle of Edgehill (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Edgehill"
+    }
+  ],
+  "forces": [
+    {
+      "id": "edgehill-royalist",
+      "nationId": "early-royalist",
+      "name": "The King's Army",
+      "side": "Royalist",
+      "flag": "/flags/royal-standard-england-1603.svg",
+      "summary": "The army Charles raised by commission of array in the summer of 1642, marching on London from Shrewsbury. Its horse, gentlemen and their servants under Rupert, was the better; its foot, many of them armed with little but clubs, stood in five brigades in the Swedish fashion. Both wings of horse swept the enemy away and rode on after them, leaving the foot to fight it out alone in the centre, where the Earl of Lindsey fell and the royal standard was lost and won back.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A brigade of foot (about 2,000 men) is a pike block with its two sleeves of musketeers, a regiment of horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "The order of battle is from a draft on Wikipedia drawn from Peter Young's: Sir Nicholas Byron's brigade held the King's Regiment of Foot and the Lord General's, the Earl of Lindsey's, whose pikes are the King's Guard here.",
+        "Lindsey resigned the command of the foot that morning when Ruthven's Swedish order was preferred to his, and fought at the head of his regiment; Astley led the foot in the battle.",
+        "Arthur Aston commanded the dragoons on the left, under Wilmot."
+      ],
+      "command": [
+        {
+          "unit": "tker-overall",
+          "variant": "King Charles I (Command Rating 8)",
+          "name": "Charles I"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tker-battalia",
+          "name": "The right wing of horse",
+          "commander": {
+            "variant": "Prince Rupert (Command Rating 9)",
+            "name": "Prince Rupert"
+          },
+          "units": [
+            {
+              "unit": "tker-lifeguard",
+              "name": "The King's Lifeguard of Horse"
+            },
+            {
+              "unit": "tker-cavalry",
+              "name": "The Prince of Wales's Regiment"
+            },
+            {
+              "unit": "tker-cavalry",
+              "name": "Prince Rupert's Regiment"
+            },
+            {
+              "unit": "tker-cavalry",
+              "name": "Prince Maurice's Regiment"
+            },
+            {
+              "unit": "tker-cavalry",
+              "name": "Sir John Byron's Regiment"
+            },
+            {
+              "unit": "tker-dragoons",
+              "name": "Usher's Dragoons"
+            }
+          ]
+        },
+        {
+          "type": "tker-battalia",
+          "name": "The foot, front line",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Sir Jacob Astley"
+          },
+          "units": [
+            {
+              "unit": "tker-pike",
+              "name": "Charles Gerard's brigade, pikes"
+            },
+            {
+              "unit": "tker-musket",
+              "name": "Charles Gerard's brigade, musketeers (1)"
+            },
+            {
+              "unit": "tker-musket",
+              "name": "Charles Gerard's brigade, musketeers (2)"
+            },
+            {
+              "unit": "tker-pike",
+              "name": "Richard Feilding's brigade, pikes"
+            },
+            {
+              "unit": "tker-musket",
+              "name": "Richard Feilding's brigade, musketeers (1)"
+            },
+            {
+              "unit": "tker-musket",
+              "name": "Richard Feilding's brigade, musketeers (2)"
+            },
+            {
+              "unit": "tker-pike",
+              "name": "Henry Wentworth's brigade, pikes"
+            },
+            {
+              "unit": "tker-musket",
+              "name": "Henry Wentworth's brigade, musketeers (1)"
+            },
+            {
+              "unit": "tker-musket",
+              "name": "Henry Wentworth's brigade, musketeers (2)"
+            },
+            {
+              "unit": "tker-light-gun",
+              "name": "The field pieces"
+            }
+          ]
+        },
+        {
+          "type": "tker-battalia",
+          "name": "The foot, second line",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Sir Nicholas Byron"
+          },
+          "units": [
+            {
+              "unit": "tker-pike",
+              "name": "John Belasyse's brigade, pikes"
+            },
+            {
+              "unit": "tker-musket",
+              "name": "John Belasyse's brigade, musketeers (1)"
+            },
+            {
+              "unit": "tker-musket",
+              "name": "John Belasyse's brigade, musketeers (2)"
+            },
+            {
+              "unit": "tker-pike",
+              "name": "Sir Nicholas Byron's brigade, with the Lifeguard of Foot, pikes",
+              "options": [
+                "kings-guard-pike"
+              ]
+            },
+            {
+              "unit": "tker-musket",
+              "name": "Sir Nicholas Byron's brigade, with the Lifeguard of Foot, musketeers (1)"
+            },
+            {
+              "unit": "tker-musket",
+              "name": "Sir Nicholas Byron's brigade, with the Lifeguard of Foot, musketeers (2)"
+            },
+            {
+              "unit": "tker-commanded",
+              "name": "Colonel Legge's Firelocks",
+              "options": [
+                "firelocks-commanded"
+              ]
+            },
+            {
+              "unit": "tker-heavy-gun",
+              "name": "The heavy guns"
+            }
+          ]
+        },
+        {
+          "type": "tker-battalia",
+          "name": "The left wing of horse",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Lord Wilmot"
+          },
+          "units": [
+            {
+              "unit": "tker-cavalry",
+              "name": "Lord Wilmot's Regiment"
+            },
+            {
+              "unit": "tker-cavalry",
+              "name": "Lord Grandison's Regiment"
+            },
+            {
+              "unit": "tker-cavalry",
+              "name": "The Earl of Carnarvon's Regiment"
+            },
+            {
+              "unit": "tker-cavalry",
+              "name": "Lord Digby's Regiment"
+            },
+            {
+              "unit": "tker-cavalry",
+              "name": "Sir Thomas Aston's Regiment"
+            },
+            {
+              "unit": "tker-dragoons",
+              "name": "Edward Grey's Dragoons"
+            },
+            {
+              "unit": "tker-dragoons",
+              "name": "The King's Lifeguard of Dragoons"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edgehill-parliamentarian",
+      "nationId": "essex",
+      "name": "The Earl of Essex's Army",
+      "side": "Parliamentarian",
+      "period": "early",
+      "flag": "/flags/parliament.svg",
+      "summary": "Parliament's army, raised in London and the south that summer, with better-armed foot than the king's and horse still drilled to fire from the saddle. Its wings broke at the first charge, one troop changing sides as it began; but Balfour's and Stapleton's regiments, held back behind the foot, charged into the Royalist brigades, overran their guns and all but took the king's standard for good.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A brigade of foot (about 2,000 men) is a pike block with its two sleeves of musketeers, a regiment of horse or a few hundred troopers a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Wikipedia names Essex's brigades but not their regiments; Meldrum's and Charles Essex's brigades, in the front line, are two pike blocks each, Ballard's, behind Meldrum's, one.",
+        "Stapleton commanded the Earl's Lifeguard, which fought with his and Balfour's regiments."
+      ],
+      "missing": [
+        {
+          "name": "Cromwell's troop",
+          "reason": "Cromwell's troop, in Balfour's regiment, possibly arrived only late in the battle"
+        }
+      ],
+      "command": [
+        {
+          "unit": "tkes-overall",
+          "variant": "The Earl of Essex (Command Rating 8)",
+          "name": "Earl of Essex"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkes-battalia",
+          "name": "The left wing",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Sir James Ramsay"
+          },
+          "units": [
+            {
+              "unit": "tkes-horse",
+              "name": "Ramsay's troops of horse (1)"
+            },
+            {
+              "unit": "tkes-horse",
+              "name": "Ramsay's troops of horse (2)"
+            },
+            {
+              "unit": "tkes-commanded",
+              "name": "The musketeers behind the hedge",
+              "options": [
+                "large-commanded"
+              ]
+            },
+            {
+              "unit": "tkes-light-gun",
+              "name": "The guns on the left"
+            }
+          ]
+        },
+        {
+          "type": "tkes-battalia",
+          "name": "Meldrum's and Ballard's brigades",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Sir John Meldrum"
+          },
+          "units": [
+            {
+              "unit": "tkes-pike",
+              "name": "Sir John Meldrum's brigade (1), pikes"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "Sir John Meldrum's brigade (1), musketeers (1)"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "Sir John Meldrum's brigade (1), musketeers (2)"
+            },
+            {
+              "unit": "tkes-pike",
+              "name": "Sir John Meldrum's brigade (2), pikes"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "Sir John Meldrum's brigade (2), musketeers (1)"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "Sir John Meldrum's brigade (2), musketeers (2)"
+            },
+            {
+              "unit": "tkes-pike",
+              "name": "Sir Thomas Ballard's brigade, pikes"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "Sir Thomas Ballard's brigade, musketeers (1)"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "Sir Thomas Ballard's brigade, musketeers (2)"
+            },
+            {
+              "unit": "tkes-medium-gun",
+              "name": "The guns in the centre"
+            }
+          ]
+        },
+        {
+          "type": "tkes-battalia",
+          "name": "Charles Essex's brigade",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Colonel Charles Essex"
+          },
+          "units": [
+            {
+              "unit": "tkes-pike",
+              "name": "Charles Essex's brigade (1), pikes"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "Charles Essex's brigade (1), musketeers (1)"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "Charles Essex's brigade (1), musketeers (2)"
+            },
+            {
+              "unit": "tkes-pike",
+              "name": "Charles Essex's brigade (2), pikes"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "Charles Essex's brigade (2), musketeers (1)"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "Charles Essex's brigade (2), musketeers (2)"
+            },
+            {
+              "unit": "tkes-pike",
+              "name": "William Fairfax's Regiment, pikes"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "William Fairfax's Regiment, musketeers (1)"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "William Fairfax's Regiment, musketeers (2)"
+            },
+            {
+              "unit": "tkes-light-gun",
+              "name": "Field pieces"
+            }
+          ]
+        },
+        {
+          "type": "tkes-battalia",
+          "name": "The horse behind the foot",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Sir William Balfour"
+          },
+          "units": [
+            {
+              "unit": "tkes-lifeguard",
+              "name": "The Earl of Essex's Lifeguard"
+            },
+            {
+              "unit": "tkes-horse",
+              "name": "Sir William Balfour's Regiment"
+            },
+            {
+              "unit": "tkes-horse",
+              "name": "Sir Philip Stapleton's Regiment"
+            }
+          ]
+        },
+        {
+          "type": "tkes-battalia",
+          "name": "The right wing",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Lord Feilding"
+          },
+          "units": [
+            {
+              "unit": "tkes-horse",
+              "name": "Lord Feilding's horse"
+            },
+            {
+              "unit": "tkes-dragoons",
+              "name": "The dragoons on the right (1)"
+            },
+            {
+              "unit": "tkes-dragoons",
+              "name": "The dragoons on the right (2)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
