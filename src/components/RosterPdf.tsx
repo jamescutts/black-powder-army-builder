@@ -251,17 +251,18 @@ function Unit({ u, stats, first, noPoints, flag }: { u: SheetUnit; stats: StatCo
   return (
     <View style={[s.row, first ? { borderTopWidth: 0 } : {}]} wrap={false}>
       <View style={[s.cName, { flexDirection: "row" }]}>
-        {flag && <Image src={flag} style={{ width: 13, height: 9, marginRight: 4, marginTop: 1.5 }} />}
+        {/* Its regiment's flag, when it has one, in a column of its own beside the name and the rules */}
+        {flag && <Image src={flag} style={{ width: 24, height: 16, marginRight: 5, alignSelf: "center" }} />}
         <View style={{ flex: 1 }}>
-        <Text>
-          <Text style={s.unitName}>
-            {u.qty > 1 ? `${u.qty}× ` : ""}
-            {u.name}
+          <Text>
+            <Text style={s.unitName}>
+              {u.qty > 1 ? `${u.qty}× ` : ""}
+              {u.name}
+            </Text>
+            {u.kind && <Text style={[s.dim, s.cell]}> · {u.kind}</Text>}
+            {u.attached && <Text style={[s.dim, s.cell, { fontStyle: "italic" }]}> ({u.attached})</Text>}
           </Text>
-          {u.kind && <Text style={[s.dim, s.cell]}> · {u.kind}</Text>}
-          {u.attached && <Text style={[s.dim, s.cell, { fontStyle: "italic" }]}> ({u.attached})</Text>}
-        </Text>
-        {u.special.length > 0 && <Text style={s.rules}>{u.special.join(", ")}</Text>}
+          {u.special.length > 0 && <Text style={s.rules}>{u.special.join(", ")}</Text>}
         </View>
       </View>
       <Text style={[s.cType, s.cell]}>{u.type}</Text>

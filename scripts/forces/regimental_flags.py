@@ -21,6 +21,23 @@ NO_DESIGN = "the design isn't recorded, so it's drawn with the St George's cross
 
 FLAGS = {
     # ── Parliament's foot ────────────────────────────────────────────────────────────────────────────────────
+    "london-red": dict(
+        regiment="The Red Regiment of the London Trained Bands", page="/trained-band/london/red-regiment",
+        colours="Red, with white piles wavy, as the regiment carried in April 1642 and September 1643",
+        spec=dict(field="red", devices=[("flame", "white", 1)])),
+    "london-blue": dict(
+        regiment="The Blue Regiment of the London Trained Bands", page="/trained-band/london/blue-regiment",
+        colours="Blue, with white plates (roundels), as the regiment carried in April 1642 and September 1643",
+        spec=dict(field="blue", devices=[("roundel", "white", 3)])),
+    "tower-hamlets-foot": dict(
+        regiment="The Tower Hamlets Regiment of the London Trained Bands", page="/trained-band/london/tower-hamlets-regiment",
+        colours="Red, with white plates and the motto IEHOVA PROVIDEBIT, as carried until 1647",
+        spec=dict(field="red", devices=[("roundel", "white", 2)])),
+    "kings-lifeguard-foot": dict(
+        regiment="The King's Lifeguard Regiment of Foot", page="/royalist/foot-regiments/kings-lifeguard",
+        colours="Red, with a large St George's cross right across rather than the usual small one in the canton; the "
+                "colonel's bore a crown, DIEU ET MON DROIT and a gold lion, the captains' crowned Tudor roses",
+        spec=dict(field="red", canton=None, fimbriation="white", cross="red")),
     "essex-foot": dict(
         regiment="The Earl of Essex's Regiment of Foot", page="/parliamentarian/foot-regiments/earl-of-essex",
         colours="Orange, the Earl's colour, with white stars: the colours issued to the regiment in November 1644 were "
@@ -139,6 +156,26 @@ FLAGS = {
         regiment="The Earl of Manchester's Regiment of Horse", page="/parliamentarian/horse-regiments/earl-of-manchester",
         colours="Green, fringed green and yellow, with the motto TRUTH AND PEACE, as the Earl's own cornet was; his "
                 "troops' were of several colours", spec=dict(kind="cornet", field="green", border="yellow", devices=[("scroll", "yellow", 1)])),
+    "hesilrige-horse": dict(
+        regiment="Sir Arthur Hesilrige's Regiment of Horse", page="/parliamentarian/horse-regiments/sir-arthur-hesilrigge",
+        colours="Green, as the regiment's cornets were; Sir Arthur's own showed an anchor fixed in the clouds and the "
+                "motto ONLY IN HEAVEN", spec=dict(kind="cornet", field="green")),
+    "fleetwood-horse": dict(
+        regiment="Colonel Charles Fleetwood's Regiment of Horse", page="/new-model-army/horse-regiments/charles-fleetwood",
+        colours="Blue, fringed blue and yellow, as his cornet was in the Eastern Association, with an arm wielding a "
+                "sword from a cloud and the motto GOD IS MY STRENGTH", spec=dict(kind="cornet", field="blue", border="yellow")),
+    "kings-lifeguard-horse": dict(
+        regiment="The King's Lifeguard Regiment of Horse", page="/royalist/horse-regiments/kings-lifeguard",
+        colours="Red, with extra-wide gold fringing, a crown and the royal cipher, as a cornet that was probably theirs "
+                "and was taken by Essex's army between 1642 and 1644", spec=dict(kind="cornet", field="red", border="gold")),
+    "queens-horse": dict(
+        regiment="The Queen's Regiment of Horse", page="/royalist/horse-regiments/the-queen",
+        colours="Blue, sown with gold fleurs-de-lis: a cornet like this with Henrietta Maria's monogram, fringed blue "
+                "and gold, was taken at Naseby", spec=dict(kind="cornet", field="blue", border="gold", devices=[("fleur", "gold", 4)])),
+    "montrose-horse": dict(
+        regiment="The Marquis of Montrose's Troop of Horse", page="/scots-royalist/horse-regiments/marquis-of-montrose",
+        colours="White, with a gold laurel and the motto MAGNIS, AUT EXCIDAM AUSIS, as Blount recorded it",
+        spec=dict(kind="cornet", field="white", devices=[("laurel", "gold", 1)])),
     # ── The King's horse ─────────────────────────────────────────────────────────────────────────────────────
     "northampton-horse": dict(
         regiment="The Earl of Northampton's Regiment of Horse", page="/royalist/horse-regiments/earl-of-northampton",
@@ -242,6 +279,21 @@ UNITS = [
     (("dunbar-1650",), "Strachan's horse (1)", "horse", "strachan-horse"),
     (("dunbar-1650",), "Strachan's horse (2)", "horse", "strachan-horse"),
     (("dunbar-1650",), "Strachan's lancers", "horse", "strachan-horse"),
+    (("newbury-1643",), "The Red Regiment", "foot", "london-red"),
+    (("newbury-1643",), "The Blue Regiment", "foot", "london-blue"),
+    (("cropredy-bridge",), "The Tower Hamlets Trained Bands", "foot", "tower-hamlets-foot"),
+    (("naseby",), "The King's Regiment of Foot", "foot", "kings-lifeguard-foot"),
+    (("aberdeen-1644",), "The Aberdeenshire Fencibles", "foot", "aberdeenshire-foot"),
+    (("lansdown", "roundway-down"), "Haselrig's Lobsters", "horse", "hesilrige-horse"),
+    (("lansdown",), "Haselrig's horse", "horse", "hesilrige-horse"),
+    (("cheriton",), "Haselrig's London Lobsters", "horse", "hesilrige-horse"),
+    (("cropredy-bridge",), "Sir Arthur Haselrig's Regiment", "horse", "hesilrige-horse"),
+    (("marston-moor",), "Fleetwood's Regiment", "horse", "fleetwood-horse"),
+    (("edgehill", "cropredy-bridge", "naseby"), "The King's Lifeguard of Horse", "horse", "kings-lifeguard-horse"),
+    (("lostwithiel", "rowton-heath"), "The King's Life Guard", "horse", "kings-lifeguard-horse"),
+    (("naseby",), "The Queen's Regiment", "horse", "queens-horse"),
+    (("newbury-1644",), "The Queen's Regiment of horse", "horse", "queens-horse"),
+    (("philiphaugh",), "Montrose's troop of horse", "horse", "montrose-horse"),
 ]
 
 

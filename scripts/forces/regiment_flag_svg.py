@@ -8,9 +8,10 @@ A flag is a dict:
   canton   "george" (the default for foot), "saltire" (a Scots saltire in the canton), None
   saltire  the saltire's colour, for a Scots colour (white by default)
   devices  [(shape, colour, count)], drawn in the fly: star, roundel, lozenge, cross, crescent, flame, ring,
-           heart, trefoil, fleur, billet
+           heart, trefoil, fleur, billet, laurel (one large branch)
   border   a colour for a narrow border, or the fringe of a cornet or guidon
   cross    a colour for a cross right across the field (a cross of St George on an Irish Confederate colour)
+  fimbriation  a colour for a narrow edge round that cross
 """
 
 import math
@@ -80,6 +81,16 @@ def device(shape, cx, cy, r, fill):
         # A motto's scroll, across the middle of a cornet
         return (f'<path d="M8,{cy - 3:.2f} Q{W / 2},{cy - 7:.2f} {W - 8},{cy - 3:.2f} L{W - 8},{cy + 3:.2f} '
                 f'Q{W / 2},{cy - 1:.2f} 8,{cy + 3:.2f}Z" fill="{fill}"/>')
+    if shape == "laurel":
+        # A laurel branch, large across the field: a curving stem with paired leaves
+        leaves = []
+        for i in range(6):
+            t = i / 5
+            x, y = 14 + 32 * t, 30 - 18 * t + 6 * t * t
+            for side in (-1, 1):
+                leaves.append(f'<ellipse cx="{x + side * 1.6:.2f}" cy="{y - 2.4 * side:.2f}" rx="3" ry="1.3" '
+                              f'transform="rotate({-30 + side * 35} {x + side * 1.6:.2f} {y - 2.4 * side:.2f})" fill="{fill}"/>')
+        return (f'<path d="M12,32 Q30,16 48,14" stroke="{fill}" stroke-width="1.2" fill="none"/>' + "".join(leaves))
     if shape == "flame":
         # A Major's "flame" or pile wavy, from the canton across the field
         return (f'<path d="M24,6 C34,10 38,14 50,20 C40,18 36,20 30,17 C34,22 30,24 24,18Z" fill="{fill}"/>')
@@ -132,6 +143,10 @@ def svg(spec):
         for x in range(6, W, 12):
             for y in range(6, H, 12):
                 parts.append(f'<path d="M{x},{y} l-1.2,3 h2.4Z" fill="#222"/><circle cx="{x}" cy="{y - 0.6}" r="0.8" fill="#222"/>')
+    if spec.get("fimbriation"):
+        # A narrow edge round the cross, so a red cross shows on a red field
+        col = c(spec["fimbriation"])
+        parts.append(f'<rect x="{W / 2 - 6}" width="12" height="{H}" fill="{col}"/><rect y="{H / 2 - 6}" width="{W}" height="12" fill="{col}"/>')
     if spec.get("cross"):
         col = c(spec["cross"])
         parts.append(f'<rect x="{W / 2 - 4}" width="8" height="{H}" fill="{col}"/><rect y="{H / 2 - 4}" width="{W}" height="8" fill="{col}"/>')
@@ -156,13 +171,13 @@ def svg(spec):
             y0 = 2
         if kind == "gyronny" or (kind in ("cornet", "plain") and not canton):
             x0, y0, x1, y1 = 4, 4, W - 4, H - 4
-        total = sum(n for s, _, n in devices if s != "flame")
+        total = sum(n for s, _, n in devices if s not in ("flame", "laurel"))
         r = (9 if kind == "gyronny" else 4.6) if total <= 2 else 3.8 if total <= 4 else 3.0
         spots = positions(total, x0, y0, x1, y1) if total else []
         i = 0
         for shape, colour, n in devices:
-            if shape == "flame":
-                parts.append(device("flame", 0, 0, 0, c(colour)))
+            if shape in ("flame", "laurel"):
+                parts.append(device(shape, 0, 0, 0, c(colour)))
                 continue
             for _ in range(n):
                 x, y = spots[i]

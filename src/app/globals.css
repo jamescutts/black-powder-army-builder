@@ -5846,3 +5846,17 @@ a.history-hero-book.history-hero-book:focus-visible {
   border-radius: 1px;
   box-shadow: 0 0 0 0.5px rgba(60, 40, 20, 0.45);
 }
+
+/* On the roster sheet, a regiment's flag stands in a column of its own, as tall as the unit's name and rules */
+.sheet-unit-flagged {
+  display: flex;
+  align-items: center;
+  gap: 0.6em;
+}
+
+.sheet-unit-flagged > .regiment-flag {
+  height: 2.3em;
+  margin: 0;
+  flex: none;
+  vertical-align: middle;
+}

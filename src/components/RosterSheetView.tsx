@@ -60,14 +60,19 @@ function UnitRow({ u, stats, regiment, noPoints }: { u: SheetUnit; stats: StatCo
   return (
     <tr className="sheet-unit" data-regiment={regiment || undefined} data-stats={stats.length}>
       <td className="sheet-unit-name">
-        <span className="sheet-unit-title">
-          <RegimentFlag src={u.flag} />
-          {u.qty > 1 ? `${u.qty}× ` : ""}
-          {u.name}
-        </span>
-        {u.kind && <span className="sheet-dim"> · {u.kind}</span>}
-        {u.attached && <span className="sheet-dim sheet-attached"> ({u.attached})</span>}
-        {u.special.length > 0 && <div className="sheet-rules">{u.special.join(", ")}</div>}
+        {/* Its regiment's flag, when it has one, in a column of its own beside both its lines */}
+        <div className={u.flag ? "sheet-unit-flagged" : undefined}>
+          {u.flag && <RegimentFlag src={u.flag} />}
+          <div>
+            <span className="sheet-unit-title">
+              {u.qty > 1 ? `${u.qty}× ` : ""}
+              {u.name}
+            </span>
+            {u.kind && <span className="sheet-dim"> · {u.kind}</span>}
+            {u.attached && <span className="sheet-dim sheet-attached"> ({u.attached})</span>}
+            {u.special.length > 0 && <div className="sheet-rules">{u.special.join(", ")}</div>}
+          </div>
+        </div>
       </td>
       <td className="sheet-unit-type">{u.type}</td>
       {stats.map(({ key, short, long }) => (
