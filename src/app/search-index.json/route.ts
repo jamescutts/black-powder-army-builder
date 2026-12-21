@@ -44,7 +44,7 @@ export function GET() {
     ...campaignsWithBattles().flatMap((c): SearchEntry[] => {
       const battles = battlesIn(c.id);
       return [
-        { k: "historical", t: c.name, d: `Historical forces · ${c.dates}`, h: campaignHref(c.id), x: battles.map((b) => b.name).join(" ") },
+        { k: "historical", t: c.name, d: `Historical forces · ${c.dates}`, h: campaignHref(c.id), x: [c.subtitle ?? "", ...battles.map((b) => b.name)].join(" ") },
         ...battles.map((b): SearchEntry => ({
           k: "historical",
           t: b.name,

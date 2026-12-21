@@ -28,7 +28,7 @@ export function CampaignCard({ c }: { c: CampaignSummary }) {
             {c.name}
           </Text>
           <Text size="sm" fw={600} c="brown.8">
-            {c.dates}
+            {c.subtitle ? `${c.subtitle} · ${c.dates}` : c.dates}
           </Text>
           <Text size="sm" c="brown.9" style={{ lineHeight: 1.55 }}>
             {c.summary}
@@ -56,7 +56,7 @@ export function CampaignCard({ c }: { c: CampaignSummary }) {
           </Text>
         </Link>
         <Text size="sm" fw={600} c="brown.8">
-          {c.dates}
+          {c.subtitle ? `${c.subtitle} · ${c.dates}` : c.dates}
         </Text>
         <Text size="sm" c="brown.9" style={{ lineHeight: 1.55 }}>
           {c.summary}

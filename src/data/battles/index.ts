@@ -490,6 +490,7 @@ const allCampaigns: HistoricalCampaign[] = [
     supplements: ["to-kill-a-king"],
     name: "The British Civil Wars",
     dates: "1639–1651",
+    subtitle: "The English Civil War, and the wars in Scotland and Ireland",
     art: {
       src: "/art/ward-battle-of-marston-moor-960.jpg",
       title: "The Battle of Marston Moor, 1644",
@@ -1472,7 +1473,7 @@ export function battlesIn(campaignId: string): HistoricalBattle[] {
 }
 
 /** What a campaign's card shows, small enough for the home page to be sent without the battles */
-export type CampaignSummary = Pick<HistoricalCampaign, "id" | "art" | "name" | "dates" | "summary" | "sides"> & {
+export type CampaignSummary = Pick<HistoricalCampaign, "id" | "art" | "name" | "dates" | "subtitle" | "summary" | "sides"> & {
   /** The supplements that cover it, by name */
   books: CampaignBook[];
   /** Its forces, across every battle written so far */
@@ -1524,6 +1525,7 @@ export function campaignSummary(c: HistoricalCampaign): CampaignSummary {
     art: c.art,
     name: c.name,
     dates: c.dates,
+    subtitle: c.subtitle,
     summary: c.summary,
     sides: c.sides,
     books: campaignBooks(c),

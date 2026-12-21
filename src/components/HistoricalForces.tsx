@@ -104,7 +104,7 @@ export function CampaignBattles({ campaignId }: { campaignId: string }) {
         art={campaign.art}
         trail={[{ href: HISTORICAL_FORCES_PATH, label: "Historical forces" }]}
         title={campaign.name}
-        dates={campaign.dates}
+        dates={campaign.subtitle ? `${campaign.subtitle} · ${campaign.dates}` : campaign.dates}
         books={campaignBooks(campaign)}
         summary={campaign.summary}
         stats={[

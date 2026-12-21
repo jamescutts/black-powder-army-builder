@@ -909,6 +909,8 @@ export interface HistoricalCampaign {
   name: string;
   /** e.g. "June 1815" */
   dates: string;
+  /** The name it's better known by, shown with its dates: "The English Civil War, and the wars in Scotland and Ireland" */
+  subtitle?: string;
   summary: string;
   /** The two sides, each with its nations' flags, shown on the campaign's card: Napoleon's side first */
   /** A side with no flag (the Zulu Kingdom) gives one with no `src`, and its name is shown in its place */
