@@ -737,7 +737,8 @@ def lansdown():
         notes=["Wikipedia names no Parliamentarian commander but Waller; Haselrig, his second, leads the "
                "cuirassiers of his own regiment, the rest of the commanders are ours."])
     return battle(
-        "lansdown", "Lansdown", "5 July 1643", ["Battle of Lansdowne"], None,
+        "lansdown", "Lansdown", "5 July 1643", ["Battle of Lansdowne"],
+        art("/art/gardiner-hoptons-march-1643-map-960.jpg", "Hopton's march through Somerset to Lansdown and Roundway Down", "Edward Weller, in S. R. Gardiner's History of the Great Civil War", "1886", C + "236_of_'History_of_the_Great_Civil_War._1642-1649._(Sixth_series.)'_(11287825793).jpg"),
         {R: "Sir Ralph Hopton", P: "Sir William Waller"},
         "After Stratton, Hopton's Cornish joined Prince Maurice and the Marquess of Hertford and marched east into "
         "Somerset, where Sir William Waller, Hopton's old friend, held Bath against them. Waller took up a strong "
@@ -826,7 +827,8 @@ def roundway_down():
         notes=["Waller commanded the left wing of horse himself; its battalia commander stands for him, for "
                "Waller to give it orders as the army's commander."])
     return battle(
-        "roundway-down", "Roundway Down", "13 July 1643", ["Battle of Roundway Down"], None,
+        "roundway-down", "Roundway Down", "13 July 1643", ["Battle of Roundway Down"],
+        art("/art/gardiner-hoptons-march-1643-map-960.jpg", "Hopton's march through Somerset to Lansdown and Roundway Down", "Edward Weller, in S. R. Gardiner's History of the Great Civil War", "1886", C + "236_of_'History_of_the_Great_Civil_War._1642-1649._(Sixth_series.)'_(11287825793).jpg"),
         {R: "Lord Wilmot", P: "Sir William Waller"},
         "After Lansdown, Hopton's army, without most of its horse and short of powder, was shut up in Devizes by "
         "Waller, who stormed the town all day on 12 July without taking it. Prince Maurice had broken out with "
@@ -1017,7 +1019,8 @@ def cheriton():
                "Balfour came up with the Parliamentarian horse before the battle; which wing he led, and who led "
                "the City brigade, are ours."])
     return battle(
-        "cheriton", "Cheriton", "29 March 1644", ["Battle of Cheriton"], None,
+        "cheriton", "Cheriton", "29 March 1644", ["Battle of Cheriton"],
+        art("/art/gardiner-cheriton-map-960.jpg", "Position of the armies on the morning of the Battle of Cheriton", "Edward Weller, in S. R. Gardiner's History of the Great Civil War", "1886", C + "423_of_'History_of_the_Great_Civil_War._1642-1649._(Sixth_series.)'_-_cropped.jpg", focus="50% 40%"),
         {R: "Lord Hopton and the Earl of Forth", P: "Sir William Waller"},
         "In the spring of 1644 Waller's army was ordered to slip past Hopton's and retake the west. Hopton, "
         "reinforced from Oxford by the Earl of Forth, got between Waller and London at Alresford, and the next "
@@ -1107,7 +1110,8 @@ def cropredy_bridge():
                "Only part of each army was engaged, as Wikipedia says; the rest of Waller's stands on the hill "
                "beyond the river."])
     return battle(
-        "cropredy-bridge", "Cropredy Bridge", "29 June 1644", ["Battle of Cropredy Bridge"], None,
+        "cropredy-bridge", "Cropredy Bridge", "29 June 1644", ["Battle of Cropredy Bridge"],
+        art("/art/gardiner-cropredy-campaign-map-960.jpg", "Movements in the campaign of Cropredy Bridge", "Edward Weller, in S. R. Gardiner's History of the Great Civil War", "1886", C + "456_of_'History_of_the_Great_Civil_War._1642-1649._(Sixth_series.)'_(11182868314).jpg"),
         {R: "Charles I", P: "Sir William Waller"},
         "With Rupert gone north, the king slipped out of Oxford between the armies of Essex and Waller, who "
         "quarrelled and split up, Essex going west and Waller following the king. At the end of June the two "
@@ -1268,7 +1272,8 @@ def aberdeen_1644():
         notes=["Burleigh commanded the foot himself; its battalia commander stands for him, for him to give it "
                "orders as the army's commander.", HOME_NOTE])
     return battle(
-        "aberdeen-1644", "Aberdeen", "13 September 1644", ["Battle of Aberdeen (1644)"], None,
+        "aberdeen-1644", "Aberdeen", "13 September 1644", ["Battle of Aberdeen (1644)"],
+        art("/art/gardiner-aberdeen-1644-map-960.jpg", "The Battle of Aberdeen", "Edward Weller, in S. R. Gardiner's History of the Great Civil War", "1886", C + "Map_of_the_Battle_of_Aberdeen,_1644.jpg"),
         {R: "Marquis of Montrose", CV: "Lord Balfour of Burleigh"},
         "After Tippermuir most of Montrose's Highlanders went home, and with his Irish and a few horse he marched "
         "north-east on Aberdeen, held for the Covenant by Lord Balfour of Burleigh. Montrose sent a drummer under "
@@ -1420,7 +1425,8 @@ def auldearn():
                "names no commander for the horse.", HOME_NOTE],
         missing=[("The guns", "left behind to keep the night march quiet")])
     return battle(
-        "auldearn", "Auldearn", "9 May 1645", ["Battle of Auldearn"], None,
+        "auldearn", "Auldearn", "9 May 1645", ["Battle of Auldearn"],
+        art("/art/gardiner-auldearn-map-960.jpg", "The Battle of Auldearn", "Edward Weller, in S. R. Gardiner's History of the Great Civil War", "1886", C + "219_of_'History_of_the_Great_Civil_War._1642-1649._(Sixth_series.)'_-_cropped.jpg", focus="50% 45%"),
         {R: "Marquis of Montrose", CV: "Sir John Urry"},
         "In the spring of 1645 two Covenanter armies took the field against Montrose, Baillie's in the south and "
         "Sir John Urry's in the north. Hearing that Montrose was camped at the hamlet of Auldearn, Urry marched "
@@ -1495,7 +1501,8 @@ def alford():
         notes=["Baillie commanded the foot himself; its battalia commander stands for him, for him to give it "
                "orders as the army's commander.", HOME_NOTE])
     return battle(
-        "alford", "Alford", "2 July 1645", ["Battle of Alford"], None,
+        "alford", "Alford", "2 July 1645", ["Battle of Alford"],
+        art("/art/gardiner-alford-map-960.jpg", "The Battle of Alford", "Edward Weller, in S. R. Gardiner's History of the Great Civil War", "1886", C + "288_of_'History_of_the_Great_Civil_War._1642-1649._(Sixth_series.)'_-_cropped.jpg", focus="50% 55%"),
         {R: "Marquis of Montrose", CV: "William Baillie"},
         "After Auldearn, Baillie followed Montrose through the north-east until, weakened when the Committee "
         "of Estates took 1,200 of his best foot for a second army, he found the Royalists drawn up on high ground above the River Don at Alford. Most of "
@@ -2195,7 +2202,8 @@ def newbury_1644():
                "Manchester was to attack when he heard Waller's guns, and attacked only just before dark: hold "
                "him back until late in the game."])
     return battle(
-        "newbury-1644", "Second Newbury", "27 October 1644", ["Second Battle of Newbury"], None,
+        "newbury-1644", "Second Newbury", "27 October 1644", ["Second Battle of Newbury"],
+        art("/art/gardiner-second-newbury-map-960.jpg", "The Second Battle of Newbury, 1644", "Edward Weller, in S. R. Gardiner's History of the Great Civil War", "1886", C + "The_second_battle_of_Newbury,_1644_-_map.jpg", focus="50% 50%"),
         {R: "Charles I", P: "Sir William Waller and the Earl of Manchester"},
         "After his victory at Lostwithiel the king marched back east, and at Newbury found three Parliamentarian "
         "armies, Essex's, Waller's and Manchester's, gathered to stop him. He held a triangle of strong points, "
@@ -2542,7 +2550,8 @@ def lostwithiel():
         missing=[("Sir William Balfour and 2,000 horse", "broke out through the Royalist lines to Plymouth the "
                   "night before")])
     return battle(
-        "lostwithiel", "Lostwithiel", "21 August – 2 September 1644", ["Battle of Lostwithiel"], None,
+        "lostwithiel", "Lostwithiel", "21 August – 2 September 1644", ["Battle of Lostwithiel"],
+        art("/art/gardiner-western-campaign-1644-map-960.jpg", "The Western Campaign: the King's and Essex's marches into Cornwall", "Edward Weller, in S. R. Gardiner's History of the Great Civil War", "1886", C + "503_of_'History_of_the_Great_Civil_War._1642-1649._(Sixth_series.)'_(11185122303).jpg"),
         {R: "Charles I", P: "Earl of Essex"},
         "In the summer of 1644, instead of following the king, the Earl of Essex marched west into Cornwall, "
         "persuaded by Lord Robartes that the county would rise for Parliament. It did not, and the king, fresh "
@@ -2623,7 +2632,8 @@ def langport():
                "to give it orders as the army's commander.",
                "Cromwell halted the horse at the top of the ridge to re-form before the pursuit."])
     return battle(
-        "langport", "Langport", "10 July 1645", ["Battle of Langport"], None,
+        "langport", "Langport", "10 July 1645", ["Battle of Langport"],
+        art("/art/gardiner-langport-map-960.jpg", "The operations round Langport, 1645", "Edward Weller, in S. R. Gardiner's History of the Great Civil War", "1886", C + "Map_of_the_operations_round_Langport,_1645.jpg", focus="50% 50%"),
         {R: "Lord Goring", P: "Sir Thomas Fairfax"},
         "After Naseby the New Model Army marched west against Lord Goring's army, the last the king had in the "
         "field, which was besieging Taunton. Goring fell back along the River Yeo, and sent some of his horse "
@@ -3010,7 +3020,8 @@ def rathmines():
                "Armstrong's horse covered Dillon's retreat to Drogheda."],
         missing=[("Viscount Dillon's 2,500", "investing Dublin from the north side of the Liffey")])
     return battle(
-        "rathmines", "Rathmines", "2 August 1649", ["Battle of Rathmines"], None,
+        "rathmines", "Rathmines", "2 August 1649", ["Battle of Rathmines"],
+        art("/art/joyce-rathmines-map-960.jpg", "The Battle of Rathmines and Baggotrath, 1649", "Weston St. John Joyce", "1921", C + "Battle_of_Rathmines.jpg", focus="50% 40%"),
         {P: "Michael Jones", R: "Marquess of Ormond"},
         "In 1649 the Marquess of Ormond's alliance of Royalists and Confederates held most of Ireland, and in "
         "July it laid siege to Dublin, Parliament's last foothold, before Cromwell could land there. Michael Jones "
@@ -3415,7 +3426,8 @@ def carbisdale():
                "rule to touch.",
                "Whether the Munros and Rosses joined the fighting is disputed."])
     return battle(
-        "carbisdale", "Carbisdale", "27 April 1650", ["Battle of Carbisdale"], None,
+        "carbisdale", "Carbisdale", "27 April 1650", ["Battle of Carbisdale"],
+        art("/art/gardiner-carbisdale-map-960.jpg", "The Battle of Carbisdale, April 1650", "F. S. Weller, in S. R. Gardiner's History of the Commonwealth and Protectorate", "1903", C + "Battle_of_Carbisdale,_April_1650_-_map.jpg"),
         {R: "Marquis of Montrose", CV: "Archibald Strachan"},
         "After the king's execution Montrose came back from exile for Charles II, and in the spring of 1650 "
         "landed in Caithness with Danish and German mercenaries and levies raised in Orkney, hoping the clans of "
