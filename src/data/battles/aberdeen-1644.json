@@ -1,0 +1,274 @@
+{
+  "id": "aberdeen-1644",
+  "name": "Aberdeen",
+  "date": "13 September 1644",
+  "campaign": "british-civil-wars",
+  "sides": {
+    "Royalist": {
+      "commander": "Marquis of Montrose"
+    },
+    "Covenanter": {
+      "commander": "Lord Balfour of Burleigh"
+    }
+  },
+  "summary": "After Tippermuir most of Montrose's Highlanders went home, and with his Irish and a few horse he marched north-east on Aberdeen, held for the Covenant by Lord Balfour of Burleigh. Montrose sent a drummer under a flag of truce to demand the town's surrender; on his way back the drummer was shot dead by a trooper, and Montrose, enraged, promised his men the sack of the town. Burleigh's men held a strong ridge above the How Burn, but their horse were beaten off on both wings, and after a long firefight at the top of the ridge the Irish charge broke the Aberdeen militia. The Royalists followed the fugitives into the town, and for days killed and plundered there, a sack that turned much of the north-east against Montrose.",
+  "sources": [
+    {
+      "label": "Battle of Aberdeen (1644) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Aberdeen_(1644)"
+    }
+  ],
+  "forces": [
+    {
+      "id": "aberdeen-1644-royalist",
+      "nationId": "montrose-1644",
+      "name": "Montrose's Army",
+      "side": "Royalist",
+      "flag": "/flags/royal-banner-scotland.svg",
+      "summary": "Montrose's army, now only 1,500 foot and 80 horse, the Highland levies having gone home with their plunder after Tippermuir. Drawn up in a long line under the ridge, it beat off the Covenanter horse on both wings, O'Cahan's men opening their ranks to let a troop through and shooting it in the back, before the Irish went up the slope.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. An Irish regiment of about 450 is a pike block with its two units of musketeers, and about 40 horse a small unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "MacDonnell's regiment stood on the right with Rollo, but the list keeps the Irish pikes in one battalia: its pikes are with the others, and its musketeers with Rollo."
+      ],
+      "command": [
+        {
+          "unit": "tkm4-overall",
+          "variant": "James Graham, Marquis of Montrose (Command Rating 10)",
+          "name": "Marquis of Montrose"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkm4-battalia",
+          "name": "The left wing",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 7",
+            "name": "Colonel James Hay"
+          },
+          "units": [
+            {
+              "unit": "tkm4-cavalry",
+              "name": "Sir Nathaniel Gordon's Horse"
+            },
+            {
+              "unit": "tkm4-irish-commanded",
+              "name": "Captain Mortimer's Irish musketeers"
+            }
+          ]
+        },
+        {
+          "type": "tkm4-battalia",
+          "name": "The Irish in the centre",
+          "commander": {
+            "variant": "Alasdair MacColla (Command Rating 9)",
+            "name": "Alasdair MacColla"
+          },
+          "units": [
+            {
+              "unit": "tkm4-irish-pike",
+              "name": "Thomas Laghtnan's Regiment, pikes"
+            },
+            {
+              "unit": "tkm4-irish-musket",
+              "name": "Thomas Laghtnan's Regiment, musketeers (1)"
+            },
+            {
+              "unit": "tkm4-irish-musket",
+              "name": "Thomas Laghtnan's Regiment, musketeers (2)"
+            },
+            {
+              "unit": "tkm4-irish-pike",
+              "name": "Manus O'Cahan's Regiment, pikes"
+            },
+            {
+              "unit": "tkm4-irish-musket",
+              "name": "Manus O'Cahan's Regiment, musketeers (1)"
+            },
+            {
+              "unit": "tkm4-irish-musket",
+              "name": "Manus O'Cahan's Regiment, musketeers (2)"
+            },
+            {
+              "unit": "tkm4-irish-pike",
+              "name": "James MacDonnell's Regiment, pikes"
+            },
+            {
+              "unit": "tkm4-bodyguard",
+              "name": "MacColla's Bodyguard"
+            }
+          ]
+        },
+        {
+          "type": "tkm4-battalia",
+          "name": "The right wing",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 7",
+            "name": "Sir William Rollo"
+          },
+          "units": [
+            {
+              "unit": "tkm4-cavalry",
+              "name": "Sir Thomas Ogilvie's Horse"
+            },
+            {
+              "unit": "tkm4-irish-musket",
+              "name": "James MacDonnell's Regiment, musketeers (1)"
+            },
+            {
+              "unit": "tkm4-irish-musket",
+              "name": "James MacDonnell's Regiment, musketeers (2)"
+            },
+            {
+              "unit": "tkm4-clansmen",
+              "name": "The MacDonalds of Keppoch"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aberdeen-1644-covenanter",
+      "nationId": "scots-covenanter",
+      "name": "Lord Burleigh's Army",
+      "side": "Covenanter",
+      "period": "home",
+      "flag": "/flags/covenanter.svg",
+      "summary": "The garrison of Aberdeen, 2,000 foot and 300 horse under Lord Balfour of Burleigh, drawn up on a steep ridge above the How Burn, with musketeers in the Justice Mills on its right. Its horse attacked on both wings and were beaten off; the Aberdeen militia broke before the Irish charge and fled into the town, and Burleigh's own Fife regiment, trying to get away to the south, was cut to pieces.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A regiment of about 500 foot is a pike block with its two units of musketeers, and about 60 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Burleigh commanded the foot himself; its battalia commander stands for him, for him to give it orders as the army's commander.",
+        "The Covenanters fighting at home are on the book's Home Front list, which makes half their horse and half their pike blocks Freshly Raised: which ones are ours."
+      ],
+      "command": [
+        {
+          "unit": "tksc-overall",
+          "variant": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "name": "Lord Balfour of Burleigh"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tksc-battalia",
+          "name": "The fencible horse on the left",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 7",
+            "name": "Lord Fraser"
+          },
+          "units": [
+            {
+              "unit": "tksc-cavalry",
+              "name": "Lord Fraser's fencibles",
+              "options": [
+                "raw-cavalry"
+              ]
+            },
+            {
+              "unit": "tksc-cavalry",
+              "name": "Lord Crichton's fencibles",
+              "options": [
+                "raw-cavalry"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tksc-battalia",
+          "name": "The foot on the ridge",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Under Burleigh himself"
+          },
+          "units": [
+            {
+              "unit": "tksc-pike",
+              "name": "Lord Balfour of Burleigh's Fife Regiment, pikes"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "Lord Balfour of Burleigh's Fife Regiment, musketeers (1)",
+              "options": [
+                "standard-musket"
+              ]
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "Lord Balfour of Burleigh's Fife Regiment, musketeers (2)",
+              "options": [
+                "standard-musket"
+              ]
+            },
+            {
+              "unit": "tksc-pike",
+              "name": "Lord Forbes' Regiment, pikes",
+              "options": [
+                "raw-pike"
+              ]
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "Lord Forbes' Regiment, musketeers (1)"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "Lord Forbes' Regiment, musketeers (2)"
+            },
+            {
+              "unit": "tksc-pike",
+              "name": "The Aberdeen Militia, pikes",
+              "options": [
+                "raw-pike"
+              ]
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "The Aberdeen Militia, musketeers (1)"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "The Aberdeen Militia, musketeers (2)"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "The Aberdeenshire Fencibles"
+            },
+            {
+              "unit": "tksc-light-gun",
+              "name": "The field guns"
+            }
+          ]
+        },
+        {
+          "type": "tksc-battalia",
+          "name": "The regular horse on the right",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 7",
+            "name": "Sir William Forbes of Craigievar"
+          },
+          "units": [
+            {
+              "unit": "tksc-cavalry",
+              "name": "Sir William Forbes of Craigievar's troop"
+            },
+            {
+              "unit": "tksc-cavalry",
+              "name": "Captain Alexander Keith's troop"
+            },
+            {
+              "unit": "tksc-cavalry",
+              "name": "Lord Lewis Gordon's troop",
+              "options": [
+                "raw-cavalry"
+              ]
+            },
+            {
+              "unit": "tksc-commanded",
+              "name": "The musketeers in the Justice Mills"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

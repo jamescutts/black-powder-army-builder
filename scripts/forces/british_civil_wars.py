@@ -23,6 +23,7 @@ C = "https://commons.wikimedia.org/wiki/File:"
 PARLIAMENT = "/flags/parliament.svg"
 ROYAL = "/flags/royal-standard-england-1603.svg"
 COVENANT = "/flags/covenanter.svg"
+ROYAL_SCOTS = "/flags/royal-banner-scotland.svg"
 
 INF = "Infantry/Artillery Commander, Command Rating 8"
 CAV = "Cavalry Commander, Command Rating 8"
@@ -1115,8 +1116,546 @@ def cropredy_bridge():
         [royalist, waller])
 
 
+# ─── Montrose's war, 1644-45 ──────────────────────────────────────────────────────────────────────────────────
+
+CV = "Covenanter"
+MONTROSE = "James Graham, Marquis of Montrose (Command Rating 10)"
+MACCOLLA = "Alasdair MacColla (Command Rating 9)"
+CAV7 = "Cavalry Commander, Command Rating 7"
+HOME_NOTE = ("The Covenanters fighting at home are on the book's Home Front list, which makes half their horse "
+             "and half their pike blocks Freshly Raised: which ones are ours.")
+
+
+def tippermuir():
+    k = "tkm4"
+    royalist = force(
+        "tippermuir-royalist", "montrose-1644", "Montrose's Army", R,
+        "The army Montrose had found in Atholl a few days before: Alasdair MacColla's Irish Brigade, three "
+        "regiments of veterans so short of powder that each man was said to have a single round, and Highland "
+        "levies, some of whom had been called out to fight against him. Drawn up in a long thin line to outflank "
+        "the enemy, it fired one volley and charged.",
+        "An Irish regiment of about 600 is a pike block with its two units of musketeers, and about 400 "
+        "Highlanders a unit of Clansmen.",
+        (f"{k}-overall", MONTROSE, "Marquis of Montrose"),
+        [battalia(k, "The left", "Lord Kilpont", INF, [
+            u(f"{k}-clansmen", "Lord Kilpont's Perthshire levies"),
+            u(f"{k}-clansmen", "The MacDonalds of Keppoch"),
+        ]),
+         battalia(k, "The Irish Brigade, in the centre", "Alasdair MacColla", MACCOLLA, [
+             *regiment(f"{k}-irish-pike", f"{k}-irish-musket", "Thomas Laghtnan's Regiment"),
+             *regiment(f"{k}-irish-pike", f"{k}-irish-musket", "Manus O'Cahan's Regiment"),
+             *regiment(f"{k}-irish-pike", f"{k}-irish-musket", "James MacDonnell's Regiment"),
+             u(f"{k}-bodyguard", "MacColla's Bodyguard"),
+             u(f"{k}-clansmen", "The Badenoch men, behind the Irish"),
+         ]),
+         battalia(k, "The right", "Under Montrose himself", INF, [
+             u(f"{k}-clansmen", "Patrick Graham of Inchbrakie's Regiment"),
+             u(f"{k}-clansmen", "The Athollmen"),
+         ])],
+        flag=ROYAL_SCOTS,
+        notes=["Montrose commanded the right himself; its battalia commander stands for him, for him to give it "
+               "orders as the army's commander.",
+               "Wikipedia's order of battle has no Royalist horse, though its infobox gives Montrose 150: the "
+               "army has none here."])
+    k = "tksc"
+    covenanter = force(
+        "tippermuir-covenanter", "scots-covenanter", "Lord Elcho's Army", CV,
+        "The army the Committee of Estates scraped together to hold Perth while its best troops were in England: "
+        "two small regiments of inexperienced regulars, levies called out four days before, the Perth Trained "
+        "Bands, and horse, the 'cream of the army', on the wings. Its skirmishers were driven in by the Irish, "
+        "and the charge that followed broke the whole army.",
+        "A regiment of about 500 foot is a pike block with its two units of musketeers, and about 200 horse a "
+        "unit of horse.",
+        (f"{k}-overall", ROLLED, "Lord Elcho"),
+        [battalia(k, "The right wing of horse", "Under Elcho himself", CAV7, [
+            u(f"{k}-cavalry", "Lord Drummond's Regiment of Horse", "raw-cavalry"),
+            u(f"{k}-cavalry", "Lord Elcho's horse"),
+        ]),
+         battalia(k, "The foot in the centre", "Earl of Tullibardine", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "The Earl of Tullibardine's Regiment"),
+             *regiment(f"{k}-pike", f"{k}-musket", "Lord Elcho's Regiment"),
+             *regiment(f"{k}-pike", f"{k}-musket", "The Dundee and Forfarshire levies", pike_opts=("raw-pike",)),
+             *regiment(f"{k}-pike", f"{k}-musket", "The Perth Trained Bands", pike_opts=("raw-pike",)),
+             u(f"{k}-light-gun", "The frame guns (1)"),
+             u(f"{k}-light-gun", "The frame guns (2)"),
+         ]),
+         battalia(k, "The left wing of horse", "Sir James Scott of Rossie", CAV7, [
+             u(f"{k}-cavalry", "Sir James Scott of Rossie's Regiment of Horse"),
+             u(f"{k}-cavalry", "More horse of the left wing", "raw-cavalry"),
+         ])],
+        period="home", flag=COVENANT,
+        notes=["Elcho commanded the right wing himself; its battalia commander stands for him, for him to give it "
+               "orders as the army's commander.", HOME_NOTE,
+               "How big Elcho's army was is disputed: Royalist accounts give 7,000 foot and 800 horse, modern "
+               "historians perhaps 2,000 foot and 400 horse. It is the smaller army here."])
+    return battle(
+        "tippermuir", "Tippermuir", "1 September 1644", ["Battle of Tippermuir"], None,
+        {R: "Marquis of Montrose", CV: "Lord Elcho"},
+        "In the summer of 1644 the Marquis of Montrose, come to raise Scotland for the king, met at Blair "
+        "Atholl the 2,000 Irish soldiers the Earl of Antrim had sent over under Alasdair "
+        "MacColla. With Highland levies gathered on the way, they marched on Perth. The Committee of Estates, its "
+        "best troops in England with Leven, hastily raised an army under Lord Elcho to meet them on the open "
+        "ground at Tippermuir. When Elcho's skirmishers came forward, the Irish drove them back and charged "
+        "after them, and the Highlanders on either flank joined in; the Covenanter army broke almost at once and "
+        "was cut down in the flight back to Perth, which opened its gates. It was the first of Montrose's "
+        "victories.",
+        [royalist, covenanter])
+
+
+def aberdeen_1644():
+    k = "tkm4"
+    royalist = force(
+        "aberdeen-1644-royalist", "montrose-1644", "Montrose's Army", R,
+        "Montrose's army, now only 1,500 foot and 80 horse, the Highland levies having gone home with their "
+        "plunder after Tippermuir. Drawn up in a long line under the ridge, it beat off the Covenanter horse on "
+        "both wings, O'Cahan's men opening their ranks to let a troop through and shooting it in the back, before "
+        "the Irish went up the slope.",
+        "An Irish regiment of about 450 is a pike block with its two units of musketeers, and about 40 horse a "
+        "small unit of horse.",
+        (f"{k}-overall", MONTROSE, "Marquis of Montrose"),
+        [battalia(k, "The left wing", "Colonel James Hay", CAV7, [
+            u(f"{k}-cavalry", "Sir Nathaniel Gordon's Horse"),
+            u(f"{k}-irish-commanded", "Captain Mortimer's Irish musketeers"),
+        ]),
+         battalia(k, "The Irish in the centre", "Alasdair MacColla", MACCOLLA, [
+             *regiment(f"{k}-irish-pike", f"{k}-irish-musket", "Thomas Laghtnan's Regiment"),
+             *regiment(f"{k}-irish-pike", f"{k}-irish-musket", "Manus O'Cahan's Regiment"),
+             u(f"{k}-irish-pike", "James MacDonnell's Regiment, pikes"),
+             u(f"{k}-bodyguard", "MacColla's Bodyguard"),
+         ]),
+         battalia(k, "The right wing", "Sir William Rollo", CAV7, [
+             u(f"{k}-cavalry", "Sir Thomas Ogilvie's Horse"),
+             u(f"{k}-irish-musket", "James MacDonnell's Regiment, musketeers (1)"),
+             u(f"{k}-irish-musket", "James MacDonnell's Regiment, musketeers (2)"),
+             u(f"{k}-clansmen", "The MacDonalds of Keppoch"),
+         ])],
+        flag=ROYAL_SCOTS,
+        notes=["MacDonnell's regiment stood on the right with Rollo, but the list keeps the Irish pikes in one "
+               "battalia: its pikes are with the others, and its musketeers with Rollo."])
+    k = "tksc"
+    covenanter = force(
+        "aberdeen-1644-covenanter", "scots-covenanter", "Lord Burleigh's Army", CV,
+        "The garrison of Aberdeen, 2,000 foot and 300 horse under Lord Balfour of Burleigh, drawn up on a steep "
+        "ridge above the How Burn, with musketeers in the Justice Mills on its right. Its horse attacked on both "
+        "wings and were beaten off; the Aberdeen militia broke before the Irish charge and fled into the town, and "
+        "Burleigh's own Fife regiment, trying to get away to the south, was cut to pieces.",
+        "A regiment of about 500 foot is a pike block with its two units of musketeers, and about 60 horse a "
+        "unit of horse.",
+        (f"{k}-overall", ROLLED, "Lord Balfour of Burleigh"),
+        [battalia(k, "The fencible horse on the left", "Lord Fraser", CAV7, [
+            u(f"{k}-cavalry", "Lord Fraser's fencibles", "raw-cavalry"),
+            u(f"{k}-cavalry", "Lord Crichton's fencibles", "raw-cavalry"),
+        ]),
+         battalia(k, "The foot on the ridge", "Under Burleigh himself", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "Lord Balfour of Burleigh's Fife Regiment", musket_opts=("standard-musket",)),
+             *regiment(f"{k}-pike", f"{k}-musket", "Lord Forbes' Regiment", pike_opts=("raw-pike",)),
+             *regiment(f"{k}-pike", f"{k}-musket", "The Aberdeen Militia", pike_opts=("raw-pike",)),
+             u(f"{k}-musket", "The Aberdeenshire Fencibles"),
+             u(f"{k}-light-gun", "The field guns"),
+         ]),
+         battalia(k, "The regular horse on the right", "Sir William Forbes of Craigievar", CAV7, [
+             u(f"{k}-cavalry", "Sir William Forbes of Craigievar's troop"),
+             u(f"{k}-cavalry", "Captain Alexander Keith's troop"),
+             u(f"{k}-cavalry", "Lord Lewis Gordon's troop", "raw-cavalry"),
+             u(f"{k}-commanded", "The musketeers in the Justice Mills"),
+         ])],
+        period="home", flag=COVENANT,
+        notes=["Burleigh commanded the foot himself; its battalia commander stands for him, for him to give it "
+               "orders as the army's commander.", HOME_NOTE])
+    return battle(
+        "aberdeen-1644", "Aberdeen", "13 September 1644", ["Battle of Aberdeen (1644)"], None,
+        {R: "Marquis of Montrose", CV: "Lord Balfour of Burleigh"},
+        "After Tippermuir most of Montrose's Highlanders went home, and with his Irish and a few horse he marched "
+        "north-east on Aberdeen, held for the Covenant by Lord Balfour of Burleigh. Montrose sent a drummer under "
+        "a flag of truce to demand the town's surrender; on his way back the drummer was shot dead by a trooper, "
+        "and Montrose, enraged, promised his men the sack of the town. Burleigh's men held a strong ridge above "
+        "the How Burn, but their horse were beaten off on both wings, and after a long firefight at the top of "
+        "the ridge the Irish charge broke the Aberdeen militia. The Royalists followed the fugitives into the "
+        "town, and for days killed and plundered there, a sack that turned much of the north-east against "
+        "Montrose.",
+        [royalist, covenanter])
+
+
+def inverlochy():
+    k = "tkm5"
+    royalist = force(
+        "inverlochy-royalist", "montrose-1645", "Montrose's Army", R,
+        "Montrose's army after its winter march round the mountains, 36 miles in 36 hours through snow: the Irish "
+        "Brigade, about 800 strong, Highland levies of the MacDonalds and Camerons, and fifty horse. Drawn up two "
+        "lines deep on the slopes of Ben Nevis, the Irish on the wings and the clansmen in the centre, it charged "
+        "down on Argyll's army at dawn.",
+        "An Irish regiment of about 200 is a unit of musketeers, and about 250 clansmen a unit of Clansmen.",
+        (f"{k}-overall", MONTROSE, "Marquis of Montrose"),
+        [battalia(k, "The Irish on the left", "Alasdair MacColla", MACCOLLA, [
+            u(f"{k}-irish-pike", "Thomas Laghtnan's Regiment, pikes"),
+            u(f"{k}-irish-musket", "Thomas Laghtnan's Regiment, musketeers"),
+            u(f"{k}-irish-pike", "James McDonnell's Regiment, pikes", "small-irish-pike"),
+            u(f"{k}-irish-musket", "James McDonnell's Regiment, musketeers", "small-irish-musket"),
+            u(f"{k}-bodyguard", "MacColla's Bodyguard"),
+        ]),
+         battalia(k, "The clansmen in the centre", "Under Montrose himself", INF, [
+             u(f"{k}-clansmen", "The MacDonalds"),
+             u(f"{k}-clansmen", "The Camerons and other clans"),
+             u(f"{k}-clansmen", "Patrick Graham of Inchbrakie's Regiment"),
+             u(f"{k}-cavalry", "Sir Thomas Ogilvie's Horse, with the Royal Standard"),
+         ]),
+         battalia(k, "The Irish on the right", "Manus O'Cahan", INF, [
+             u(f"{k}-irish-musket", "Manus O'Cahan's Regiment (1)", "small-irish-musket"),
+             u(f"{k}-irish-musket", "Manus O'Cahan's Regiment (2)", "small-irish-musket"),
+         ])],
+        flag=ROYAL_SCOTS,
+        notes=["Montrose commanded the clansmen in the centre himself; its battalia commander stands for him, for "
+               "him to give it orders as the army's commander.",
+               "The list keeps the Irish pikes in one battalia, so O'Cahan's regiment on the right is musketeers "
+               "only, as the list allows."])
+    k = "tksc"
+    covenanter = force(
+        "inverlochy-covenanter", "scots-covenanter", "The Marquess of Argyll's Army", CV,
+        "Argyll's army, camped below Inverlochy Castle: his own regiment, eight companies of Lowland foot sent by "
+        "Baillie, and a large levy of Campbell clansmen, many of them veterans of the wars in England and Ireland. "
+        "Left by Argyll, who watched from his galley on the loch, under Campbell of Auchinbreck, it broke before "
+        "the Royalist charge, and the Campbells were slaughtered as they fled.",
+        "A regiment of about 500 foot is a pike block with its two units of musketeers, and about 330 clansmen "
+        "a unit of Highlanders.",
+        (f"{k}-overall", ROLLED, "Sir Duncan Campbell of Auchinbreck"),
+        [battalia(k, "The left, at Inverlochy Castle", "The castle's commander", INF, [
+            u(f"{k}-commanded", "The 200 musketeers in the castle"),
+        ]),
+         battalia(k, "The line", "Under Auchinbreck himself", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "Lt-Col Laghlan Roughe's Battalion", pike_opts=("raw-pike",)),
+             *regiment(f"{k}-pike", f"{k}-musket", "The Marquess of Argyll's Regiment", musket_opts=("standard-musket",)),
+             *regiment(f"{k}-pike", f"{k}-musket", "Lt-Col John Cockburn's Battalion", pike_opts=("raw-pike",)),
+         ]),
+         battalia(k, "The reserve", "The lairds of Lochnell and Rarra", INF, [
+             u(f"{k}-highlanders", "The Campbell levies (1)"),
+             u(f"{k}-highlanders", "The Campbell levies (2)"),
+             u(f"{k}-highlanders", "The Campbell levies (3)"),
+             u(f"{k}-light-gun", "The two light guns"),
+         ])],
+        period="home", flag=COVENANT,
+        notes=["Auchinbreck commanded the line himself; its battalia commander stands for him, for him to give it "
+               "orders as the army's commander.",
+               "Argyll had hurt his arm in a fall and watched from his galley: he is not on the field.", HOME_NOTE])
+    return battle(
+        "inverlochy", "Inverlochy", "2 February 1645", ["Battle of Inverlochy (1645)"], None,
+        {R: "Marquis of Montrose", CV: "Sir Duncan Campbell of Auchinbreck"},
+        "Over the winter of 1644 Montrose and MacColla burned and plundered the lands of Argyll himself, and at the end of "
+        "January found themselves trapped in the Great Glen, with Seaforth's levies at Inverness to the north and "
+        "Argyll's army at Inverlochy to the south. Montrose turned on Argyll by a flank march through the "
+        "mountains, up Glen Roy and over the snow, and came out on the slopes of Ben Nevis above Inverlochy, "
+        "where Argyll's men thought him thirty miles away. At dawn on Candlemas Day the Royalists charged; the "
+        "Lowland foot on the flanks broke, then the centre, and the Campbells, with the loch behind them, were "
+        "cut down in hundreds. Auchinbreck was killed, and Argyll escaped in his galley.",
+        [royalist, covenanter])
+
+
+def auldearn():
+    k = "tkm5"
+    royalist = force(
+        "auldearn-royalist", "montrose-1645", "Montrose's Army", R,
+        "Montrose's army, caught in camp at Auldearn by Urry's dawn advance and warned only by Covenanters "
+        "clearing their muskets. MacColla held the enclosures in front of the village with the Royal Standard "
+        "flying, to draw Urry on, while the rest of the army waited in a hollow on his left: two Irish regiments, "
+        "Gordon foot and Lord Aboyne's Gordon horse.",
+        "About 250 foot or 100 horse are a unit.",
+        (f"{k}-overall", MONTROSE, "Marquis of Montrose"),
+        [battalia(k, "MacColla's men in the enclosures", "Alasdair MacColla", MACCOLLA, [
+            u(f"{k}-irish-pike", "MacColla's Irish regiment, pikes"),
+            u(f"{k}-irish-musket", "MacColla's Irish regiment, musketeers"),
+            u(f"{k}-bodyguard", "MacColla's Bodyguard"),
+            *regiment(f"{k}-pike", f"{k}-musket", "The Gordon foot with MacColla", sleeves=1),
+        ]),
+         battalia(k, "The main body, in the hollow", "Under Montrose himself", INF, [
+             u(f"{k}-irish-musket", "The Irish regiments in the hollow"),
+             u(f"{k}-musket", "The Gordon foot in the hollow"),
+             u(f"{k}-clansmen", "The clansmen in the hollow"),
+         ]),
+         battalia(k, "The Gordon horse", "Lord Lewis Gordon", "Lord Lewis Gordon (Command Rating 9)", [
+             u(f"{k}-gordon-horse", "Lord Aboyne's horse"),
+             u(f"{k}-gordon-horse", "Lord Lewis Gordon's horse"),
+         ])],
+        flag=ROYAL_SCOTS,
+        notes=["Montrose commanded the main body himself; its battalia commander stands for him, for him to give "
+               "it orders as the army's commander.",
+               "Lord Aboyne led the Gordon horse with his younger brother Lord Lewis Gordon, who is its commander "
+               "here, as the book has him."])
+    k = "tksc"
+    covenanter = force(
+        "auldearn-covenanter", "scots-covenanter", "Sir John Urry's Army", CV,
+        "The northern army, four regular regiments of foot with the Mackenzies under the Earl of Seaforth, the "
+        "Earl of Sutherland's levies and other local men, and 400 horse. It marched through the night to catch "
+        "Montrose at dawn, leaving its guns behind, and threw its regulars at MacColla's enclosures; the Gordon "
+        "horse came out of the hollow on their flank, and they were destroyed. Only the MacLennans, Seaforth's "
+        "standard bearers, stood their ground, and were cut down.",
+        "A regiment of about 600 foot is a pike block with its two units of musketeers, about 300 levies a unit "
+        "of Highlanders, and about 100 horse a unit of horse.",
+        (f"{k}-overall", ROLLED, "Sir John Urry"),
+        [battalia(k, "The four regular regiments", "Sir Mungo Campbell of Lawers", INF, [
+            *regiment(f"{k}-pike", f"{k}-musket", "Lawers' Regiment"),
+            *regiment(f"{k}-pike", f"{k}-musket", "Loudoun's Regiment"),
+            *regiment(f"{k}-pike", f"{k}-musket", "Lothian's Regiment", pike_opts=("raw-pike",)),
+            *regiment(f"{k}-pike", f"{k}-musket", "Buchanan's Regiment", pike_opts=("raw-pike",)),
+        ]),
+         battalia(k, "The horse", "The horse's commander", CAV7, [
+             u(f"{k}-cavalry", "The troop sent round the flank"),
+             u(f"{k}-cavalry", "The rest of the horse (1)"),
+             u(f"{k}-cavalry", "The rest of the horse (2)", "raw-cavalry"),
+             u(f"{k}-cavalry", "The rest of the horse (3)", "raw-cavalry"),
+         ]),
+         battalia(k, "The levies, in reserve", "Earl of Seaforth", INF, [
+             u(f"{k}-highlanders", "The Mackenzies"),
+             u(f"{k}-highlanders", "The MacLennans, the Bannermen of Kintail"),
+             u(f"{k}-highlanders", "The Earl of Sutherland's levies"),
+             u(f"{k}-highlanders", "The other local levies (1)"),
+             u(f"{k}-highlanders", "The other local levies (2)"),
+         ])],
+        period="home", flag=COVENANT,
+        notes=["Lawers, killed at the head of his regiment, leads the four regular regiments here; Wikipedia "
+               "names no commander for the horse.", HOME_NOTE],
+        missing=[("The guns", "left behind to keep the night march quiet")])
+    return battle(
+        "auldearn", "Auldearn", "9 May 1645", ["Battle of Auldearn"], None,
+        {R: "Marquis of Montrose", CV: "Sir John Urry"},
+        "In the spring of 1645 two Covenanter armies took the field against Montrose, Baillie's in the south and "
+        "Sir John Urry's in the north. Hearing that Montrose was camped at the hamlet of Auldearn, Urry marched "
+        "through the night to surprise him, but some of his men fired their muskets to clear damp powder and gave "
+        "the alarm. Montrose put MacColla in the enclosures in front of the village with the Royal Standard, to "
+        "make Urry think the whole army was there, and hid the rest in a hollow on his left. Urry's regulars "
+        "attacked MacColla, who counter-attacked too soon and was driven back; then Montrose sent in the Gordon "
+        "horse, telling them the MacDonalds were winning all the glory, and the Covenanter regiments, attacked "
+        "from all sides, broke. The levies fled, and half the forces against Montrose were destroyed.",
+        [royalist, covenanter])
+
+
+def alford():
+    k = "tkm5"
+    royalist = force(
+        "alford-royalist", "montrose-1645", "Montrose's Army", R,
+        "Montrose's army without MacColla, who was away recruiting: the Irish under Manus O'Cahan, now fewer than "
+        "the Scots, the Gordons' Strathbogie Regiment and other Lowland and Highland foot, and the Gordon horse "
+        "on both wings, each with Irish musketeers. Hidden on the reverse slope above the Don, it waited for "
+        "Baillie to get across the ford before attacking.",
+        "About 300 foot or 150 horse are a unit.",
+        (f"{k}-overall", MONTROSE, "Marquis of Montrose"),
+        [battalia(k, "The left wing", "Viscount Aboyne", CAV7, [
+            u(f"{k}-cavalry", "Viscount Aboyne's Regiment of Horse (1)"),
+            u(f"{k}-cavalry", "Viscount Aboyne's Regiment of Horse (2)"),
+            u(f"{k}-irish-musket", "O'Cahan's Irish musketeers"),
+        ]),
+         battalia(k, "The foot in the centre", "Manus O'Cahan", INF, [
+             u(f"{k}-irish-pike", "The Irish Brigade, pikes"),
+             *regiment(f"{k}-pike", f"{k}-musket", "The Strathbogie Regiment", ("strathbogie-pike",),
+                       ("strathbogie-musket",)),
+             *regiment(f"{k}-pike", f"{k}-musket", "Col. William Gordon of Monymore's Regiment", sleeves=1),
+             u(f"{k}-clansmen", "Col. James Farquharson of Inverey's Regiment"),
+             u(f"{k}-clansmen", "The MacDonells of Glengarry"),
+         ]),
+         battalia(k, "The right wing", "Lord Gordon", CAV7, [
+             u(f"{k}-gordon-horse", "Lord Gordon's Regiment of Horse"),
+             u(f"{k}-irish-musket", "Thomas Laghtnan's Regiment"),
+         ])],
+        flag=ROYAL_SCOTS,
+        notes=["Aboyne's horse are Cavalry, not Gordon Horse: the list keeps its Gordon Horse in one battalia, "
+               "and the Gordon horse fought on both wings.",
+               "Lord Gordon, killed leading the charge on the right, has a Cavalry Commander's rating; the book's "
+               "Lord Lewis Gordon is his younger brother."])
+    k = "tksc"
+    covenanter = force(
+        "alford-covenanter", "scots-covenanter", "General Baillie's Army", CV,
+        "Baillie's army, five regiments of foot, up to a thousand of them local men pressed in just before the "
+        "battle, and some 400 horse under the Earl of Balcarres. It was crossing the Don when Montrose attacked: "
+        "its horse were routed, and its foot, stretched three ranks deep to cover the flanks, were taken in the "
+        "rear by the Gordon horse and broke, losing three-quarters of their number in the flight.",
+        "A regiment of about 450 foot is a pike block with its two units of musketeers, and about 80 horse a unit "
+        "of horse.",
+        (f"{k}-overall", ROLLED, "William Baillie"),
+        [battalia(k, "Balcarres' horse", "Earl of Balcarres", CAV7, [
+            u(f"{k}-cavalry", "The Earl of Balcarres' Horse"),
+            u(f"{k}-cavalry", "Sir William Forbes of Craigievar's Horse", "raw-cavalry"),
+            u(f"{k}-cavalry", "John Forbes of Leslie's Horse", "raw-cavalry"),
+        ]),
+         battalia(k, "The foot", "Under Baillie himself", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "Lord Elcho's Regiment"),
+             *regiment(f"{k}-pike", f"{k}-musket", "The Earl of Cassilis' Regiment", pike_opts=("raw-pike",)),
+             *regiment(f"{k}-pike", f"{k}-musket", "The Earl of Callendar's Regiment"),
+             *regiment(f"{k}-pike", f"{k}-musket", "The Earl of Glencairn's Regiment", pike_opts=("raw-pike",)),
+             *regiment(f"{k}-pike", f"{k}-musket", "The Earl of Lanark's Regiment", pike_opts=("raw-pike",)),
+         ]),
+         battalia(k, "Halkett's horse", "Sir James Halkett", CAV7, [
+             u(f"{k}-cavalry", "Sir James Halkett's Horse"),
+             u(f"{k}-cavalry", "The Master of Forbes' Horse", "raw-cavalry"),
+         ])],
+        period="home", flag=COVENANT,
+        notes=["Baillie commanded the foot himself; its battalia commander stands for him, for him to give it "
+               "orders as the army's commander.", HOME_NOTE])
+    return battle(
+        "alford", "Alford", "2 July 1645", ["Battle of Alford"], None,
+        {R: "Marquis of Montrose", CV: "William Baillie"},
+        "After Auldearn, Baillie followed Montrose through the north-east until, weakened when the Committee "
+        "of Estates took 1,200 of his best foot for a second army, he found the Royalists drawn up on high ground above the River Don at Alford. Most of "
+        "Montrose's men were hidden on the reverse slope, and Baillie, who perhaps thought he faced only a "
+        "rearguard, or was pressed into fighting by the Earl of Balcarres, began to cross the ford. When "
+        "Balcarres' horse were over, Lord Gordon's horse attacked them, and with Laghtnan's Irish musketeers "
+        "drove them off, while Aboyne routed the rest of the Covenanter horse on the other wing. Baillie's foot, "
+        "stretched thin, fought hard until the Gordon horse came back on their flank and rear; they broke, and "
+        "were cut down in the pursuit. Lord Gordon was killed, the only great loss on the Royalist side.",
+        [royalist, covenanter])
+
+
+def kilsyth():
+    k = "tkm5"
+    royalist = force(
+        "kilsyth-royalist", "montrose-1645", "Montrose's Army", R,
+        "The strongest army Montrose ever led, reinforced by Aboyne's horse and with MacColla back from "
+        "recruiting in the west: around 3,000 foot, Irish, Gordon Lowlanders, Athollmen and the western clans, "
+        "and up to 600 horse, camped in a hollow by Kilsyth. When the Covenanters began to march across its front "
+        "and the fighting broke out unordered, it charged the column.",
+        "About 300 foot or 150 horse are a unit.",
+        (f"{k}-overall", MONTROSE, "Marquis of Montrose"),
+        [battalia(k, "The western clans, on the left", "The clans' commander", INF, [
+            u(f"{k}-clansmen", "The MacLeans in the cottages"),
+            u(f"{k}-clansmen", "The MacDonells of Glengarry"),
+            u(f"{k}-clansmen", "The other western clans (1)"),
+            u(f"{k}-clansmen", "The other western clans (2)"),
+        ]),
+         battalia(k, "The Irish Brigade", "Alasdair MacColla", MACCOLLA, [
+             *regiment(f"{k}-irish-pike", f"{k}-irish-musket", "The Irish Brigade"),
+             u(f"{k}-bodyguard", "MacColla's Lifeguard"),
+         ]),
+         battalia(k, "The Lowland and Atholl foot", "Under Montrose himself", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "The Strathbogie Regiment", ("strathbogie-pike",),
+                       ("strathbogie-musket",)),
+             *regiment(f"{k}-pike", f"{k}-musket", "Col. William Gordon of Monymore's Regiment", sleeves=1),
+             u(f"{k}-clansmen", "Col. Patrick Graham of Inchbrakie's Regiment"),
+             u(f"{k}-clansmen", "Col. James Farquharson of Inverey's Regiment"),
+         ]),
+         battalia(k, "The horse", "Viscount Aboyne", CAV7, [
+             u(f"{k}-gordon-horse", "Col. Nathaniel Gordon's Regiment"),
+             u(f"{k}-gordon-horse", "Viscount Aboyne's Regiment"),
+             u(f"{k}-mounted-irish", "Captain John Mortimer's Irish dragoons"),
+         ]),
+         battalia(k, "Airlie's horse", "Earl of Airlie", CAV7, [
+             u(f"{k}-cavalry", "The Earl of Airlie's Regiment"),
+         ])],
+        flag=ROYAL_SCOTS,
+        notes=["Montrose kept the Lowland and Atholl foot under his own hand; its battalia commander stands for "
+               "him, for him to give it orders as the army's commander.",
+               "Airlie's regiment was not a Gordon regiment: it is Cavalry, under the Earl of Airlie himself."],
+        missing=[("Viscount Aboyne's Regiment of Dragoons", "the list has no dragoons for Montrose")])
+    k = "tksc"
+    covenanter = force(
+        "kilsyth-covenanter", "scots-covenanter", "General Baillie's Army", CV,
+        "Baillie's new army: four regiments of regulars, a battalion made from the remains of three veteran "
+        "regiments beaten at Alford and Auldearn, three newly raised regiments of Fife levies who had already "
+        "tried to desert, and 800 horse. Overruled by the Committee of Estates, Baillie marched it across the "
+        "Royalist front to cut off Montrose's retreat; the column was attacked on the march and destroyed, "
+        "perhaps three-quarters of it killed.",
+        "A regiment of about 450 foot is a pike block with its two units of musketeers, and about 400 horse a "
+        "unit of horse.",
+        (f"{k}-overall", ROLLED, "William Baillie"),
+        [battalia(k, "The horse at the head of the column", "Earl of Balcarres", CAV7, [
+            u(f"{k}-cavalry", "The Earl of Balcarres' Regiment"),
+            u(f"{k}-cavalry", "Col. Harie Barclay's Regiment", "raw-cavalry"),
+        ]),
+         battalia(k, "The regulars", "Under Baillie himself", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "The Marquess of Argyll's Regiment"),
+             *regiment(f"{k}-pike", f"{k}-musket", "The Earl of Crawford-Lindsay's Regiment"),
+             *regiment(f"{k}-pike", f"{k}-musket", "Col. Robert Home's Regiment"),
+             *regiment(f"{k}-pike", f"{k}-musket", "The Earl of Lauderdale's Regiment", pike_opts=("raw-pike",)),
+             *regiment(f"{k}-pike", f"{k}-musket", "Lt-Col. John Kennedy's Battalion"),
+         ]),
+         battalia(k, "The Fife levies, at the rear of the column", "The levies' commander", INF, [
+             *regiment(f"{k}-pike", f"{k}-musket", "Col. James Arnot of Ferny's Regiment", pike_opts=("raw-pike",)),
+             *regiment(f"{k}-pike", f"{k}-musket", "Col. John Henderson of Fordell's Regiment", pike_opts=("raw-pike",)),
+             *regiment(f"{k}-pike", f"{k}-musket", "Sir Thomas Morton of Cambo's Regiment", pike_opts=("raw-pike",)),
+         ])],
+        period="home", flag=COVENANT,
+        notes=["Baillie commanded the regulars himself; its battalia commander stands for him, for him to give it "
+               "orders as the army's commander.",
+               "The list makes half the pike blocks Freshly Raised: the three Fife regiments were, and the fourth "
+               "is Lauderdale's here, which is our choice.",
+               "Baillie's orders had to be approved by the Committee of Estates, who rode with the army: it was "
+               "they who ordered the flank march."])
+    return battle(
+        "kilsyth", "Kilsyth", "15 August 1645", ["Battle of Kilsyth"], None,
+        {R: "Marquis of Montrose", CV: "William Baillie"},
+        "With MacColla back from the west and Aboyne's horse returned, Montrose came south over the Forth in "
+        "August 1645 to strike at Baillie's army before the Earl of Lanark's levies could join it. Baillie caught "
+        "up with him camped in a hollow by Kilsyth and took the high ground above, meaning to wait for Lanark; "
+        "but the Committee of Estates riding with him, afraid Montrose would escape, ordered him to march round "
+        "the Royalist flank. As the column moved off, fighting broke out along it without orders, Covenanter foot "
+        "attacking MacLeans in some cottages and their horse the Royalist horse. Montrose sent in his horse and "
+        "Highlanders, then all his foot, and Baillie's army, caught in column, broke and was cut down. For a few "
+        "weeks Montrose was master of Scotland, but Naseby had already been lost.",
+        [royalist, covenanter])
+
+
+def philiphaugh():
+    k = "tkm5"
+    royalist = force(
+        "philiphaugh-royalist", "montrose-1645", "Montrose's Army", R,
+        "What was left of Montrose's army after the Highlanders and the Gordons had gone home: 500 or 600 Irish "
+        "musketeers, a small troop of horse and a few Border recruits, camped at Philiphaugh behind ditches and "
+        "hedges lined with musketeers, while Montrose and his officers lodged in Selkirk. The Irish beat off two "
+        "attacks before Leslie's flanking wing came in behind them.",
+        "About 150 Irish foot are a unit, and about 100 horse a unit of horse.",
+        (f"{k}-overall", MONTROSE, "Marquis of Montrose"),
+        [battalia(k, "The Irish behind the hedges", "Manus O'Cahan", INF, [
+            u(f"{k}-irish-pike", "The Irish Brigade, pikes", "small-irish-pike"),
+            u(f"{k}-irish-musket", "Manus O'Cahan's Regiment (1)"),
+            u(f"{k}-irish-musket", "Manus O'Cahan's Regiment (2)"),
+            u(f"{k}-irish-commanded", "The musketeers lining the hedges"),
+        ]),
+         battalia(k, "The horse", "Earl of Crawford", CAV7, [
+             u(f"{k}-cavalry", "Montrose's troop of horse"),
+             u(f"{k}-lowland-horse", "The Border gentry"),
+         ])],
+        flag=ROYAL_SCOTS,
+        notes=["Montrose was in Selkirk with his officers when the attack began, and reached the field to find "
+               "his army in confusion: he should arrive late.",
+               "The Earl of Crawford, just made Montrose's Lieutenant General of Horse, commands the horse."])
+    k = "tksc"
+    covenanter = force(
+        "philiphaugh-covenanter", "scots-covenanter", "Sir David Leslie's Army", CV,
+        "The horse of Leven's army in England, brought home by David Leslie after Kilsyth with foot from the "
+        "garrisons of Newcastle and Berwick: 6,000 horse and dragoons and 1,000 foot. Coming up the valley in the "
+        "morning mist, it split in two, one wing attacking the Royalist camp head on and the other going round "
+        "its flank.",
+        "About 750 horse are a unit of horse, and the foot a pike block with its two units of musketeers.",
+        (f"{k}-overall", ROLLED, "Sir David Leslie"),
+        [battalia(k, "The wing that attacked head on", "Under Leslie himself", CAV7, [
+            u(f"{k}-cavalry", "Leslie's horse (1)", "carbines-cavalry"),
+            u(f"{k}-cavalry", "Leslie's horse (2)"),
+            u(f"{k}-lancers", "Leslie's lancers"),
+            *regiment(f"{k}-pike", f"{k}-musket", "The foot from Newcastle and Berwick", ("reliable-pike",)),
+        ]),
+         battalia(k, "The flanking wing", "The wing's commander", CAV7, [
+             u(f"{k}-cavalry", "The flanking horse (1)"),
+             u(f"{k}-cavalry", "The flanking horse (2)"),
+             u(f"{k}-cavalry", "The flanking horse (3)"),
+             u(f"{k}-lancers", "The flanking lancers"),
+             u(f"{k}-dragoons", "The dragoons"),
+         ])],
+        period="england", flag=COVENANT,
+        notes=["Leslie's troopers came from the Scots army in England, so the army is on the book's England list.",
+               "Wikipedia has Montrose charge 2,000 Covenanter dragoons; the list allows one unit of dragoons, so "
+               "the rest are horse here."])
+    return battle(
+        "philiphaugh", "Philiphaugh", "13 September 1645", ["Battle of Philiphaugh"], None,
+        {R: "Marquis of Montrose", CV: "Sir David Leslie"},
+        "After Kilsyth Montrose's army melted away: MacColla went west to fight the Campbells, the Highlanders "
+        "went home, and the Gordons left in a quarrel. With barely 500 Irish musketeers and a few horse, Montrose "
+        "marched for the Borders, hoping for recruits who never came. Meanwhile Sir David Leslie had brought the "
+        "horse of Leven's army back from England. On a misty morning he came up the valley of the Ettrick to "
+        "Philiphaugh, where the Royalists were camped while Montrose and his officers slept in Selkirk. The Irish "
+        "held their hedges against two attacks until Leslie's second wing came round their flank. Montrose "
+        "charged with a hundred horse, then was persuaded to cut his way out; the Irish who surrendered on "
+        "promise of quarter were massacred with the camp followers. Montrose's year of victories was over.",
+        [royalist, covenanter])
+
+
 BATTLES = [edgehill, stratton, adwalton_moor, lansdown, roundway_down, newbury_1643, cheriton, cropredy_bridge,
-           marston_moor, naseby]
+           marston_moor, tippermuir, aberdeen_1644, inverlochy, auldearn, alford, kilsyth, philiphaugh, naseby]
 
 
 def write(b):

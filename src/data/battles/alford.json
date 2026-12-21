@@ -1,0 +1,289 @@
+{
+  "id": "alford",
+  "name": "Alford",
+  "date": "2 July 1645",
+  "campaign": "british-civil-wars",
+  "sides": {
+    "Royalist": {
+      "commander": "Marquis of Montrose"
+    },
+    "Covenanter": {
+      "commander": "William Baillie"
+    }
+  },
+  "summary": "After Auldearn, Baillie followed Montrose through the north-east until, weakened when the Committee of Estates took 1,200 of his best foot for a second army, he found the Royalists drawn up on high ground above the River Don at Alford. Most of Montrose's men were hidden on the reverse slope, and Baillie, who perhaps thought he faced only a rearguard, or was pressed into fighting by the Earl of Balcarres, began to cross the ford. When Balcarres' horse were over, Lord Gordon's horse attacked them, and with Laghtnan's Irish musketeers drove them off, while Aboyne routed the rest of the Covenanter horse on the other wing. Baillie's foot, stretched thin, fought hard until the Gordon horse came back on their flank and rear; they broke, and were cut down in the pursuit. Lord Gordon was killed, the only great loss on the Royalist side.",
+  "sources": [
+    {
+      "label": "Battle of Alford (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Alford"
+    }
+  ],
+  "forces": [
+    {
+      "id": "alford-royalist",
+      "nationId": "montrose-1645",
+      "name": "Montrose's Army",
+      "side": "Royalist",
+      "flag": "/flags/royal-banner-scotland.svg",
+      "summary": "Montrose's army without MacColla, who was away recruiting: the Irish under Manus O'Cahan, now fewer than the Scots, the Gordons' Strathbogie Regiment and other Lowland and Highland foot, and the Gordon horse on both wings, each with Irish musketeers. Hidden on the reverse slope above the Don, it waited for Baillie to get across the ford before attacking.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. About 300 foot or 150 horse are a unit.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Aboyne's horse are Cavalry, not Gordon Horse: the list keeps its Gordon Horse in one battalia, and the Gordon horse fought on both wings.",
+        "Lord Gordon, killed leading the charge on the right, has a Cavalry Commander's rating; the book's Lord Lewis Gordon is his younger brother."
+      ],
+      "command": [
+        {
+          "unit": "tkm5-overall",
+          "variant": "James Graham, Marquis of Montrose (Command Rating 10)",
+          "name": "Marquis of Montrose"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkm5-battalia",
+          "name": "The left wing",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 7",
+            "name": "Viscount Aboyne"
+          },
+          "units": [
+            {
+              "unit": "tkm5-cavalry",
+              "name": "Viscount Aboyne's Regiment of Horse (1)"
+            },
+            {
+              "unit": "tkm5-cavalry",
+              "name": "Viscount Aboyne's Regiment of Horse (2)"
+            },
+            {
+              "unit": "tkm5-irish-musket",
+              "name": "O'Cahan's Irish musketeers"
+            }
+          ]
+        },
+        {
+          "type": "tkm5-battalia",
+          "name": "The foot in the centre",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Manus O'Cahan"
+          },
+          "units": [
+            {
+              "unit": "tkm5-irish-pike",
+              "name": "The Irish Brigade, pikes"
+            },
+            {
+              "unit": "tkm5-pike",
+              "name": "The Strathbogie Regiment, pikes",
+              "options": [
+                "strathbogie-pike"
+              ]
+            },
+            {
+              "unit": "tkm5-musket",
+              "name": "The Strathbogie Regiment, musketeers (1)",
+              "options": [
+                "strathbogie-musket"
+              ]
+            },
+            {
+              "unit": "tkm5-musket",
+              "name": "The Strathbogie Regiment, musketeers (2)",
+              "options": [
+                "strathbogie-musket"
+              ]
+            },
+            {
+              "unit": "tkm5-pike",
+              "name": "Col. William Gordon of Monymore's Regiment, pikes"
+            },
+            {
+              "unit": "tkm5-musket",
+              "name": "Col. William Gordon of Monymore's Regiment, musketeers"
+            },
+            {
+              "unit": "tkm5-clansmen",
+              "name": "Col. James Farquharson of Inverey's Regiment"
+            },
+            {
+              "unit": "tkm5-clansmen",
+              "name": "The MacDonells of Glengarry"
+            }
+          ]
+        },
+        {
+          "type": "tkm5-battalia",
+          "name": "The right wing",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 7",
+            "name": "Lord Gordon"
+          },
+          "units": [
+            {
+              "unit": "tkm5-gordon-horse",
+              "name": "Lord Gordon's Regiment of Horse"
+            },
+            {
+              "unit": "tkm5-irish-musket",
+              "name": "Thomas Laghtnan's Regiment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alford-covenanter",
+      "nationId": "scots-covenanter",
+      "name": "General Baillie's Army",
+      "side": "Covenanter",
+      "period": "home",
+      "flag": "/flags/covenanter.svg",
+      "summary": "Baillie's army, five regiments of foot, up to a thousand of them local men pressed in just before the battle, and some 400 horse under the Earl of Balcarres. It was crossing the Don when Montrose attacked: its horse were routed, and its foot, stretched three ranks deep to cover the flanks, were taken in the rear by the Gordon horse and broke, losing three-quarters of their number in the flight.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A regiment of about 450 foot is a pike block with its two units of musketeers, and about 80 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Baillie commanded the foot himself; its battalia commander stands for him, for him to give it orders as the army's commander.",
+        "The Covenanters fighting at home are on the book's Home Front list, which makes half their horse and half their pike blocks Freshly Raised: which ones are ours."
+      ],
+      "command": [
+        {
+          "unit": "tksc-overall",
+          "variant": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "name": "William Baillie"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tksc-battalia",
+          "name": "Balcarres' horse",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 7",
+            "name": "Earl of Balcarres"
+          },
+          "units": [
+            {
+              "unit": "tksc-cavalry",
+              "name": "The Earl of Balcarres' Horse"
+            },
+            {
+              "unit": "tksc-cavalry",
+              "name": "Sir William Forbes of Craigievar's Horse",
+              "options": [
+                "raw-cavalry"
+              ]
+            },
+            {
+              "unit": "tksc-cavalry",
+              "name": "John Forbes of Leslie's Horse",
+              "options": [
+                "raw-cavalry"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tksc-battalia",
+          "name": "The foot",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Under Baillie himself"
+          },
+          "units": [
+            {
+              "unit": "tksc-pike",
+              "name": "Lord Elcho's Regiment, pikes"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "Lord Elcho's Regiment, musketeers (1)"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "Lord Elcho's Regiment, musketeers (2)"
+            },
+            {
+              "unit": "tksc-pike",
+              "name": "The Earl of Cassilis' Regiment, pikes",
+              "options": [
+                "raw-pike"
+              ]
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "The Earl of Cassilis' Regiment, musketeers (1)"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "The Earl of Cassilis' Regiment, musketeers (2)"
+            },
+            {
+              "unit": "tksc-pike",
+              "name": "The Earl of Callendar's Regiment, pikes"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "The Earl of Callendar's Regiment, musketeers (1)"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "The Earl of Callendar's Regiment, musketeers (2)"
+            },
+            {
+              "unit": "tksc-pike",
+              "name": "The Earl of Glencairn's Regiment, pikes",
+              "options": [
+                "raw-pike"
+              ]
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "The Earl of Glencairn's Regiment, musketeers (1)"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "The Earl of Glencairn's Regiment, musketeers (2)"
+            },
+            {
+              "unit": "tksc-pike",
+              "name": "The Earl of Lanark's Regiment, pikes",
+              "options": [
+                "raw-pike"
+              ]
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "The Earl of Lanark's Regiment, musketeers (1)"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "The Earl of Lanark's Regiment, musketeers (2)"
+            }
+          ]
+        },
+        {
+          "type": "tksc-battalia",
+          "name": "Halkett's horse",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 7",
+            "name": "Sir James Halkett"
+          },
+          "units": [
+            {
+              "unit": "tksc-cavalry",
+              "name": "Sir James Halkett's Horse"
+            },
+            {
+              "unit": "tksc-cavalry",
+              "name": "The Master of Forbes' Horse",
+              "options": [
+                "raw-cavalry"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

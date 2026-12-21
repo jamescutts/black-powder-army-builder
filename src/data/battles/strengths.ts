@@ -51,6 +51,34 @@ export const battleStrengths: Record<string, SideStrength[]> = {
     { label: "Royalist", men: "9,000", extra: "only part engaged" },
     { label: "Parliamentarian", men: "9,000", extra: "only part engaged" },
   ],
+  tippermuir: [
+    { label: "Royalist", men: "2,000–3,000 foot", extra: "and 150 horse" },
+    { label: "Covenanter", men: "2,000–7,000 foot", extra: "and 400–800 horse; disputed" },
+  ],
+  "aberdeen-1644": [
+    { label: "Royalist", men: "1,580" },
+    { label: "Covenanter", men: "2,300" },
+  ],
+  inverlochy: [
+    { label: "Royalist", men: "1,500" },
+    { label: "Covenanter", men: "2,000–3,500" },
+  ],
+  auldearn: [
+    { label: "Royalist", men: "1,550" },
+    { label: "Covenanter", men: "3,900" },
+  ],
+  alford: [
+    { label: "Royalist", men: "2,250–2,300" },
+    { label: "Covenanter", men: "2,500–2,600" },
+  ],
+  kilsyth: [
+    { label: "Royalist", men: "3,500" },
+    { label: "Covenanter", men: "4,300" },
+  ],
+  philiphaugh: [
+    { label: "Royalist", men: "800" },
+    { label: "Covenanter", men: "7,000" },
+  ],
   "marston-moor": [
     { label: "Royalist", men: "17,500" },
     { label: "Allied", men: "24,500" },

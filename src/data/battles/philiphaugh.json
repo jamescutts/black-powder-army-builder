@@ -1,0 +1,187 @@
+{
+  "id": "philiphaugh",
+  "name": "Philiphaugh",
+  "date": "13 September 1645",
+  "campaign": "british-civil-wars",
+  "sides": {
+    "Royalist": {
+      "commander": "Marquis of Montrose"
+    },
+    "Covenanter": {
+      "commander": "Sir David Leslie"
+    }
+  },
+  "summary": "After Kilsyth Montrose's army melted away: MacColla went west to fight the Campbells, the Highlanders went home, and the Gordons left in a quarrel. With barely 500 Irish musketeers and a few horse, Montrose marched for the Borders, hoping for recruits who never came. Meanwhile Sir David Leslie had brought the horse of Leven's army back from England. On a misty morning he came up the valley of the Ettrick to Philiphaugh, where the Royalists were camped while Montrose and his officers slept in Selkirk. The Irish held their hedges against two attacks until Leslie's second wing came round their flank. Montrose charged with a hundred horse, then was persuaded to cut his way out; the Irish who surrendered on promise of quarter were massacred with the camp followers. Montrose's year of victories was over.",
+  "sources": [
+    {
+      "label": "Battle of Philiphaugh (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Philiphaugh"
+    }
+  ],
+  "forces": [
+    {
+      "id": "philiphaugh-royalist",
+      "nationId": "montrose-1645",
+      "name": "Montrose's Army",
+      "side": "Royalist",
+      "flag": "/flags/royal-banner-scotland.svg",
+      "summary": "What was left of Montrose's army after the Highlanders and the Gordons had gone home: 500 or 600 Irish musketeers, a small troop of horse and a few Border recruits, camped at Philiphaugh behind ditches and hedges lined with musketeers, while Montrose and his officers lodged in Selkirk. The Irish beat off two attacks before Leslie's flanking wing came in behind them.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. About 150 Irish foot are a unit, and about 100 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Montrose was in Selkirk with his officers when the attack began, and reached the field to find his army in confusion: he should arrive late.",
+        "The Earl of Crawford, just made Montrose's Lieutenant General of Horse, commands the horse."
+      ],
+      "command": [
+        {
+          "unit": "tkm5-overall",
+          "variant": "James Graham, Marquis of Montrose (Command Rating 10)",
+          "name": "Marquis of Montrose"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkm5-battalia",
+          "name": "The Irish behind the hedges",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Manus O'Cahan"
+          },
+          "units": [
+            {
+              "unit": "tkm5-irish-pike",
+              "name": "The Irish Brigade, pikes",
+              "options": [
+                "small-irish-pike"
+              ]
+            },
+            {
+              "unit": "tkm5-irish-musket",
+              "name": "Manus O'Cahan's Regiment (1)"
+            },
+            {
+              "unit": "tkm5-irish-musket",
+              "name": "Manus O'Cahan's Regiment (2)"
+            },
+            {
+              "unit": "tkm5-irish-commanded",
+              "name": "The musketeers lining the hedges"
+            }
+          ]
+        },
+        {
+          "type": "tkm5-battalia",
+          "name": "The horse",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 7",
+            "name": "Earl of Crawford"
+          },
+          "units": [
+            {
+              "unit": "tkm5-cavalry",
+              "name": "Montrose's troop of horse"
+            },
+            {
+              "unit": "tkm5-lowland-horse",
+              "name": "The Border gentry"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "philiphaugh-covenanter",
+      "nationId": "scots-covenanter",
+      "name": "Sir David Leslie's Army",
+      "side": "Covenanter",
+      "period": "england",
+      "flag": "/flags/covenanter.svg",
+      "summary": "The horse of Leven's army in England, brought home by David Leslie after Kilsyth with foot from the garrisons of Newcastle and Berwick: 6,000 horse and dragoons and 1,000 foot. Coming up the valley in the morning mist, it split in two, one wing attacking the Royalist camp head on and the other going round its flank.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. About 750 horse are a unit of horse, and the foot a pike block with its two units of musketeers.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Leslie's troopers came from the Scots army in England, so the army is on the book's England list.",
+        "Wikipedia has Montrose charge 2,000 Covenanter dragoons; the list allows one unit of dragoons, so the rest are horse here."
+      ],
+      "command": [
+        {
+          "unit": "tksc-overall",
+          "variant": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "name": "Sir David Leslie"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tksc-battalia",
+          "name": "The wing that attacked head on",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 7",
+            "name": "Under Leslie himself"
+          },
+          "units": [
+            {
+              "unit": "tksc-cavalry",
+              "name": "Leslie's horse (1)",
+              "options": [
+                "carbines-cavalry"
+              ]
+            },
+            {
+              "unit": "tksc-cavalry",
+              "name": "Leslie's horse (2)"
+            },
+            {
+              "unit": "tksc-lancers",
+              "name": "Leslie's lancers"
+            },
+            {
+              "unit": "tksc-pike",
+              "name": "The foot from Newcastle and Berwick, pikes",
+              "options": [
+                "reliable-pike"
+              ]
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "The foot from Newcastle and Berwick, musketeers (1)"
+            },
+            {
+              "unit": "tksc-musket",
+              "name": "The foot from Newcastle and Berwick, musketeers (2)"
+            }
+          ]
+        },
+        {
+          "type": "tksc-battalia",
+          "name": "The flanking wing",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 7",
+            "name": "The wing's commander"
+          },
+          "units": [
+            {
+              "unit": "tksc-cavalry",
+              "name": "The flanking horse (1)"
+            },
+            {
+              "unit": "tksc-cavalry",
+              "name": "The flanking horse (2)"
+            },
+            {
+              "unit": "tksc-cavalry",
+              "name": "The flanking horse (3)"
+            },
+            {
+              "unit": "tksc-lancers",
+              "name": "The flanking lancers"
+            },
+            {
+              "unit": "tksc-dragoons",
+              "name": "The dragoons"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

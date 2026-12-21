@@ -19,6 +19,13 @@ export const battleResults: Record<string, BattleResult> = {
   "newbury-1643": win("Parliamentarian", "the king withdrew in the night and Essex marched on to London"),
   cheriton: win("Parliamentarian"),
   "cropredy-bridge": win("Royalist"),
+  tippermuir: win("Royalist"),
+  "aberdeen-1644": win("Royalist", "and the sack of the town"),
+  inverlochy: win("Royalist"),
+  auldearn: win("Royalist"),
+  alford: win("Royalist"),
+  kilsyth: win("Royalist"),
+  philiphaugh: win("Covenanter"),
   "marston-moor": win("Allied"),
   naseby: win("Parliamentarian"),
   // The Wars of the Roses

@@ -765,33 +765,19 @@ export const nantwich = planned("nantwich", "Nantwich", "25 January 1644", BCW,
 export const lostwithiel = planned("lostwithiel", "Lostwithiel", "21 August \u2013 2 September 1644", BCW,
   "The Earl of Essex marched into Cornwall to cut it off from the king, who followed with his army and penned him in the valley of the Fowey round Lostwithiel. Essex's horse broke out through the Royalist lines at night; Essex himself escaped by boat from Fowey; and Skippon, left with the foot, surrendered with its guns and arms on 2 September, his men allowed to march away.");
 
-export const tippermuir = planned("tippermuir", "Tippermuir", "1 September 1644", BCW,
-  "The first of Montrose's victories in Scotland: with Alasdair Mac Colla's Irish and a few hundred Highlanders, and barely one horse to his name, he met Lord Elcho's Covenanter levies on the plain outside Perth. The Irish fired one volley and charged, the levies broke at once, and Perth opened its gates.");
 
-export const aberdeen1644 = planned("aberdeen-1644", "Aberdeen", "13 September 1644", BCW,
-  "Montrose came north to Aberdeen and summoned it to surrender; the town refused, and his drummer was shot dead by a Covenanter trooper on the way back. Lord Burleigh's army, drawn up outside the town, was beaten after a hard fight, and Montrose's men were let loose on the town for days of killing and plunder that turned the north-east against him.");
 
 export const newbury1644 = planned("newbury-1644", "Second Newbury", "27 October 1644", BCW,
   "The armies of Essex, Manchester and Waller, together, caught the king's smaller army round Newbury, and tried to crush it from both sides at once: Waller and Cromwell's horse marched round by night to attack Speen from the west, while Manchester attacked Shaw House in the east. The two attacks never came in together, and the king slipped away in the night, his guns left in Donnington Castle, to come back for them unhindered.");
 
-export const inverlochy = planned("inverlochy", "Inverlochy", "2 February 1645", BCW,
-  "After a winter of raiding Campbell lands, Montrose turned back over the snowbound mountains and came down on the Marquess of Argyll's army at Inverlochy Castle, which had thought him far away. Argyll watched from his galley on the loch as the Irish and Highlanders broke his Campbells and their Lowland regiments; Campbell of Auchinbreck was killed with hundreds of his clansmen.");
-
-export const auldearn = planned("auldearn", "Auldearn", "9 May 1645", BCW,
-  "Sir John Hurry, with twice Montrose's men, tried to surprise him in the village of Auldearn. Alasdair Mac Colla held the enclosures in front of the village with the royal standard, to draw the whole attack, while Montrose's main force waited in a hollow on his left, then fell on Hurry's flank with the Gordon horse; the Covenanters broke, their regular regiments cut down where they stood.");
 
 
-export const alford = planned("alford", "Alford", "2 July 1645", BCW,
-  "General Baillie, following Montrose through the north-east, crossed the Don by the ford at Alford to attack him, and was caught with the river behind him. The Gordon horse charged his cavalry and the Irish and Highlanders broke his foot; Montrose won, but Lord Gordon, his ablest ally, was killed in the charge.");
+
 
 export const langport = planned("langport", "Langport", "10 July 1645", BCW,
   "After Naseby Fairfax marched west to find Goring's army, the king's last in the field, holding a ford over a brook below Langport. The New Model's guns silenced the Royalist ones, Rainsborough's musketeers cleared the Welsh foot from the hedges, and Fairfax's horse charged up the narrow lane through the ford and broke Goring's at the top; Goring's army broke and fled through the burning town.");
 
-export const kilsyth = planned("kilsyth", "Kilsyth", "15 August 1645", BCW,
-  "Montrose's greatest victory. Baillie, overruled by the Covenanter committee with his army, marched it across Montrose's front to cut off his retreat; the Highlanders went for it without orders, and the Covenanter army was broken in detail and cut down in the pursuit. For a few weeks Montrose held all Scotland for the king.");
 
-export const philiphaugh = planned("philiphaugh", "Philiphaugh", "13 September 1645", BCW,
-  "With the Highlanders gone home and Alasdair Mac Colla away in the west, Montrose came to the Borders with a few hundred Irish and some unreliable local horse. David Leslie, back from England with the Covenanters' veteran horse, came on him in the mist by Selkirk; the Borderers fled, and the Irish, surrendering on terms, were massacred with their women and camp followers.");
 
 export const rowtonHeath = planned("rowton-heath", "Rowton Heath", "24 September 1645", BCW,
   "The king brought what horse he had left to relieve Chester. Sydenham Poyntz's Parliamentarian horse, following them, attacked Sir Marmaduke Langdale's on Rowton Heath; after a first check, musketeers sent out from the siege lines helped Poyntz, and Langdale's men broke. Charles watched the rout from the city walls.");

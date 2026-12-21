@@ -71,6 +71,13 @@ import roundwayDown from "./roundway-down.json";
 import newbury1643 from "./newbury-1643.json";
 import cheriton from "./cheriton.json";
 import cropredyBridge from "./cropredy-bridge.json";
+import tippermuir from "./tippermuir.json";
+import aberdeen1644 from "./aberdeen-1644.json";
+import inverlochy from "./inverlochy.json";
+import auldearn from "./auldearn.json";
+import alford from "./alford.json";
+import kilsyth from "./kilsyth.json";
+import philiphaugh from "./philiphaugh.json";
 import towton from "./towton.json";
 import barnet from "./barnet.json";
 import tewkesbury from "./tewkesbury.json";
@@ -371,15 +378,8 @@ import {
   winceby,
   nantwich,
   lostwithiel,
-  tippermuir,
-  aberdeen1644,
   newbury1644,
-  inverlochy,
-  auldearn,
-  alford,
   langport,
-  kilsyth,
-  philiphaugh,
   rowtonHeath,
   stowOnTheWold,
   benburb,
@@ -1078,16 +1078,16 @@ const allBattles: HistoricalBattle[] = [
   cropredyBridge as HistoricalBattle,
   marstonMoor as HistoricalBattle,
   lostwithiel,
-  tippermuir,
-  aberdeen1644,
+  tippermuir as HistoricalBattle,
+  aberdeen1644 as HistoricalBattle,
   newbury1644,
-  inverlochy,
-  auldearn,
+  inverlochy as HistoricalBattle,
+  auldearn as HistoricalBattle,
   naseby as HistoricalBattle,
-  alford,
+  alford as HistoricalBattle,
   langport,
-  kilsyth,
-  philiphaugh,
+  kilsyth as HistoricalBattle,
+  philiphaugh as HistoricalBattle,
   rowtonHeath,
   stowOnTheWold,
   benburb,
