@@ -23,6 +23,34 @@ export const battleStrengths: Record<string, SideStrength[]> = {
     { label: "Royalist", men: "15,000", guns: "20" },
     { label: "Parliamentarian", men: "14,700", guns: "30" },
   ],
+  "powick-bridge": [
+    { label: "Royalist", men: "1,000 horse and dragoons" },
+    { label: "Parliamentarian", men: "1,000 horse and dragoons" },
+  ],
+  "braddock-down": [
+    { label: "Royalist", men: "5,000", guns: "2" },
+    { label: "Parliamentarian", men: "4,000" },
+  ],
+  "hopton-heath": [
+    { label: "Royalist", men: "1,200" },
+    { label: "Parliamentarian", men: "1,400" },
+  ],
+  "chalgrove-field": [
+    { label: "Royalist", men: "2,000", extra: "1,150 horse, 350 dragoons, 500 foot" },
+    { label: "Parliamentarian", men: "1,000", extra: "only about 300 engaged" },
+  ],
+  winceby: [
+    { label: "Royalist", men: "2,500–3,000 horse" },
+    { label: "Parliamentarian", men: "5,000", extra: "3,000 horse; the foot not engaged" },
+  ],
+  nantwich: [
+    { label: "Royalist", men: "3,800" },
+    { label: "Parliamentarian", men: "4,800", extra: "and some hundreds of cudgellers" },
+  ],
+  "newbury-1644": [
+    { label: "Royalist", men: "8,500" },
+    { label: "Parliamentarian", men: "19,000" },
+  ],
   stratton: [
     { label: "Royalist", men: "2,900", guns: "8" },
     { label: "Parliamentarian", men: "5,600", guns: "13" },

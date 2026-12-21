@@ -1,0 +1,189 @@
+{
+  "id": "hopton-heath",
+  "name": "Hopton Heath",
+  "date": "19 March 1643",
+  "campaign": "british-civil-wars",
+  "sides": {
+    "Royalist": {
+      "commander": "Earl of Northampton"
+    },
+    "Parliamentarian": {
+      "commander": "Sir John Gell and Sir William Brereton"
+    }
+  },
+  "summary": "In March 1643 Sir John Gell and Sir William Brereton joined forces to take Stafford, while the king sent the Earl of Northampton to hold Staffordshire, joining Henry Hastings's men at Tamworth on the way. The Parliamentarians took a ridge on Hopton Heath, north-east of the town, and the Royalists came out to meet them in the afternoon. Hastings's dragoons pushed back the Parliamentarian flanks and the Royalist guns, among them the great Roaring Meg, did most of the damage; but Northampton's two charges against the centre were beaten off, and in the second he was thrown from his horse and killed after refusing quarter. A third charge under Sir Thomas Byron failed too, and Brereton's foot pushed the Royalists back. At dusk the Parliamentarians left the field. Both sides claimed the victory, but Stafford stayed in Royalist hands.",
+  "sources": [
+    {
+      "label": "Battle of Hopton Heath (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Hopton_Heath"
+    }
+  ],
+  "forces": [
+    {
+      "id": "hopton-heath-royalist",
+      "nationId": "early-oxford",
+      "name": "The Earl of Northampton's Force",
+      "side": "Royalist",
+      "flag": "/flags/royal-standard-england-1603.svg",
+      "summary": "The force the king sent to take Staffordshire, joined at Tamworth by Henry Hastings: 800 horse and 300 dragoons, with a few guns including a great 29-pounder called Roaring Meg. Hastings's dragoons pushed back the Parliamentarian flanks, but three charges of horse against the foot in the centre were beaten off, and Northampton, unhorsed in the second, was killed after refusing quarter.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. About 270 horse or 150 dragoons are a unit.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Northampton led the first two charges himself; his battalia commander stands for him, for him to give it orders as the army's commander. Sir Thomas Byron led the third.",
+        "Which horse each of them led, Wikipedia doesn't say."
+      ],
+      "command": [
+        {
+          "unit": "tkeo-overall",
+          "variant": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "name": "Earl of Northampton"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkeo-battalia",
+          "name": "The horse",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Under Northampton himself"
+          },
+          "units": [
+            {
+              "unit": "tkeo-cavalry",
+              "name": "Northampton's horse (1)"
+            },
+            {
+              "unit": "tkeo-cavalry",
+              "name": "Northampton's horse (2)"
+            }
+          ]
+        },
+        {
+          "type": "tkeo-battalia",
+          "name": "Byron's horse",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Sir Thomas Byron"
+          },
+          "units": [
+            {
+              "unit": "tkeo-cavalry",
+              "name": "Sir Thomas Byron's horse"
+            },
+            {
+              "unit": "tkeo-heavy-gun",
+              "name": "Roaring Meg"
+            }
+          ]
+        },
+        {
+          "type": "tkeo-battalia",
+          "name": "Hastings's dragoons",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Henry Hastings"
+          },
+          "units": [
+            {
+              "unit": "tkeo-dragoons",
+              "name": "Hastings's dragoons (1)"
+            },
+            {
+              "unit": "tkeo-dragoons",
+              "name": "Hastings's dragoons (2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hopton-heath-parliamentarian",
+      "nationId": "essex",
+      "name": "Gell's and Brereton's Forces",
+      "side": "Parliamentarian",
+      "period": "early",
+      "flag": "/flags/parliament.svg",
+      "summary": "The Parliamentarian forces of Derbyshire under Sir John Gell and Cheshire under Sir William Brereton, come to take Stafford: 700 foot, 400 horse and 300 dragoons, on a ridge on the north-east side of the heath. Their foot stood against three charges and then pushed the Royalists back, but they left the field at dusk and eight guns behind them.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. About 350 foot are a pike block with its two sleeves of musketeers, and about 200 horse or 150 dragoons a unit.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Gell commanded his own Derbyshire men; its battalia commander stands for him, for him to give it orders as the army's commander.",
+        "The book has no list for the Midland Parliamentarians; they are on the list for Essex's army.",
+        "Brereton reached the heath at two in the afternoon, after Gell: both were in line when the Royalists arrived an hour later."
+      ],
+      "command": [
+        {
+          "unit": "tkes-overall",
+          "variant": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "name": "Sir John Gell"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkes-battalia",
+          "name": "Gell's Derbyshire men",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Under Gell himself"
+          },
+          "units": [
+            {
+              "unit": "tkes-pike",
+              "name": "Sir John Gell's foot, pikes"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "Sir John Gell's foot, musketeers (1)"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "Sir John Gell's foot, musketeers (2)"
+            },
+            {
+              "unit": "tkes-horse",
+              "name": "Gell's horse"
+            },
+            {
+              "unit": "tkes-dragoons",
+              "name": "Gell's dragoons"
+            },
+            {
+              "unit": "tkes-light-gun",
+              "name": "The guns"
+            }
+          ]
+        },
+        {
+          "type": "tkes-battalia",
+          "name": "Brereton's Cheshire men",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Sir William Brereton"
+          },
+          "units": [
+            {
+              "unit": "tkes-pike",
+              "name": "Brereton's foot, pikes"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "Brereton's foot, musketeers (1)"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "Brereton's foot, musketeers (2)"
+            },
+            {
+              "unit": "tkes-horse",
+              "name": "Brereton's horse"
+            },
+            {
+              "unit": "tkes-dragoons",
+              "name": "Brereton's dragoons"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

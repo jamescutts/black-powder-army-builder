@@ -1,0 +1,143 @@
+{
+  "id": "powick-bridge",
+  "name": "Powick Bridge",
+  "date": "23 September 1642",
+  "campaign": "british-civil-wars",
+  "sides": {
+    "Royalist": {
+      "commander": "Prince Rupert"
+    },
+    "Parliamentarian": {
+      "commander": "Colonel John Brown"
+    }
+  },
+  "summary": "In September 1642 Sir John Byron's regiment, escorting a convoy of plate given by the University of Oxford to the king's war chest, took refuge in Worcester. Essex sent Colonel John Brown with a thousand horse and dragoons to seize it. They waited at Powick, south of the city, not knowing that Prince Rupert had arrived with a thousand more and was resting his men in a field across the Teme. When Brown advanced, Colonel Sandys's troop came up a narrow lane into the field and was met by the fire of dragoons lining the hedges; Rupert charged before the Parliamentarians could form, and they fled, Sandys mortally wounded. The fugitives' tales of Rupert's men behind them panicked even Essex's Lifeguard. It was the first fight between the two sides' main field armies.",
+  "sources": [
+    {
+      "label": "Battle of Powick Bridge (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Powick_Bridge"
+    }
+  ],
+  "forces": [
+    {
+      "id": "powick-bridge-royalist",
+      "nationId": "early-royalist",
+      "name": "Prince Rupert's Horse",
+      "side": "Royalist",
+      "flag": "/flags/royal-standard-england-1603.svg",
+      "summary": "Rupert's thousand mounted men, sent to cover the convoy of Oxford plate at Worcester, roughly half of them horse and half dragoons. They were resting in Wick Field, many with their armour off, when the Parliamentarians came up the lane; the dragoons lined the hedges and fired into them at point-blank range, and Rupert charged before they could form.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. About 250 horse or dragoons are a unit.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Rupert commanded the horse himself; its battalia commander stands for him, for him to give it orders as the army's commander.",
+        "The dragoons fought on foot from the hedges: they are the list's Commanded Shot and Dismounted Dragoons.",
+        "Prince Maurice and Henry Wilmot were both wounded in the charge; which troops they led Wikipedia doesn't say."
+      ],
+      "command": [
+        {
+          "unit": "tker-overall",
+          "variant": "Prince Rupert (Command Rating 9)",
+          "name": "Prince Rupert"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tker-battalia",
+          "name": "The horse in Wick Field",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Under Rupert himself"
+          },
+          "units": [
+            {
+              "unit": "tker-cavalry",
+              "name": "Prince Rupert's horse"
+            },
+            {
+              "unit": "tker-cavalry",
+              "name": "Prince Maurice's and Wilmot's horse"
+            }
+          ]
+        },
+        {
+          "type": "tker-battalia",
+          "name": "The dragoons at the hedges",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "The dragoons' commander"
+          },
+          "units": [
+            {
+              "unit": "tker-commanded",
+              "name": "The dismounted dragoons in the hedges (1)"
+            },
+            {
+              "unit": "tker-commanded",
+              "name": "The dismounted dragoons in the hedges (2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "powick-bridge-parliamentarian",
+      "nationId": "essex",
+      "name": "Colonel Brown's Detachment",
+      "side": "Parliamentarian",
+      "period": "early",
+      "flag": "/flags/parliament.svg",
+      "summary": "About a thousand mounted men sent ahead by Essex to take the Oxford plate: ten troops of horse and five companies of dragoons. Without scouts out, they rode up a lane only three horses wide into Wick Field; Sandys's troop in front was shot up by the dragoons and routed by Rupert's charge, Fiennes's men held their fire as they had been taught and were swept away too, and the dragoons, stuck in the lane behind, could only hold the bridge for the retreat.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. About 250 horse or dragoons are a unit.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Brown led the rest of the detachment behind Sandys; its battalia commander stands for him, for him to give it orders as the army's commander.",
+        "Wikipedia says only that the Parliamentarians had ten troops of horse and five companies of dragoons; how they divided is ours. The dragoons were stuck in the lane: bring them on last."
+      ],
+      "command": [
+        {
+          "unit": "tkes-overall",
+          "variant": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "name": "Colonel John Brown"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkes-battalia",
+          "name": "The leading troops",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Colonel Edwin Sandys"
+          },
+          "units": [
+            {
+              "unit": "tkes-horse",
+              "name": "Sandys's troops"
+            },
+            {
+              "unit": "tkes-horse",
+              "name": "Nathaniel Fiennes's troops"
+            }
+          ]
+        },
+        {
+          "type": "tkes-battalia",
+          "name": "The rest of the detachment",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Under Brown himself"
+          },
+          "units": [
+            {
+              "unit": "tkes-horse",
+              "name": "The other troops of horse"
+            },
+            {
+              "unit": "tkes-dragoons",
+              "name": "The five companies of dragoons"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

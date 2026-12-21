@@ -1,0 +1,320 @@
+{
+  "id": "nantwich",
+  "name": "Nantwich",
+  "date": "25 January 1644",
+  "campaign": "british-civil-wars",
+  "sides": {
+    "Royalist": {
+      "commander": "Lord Byron"
+    },
+    "Parliamentarian": {
+      "commander": "Sir Thomas Fairfax"
+    }
+  },
+  "summary": "In the winter of 1643 the king brought regiments home from Ireland to build an army in the north-west, and Lord Byron led them against Sir William Brereton's Cheshire Parliamentarians, laying siege to Nantwich. Sir Thomas Fairfax crossed the Pennines in the snow to relieve it. On the eve of his arrival a sudden thaw flooded the Weaver and swept away the bridge, leaving Byron and his horse on the far bank from his foot at Acton. Fairfax left two regiments to hold off Byron and attacked the Royalist foot under Colonel Gibson in the rain. His horse turned their right, Warren's regiment broke in the centre, and Sir George Booth sallied from the town to take the Royalist guns in Acton churchyard. By evening the Royalist foot were gone, 1,500 of them prisoners, Colonel George Monck among them, and the king's plan for a northern army from Ireland was over.",
+  "sources": [
+    {
+      "label": "Battle of Nantwich (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Nantwich"
+    }
+  ],
+  "forces": [
+    {
+      "id": "nantwich-royalist",
+      "nationId": "welsh-marches",
+      "name": "Lord Byron's Army",
+      "side": "Royalist",
+      "period": "byron",
+      "flag": "/flags/royal-standard-england-1603.svg",
+      "summary": "Byron's army besieging Nantwich, its core regiments just back from Ireland. When a thaw flooded the Weaver it was split in two: the foot and guns at Acton under Colonel Richard Gibson, four regiments in line with a fifth facing the town, and Byron with 1,800 horse on the far bank, who had to ride round by another bridge and never broke through to them.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A regiment of about 400 foot is a pike block with its two sleeves of musketeers, and about 450 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Byron and his horse were cut off on the east bank by the flood, and came up behind Fairfax from the direction of Minshull Vernon: bring them on from Fairfax's left rear, late.",
+        "Gibson's, Erneley's and Warren's regiments had come back from Ireland: they have the list's Tough Fighters. Monck commanded Warren's regiment and was taken prisoner."
+      ],
+      "command": [
+        {
+          "unit": "tkwm-overall",
+          "variant": "Lord Byron (Command Rating 8)",
+          "name": "Lord Byron"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkwm-battalia",
+          "name": "Gibson's foot at Acton",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Colonel Richard Gibson"
+          },
+          "units": [
+            {
+              "unit": "tkwm-pike",
+              "name": "Colonel Gibson's Regiment, pikes",
+              "options": [
+                "tough-fighters-pike"
+              ]
+            },
+            {
+              "unit": "tkwm-musket",
+              "name": "Colonel Gibson's Regiment, musketeers (1)"
+            },
+            {
+              "unit": "tkwm-musket",
+              "name": "Colonel Gibson's Regiment, musketeers (2)"
+            },
+            {
+              "unit": "tkwm-pike",
+              "name": "Sir Michael Erneley's Regiment, pikes",
+              "options": [
+                "tough-fighters-pike"
+              ]
+            },
+            {
+              "unit": "tkwm-musket",
+              "name": "Sir Michael Erneley's Regiment, musketeers (1)"
+            },
+            {
+              "unit": "tkwm-musket",
+              "name": "Sir Michael Erneley's Regiment, musketeers (2)"
+            },
+            {
+              "unit": "tkwm-pike",
+              "name": "Colonel Henry Warren's Regiment, under George Monck, pikes",
+              "options": [
+                "tough-fighters-pike"
+              ]
+            },
+            {
+              "unit": "tkwm-musket",
+              "name": "Colonel Henry Warren's Regiment, under George Monck, musketeers (1)"
+            },
+            {
+              "unit": "tkwm-musket",
+              "name": "Colonel Henry Warren's Regiment, under George Monck, musketeers (2)"
+            },
+            {
+              "unit": "tkwm-pike",
+              "name": "Sir Robert Byron's Regiment, pikes"
+            },
+            {
+              "unit": "tkwm-musket",
+              "name": "Sir Robert Byron's Regiment, musketeers (1)"
+            },
+            {
+              "unit": "tkwm-musket",
+              "name": "Sir Robert Byron's Regiment, musketeers (2)"
+            },
+            {
+              "unit": "tkwm-medium-gun",
+              "name": "The guns in Acton churchyard"
+            }
+          ]
+        },
+        {
+          "type": "tkwm-battalia",
+          "name": "Facing the town",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Sir Fulk Hunke"
+          },
+          "units": [
+            {
+              "unit": "tkwm-pike",
+              "name": "Sir Fulk Hunke's Regiment, pikes"
+            },
+            {
+              "unit": "tkwm-musket",
+              "name": "Sir Fulk Hunke's Regiment, musketeers (1)"
+            },
+            {
+              "unit": "tkwm-musket",
+              "name": "Sir Fulk Hunke's Regiment, musketeers (2)"
+            }
+          ]
+        },
+        {
+          "type": "tkwm-battalia",
+          "name": "Byron's horse, across the Weaver",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Under Byron himself"
+          },
+          "units": [
+            {
+              "unit": "tkwm-cavalry",
+              "name": "Byron's horse (1)"
+            },
+            {
+              "unit": "tkwm-cavalry",
+              "name": "Byron's horse (2)"
+            },
+            {
+              "unit": "tkwm-cavalry",
+              "name": "Byron's horse (3)"
+            },
+            {
+              "unit": "tkwm-cavalry",
+              "name": "Byron's horse (4)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nantwich-parliamentarian",
+      "nationId": "fairfax-northern",
+      "name": "Sir Thomas Fairfax's Army",
+      "side": "Parliamentarian",
+      "flag": "/flags/parliament.svg",
+      "summary": "The relief force Sir Thomas Fairfax brought over the Pennines in winter and gathered at Manchester with Sir William Brereton: 1,800 horse, 500 dragoons, 2,500 foot so ragged that Fairfax reportedly wept to see them, and some hundreds of cudgellers. It attacked Gibson's line in the rain while two regiments held off Byron, and Sir George Booth's garrison sallied out of Nantwich into the Royalist rear.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A regiment of about 500 foot is a pike block with its two sleeves of musketeers, and about 450 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Fairfax stayed with the rearguard facing Byron; its battalia commander stands for him, for him to give it orders as the army's commander. That Brereton led the main body is ours, as are the names of the foot: Wikipedia names none of Fairfax's regiments.",
+        "Booth's musketeers sallied from the town behind the Royalist line: bring them on from there."
+      ],
+      "command": [
+        {
+          "unit": "tkfn-overall",
+          "variant": "Sir Thomas Fairfax (Command Rating 8)",
+          "name": "Sir Thomas Fairfax"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkfn-battalia",
+          "name": "The main body, against Gibson",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Sir William Brereton"
+          },
+          "units": [
+            {
+              "unit": "tkfn-pike",
+              "name": "The Lancashire foot, pikes"
+            },
+            {
+              "unit": "tkfn-musket",
+              "name": "The Lancashire foot, musketeers (1)"
+            },
+            {
+              "unit": "tkfn-musket",
+              "name": "The Lancashire foot, musketeers (2)"
+            },
+            {
+              "unit": "tkfn-pike",
+              "name": "Brereton's Cheshire foot, pikes"
+            },
+            {
+              "unit": "tkfn-musket",
+              "name": "Brereton's Cheshire foot, musketeers (1)"
+            },
+            {
+              "unit": "tkfn-musket",
+              "name": "Brereton's Cheshire foot, musketeers (2)"
+            },
+            {
+              "unit": "tkfn-pike",
+              "name": "The Manchester foot, pikes"
+            },
+            {
+              "unit": "tkfn-musket",
+              "name": "The Manchester foot, musketeers (1)"
+            },
+            {
+              "unit": "tkfn-musket",
+              "name": "The Manchester foot, musketeers (2)"
+            },
+            {
+              "unit": "tkfn-cudgellers",
+              "name": "The cudgellers",
+              "options": [
+                "large-cudgellers"
+              ]
+            },
+            {
+              "unit": "tkfn-dragoons",
+              "name": "The dragoons"
+            }
+          ]
+        },
+        {
+          "type": "tkfn-battalia",
+          "name": "The horse that turned the Royalist right",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Colonel William Fairfax"
+          },
+          "units": [
+            {
+              "unit": "tkfn-horse",
+              "name": "William Fairfax's horse (1)"
+            },
+            {
+              "unit": "tkfn-horse",
+              "name": "William Fairfax's horse (2)"
+            },
+            {
+              "unit": "tkfn-horse",
+              "name": "William Fairfax's horse (3)"
+            }
+          ]
+        },
+        {
+          "type": "tkfn-battalia",
+          "name": "The rearguard, facing Byron",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Under Fairfax himself"
+          },
+          "units": [
+            {
+              "unit": "tkfn-pike",
+              "name": "The two regiments facing Byron (1), pikes"
+            },
+            {
+              "unit": "tkfn-musket",
+              "name": "The two regiments facing Byron (1), musketeers (1)"
+            },
+            {
+              "unit": "tkfn-musket",
+              "name": "The two regiments facing Byron (1), musketeers (2)"
+            },
+            {
+              "unit": "tkfn-pike",
+              "name": "The two regiments facing Byron (2), pikes"
+            },
+            {
+              "unit": "tkfn-musket",
+              "name": "The two regiments facing Byron (2), musketeers (1)"
+            },
+            {
+              "unit": "tkfn-musket",
+              "name": "The two regiments facing Byron (2), musketeers (2)"
+            },
+            {
+              "unit": "tkfn-horse",
+              "name": "Sir Thomas Fairfax's own troop"
+            }
+          ]
+        },
+        {
+          "type": "tkfn-battalia",
+          "name": "The garrison of Nantwich",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Sir George Booth"
+          },
+          "units": [
+            {
+              "unit": "tkfn-commanded",
+              "name": "Booth's 600 musketeers"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

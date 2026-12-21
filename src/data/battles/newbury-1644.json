@@ -1,0 +1,497 @@
+{
+  "id": "newbury-1644",
+  "name": "Second Newbury",
+  "date": "27 October 1644",
+  "campaign": "british-civil-wars",
+  "sides": {
+    "Royalist": {
+      "commander": "Charles I"
+    },
+    "Parliamentarian": {
+      "commander": "Sir William Waller and the Earl of Manchester"
+    }
+  },
+  "summary": "After his victory at Lostwithiel the king marched back east, and at Newbury found three Parliamentarian armies, Essex's, Waller's and Manchester's, gathered to stop him. He held a triangle of strong points, Donnington Castle, Shaw House and the village of Speen, and waited for Rupert. With Essex ill, Waller and Manchester split their forces: Manchester was to pin Shaw House while Waller took 12,000 men on a long march round to attack Speen from the west, and to attack in earnest when he heard Waller's guns. Waller's men stormed Speen in the afternoon and drove off Prince Maurice's horse, but were held east of the village, and Goring threw back Cromwell's wing. Manchester attacked Shaw House only at dusk and was beaten off. In the night the king slipped away north, and the quarrel among Parliament's generals that followed led to the New Model Army.",
+  "sources": [
+    {
+      "label": "Second Battle of Newbury (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Second_Battle_of_Newbury"
+    }
+  ],
+  "forces": [
+    {
+      "id": "newbury-1644-royalist",
+      "nationId": "late-oxford",
+      "name": "The King's Army",
+      "side": "Royalist",
+      "flag": "/flags/royal-standard-england-1603.svg",
+      "summary": "The Oxford army back from its victory at Lostwithiel, 5,000 foot and 3,500 horse, holding a triangle of strong points around Newbury while it waited for Rupert. At Speen, Prince Maurice's western troops, caught foraging, lost the village and their guns to Waller's flank march; the Queen's Regiment and Blagge's musketeers in the hedges stopped Balfour, Goring's charge threw back Cromwell, and Astley's foot held Shaw House against Manchester.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A tertia of about 800 foot is a pike block with its two sleeves of musketeers, and about 500 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "The Earl of Brentford was Lord General under the king, and Lord Hopton commanded the artillery.",
+        "Cleveland's brigade is with the Queen's Regiment east of Speen, where Balfour beat it; Blagge led a tertia at Shaw House and the musketeers in the hedges, so his tertia is under Astley here."
+      ],
+      "missing": [
+        {
+          "name": "Prince Rupert and the Earl of Northampton",
+          "reason": "away in Gloucestershire and at Banbury, rejoining the king only after the battle"
+        }
+      ],
+      "command": [
+        {
+          "unit": "tklo-overall",
+          "variant": "King Charles I (Command Rating 8)",
+          "name": "Charles I"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tklo-battalia",
+          "name": "Prince Maurice at Speen",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Prince Maurice"
+          },
+          "units": [
+            {
+              "unit": "tklo-pike",
+              "name": "Maurice's western foot, pikes"
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "Maurice's western foot, musketeers (1)"
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "Maurice's western foot, musketeers (2)"
+            },
+            {
+              "unit": "tklo-cavalry",
+              "name": "Maurice's horse"
+            },
+            {
+              "unit": "tklo-medium-gun",
+              "name": "The guns at Speen, some taken at Lostwithiel"
+            }
+          ]
+        },
+        {
+          "type": "tklo-battalia",
+          "name": "Lord Astley at Shaw House",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Lord Astley"
+          },
+          "units": [
+            {
+              "unit": "tklo-pike",
+              "name": "Sir Bernard Astley's tertia, pikes"
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "Sir Bernard Astley's tertia, musketeers (1)"
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "Sir Bernard Astley's tertia, musketeers (2)"
+            },
+            {
+              "unit": "tklo-pike",
+              "name": "Colonel George Lisle's tertia, pikes"
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "Colonel George Lisle's tertia, musketeers (1)"
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "Colonel George Lisle's tertia, musketeers (2)"
+            },
+            {
+              "unit": "tklo-pike",
+              "name": "Colonel Thomas Blagge's tertia, pikes"
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "Colonel Thomas Blagge's tertia, musketeers (1)"
+            },
+            {
+              "unit": "tklo-musket",
+              "name": "Colonel Thomas Blagge's tertia, musketeers (2)"
+            }
+          ]
+        },
+        {
+          "type": "tklo-battalia",
+          "name": "East of Speen",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Colonel Thomas Blagge"
+          },
+          "units": [
+            {
+              "unit": "tklo-commanded",
+              "name": "Blagge's musketeers lining the hedges"
+            },
+            {
+              "unit": "tklo-cavalry",
+              "name": "The Queen's Regiment of horse"
+            },
+            {
+              "unit": "tklo-cavalry",
+              "name": "The Earl of Cleveland's brigade"
+            }
+          ]
+        },
+        {
+          "type": "tklo-battalia",
+          "name": "The horse in reserve",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Lord Goring"
+          },
+          "units": [
+            {
+              "unit": "tklo-cavalry",
+              "name": "Goring's brigade",
+              "options": [
+                "gallopers-cavalry"
+              ]
+            },
+            {
+              "unit": "tklo-cavalry",
+              "name": "Lord Wentworth's brigade",
+              "options": [
+                "gallopers-cavalry"
+              ]
+            },
+            {
+              "unit": "tklo-cavalry",
+              "name": "Sir Humphrey Bennett's brigade"
+            }
+          ]
+        },
+        {
+          "type": "tklo-battalia",
+          "name": "The artillery",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Lord Hopton"
+          },
+          "units": [
+            {
+              "unit": "tklo-medium-gun",
+              "name": "The army's guns (1)"
+            },
+            {
+              "unit": "tklo-light-gun",
+              "name": "The army's guns (2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "newbury-1644-waller",
+      "nationId": "essex",
+      "name": "Sir William Waller's Flanking Column",
+      "side": "Parliamentarian",
+      "period": "late",
+      "flag": "/flags/parliament.svg",
+      "summary": "The 12,000 men Waller took on a long march round the Royalist position to fall on Speen from the west: Essex's foot under Skippon, rebuilt after their surrender at Lostwithiel, a brigade of the London Trained Bands, Balfour's horse and most of the rest. They stormed Speen and took its guns, but Balfour was checked east of the village and the light failed.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A body of about 1,000 foot is a pike block with its sleeves of musketeers, and about 600 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Essex, taken ill, was not on the field; Waller commanded the flanking column, which is on the list for Essex's army since most of it was his.",
+        "Cromwell's Eastern Association horse, on the column's left, are a force of their own."
+      ],
+      "command": [
+        {
+          "unit": "tkes-overall",
+          "variant": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "name": "Sir William Waller"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkes-battalia",
+          "name": "The foot in the centre",
+          "commander": {
+            "variant": "Philip Skippon (Command Rating 8)",
+            "name": "Philip Skippon"
+          },
+          "units": [
+            {
+              "unit": "tkes-pike",
+              "name": "Essex's foot (1), pikes"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "Essex's foot (1), musketeers (1)"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "Essex's foot (1), musketeers (2)"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "Essex's foot (1), musketeers (3)"
+            },
+            {
+              "unit": "tkes-pike",
+              "name": "Essex's foot (2), pikes"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "Essex's foot (2), musketeers (1)"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "Essex's foot (2), musketeers (2)"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "Essex's foot (2), musketeers (3)"
+            },
+            {
+              "unit": "tkes-pike",
+              "name": "Essex's foot (3), pikes"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "Essex's foot (3), musketeers (1)"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "Essex's foot (3), musketeers (2)"
+            },
+            {
+              "unit": "tkes-musket",
+              "name": "Essex's foot (3), musketeers (3)"
+            },
+            {
+              "unit": "tkes-medium-gun",
+              "name": "Waller's guns"
+            }
+          ]
+        },
+        {
+          "type": "tkes-battalia",
+          "name": "The London Trained Bands",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Their commander"
+          },
+          "units": [
+            {
+              "unit": "tkes-tb-pike",
+              "name": "The London brigade (1), pikes"
+            },
+            {
+              "unit": "tkes-tb-musket",
+              "name": "The London brigade (1), musketeers (1)"
+            },
+            {
+              "unit": "tkes-tb-musket",
+              "name": "The London brigade (1), musketeers (2)"
+            },
+            {
+              "unit": "tkes-tb-pike",
+              "name": "The London brigade (2), pikes"
+            },
+            {
+              "unit": "tkes-tb-musket",
+              "name": "The London brigade (2), musketeers (1)"
+            },
+            {
+              "unit": "tkes-tb-musket",
+              "name": "The London brigade (2), musketeers (2)"
+            }
+          ]
+        },
+        {
+          "type": "tkes-battalia",
+          "name": "The right wing of horse",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Sir William Balfour"
+          },
+          "units": [
+            {
+              "unit": "tkes-lifeguard",
+              "name": "The Earl's Lifeguard"
+            },
+            {
+              "unit": "tkes-horse",
+              "name": "Balfour's horse (1)"
+            },
+            {
+              "unit": "tkes-horse",
+              "name": "Balfour's horse (2)"
+            },
+            {
+              "unit": "tkes-horse",
+              "name": "Balfour's horse (3)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "newbury-1644-cromwell",
+      "nationId": "eastern-association",
+      "name": "Cromwell's Horse",
+      "side": "Parliamentarian",
+      "flag": "/flags/parliament.svg",
+      "summary": "The Eastern Association horse on the left of Waller's column. Uncharacteristically slow into action, Cromwell's wing was thrown back by Goring's charge.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. About 600 horse are a unit.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Cromwell's wing marched with Waller's column; it is a force of its own because it was the Eastern Association's, on the list for Manchester's army."
+      ],
+      "command": [
+        {
+          "unit": "tkea-overall",
+          "variant": "Oliver Cromwell (Command Rating 9)",
+          "name": "Oliver Cromwell"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkea-battalia",
+          "name": "The left wing of horse",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Under Cromwell himself"
+          },
+          "units": [
+            {
+              "unit": "tkea-ironsides",
+              "name": "Cromwell's own regiment"
+            },
+            {
+              "unit": "tkea-horse",
+              "name": "The Association horse (1)"
+            },
+            {
+              "unit": "tkea-horse",
+              "name": "The Association horse (2)"
+            },
+            {
+              "unit": "tkea-horse",
+              "name": "The Association horse (3)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "newbury-1644-manchester",
+      "nationId": "eastern-association",
+      "name": "The Earl of Manchester's Army",
+      "side": "Parliamentarian",
+      "flag": "/flags/parliament.svg",
+      "summary": "Manchester's Eastern Association foot, 7,000 of them, left east of Newbury to pin the Royalists at Shaw House and attack in earnest when they heard Waller's guns. Manchester said he never heard them, and attacked only just before dark; he was beaten back.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A body of about 1,200 foot is a pike block with its two sleeves of musketeers.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Manchester led the attack on Shaw House himself; its battalia commander stands for him, for him to give it orders as the army's commander.",
+        "Manchester was to attack when he heard Waller's guns, and attacked only just before dark: hold him back until late in the game."
+      ],
+      "command": [
+        {
+          "unit": "tkea-overall",
+          "variant": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "name": "Earl of Manchester"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkea-battalia",
+          "name": "The attack on Shaw House",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Under Manchester himself"
+          },
+          "units": [
+            {
+              "unit": "tkea-pike",
+              "name": "Manchester's foot (1), pikes"
+            },
+            {
+              "unit": "tkea-musket",
+              "name": "Manchester's foot (1), musketeers (1)"
+            },
+            {
+              "unit": "tkea-musket",
+              "name": "Manchester's foot (1), musketeers (2)"
+            },
+            {
+              "unit": "tkea-pike",
+              "name": "Manchester's foot (2), pikes"
+            },
+            {
+              "unit": "tkea-musket",
+              "name": "Manchester's foot (2), musketeers (1)"
+            },
+            {
+              "unit": "tkea-musket",
+              "name": "Manchester's foot (2), musketeers (2)"
+            },
+            {
+              "unit": "tkea-pike",
+              "name": "Manchester's foot (3), pikes"
+            },
+            {
+              "unit": "tkea-musket",
+              "name": "Manchester's foot (3), musketeers (1)"
+            },
+            {
+              "unit": "tkea-musket",
+              "name": "Manchester's foot (3), musketeers (2)"
+            }
+          ]
+        },
+        {
+          "type": "tkea-battalia",
+          "name": "The rest of the foot",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "The foot's commander"
+          },
+          "units": [
+            {
+              "unit": "tkea-pike",
+              "name": "Manchester's foot (4), pikes"
+            },
+            {
+              "unit": "tkea-musket",
+              "name": "Manchester's foot (4), musketeers (1)"
+            },
+            {
+              "unit": "tkea-musket",
+              "name": "Manchester's foot (4), musketeers (2)"
+            },
+            {
+              "unit": "tkea-pike",
+              "name": "Manchester's foot (5), pikes"
+            },
+            {
+              "unit": "tkea-musket",
+              "name": "Manchester's foot (5), musketeers (1)"
+            },
+            {
+              "unit": "tkea-musket",
+              "name": "Manchester's foot (5), musketeers (2)"
+            },
+            {
+              "unit": "tkea-heavy-gun",
+              "name": "The battery on Clay Hill"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

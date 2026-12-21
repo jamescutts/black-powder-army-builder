@@ -1,0 +1,169 @@
+{
+  "id": "chalgrove-field",
+  "name": "Chalgrove Field",
+  "date": "18 June 1643",
+  "campaign": "british-civil-wars",
+  "sides": {
+    "Royalist": {
+      "commander": "Prince Rupert"
+    },
+    "Parliamentarian": {
+      "commander": "John Hampden"
+    }
+  },
+  "summary": "In June 1643 Essex's army lay around Thame, its quarters spread out. When a Scots officer, Sir John Urry, deserted to the king with news of a convoy from London and of Essex's positions, Prince Rupert left Oxford that afternoon with 2,000 men, surprised the unguarded Parliamentarian quarters at Chinnor at dawn and turned for home with prisoners and plunder. Parliamentarian horse followed him, with John Hampden among them, and at Chalgrove Rupert stopped to fight, posting Lord Wentworth's dragoons along a great hedge and forming his horse in the field. When Colonel Dalbier's dragoons fired on them, Rupert charged, allegedly leaping the hedge, and the outnumbered Parliamentarians broke. Hampden, twice wounded in the shoulder, died six days later, and Parliament lost one of its leaders.",
+  "sources": [
+    {
+      "label": "Battle of Chalgrove Field (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Chalgrove_Field"
+    }
+  ],
+  "forces": [
+    {
+      "id": "chalgrove-field-royalist",
+      "nationId": "early-oxford",
+      "name": "Prince Rupert's Raiding Force",
+      "side": "Royalist",
+      "flag": "/flags/royal-standard-england-1603.svg",
+      "summary": "The force Rupert put together in a few hours to raid Essex's quarters: 1,200 horse, 350 dragoons and 500 foot. On its way home from Chinnor with prisoners and plunder it was caught at Chalgrove by the Parliamentarian horse; the foot were sent on to hold the bridge, the dragoons under Lord Wentworth lined a great hedge, and Rupert turned and charged, allegedly leaping the hedge himself.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. About 300 horse or 175 dragoons are a unit.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Rupert commanded the horse himself; its battalia commander stands for him, for him to give it orders as the army's commander.",
+        "Wikipedia names William Legge among Rupert's officers, but not what he led."
+      ],
+      "missing": [
+        {
+          "name": "Sir Henry Lunsford's 500 foot",
+          "reason": "sent on ahead to secure Chiselhampton bridge"
+        }
+      ],
+      "command": [
+        {
+          "unit": "tkeo-overall",
+          "variant": "Prince Rupert (Command Rating 9)",
+          "name": "Prince Rupert"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkeo-battalia",
+          "name": "Rupert's horse",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Under Rupert himself"
+          },
+          "units": [
+            {
+              "unit": "tkeo-cavalry",
+              "name": "Prince Rupert's Regiment"
+            },
+            {
+              "unit": "tkeo-cavalry",
+              "name": "Rupert's horse (2)"
+            },
+            {
+              "unit": "tkeo-cavalry",
+              "name": "Rupert's horse (3)"
+            },
+            {
+              "unit": "tkeo-cavalry",
+              "name": "Rupert's horse (4)"
+            }
+          ]
+        },
+        {
+          "type": "tkeo-battalia",
+          "name": "The dragoons at the Great Hedge",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Lord Wentworth"
+          },
+          "units": [
+            {
+              "unit": "tkeo-dragoons",
+              "name": "Wentworth's dragoons (1)"
+            },
+            {
+              "unit": "tkeo-dragoons",
+              "name": "Wentworth's dragoons (2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chalgrove-field-parliamentarian",
+      "nationId": "essex",
+      "name": "The Pursuit from Thame",
+      "side": "Parliamentarian",
+      "period": "early",
+      "flag": "/flags/parliament.svg",
+      "summary": "The Parliamentarians who rode after Rupert from Thame: three troops under Major Gunter and John Hampden that had kept in touch with the raiders, and Colonel Dalbier's 100 dragoons, about 300 men in all. They fired across the hedge and held for a while against Rupert's charge, then broke; Gunter was killed and Hampden mortally wounded. Sir Philip Stapleton's 700 came up when it was over.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. About 100 horse or dragoons are a unit.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Hampden, who held no command here, rode with Gunter's troops; as the man the battle is remembered for, he is the force's commander.",
+        "Stapleton arrived when the fighting was over, as most accounts have it: bring his battalia on late, or leave it off.",
+        "Stapleton commanded the Earl of Essex's Lifeguard; that it rode with him Wikipedia doesn't say."
+      ],
+      "command": [
+        {
+          "unit": "tkes-overall",
+          "variant": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "name": "John Hampden"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkes-battalia",
+          "name": "The troops in contact",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Major John Gunter"
+          },
+          "units": [
+            {
+              "unit": "tkes-horse",
+              "name": "Major Gunter's troop"
+            },
+            {
+              "unit": "tkes-horse",
+              "name": "The other two troops"
+            },
+            {
+              "unit": "tkes-dragoons",
+              "name": "Colonel Dalbier's dragoons"
+            }
+          ]
+        },
+        {
+          "type": "tkes-battalia",
+          "name": "Stapleton's force from Thame",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "Sir Philip Stapleton"
+          },
+          "units": [
+            {
+              "unit": "tkes-lifeguard",
+              "name": "The Earl's Lifeguard, under Stapleton"
+            },
+            {
+              "unit": "tkes-horse",
+              "name": "Stapleton's ad hoc troops (1)"
+            },
+            {
+              "unit": "tkes-horse",
+              "name": "Stapleton's ad hoc troops (2)"
+            },
+            {
+              "unit": "tkes-horse",
+              "name": "Stapleton's ad hoc troops (3)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

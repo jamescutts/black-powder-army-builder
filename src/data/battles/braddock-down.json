@@ -1,0 +1,220 @@
+{
+  "id": "braddock-down",
+  "name": "Braddock Down",
+  "date": "19 January 1643",
+  "campaign": "british-civil-wars",
+  "sides": {
+    "Royalist": {
+      "commander": "Sir Ralph Hopton"
+    },
+    "Parliamentarian": {
+      "commander": "William Ruthven"
+    }
+  },
+  "summary": "In January 1643 Sir Ralph Hopton, held back from Devon by Parliament's forces at Plymouth, fell back across Bodmin Moor, where his luck turned: three Parliamentarian ships, driven into Falmouth by a storm, gave him food and powder. Colonel William Ruthven, eager for a quick victory, marched out from Plymouth without waiting for the Earl of Stamford's reinforcements and drew up on Braddock Down, thinking he faced only Hopton's stragglers. For two hours the armies traded musket fire at long range, while Hopton kept his two light guns hidden; then he sent Sir Bevil Grenville's Cornish foot charging in. Ruthven's raw men fired one volley and fled, and 1,500 of them were taken in the pursuit. Cornwall was safe for the king.",
+  "sources": [
+    {
+      "label": "Battle of Braddock Down (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Braddock_Down"
+    }
+  ],
+  "forces": [
+    {
+      "id": "braddock-down-royalist",
+      "nationId": "cornish-1643",
+      "name": "Sir Ralph Hopton's Army",
+      "side": "Royalist",
+      "flag": "/flags/royal-standard-england-1603.svg",
+      "summary": "The Cornish army, newly supplied from three Parliamentarian ships driven into Falmouth by a storm. It had more foot than Ruthven and two light guns, which Hopton kept hidden for two hours of long-range musketry; then he brought them out and sent Grenville's Cornish foot to charge.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A Cornish regiment of about 900 foot is a pike block with its musketeers, and about 300 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Hopton kept his two light guns hidden for the first two hours: keep them off the table until he attacks."
+      ],
+      "command": [
+        {
+          "unit": "tkco-overall",
+          "variant": "Lord Hopton (Command Rating 9)",
+          "name": "Sir Ralph Hopton"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkco-battalia",
+          "name": "Grenville's Cornish foot",
+          "commander": {
+            "variant": "Sir Bevil Grenville (Command Rating 8)",
+            "name": "Sir Bevil Grenville"
+          },
+          "units": [
+            {
+              "unit": "tkco-pike",
+              "name": "Grenville's regiment, pikes"
+            },
+            {
+              "unit": "tkco-musket",
+              "name": "Grenville's regiment, musketeers"
+            },
+            {
+              "unit": "tkco-pike",
+              "name": "The Cornish regiments (1), pikes"
+            },
+            {
+              "unit": "tkco-musket",
+              "name": "The Cornish regiments (1), musketeers"
+            }
+          ]
+        },
+        {
+          "type": "tkco-battalia",
+          "name": "The rest of the foot and the guns",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "The foot's commander"
+          },
+          "units": [
+            {
+              "unit": "tkco-pike",
+              "name": "The Cornish regiments (2), pikes"
+            },
+            {
+              "unit": "tkco-musket",
+              "name": "The Cornish regiments (2), musketeers"
+            },
+            {
+              "unit": "tkco-pike",
+              "name": "The Cornish regiments (3), pikes"
+            },
+            {
+              "unit": "tkco-musket",
+              "name": "The Cornish regiments (3), musketeers"
+            },
+            {
+              "unit": "tkco-light-gun",
+              "name": "A light gun, kept hidden (1)"
+            },
+            {
+              "unit": "tkco-light-gun",
+              "name": "A light gun, kept hidden (2)"
+            }
+          ]
+        },
+        {
+          "type": "tkco-battalia",
+          "name": "The horse and dragoons",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 7 (not the Oxford Horse)",
+            "name": "The horse's commander"
+          },
+          "units": [
+            {
+              "unit": "tkco-local-horse",
+              "name": "The Cornish horse"
+            },
+            {
+              "unit": "tkco-dragoons",
+              "name": "The dragoon vanguard"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "braddock-down-parliamentarian",
+      "nationId": "waller",
+      "name": "Colonel Ruthven's Army",
+      "side": "Parliamentarian",
+      "period": "1643",
+      "flag": "/flags/parliament.svg",
+      "summary": "Parliament's army from Plymouth under the Scots colonel William Ruthven, who would not wait for the Earl of Stamford's reinforcements and marched out to fight what he took for Hopton's stragglers. Stronger in horse but drawn from newly raised and untried men, its foot fired one volley at the Cornish and ran, and 1,500 were taken in the pursuit through Liskeard.",
+      "notes": [
+        "Each battalia is a wing or line of the army as Wikipedia gives them, under the man who led it there. A body of about 1,000 foot is a pike block with its two sleeves of musketeers, and about 300 horse a unit of horse.",
+        "Battalia commanders the book names have its ratings; the rest are its Infantry or Cavalry Commanders.",
+        "Ruthven commanded the foot himself; its battalia commander stands for him, for him to give it orders as the army's commander.",
+        "The book has no list for Parliament's Plymouth forces; they are on the list for Waller's army of the west, raised from the same counties later in 1643.",
+        "The foot were newly raised and fled after one volley: players may want to make them less steady than the list allows."
+      ],
+      "command": [
+        {
+          "unit": "tkwa-overall",
+          "variant": "Random Command Rating: 7 on a 1, 8 on 2-5, 9 on a 6",
+          "name": "William Ruthven"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "tkwa-battalia",
+          "name": "The foot",
+          "commander": {
+            "variant": "Infantry/Artillery Commander, Command Rating 8",
+            "name": "Under Ruthven himself"
+          },
+          "units": [
+            {
+              "unit": "tkwa-pike",
+              "name": "The Plymouth foot (1), pikes"
+            },
+            {
+              "unit": "tkwa-musket",
+              "name": "The Plymouth foot (1), musketeers (1)"
+            },
+            {
+              "unit": "tkwa-musket",
+              "name": "The Plymouth foot (1), musketeers (2)"
+            },
+            {
+              "unit": "tkwa-pike",
+              "name": "The Plymouth foot (2), pikes"
+            },
+            {
+              "unit": "tkwa-musket",
+              "name": "The Plymouth foot (2), musketeers (1)"
+            },
+            {
+              "unit": "tkwa-musket",
+              "name": "The Plymouth foot (2), musketeers (2)"
+            },
+            {
+              "unit": "tkwa-pike",
+              "name": "The Plymouth foot (3), pikes"
+            },
+            {
+              "unit": "tkwa-musket",
+              "name": "The Plymouth foot (3), musketeers (1)"
+            },
+            {
+              "unit": "tkwa-musket",
+              "name": "The Plymouth foot (3), musketeers (2)"
+            }
+          ]
+        },
+        {
+          "type": "tkwa-battalia",
+          "name": "The horse",
+          "commander": {
+            "variant": "Cavalry Commander, Command Rating 8",
+            "name": "The horse's commander"
+          },
+          "units": [
+            {
+              "unit": "tkwa-horse",
+              "name": "Ruthven's horse (1)"
+            },
+            {
+              "unit": "tkwa-horse",
+              "name": "Ruthven's horse (2)"
+            },
+            {
+              "unit": "tkwa-horse",
+              "name": "Ruthven's horse (3)"
+            },
+            {
+              "unit": "tkwa-dragoons",
+              "name": "Ruthven's dragoons"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

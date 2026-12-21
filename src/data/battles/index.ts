@@ -78,6 +78,13 @@ import auldearn from "./auldearn.json";
 import alford from "./alford.json";
 import kilsyth from "./kilsyth.json";
 import philiphaugh from "./philiphaugh.json";
+import powickBridge from "./powick-bridge.json";
+import braddockDown from "./braddock-down.json";
+import hoptonHeath from "./hopton-heath.json";
+import chalgroveField from "./chalgrove-field.json";
+import winceby from "./winceby.json";
+import nantwich from "./nantwich.json";
+import newbury1644 from "./newbury-1644.json";
 import towton from "./towton.json";
 import barnet from "./barnet.json";
 import tewkesbury from "./tewkesbury.json";
@@ -369,16 +376,9 @@ import {
   wakefield,
   losecoatField,
   newburn,
-  powickBridge,
-  braddockDown,
-  hoptonHeath,
-  chalgroveField,
   bristol1643,
   gloucester1643,
-  winceby,
-  nantwich,
   lostwithiel,
-  newbury1644,
   langport,
   rowtonHeath,
   stowOnTheWold,
@@ -1060,27 +1060,27 @@ const allBattles: HistoricalBattle[] = [
   stokeField as HistoricalBattle,
   // The British Civil Wars
   newburn,
-  powickBridge,
+  powickBridge as HistoricalBattle,
   edgehill as HistoricalBattle,
-  braddockDown,
-  hoptonHeath,
+  braddockDown as HistoricalBattle,
+  hoptonHeath as HistoricalBattle,
   stratton as HistoricalBattle,
-  chalgroveField,
+  chalgroveField as HistoricalBattle,
   adwaltonMoor as HistoricalBattle,
   lansdown as HistoricalBattle,
   roundwayDown as HistoricalBattle,
   bristol1643,
   gloucester1643,
   newbury1643 as HistoricalBattle,
-  winceby,
-  nantwich,
+  winceby as HistoricalBattle,
+  nantwich as HistoricalBattle,
   cheriton as HistoricalBattle,
   cropredyBridge as HistoricalBattle,
   marstonMoor as HistoricalBattle,
   lostwithiel,
   tippermuir as HistoricalBattle,
   aberdeen1644 as HistoricalBattle,
-  newbury1644,
+  newbury1644 as HistoricalBattle,
   inverlochy as HistoricalBattle,
   auldearn as HistoricalBattle,
   naseby as HistoricalBattle,

@@ -11,7 +11,14 @@ const draw = (outcome = "Inconclusive", detail?: string): BattleResult => (detai
 
 export const battleResults: Record<string, BattleResult> = {
   // The British Civil Wars
+  "powick-bridge": win("Royalist"),
   edgehill: draw(),
+  "braddock-down": win("Royalist"),
+  "hopton-heath": draw("Inconclusive", "both sides claimed the victory"),
+  "chalgrove-field": win("Royalist"),
+  winceby: win("Parliamentarian"),
+  nantwich: win("Parliamentarian"),
+  "newbury-1644": draw("Indecisive", "the king slipped away in the night"),
   stratton: win("Royalist"),
   "adwalton-moor": win("Royalist"),
   lansdown: win("Royalist", "Waller withdrew in the night, but Hopton's army was too battered to pursue"),

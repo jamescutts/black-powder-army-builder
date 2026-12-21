@@ -729,19 +729,11 @@ const BCW = "british-civil-wars";
 export const newburn = planned("newburn", "Newburn", "28 August 1640", BCW,
   "In the second Bishops' War Alexander Leslie's Covenanters marched into England and came to the Tyne at Newburn, where Lord Conway held the fords with a few thousand of the king's ill-paid levies. Scots guns on the high ground north of the river drove the English from their breastworks, the Scots crossed the ford at low tide, and Conway's army fell back past Newcastle, which the Scots occupied. Charles had to call the parliament that would make war on him.");
 
-export const powickBridge = planned("powick-bridge", "Powick Bridge", "23 September 1642", BCW,
-  "The first real fight of the war, a month before Edgehill: Parliamentarian horse under Colonel John Brown, crossing the Teme to cut off a convoy of silver bound for the king, ran into Prince Rupert's troopers resting in a field by Powick Bridge. Rupert charged before either side was ready and drove them back across the bridge in a rout, which made his name.");
 
 
-export const braddockDown = planned("braddock-down", "Braddock Down", "19 January 1643", BCW,
-  "Sir Ralph Hopton's Cornish army met the Scots professional Ruthven near Liskeard. After two hours of long-range musketry Hopton unmasked his two hidden light guns and sent Sir Bevil Grenville's Cornish foot charging across the down; Ruthven's newly raised men fired one volley and fled.");
-
-export const hoptonHeath = planned("hopton-heath", "Hopton Heath", "19 March 1643", BCW,
-  "Sir John Gell and Sir William Brereton, joining forces to take Stafford, were attacked on the heath outside it by the Earl of Northampton's horse. The Royalist charges took Gell's heavy gun, 'Roaring Meg', and broke his horse, but Northampton was unhorsed and killed when he refused to surrender, and his men drew off in the dark, leaving a drawn fight.");
 
 
-export const chalgroveField = planned("chalgrove-field", "Chalgrove Field", "18 June 1643", BCW,
-  "Rupert raided out of Oxford through the Parliamentarian quarters to take a pay convoy, missed it, and turned at bay on Chalgrove Field against the horse that had followed him. His troopers charged through the hedge and scattered them. John Hampden, one of the five members Charles had tried to arrest, was shot in the shoulder and died six days later.");
+
 
 
 
@@ -753,11 +745,7 @@ export const gloucester1643 = planned("gloucester-1643", "Siege of Gloucester", 
   "After Bristol, Charles laid siege to Gloucester himself, the last Parliamentarian town on the Severn. Edward Massey's garrison of 1,500 held out for a month against bombardment and mining, until the Earl of Essex marched across England with the London trained bands and the king drew off before him.");
 
 
-export const winceby = planned("winceby", "Winceby", "11 October 1643", BCW,
-  "A fight of horsemen in Lincolnshire: the Eastern Association's cavalry under Cromwell and Sir Thomas Fairfax met the Royalist horse trying to relieve Bolingbroke Castle. Cromwell's horse was shot under him in the first charge, but Fairfax took the Royalists in the flank and they broke and fled; at Horncastle, at a place still called Slash Hollow, many were cut down.");
 
-export const nantwich = planned("nantwich", "Nantwich", "25 January 1644", BCW,
-  "Lord Byron was besieging Nantwich with regiments brought back from Ireland, when Sir Thomas Fairfax came over the Pennines to relieve it. A thaw had flooded the Weaver and split Byron's army in two; Fairfax attacked while the halves were apart, the garrison came out to join him, and most of Byron's foot surrendered, among them a young officer called George Monck.");
 
 
 
@@ -767,8 +755,6 @@ export const lostwithiel = planned("lostwithiel", "Lostwithiel", "21 August \u20
 
 
 
-export const newbury1644 = planned("newbury-1644", "Second Newbury", "27 October 1644", BCW,
-  "The armies of Essex, Manchester and Waller, together, caught the king's smaller army round Newbury, and tried to crush it from both sides at once: Waller and Cromwell's horse marched round by night to attack Speen from the west, while Manchester attacked Shaw House in the east. The two attacks never came in together, and the king slipped away in the night, his guns left in Donnington Castle, to come back for them unhindered.");
 
 
 
