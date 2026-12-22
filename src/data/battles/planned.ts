@@ -645,38 +645,6 @@ fredriksten.art = { src: "/art/cederstrom-karl-xiis-likfard-960.jpg", title: "Br
 // Hail Caesar's campaigns: their battles, to come, with forces on the supplements' lists. Ancient dates are BC, and
 // some of the Gallic years and most of the Arthurian ones are the chroniclers', not certain
 
-// Caesar's Gallic Wars (Caesar's Gallic Wars)
-const GAL = "gallic-wars";
-
-export const arar = planned("arar", "The Arar", "June 58 BC", GAL,
-  "The Helvetii, marching west to new lands with their families and wagons, took twenty days to cross the Saône. Caesar fell on the Tigurini, the quarter still on the east bank, and cut them to pieces, then bridged the river in a day. Their old leader Divico came to parley, but would give no hostages.");
-arar.art = { src: "/art/divico-und-caesar-960.jpg", title: "Divico and Caesar", artist: "Karl Jauslin", page: C + "Divico_und_Caesar.jpg" };
-export const bibracte = planned("bibracte", "Bibracte", "58 BC", GAL,
-  "Short of grain, Caesar turned off towards the Aedui's town of Bibracte, and the Helvetii turned to follow him. He drew up his legions on a hillside; the Helvetii came up against them in a phalanx, were thrown back, and then the Boii and Tulingi took the Romans in flank. The fight went on into the night around their wagon laager; the survivors surrendered and were sent home.");
-export const vosges = planned("vosges", "Vosges", "September 58 BC", GAL,
-  "Ariovistus, the Suebi's king, had crossed the Rhine to fight for the Sequani and stayed to rule them. Caesar marched on him in Alsace; when he learned the Germans' wise women had forbidden battle before the new moon, he forced one on them. Their wagons were drawn up behind them, the women urging them on, but they broke and were cut down as they fled to the Rhine.");
-export const axona = planned("axona", "The Axona", "57 BC", GAL,
-  "The Belgae gathered against Caesar under Galba of the Suessiones. He held a camp above the Aisne with trenches at either flank, and the Belgae, unable to bring him to battle, tried to cross the river below him and were shot down in the fords by his light troops and cavalry. Short of food, their army broke up and went home, and he took their tribes one by one.");
-export const sabis = planned("sabis", "The Sabis", "57 BC", GAL,
-  "The Nervii, the fiercest of the Belgae, waited in the woods across the Sambre as the legions made camp, and charged across the river before they could form, catching them with their shields still covered. On the right two legions were surrounded; Caesar seized a shield and went into the front rank himself, and his reserve and the Tenth, sent back by Labienus, saved the day. Few of the Nervii lived.");
-export const britain55 = planned("britain-55", "The landing in Britain", "August 55 BC", GAL,
-  "Caesar crossed to Britain with two legions, to find the Britons waiting on the cliffs and the beach. His ships rode too deep to come close in, and his men hung back until the eagle-bearer of the Tenth leapt into the sea. They fought their way ashore, but with his cavalry storm-bound in Gaul, he could not follow up the victory.");
-export const britain54 = planned("britain-54", "Cassivellaunus's stronghold", "54 BC", GAL,
-  "Caesar came back with five legions and 2,000 horse. The Britons chose Cassivellaunus to lead them, who fought in chariots and harried his columns, but Caesar forced the Thames and stormed his stronghold in the woods; his allies came over, and he gave hostages and tribute.");
-export const atuatuca = planned("atuatuca", "Atuatuca", "Winter 54 BC", GAL,
-  "Ambiorix of the Eburones talked Sabinus and Cotta into leaving their winter camp with a legion and a half, then ambushed the column in a wooded valley two miles out. The Romans fought from a circle all day; at last Sabinus went to parley and was killed, and almost all the rest died with Cotta or by their own hands in the camp that night.");
-export const avaricum = planned("avaricum", "Siege of Avaricum", "52 BC", GAL,
-  "In the rising of Vercingetorix the Bituriges could not bear to burn their finest town, and Caesar besieged it, building a great siege terrace in the cold and rain while the Gauls undermined it and set it alight. He took it in a storm of rain, and of some 40,000 inside, 800 reached Vercingetorix.");
-export const gergovia = planned("gergovia", "Gergovia", "52 BC", GAL,
-  "Caesar besieged Vercingetorix in Gergovia, the Arverni's hill town. A surprise attack on the camps below the walls succeeded, but the legionaries pressed on against orders up to the walls themselves, where the Gauls came back on them; Caesar lost 46 centurions and 700 men, and gave up the siege, his only defeat by Vercingetorix.");
-export const lutetia = planned("lutetia", "Lutetia", "52 BC", GAL,
-  "Caesar's lieutenant Labienus, sent against the Parisii with four legions, found the aged Camulogenus waiting behind the marshes at Lutetia. He crossed the Seine by night, with his boats making feints up and down the river, and beat the Gauls on the plain; Camulogenus died with his men.");
-export const alesia = planned("alesia", "Alesia", "September 52 BC", GAL,
-  "Caesar penned Vercingetorix and some 80,000 men in Alesia behind eleven miles of ditches, ramparts and towers, then built a second ring facing out. A relieving army said to be a quarter of a million strong came, and for days the Gauls attacked both lines at once, until Caesar's cavalry came round behind them. Vercingetorix surrendered, and Gaul's resistance was broken.");
-alesia.art = { src: "/art/lionel-royer-vercingetorix-throwing-down-his-weapons-at-the-feet-of-julius-caesar-960.jpg", title: "Vercingetorix Throws Down His Arms at the Feet of Julius Caesar", artist: "Lionel Royer", date: "1899", page: C + "Lionel_Royer_-_Vercingetorix_Throwing_down_His_Weapons_at_the_feet_of_Julius_Caesar.jpg" };
-export const uxellodunum = planned("uxellodunum", "Siege of Uxellodunum", "51 BC", GAL,
-  "The last holdouts of the revolt shut themselves up in the cliff-top town of Uxellodunum, with a great store of grain. Caesar cut them off from the river with archers and slingers, then tunnelled to their spring and drained it; they surrendered thinking the gods had dried it, and he cut off the hands of every man who had borne arms.");
-
 // Arthurian Britain (Once and Future King): the years are the chronicles' (the Anglo-Saxon Chronicle, the Annales
 // Cambriae, Gildas and Bede), and the Arthurian battles may be legend
 const ART = "arthurian-britain";

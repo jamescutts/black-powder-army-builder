@@ -1,0 +1,305 @@
+{
+  "id": "sabis",
+  "name": "The Sabis",
+  "date": "57 BC",
+  "campaign": "gallic-wars",
+  "art": {
+    "src": "/art/holmes-battle-of-the-sambre-960.jpg",
+    "title": "The Battle of Neuf-Mesnil",
+    "artist": "T. Rice Holmes",
+    "date": "1899",
+    "page": "https://commons.wikimedia.org/wiki/File:114_of_'Cæsar's_Conquest_of_Gaul'_(11253557015).jpg"
+  },
+  "sides": {
+    "Roman": {
+      "commander": "Julius Caesar"
+    },
+    "Belgic": {
+      "commander": "Boduognatus"
+    }
+  },
+  "summary": "The Nervii, the fiercest of the Belgae, waited in the woods across the Sambre with the Atrebates and Viromandui, having learned from deserters that each Roman legion marched with its baggage behind it. When the legions began to make camp on the hill above the river, they charged across it before the Romans could form, catching them with their helmets off and their shields still covered. On the left the Ninth and Tenth drove the Atrebates back over the river and took their camp; but on the right the Twelfth and Seventh were surrounded, their centurions down. Caesar seized a shield and went into the front rank; the two new legions came up, and Labienus sent the Tenth back. The Nervii fought on over their own dead until few were left.",
+  "sources": [
+    {
+      "label": "Battle of the Sabis (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Sabis"
+    }
+  ],
+  "forces": [
+    {
+      "id": "sabis-roman",
+      "nationId": "caesars-legions",
+      "name": "Caesar's Army",
+      "side": "Roman",
+      "summary": "Six veteran legions making camp on the hill above the Sambre, the two new ones still back with the baggage. Its horse and light troops crossed the river and were driven back; then the Nervii came over after them so fast that the legions fought where they stood, each by its own standards, the Ninth and Tenth on the left, the Eleventh and Eighth in the centre, the Twelfth and Seventh on the right.",
+      "notes": [
+        "Built on Caesar's Gallic Wars' Caesar's Legions list. The units are ours, in the shares the list asks for: one stands for about 1,500 men.",
+        "Caught making camp: the Roman legions start out of formation, and the baggage division comes on late, behind the Roman line, as the two new legions did.",
+        "Each wing is two legions, at two units each: Caesar's legions were well under strength after the year's fighting."
+      ],
+      "brigades": [
+        {
+          "type": "cgw-ro-division",
+          "name": "The left",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "Titus Labienus"
+          },
+          "units": [
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio IX (1)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio IX (2)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio X (1)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio X (2)"
+            }
+          ]
+        },
+        {
+          "type": "cgw-ro-division",
+          "name": "The centre",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "A legate of the centre"
+          },
+          "units": [
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio XI (1)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio XI (2)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio VIII (1)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio VIII (2)"
+            }
+          ]
+        },
+        {
+          "type": "cgw-ro-division",
+          "name": "The right",
+          "commander": {
+            "variant": "General (Leadership 9)",
+            "name": "Julius Caesar"
+          },
+          "units": [
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio XII (1)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio XII (2)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio VII (1)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio VII (2)"
+            }
+          ]
+        },
+        {
+          "type": "cgw-ro-division",
+          "name": "The horse and light troops",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "The prefect of horse"
+          },
+          "units": [
+            {
+              "unit": "cgw-ro-gallic-medium-cavalry",
+              "name": "The horse"
+            },
+            {
+              "unit": "cgw-ro-gallic-light-cavalry",
+              "name": "Treveran horse"
+            },
+            {
+              "unit": "cgw-ro-numidian-light-cavalry",
+              "name": "Numidians"
+            },
+            {
+              "unit": "cgw-ro-light-infantry-slings",
+              "name": "Slingers"
+            },
+            {
+              "unit": "cgw-ro-light-infantry-bows",
+              "name": "Archers"
+            }
+          ]
+        },
+        {
+          "type": "cgw-ro-division",
+          "name": "The baggage",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "The legate of the Thirteenth"
+          },
+          "units": [
+            {
+              "unit": "cgw-ro-raw-legionaries",
+              "name": "Legio XIII (1)"
+            },
+            {
+              "unit": "cgw-ro-raw-legionaries",
+              "name": "Legio XIII (2)"
+            },
+            {
+              "unit": "cgw-ro-raw-legionaries",
+              "name": "Legio XIV (1)"
+            },
+            {
+              "unit": "cgw-ro-raw-legionaries",
+              "name": "Legio XIV (2)"
+            },
+            {
+              "unit": "cgw-ro-wagons",
+              "name": "The baggage train"
+            }
+          ]
+        }
+      ],
+      "generalBrigade": 2
+    },
+    {
+      "id": "sabis-belgic",
+      "nationId": "belgae",
+      "name": "The Nervii and their Allies",
+      "side": "Belgic",
+      "summary": "The Nervii, the fiercest of the Belgae, who let no traders in and drank no wine, with the Atrebates and Viromandui, waiting in the woods across the river with their women and old men sent away to the marshes. When the first Roman baggage came in sight they charged down, across the river and up the hill so fast they seemed to be in the woods, in the water and on the Romans at once.",
+      "notes": [
+        "Built on Caesar's Gallic Wars' Belgae list. The units are ours, in the shares the list asks for: one stands for about 3,000 men.",
+        "The Atrebates faced the Roman left, the Viromandui the centre and the Nervii the right, as Caesar has it. The Aduatuci were on their way, and turned back on hearing of the battle."
+      ],
+      "missing": [
+        {
+          "name": "The Aduatuci",
+          "reason": "still on the march, and turned back when they heard of the defeat"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "cgw-be-division",
+          "name": "The Atrebates",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "A chief of the Atrebates"
+          },
+          "units": [
+            {
+              "unit": "cgw-be-light-infantry-javelins",
+              "name": "Atrebates (1)"
+            },
+            {
+              "unit": "cgw-be-light-infantry-javelins",
+              "name": "Atrebates (2)"
+            },
+            {
+              "unit": "cgw-be-light-infantry-javelins",
+              "name": "Atrebates (3)"
+            },
+            {
+              "unit": "cgw-be-medium-warband",
+              "name": "The Atrebatian warband"
+            },
+            {
+              "unit": "cgw-be-light-cavalry",
+              "name": "Atrebatian horse"
+            }
+          ]
+        },
+        {
+          "type": "cgw-be-division",
+          "name": "The Viromandui",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "A chief of the Viromandui"
+          },
+          "units": [
+            {
+              "unit": "cgw-be-light-infantry-javelins",
+              "name": "Viromandui (1)"
+            },
+            {
+              "unit": "cgw-be-light-infantry-javelins",
+              "name": "Viromandui (2)"
+            },
+            {
+              "unit": "cgw-be-light-infantry-javelins",
+              "name": "Viromandui (3)"
+            },
+            {
+              "unit": "cgw-be-medium-warband",
+              "name": "The Viromanduan warband"
+            },
+            {
+              "unit": "cgw-be-light-infantry-slings",
+              "name": "Slingers"
+            }
+          ]
+        },
+        {
+          "type": "cgw-be-division",
+          "name": "The Nervii",
+          "commander": {
+            "variant": "General (Leadership 9)",
+            "name": "Boduognatus"
+          },
+          "units": [
+            {
+              "unit": "cgw-be-light-infantry-javelins",
+              "name": "Nervii (1)"
+            },
+            {
+              "unit": "cgw-be-light-infantry-javelins",
+              "name": "Nervii (2)"
+            },
+            {
+              "unit": "cgw-be-light-infantry-javelins",
+              "name": "Nervii (3)"
+            },
+            {
+              "unit": "cgw-be-light-infantry-javelins",
+              "name": "Nervii (4)"
+            },
+            {
+              "unit": "cgw-be-medium-warband",
+              "name": "The Nervian warband"
+            },
+            {
+              "unit": "cgw-be-heavy-warband",
+              "name": "Boduognatus's retinue"
+            },
+            {
+              "unit": "cgw-be-fanatic-warband",
+              "name": "The Nervii who fought on over their dead"
+            },
+            {
+              "unit": "cgw-be-light-cavalry",
+              "name": "Nervian horse"
+            }
+          ]
+        }
+      ],
+      "generalBrigade": 2
+    }
+  ]
+}

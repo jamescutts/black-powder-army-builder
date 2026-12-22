@@ -1,0 +1,240 @@
+{
+  "id": "uxellodunum",
+  "name": "Siege of Uxellodunum",
+  "date": "51 BC",
+  "campaign": "gallic-wars",
+  "art": {
+    "src": "/art/holmes-uxellodunum-960.jpg",
+    "title": "Uxellodunum",
+    "artist": "T. Rice Holmes",
+    "date": "1899",
+    "page": "https://commons.wikimedia.org/wiki/File:Siege_of_Uxellodunum_map.jpg"
+  },
+  "sides": {
+    "Roman": {
+      "commander": "Julius Caesar"
+    },
+    "Gallic": {
+      "commander": "Lucterius"
+    }
+  },
+  "summary": "A year after Alesia, the last of the rebels under Drappes and Lucterius shut themselves up in Uxellodunum, a town of the Cadurci on cliffs above a river, with enough grain for years. Caninius walled them in, and caught Drappes outside with a convoy; Fabius joined him, and then Caesar came with his horse, set on making an example. His archers and slingers cut the townsmen off from the river, leaving them one spring beneath the walls; he built a tower to shoot down on it and drove a tunnel underneath. When the spring dried, the Gauls believed the gods had abandoned them and surrendered. Caesar spared their lives, but cut off the hands of every man who had borne arms.",
+  "sources": [
+    {
+      "label": "Siege of Uxellodunum (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Uxellodunum"
+    }
+  ],
+  "forces": [
+    {
+      "id": "uxellodunum-roman",
+      "nationId": "caesars-legions",
+      "name": "Caesar's Army",
+      "side": "Roman",
+      "summary": "Caninius's two legions, joined by Fabius's and at last by Caesar with all his horse. They could not storm the town on its cliffs, so cut it off from the river with archers, slingers and bolt-throwers, built a tower sixty feet high to shoot down on the spring under the wall, and drove a tunnel to it; the Gauls rolled burning barrels down on the tower until the legions made a show of storming the walls.",
+      "notes": [
+        "Built on Caesar's Gallic Wars' Caesar's Legions list. The units are ours, in the shares the list asks for: one stands for about 1,000 men.",
+        "Which legions served at Uxellodunum is ours: Hirtius, who finished Caesar's account, gives Caninius two and Fabius twenty-five cohorts.",
+        "A siege: the Gauls fight from their walls above the spring; if the Romans hold the spring at the end, the town surrenders."
+      ],
+      "brigades": [
+        {
+          "type": "cgw-ro-division",
+          "name": "Legio I",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "Gaius Caninius Rebilus"
+          },
+          "units": [
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio I (1)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio I (2)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio I (3)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio I (4)"
+            }
+          ]
+        },
+        {
+          "type": "cgw-ro-division",
+          "name": "Legio X",
+          "commander": {
+            "variant": "General (Leadership 9)",
+            "name": "Julius Caesar"
+          },
+          "units": [
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio X (1)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio X (2)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio X (3)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio X (4)"
+            }
+          ]
+        },
+        {
+          "type": "cgw-ro-division",
+          "name": "Legio XI",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "Gaius Fabius"
+          },
+          "units": [
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio XI (1)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio XI (2)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio XI (3)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio XI (4)"
+            }
+          ]
+        },
+        {
+          "type": "cgw-ro-division",
+          "name": "The tower and the river",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "A tribune"
+          },
+          "units": [
+            {
+              "unit": "cgw-ro-scorpion",
+              "name": "Scorpions in the tower (1)"
+            },
+            {
+              "unit": "cgw-ro-scorpion",
+              "name": "Scorpions in the tower (2)"
+            },
+            {
+              "unit": "cgw-ro-light-infantry-bows",
+              "name": "Archers"
+            },
+            {
+              "unit": "cgw-ro-light-infantry-slings",
+              "name": "Slingers"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "The diggers of the tunnel"
+            },
+            {
+              "unit": "cgw-ro-gallic-medium-cavalry",
+              "name": "The horse"
+            }
+          ]
+        }
+      ],
+      "generalBrigade": 1
+    },
+    {
+      "id": "uxellodunum-gallic",
+      "nationId": "gauls",
+      "name": "The Defenders of Uxellodunum",
+      "side": "Gallic",
+      "summary": "The last of the rebels under Lucterius of the Cadurci and Drappes of the Senones, holed up with a great store of grain in a town on cliffs above the river. They went down for water under fire from the Roman archers and slingers, then fought for the spring beneath the wall, rolling barrels of tallow and pitch alight down on the siege tower, until the tunnel reached it and it dried.",
+      "notes": [
+        "Built on Caesar's Gallic Wars' Gauls list. The units are ours, in the shares the list asks for: one stands for about 1,000 men.",
+        "Drappes was taken outside the town with the convoy of grain before Caesar came; Lucterius, who had got away, came back in and led its defence."
+      ],
+      "missing": [
+        {
+          "name": "Drappes",
+          "reason": "taken prisoner outside the town with the convoy of grain"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "cgw-ga-division",
+          "name": "The walls",
+          "commander": {
+            "variant": "General (Leadership 9)",
+            "name": "Lucterius"
+          },
+          "units": [
+            {
+              "unit": "cgw-ga-light-infantry-javelins",
+              "name": "Cadurci (1)"
+            },
+            {
+              "unit": "cgw-ga-light-infantry-javelins",
+              "name": "Cadurci (2)"
+            },
+            {
+              "unit": "cgw-ga-light-infantry-javelins",
+              "name": "Cadurci (3)"
+            },
+            {
+              "unit": "cgw-ga-light-infantry-slings",
+              "name": "Slingers on the walls"
+            },
+            {
+              "unit": "cgw-ga-light-infantry-bows",
+              "name": "Archers on the walls"
+            },
+            {
+              "unit": "cgw-ga-medium-warband",
+              "name": "The garrison's picked men"
+            }
+          ]
+        },
+        {
+          "type": "cgw-ga-division",
+          "name": "The spring",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "A chief of the Cadurci"
+          },
+          "units": [
+            {
+              "unit": "cgw-ga-light-infantry-javelins",
+              "name": "The water-carriers' guard (1)"
+            },
+            {
+              "unit": "cgw-ga-light-infantry-javelins",
+              "name": "The water-carriers' guard (2)"
+            },
+            {
+              "unit": "cgw-ga-light-infantry-javelins",
+              "name": "The water-carriers' guard (3)"
+            },
+            {
+              "unit": "cgw-ga-medium-warband",
+              "name": "Men with the burning barrels"
+            },
+            {
+              "unit": "cgw-ga-fanatic-warband",
+              "name": "The last holdouts"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

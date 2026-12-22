@@ -1,0 +1,212 @@
+{
+  "id": "atuatuca",
+  "name": "Atuatuca",
+  "date": "Winter 54 BC",
+  "campaign": "gallic-wars",
+  "art": {
+    "src": "/art/dodge-sabinus-battle-960.jpg",
+    "title": "Sabinus's Battle",
+    "artist": "Theodore Ayrault Dodge",
+    "date": "1892",
+    "page": "https://commons.wikimedia.org/wiki/File:Sabinus's_battle_(Caesarː_A_History_Of_The_Art_Of_War_Among_The_Romans_Down_To_The_End,_vol._I,_1892).jpg"
+  },
+  "sides": {
+    "Roman": {
+      "commander": "Lucius Aurunculeius Cotta"
+    },
+    "Belgic": {
+      "commander": "Ambiorix"
+    }
+  },
+  "summary": "After a poor harvest Caesar spread his legions in winter quarters across northern Gaul. Ambiorix, king of the Eburones, attacked the camp of Sabinus and Cotta at Atuatuca, then, beaten off, told them as a friend that all Gaul had risen and the Germans were crossing the Rhine, and swore them a safe passage to the nearest legion. Against Cotta's advice, Sabinus led the column out at dawn. Two miles on, in a wooded valley, the Eburones fell on it from both sides. The Romans fought in a circle for most of the day; Sabinus went to parley with Ambiorix and was cut down, and Cotta died fighting with most of the men. The few who got back to the camp killed themselves that night. Fifteen cohorts were lost, and Ambiorix set the Belgae alight.",
+  "sources": [
+    {
+      "label": "Ambiorix (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ambiorix"
+    }
+  ],
+  "forces": [
+    {
+      "id": "atuatuca-roman",
+      "nationId": "caesars-legions",
+      "name": "Sabinus and Cotta's Column",
+      "side": "Roman",
+      "summary": "A newly raised legion and five cohorts, wintering among the Eburones under the legates Sabinus and Cotta. Persuaded by Ambiorix that the Germans were coming over the Rhine, they marched out at dawn in a long column with their baggage, into a wooded valley where the Eburones were waiting on both sides. They formed a circle and fought from sunrise until the eighth hour.",
+      "notes": [
+        "Built on Caesar's Gallic Wars' Caesar's Legions list. The units are ours, in the shares the list asks for: one stands for about 1,000 men.",
+        "The legion is Caesar's newest, raised across the Po: Raw legionaries. The five cohorts came from another legion, here veterans.",
+        "Strung out on the march in the valley: the Romans start in column of march with the Eburones on both sides of them. Cotta, the abler of the two, is the general here; Sabinus went to parley and was killed."
+      ],
+      "brigades": [
+        {
+          "type": "cgw-ro-division",
+          "name": "The van",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "Quintus Titurius Sabinus"
+          },
+          "units": [
+            {
+              "unit": "cgw-ro-raw-legionaries",
+              "name": "Legio XIV (1)"
+            },
+            {
+              "unit": "cgw-ro-raw-legionaries",
+              "name": "Legio XIV (2)"
+            },
+            {
+              "unit": "cgw-ro-raw-legionaries",
+              "name": "Legio XIV (3)"
+            },
+            {
+              "unit": "cgw-ro-light-infantry-slings",
+              "name": "Slingers"
+            }
+          ]
+        },
+        {
+          "type": "cgw-ro-division",
+          "name": "The rear",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "Lucius Aurunculeius Cotta"
+          },
+          "units": [
+            {
+              "unit": "cgw-ro-raw-legionaries",
+              "name": "Legio XIV (1)"
+            },
+            {
+              "unit": "cgw-ro-raw-legionaries",
+              "name": "Legio XIV (2)"
+            },
+            {
+              "unit": "cgw-ro-raw-legionaries",
+              "name": "Legio XIV (3)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "The five cohorts (1)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "The five cohorts (2)"
+            },
+            {
+              "unit": "cgw-ro-wagons",
+              "name": "The baggage"
+            }
+          ]
+        },
+        {
+          "type": "cgw-ro-division",
+          "name": "The horse",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "A prefect of horse"
+          },
+          "units": [
+            {
+              "unit": "cgw-ro-gallic-light-cavalry",
+              "name": "Spanish horse"
+            },
+            {
+              "unit": "cgw-ro-raw-legionaries",
+              "name": "Legio XIV (1)"
+            },
+            {
+              "unit": "cgw-ro-raw-legionaries",
+              "name": "Legio XIV (2)"
+            },
+            {
+              "unit": "cgw-ro-raw-legionaries",
+              "name": "Legio XIV (3)"
+            }
+          ]
+        }
+      ],
+      "generalBrigade": 1
+    },
+    {
+      "id": "atuatuca-belgic",
+      "nationId": "belgae",
+      "name": "The Eburones",
+      "side": "Belgic",
+      "summary": "The Eburones of Ambiorix and Catuvolcus, two miles from the camp in the woods on either side of a deep valley. They closed both ends of the column, and when the Romans formed their circle, Ambiorix had his men throw from a distance and give way wherever the cohorts charged, then come back on them as they returned to their places.",
+      "notes": [
+        "Built on Caesar's Gallic Wars' Belgae list. The units are ours, in the shares the list asks for: one stands for about 1,000 men.",
+        "The Eburones start hidden in the woods on both sides of the valley, and the Romans may not shoot at them until they show themselves."
+      ],
+      "brigades": [
+        {
+          "type": "cgw-be-division",
+          "name": "Ambiorix's men",
+          "commander": {
+            "variant": "General (Leadership 9)",
+            "name": "Ambiorix"
+          },
+          "units": [
+            {
+              "unit": "cgw-be-light-infantry-javelins",
+              "name": "Eburones (1)"
+            },
+            {
+              "unit": "cgw-be-light-infantry-javelins",
+              "name": "Eburones (2)"
+            },
+            {
+              "unit": "cgw-be-light-infantry-javelins",
+              "name": "Eburones (3)"
+            },
+            {
+              "unit": "cgw-be-light-infantry-javelins",
+              "name": "Eburones (4)"
+            },
+            {
+              "unit": "cgw-be-medium-warband",
+              "name": "Ambiorix's warband"
+            },
+            {
+              "unit": "cgw-be-light-cavalry",
+              "name": "Eburonian horse"
+            }
+          ]
+        },
+        {
+          "type": "cgw-be-division",
+          "name": "Catuvolcus's men",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "Catuvolcus"
+          },
+          "units": [
+            {
+              "unit": "cgw-be-light-infantry-javelins",
+              "name": "Eburones (1)"
+            },
+            {
+              "unit": "cgw-be-light-infantry-javelins",
+              "name": "Eburones (2)"
+            },
+            {
+              "unit": "cgw-be-light-infantry-javelins",
+              "name": "Eburones (3)"
+            },
+            {
+              "unit": "cgw-be-light-infantry-javelins",
+              "name": "Eburones (4)"
+            },
+            {
+              "unit": "cgw-be-light-infantry-slings",
+              "name": "Slingers"
+            },
+            {
+              "unit": "cgw-be-medium-warband",
+              "name": "Catuvolcus's warband"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

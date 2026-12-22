@@ -1,0 +1,224 @@
+{
+  "id": "arar",
+  "name": "The Arar",
+  "date": "June 58 BC",
+  "campaign": "gallic-wars",
+  "art": {
+    "src": "/art/divico-und-caesar-960.jpg",
+    "title": "Divico and Caesar",
+    "artist": "Karl Jauslin",
+    "page": "https://commons.wikimedia.org/wiki/File:Divico_und_Caesar.jpg"
+  },
+  "sides": {
+    "Roman": {
+      "commander": "Julius Caesar"
+    },
+    "Helvetian": {
+      "commander": "unknown"
+    }
+  },
+  "summary": "The Helvetii, marching west with their families and wagons to new lands, took twenty days to cross the Saône. Caesar, whose scouts told him three cantons were over and one, the Tigurini, still on the east bank, marched three legions out at midnight and fell on them as they crossed, cutting most of them down. The Tigurini had killed a consul and sent his army under the yoke fifty years before, and Caesar's father-in-law's grandfather with it. He bridged the river in a day and went after the rest.",
+  "sources": [
+    {
+      "label": "Battle of the Arar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Arar"
+    }
+  ],
+  "forces": [
+    {
+      "id": "arar-roman",
+      "nationId": "caesars-legions",
+      "name": "Caesar's Three Legions",
+      "side": "Roman",
+      "summary": "The three legions Caesar led out of his camp in the third watch of the night, on word from his scouts that three quarters of the Helvetii were over the Arar and a quarter still on the near bank. They fell on the Tigurini while they were still busy at the crossing, encumbered with their baggage.",
+      "notes": [
+        "Built on Caesar's Gallic Wars' Caesar's Legions list. The units are ours, in the shares the list asks for: one stands for about 1,000 men.",
+        "Caesar names neither the three legions nor the officer of his horse; they are ours. Dumnorix, who led the Aeduan horse that summer and was already plotting with the Helvetii, has them here."
+      ],
+      "brigades": [
+        {
+          "type": "cgw-ro-division",
+          "name": "Legio X",
+          "commander": {
+            "variant": "General (Leadership 9)",
+            "name": "Julius Caesar"
+          },
+          "units": [
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio X (1)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio X (2)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio X (3)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio X (4)"
+            }
+          ]
+        },
+        {
+          "type": "cgw-ro-division",
+          "name": "Legio IX",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "The legate of the Ninth"
+          },
+          "units": [
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio IX (1)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio IX (2)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio IX (3)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio IX (4)"
+            }
+          ]
+        },
+        {
+          "type": "cgw-ro-division",
+          "name": "Legio VIII",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "The legate of the Eighth"
+          },
+          "units": [
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio VIII (1)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio VIII (2)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio VIII (3)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio VIII (4)"
+            }
+          ]
+        },
+        {
+          "type": "cgw-ro-division",
+          "name": "The horse and light troops",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "Dumnorix"
+          },
+          "units": [
+            {
+              "unit": "cgw-ro-gallic-medium-cavalry",
+              "name": "Aeduan horse"
+            },
+            {
+              "unit": "cgw-ro-gallic-light-cavalry",
+              "name": "Gallic horse"
+            },
+            {
+              "unit": "cgw-ro-light-infantry-javelins",
+              "name": "Light infantry"
+            },
+            {
+              "unit": "cgw-ro-light-infantry-slings",
+              "name": "Slingers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arar-helvetian",
+      "nationId": "helvetii",
+      "name": "The Tigurini",
+      "side": "Helvetian",
+      "summary": "The canton of the Tigurini, a quarter of the Helvetii, still on the east bank of the Saône with their wagons and families while the rest had crossed on rafts and boats. Caught unawares, most were cut down and the rest fled into the woods.",
+      "notes": [
+        "Built on Caesar's Gallic Wars' Helvetii list. The units are ours, in the shares the list asks for: one stands for about 1,500 men.",
+        "Divico, who had beaten a Roman army in 107 BC at the head of the Tigurini, came to parley after the battle; who led them at the river is not known.",
+        "Caught by surprise: the Tigurini start with their units out of formation, among the wagons."
+      ],
+      "brigades": [
+        {
+          "type": "cgw-he-division",
+          "name": "The crossing",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "A Tigurine chief"
+          },
+          "units": [
+            {
+              "unit": "cgw-he-light-infantry-javelins",
+              "name": "Tigurine warriors (1)"
+            },
+            {
+              "unit": "cgw-he-light-infantry-javelins",
+              "name": "Tigurine warriors (2)"
+            },
+            {
+              "unit": "cgw-he-light-infantry-javelins",
+              "name": "Tigurine warriors (3)"
+            },
+            {
+              "unit": "cgw-he-light-infantry-javelins",
+              "name": "Tigurine warriors (4)"
+            },
+            {
+              "unit": "cgw-he-medium-warband",
+              "name": "The chief's warband"
+            },
+            {
+              "unit": "cgw-he-wagons",
+              "name": "The wagons at the crossing"
+            }
+          ]
+        },
+        {
+          "type": "cgw-he-division",
+          "name": "The camp",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "Another Tigurine chief"
+          },
+          "units": [
+            {
+              "unit": "cgw-he-light-infantry-javelins",
+              "name": "Tigurine warriors (1)"
+            },
+            {
+              "unit": "cgw-he-light-infantry-javelins",
+              "name": "Tigurine warriors (2)"
+            },
+            {
+              "unit": "cgw-he-light-infantry-javelins",
+              "name": "Tigurine warriors (3)"
+            },
+            {
+              "unit": "cgw-he-light-infantry-slings",
+              "name": "Slingers"
+            },
+            {
+              "unit": "cgw-he-light-cavalry",
+              "name": "Tigurine horse"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

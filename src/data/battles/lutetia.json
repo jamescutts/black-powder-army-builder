@@ -1,0 +1,253 @@
+{
+  "id": "lutetia",
+  "name": "Lutetia",
+  "date": "52 BC",
+  "campaign": "gallic-wars",
+  "art": {
+    "src": "/art/robida-lutetia-burned-960.jpg",
+    "title": "Lutetia Burned at the Romans' Coming",
+    "artist": "Albert Robida",
+    "date": "1895",
+    "page": "https://commons.wikimedia.org/wiki/File:Albert_Robida_-_Burning_of_Lutetia_before_incoming_Romans,_52_BC.jpg"
+  },
+  "sides": {
+    "Roman": {
+      "commander": "Titus Labienus"
+    },
+    "Gallic": {
+      "commander": "Camulogenus"
+    }
+  },
+  "summary": "While Caesar marched on Gergovia, he sent Labienus with four legions against the Parisii and Senones. The Gauls under the aged Camulogenus held the marshes before Lutetia, an island town in the Seine, and when Labienus went round them they burned the town and its bridges. Hearing that Caesar had failed at Gergovia and the Aedui had risen, and with the Bellovaci arming behind him, Labienus had to get back to Agedincum. He sent five cohorts to make a show of breaking camp and boats noisily up the river, and crossed the Seine downstream in the night. The Gauls split up to meet each threat; the main body was caught on the plain and destroyed, Camulogenus with it.",
+  "sources": [
+    {
+      "label": "Battle of Lutetia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Lutetia"
+    }
+  ],
+  "forces": [
+    {
+      "id": "lutetia-roman",
+      "nationId": "caesars-legions",
+      "name": "Labienus's Army",
+      "side": "Roman",
+      "summary": "Four legions and 2,000 horse that Caesar sent with Labienus against the Parisii and Senones. Cut off from Agedincum, Labienus left five cohorts at his camp to make a noise like a whole army breaking camp, sent boats splashing up the river, and crossed the Seine below with the rest in the night; on the plain the Seventh broke the Gallic left and took the rest in the rear.",
+      "notes": [
+        "Built on Caesar's Gallic Wars' Caesar's Legions list. The units are ours, in the shares the list asks for: one stands for about 1,000 men.",
+        "Livius gives the legions as VII, IX, XII and XIV; the Fourteenth's five cohorts were left at the camp. The Seventh fought on the right, the Twelfth on the left.",
+        "The Seventh's tribunes led it round into the Gallic rear: once the Gallic left is beaten, the Seventh may move into their rear without an order."
+      ],
+      "brigades": [
+        {
+          "type": "cgw-ro-division",
+          "name": "Legio VII",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "The legate of the Seventh"
+          },
+          "units": [
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio VII (1)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio VII (2)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio VII (3)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio VII (4)"
+            }
+          ]
+        },
+        {
+          "type": "cgw-ro-division",
+          "name": "Legio XII",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "The legate of the Twelfth"
+          },
+          "units": [
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio XII (1)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio XII (2)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio XII (3)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio XII (4)"
+            }
+          ]
+        },
+        {
+          "type": "cgw-ro-division",
+          "name": "Legio IX",
+          "commander": {
+            "variant": "General (Leadership 9)",
+            "name": "Titus Labienus"
+          },
+          "units": [
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio IX (1)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio IX (2)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio IX (3)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio IX (4)"
+            }
+          ]
+        },
+        {
+          "type": "cgw-ro-division",
+          "name": "The horse",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "A prefect of horse"
+          },
+          "units": [
+            {
+              "unit": "cgw-ro-gallic-medium-cavalry",
+              "name": "Gallic horse (1)"
+            },
+            {
+              "unit": "cgw-ro-gallic-medium-cavalry",
+              "name": "Gallic horse (2)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio XIV, in reserve (1)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio XIV, in reserve (2)"
+            }
+          ]
+        }
+      ],
+      "generalBrigade": 2
+    },
+    {
+      "id": "lutetia-gallic",
+      "nationId": "gauls",
+      "name": "Camulogenus's Army",
+      "side": "Gallic",
+      "summary": "The Parisii, Senones and Aulerci under the old Aulercan Camulogenus, given the command for his skill in war. They burned Lutetia and its bridges and held the far bank of the Seine against Labienus; tricked by his feints, they split their army three ways, and the main body, caught on the plain, fought where it stood around its old leader until it was cut down.",
+      "notes": [
+        "Built on Caesar's Gallic Wars' Gauls list. The units are ours, in the shares the list asks for: one stands for about 1,000 men.",
+        "The Gauls' reserve took a hill near the field, but could not turn the battle: it comes on there."
+      ],
+      "brigades": [
+        {
+          "type": "cgw-ga-division",
+          "name": "The left",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "A chief of the Senones"
+          },
+          "units": [
+            {
+              "unit": "cgw-ga-light-infantry-javelins",
+              "name": "Senones (1)"
+            },
+            {
+              "unit": "cgw-ga-light-infantry-javelins",
+              "name": "Senones (2)"
+            },
+            {
+              "unit": "cgw-ga-light-infantry-javelins",
+              "name": "Senones (3)"
+            },
+            {
+              "unit": "cgw-ga-medium-warband",
+              "name": "Senonian warband"
+            },
+            {
+              "unit": "cgw-ga-light-cavalry",
+              "name": "Gallic horse"
+            }
+          ]
+        },
+        {
+          "type": "cgw-ga-division",
+          "name": "The right",
+          "commander": {
+            "variant": "General (Leadership 9)",
+            "name": "Camulogenus"
+          },
+          "units": [
+            {
+              "unit": "cgw-ga-light-infantry-javelins",
+              "name": "Aulerci (1)"
+            },
+            {
+              "unit": "cgw-ga-light-infantry-javelins",
+              "name": "Aulerci (2)"
+            },
+            {
+              "unit": "cgw-ga-light-infantry-javelins",
+              "name": "Aulerci (3)"
+            },
+            {
+              "unit": "cgw-ga-medium-warband",
+              "name": "Aulercan warband"
+            },
+            {
+              "unit": "cgw-ga-heavy-warband",
+              "name": "Camulogenus's retinue"
+            }
+          ]
+        },
+        {
+          "type": "cgw-ga-division",
+          "name": "On the hill",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "A chief of the Parisii"
+          },
+          "units": [
+            {
+              "unit": "cgw-ga-light-infantry-javelins",
+              "name": "Parisii (1)"
+            },
+            {
+              "unit": "cgw-ga-light-infantry-javelins",
+              "name": "Parisii (2)"
+            },
+            {
+              "unit": "cgw-ga-light-infantry-javelins",
+              "name": "Parisii (3)"
+            },
+            {
+              "unit": "cgw-ga-light-infantry-slings",
+              "name": "Slingers"
+            },
+            {
+              "unit": "cgw-ga-medium-warband",
+              "name": "The reserve"
+            }
+          ]
+        }
+      ],
+      "generalBrigade": 1
+    }
+  ]
+}

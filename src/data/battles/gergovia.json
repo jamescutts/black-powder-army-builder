@@ -1,0 +1,321 @@
+{
+  "id": "gergovia",
+  "name": "Gergovia",
+  "date": "52 BC",
+  "campaign": "gallic-wars",
+  "art": {
+    "src": "/art/thorigny-battle-of-gergovia-960.jpg",
+    "title": "The Battle of Gergovia",
+    "artist": "Félix Thorigny",
+    "date": "c. 1867",
+    "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Gergovia_(F._Thorigny).png"
+  },
+  "sides": {
+    "Roman": {
+      "commander": "Julius Caesar"
+    },
+    "Gallic": {
+      "commander": "Vercingetorix"
+    }
+  },
+  "summary": "From Avaricum Caesar marched into the Arverni's own country and laid siege to Vercingetorix in Gergovia, high on its plateau. Too strong to storm or starve, the town looked unassailable until Caesar saw the Gauls had drawn off to fortify a ridge on its far side. He sent his legions up to take the camps on the slope below the walls, and they did; but they did not hear, or would not heed, the recall, and pressed on up to the walls, where the Gauls came racing back. The Aedui coming up on their flank were taken for the enemy. The legions were driven down with the loss of 46 centurions and 700 men, and Caesar gave up the siege, his only defeat by Vercingetorix. The Aedui went over to the revolt.",
+  "sources": [
+    {
+      "label": "Battle of Gergovia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Gergovia"
+    }
+  ],
+  "forces": [
+    {
+      "id": "gergovia-roman",
+      "nationId": "caesars-legions",
+      "name": "Caesar's Army",
+      "side": "Roman",
+      "summary": "Six legions before Gergovia, which had taken the hill below the town and held the small camp there. Caesar sent them up to seize the Gallic camps on the slope while a feint drew Vercingetorix's men to the other side. They took the camps; but the recall was not heard, and the Eighth and the men round it went on up to the wall, where the Gauls came back on them. The Thirteenth, from the small camp, and the Tenth, with Caesar, covered the retreat.",
+      "notes": [
+        "Built on Caesar's Gallic Wars' Caesar's Legions list. The units are ours, in the shares the list asks for: one stands for about 1,500 men.",
+        "The centurion Lucius Fabius, who swore to be first on the wall and was killed on it, leads the Eighth here.",
+        "The Aedui came up on the Roman right with their right shoulders bare, the sign of allies, but were taken for the enemy: when they come on, the Roman units near them test their morale as if attacked in the flank."
+      ],
+      "brigades": [
+        {
+          "type": "cgw-ro-division",
+          "name": "Legio VIII",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "Lucius Fabius, centurion"
+          },
+          "units": [
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio VIII (1)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio VIII (2)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio VIII (3)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio VIII (4)"
+            }
+          ]
+        },
+        {
+          "type": "cgw-ro-division",
+          "name": "Legio VII",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "The legate of the Seventh"
+          },
+          "units": [
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio VII (1)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio VII (2)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio VII (3)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio VII (4)"
+            }
+          ]
+        },
+        {
+          "type": "cgw-ro-division",
+          "name": "Legio IX",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "The legate of the Ninth"
+          },
+          "units": [
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio IX (1)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio IX (2)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio IX (3)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio IX (4)"
+            }
+          ]
+        },
+        {
+          "type": "cgw-ro-division",
+          "name": "Legio X",
+          "commander": {
+            "variant": "General (Leadership 9)",
+            "name": "Julius Caesar"
+          },
+          "units": [
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio X (1)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio X (2)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio X (3)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio X (4)"
+            }
+          ]
+        },
+        {
+          "type": "cgw-ro-division",
+          "name": "Legio XIII",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "Titus Sextius"
+          },
+          "units": [
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio XIII (1)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio XIII (2)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio XIII (3)"
+            },
+            {
+              "unit": "cgw-ro-legionaries",
+              "name": "Legio XIII (4)"
+            }
+          ]
+        },
+        {
+          "type": "cgw-ro-division",
+          "name": "The Aedui and the horse",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "Eporedorix"
+          },
+          "units": [
+            {
+              "unit": "cgw-ro-medium-warband",
+              "name": "Aedui (1)"
+            },
+            {
+              "unit": "cgw-ro-medium-warband",
+              "name": "Aedui (2)"
+            },
+            {
+              "unit": "cgw-ro-gallic-medium-cavalry",
+              "name": "Aeduan horse"
+            },
+            {
+              "unit": "cgw-ro-german-light-cavalry",
+              "name": "German horse"
+            },
+            {
+              "unit": "cgw-ro-light-infantry-javelins",
+              "name": "Light infantry"
+            }
+          ]
+        }
+      ],
+      "generalBrigade": 3
+    },
+    {
+      "id": "gergovia-gallic",
+      "nationId": "gauls",
+      "name": "Vercingetorix's Army",
+      "side": "Gallic",
+      "summary": "Vercingetorix's army, encamped on the slope below Gergovia's walls behind a six-foot wall of stones. Drawn off to fortify the far ridge, it came back at a run when the Romans broke into its camps, catching Teutomatus, king of the Nitiobriges, half dressed in his tent; it threw the legionaries off the wall and drove them down the hill.",
+      "notes": [
+        "Built on Caesar's Gallic Wars' Gauls list. The units are ours, in the shares the list asks for: one stands for about 1,500 men.",
+        "Vercingetorix's division starts off the table on the far ridge, and comes back once the Romans are in the camps."
+      ],
+      "brigades": [
+        {
+          "type": "cgw-ga-division",
+          "name": "The camps on the slope",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "Teutomatus"
+          },
+          "units": [
+            {
+              "unit": "cgw-ga-light-infantry-javelins",
+              "name": "Nitiobriges (1)"
+            },
+            {
+              "unit": "cgw-ga-light-infantry-javelins",
+              "name": "Nitiobriges (2)"
+            },
+            {
+              "unit": "cgw-ga-light-infantry-javelins",
+              "name": "Nitiobriges (3)"
+            },
+            {
+              "unit": "cgw-ga-medium-warband",
+              "name": "Teutomatus's warband"
+            },
+            {
+              "unit": "cgw-ga-light-infantry-slings",
+              "name": "Slingers"
+            }
+          ]
+        },
+        {
+          "type": "cgw-ga-division",
+          "name": "The walls",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "A chief of the Arverni"
+          },
+          "units": [
+            {
+              "unit": "cgw-ga-light-infantry-javelins",
+              "name": "Arverni (1)"
+            },
+            {
+              "unit": "cgw-ga-light-infantry-javelins",
+              "name": "Arverni (2)"
+            },
+            {
+              "unit": "cgw-ga-light-infantry-javelins",
+              "name": "Arverni (3)"
+            },
+            {
+              "unit": "cgw-ga-light-infantry-bows",
+              "name": "Archers on the walls"
+            },
+            {
+              "unit": "cgw-ga-medium-warband",
+              "name": "The town's defenders"
+            }
+          ]
+        },
+        {
+          "type": "cgw-ga-division",
+          "name": "Back from the ridge",
+          "commander": {
+            "variant": "General (Leadership 9)",
+            "name": "Vercingetorix"
+          },
+          "units": [
+            {
+              "unit": "cgw-ga-light-infantry-javelins",
+              "name": "Arverni (1)"
+            },
+            {
+              "unit": "cgw-ga-light-infantry-javelins",
+              "name": "Arverni (2)"
+            },
+            {
+              "unit": "cgw-ga-light-infantry-javelins",
+              "name": "Arverni (3)"
+            },
+            {
+              "unit": "cgw-ga-heavy-warband",
+              "name": "Vercingetorix's retinue"
+            },
+            {
+              "unit": "cgw-ga-medium-warband",
+              "name": "The Arvernian warband"
+            },
+            {
+              "unit": "cgw-ga-light-cavalry",
+              "name": "Gallic horse (1)"
+            },
+            {
+              "unit": "cgw-ga-light-cavalry",
+              "name": "Gallic horse (2)"
+            },
+            {
+              "unit": "cgw-ga-medium-cavalry",
+              "name": "Arvernian horse"
+            }
+          ]
+        }
+      ],
+      "generalBrigade": 2
+    }
+  ]
+}

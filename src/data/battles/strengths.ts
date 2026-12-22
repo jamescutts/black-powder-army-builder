@@ -216,6 +216,59 @@ export const battleStrengths: Record<string, SideStrength[]> = {
     { label: "Epirote", men: "27,000", cavalry: "2,000", extra: "and 24 elephants" },
     { label: "Antigonid and Argive", men: "unknown", extra: "with 1,000 Spartans and Cretans" },
   ],
+  // Caesar's Gallic Wars
+  arar: [
+    { label: "Roman", men: "c. 30,000", extra: "six legions, three of them engaged" },
+    { label: "Helvetian", men: "92,000", extra: "the Tigurini, a quarter of them, engaged" },
+  ],
+  bibracte: [
+    { label: "Roman", men: "30,000", cavalry: "4,000", engaged: true, extra: "of 40,000" },
+    { label: "Helvetian", men: "90,000", extra: "Caesar's count, with 278,000 non-combatants; 12,000–50,000 by modern estimates" },
+  ],
+  vosges: [
+    { label: "Roman", men: "25,000–30,000", extra: "six legions, with cavalry and auxiliaries" },
+    { label: "Germanic", men: "120,000", extra: "Caesar's claim" },
+  ],
+  axona: [
+    { label: "Roman", men: "40,000–45,000", extra: "eight legions, with cavalry and auxiliaries" },
+    { label: "Belgic", men: "at least 50,000", extra: "perhaps the whole Belgic league of 288,000" },
+  ],
+  sabis: [
+    { label: "Roman", men: "30,000–45,000", extra: "eight legions, with auxiliaries and allies" },
+    { label: "Belgic", men: "75,000" },
+  ],
+  "britain-55": [
+    { label: "Roman", men: "7,000–10,000", extra: "legionaries; the cavalry never landed" },
+    { label: "British", men: "unknown" },
+  ],
+  "britain-54": [
+    { label: "Roman", men: "17,500–25,000", cavalry: "2,000" },
+    { label: "British", men: "unknown", extra: "with 4,000 chariots" },
+  ],
+  atuatuca: [
+    { label: "Roman", men: "15 cohorts", extra: "a legion and five cohorts" },
+    { label: "Belgic", men: "unknown" },
+  ],
+  avaricum: [
+    { label: "Roman", men: "30,000–40,000", extra: "25,000–30,000 legionaries" },
+    { label: "Gallic", men: "unknown", extra: "40,000 people in the town, Caesar says" },
+  ],
+  gergovia: [
+    { label: "Roman", men: "20,000–45,000", extra: "Romans, auxiliaries and allies" },
+    { label: "Gallic", men: "30,000", extra: "mostly Arverni" },
+  ],
+  lutetia: [
+    { label: "Roman", men: "four legions", cavalry: "2,000" },
+    { label: "Gallic", men: "unknown" },
+  ],
+  alesia: [
+    { label: "Roman", men: "30,000–50,000", extra: "legionaries, and 10,000 auxiliaries" },
+    { label: "Gallic", men: "70,000–180,000", extra: "by modern estimates, 20,000–80,000 of them besieged; 328,000–470,000 by the ancient sources" },
+  ],
+  uxellodunum: [
+    { label: "Roman", men: "4½ legions", extra: "and cavalry" },
+    { label: "Gallic", men: "over 15,000" },
+  ],
   // The Wars of the Roses
   "st-albans-1455": [
     { label: "Yorkist", men: "3,000–7,000" },

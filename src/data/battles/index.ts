@@ -111,6 +111,19 @@ import beneventum from "./beneventum.json";
 import aous from "./aous.json";
 import sparta from "./sparta.json";
 import argos from "./argos.json";
+import arar from "./arar.json";
+import bibracte from "./bibracte.json";
+import vosges from "./vosges.json";
+import axona from "./axona.json";
+import sabis from "./sabis.json";
+import britain55 from "./britain-55.json";
+import britain54 from "./britain-54.json";
+import atuatuca from "./atuatuca.json";
+import avaricum from "./avaricum.json";
+import gergovia from "./gergovia.json";
+import lutetia from "./lutetia.json";
+import alesia from "./alesia.json";
+import uxellodunum from "./uxellodunum.json";
 import barnet from "./barnet.json";
 import tewkesbury from "./tewkesbury.json";
 import bosworth from "./bosworth.json";
@@ -371,19 +384,6 @@ import {
   tonning1713,
   stralsund1715,
   fredriksten,
-  arar,
-  bibracte,
-  vosges,
-  axona,
-  sabis,
-  britain55,
-  britain54,
-  atuatuca,
-  avaricum,
-  gergovia,
-  lutetia,
-  alesia,
-  uxellodunum,
   alleluia,
   aylesford,
   crayford,
@@ -1046,7 +1046,19 @@ const allBattles: HistoricalBattle[] = [
   sparta as HistoricalBattle,
   argos as HistoricalBattle,
   // Caesar's Gallic Wars
-  arar, bibracte, vosges, axona, sabis, britain55, britain54, atuatuca, avaricum, gergovia, lutetia, alesia, uxellodunum,
+  arar as HistoricalBattle,
+  bibracte as HistoricalBattle,
+  vosges as HistoricalBattle,
+  axona as HistoricalBattle,
+  sabis as HistoricalBattle,
+  britain55 as HistoricalBattle,
+  britain54 as HistoricalBattle,
+  atuatuca as HistoricalBattle,
+  avaricum as HistoricalBattle,
+  gergovia as HistoricalBattle,
+  lutetia as HistoricalBattle,
+  alesia as HistoricalBattle,
+  uxellodunum as HistoricalBattle,
   // Arthurian Britain
   alleluia, aylesford, crayford, pevensey, badon, charford, camlann,
   // The Wars of the Roses
