@@ -104,6 +104,13 @@ import dunbar1650 from "./dunbar-1650.json";
 import inverkeithing from "./inverkeithing.json";
 import worcester1651 from "./worcester-1651.json";
 import towton from "./towton.json";
+import heraclea from "./heraclea.json";
+import asculum from "./asculum.json";
+import lilybaeum from "./lilybaeum.json";
+import beneventum from "./beneventum.json";
+import aous from "./aous.json";
+import sparta from "./sparta.json";
+import argos from "./argos.json";
 import barnet from "./barnet.json";
 import tewkesbury from "./tewkesbury.json";
 import bosworth from "./bosworth.json";
@@ -364,13 +371,6 @@ import {
   tonning1713,
   stralsund1715,
   fredriksten,
-  heraclea,
-  asculum,
-  lilybaeum,
-  beneventum,
-  aous,
-  sparta,
-  argos,
   arar,
   bibracte,
   vosges,
@@ -1038,7 +1038,13 @@ export const eras: (HistoricalEra & { campaigns: HistoricalCampaign[] })[] = all
 // Every battle, in the order fought: those with forces written, and those still to come (planned.ts)
 const allBattles: HistoricalBattle[] = [
   // The Pyrrhic Wars
-  heraclea, asculum, lilybaeum, beneventum, aous, sparta, argos,
+  heraclea as HistoricalBattle,
+  asculum as HistoricalBattle,
+  lilybaeum as HistoricalBattle,
+  beneventum as HistoricalBattle,
+  aous as HistoricalBattle,
+  sparta as HistoricalBattle,
+  argos as HistoricalBattle,
   // Caesar's Gallic Wars
   arar, bibracte, vosges, axona, sabis, britain55, britain54, atuatuca, avaricum, gergovia, lutetia, alesia, uxellodunum,
   // Arthurian Britain

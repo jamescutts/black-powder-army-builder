@@ -1,0 +1,452 @@
+{
+  "id": "asculum",
+  "name": "Asculum",
+  "date": "279 BC",
+  "campaign": "pyrrhic-wars",
+  "art": {
+    "src": "/art/leutemann-battle-of-asculum-960.jpg",
+    "title": "The Battle of Asculum",
+    "artist": "Heinrich Leutemann",
+    "date": "c. 1880",
+    "page": "https://commons.wikimedia.org/wiki/File:Heinrich_Leutemann_-_The_Battle_of_Asculum_279_BC_(engraving).jpg"
+  },
+  "sides": {
+    "Epirote": {
+      "commander": "Pyrrhus"
+    },
+    "Roman": {
+      "commander": "Publius Decius Mus"
+    }
+  },
+  "summary": "Rome refused Pyrrhus's terms, and the next summer he marched into Apulia, where both consuls met him near Asculum with some 40,000 men on each side, or 70,000 foot and 8,000 horse if Dionysius is right. The Romans brought wagons armed against the elephants. On the first day they fought by a river in wooded, broken country where the phalanx could not keep its order; on the second Pyrrhus seized the rough ground first and fought them on the level. The legions hacked at the pikes until the elephants broke through, while the Daunians of Arpi stumbled on his camp and burned it. Pyrrhus held the field, wounded, with 3,505 dead by his own count. Another such victory, Plutarch has him say, and we are ruined.",
+  "sources": [
+    {
+      "label": "Battle of Asculum (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Asculum"
+    }
+  ],
+  "forces": [
+    {
+      "id": "asculum-epirote",
+      "nationId": "pyrrhus-in-italy",
+      "name": "Pyrrhus's Army",
+      "side": "Epirote",
+      "summary": "Pyrrhus's army with its Italian allies come in, drawn up as Dionysius gives it: the Epirote and Ambracian phalanx, the white-shielded Tarentines and the Bruttians and Lucanians on the right; the Thesprotians, Chaonians and the Greek mercenaries in the centre; the Samnites on the left; the horse on both wings, the light troops and elephants behind them, and his agema of picked horse kept back to help wherever the line was hard pressed.",
+      "notes": [
+        "Built on The Pyrrhic Wars' Pyrrhus in Italy list. The units are ours, in the shares the list asks for: one stands for about 2,500 men, a small one for half as many.",
+        "Dionysius gives the whole line but none of its commanders: Pyrrhus is in the centre with his agema, and the rest are ours.",
+        "The elephants and light troops stand behind the wings, on higher ground, as Dionysius has them."
+      ],
+      "brigades": [
+        {
+          "type": "pi-division",
+          "name": "The right",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "An Epirote officer"
+          },
+          "units": [
+            {
+              "unit": "pi-phalangites",
+              "name": "The Epirote and Ambracian phalanx (1)"
+            },
+            {
+              "unit": "pi-phalangites",
+              "name": "The Epirote and Ambracian phalanx (2)"
+            },
+            {
+              "unit": "pi-tarentines",
+              "name": "The white-shielded Tarentines"
+            },
+            {
+              "unit": "pi-lucanians",
+              "name": "The Bruttians"
+            },
+            {
+              "unit": "pi-lucanians",
+              "name": "The Lucanians"
+            },
+            {
+              "unit": "pi-slingers",
+              "name": "Slingers"
+            }
+          ]
+        },
+        {
+          "type": "pi-division",
+          "name": "The centre",
+          "commander": {
+            "variant": "Pyrrhus of Epirus (Leadership 10)",
+            "name": "Pyrrhus"
+          },
+          "units": [
+            {
+              "unit": "pi-macedonian-veterans",
+              "name": "The Macedonians"
+            },
+            {
+              "unit": "pi-epirote-veterans",
+              "name": "The Chaonians"
+            },
+            {
+              "unit": "pi-phalangites",
+              "name": "The Thesprotians"
+            },
+            {
+              "unit": "pi-hoplites",
+              "name": "Aetolian and Acarnanian mercenaries"
+            },
+            {
+              "unit": "pi-greek-light",
+              "name": "Athamanian mercenaries",
+              "options": [
+                "aetolians"
+              ]
+            },
+            {
+              "unit": "pi-heavy-cavalry",
+              "name": "The agema"
+            },
+            {
+              "unit": "pi-archers",
+              "name": "Archers"
+            }
+          ]
+        },
+        {
+          "type": "pi-division",
+          "name": "The left",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "A Samnite general"
+          },
+          "units": [
+            {
+              "unit": "pi-samnites",
+              "name": "The Samnites (1)",
+              "options": [
+                "samnite-pila"
+              ]
+            },
+            {
+              "unit": "pi-samnites",
+              "name": "The Samnites (2)",
+              "options": [
+                "samnite-pila"
+              ]
+            },
+            {
+              "unit": "pi-samnites",
+              "name": "The Samnites (3)",
+              "options": [
+                "samnite-pila"
+              ]
+            },
+            {
+              "unit": "pi-italians",
+              "name": "The Samnite heavy foot"
+            },
+            {
+              "unit": "pi-lucanian-skirmishers",
+              "name": "Samnite skirmishers"
+            }
+          ]
+        },
+        {
+          "type": "pi-division",
+          "name": "The horse of the right",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "A Thessalian officer"
+          },
+          "units": [
+            {
+              "unit": "pi-thessalian-cavalry",
+              "name": "The Thessalian horse"
+            },
+            {
+              "unit": "pi-apulian-cavalry",
+              "name": "Samnite and Bruttian horse"
+            },
+            {
+              "unit": "pi-tarentine-light-cavalry",
+              "name": "Tarentine horse"
+            },
+            {
+              "unit": "pi-elephants",
+              "name": "The elephants of the right"
+            },
+            {
+              "unit": "pi-lucanian-light",
+              "name": "Light troops of the right"
+            }
+          ]
+        },
+        {
+          "type": "pi-division",
+          "name": "The horse of the left",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "An Ambracian officer"
+          },
+          "units": [
+            {
+              "unit": "pi-medium-cavalry",
+              "name": "Ambracian and Macedonian horse"
+            },
+            {
+              "unit": "pi-apulian-cavalry",
+              "name": "Lucanian horse"
+            },
+            {
+              "unit": "pi-tarentine-light-cavalry",
+              "name": "Tarentine and mercenary horse"
+            },
+            {
+              "unit": "pi-elephants",
+              "name": "The elephants of the left"
+            },
+            {
+              "unit": "pi-greek-light",
+              "name": "Light troops of the left"
+            }
+          ]
+        }
+      ],
+      "generalBrigade": 1
+    },
+    {
+      "id": "asculum-roman",
+      "nationId": "republican-roman",
+      "name": "The Consuls' Army",
+      "side": "Roman",
+      "summary": "Both consuls' armies together: four Roman legions, each with an allied legion of Latins, Volsci, Campanians and other allies mingled into its line, the horse on the wings, and 300 wagons fitted with spikes, fire and grapnels to meet the elephants. On the first day it held the broken ground by the river; on the second, drawn onto the level, it was broken by the elephants, while the Daunians from Arpi fell on Pyrrhus's camp and burned it.",
+      "notes": [
+        "Built on The Pyrrhic Wars' Republican Roman list. The units are ours, in the shares the list asks for: one stands for about 2,500 men, a small one for half as many.",
+        "Dionysius has the first and third legions on the right, facing the Epirote phalanx and the Tarentines, the fourth in the centre and the second on the left. Which consul led where is ours.",
+        "The anti-elephant wagons have no place in the list; let the velites with them count as so many skirmishers. The Daunians came on Pyrrhus's camp by chance, along the road to his rear: bring them on there, behind the Epirote line, later in the day."
+      ],
+      "missing": [
+        {
+          "name": "The anti-elephant wagons",
+          "reason": "300 wagons with spikes, braziers and grapnels, which the list has no unit for"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "rr-division",
+          "name": "The first legion",
+          "commander": {
+            "variant": "General (Leadership 9)",
+            "name": "Publius Decius Mus"
+          },
+          "units": [
+            {
+              "unit": "rr-hastati",
+              "name": "First legion: hastati (1)"
+            },
+            {
+              "unit": "rr-hastati",
+              "name": "First legion: hastati (2)"
+            },
+            {
+              "unit": "rr-principes",
+              "name": "First legion: principes (1)"
+            },
+            {
+              "unit": "rr-principes",
+              "name": "First legion: principes (2)"
+            },
+            {
+              "unit": "rr-triarii",
+              "name": "First legion: triarii"
+            },
+            {
+              "unit": "rr-skirmishers",
+              "name": "First legion: velites"
+            },
+            {
+              "unit": "rr-italians",
+              "name": "Its allied legion (1)"
+            },
+            {
+              "unit": "rr-italians",
+              "name": "Its allied legion (2)"
+            },
+            {
+              "unit": "rr-cavalry",
+              "name": "Roman horse of the right",
+              "options": [
+                "equites"
+              ]
+            },
+            {
+              "unit": "rr-cavalry",
+              "name": "Allied horse of the right"
+            }
+          ]
+        },
+        {
+          "type": "rr-division",
+          "name": "The third legion",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "A tribune of the third legion"
+          },
+          "units": [
+            {
+              "unit": "rr-hastati",
+              "name": "Third legion: hastati (1)"
+            },
+            {
+              "unit": "rr-hastati",
+              "name": "Third legion: hastati (2)"
+            },
+            {
+              "unit": "rr-principes",
+              "name": "Third legion: principes (1)"
+            },
+            {
+              "unit": "rr-principes",
+              "name": "Third legion: principes (2)"
+            },
+            {
+              "unit": "rr-triarii",
+              "name": "Third legion: triarii"
+            },
+            {
+              "unit": "rr-skirmishers",
+              "name": "Third legion: velites"
+            },
+            {
+              "unit": "rr-italians",
+              "name": "Its allied legion (1)"
+            },
+            {
+              "unit": "rr-italians",
+              "name": "Its allied legion (2)"
+            }
+          ]
+        },
+        {
+          "type": "rr-division",
+          "name": "The fourth legion",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "A tribune of the fourth legion"
+          },
+          "units": [
+            {
+              "unit": "rr-hastati",
+              "name": "Fourth legion: hastati (1)"
+            },
+            {
+              "unit": "rr-hastati",
+              "name": "Fourth legion: hastati (2)"
+            },
+            {
+              "unit": "rr-principes",
+              "name": "Fourth legion: principes (1)"
+            },
+            {
+              "unit": "rr-principes",
+              "name": "Fourth legion: principes (2)"
+            },
+            {
+              "unit": "rr-triarii",
+              "name": "Fourth legion: triarii"
+            },
+            {
+              "unit": "rr-skirmishers",
+              "name": "Fourth legion: velites"
+            },
+            {
+              "unit": "rr-campanians",
+              "name": "Campanians of its allied legion"
+            },
+            {
+              "unit": "rr-italians",
+              "name": "Its allied legion"
+            }
+          ]
+        },
+        {
+          "type": "rr-division",
+          "name": "The second legion",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "Publius Sulpicius Saverrio"
+          },
+          "units": [
+            {
+              "unit": "rr-hastati",
+              "name": "Second legion: hastati (1)"
+            },
+            {
+              "unit": "rr-hastati",
+              "name": "Second legion: hastati (2)"
+            },
+            {
+              "unit": "rr-principes",
+              "name": "Second legion: principes (1)"
+            },
+            {
+              "unit": "rr-principes",
+              "name": "Second legion: principes (2)"
+            },
+            {
+              "unit": "rr-triarii",
+              "name": "Second legion: triarii"
+            },
+            {
+              "unit": "rr-skirmishers",
+              "name": "Second legion: velites"
+            },
+            {
+              "unit": "rr-italians",
+              "name": "Its allied legion (1)"
+            },
+            {
+              "unit": "rr-italians",
+              "name": "Its allied legion (2)"
+            },
+            {
+              "unit": "rr-cavalry",
+              "name": "Roman horse of the left"
+            },
+            {
+              "unit": "rr-cavalry",
+              "name": "Allied horse of the left"
+            }
+          ]
+        },
+        {
+          "type": "rr-division",
+          "name": "The Daunians from Arpi",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "A Daunian chief"
+          },
+          "units": [
+            {
+              "unit": "rr-italians",
+              "name": "Daunian foot (1)"
+            },
+            {
+              "unit": "rr-italians",
+              "name": "Daunian foot (2)"
+            },
+            {
+              "unit": "rr-italian-light-cavalry",
+              "name": "Daunian horse (1)"
+            },
+            {
+              "unit": "rr-italian-light-cavalry",
+              "name": "Daunian horse (2)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

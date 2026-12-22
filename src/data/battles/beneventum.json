@@ -1,0 +1,246 @@
+{
+  "id": "beneventum",
+  "name": "Beneventum",
+  "date": "275 BC",
+  "campaign": "pyrrhic-wars",
+  "sides": {
+    "Roman": {
+      "commander": "Manius Curius Dentatus"
+    },
+    "Epirote": {
+      "commander": "Pyrrhus"
+    }
+  },
+  "summary": "In three years away in Sicily Pyrrhus's Italian allies had been beaten again and again, and when he came back few of the Samnites would join him. He split his army, sending half to hold off the consul Lentulus in Lucania, and with the rest marched by night against Manius Curius, encamped near Maleventum, hoping to fall on him before the consuls could join. The march went astray through woods and crags; at dawn his tired men came down the heights in full view. Curius fell on the vanguard and took some elephants, then fought on the plain; driven back to his camp by the elephants, his men turned them with javelins, and a wounded calf set the herd stampeding through Pyrrhus's ranks. Pyrrhus fell back to Tarentum and sailed for Epirus.",
+  "sources": [
+    {
+      "label": "Battle of Beneventum (275 BC) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Beneventum_(275_BC)"
+    }
+  ],
+  "forces": [
+    {
+      "id": "beneventum-roman",
+      "nationId": "republican-roman",
+      "name": "Curius's Army",
+      "side": "Roman",
+      "summary": "The consul Manius Curius Dentatus's army, encamped near Maleventum and waiting for his colleague. It came out and fell on Pyrrhus's tired vanguard, took some of his elephants, and followed him down onto the level; when the elephants drove it back to its camp, the guards on the rampart came down and turned them with javelins back through Pyrrhus's ranks.",
+      "notes": [
+        "Built on The Pyrrhic Wars' Republican Roman list. The units are ours, in the shares the list asks for: one stands for about 1,500 men, a small one for half as many.",
+        "The camp guard stand on the rampart until the elephants come near it, as Plutarch tells."
+      ],
+      "brigades": [
+        {
+          "type": "rr-division",
+          "name": "The first legion",
+          "commander": {
+            "variant": "General (Leadership 9)",
+            "name": "Manius Curius Dentatus"
+          },
+          "units": [
+            {
+              "unit": "rr-hastati",
+              "name": "First legion: hastati (1)"
+            },
+            {
+              "unit": "rr-hastati",
+              "name": "First legion: hastati (2)"
+            },
+            {
+              "unit": "rr-principes",
+              "name": "First legion: principes (1)"
+            },
+            {
+              "unit": "rr-principes",
+              "name": "First legion: principes (2)"
+            },
+            {
+              "unit": "rr-triarii",
+              "name": "First legion: triarii"
+            },
+            {
+              "unit": "rr-skirmishers",
+              "name": "First legion: velites"
+            }
+          ]
+        },
+        {
+          "type": "rr-division",
+          "name": "The second legion",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "A tribune of the second legion"
+          },
+          "units": [
+            {
+              "unit": "rr-hastati",
+              "name": "Second legion: hastati (1)"
+            },
+            {
+              "unit": "rr-hastati",
+              "name": "Second legion: hastati (2)"
+            },
+            {
+              "unit": "rr-principes",
+              "name": "Second legion: principes (1)"
+            },
+            {
+              "unit": "rr-principes",
+              "name": "Second legion: principes (2)"
+            },
+            {
+              "unit": "rr-triarii",
+              "name": "Second legion: triarii"
+            },
+            {
+              "unit": "rr-skirmishers",
+              "name": "Second legion: velites"
+            }
+          ]
+        },
+        {
+          "type": "rr-division",
+          "name": "The allies",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "The prefect of the allies"
+          },
+          "units": [
+            {
+              "unit": "rr-italians",
+              "name": "The allies (1)"
+            },
+            {
+              "unit": "rr-italians",
+              "name": "The allies (2)"
+            },
+            {
+              "unit": "rr-italians",
+              "name": "The allies (3)"
+            },
+            {
+              "unit": "rr-levy-light",
+              "name": "The camp guard"
+            },
+            {
+              "unit": "rr-cavalry",
+              "name": "Roman horse"
+            },
+            {
+              "unit": "rr-italian-light-cavalry",
+              "name": "Allied light horse"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beneventum-epirote",
+      "nationId": "pyrrhus-in-italy",
+      "name": "Pyrrhus's Army",
+      "side": "Epirote",
+      "summary": "The half of his army Pyrrhus led against Curius, the rest sent to hold off the other consul in Lucania. Few Samnites came in; his Epirotes and Tarentines marched all night by goat-paths through the woods to fall on the Roman camp, lost their way and their torches, and came down from the heights at dawn in full view, worn out.",
+      "notes": [
+        "Built on The Pyrrhic Wars' Pyrrhus in Italy list. The units are ours, in the shares the list asks for: one stands for about 1,500 men, a small one for half as many.",
+        "The night march has tired the whole army: give its units a lower Stamina, or let the Romans move first, as you please.",
+        "Helenus, who stayed to hold Tarentum after the battle, leads the vanguard here; Milon, its other commander, the phalanx."
+      ],
+      "brigades": [
+        {
+          "type": "pi-division",
+          "name": "The king's division",
+          "commander": {
+            "variant": "Pyrrhus of Epirus (Leadership 10)",
+            "name": "Pyrrhus"
+          },
+          "units": [
+            {
+              "unit": "pi-heavy-cavalry",
+              "name": "The agema"
+            },
+            {
+              "unit": "pi-medium-cavalry",
+              "name": "The Epirote horse"
+            },
+            {
+              "unit": "pi-epirote-veterans",
+              "name": "The Chaonians"
+            },
+            {
+              "unit": "pi-phalangites",
+              "name": "The Epirote phalanx (1)"
+            },
+            {
+              "unit": "pi-phalangites",
+              "name": "The Epirote phalanx (2)"
+            },
+            {
+              "unit": "pi-archers",
+              "name": "Archers"
+            }
+          ]
+        },
+        {
+          "type": "pi-division",
+          "name": "The phalanx",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "Milon"
+          },
+          "units": [
+            {
+              "unit": "pi-phalangites",
+              "name": "The Epirote phalanx"
+            },
+            {
+              "unit": "pi-tarentines",
+              "name": "The Tarentine phalanx (1)"
+            },
+            {
+              "unit": "pi-tarentines",
+              "name": "The Tarentine phalanx (2)"
+            },
+            {
+              "unit": "pi-hoplites",
+              "name": "Greek mercenaries"
+            },
+            {
+              "unit": "pi-slingers",
+              "name": "Slingers"
+            }
+          ]
+        },
+        {
+          "type": "pi-division",
+          "name": "The vanguard",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "Helenus, the king's son"
+          },
+          "units": [
+            {
+              "unit": "pi-elephants",
+              "name": "The elephants"
+            },
+            {
+              "unit": "pi-greek-light",
+              "name": "Greek light infantry"
+            },
+            {
+              "unit": "pi-lucanian-light",
+              "name": "Lucanian and Bruttian light infantry"
+            },
+            {
+              "unit": "pi-samnites",
+              "name": "The few Samnites"
+            },
+            {
+              "unit": "pi-tarentine-light-cavalry",
+              "name": "Tarentine horse"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "id": "aous",
+  "name": "Aous",
+  "date": "274 BC",
+  "campaign": "pyrrhic-wars",
+  "sides": {
+    "Epirote": {
+      "commander": "Pyrrhus"
+    },
+    "Antigonid": {
+      "commander": "Antigonus II Gonatas"
+    }
+  },
+  "summary": "Pyrrhus came home from Italy with little money and some 8,000 foot and 500 horse, and, with Gallic mercenaries, invaded Macedon, where Antigonus Gonatas had made himself king while he was away. What began as a raid grew as Macedonian towns opened their gates and 2,000 of Antigonus's soldiers came over. Antigonus marched against him and was caught in a narrow gorge by the Aous. Pyrrhus destroyed his rearguard, and after a hard fight the Gauls guarding his elephants surrendered them; the Macedonian phalanx then went over to Pyrrhus. Antigonus fled to the coast, and Pyrrhus was king of Macedon again, until his Gauls plundered the royal tombs at Aegae.",
+  "sources": [
+    {
+      "label": "Battle of the Aous (274 BC) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Aous_(274_BC)"
+    }
+  ],
+  "forces": [
+    {
+      "id": "aous-epirote",
+      "nationId": "late-pyrrhic",
+      "name": "Pyrrhus's Army",
+      "side": "Epirote",
+      "summary": "The 8,000 foot and 500 horse Pyrrhus brought home from Italy, with the Gallic mercenaries he hired for a raid into Macedon and the Macedonian soldiers who had already come over to him. In the narrows of the Aous it fell on Antigonus's rearguard, overcame his Gauls and took his elephants, then offered the Macedonian phalanx terms.",
+      "notes": [
+        "Built on The Pyrrhic Wars' Late Pyrrhic list. The units are ours, in the shares the list asks for: one stands for about 1,000 men, a small one for half as many.",
+        "The phalanx is the veterans of Italy, with the Veterans upgrade."
+      ],
+      "brigades": [
+        {
+          "type": "lp-division",
+          "name": "The king's division",
+          "commander": {
+            "variant": "Pyrrhus of Epirus (Leadership 10)",
+            "name": "Pyrrhus"
+          },
+          "units": [
+            {
+              "unit": "lp-heavy-cavalry",
+              "name": "The agema"
+            },
+            {
+              "unit": "lp-phalangites",
+              "name": "The Epirote phalanx (1)",
+              "options": [
+                "veterans"
+              ]
+            },
+            {
+              "unit": "lp-phalangites",
+              "name": "The Epirote phalanx (2)",
+              "options": [
+                "veterans"
+              ]
+            },
+            {
+              "unit": "lp-hoplites",
+              "name": "Greek mercenaries"
+            },
+            {
+              "unit": "lp-archers",
+              "name": "Archers"
+            }
+          ]
+        },
+        {
+          "type": "lp-division",
+          "name": "The Gauls",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "A Gallic chief"
+          },
+          "units": [
+            {
+              "unit": "lp-galatians",
+              "name": "Gallic mercenaries (1)"
+            },
+            {
+              "unit": "lp-galatians",
+              "name": "Gallic mercenaries (2)"
+            },
+            {
+              "unit": "lp-galatians",
+              "name": "Gallic mercenaries (3)"
+            },
+            {
+              "unit": "lp-thureophoroi",
+              "name": "Aetolian mercenaries"
+            }
+          ]
+        },
+        {
+          "type": "lp-division",
+          "name": "The rest of the foot",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "Ptolemy, the king's son"
+          },
+          "units": [
+            {
+              "unit": "lp-phalangites",
+              "name": "Macedonians come over to Pyrrhus"
+            },
+            {
+              "unit": "lp-thureophoroi",
+              "name": "Acarnanian mercenaries"
+            },
+            {
+              "unit": "lp-peltasts",
+              "name": "Epirote light infantry"
+            },
+            {
+              "unit": "lp-illyrians",
+              "name": "Illyrians"
+            },
+            {
+              "unit": "lp-elephants",
+              "name": "The elephants"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aous-antigonid",
+      "nationId": "antigonid",
+      "name": "Antigonus's Army",
+      "side": "Antigonid",
+      "summary": "The army of Antigonus Gonatas, king of Macedon for three years, marching to meet the invader. Caught strung out in a narrow gorge, its rearguard was destroyed and the Gauls guarding its elephants fought to the last; the phalanx, seeing the elephants taken, went over to Pyrrhus, and Antigonus escaped only by hiding who he was.",
+      "notes": [
+        "Built on The Pyrrhic Wars' Antigonid list. The units are ours, in the shares the list asks for: one stands for about 1,000 men, a small one for half as many.",
+        "Plutarch tells that the Gauls guarding the elephants fought to the last; let them, and the elephants, be taken when their division breaks, and the phalanx test its morale as soon as they are."
+      ],
+      "brigades": [
+        {
+          "type": "an-division",
+          "name": "The rearguard",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "A Macedonian officer"
+          },
+          "units": [
+            {
+              "unit": "an-thureophoroi",
+              "name": "Thracian thureophoroi"
+            },
+            {
+              "unit": "an-peltasts",
+              "name": "Peltasts"
+            },
+            {
+              "unit": "an-thracians",
+              "name": "Thracians with the rhomphaia"
+            },
+            {
+              "unit": "an-illyrians",
+              "name": "Illyrians"
+            },
+            {
+              "unit": "an-light-cavalry",
+              "name": "Thracian horse"
+            },
+            {
+              "unit": "an-skirmishers",
+              "name": "Skirmishers"
+            }
+          ]
+        },
+        {
+          "type": "an-division",
+          "name": "The Gauls and the elephants",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "A Gallic chief"
+          },
+          "units": [
+            {
+              "unit": "an-galatians",
+              "name": "The Gallic guard of the elephants (1)"
+            },
+            {
+              "unit": "an-galatians",
+              "name": "The Gallic guard of the elephants (2)"
+            },
+            {
+              "unit": "an-galatians",
+              "name": "The Gallic guard of the elephants (3)"
+            },
+            {
+              "unit": "an-galatians",
+              "name": "The Gallic guard of the elephants (4)"
+            },
+            {
+              "unit": "an-elephants",
+              "name": "The elephants"
+            }
+          ]
+        },
+        {
+          "type": "an-division",
+          "name": "The phalanx",
+          "commander": {
+            "variant": "General (Leadership 9)",
+            "name": "Antigonus Gonatas"
+          },
+          "units": [
+            {
+              "unit": "an-phalangites",
+              "name": "The peltastoi",
+              "options": [
+                "peltastoi"
+              ]
+            },
+            {
+              "unit": "an-phalangites",
+              "name": "The Macedonian phalanx (1)"
+            },
+            {
+              "unit": "an-phalangites",
+              "name": "The Macedonian phalanx (2)"
+            },
+            {
+              "unit": "an-hoplites",
+              "name": "Greek hoplites"
+            },
+            {
+              "unit": "an-heavy-cavalry",
+              "name": "The Companions"
+            }
+          ]
+        }
+      ],
+      "generalBrigade": 2
+    }
+  ]
+}

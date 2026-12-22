@@ -1,0 +1,258 @@
+{
+  "id": "sparta",
+  "name": "Sparta",
+  "date": "272 BC",
+  "campaign": "pyrrhic-wars",
+  "art": {
+    "src": "/art/topino-lebrun-siege-of-sparta-960.jpg",
+    "title": "The Siege of Sparta by Pyrrhus",
+    "artist": "François Topino-Lebrun",
+    "date": "1799–1800",
+    "page": "https://commons.wikimedia.org/wiki/File:The-Siege-Of-Sparta-By-Pyrrhus-319-272-Bc-1799-1800.jpg"
+  },
+  "sides": {
+    "Epirote": {
+      "commander": "Pyrrhus"
+    },
+    "Spartan": {
+      "commander": "Areus I"
+    }
+  },
+  "summary": "Master of most of Macedon, Pyrrhus turned south when the Spartan exile Cleonymus asked him to put him on the throne. Sparta's king Areus was away in Crete with most of its army, and Pyrrhus, arriving in the evening, put off his attack to the morning. In the night the Spartans, women and old men among them, dug a trench across his path with wagons sunk at either end. On the first day Pyrrhus's son Ptolemy led the Gauls round the wagons, but Acrotatus took them in the rear and drove them back into the trench; on the second Pyrrhus himself got over it and into the city, until his horse was speared under him. Then Antigonus's mercenaries and Areus came in, and Pyrrhus gave up the siege. Ptolemy was killed in the retreat.",
+  "sources": [
+    {
+      "label": "Siege of Sparta (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Sparta"
+    }
+  ],
+  "forces": [
+    {
+      "id": "sparta-epirote",
+      "nationId": "late-pyrrhic",
+      "name": "Pyrrhus's Army",
+      "side": "Epirote",
+      "summary": "The army Pyrrhus raised from his Epirote garrisons, his Gallic mercenaries and the men he had brought back from Italy: 25,000 foot, 2,000 horse and 24 elephants, invited into the Peloponnese by the Spartan exile Cleonymus. It camped before Sparta for the night rather than turn the Gauls loose in the dark, and woke to find a trench across its path.",
+      "notes": [
+        "Built on The Pyrrhic Wars' Late Pyrrhic list. The units are ours, in the shares the list asks for: one stands for about 1,700 men, a small one for half as many.",
+        "Ptolemy led the Gauls and Chaonians round the end of the trench on the first day; Pyrrhus himself rode over it with his companions on the second, and was thrown when his horse was speared. Helenus, his younger son, has the elephants, which the trench and the buried wagons kept out of the fight."
+      ],
+      "brigades": [
+        {
+          "type": "lp-division",
+          "name": "The king's division",
+          "commander": {
+            "variant": "Pyrrhus of Epirus (Leadership 10)",
+            "name": "Pyrrhus"
+          },
+          "units": [
+            {
+              "unit": "lp-heavy-cavalry",
+              "name": "The king's companions"
+            },
+            {
+              "unit": "lp-phalangites",
+              "name": "The Epirote phalanx (1)"
+            },
+            {
+              "unit": "lp-phalangites",
+              "name": "The Epirote phalanx (2)"
+            },
+            {
+              "unit": "lp-hoplites",
+              "name": "Greek mercenaries"
+            }
+          ]
+        },
+        {
+          "type": "lp-division",
+          "name": "The Gauls and the Chaonians",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "Ptolemy, the king's son"
+          },
+          "units": [
+            {
+              "unit": "lp-galatians",
+              "name": "The Gauls (1)"
+            },
+            {
+              "unit": "lp-galatians",
+              "name": "The Gauls (2)"
+            },
+            {
+              "unit": "lp-galatians",
+              "name": "The Gauls (3)"
+            },
+            {
+              "unit": "lp-phalangites",
+              "name": "The picked Chaonians",
+              "options": [
+                "veterans"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lp-division",
+          "name": "The Molossians",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "A Molossian officer"
+          },
+          "units": [
+            {
+              "unit": "lp-medium-cavalry",
+              "name": "The Molossian horse"
+            },
+            {
+              "unit": "lp-thureophoroi",
+              "name": "Aetolian thureophoroi"
+            },
+            {
+              "unit": "lp-peltasts",
+              "name": "Peltasts"
+            },
+            {
+              "unit": "lp-illyrians",
+              "name": "Illyrians"
+            }
+          ]
+        },
+        {
+          "type": "lp-division",
+          "name": "The elephants",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "Helenus, the king's son"
+          },
+          "units": [
+            {
+              "unit": "lp-elephants",
+              "name": "The elephants (1)"
+            },
+            {
+              "unit": "lp-elephants",
+              "name": "The elephants (2)"
+            },
+            {
+              "unit": "lp-galatians",
+              "name": "Gauls with the elephants (1)"
+            },
+            {
+              "unit": "lp-galatians",
+              "name": "Gauls with the elephants (2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sparta-spartan",
+      "nationId": "magna-graecia",
+      "name": "The Defenders of Sparta",
+      "side": "Spartan",
+      "flag": "/flags/sparta-lambda.svg",
+      "summary": "The few left in Sparta with the king away in Crete: young men, perioikoi and helots under the crown prince Acrotatus, with women and old men digging the trench and carrying missiles to them. On the second day Antigonus's mercenaries came from Corinth under Ameinias the Phocian, and then King Areus with 2,000 men back from Crete.",
+      "notes": [
+        "Built on The Pyrrhic Wars' Magna Graecia list. The units are ours, in the shares the list asks for: one stands for about 500 men, a small one for half as many.",
+        "The book has no list for Sparta: it is built on Magna Graecia's, the nearest, for the Greek cities of Italy, which fought in the same way. The Spartiates are its Tyrant Guard.",
+        "The defenders were few, so their units stand for fewer men than Pyrrhus's. Only Acrotatus's division is there at the start, behind its trench with wagons sunk at either end; Ameinias's and Areus's come on later, Areus's last."
+      ],
+      "missing": [
+        {
+          "name": "The trench",
+          "reason": "800 feet long, six deep and nine wide, with wagons buried at either end against the elephants: lay it out across the table"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "mg-division",
+          "name": "The trench",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "Acrotatus"
+          },
+          "units": [
+            {
+              "unit": "mg-citizen-hoplites",
+              "name": "Spartan youths (1)"
+            },
+            {
+              "unit": "mg-citizen-hoplites",
+              "name": "Spartan youths (2)"
+            },
+            {
+              "unit": "mg-levied-citizens",
+              "name": "The perioikoi"
+            },
+            {
+              "unit": "mg-light-infantry",
+              "name": "Helots"
+            },
+            {
+              "unit": "mg-skirmishers",
+              "name": "Old men and women with missiles"
+            }
+          ]
+        },
+        {
+          "type": "mg-division",
+          "name": "Antigonus's mercenaries",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "Ameinias the Phocian"
+          },
+          "units": [
+            {
+              "unit": "mg-hoplites",
+              "name": "Mercenary hoplites (1)"
+            },
+            {
+              "unit": "mg-hoplites",
+              "name": "Mercenary hoplites (2)"
+            },
+            {
+              "unit": "mg-light-infantry",
+              "name": "Mercenary light infantry"
+            },
+            {
+              "unit": "mg-medium-cavalry",
+              "name": "Mercenary horse"
+            }
+          ]
+        },
+        {
+          "type": "mg-division",
+          "name": "The army from Crete",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "Areus I"
+          },
+          "units": [
+            {
+              "unit": "mg-tyrant-guard",
+              "name": "The Spartiates"
+            },
+            {
+              "unit": "mg-citizen-hoplites",
+              "name": "Spartan hoplites (1)"
+            },
+            {
+              "unit": "mg-citizen-hoplites",
+              "name": "Spartan hoplites (2)"
+            },
+            {
+              "unit": "mg-light-infantry-small",
+              "name": "Light infantry"
+            },
+            {
+              "unit": "mg-archers",
+              "name": "Cretan archers"
+            }
+          ]
+        }
+      ],
+      "generalBrigade": 2
+    }
+  ]
+}

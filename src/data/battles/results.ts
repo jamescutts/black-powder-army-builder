@@ -53,6 +53,14 @@ export const battleResults: Record<string, BattleResult> = {
   philiphaugh: win("Covenanter"),
   "marston-moor": win("Allied"),
   naseby: win("Parliamentarian"),
+  // The Pyrrhic Wars
+  heraclea: win("Epirote"),
+  asculum: win("Epirote", "a Pyrrhic victory"),
+  lilybaeum: win("Carthaginian"),
+  beneventum: draw("Inconclusive", "a Roman strategic victory: Pyrrhus left Italy"),
+  aous: win("Epirote"),
+  sparta: win("Spartan", "with Antigonus's mercenaries"),
+  argos: win("Antigonid and Argive", "Pyrrhus killed"),
   // The Wars of the Roses
   "st-albans-1455": win("Yorkist"),
   "blore-heath": win("Yorkist"),

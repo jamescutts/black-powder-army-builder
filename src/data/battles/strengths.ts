@@ -187,6 +187,35 @@ export const battleStrengths: Record<string, SideStrength[]> = {
     { label: "Royalist", men: "7,400" },
     { label: "Parliamentarian", men: "13,676" },
   ],
+  // The Pyrrhic Wars
+  heraclea: [
+    { label: "Epirote", men: "c. 35,000", cavalry: "4,000", extra: "and 20 elephants" },
+    { label: "Roman", men: "at least 42,400", cavalry: "2,400" },
+  ],
+  asculum: [
+    { label: "Roman", men: "c. 40,000", extra: "78,000 by Dionysius; and 4,400 Apulian allies" },
+    { label: "Epirote", men: "c. 40,000", extra: "78,000 by Dionysius; and 19 elephants" },
+  ],
+  lilybaeum: [
+    { label: "Epirote", men: "unknown" },
+    { label: "Carthaginian", men: "unknown" },
+  ],
+  beneventum: [
+    { label: "Roman", men: "20,000–25,000", extra: "modern estimates" },
+    { label: "Epirote", men: "20,000–40,000", extra: "and at least 10 elephants" },
+  ],
+  aous: [
+    { label: "Epirote", men: "8,500", cavalry: "500", extra: "and Gallic mercenaries" },
+    { label: "Antigonid", men: "unknown" },
+  ],
+  sparta: [
+    { label: "Epirote", men: "27,000", extra: "and 24 elephants" },
+    { label: "Spartan", men: "2,000", extra: "and Areus's 2,000 and Antigonus's mercenaries later" },
+  ],
+  argos: [
+    { label: "Epirote", men: "27,000", cavalry: "2,000", extra: "and 24 elephants" },
+    { label: "Antigonid and Argive", men: "unknown", extra: "with 1,000 Spartans and Cretans" },
+  ],
   // The Wars of the Roses
   "st-albans-1455": [
     { label: "Yorkist", men: "3,000–7,000" },

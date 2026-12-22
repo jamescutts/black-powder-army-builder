@@ -1,0 +1,275 @@
+{
+  "id": "lilybaeum",
+  "name": "Siege of Lilybaeum",
+  "date": "277–276 BC",
+  "campaign": "pyrrhic-wars",
+  "sides": {
+    "Epirote": {
+      "commander": "Pyrrhus"
+    },
+    "Carthaginian": {
+      "commander": "unknown"
+    }
+  },
+  "summary": "From Tarentum Pyrrhus crossed to Sicily, called in by the Greek cities against Carthage. He relieved Syracuse, was proclaimed king of Sicily, and in a single campaign took the Carthaginian towns one after another, even Eryx, their strongest fortress. Only Lilybaeum, on the island's western cape, held out, fed and reinforced from the sea. Carthage offered him all of Sicily but that city, money and ships; the Sicilian Greeks would have none of it, and Pyrrhus laid siege. For two months his assaults failed against its walls and engines, and he gave it up, planning instead to build a fleet and carry the war to Africa. The levies of men and money that called for turned the Sicilians against him, and in 276 BC he went back to Italy.",
+  "sources": [
+    {
+      "label": "Siege of Lilybaeum (c. 277 BC) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Lilybaeum_(c._277_BC)"
+    }
+  ],
+  "forces": [
+    {
+      "id": "lilybaeum-epirote",
+      "nationId": "sicilian-pyrrhic",
+      "name": "Pyrrhus's Army in Sicily",
+      "side": "Epirote",
+      "summary": "The army that had swept the Carthaginians from Sicily, its Epirote core joined by the Syracusans and the other Sicilian Greeks and by the mercenaries they paid for, with engines brought up against the walls. For two months it assaulted Lilybaeum, and could not take a city fed and reinforced from the sea.",
+      "notes": [
+        "Built on The Pyrrhic Wars' Sicilian Pyrrhic list. The units are ours, in the shares the list asks for: one stands for about 1,500 men, a small one for half as many.",
+        "Sosistratus and Thoenon, who had held Syracuse against the Carthaginians, brought the city over to Pyrrhus; here they lead the Sicilian Greeks and the mercenaries. Pyrrhus had Thoenon put to death the next year.",
+        "A siege: the Carthaginians stand behind Lilybaeum's walls, and the Greeks must take them."
+      ],
+      "brigades": [
+        {
+          "type": "sp-division",
+          "name": "The Epirotes",
+          "commander": {
+            "variant": "Pyrrhus of Epirus (Leadership 10)",
+            "name": "Pyrrhus"
+          },
+          "units": [
+            {
+              "unit": "sp-macedonian-veterans",
+              "name": "The Macedonians"
+            },
+            {
+              "unit": "sp-epirote-veterans",
+              "name": "The Chaonians"
+            },
+            {
+              "unit": "sp-phalangites",
+              "name": "The Epirote phalanx (1)"
+            },
+            {
+              "unit": "sp-phalangites",
+              "name": "The Epirote phalanx (2)"
+            },
+            {
+              "unit": "sp-elephants",
+              "name": "The elephants"
+            },
+            {
+              "unit": "sp-archers",
+              "name": "Archers"
+            }
+          ]
+        },
+        {
+          "type": "sp-division",
+          "name": "The Syracusans",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "Sosistratus"
+          },
+          "units": [
+            {
+              "unit": "sp-syracusans",
+              "name": "Syracusan hoplites (1)"
+            },
+            {
+              "unit": "sp-syracusans",
+              "name": "Syracusan hoplites (2)"
+            },
+            {
+              "unit": "sp-citizen-hoplites",
+              "name": "Hoplites of Acragas and the other cities"
+            },
+            {
+              "unit": "sp-italian-light",
+              "name": "Sicilian light infantry"
+            },
+            {
+              "unit": "sp-slingers",
+              "name": "Slingers"
+            }
+          ]
+        },
+        {
+          "type": "sp-division",
+          "name": "The mercenaries",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "Thoenon"
+          },
+          "units": [
+            {
+              "unit": "sp-hoplites",
+              "name": "Greek mercenaries (1)",
+              "options": [
+                "peloponnesians"
+              ]
+            },
+            {
+              "unit": "sp-hoplites",
+              "name": "Greek mercenaries (2)",
+              "options": [
+                "peloponnesians"
+              ]
+            },
+            {
+              "unit": "sp-italians",
+              "name": "Mamertine and Campanian mercenaries"
+            },
+            {
+              "unit": "sp-italian-light",
+              "name": "Samnite mercenaries",
+              "options": [
+                "samnites"
+              ]
+            },
+            {
+              "unit": "sp-italian-light",
+              "name": "Italian light infantry"
+            }
+          ]
+        },
+        {
+          "type": "sp-division",
+          "name": "The siege train",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "An engineer"
+          },
+          "units": [
+            {
+              "unit": "sp-onagers",
+              "name": "The stone-throwers"
+            },
+            {
+              "unit": "sp-gastraphetes",
+              "name": "The belly-bows"
+            },
+            {
+              "unit": "sp-italian-light",
+              "name": "Workmen and their guard (1)"
+            },
+            {
+              "unit": "sp-italian-light",
+              "name": "Workmen and their guard (2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lilybaeum-carthaginian",
+      "nationId": "carthaginian",
+      "name": "The Garrison of Lilybaeum",
+      "side": "Carthaginian",
+      "summary": "Carthage's last hold in Sicily, its citizens and the Libyans of its garrison reinforced from Africa by sea, with corn, a large force of mercenaries, and engines and missiles enough to make the walls too costly to storm.",
+      "notes": [
+        "Built on The Pyrrhic Wars' Carthaginian list. The units are ours, in the shares the list asks for: one stands for about 1,500 men, a small one for half as many.",
+        "No source names the city's commander. Diodorus says the Carthaginians brought over many soldiers and engines of war by sea; the list has no artillery, so the walls themselves must stand for them."
+      ],
+      "missing": [
+        {
+          "name": "The engines on the walls",
+          "reason": "the stone-throwers and bolt-shooters brought from Carthage, which the list has no unit for"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "ca-division",
+          "name": "The garrison",
+          "commander": {
+            "variant": "Mercenary Strategos (Leadership 9)",
+            "name": "The commander of Lilybaeum"
+          },
+          "units": [
+            {
+              "unit": "ca-citizens",
+              "name": "Carthaginian citizens (1)"
+            },
+            {
+              "unit": "ca-citizens",
+              "name": "Carthaginian citizens (2)"
+            },
+            {
+              "unit": "ca-libyans",
+              "name": "Libyan spearmen (1)"
+            },
+            {
+              "unit": "ca-libyans",
+              "name": "Libyan spearmen (2)"
+            },
+            {
+              "unit": "ca-slingers",
+              "name": "Balearic slingers"
+            }
+          ]
+        },
+        {
+          "type": "ca-division",
+          "name": "The relief from Africa",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "A Carthaginian officer"
+          },
+          "units": [
+            {
+              "unit": "ca-libyans",
+              "name": "Libyans from Africa (1)"
+            },
+            {
+              "unit": "ca-libyans",
+              "name": "Libyans from Africa (2)"
+            },
+            {
+              "unit": "ca-hoplites",
+              "name": "Greek mercenaries"
+            },
+            {
+              "unit": "ca-scutarii",
+              "name": "Spanish mercenaries"
+            },
+            {
+              "unit": "ca-archers",
+              "name": "Sardinian skirmishers"
+            }
+          ]
+        },
+        {
+          "type": "ca-division",
+          "name": "The mercenaries",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "A mercenary captain"
+          },
+          "units": [
+            {
+              "unit": "ca-islanders",
+              "name": "Corsicans and Sardinians (1)"
+            },
+            {
+              "unit": "ca-islanders",
+              "name": "Corsicans and Sardinians (2)"
+            },
+            {
+              "unit": "ca-ligurians",
+              "name": "Ligurians"
+            },
+            {
+              "unit": "ca-celtiberians",
+              "name": "Celtiberians"
+            },
+            {
+              "unit": "ca-skirmishers",
+              "name": "Skirmishers"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

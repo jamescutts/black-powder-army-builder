@@ -643,25 +643,7 @@ export const fredriksten = planned("fredriksten", "Siege of Fredriksten", "11 De
 fredriksten.art = { src: "/art/cederstrom-karl-xiis-likfard-960.jpg", title: "Bringing Home the Body of King Karl XII of Sweden", artist: "Gustaf Cederström", date: "1884", page: C + "Bringing_Home_the_Body_of_King_Karl_XII_of_Sweden_(Gustaf_Cederstr%C3%B6m)_-_Nationalmuseum_-_18366.tif" };
 
 // Hail Caesar's campaigns: their battles, to come, with forces on the supplements' lists. Ancient dates are BC, and
-// some of the Pyrrhic and Gallic years and most of the Arthurian ones are the chroniclers', not certain
-
-// The Pyrrhic Wars (The Pyrrhic Wars)
-const PYR = "pyrrhic-wars";
-
-export const heraclea = planned("heraclea", "Heraclea", "280 BC", PYR,
-  "Pyrrhus met the consul Laevinus on the river Siris, near Tarentum's colony of Heraclea. The legions crossed, and the fight swayed back and forth seven times until Pyrrhus loosed his elephants, beasts the Romans had never seen, and their horse broke. Rome lost some 7,000 men, but Pyrrhus lost several thousand of his veterans too.");
-export const asculum = planned("asculum", "Asculum", "279 BC", PYR,
-  "Two days' fighting in rough, wooded country in Apulia: on the first the Romans held the broken ground against the phalanx, on the second Pyrrhus drew them onto the level and broke them with his elephants. It was so dear a victory, Plutarch says, that he told a friend another like it would ruin him.");
-export const lilybaeum = planned("lilybaeum", "Siege of Lilybaeum", "277–276 BC", PYR,
-  "Called to Sicily by the Greek cities, Pyrrhus swept the Carthaginians from the island but for Lilybaeum, their fortress on the western cape, supplied by sea. After two months of failed assaults he gave the siege up, and with it the Sicilian Greeks' goodwill.");
-export const beneventum = planned("beneventum", "Beneventum", "275 BC", PYR,
-  "Back in Italy, Pyrrhus tried to fall on the camp of Manius Curius Dentatus by a night march over the hills, but his column lost its way and came down tired in the morning. The Romans drove off his elephants with javelins, turning them back through his own ranks, and Pyrrhus sailed home to Epirus.");
-export const aous = planned("aous", "Aous", "274 BC", PYR,
-  "Home from Italy with little but his veterans, Pyrrhus invaded Macedon and caught Antigonus Gonatas in the narrows of the Aous. Antigonus's Gallic mercenaries fought to the last, his elephants were cut off and taken, and his Macedonian phalanx went over to Pyrrhus, who made himself king of Macedon.");
-export const sparta = planned("sparta", "Sparta", "272 BC", PYR,
-  "Pyrrhus marched on Sparta with 25,000 foot and his elephants while its king was away, but the Spartans, women and old men among them, dug a trench across his path in a night and held it for two days of assaults until help came.");
-export const argos = planned("argos", "Argos", "272 BC", PYR,
-  "Invited into Argos by one faction, Pyrrhus got into the city at night, but his elephants jammed in the gateway and Antigonus's troops came to the defence. In the press of the streets an old woman threw a roof tile down onto him from a rooftop, and an enemy soldier cut off his head as he lay stunned.");
+// some of the Gallic years and most of the Arthurian ones are the chroniclers', not certain
 
 // Caesar's Gallic Wars (Caesar's Gallic Wars)
 const GAL = "gallic-wars";

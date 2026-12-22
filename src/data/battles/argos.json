@@ -1,0 +1,303 @@
+{
+  "id": "argos",
+  "name": "Argos",
+  "date": "272 BC",
+  "campaign": "pyrrhic-wars",
+  "art": {
+    "src": "/art/death-of-pyrrhus-abbott-960.jpg",
+    "title": "Death of Pyrrhus",
+    "artist": "unknown artist",
+    "date": "1901",
+    "page": "https://commons.wikimedia.org/wiki/File:Death_of_Pyrrhus.jpg"
+  },
+  "sides": {
+    "Epirote": {
+      "commander": "Pyrrhus"
+    },
+    "Antigonid": {
+      "commander": "Antigonus II Gonatas"
+    },
+    "Argive": {
+      "commander": "Aristippus"
+    }
+  },
+  "summary": "Harried out of Laconia by the Spartans, Pyrrhus was called to Argos by Aristeas, an enemy of the city's pro-Macedonian leader Aristippus, and found Antigonus already camped outside. Both kings promised the Argives to stay out. That night Aristeas opened a gate and Pyrrhus marched in; his Gauls took the market place, but his elephants stuck in the gateway, and the Argives raised the alarm and called in Antigonus and Areus. At dawn Pyrrhus tried to get out, but his son Helenus, misunderstanding an order, marched in through the same gate. In the crush, as Pyrrhus turned on an Argive who had wounded him, the man's mother threw a roof tile from her house that knocked him from his horse, and a Macedonian soldier cut off his head.",
+  "sources": [
+    {
+      "label": "Battle of Argos (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Argos"
+    }
+  ],
+  "forces": [
+    {
+      "id": "argos-epirote",
+      "nationId": "late-pyrrhic",
+      "name": "Pyrrhus's Army",
+      "side": "Epirote",
+      "summary": "The same army, a little worn, led into Argos at night through a gate opened by Pyrrhus's friend Aristeas. The Gauls got into the market place, but the elephants had to have their towers taken off to pass the gate, and by dawn the city was full of enemies. Pyrrhus sent for Helenus to break down the wall for a way out; the messenger got it wrong, and Helenus marched in with the rest of the elephants as Pyrrhus was marching out.",
+      "notes": [
+        "Built on The Pyrrhic Wars' Late Pyrrhic list. The units are ours, in the shares the list asks for: one stands for about 1,700 men, a small one for half as many.",
+        "The Gauls and Pyrrhus start in the market place, the elephants at the gate; Helenus's division comes in through the gate later, into the backs of its own men, as it did.",
+        "Pyrrhus dies if his division breaks, or if he fights in a melee and is hit: one Argive woman's tile was enough."
+      ],
+      "brigades": [
+        {
+          "type": "lp-division",
+          "name": "The king's division",
+          "commander": {
+            "variant": "Pyrrhus of Epirus (Leadership 10)",
+            "name": "Pyrrhus"
+          },
+          "units": [
+            {
+              "unit": "lp-heavy-cavalry",
+              "name": "The king's companions"
+            },
+            {
+              "unit": "lp-phalangites",
+              "name": "The Epirote phalanx (1)"
+            },
+            {
+              "unit": "lp-phalangites",
+              "name": "The Epirote phalanx (2)"
+            },
+            {
+              "unit": "lp-hoplites",
+              "name": "Greek mercenaries"
+            }
+          ]
+        },
+        {
+          "type": "lp-division",
+          "name": "The Gauls and the Chaonians",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "Ptolemy, the king's son"
+          },
+          "units": [
+            {
+              "unit": "lp-galatians",
+              "name": "The Gauls (1)"
+            },
+            {
+              "unit": "lp-galatians",
+              "name": "The Gauls (2)"
+            },
+            {
+              "unit": "lp-galatians",
+              "name": "The Gauls (3)"
+            },
+            {
+              "unit": "lp-phalangites",
+              "name": "The picked Chaonians",
+              "options": [
+                "veterans"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lp-division",
+          "name": "The Molossians",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "A Molossian officer"
+          },
+          "units": [
+            {
+              "unit": "lp-medium-cavalry",
+              "name": "The Molossian horse"
+            },
+            {
+              "unit": "lp-thureophoroi",
+              "name": "Aetolian thureophoroi"
+            },
+            {
+              "unit": "lp-peltasts",
+              "name": "Peltasts"
+            },
+            {
+              "unit": "lp-illyrians",
+              "name": "Illyrians"
+            }
+          ]
+        },
+        {
+          "type": "lp-division",
+          "name": "The elephants",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "Helenus, the king's son"
+          },
+          "units": [
+            {
+              "unit": "lp-elephants",
+              "name": "The elephants (1)"
+            },
+            {
+              "unit": "lp-elephants",
+              "name": "The elephants (2)"
+            },
+            {
+              "unit": "lp-galatians",
+              "name": "Gauls with the elephants (1)"
+            },
+            {
+              "unit": "lp-galatians",
+              "name": "Gauls with the elephants (2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "argos-antigonid",
+      "nationId": "antigonid",
+      "name": "Antigonus's Army",
+      "side": "Antigonid",
+      "summary": "Antigonus Gonatas's army, camped on the hills north of Argos, which had promised to keep out of the city. Called in by the Argives in the night, it sent a force into the streets, and its soldiers fell on Pyrrhus's men as they tried to get out at dawn; one of them, Zopyrus, cut off the head of the stunned king.",
+      "notes": [
+        "Built on The Pyrrhic Wars' Antigonid list. The units are ours, in the shares the list asks for: one stands for about 1,700 men, a small one for half as many.",
+        "Halcyoneus brought Pyrrhus's head to his father; he leads the men sent into the city. Antigonus's own division comes on last."
+      ],
+      "brigades": [
+        {
+          "type": "an-division",
+          "name": "The relief",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "Halcyoneus, the king's son"
+          },
+          "units": [
+            {
+              "unit": "an-phalangites",
+              "name": "The peltastoi",
+              "options": [
+                "peltastoi"
+              ]
+            },
+            {
+              "unit": "an-thureophoroi",
+              "name": "Thureophoroi"
+            },
+            {
+              "unit": "an-galatians",
+              "name": "Gallic mercenaries"
+            },
+            {
+              "unit": "an-peltasts",
+              "name": "Peltasts"
+            }
+          ]
+        },
+        {
+          "type": "an-division",
+          "name": "The king's army",
+          "commander": {
+            "variant": "General (Leadership 9)",
+            "name": "Antigonus Gonatas"
+          },
+          "units": [
+            {
+              "unit": "an-phalangites",
+              "name": "The Macedonian phalanx (1)"
+            },
+            {
+              "unit": "an-phalangites",
+              "name": "The Macedonian phalanx (2)"
+            },
+            {
+              "unit": "an-hoplites",
+              "name": "Greek hoplites"
+            },
+            {
+              "unit": "an-heavy-cavalry",
+              "name": "The Companions"
+            }
+          ]
+        }
+      ],
+      "generalBrigade": 1
+    },
+    {
+      "id": "argos-argive",
+      "nationId": "magna-graecia",
+      "name": "The Argives and Spartans",
+      "side": "Argive",
+      "flag": "/flags/argos-alpha.svg",
+      "summary": "Argos's citizens, roused in the night when Pyrrhus's men were found in the market place, who seized the strong points of the city and sent for help; with them Areus's 1,000 Spartans and Cretans, admitted by Aristippus's faction, who had harried Pyrrhus all the way from Laconia.",
+      "notes": [
+        "Built on The Pyrrhic Wars' Magna Graecia list. The units are ours, in the shares the list asks for: one stands for about 1,000 men, a small one for half as many.",
+        "The book has no list for Argos or Sparta: both are built on Magna Graecia's, for the Greek cities of Italy, which fought in the same way. The Spartiates are its Tyrant Guard; the flag is the Argive alpha from the city's coins."
+      ],
+      "brigades": [
+        {
+          "type": "mg-division",
+          "name": "The Argives",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "Aristippus"
+          },
+          "units": [
+            {
+              "unit": "mg-citizen-hoplites",
+              "name": "Argive hoplites (1)"
+            },
+            {
+              "unit": "mg-citizen-hoplites",
+              "name": "Argive hoplites (2)"
+            },
+            {
+              "unit": "mg-levied-citizens",
+              "name": "The citizens of Argos"
+            },
+            {
+              "unit": "mg-light-infantry",
+              "name": "Argive light infantry"
+            },
+            {
+              "unit": "mg-skirmishers",
+              "name": "Townsfolk on the rooftops"
+            }
+          ]
+        },
+        {
+          "type": "mg-division",
+          "name": "Areus's Spartans",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "Areus I"
+          },
+          "units": [
+            {
+              "unit": "mg-tyrant-guard",
+              "name": "The Spartiates"
+            },
+            {
+              "unit": "mg-citizen-hoplites",
+              "name": "Spartan hoplites"
+            },
+            {
+              "unit": "mg-light-infantry-small",
+              "name": "Light infantry"
+            },
+            {
+              "unit": "mg-light-infantry-small",
+              "name": "Cretan light infantry"
+            },
+            {
+              "unit": "mg-archers",
+              "name": "Cretan archers"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alliances": [
+    [
+      "Antigonid",
+      "Argive"
+    ]
+  ]
+}

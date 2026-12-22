@@ -194,8 +194,11 @@ export function routesAt(campaignId: string, battleId: string): MapRoute[] {
   const place = battlePlaces[battleId];
   if (!data || !place) return [];
   // Only marches of the battle's own year or years: Napoleon's road through Vitoria in 1808 is no part of
-  // the battle there in 1813
-  const years = (s: string) => (s.match(/\b1[78]\d\d\b/g) ?? []).map(Number);
+  // the battle there in 1813. Years BC count backwards
+  const years = (s: string) => {
+    const bc = /\bBC\b/.test(s) ? -1 : 1;
+    return (s.match(/\b\d{3,4}\b/g) ?? []).map((y) => bc * Number(y));
+  };
   const when = years(scheduleIn(campaignId).find((b) => b.id === battleId)?.date ?? "");
   const inTime = (r: MapRoute) => {
     const span = years(r.dates);

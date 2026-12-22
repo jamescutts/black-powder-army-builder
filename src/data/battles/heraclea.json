@@ -1,0 +1,320 @@
+{
+  "id": "heraclea",
+  "name": "Heraclea",
+  "date": "280 BC",
+  "campaign": "pyrrhic-wars",
+  "art": {
+    "src": "/art/guerber-pyrrhus-elephants-960.jpg",
+    "title": "Pyrrhus and his Elephants",
+    "artist": "unknown artist",
+    "date": "1896",
+    "page": "https://commons.wikimedia.org/wiki/File:Pyrrhus_and_his_Elephants.gif"
+  },
+  "sides": {
+    "Epirote": {
+      "commander": "Pyrrhus"
+    },
+    "Roman": {
+      "commander": "Publius Valerius Laevinus"
+    }
+  },
+  "summary": "Tarentum, at war with Rome, called in Pyrrhus of Epirus, the most celebrated soldier of his age. He landed in the spring of 280 BC, and the consul Laevinus marched south to meet him before his Italian allies could join him. Pyrrhus waited on the far bank of the Siris, between Pandosia and Heraclea; the Romans crossed at dawn. Seven times the phalanx and the legions drove each other back, and at one point a rumour that Pyrrhus had fallen nearly broke his army, until he rode bareheaded along the line. Then he sent in his elephants, beasts no Roman had ever seen. The Roman horse bolted, the Thessalians followed, and the legions fell back over the river. Rome lost some 7,000 dead, but Pyrrhus lost about 4,000 men he could not replace.",
+  "sources": [
+    {
+      "label": "Battle of Heraclea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Heraclea"
+    }
+  ],
+  "forces": [
+    {
+      "id": "heraclea-epirote",
+      "nationId": "pyrrhus-in-italy",
+      "name": "Pyrrhus's Army",
+      "side": "Epirote",
+      "summary": "The army Pyrrhus brought over from Epirus, with the Macedonians lent by Ptolemy Keraunos, Thessalian horse, Rhodian slingers and twenty elephants, and the Tarentines he had drilled into a phalanx. His Italian allies had not yet come. He led his horse against the Romans as they crossed the Siris; the phalanx and the legions pushed each other back and forth seven times, until he loosed the elephants on the Roman flank and sent the Thessalians in after them.",
+      "notes": [
+        "Built on The Pyrrhic Wars' Pyrrhus in Italy list. The units are ours, in the shares the list asks for: one stands for about 1,750 men, a small one for half as many.",
+        "Plutarch names Leonnatus, who warned Pyrrhus of the Roman horseman riding for him, and Megacles, who wore the king's armour and was killed in it; Milon held Tarentum for him. Where each led is ours.",
+        "Keep the elephants and the Thessalians of the reserve back until the phalanx and the legions are locked together, as Pyrrhus did."
+      ],
+      "brigades": [
+        {
+          "type": "pi-division",
+          "name": "The king's horse",
+          "commander": {
+            "variant": "Pyrrhus of Epirus (Leadership 10)",
+            "name": "Pyrrhus"
+          },
+          "units": [
+            {
+              "unit": "pi-heavy-cavalry",
+              "name": "The agema"
+            },
+            {
+              "unit": "pi-medium-cavalry",
+              "name": "The Epirote horse"
+            },
+            {
+              "unit": "pi-thessalian-cavalry",
+              "name": "The Thessalian horse"
+            },
+            {
+              "unit": "pi-tarentine-light-cavalry",
+              "name": "Tarentine horse"
+            }
+          ]
+        },
+        {
+          "type": "pi-division",
+          "name": "The phalanx",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "Leonnatus the Macedonian"
+          },
+          "units": [
+            {
+              "unit": "pi-macedonian-veterans",
+              "name": "Keraunos's Macedonians"
+            },
+            {
+              "unit": "pi-epirote-veterans",
+              "name": "The Chaonians"
+            },
+            {
+              "unit": "pi-phalangites",
+              "name": "The Epirote phalanx (1)"
+            },
+            {
+              "unit": "pi-phalangites",
+              "name": "The Epirote phalanx (2)"
+            },
+            {
+              "unit": "pi-phalangites",
+              "name": "The Epirote phalanx (3)"
+            }
+          ]
+        },
+        {
+          "type": "pi-division",
+          "name": "The Greeks of Italy",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "Milon"
+          },
+          "units": [
+            {
+              "unit": "pi-tarentines",
+              "name": "The Tarentine phalanx (1)"
+            },
+            {
+              "unit": "pi-tarentines",
+              "name": "The Tarentine phalanx (2)"
+            },
+            {
+              "unit": "pi-hoplites",
+              "name": "Greek mercenaries",
+              "options": [
+                "peloponnesians"
+              ]
+            },
+            {
+              "unit": "pi-citizen-hoplites",
+              "name": "Hoplites of Heraclea, Thurii and Metapontum"
+            },
+            {
+              "unit": "pi-greek-light",
+              "name": "Greek light infantry"
+            },
+            {
+              "unit": "pi-slingers",
+              "name": "Rhodian slingers"
+            },
+            {
+              "unit": "pi-archers",
+              "name": "The archers"
+            }
+          ]
+        },
+        {
+          "type": "pi-division",
+          "name": "The elephants",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "Megacles"
+          },
+          "units": [
+            {
+              "unit": "pi-elephants",
+              "name": "The elephants (1)"
+            },
+            {
+              "unit": "pi-elephants",
+              "name": "The elephants (2)"
+            },
+            {
+              "unit": "pi-thessalian-cavalry",
+              "name": "The Thessalian horse of the reserve"
+            },
+            {
+              "unit": "pi-thessalian-light-cavalry",
+              "name": "Thessalian light horse"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heraclea-roman",
+      "nationId": "republican-roman",
+      "name": "Laevinus's Army",
+      "side": "Roman",
+      "summary": "The consul Laevinus's army, sent to Tarentum while the rest of Rome's eight legions watched the Samnites and Etruscans. It forced the crossing of the Siris at dawn, its horse driving in Pyrrhus's outposts, and held the phalanx seven times; but its horses had never seen elephants, and when they bolted the legions were broken from the flank and fell back across the river.",
+      "notes": [
+        "Built on The Pyrrhic Wars' Republican Roman list. The units are ours, in the shares the list asks for: one stands for about 1,750 men, a small one for half as many.",
+        "A consul's army was two Roman legions and as many allies, its horse on the wings: so it is here, its commanders other than Laevinus unnamed."
+      ],
+      "brigades": [
+        {
+          "type": "rr-division",
+          "name": "The allies on the left",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "The prefect of the left"
+          },
+          "units": [
+            {
+              "unit": "rr-italians",
+              "name": "Allied Italians of the left (1)"
+            },
+            {
+              "unit": "rr-italians",
+              "name": "Allied Italians of the left (2)"
+            },
+            {
+              "unit": "rr-italians",
+              "name": "Allied Italians of the left (3)"
+            },
+            {
+              "unit": "rr-italians",
+              "name": "Allied Italians of the left (4)"
+            },
+            {
+              "unit": "rr-cavalry",
+              "name": "Roman horse"
+            },
+            {
+              "unit": "rr-italian-light-cavalry",
+              "name": "Allied light horse"
+            }
+          ]
+        },
+        {
+          "type": "rr-division",
+          "name": "The first legion",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "Publius Valerius Laevinus"
+          },
+          "units": [
+            {
+              "unit": "rr-hastati",
+              "name": "First legion: hastati (1)"
+            },
+            {
+              "unit": "rr-hastati",
+              "name": "First legion: hastati (2)"
+            },
+            {
+              "unit": "rr-principes",
+              "name": "First legion: principes (1)"
+            },
+            {
+              "unit": "rr-principes",
+              "name": "First legion: principes (2)"
+            },
+            {
+              "unit": "rr-triarii",
+              "name": "First legion: triarii"
+            },
+            {
+              "unit": "rr-skirmishers",
+              "name": "First legion: velites"
+            }
+          ]
+        },
+        {
+          "type": "rr-division",
+          "name": "The second legion",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "A tribune of the second legion"
+          },
+          "units": [
+            {
+              "unit": "rr-hastati",
+              "name": "Second legion: hastati (1)"
+            },
+            {
+              "unit": "rr-hastati",
+              "name": "Second legion: hastati (2)"
+            },
+            {
+              "unit": "rr-principes",
+              "name": "Second legion: principes (1)"
+            },
+            {
+              "unit": "rr-principes",
+              "name": "Second legion: principes (2)"
+            },
+            {
+              "unit": "rr-triarii",
+              "name": "Second legion: triarii"
+            },
+            {
+              "unit": "rr-skirmishers",
+              "name": "Second legion: velites"
+            }
+          ]
+        },
+        {
+          "type": "rr-division",
+          "name": "The allies on the right",
+          "commander": {
+            "variant": "Commander (Leadership 8)",
+            "name": "The prefect of the right"
+          },
+          "units": [
+            {
+              "unit": "rr-italians",
+              "name": "Allied Italians of the right (1)"
+            },
+            {
+              "unit": "rr-italians",
+              "name": "Allied Italians of the right (2)"
+            },
+            {
+              "unit": "rr-italians",
+              "name": "Allied Italians of the right (3)"
+            },
+            {
+              "unit": "rr-italians",
+              "name": "Allied Italians of the right (4)"
+            },
+            {
+              "unit": "rr-cavalry",
+              "name": "Roman horse",
+              "options": [
+                "equites"
+              ]
+            },
+            {
+              "unit": "rr-italian-light-cavalry",
+              "name": "Allied light horse"
+            }
+          ]
+        }
+      ],
+      "generalBrigade": 1
+    }
+  ]
+}
