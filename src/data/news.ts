@@ -28,6 +28,28 @@ export interface NewsItem {
 
 export const NEWS: NewsItem[] = [
   {
+    id: "british-civil-wars",
+    date: "2026-12-22",
+    kind: "Battles",
+    title: "The British Civil Wars",
+    short: "42 battles, from Newburn to Worcester",
+    summary:
+      "The English Civil War and the wars in Scotland and Ireland: 42 battles, from the Scots crossing the Tyne at Newburn to Edgehill, Marston Moor and Naseby, Montrose's year of victories, Benburb, Drogheda, Dunbar and Worcester, with 93 forces on To Kill a King's lists. Forty-seven regiments carry their own colours, drawn from the BCW Project's descriptions, beside them in the roster.",
+    href: campaignHref("british-civil-wars"),
+    art: "/art/ward-battle-of-marston-moor-960.jpg",
+  },
+  {
+    id: "wars-of-the-roses",
+    date: "2026-12-21",
+    kind: "Battles",
+    title: "The Wars of the Roses",
+    short: "13 battles, from St Albans to Stoke Field",
+    summary:
+      "York against Lancaster, and then against Tudor: 13 battles, from First St Albans and Towton to Barnet, Tewkesbury, Bosworth and Stoke Field, with both sides' forces as Hail Caesar armies, built from each army's divisions.",
+    href: campaignHref("wars-of-the-roses"),
+    art: "/art/battle-of-bosworth-cooper-960.jpg",
+  },
+  {
     id: "great-northern-war",
     date: "2026-12-20",
     kind: "Battles",
