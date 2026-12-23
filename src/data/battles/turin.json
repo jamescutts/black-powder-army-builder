@@ -1,0 +1,618 @@
+{
+  "id": "turin",
+  "name": "Turin",
+  "date": "7 September 1706",
+  "campaign": "spanish-succession",
+  "art": {
+    "src": "/art/karl-von-blaas-die-schlacht-bei-turin-1706-960.jpg",
+    "title": "Die Schlacht bei Turin 1706",
+    "artist": "Karl von Blaas",
+    "date": "1864",
+    "page": "https://commons.wikimedia.org/wiki/File:Karl_von_Blaas_-_Die_Schlacht_bei_Turin_1706_-_2734_-_Kunsthistorisches_Museum.jpg"
+  },
+  "sides": {
+    "Allied": {
+      "commander": "Prince Eugene of Savoy",
+      "portrait": {
+        "src": "/portraits/prince-eugene-of-savoy-kupetzky-250.jpg",
+        "title": "Prince Eugene of Savoy",
+        "artist": "Jan Kupecký",
+        "page": "https://commons.wikimedia.org/wiki/File:Prince_Eugene_of_Savoy_-_Kupetzky.jpg",
+        "focus": "50% 18%",
+        "date": "1717"
+      }
+    },
+    "French": {
+      "commander": "Duke of Orléans",
+      "portrait": {
+        "src": "/portraits/portrait-of-philippe-d-orleans-duke-of-orleans-in-armour-by-jean-baptiste-santerre-250.jpg",
+        "title": "Philippe, Duke of Orléans",
+        "artist": "Jean-Baptiste Santerre",
+        "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Philippe_d%27Orl%C3%A9ans%2C_Duke_of_Orl%C3%A9ans_in_armour_by_Jean-Baptiste_Santerre.png",
+        "focus": "50% 25%",
+        "date": "c. 1710–1717"
+      }
+    }
+  },
+  "summary": "The French had besieged Turin, the Duke of Savoy's capital, since June. Prince Eugene out-marched the French field army along the Po, joined Victor Amadeus and his cavalry, and fell on the siege lines from the west, between the Dora and the Stura. After hard fighting the Prussians on his left broke in and the French gave way; the Duke of Orléans was wounded, Marshal Marsin mortally, and the French were driven out of northern Italy.",
+  "sources": [
+    {
+      "label": "Siege of Turin (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Turin"
+    },
+    {
+      "label": "Assedio di Torino (Italian Wikipedia)",
+      "url": "https://it.wikipedia.org/wiki/Assedio_di_Torino"
+    }
+  ],
+  "forces": [
+    {
+      "id": "turin-eugene",
+      "nationId": "austrian-1700",
+      "name": "Eugene's Relief Army",
+      "side": "Allied",
+      "summary": "The army Eugene had brought 200 miles up the Po, Imperial, Prussian, Palatine and Württemberg troops, drawn up in eight columns of two lines each, guns between them, against the weakest stretch of the French lines between the Dora and the Stura. The Prussians and Württembergers broke in on the left at the fourth attempt.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to about two battalions or six squadrons, to keep an army of this size playable: the British regiments, mostly of one battalion, are paired. Where the account gives a contingent's numbers but not its regiments, its units are named for it.",
+        "The Prussians, Danes and the German princes' contingents with Prince Eugene are built from the Austrian list: their foot Austrian Infantry (their grenadier battalions Grenadiers), their horse Cuirassiers or Dragoons as they were.",
+        "Wikipedia gives the relief army as 30,000 with the Savoyard horse, in eight columns: Saxe-Gotha on the right, Anhalt-Dessau in the centre and Charles of Württemberg on the left (the Italian article has the Prussians break the French right). It names no regiments: the units are ours.",
+        "The Austrian list allows no more than three commanders at Staff Rating 8: the others are 7."
+      ],
+      "portrait": {
+        "src": "/portraits/prince-eugene-of-savoy-kupetzky-250.jpg",
+        "title": "Prince Eugene of Savoy",
+        "artist": "Jan Kupecký",
+        "page": "https://commons.wikimedia.org/wiki/File:Prince_Eugene_of_Savoy_-_Kupetzky.jpg",
+        "focus": "50% 18%",
+        "date": "1717"
+      },
+      "flag": "/flags/austria.svg",
+      "command": [
+        {
+          "unit": "lka-cinc",
+          "variant": "Prince Eugene of Savoy (Staff Rating 9, 1690-1738 only)",
+          "name": "Prince Eugene of Savoy"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lka-brigade",
+          "name": "Württemberg's Column",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Duke Charles Alexander of Württemberg"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Württemberg and Palatine battalions (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Württemberg and Palatine battalions (2)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Württemberg and Palatine battalions (3)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Württemberg and Palatine battalions (4)"
+            },
+            {
+              "unit": "lka-grenadiers",
+              "name": "Württemberg grenadiers"
+            },
+            {
+              "unit": "lka-artillery",
+              "name": "Imperial guns"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "Anhalt-Dessau's Prussians",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Prince Leopold of Anhalt-Dessau"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Prussian battalions (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Prussian battalions (2)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Prussian battalions (3)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Prussian battalions (4)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Prussian battalions (5)"
+            },
+            {
+              "unit": "lka-grenadiers",
+              "name": "Prussian grenadiers"
+            },
+            {
+              "unit": "lka-artillery",
+              "name": "Imperial guns"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "Saxe-Gotha's Column",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Prince John William of Saxe-Gotha"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Saxe-Gotha and Imperial battalions (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Saxe-Gotha and Imperial battalions (2)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Saxe-Gotha and Imperial battalions (3)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Saxe-Gotha and Imperial battalions (4)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Saxe-Gotha and Imperial battalions (5)"
+            },
+            {
+              "unit": "lka-artillery",
+              "name": "Imperial guns"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "The Imperial Horse",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Imperial cuirassiers (1)"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Imperial cuirassiers (2)"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Imperial cuirassiers (3)"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Imperial dragoons (1)"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Imperial dragoons (2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "turin-savoy",
+      "nationId": "austrian-1700",
+      "name": "Victor Amadeus's Horse",
+      "side": "Allied",
+      "summary": "The 7,000 Savoyard horse with which the Duke of Savoy had broken out of his besieged capital in June to raid the French lines of supply, and which joined Eugene at Carmagnola for the attack.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to about two battalions or six squadrons, to keep an army of this size playable: the British regiments, mostly of one battalion, are paired. Where the account gives a contingent's numbers but not its regiments, its units are named for it.",
+        "The book has no list for the Duke of Savoy's army: his horse is built from the Austrian list, as Cuirassiers and Dragoons.",
+        "Wikipedia gives Victor Amadeus 7,000 cavalry, without its regiments: the units are ours."
+      ],
+      "command": [
+        {
+          "unit": "lka-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Victor Amadeus II, Duke of Savoy"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lka-brigade",
+          "name": "The Savoyard Horse",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Savoyard horse (1)"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Savoyard horse (2)"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Savoyard horse (3)"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Savoyard horse (4)"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Savoyard dragoons (1)"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Savoyard dragoons (2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "turin-daun",
+      "nationId": "austrian-1700",
+      "name": "Daun's Garrison",
+      "side": "Allied",
+      "summary": "The garrison of Turin under the Austrian general Daun, fourteen Imperial and fourteen Piedmontese battalions who had held the citadel through three months of bombardment and mining, and sallied against the siege lines as Eugene's attack went in.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to about two battalions or six squadrons, to keep an army of this size playable: the British regiments, mostly of one battalion, are paired. Where the account gives a contingent's numbers but not its regiments, its units are named for it.",
+        "The Prussians, Danes and the German princes' contingents with Prince Eugene are built from the Austrian list: their foot Austrian Infantry (their grenadier battalions Grenadiers), their horse Cuirassiers or Dragoons as they were. The Piedmontese too, the book having no list for Savoy.",
+        "The Italian article gives the garrison as more than 10,000 men in 14 Imperial and 14 Piedmontese battalions, with horse, gunners and miners, the Piemonte Reale among them: the units here are those of the sortie, ours."
+      ],
+      "command": [
+        {
+          "unit": "lka-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Count Daun"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lka-brigade",
+          "name": "The Imperial Garrison",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial battalions of the garrison (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial battalions of the garrison (2)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial battalions of the garrison (3)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial battalions of the garrison (4)"
+            },
+            {
+              "unit": "lka-grenadiers",
+              "name": "Grenadiers of the garrison"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "The Piedmontese Garrison",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Piedmontese battalions of the garrison (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Piedmontese battalions of the garrison (2)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Piedmontese battalions of the garrison (3)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Piedmontese battalions of the garrison (4)"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Piemonte Reale Cavalleria"
+            },
+            {
+              "unit": "lka-artillery",
+              "name": "The citadel's guns (1)"
+            },
+            {
+              "unit": "lka-artillery",
+              "name": "The citadel's guns (2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "turin-orleans",
+      "nationId": "french-1700",
+      "name": "Orléans's Army",
+      "side": "French",
+      "summary": "The French covering army, spread along fifteen miles of siege lines and low in heart after the failed assaults on the citadel: La Marine on the far right ran out of powder as the Prussians came on, while Piémont and Normandie held Lucento to the end. Orléans was wounded and Marsin mortally.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to about two battalions or six squadrons, to keep an army of this size playable: the British regiments, mostly of one battalion, are paired. Where the account gives a contingent's numbers but not its regiments, its units are named for it.",
+        "The Swiss, German, Walloon, Italian and Irish regiments are Foreign Infantry. The Maison du Roi and Gendarmerie are Gendarmerie, the other regiments of horse French Line Cavalry.",
+        "Wikipedia and the Italian article name only La Marine, Piémont and Normandie: the other units are ours, from the 44,000 men of the besieging army. Marsin, who held the command with Orléans, is a brigade commander here."
+      ],
+      "portrait": {
+        "src": "/portraits/portrait-of-philippe-d-orleans-duke-of-orleans-in-armour-by-jean-baptiste-santerre-250.jpg",
+        "title": "Philippe, Duke of Orléans",
+        "artist": "Jean-Baptiste Santerre",
+        "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Philippe_d%27Orl%C3%A9ans%2C_Duke_of_Orl%C3%A9ans_in_armour_by_Jean-Baptiste_Santerre.png",
+        "focus": "50% 25%",
+        "date": "c. 1710–1717"
+      },
+      "command": [
+        {
+          "unit": "lkf-cinc",
+          "variant": "Poor Commander (Staff Rating 7)",
+          "name": "Duke of Orléans"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkf-brigade",
+          "name": "The Right by the Stura",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de la Marine"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions of the right (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions of the right (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions of the right (3)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "French guns"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "Lucento",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de Piémont"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de Normandie"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (2)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "French guns"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "Marsin's Centre",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Marshal Marsin"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions between the Dora and the Stura (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions between the Dora and the Stura (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions between the Dora and the Stura (3)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions between the Dora and the Stura (4)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions between the Dora and the Stura (5)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "French guns"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The French Horse",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "French horse (1)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "French horse (2)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "French horse (3)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "French horse (4)"
+            },
+            {
+              "unit": "lkf-dragoons",
+              "name": "French dragoons (1)"
+            },
+            {
+              "unit": "lkf-dragoons",
+              "name": "French dragoons (2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "turin-feuillade",
+      "nationId": "french-1700",
+      "name": "La Feuillade's Siege Lines",
+      "side": "French",
+      "summary": "The besiegers in the trenches before the citadel and the siege batteries that had thrown 95,000 shot and 21,000 bombs into the city, with Philip V's Spanish: they had the Dora between them and Eugene's attack, and fell back with the rest when the lines broke.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to about two battalions or six squadrons, to keep an army of this size playable: the British regiments, mostly of one battalion, are paired. Where the account gives a contingent's numbers but not its regiments, its units are named for it.",
+        "The Swiss, German, Walloon, Italian and Irish regiments are Foreign Infantry. The Maison du Roi and Gendarmerie are Gendarmerie, the other regiments of horse French Line Cavalry. The book has no list for Philip V's army: it's built from the French one, the Spanish and Walloon Guards as French Guards, the line regiments as French Infantry and the horse as Line Cavalry (the Guardias de Corps as Gendarmerie) and Dragoons.",
+        "The sources give the siege lines no order of battle: the units are ours. La Feuillade, whose bombardment of the citadel had failed, is rated 7."
+      ],
+      "command": [
+        {
+          "unit": "lkf-cinc",
+          "variant": "Poor Commander (Staff Rating 7)",
+          "name": "Duc de La Feuillade"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkf-brigade",
+          "name": "The Trenches before the Citadel",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions of the siege (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions of the siege (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions of the siege (3)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions of the siege (4)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions of the siege (5)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions of the siege (6)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The Spanish",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "Spanish battalions (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Spanish battalions (2)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The Siege Batteries",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkf-artillery",
+              "name": "Siege guns (1)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "Siege guns (2)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "Siege guns (3)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

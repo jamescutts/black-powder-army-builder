@@ -1,0 +1,628 @@
+{
+  "id": "villaviciosa",
+  "name": "Villaviciosa",
+  "date": "11 December 1710",
+  "campaign": "spanish-succession",
+  "art": {
+    "src": "/art/alaux-bataille-de-villaviciosa-960.jpg",
+    "title": "Bataille de Villaviciosa, 10 décembre 1710",
+    "artist": "Jean Alaux",
+    "date": "1836",
+    "page": "https://commons.wikimedia.org/wiki/File:Vendome-and-PhilipV.jpg"
+  },
+  "sides": {
+    "Allied": {
+      "commander": "Guido Starhemberg",
+      "portrait": {
+        "src": "/portraits/johann-kupetzky-portrat-eines-adeligen-guido-graf-starhemberg-4268-osterreichische-galerie-belvedere-250.jpg",
+        "title": "Guido, Count Starhemberg",
+        "artist": "Jan Kupecký",
+        "page": "https://commons.wikimedia.org/wiki/File:Johann_Kupetzky_-_Portr%C3%A4t_eines_Adeligen_%28Guido_Graf_Starhemberg%29_-_4268_-_%C3%96sterreichische_Galerie_Belvedere.jpg",
+        "focus": "50% 18%",
+        "date": "1710"
+      }
+    },
+    "Bourbon": {
+      "commander": "Duc de Vendôme",
+      "portrait": {
+        "src": "/portraits/workshop-or-follower-of-santerre-louis-joseph-de-bourbon-duc-de-vendome-blois-250.jpg",
+        "title": "Louis-Joseph de Bourbon, Duc de Vendôme",
+        "artist": "workshop or follower of Jean-Baptiste Santerre",
+        "page": "https://commons.wikimedia.org/wiki/File:Workshop_or_follower_of_Santerre_-_%22Louis-Joseph_de_Bourbon%2C_duc_de_Vend%C3%B4me%22_-_Blois.jpg",
+        "focus": "50% 18%",
+        "date": "1715–1723"
+      }
+    }
+  },
+  "summary": "Falling back from Madrid, the allied army in Spain marched in two parts. Vendôme caught Stanhope's British at Brihuega and forced them to surrender, then turned the next day on Starhemberg's Austrians and Dutch at Villaviciosa. Starhemberg's infantry held its ground until dark, but the Spanish dragoons swept away his left, and he retreated in the night, abandoning his guns. Barely 7,000 of his men reached Barcelona, and Spain was Philip V's.",
+  "sources": [
+    {
+      "label": "Battle of Villaviciosa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Villaviciosa"
+    }
+  ],
+  "forces": [
+    {
+      "id": "villaviciosa-allied",
+      "nationId": "austrian-1700",
+      "name": "Starhemberg's Army",
+      "side": "Allied",
+      "summary": "The Austrian, Palatine, Portuguese and Catalan army falling back from Madrid, which turned to help Stanhope not knowing he had already surrendered at Brihuega. Its left was swept away by Valdecañas's horse, but Starhemberg's grenadiers and cavalry on the right and Villarroel's centre drove the Bourbon centre back and held the field until dark.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to each battalion, or to each regiment of horse (two small ones of a brigade together).",
+        "The Prussians, Danes and the German princes' contingents with Prince Eugene are built from the Austrian list: their foot Austrian Infantry (their grenadier battalions Grenadiers), their horse Cuirassiers or Dragoons as they were. The Portuguese and Catalan horse are Dragoons, the Catalan foot Austrian Infantry, the book having no lists for them.",
+        "Wikipedia gives Starhemberg 12,000 to 14,000 men, the left under Frankenberg of Austrian infantry and Portuguese and Habsburg Spanish horse, the right of the army's best grenadiers and cavalry, the centre under Villarroel, and 23 guns in three batteries. It names no regiments: the units are ours."
+      ],
+      "portrait": {
+        "src": "/portraits/johann-kupetzky-portrat-eines-adeligen-guido-graf-starhemberg-4268-osterreichische-galerie-belvedere-250.jpg",
+        "title": "Guido, Count Starhemberg",
+        "artist": "Jan Kupecký",
+        "page": "https://commons.wikimedia.org/wiki/File:Johann_Kupetzky_-_Portr%C3%A4t_eines_Adeligen_%28Guido_Graf_Starhemberg%29_-_4268_-_%C3%96sterreichische_Galerie_Belvedere.jpg",
+        "focus": "50% 18%",
+        "date": "1710"
+      },
+      "flag": "/flags/austria.svg",
+      "command": [
+        {
+          "unit": "lka-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Guido Starhemberg"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lka-brigade",
+          "name": "Frankenberg's Left",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "General von Frankenberg"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Austrian battalions (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Austrian battalions (2)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Austrian battalions (3)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Austrian battalions (4)"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Portuguese and Catalan horse (1)"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Portuguese and Catalan horse (2)"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Portuguese and Catalan horse (3)"
+            },
+            {
+              "unit": "lka-artillery",
+              "name": "Allied guns"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "Villarroel's Centre",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Antoni de Villarroel"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Austrian and Palatine battalions (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Austrian and Palatine battalions (2)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Austrian and Palatine battalions (3)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Austrian and Palatine battalions (4)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Austrian and Palatine battalions (5)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Austrian and Palatine battalions (6)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Catalan battalions (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Catalan battalions (2)"
+            },
+            {
+              "unit": "lka-artillery",
+              "name": "Allied guns"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "Starhemberg's Right",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Count of Atalaia"
+          },
+          "units": [
+            {
+              "unit": "lka-grenadiers",
+              "name": "The army's best grenadiers (1)"
+            },
+            {
+              "unit": "lka-grenadiers",
+              "name": "The army's best grenadiers (2)"
+            },
+            {
+              "unit": "lka-grenadiers",
+              "name": "The army's best grenadiers (3)"
+            },
+            {
+              "unit": "lka-grenadiers",
+              "name": "The army's best grenadiers (4)"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Austrian horse (1)"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Austrian horse (2)"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Austrian horse (3)"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Portuguese horse (1)"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Portuguese horse (2)"
+            },
+            {
+              "unit": "lka-artillery",
+              "name": "Allied guns"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "villaviciosa-british-dutch",
+      "nationId": "british-1700",
+      "name": "The British and Dutch",
+      "side": "Allied",
+      "summary": "The British and Dutch battalions left to Starhemberg after Stanhope's surrender, sent to help the broken left and beaten by the Spanish who had taken its guns; Brigadier Lepell, the senior British officer, was killed.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to each battalion, or to each regiment of horse (two small ones of a brigade together).",
+        "The book has Allied Infantry and Dragoons stand for the Dutch, Hessians and Hanoverians (p. 25); here they stand too for the Danes, Prussians, Swiss and other troops in Anglo-Dutch pay. The Dutch battalions take the Platoon Firing of this war, grenadier battalions the Grenadiers upgrade. Allied Dragoons stand for all their horse, which the list has no other template for.",
+        "Wikipedia has British and Dutch troops sent to aid the left, and British regiments suffering heavily; it doesn't give their numbers: the units are ours."
+      ],
+      "flag": "/flags/britain-1707.svg",
+      "command": [
+        {
+          "unit": "lkb-cinc",
+          "variant": "Average Commander (Staff Rating 8)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkb-brigade",
+          "name": "Lepell's Brigade",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Brigadier-General Nicholas Lepell"
+          },
+          "units": [
+            {
+              "unit": "lkb-infantry",
+              "name": "British battalions (1)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "British battalions (2)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "British battalions (3)"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Dutch battalions (1)",
+              "options": [
+                "platoon-firing-allied-infantry"
+              ]
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Dutch battalions (2)",
+              "options": [
+                "platoon-firing-allied-infantry"
+              ]
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Dutch battalions (3)",
+              "options": [
+                "platoon-firing-allied-infantry"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "villaviciosa-bourbon",
+      "nationId": "french-1700",
+      "name": "Vendôme's Spanish",
+      "side": "Bourbon",
+      "summary": "Philip V's army under Vendôme, the king himself riding with the horse of the right: the Spanish and Walloon Guards and the line in the centre, and the dragoons and horse of Valdecañas and Aguilar on the wings, which broke both allied flanks and pursued the beaten army towards Barcelona.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to each battalion, or to each regiment of horse (two small ones of a brigade together).",
+        "The book has no list for Philip V's army: it's built from the French one, the Spanish and Walloon Guards as French Guards, the line regiments as French Infantry and the horse as Line Cavalry (the Guardias de Corps as Gendarmerie) and Dragoons.",
+        "Wikipedia gives the Bourbon deployment line by line and wing by wing: its commands are kept. Each battalion is a unit, and each regiment of horse, of three or four squadrons or fewer.",
+        "Canales's 23 guns were in three batteries. The Bourbon centre was driven back by Starhemberg; Torres is rated 7, with Navamorquende, whose wing Starhemberg charged three times."
+      ],
+      "portrait": {
+        "src": "/portraits/workshop-or-follower-of-santerre-louis-joseph-de-bourbon-duc-de-vendome-blois-250.jpg",
+        "title": "Louis-Joseph de Bourbon, Duc de Vendôme",
+        "artist": "workshop or follower of Jean-Baptiste Santerre",
+        "page": "https://commons.wikimedia.org/wiki/File:Workshop_or_follower_of_Santerre_-_%22Louis-Joseph_de_Bourbon%2C_duc_de_Vend%C3%B4me%22_-_Blois.jpg",
+        "focus": "50% 18%",
+        "date": "1715–1723"
+      },
+      "flag": "/flags/spain-burgundy.svg",
+      "command": [
+        {
+          "unit": "lkf-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Duc de Vendôme"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkf-brigade",
+          "name": "Valdecañas's Right",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Marquis of Valdecañas"
+          },
+          "units": [
+            {
+              "unit": "lkf-dragoons",
+              "name": "Dragoons of Caylus"
+            },
+            {
+              "unit": "lkf-dragoons",
+              "name": "Dragoons of Vallejo"
+            },
+            {
+              "unit": "lkf-dragoons",
+              "name": "Dragoons of Osuna"
+            },
+            {
+              "unit": "lkf-gendarmerie",
+              "name": "Guardias de Corps, with Philip V"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Old Granada"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Piñateli"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Old Órdenes"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "Torres's Centre",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Count of Torres"
+          },
+          "units": [
+            {
+              "unit": "lkf-guards",
+              "name": "Spanish Guards (1)"
+            },
+            {
+              "unit": "lkf-guards",
+              "name": "Spanish Guards (2)"
+            },
+            {
+              "unit": "lkf-guards",
+              "name": "Spanish Guards (3)"
+            },
+            {
+              "unit": "lkf-guards",
+              "name": "Walloon Guards (1)"
+            },
+            {
+              "unit": "lkf-guards",
+              "name": "Walloon Guards (2)"
+            },
+            {
+              "unit": "lkf-guards",
+              "name": "Walloon Guards (3)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Comesfort"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Castellar"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Gueldres"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Benmel"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Santal of Gende"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Armada"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Lombardy"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Milan"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Uribe"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Mulfeta"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "Aguilar's Left",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Count of Aguilar"
+          },
+          "units": [
+            {
+              "unit": "lkf-dragoons",
+              "name": "Dragoons of Marimon"
+            },
+            {
+              "unit": "lkf-dragoons",
+              "name": "Dragoons of Quimalol"
+            },
+            {
+              "unit": "lkf-dragoons",
+              "name": "Dragoons of Grinao"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Old Santiago"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Bargas"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Reina"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "Merode's Second Line",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Count of Merode"
+          },
+          "units": [
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Asturias"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Muerte"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Pozoblanco"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Estrella"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Lanzarote"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Extremadura"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "Zúñiga's Second Line",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant-General Pedro de Zúñiga"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "Castile"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Murcia"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Trujillo"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Savoy"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Écija"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Naples Sea"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Extremadura"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Toledo"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Sicily"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Coria"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "León"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Vitoria"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Segovia (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Segovia (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Naples"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "Navamorquende's Second Line",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Lieutenant-General Navamorquende"
+          },
+          "units": [
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "New Roussillon"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "New Granada"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Velasco"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Carvajal"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Cavalry of Raja"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Cavalry of Jaén"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Old Roussillon"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "Canales's Artillery",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Marquis of Canales"
+          },
+          "units": [
+            {
+              "unit": "lkf-artillery",
+              "name": "Spanish batteries (1)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "Spanish batteries (2)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "Spanish batteries (3)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

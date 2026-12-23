@@ -298,6 +298,43 @@ export const battleStrengths: Record<string, SideStrength[]> = {
     { label: "Arthurian", men: "unknown" },
     { label: "Rebel", men: "unknown", extra: "twice Arthur's, in the French romances" },
   ],
+  // The War of the Spanish Succession
+  schellenberg: [
+    { label: "Allied", men: "22,000" },
+    { label: "Franco-Bavarian", men: "12,000", guns: "8" },
+  ],
+  blenheim: [
+    { label: "Allied", men: "52,000", guns: "66" },
+    { label: "Franco-Bavarian", men: "56,000", guns: "90" },
+  ],
+  ramillies: [
+    { label: "Allied", men: "62,000" },
+    { label: "French", men: "60,000" },
+  ],
+  turin: [
+    { label: "Allied", men: "36,000", extra: "in all, with the garrison" },
+    { label: "French", men: "60,000", extra: "in all, with the siege lines" },
+  ],
+  almansa: [
+    { label: "Allied", men: "16,000–16,500" },
+    { label: "Bourbon", men: "21,000–25,000" },
+  ],
+  oudenarde: [
+    { label: "Allied", men: "90,000" },
+    { label: "French", men: "90,000" },
+  ],
+  malplaquet: [
+    { label: "Allied", men: "86,000–110,000", guns: "100" },
+    { label: "French", men: "75,000–90,000", guns: "80" },
+  ],
+  villaviciosa: [
+    { label: "Allied", men: "12,000", extra: "without Charles's cavalry" },
+    { label: "Bourbon", men: "20,000" },
+  ],
+  denain: [
+    { label: "French", men: "24,000–26,000", engaged: true, extra: "of 70,000" },
+    { label: "Allied", men: "8,500–10,500", engaged: true, extra: "of 100,000" },
+  ],
   // The Wars of the Roses
   "st-albans-1455": [
     { label: "Yorkist", men: "3,000–7,000" },

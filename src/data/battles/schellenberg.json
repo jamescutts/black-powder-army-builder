@@ -1,0 +1,603 @@
+{
+  "id": "schellenberg",
+  "name": "Schellenberg",
+  "date": "2 July 1704",
+  "campaign": "spanish-succession",
+  "art": {
+    "src": "/art/battle-of-schellenberg-huchtenburgh-960.jpg",
+    "title": "The Battle of the Schellenberg",
+    "artist": "Jan van Huchtenburgh",
+    "date": "c. 1704",
+    "page": "https://commons.wikimedia.org/wiki/File:Prince_Eugene's_battle_of_Schellenberg_(cropped).webp"
+  },
+  "sides": {
+    "Allied": {
+      "commander": "The Duke of Marlborough",
+      "portrait": {
+        "src": "/portraits/1st-duke-of-marlborough-250.jpg",
+        "title": "John Churchill, 1st Duke of Marlborough",
+        "artist": "Godfrey Kneller",
+        "page": "https://commons.wikimedia.org/wiki/File:1st_Duke_of_Marlborough.jpg",
+        "focus": "50% 14%",
+        "date": "1702"
+      }
+    },
+    "Franco-Bavarian": {
+      "commander": "Count d'Arco"
+    }
+  },
+  "summary": "After his long march from the Rhine to the Danube, Marlborough needed a crossing and a magazine, and chose Donauwörth. Count d'Arco held the Schellenberg heights above the town with 12,000 Franco-Bavarians in half-finished works. Rather than lay siege, Marlborough stormed the hill that evening; his first attacks were thrown back with terrible loss, until the Margrave of Baden's men broke in where the defences were weakest and the defenders fled for the Danube.",
+  "sources": [
+    {
+      "label": "Battle of Schellenberg (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Schellenberg"
+    }
+  ],
+  "forces": [
+    {
+      "id": "schellenberg-allied",
+      "nationId": "british-1700",
+      "name": "Marlborough's Storming Columns",
+      "side": "Allied",
+      "summary": "The vanguard of Marlborough's army, at the foot of the Schellenberg after a fifteen-mile march: a forlorn hope of Guards grenadiers, Goor's stormers carrying fascines, two echelons of eight battalions each, English, Dutch, Hanoverian and Hessian, and the horse and dragoons waiting below. Twice thrown back from the breastworks, they went in a third time as Baden broke in on the flank.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to each battalion, or to each regiment of horse (two small ones of a brigade together).",
+        "The book has Allied Infantry and Dragoons stand for the Dutch, Hessians and Hanoverians (p. 25); here they stand too for the Danes, Prussians, Swiss and other troops in Anglo-Dutch pay. The Dutch battalions take the Platoon Firing of this war, grenadier battalions the Grenadiers upgrade. Allied Dragoons stand for all their horse, which the list has no other template for.",
+        "Wikipedia gives the attack's shape rather than its regiments: a forlorn hope of 80 grenadiers of the 1st Guards, 5,850 stormers drawn 130 men from each battalion (four units here), two echelons of eight battalions under Withers and Horn, and Lumley's and Hompesch's 35 squadrons, British and Dutch (nine units). Eight of the reserve battalions went to support Baden's breakthrough: four units.",
+        "Goor was killed in the first assault; Horn is rated 7 for the list, which needs one commander at 7.",
+        "Holcroft Blood's guns, the book's upgrade, ranged on the summit from beside Berg."
+      ],
+      "portrait": {
+        "src": "/portraits/1st-duke-of-marlborough-250.jpg",
+        "title": "John Churchill, 1st Duke of Marlborough",
+        "artist": "Godfrey Kneller",
+        "page": "https://commons.wikimedia.org/wiki/File:1st_Duke_of_Marlborough.jpg",
+        "focus": "50% 14%",
+        "date": "1702"
+      },
+      "command": [
+        {
+          "unit": "lkb-cinc",
+          "variant": "The Duke of Marlborough (Staff Rating 9, 1704-1711 only)",
+          "name": "The Duke of Marlborough"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkb-brigade",
+          "name": "The Forlorn Hope",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Viscount Mordaunt"
+          },
+          "units": [
+            {
+              "unit": "lkb-guards",
+              "name": "Grenadiers of the 1st Foot Guards, with Colonel Munden"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "Goor's Stormers",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant-General Johan Wijnand van Goor"
+          },
+          "units": [
+            {
+              "unit": "lkb-infantry",
+              "name": "English and Scots stormers (1)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "English and Scots stormers (2)"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Dutch and German stormers (1)"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Dutch and German stormers (2)"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "Withers's Echelon",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major-General Henry Withers"
+          },
+          "units": [
+            {
+              "unit": "lkb-infantry",
+              "name": "English battalions (1)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "English battalions (2)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "English battalions (3)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "English battalions (4)"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Dutch battalions (1)",
+              "options": [
+                "platoon-firing-allied-infantry"
+              ]
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Dutch battalions (2)",
+              "options": [
+                "platoon-firing-allied-infantry"
+              ]
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Hanoverian battalion"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Hessian battalion"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "Horn's Echelon",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Count Horn"
+          },
+          "units": [
+            {
+              "unit": "lkb-infantry",
+              "name": "English and Scots battalions (1)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "English and Scots battalions (2)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "English and Scots battalions (3)"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Dutch battalions (1)",
+              "options": [
+                "platoon-firing-allied-infantry"
+              ]
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Dutch battalions (2)",
+              "options": [
+                "platoon-firing-allied-infantry"
+              ]
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Dutch battalions (3)",
+              "options": [
+                "platoon-firing-allied-infantry"
+              ]
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Hanoverian and Hessian battalions (1)"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Hanoverian and Hessian battalions (2)"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "The Reserve",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Reserve battalions sent to Baden (1)"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Reserve battalions sent to Baden (2)"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Reserve battalions sent to Baden (3)"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Reserve battalions sent to Baden (4)"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "Lumley's Horse",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant-General Henry Lumley"
+          },
+          "units": [
+            {
+              "unit": "lkb-horse",
+              "name": "English horse (1)"
+            },
+            {
+              "unit": "lkb-horse",
+              "name": "English horse (2)"
+            },
+            {
+              "unit": "lkb-horse",
+              "name": "English horse (3)"
+            },
+            {
+              "unit": "lkb-dragoons",
+              "name": "English dragoons (1)"
+            },
+            {
+              "unit": "lkb-dragoons",
+              "name": "English dragoons (2)"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "Hompesch's Dutch Horse",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Count Reynard van Hompesch"
+          },
+          "units": [
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Dutch horse (1)"
+            },
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Dutch horse (2)"
+            },
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Dutch horse (3)"
+            },
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Dutch horse (4)"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "Blood's Guns",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Colonel Holcroft Blood"
+          },
+          "units": [
+            {
+              "unit": "lkb-artillery",
+              "name": "Blood's batteries by Berg",
+              "options": [
+                "colonel-holcroft-blood-artillery"
+              ]
+            },
+            {
+              "unit": "lkb-artillery",
+              "name": "Blood's batteries by Berg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schellenberg-baden",
+      "nationId": "austrian-1700",
+      "name": "Baden's Imperials",
+      "side": "Allied",
+      "summary": "The Margrave of Baden's wing, half an hour behind Marlborough: a brigade of Imperial grenadiers that crossed the Kaibach and found the line between the town walls and the hill almost unmanned, broke in, beat off d'Arco's dismounted dragoons and came up behind the defenders of the summit.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to each battalion, or to each regiment of horse (two small ones of a brigade together).",
+        "The Prussians, Danes and the German princes' contingents with Prince Eugene are built from the Austrian list: their foot Austrian Infantry (their grenadier battalions Grenadiers), their horse Cuirassiers or Dragoons as they were.",
+        "Wikipedia has a brigade of Imperial grenadiers, three of whose companies drove off the French dragoons, and Baden's Imperial troops behind them, without their numbers: the units here are ours.",
+        "Baden had his horse shot from under him and was wounded in the foot."
+      ],
+      "portrait": {
+        "src": "/portraits/hgm-ludwig-wilhelm-von-baden-baden-250.jpg",
+        "title": "Louis William, Margrave of Baden-Baden",
+        "artist": "unknown",
+        "page": "https://commons.wikimedia.org/wiki/File:HGM_Ludwig_Wilhelm_von_Baden_Baden.jpg",
+        "focus": "50% 12%",
+        "date": "c. 1705"
+      },
+      "flag": "/flags/austria.svg",
+      "command": [
+        {
+          "unit": "lka-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Margrave of Baden"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lka-brigade",
+          "name": "The Imperial Grenadiers",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lka-grenadiers",
+              "name": "Imperial grenadiers (1)"
+            },
+            {
+              "unit": "lka-grenadiers",
+              "name": "Imperial grenadiers (2)"
+            },
+            {
+              "unit": "lka-grenadiers",
+              "name": "Imperial grenadiers (3)"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "Baden's Foot",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial battalions (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial battalions (2)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial battalions (3)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial battalions (4)"
+            },
+            {
+              "unit": "lka-artillery",
+              "name": "Imperial guns"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schellenberg-franco-bavarian",
+      "nationId": "french-1700",
+      "name": "D'Arco's Franco-Bavarians",
+      "side": "Franco-Bavarian",
+      "summary": "The 12,000 men sent to hold the Schellenberg, the best of the Bavarian army, the Elector's Guards and the Prince Electoral's regiment among them, and seven French battalions, behind breastworks still half dug, with de la Colonie's grenadiers on the open summit under Blood's fire.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to each battalion, or to each regiment of horse (two small ones of a brigade together).",
+        "The book has no list for the Elector's army: it's built from the French one, the Bavarian foot as French Infantry and the Elector's Leibgarde as Guards, his cuirassiers as Line Cavalry.",
+        "Wikipedia gives the garrison as 16 Bavarian and seven French battalions, six squadrons of French dragoons and three of Bavarian, and 16 guns (four units here); in Donauwörth, a French battalion and two of Bavarian militia. Its regiments, beyond the Guards and the Prince Electoral's, aren't named.",
+        "De la Colonie's regiment, French-officered in the Elector's pay, is Foreign Infantry. Du Bordet shut the town's gates and left the Schellenberg's flank to Baden."
+      ],
+      "flag": "/flags/bavaria.svg",
+      "command": [
+        {
+          "unit": "lkf-cinc",
+          "variant": "Poor Commander (Staff Rating 7)",
+          "name": "Count d'Arco"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkf-brigade",
+          "name": "The Elector's Guards",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Marquis de Maffei"
+          },
+          "units": [
+            {
+              "unit": "lkf-guards",
+              "name": "Bavarian Leibgarde (1)"
+            },
+            {
+              "unit": "lkf-guards",
+              "name": "Bavarian Leibgarde (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Regiment Kurprinz (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Regiment Kurprinz (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Bavarian battalions (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Bavarian battalions (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Bavarian battalions (3)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Bavarian battalions (4)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The Bavarian Line",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "Bavarian battalions (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Bavarian battalions (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Bavarian battalions (3)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Bavarian battalions (4)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Bavarian battalions (5)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Bavarian battalions (6)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Bavarian battalions (7)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Bavarian battalions (8)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "The guns in Gustavus's fort (1)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "The guns in Gustavus's fort (2)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The French",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Comte de Lée"
+          },
+          "units": [
+            {
+              "unit": "lkf-foreign",
+              "name": "De la Colonie's Grenadiers Rouges"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (3)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (4)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (5)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (6)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "The guns by the Boschberg wood (1)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "The guns by the Boschberg wood (2)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The Dragoons",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkf-dragoons",
+              "name": "French dragoons (1)"
+            },
+            {
+              "unit": "lkf-dragoons",
+              "name": "French dragoons (2)"
+            },
+            {
+              "unit": "lkf-dragoons",
+              "name": "Bavarian dragoons"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The Garrison of Donauwörth",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Colonel Du Bordet"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalion"
+            },
+            {
+              "unit": "lkf-militia",
+              "name": "Bavarian militia (1)"
+            },
+            {
+              "unit": "lkf-militia",
+              "name": "Bavarian militia (2)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

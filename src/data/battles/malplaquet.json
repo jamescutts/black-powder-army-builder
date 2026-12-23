@@ -1,0 +1,1126 @@
+{
+  "id": "malplaquet",
+  "name": "Malplaquet",
+  "date": "11 September 1709",
+  "campaign": "spanish-succession",
+  "art": {
+    "src": "/art/the-battle-of-malplaquet-huchtenburgh-960.jpg",
+    "title": "The Battle of Malplaquet, 1709",
+    "artist": "after Jan van Huchtenburgh",
+    "date": "c. 1720–1730",
+    "page": "https://commons.wikimedia.org/wiki/File:Copy_after_Jan_van_Huchtenburgh_(Haarlem_1647-Amsterdam_1733)_-_The_Battle_of_Malplaquet,_1709_-_RCIN_404898_-_Royal_Collection.jpg"
+  },
+  "sides": {
+    "Allied": {
+      "commander": "The Duke of Marlborough",
+      "portrait": {
+        "src": "/portraits/1st-duke-of-marlborough-250.jpg",
+        "title": "John Churchill, 1st Duke of Marlborough",
+        "artist": "Godfrey Kneller",
+        "page": "https://commons.wikimedia.org/wiki/File:1st_Duke_of_Marlborough.jpg",
+        "focus": "50% 14%",
+        "date": "1702"
+      }
+    },
+    "French": {
+      "commander": "Marshal Villars",
+      "portrait": {
+        "src": "/portraits/rigaud-claude-louis-hector-de-villars-chateau-de-vaux-le-vicomte-250.jpg",
+        "title": "Claude Louis Hector, Duc de Villars, Marshal of France",
+        "artist": "Hyacinthe Rigaud",
+        "page": "https://commons.wikimedia.org/wiki/File:Rigaud_-_Claude_Louis_Hector_de_Villars_-_Ch%C3%A2teau_de_Vaux-le-Vicomte.jpg",
+        "focus": "50% 22%",
+        "date": "1704"
+      }
+    }
+  },
+  "summary": "To save Mons, Villars dug in his army in the gap between two woods at Malplaquet. Marlborough and Eugene attacked both flanks to draw in his reserves: the Dutch on the left were cut to pieces before the French works, and the fighting in the woods on the right was murderous. When Villars, wounded, had stripped his centre, the allied infantry took its redoubts and the horse went through, but Boufflers' cavalry held them while the French withdrew in good order. The allies lost a quarter of their army, the bloodiest battle of the century until Borodino.",
+  "sources": [
+    {
+      "label": "Battle of Malplaquet (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Malplaquet"
+    },
+    {
+      "label": "British Battles: the Battle of Malplaquet (the British regiments)",
+      "url": "https://www.britishbattles.com/war-of-the-spanish-succession/battle-of-malplaquet/"
+    }
+  ],
+  "forces": [
+    {
+      "id": "malplaquet-eugene",
+      "nationId": "austrian-1700",
+      "name": "Eugene's Right",
+      "side": "Allied",
+      "summary": "The allied right, which went into the Wood of Sars at half past eight behind Finckenstein, Lottum and Schulenburg and fought there for three hours, tree by tree, until Villars had stripped his centre to hold it. Eugene was hit in the head and would not leave the field.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to about two battalions or six squadrons, to keep an army of this size playable: the British regiments, mostly of one battalion, are paired. Where the account gives a contingent's numbers but not its regiments, its units are named for it.",
+        "The Prussians, Danes and the German princes' contingents with Prince Eugene are built from the Austrian list: their foot Austrian Infantry (their grenadier battalions Grenadiers), their horse Cuirassiers or Dragoons as they were.",
+        "Wikipedia names the commanders of the attack on the Wood of Sars, not its regiments: the units are ours, from the allies' 129 battalions and 252 squadrons.",
+        "The Austrian list allows no more than three commanders at Staff Rating 8: the others are 7."
+      ],
+      "portrait": {
+        "src": "/portraits/prince-eugene-of-savoy-kupetzky-250.jpg",
+        "title": "Prince Eugene of Savoy",
+        "artist": "Jan Kupecký",
+        "page": "https://commons.wikimedia.org/wiki/File:Prince_Eugene_of_Savoy_-_Kupetzky.jpg",
+        "focus": "50% 18%",
+        "date": "1717"
+      },
+      "flag": "/flags/austria.svg",
+      "command": [
+        {
+          "unit": "lka-cinc",
+          "variant": "Prince Eugene of Savoy (Staff Rating 9, 1690-1738 only)",
+          "name": "Prince Eugene of Savoy"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lka-brigade",
+          "name": "Finckenstein's Column",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Count Finckenstein"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Prussian battalions (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Prussian battalions (2)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Prussian battalions (3)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Prussian battalions (4)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Prussian battalions (5)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Prussian battalions (6)"
+            },
+            {
+              "unit": "lka-artillery",
+              "name": "Allied guns"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "Lottum's Column",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Count Lottum"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Prussian and German battalions (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Prussian and German battalions (2)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Prussian and German battalions (3)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Prussian and German battalions (4)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Prussian and German battalions (5)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Prussian and German battalions (6)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Prussian and German battalions (7)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Prussian and German battalions (8)"
+            },
+            {
+              "unit": "lka-artillery",
+              "name": "Allied guns"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "Schulenburg's Column",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Count Schulenburg"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial and Saxon battalions (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial and Saxon battalions (2)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial and Saxon battalions (3)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial and Saxon battalions (4)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial and Saxon battalions (5)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial and Saxon battalions (6)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial and Saxon battalions (7)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial and Saxon battalions (8)"
+            },
+            {
+              "unit": "lka-artillery",
+              "name": "Allied guns"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "The Imperial Horse",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Imperial cuirassiers (1)"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Imperial cuirassiers (2)"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Imperial cuirassiers (3)"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Imperial cuirassiers (4)"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Imperial cuirassiers (5)"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Imperial cuirassiers (6)"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Imperial dragoons (1)"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Imperial dragoons (2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "malplaquet-british",
+      "nationId": "british-1700",
+      "name": "Orkney's Centre",
+      "side": "Allied",
+      "summary": "The allied centre: Orkney's British foot, who took the French redoubts at midday once Villars had emptied them, the great battery, and the horse that poured through the gap and fought Boufflers's cavalry to a standstill; with them Withers's 21 battalions from Tournai, who came round through the north of the Wood of Sars too late.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to about two battalions or six squadrons, to keep an army of this size playable: the British regiments, mostly of one battalion, are paired. Where the account gives a contingent's numbers but not its regiments, its units are named for it.",
+        "The book has Allied Infantry and Dragoons stand for the Dutch, Hessians and Hanoverians (p. 25); here they stand too for the Danes, Prussians, Swiss and other troops in Anglo-Dutch pay. The Dutch battalions take the Platoon Firing of this war, grenadier battalions the Grenadiers upgrade. Allied Dragoons stand for all their horse, which the list has no other template for.",
+        "British Battles names the British regiments at the battle, without their brigades. Wikipedia gives the 21 battalions under Withers and the eighty squadrons of the centre at midday: their units are ours.",
+        "Withers, who arrived after the fighting had largely ended, is rated 7."
+      ],
+      "portrait": {
+        "src": "/portraits/1st-duke-of-marlborough-250.jpg",
+        "title": "John Churchill, 1st Duke of Marlborough",
+        "artist": "Godfrey Kneller",
+        "page": "https://commons.wikimedia.org/wiki/File:1st_Duke_of_Marlborough.jpg",
+        "focus": "50% 14%",
+        "date": "1702"
+      },
+      "flag": "/flags/britain-1707.svg",
+      "command": [
+        {
+          "unit": "lkb-cinc",
+          "variant": "The Duke of Marlborough (Staff Rating 9, 1704-1711 only)",
+          "name": "The Duke of Marlborough"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkb-brigade",
+          "name": "Orkney's British",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Earl of Orkney"
+          },
+          "units": [
+            {
+              "unit": "lkb-guards",
+              "name": "1st and Coldstream Foot Guards"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "The Royal Regiment (1st Foot, two battalions)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "The Buffs (3rd) and the King's (8th Foot)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "10th and 15th Foot"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "16th Foot and the Royal Irish (18th Foot)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "19th Foot and Royal Scots Fusiliers"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "Royal Welch Fusiliers and 24th Foot"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "The Cameronians (26th) and 28th Foot"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "29th and 37th Foot"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "Withers's Detachment",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Lieutenant-General Henry Withers"
+          },
+          "units": [
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Withers's battalions from Tournai (1)"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Withers's battalions from Tournai (2)"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Withers's battalions from Tournai (3)"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Withers's battalions from Tournai (4)"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Withers's battalions from Tournai (5)"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Withers's battalions from Tournai (6)"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Withers's battalions from Tournai (7)"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Withers's battalions from Tournai (8)"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Withers's battalions from Tournai (9)"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Withers's battalions from Tournai (10)"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "The British Horse",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant-General Henry Lumley"
+          },
+          "units": [
+            {
+              "unit": "lkb-horse",
+              "name": "The King's Regiment of Horse and the 3rd Horse"
+            },
+            {
+              "unit": "lkb-horse",
+              "name": "5th and 6th Horse"
+            },
+            {
+              "unit": "lkb-horse",
+              "name": "7th Horse"
+            },
+            {
+              "unit": "lkb-dragoons",
+              "name": "The Scots Greys and Ross's (5th Dragoons)"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "The Horse of the Centre",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Prince of Auvergne"
+          },
+          "units": [
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Dutch, Hanoverian and Prussian horse (1)"
+            },
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Dutch, Hanoverian and Prussian horse (2)"
+            },
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Dutch, Hanoverian and Prussian horse (3)"
+            },
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Dutch, Hanoverian and Prussian horse (4)"
+            },
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Dutch, Hanoverian and Prussian horse (5)"
+            },
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Dutch, Hanoverian and Prussian horse (6)"
+            },
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Dutch, Hanoverian and Prussian horse (7)"
+            },
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Dutch, Hanoverian and Prussian horse (8)"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "The Great Battery",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkb-artillery",
+              "name": "The great battery (1)"
+            },
+            {
+              "unit": "lkb-artillery",
+              "name": "The great battery (2)"
+            },
+            {
+              "unit": "lkb-artillery",
+              "name": "The great battery (3)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "malplaquet-dutch",
+      "nationId": "british-1700",
+      "name": "Orange's Dutch",
+      "side": "Allied",
+      "summary": "The allied left, sent against the French entrenchments by the Wood of Lanière to pin Boufflers: Fagel's 13 battalions, the Scots Brigade and the Swiss among them, then 17 more under the young Prince of Orange. They took Blairon Farm and broke into the works, and were thrown back with 8,000 men down.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to about two battalions or six squadrons, to keep an army of this size playable: the British regiments, mostly of one battalion, are paired. Where the account gives a contingent's numbers but not its regiments, its units are named for it.",
+        "The book has Allied Infantry and Dragoons stand for the Dutch, Hessians and Hanoverians (p. 25); here they stand too for the Danes, Prussians, Swiss and other troops in Anglo-Dutch pay. The Dutch battalions take the Platoon Firing of this war, grenadier battalions the Grenadiers upgrade. Allied Dragoons stand for all their horse, which the list has no other template for.",
+        "Wikipedia gives Fagel 13 battalions with Swiss and the Scots Brigade, then 17 more sent in by Orange and Goslinga, and eight Swiss battalions in all with the Dutch; the Dutch infantry lost 8,462 men. The units are ours. Orange, who pressed the second attack, is rated 7."
+      ],
+      "flag": "/flags/netherlands.svg",
+      "command": [
+        {
+          "unit": "lkb-cinc",
+          "variant": "Poor Commander (Staff Rating 7)",
+          "name": "Prince of Orange"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkb-brigade",
+          "name": "Fagel's Attack",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "François Nicolas Fagel"
+          },
+          "units": [
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "The Scots Brigade in Dutch service (1)"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "The Scots Brigade in Dutch service (2)"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Swiss battalions in Dutch service (1)"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Swiss battalions in Dutch service (2)"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Dutch battalions (1)",
+              "options": [
+                "platoon-firing-allied-infantry"
+              ]
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Dutch battalions (2)",
+              "options": [
+                "platoon-firing-allied-infantry"
+              ]
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Dutch battalions (3)",
+              "options": [
+                "platoon-firing-allied-infantry"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "Orange's Second Attack",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Sicco van Goslinga"
+          },
+          "units": [
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Dutch Guards",
+              "options": [
+                "platoon-firing-allied-infantry"
+              ]
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Swiss battalions in Dutch service (1)"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Swiss battalions in Dutch service (2)"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Dutch battalions (1)",
+              "options": [
+                "platoon-firing-allied-infantry"
+              ]
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Dutch battalions (2)",
+              "options": [
+                "platoon-firing-allied-infantry"
+              ]
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Dutch battalions (3)",
+              "options": [
+                "platoon-firing-allied-infantry"
+              ]
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Dutch battalions (4)",
+              "options": [
+                "platoon-firing-allied-infantry"
+              ]
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Dutch battalions (5)",
+              "options": [
+                "platoon-firing-allied-infantry"
+              ]
+            },
+            {
+              "unit": "lkb-artillery",
+              "name": "Dutch guns (1)"
+            },
+            {
+              "unit": "lkb-artillery",
+              "name": "Dutch guns (2)"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "Tilly's Dutch Horse",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Count Tilly"
+          },
+          "units": [
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Dutch horse (1)"
+            },
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Dutch horse (2)"
+            },
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Dutch horse (3)"
+            },
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Dutch horse (4)"
+            },
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Dutch horse (5)"
+            },
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Dutch horse (6)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "malplaquet-villars",
+      "nationId": "french-1700",
+      "name": "Villars's Left and Centre",
+      "side": "French",
+      "summary": "The French left in its entrenchments in the Wood of Sars, the Irish Brigade among them, and the centre between the woods, which Villars emptied battalion by battalion to hold the wood until only nine were left against twenty-three; then he was badly wounded in the knee.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to about two battalions or six squadrons, to keep an army of this size playable: the British regiments, mostly of one battalion, are paired. Where the account gives a contingent's numbers but not its regiments, its units are named for it.",
+        "The Swiss, German, Walloon, Italian and Irish regiments are Foreign Infantry. The Maison du Roi and Gendarmerie are Gendarmerie, the other regiments of horse French Line Cavalry. The book has no list for the Elector's army: it's built from the French one, the Bavarian foot as French Infantry and the Elector's Leibgarde as Guards, his cuirassiers as Line Cavalry.",
+        "Wikipedia gives the French army 75,000 to 90,000 men with Bavarians, Swiss and the Irish Brigade, and has Villars move another twelve battalions to his left; by midday nine battalions held the centre. The units are ours.",
+        "The Bavarian and Cologne Guards of the exiled Elector, with de la Colonie, are French Guards here."
+      ],
+      "portrait": {
+        "src": "/portraits/rigaud-claude-louis-hector-de-villars-chateau-de-vaux-le-vicomte-250.jpg",
+        "title": "Claude Louis Hector, Duc de Villars, Marshal of France",
+        "artist": "Hyacinthe Rigaud",
+        "page": "https://commons.wikimedia.org/wiki/File:Rigaud_-_Claude_Louis_Hector_de_Villars_-_Ch%C3%A2teau_de_Vaux-le-Vicomte.jpg",
+        "focus": "50% 22%",
+        "date": "1704"
+      },
+      "command": [
+        {
+          "unit": "lkf-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Marshal Villars"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkf-brigade",
+          "name": "The Wood of Sars",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions in the Wood of Sars (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions in the Wood of Sars (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions in the Wood of Sars (3)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions in the Wood of Sars (4)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions in the Wood of Sars (5)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions in the Wood of Sars (6)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions in the Wood of Sars (7)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions in the Wood of Sars (8)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions in the Wood of Sars (9)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions in the Wood of Sars (10)"
+            },
+            {
+              "unit": "lkf-foreign",
+              "name": "The Irish Brigade (1)"
+            },
+            {
+              "unit": "lkf-foreign",
+              "name": "The Irish Brigade (2)"
+            },
+            {
+              "unit": "lkf-foreign",
+              "name": "The Irish Brigade (3)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "French guns"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The Reinforcements from the Centre",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions sent to the left (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions sent to the left (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions sent to the left (3)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions sent to the left (4)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions sent to the left (5)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions sent to the left (6)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The Centre",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Colonel de la Colonie"
+          },
+          "units": [
+            {
+              "unit": "lkf-guards",
+              "name": "Bavarian Guards"
+            },
+            {
+              "unit": "lkf-guards",
+              "name": "Cologne Guards"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions of the redoubts (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions of the redoubts (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions of the redoubts (3)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "The redoubts' guns (1)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "The redoubts' guns (2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "malplaquet-boufflers",
+      "nationId": "french-1700",
+      "name": "Boufflers's Right",
+      "side": "French",
+      "summary": "The French right behind its entrenchments by the Wood of Lanière, where Villars had put the bulk of his foot under the old Marshal Boufflers, who had volunteered to serve under his junior: it broke the Dutch attacks and made no counter-attack, then covered the army's orderly retreat.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to about two battalions or six squadrons, to keep an army of this size playable: the British regiments, mostly of one battalion, are paired. Where the account gives a contingent's numbers but not its regiments, its units are named for it.",
+        "The Swiss, German, Walloon, Italian and Irish regiments are Foreign Infantry. The Maison du Roi and Gendarmerie are Gendarmerie, the other regiments of horse French Line Cavalry.",
+        "Wikipedia gives Boufflers over 60 battalions, and six Swiss battalions with the French, two of them the Swiss Guards. The units are ours. Both lines are rated 7 for the list, which needs two commanders at 7: Boufflers made no counter-attack."
+      ],
+      "command": [
+        {
+          "unit": "lkf-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Marshal Boufflers"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkf-brigade",
+          "name": "The Guards",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkf-guards",
+              "name": "Gardes Françaises (1)"
+            },
+            {
+              "unit": "lkf-guards",
+              "name": "Gardes Françaises (2)"
+            },
+            {
+              "unit": "lkf-guards",
+              "name": "Gardes Suisses"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The First Line of the Right",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions of the right (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions of the right (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions of the right (3)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions of the right (4)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions of the right (5)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions of the right (6)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions of the right (7)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions of the right (8)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions of the right (9)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions of the right (10)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions of the right (11)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions of the right (12)"
+            },
+            {
+              "unit": "lkf-foreign",
+              "name": "Swiss battalions in French service (1)"
+            },
+            {
+              "unit": "lkf-foreign",
+              "name": "Swiss battalions in French service (2)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "French guns (1)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "French guns (2)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The Second Line of the Right",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions of the right (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions of the right (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions of the right (3)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions of the right (4)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions of the right (5)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions of the right (6)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions of the right (7)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions of the right (8)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions of the right (9)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions of the right (10)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions of the right (11)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions of the right (12)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions of the right (13)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "French guns (1)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "French guns (2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "malplaquet-horse",
+      "nationId": "french-1700",
+      "name": "The French Horse",
+      "side": "French",
+      "summary": "The French cavalry massed behind the infantry: the Maison du Roi, badly placed and cut up by the allied guns through the morning, which Boufflers led in charge after charge against the allied horse coming through the redoubts, and held the centre while the army withdrew.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to about two battalions or six squadrons, to keep an army of this size playable: the British regiments, mostly of one battalion, are paired. Where the account gives a contingent's numbers but not its regiments, its units are named for it.",
+        "The Swiss, German, Walloon, Italian and Irish regiments are Foreign Infantry. The Maison du Roi and Gendarmerie are Gendarmerie, the other regiments of horse French Line Cavalry.",
+        "British Battles gives the French 260 squadrons: these are the sixty or so of the centre and the Maison du Roi that fought; the rest are left out. The units are ours."
+      ],
+      "command": [
+        {
+          "unit": "lkf-cinc",
+          "variant": "Average Commander (Staff Rating 8)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkf-brigade",
+          "name": "The Maison du Roi",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkf-gendarmerie",
+              "name": "Maison du Roi (1)"
+            },
+            {
+              "unit": "lkf-gendarmerie",
+              "name": "Maison du Roi (2)"
+            },
+            {
+              "unit": "lkf-gendarmerie",
+              "name": "Maison du Roi (3)"
+            },
+            {
+              "unit": "lkf-gendarmerie",
+              "name": "Maison du Roi (4)"
+            },
+            {
+              "unit": "lkf-gendarmerie",
+              "name": "Gendarmerie de France (1)"
+            },
+            {
+              "unit": "lkf-gendarmerie",
+              "name": "Gendarmerie de France (2)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The Horse of the Centre",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "French horse (1)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "French horse (2)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "French horse (3)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "French horse (4)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "French horse (5)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "French horse (6)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "French horse (7)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "French horse (8)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "French horse (9)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "French horse (10)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The Carabiniers",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Carabiniers (1)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Carabiniers (2)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -83,6 +83,16 @@ export const battleResults: Record<string, BattleResult> = {
   badon: win("British"),
   charford: win("Saxon", "Cerdic and Cynric began to reign"),
   camlann: draw("Legend", "Arthur and Mordred both fell"),
+  // The War of the Spanish Succession
+  schellenberg: win("Allied"),
+  blenheim: win("Allied", "Tallard captured; Bavaria knocked out of the war"),
+  ramillies: win("Allied"),
+  turin: win("Allied", "the siege raised; the French driven from northern Italy"),
+  almansa: win("Bourbon"),
+  oudenarde: win("Allied"),
+  malplaquet: win("Allied", "at the cost of a quarter of their army"),
+  villaviciosa: win("Bourbon"),
+  denain: win("French"),
   // The Wars of the Roses
   "st-albans-1455": win("Yorkist"),
   "blore-heath": win("Yorkist"),

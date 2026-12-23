@@ -1,0 +1,335 @@
+{
+  "id": "denain",
+  "name": "Denain",
+  "date": "24 July 1712",
+  "campaign": "spanish-succession",
+  "art": {
+    "src": "/art/alaux-bataille-de-denain-960.jpg",
+    "title": "Bataille de Denain, 24 juillet 1712",
+    "artist": "Jean Alaux",
+    "date": "1839",
+    "page": "https://commons.wikimedia.org/wiki/File:Villars_a_Denain1.jpg"
+  },
+  "sides": {
+    "French": {
+      "commander": "Marshal Villars",
+      "portrait": {
+        "src": "/portraits/rigaud-claude-louis-hector-de-villars-chateau-de-vaux-le-vicomte-250.jpg",
+        "title": "Claude Louis Hector, Duc de Villars, Marshal of France",
+        "artist": "Hyacinthe Rigaud",
+        "page": "https://commons.wikimedia.org/wiki/File:Rigaud_-_Claude_Louis_Hector_de_Villars_-_Ch%C3%A2teau_de_Vaux-le-Vicomte.jpg",
+        "focus": "50% 22%",
+        "date": "1704"
+      }
+    },
+    "Allied": {
+      "commander": "Earl of Albemarle",
+      "portrait": {
+        "src": "/portraits/arnold-joost-van-keppel-1st-earl-of-albemarle-by-sir-godfrey-kneller-bt-250.jpg",
+        "title": "Arnold Joost van Keppel, 1st Earl of Albemarle",
+        "artist": "Godfrey Kneller",
+        "page": "https://commons.wikimedia.org/wiki/File:Arnold_Joost_van_Keppel%2C_1st_Earl_of_Albemarle_by_Sir_Godfrey_Kneller%2C_Bt.jpg",
+        "focus": "50% 28%",
+        "date": "c. 1700"
+      }
+    }
+  },
+  "summary": "With the British gone home to make peace, Prince Eugene besieged Landrecies, his supplies running along a line of entrenchments from Marchiennes through Denain. Villars feinted towards Landrecies, then marched through the night, crossed the Scheldt and stormed the camp at Denain, held by the Earl of Albemarle with some 10,000 Dutch and Imperial troops. They were driven into the river, where many drowned as a bridge collapsed. Villars went on to retake the Allied conquests along the border, and the war in Flanders was over.",
+  "sources": [
+    {
+      "label": "Battle of Denain (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Denain"
+    }
+  ],
+  "forces": [
+    {
+      "id": "denain-french",
+      "nationId": "french-1700",
+      "name": "Villars's Columns",
+      "side": "French",
+      "summary": "The 24,000 infantry Villars picked to lead himself: after a night march feinting at Landrecies they swung behind the Selle in three columns, seized the Scheldt bridges at Neuville, and with the sappers at their head took the camp at Denain with the bayonet, while Broglie's dragoons took the allied convoy.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to about two battalions or six squadrons, to keep an army of this size playable: the British regiments, mostly of one battalion, are paired. Where the account gives a contingent's numbers but not its regiments, its units are named for it.",
+        "The Swiss, German, Walloon, Italian and Irish regiments are Foreign Infantry. The Maison du Roi and Gendarmerie are Gendarmerie, the other regiments of horse French Line Cavalry.",
+        "Wikipedia gives Villars 24,000 to 26,000 men at Denain, the infantry in three columns, and Broglie's dragoons; it names no regiments: the units are ours. Two columns are rated 7 for the list, which needs two commanders at 7.",
+        "Tingry's men, who held the bridge at Prouvy against Eugene's army, didn't fight at Denain and are left out."
+      ],
+      "portrait": {
+        "src": "/portraits/rigaud-claude-louis-hector-de-villars-chateau-de-vaux-le-vicomte-250.jpg",
+        "title": "Claude Louis Hector, Duc de Villars, Marshal of France",
+        "artist": "Hyacinthe Rigaud",
+        "page": "https://commons.wikimedia.org/wiki/File:Rigaud_-_Claude_Louis_Hector_de_Villars_-_Ch%C3%A2teau_de_Vaux-le-Vicomte.jpg",
+        "focus": "50% 22%",
+        "date": "1704"
+      },
+      "command": [
+        {
+          "unit": "lkf-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Marshal Villars"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkf-brigade",
+          "name": "The First Column",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (3)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (4)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (5)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (6)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (7)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (8)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "French guns"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The Second Column",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (3)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (4)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (5)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (6)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (7)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (8)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The Third Column",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (3)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (4)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (5)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (6)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (7)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (8)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "French guns"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "Broglie's Dragoons",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Comte de Broglie"
+          },
+          "units": [
+            {
+              "unit": "lkf-dragoons",
+              "name": "French dragoons (1)"
+            },
+            {
+              "unit": "lkf-dragoons",
+              "name": "French dragoons (2)"
+            },
+            {
+              "unit": "lkf-dragoons",
+              "name": "French dragoons (3)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "denain-allied",
+      "nationId": "british-1700",
+      "name": "Albemarle's Camp",
+      "side": "Allied",
+      "summary": "The Dutch and Imperial corps holding the fortified camp at Denain on Eugene's line of supply, behind field works with no palisade and no outer ditch: overrun by the French columns, its infantry fled for the mill bridge over the Scheldt, which broke under them, and Albemarle was taken with 4,100 men.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to about two battalions or six squadrons, to keep an army of this size playable: the British regiments, mostly of one battalion, are paired. Where the account gives a contingent's numbers but not its regiments, its units are named for it.",
+        "The book has Allied Infantry and Dragoons stand for the Dutch, Hessians and Hanoverians (p. 25); here they stand too for the Danes, Prussians, Swiss and other troops in Anglo-Dutch pay. The Dutch battalions take the Platoon Firing of this war, grenadier battalions the Grenadiers upgrade. Allied Dragoons stand for all their horse, which the list has no other template for.",
+        "Wikipedia gives Albemarle 10 battalions and 23 squadrons, 8,500 to 10,500 men: the units are ours."
+      ],
+      "portrait": {
+        "src": "/portraits/arnold-joost-van-keppel-1st-earl-of-albemarle-by-sir-godfrey-kneller-bt-250.jpg",
+        "title": "Arnold Joost van Keppel, 1st Earl of Albemarle",
+        "artist": "Godfrey Kneller",
+        "page": "https://commons.wikimedia.org/wiki/File:Arnold_Joost_van_Keppel%2C_1st_Earl_of_Albemarle_by_Sir_Godfrey_Kneller%2C_Bt.jpg",
+        "focus": "50% 28%",
+        "date": "c. 1700"
+      },
+      "flag": "/flags/netherlands.svg",
+      "command": [
+        {
+          "unit": "lkb-cinc",
+          "variant": "Poor Commander (Staff Rating 7)",
+          "name": "Earl of Albemarle"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkb-brigade",
+          "name": "Albemarle's Foot",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Dutch battalions (1)",
+              "options": [
+                "platoon-firing-allied-infantry"
+              ]
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Dutch battalions (2)",
+              "options": [
+                "platoon-firing-allied-infantry"
+              ]
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Dutch battalions (3)",
+              "options": [
+                "platoon-firing-allied-infantry"
+              ]
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Dutch battalions (4)",
+              "options": [
+                "platoon-firing-allied-infantry"
+              ]
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Imperial battalions"
+            },
+            {
+              "unit": "lkb-artillery",
+              "name": "The camp's guns"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "Albemarle's Horse",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Dutch and Imperial horse (1)"
+            },
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Dutch and Imperial horse (2)"
+            },
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Dutch and Imperial horse (3)"
+            },
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Dutch and Imperial horse (4)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

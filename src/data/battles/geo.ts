@@ -175,6 +175,8 @@ export const battlePlaces: Record<string, BattlePlace> = {
   malplaquet: { at: [50.336, 3.876], engaged: 161000, label: "right" },
   villaviciosa: { at: [40.786, -2.836], engaged: 32000, label: "right" },
   denain: { at: [50.333, 3.4], engaged: 35000, label: "left" },
+  "vigo-bay": { at: [42.29, -8.66], engaged: 25000, label: "left", naval: true },
+  "malaga-1704": { at: [36.55, -4.1], engaged: 45000, label: "right", naval: true },
   // The Great Northern War
   narva: { at: [59.375, 28.18], engaged: 47000, label: "right" },
   kliszow: { at: [50.617, 20.526], engaged: 35300, label: "right" },
@@ -3449,7 +3451,7 @@ export const campaignMaps: Record<string, CampaignMap> = {
     ],
   },
   "spanish-succession": {
-    theatre: "Flanders, Germany, Italy and Spain, 1704–1712",
+    theatre: "Flanders, Germany, Italy and Spain, 1702–1712",
     sides: [
       { id: "allied", label: "The Grand Alliance", colour: "#a3322a" },
     ],
@@ -3465,6 +3467,7 @@ export const campaignMaps: Record<string, CampaignMap> = {
       { name: "Mons", at: [50.454, 3.952], label: "right" },
       { name: "Lille", at: [50.629, 3.057], label: "left" },
       { name: "Milan", at: [45.464, 9.19], label: "right" },
+      { name: "Gibraltar", at: [36.14, -5.35], label: "left" },
     ],
     borders: [],
     regions: [
@@ -3475,6 +3478,7 @@ export const campaignMaps: Record<string, CampaignMap> = {
       { name: "Bavaria", at: [48.3, 12.2], kind: "province" },
       { name: "Piedmont", at: [44.6, 7.6], kind: "province" },
       { name: "Mediterranean Sea", at: [40.6, 4.5], kind: "sea" },
+      { name: "Atlantic Ocean", at: [44.6, -9.6], kind: "sea" },
     ],
     routes: [
       {

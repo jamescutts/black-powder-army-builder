@@ -1,0 +1,569 @@
+{
+  "id": "almansa",
+  "name": "Almansa",
+  "date": "25 April 1707",
+  "campaign": "spanish-succession",
+  "art": {
+    "src": "/art/balaca-battle-of-almansa-960.jpg",
+    "title": "The Battle of Almansa",
+    "artist": "Ricardo Balaca",
+    "page": "https://commons.wikimedia.org/wiki/File:Balaca-Battle_of_Almansa.jpg"
+  },
+  "sides": {
+    "Allied": {
+      "commander": "Earl of Galway",
+      "portrait": {
+        "src": "/portraits/henri-de-massue-marquis-de-ruvigny-1st-earl-of-galway-attributed-to-michael-dahl-1659-1743-250.jpg",
+        "title": "Henri de Massue, Marquis de Ruvigny, 1st Earl of Galway",
+        "artist": "attributed to Michael Dahl",
+        "page": "https://commons.wikimedia.org/wiki/File:Henri_de_Massue%2C_Marquis_de_Ruvigny%2C_1st_Earl_of_Galway%2C_attributed_to_Michael_Dahl_%281659-1743%29.jpg",
+        "focus": "50% 18%"
+      }
+    },
+    "Bourbon": {
+      "commander": "Duke of Berwick",
+      "portrait": {
+        "src": "/portraits/james-fitzjames-1st-duke-of-berwick-250.jpg",
+        "title": "James FitzJames, 1st Duke of Berwick",
+        "artist": "Charles-Émile Callande de Champmartin, after a 17th-century portrait",
+        "page": "https://commons.wikimedia.org/wiki/File:James_FitzJames_1st_Duke_of_Berwick.jpg",
+        "focus": "50% 12%",
+        "date": "1833–1834"
+      }
+    }
+  },
+  "summary": "In the plain before Almansa the Bourbon army of the Duke of Berwick, illegitimate son of James II, met the British, Portuguese, Dutch and Huguenot army of the Earl of Galway, a French Protestant exile: the English commanded by a Frenchman and the French by an Englishman. Galway attacked the larger army; his centre pushed the Franco-Spanish foot back, but his Portuguese horse fled, his flanks were turned, and much of his infantry surrendered the next day. Valencia and Aragon were restored to Philip V.",
+  "sources": [
+    {
+      "label": "Battle of Almansa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Almansa"
+    },
+    {
+      "label": "Batalla de Almansa (Spanish Wikipedia)",
+      "url": "https://es.wikipedia.org/wiki/Batalla_de_Almansa"
+    }
+  ],
+  "forces": [
+    {
+      "id": "almansa-allied",
+      "nationId": "british-1700",
+      "name": "Galway's English, Dutch and Huguenots",
+      "side": "Allied",
+      "summary": "The allied centre and left, tired from a long march: the English battalions landed at Alicante that winter, the Dutch and the Huguenot regiments, and the English dragoons. They drove back the Bourbon centre, then found themselves alone when the Portuguese broke, and thirteen battalions cut off from the rest surrendered the next morning.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to about two battalions or six squadrons, to keep an army of this size playable: the British regiments, mostly of one battalion, are paired. Where the account gives a contingent's numbers but not its regiments, its units are named for it.",
+        "The book has Allied Infantry and Dragoons stand for the Dutch, Hessians and Hanoverians (p. 25); here they stand too for the Danes, Prussians, Swiss and other troops in Anglo-Dutch pay. The Dutch battalions take the Platoon Firing of this war, grenadier battalions the Grenadiers upgrade. Allied Dragoons stand for all their horse, which the list has no other template for.",
+        "The Spanish article gives the allies 42 battalions and 60 squadrons, and has three regiments of dragoons and 13 battalions landed from England at Alicante in February; of the 13 battalions taken the next day, five were English, five Dutch and three Portuguese (French Wikipedia). The sources name no regiments: the units are ours.",
+        "Galway, who lost his right arm in the battle, attacked a larger army after a long march: he is rated 7."
+      ],
+      "portrait": {
+        "src": "/portraits/henri-de-massue-marquis-de-ruvigny-1st-earl-of-galway-attributed-to-michael-dahl-1659-1743-250.jpg",
+        "title": "Henri de Massue, Marquis de Ruvigny, 1st Earl of Galway",
+        "artist": "attributed to Michael Dahl",
+        "page": "https://commons.wikimedia.org/wiki/File:Henri_de_Massue%2C_Marquis_de_Ruvigny%2C_1st_Earl_of_Galway%2C_attributed_to_Michael_Dahl_%281659-1743%29.jpg",
+        "focus": "50% 18%"
+      },
+      "flag": "/flags/england.svg",
+      "command": [
+        {
+          "unit": "lkb-cinc",
+          "variant": "Poor Commander (Staff Rating 7)",
+          "name": "Earl of Galway"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkb-brigade",
+          "name": "The English Foot",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkb-infantry",
+              "name": "English battalions (1)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "English battalions (2)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "English battalions (3)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "English battalions (4)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "English battalions (5)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "English battalions (6)"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "The Dutch and Huguenot Foot",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Dutch battalions (1)",
+              "options": [
+                "platoon-firing-allied-infantry"
+              ]
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Dutch battalions (2)",
+              "options": [
+                "platoon-firing-allied-infantry"
+              ]
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Dutch battalions (3)",
+              "options": [
+                "platoon-firing-allied-infantry"
+              ]
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Dutch battalions (4)",
+              "options": [
+                "platoon-firing-allied-infantry"
+              ]
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Huguenot battalions (1)"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Huguenot battalions (2)"
+            },
+            {
+              "unit": "lkb-artillery",
+              "name": "Allied guns (1)"
+            },
+            {
+              "unit": "lkb-artillery",
+              "name": "Allied guns (2)"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "The English Dragoons",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkb-dragoons",
+              "name": "English dragoons (1)"
+            },
+            {
+              "unit": "lkb-dragoons",
+              "name": "English dragoons (2)"
+            },
+            {
+              "unit": "lkb-dragoons",
+              "name": "English dragoons (3)"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "The Dutch Horse",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Dutch horse (1)"
+            },
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Dutch horse (2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "almansa-portuguese",
+      "nationId": "british-1700",
+      "name": "Das Minas's Portuguese",
+      "side": "Allied",
+      "summary": "The Portuguese on the allied right under the 63-year-old Marquis das Minas, who fought bravely for a while and then broke before the Franco-Spanish horse, opening the gap that undid the army; a few squadrons under Das Minas himself covered their flight.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to about two battalions or six squadrons, to keep an army of this size playable: the British regiments, mostly of one battalion, are paired. Where the account gives a contingent's numbers but not its regiments, its units are named for it.",
+        "The book has no list for Portugal's army: its foot is Allied Infantry and its horse Allied Dragoons.",
+        "The sources give the Portuguese no numbers of their own: their share of the allies' 42 battalions and 60 squadrons is ours. Das Minas's mistress, fighting beside him dressed as a man, was killed."
+      ],
+      "command": [
+        {
+          "unit": "lkb-cinc",
+          "variant": "Poor Commander (Staff Rating 7)",
+          "name": "Marquis das Minas"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkb-brigade",
+          "name": "The Portuguese Foot",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Portuguese battalions (1)"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Portuguese battalions (2)"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Portuguese battalions (3)"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Portuguese battalions (4)"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Portuguese battalions (5)"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Portuguese battalions (6)"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Portuguese battalions (7)"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Portuguese battalions (8)"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Portuguese battalions (9)"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "The Portuguese Horse",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Portuguese horse (1)"
+            },
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Portuguese horse (2)"
+            },
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Portuguese horse (3)"
+            },
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Portuguese horse (4)"
+            },
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Portuguese horse (5)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "almansa-french",
+      "nationId": "french-1700",
+      "name": "Berwick's French",
+      "side": "Bourbon",
+      "summary": "The French half of Berwick's army, drawn up in two lines before the town with the Irish regiments: their cavalry on the wings turned the allied flanks once the Portuguese gave way, and the allied centre was taken on three sides.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to about two battalions or six squadrons, to keep an army of this size playable: the British regiments, mostly of one battalion, are paired. Where the account gives a contingent's numbers but not its regiments, its units are named for it.",
+        "The Swiss, German, Walloon, Italian and Irish regiments are Foreign Infantry. The Maison du Roi and Gendarmerie are Gendarmerie, the other regiments of horse French Line Cavalry.",
+        "The Spanish article gives the Bourbons 50 battalions and 81 squadrons; Wikipedia has Berwick's army half French, half Spanish, with exiled Irish regiments. The sources name no French regiments: the units are ours.",
+        "The French foot of the centre, driven back by Galway's attack, is rated 7; the list needs two commanders at 7."
+      ],
+      "portrait": {
+        "src": "/portraits/james-fitzjames-1st-duke-of-berwick-250.jpg",
+        "title": "James FitzJames, 1st Duke of Berwick",
+        "artist": "Charles-Émile Callande de Champmartin, after a 17th-century portrait",
+        "page": "https://commons.wikimedia.org/wiki/File:James_FitzJames_1st_Duke_of_Berwick.jpg",
+        "focus": "50% 12%",
+        "date": "1833–1834"
+      },
+      "command": [
+        {
+          "unit": "lkf-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Duke of Berwick"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkf-brigade",
+          "name": "The French Foot",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (3)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (4)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (5)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (6)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (7)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (8)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "Berwick's guns (1)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "Berwick's guns (2)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "Berwick's guns (3)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The Irish",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkf-foreign",
+              "name": "Irish battalions in French service (1)"
+            },
+            {
+              "unit": "lkf-foreign",
+              "name": "Irish battalions in French service (2)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The French Horse",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "French horse (1)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "French horse (2)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "French horse (3)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "French horse (4)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "French horse (5)"
+            },
+            {
+              "unit": "lkf-dragoons",
+              "name": "French dragoons (1)"
+            },
+            {
+              "unit": "lkf-dragoons",
+              "name": "French dragoons (2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "almansa-spanish",
+      "nationId": "french-1700",
+      "name": "The Spanish",
+      "side": "Bourbon",
+      "summary": "Philip V's Spanish half of the army, the only Valencians in the battle among them in the Regiment of Valencia, and the Spanish horse whose charges broke the Portuguese and chased the allied infantry from the field.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to about two battalions or six squadrons, to keep an army of this size playable: the British regiments, mostly of one battalion, are paired. Where the account gives a contingent's numbers but not its regiments, its units are named for it.",
+        "The book has no list for Philip V's army: it's built from the French one, the Spanish and Walloon Guards as French Guards, the line regiments as French Infantry and the horse as Line Cavalry (the Guardias de Corps as Gendarmerie) and Dragoons.",
+        "The Spanish article names only the Regiment of Valencia, 300 men under Colonel Riera, later renamed Jaén: the other units are ours. Berwick commanded both halves of the army."
+      ],
+      "flag": "/flags/spain-burgundy.svg",
+      "command": [
+        {
+          "unit": "lkf-cinc",
+          "variant": "Average Commander (Staff Rating 8)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkf-brigade",
+          "name": "The Spanish Foot",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "Regiment of Valencia (Colonel Riera)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Spanish battalions (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Spanish battalions (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Spanish battalions (3)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Spanish battalions (4)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Spanish battalions (5)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Spanish battalions (6)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Spanish battalions (7)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Spanish battalions (8)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Spanish battalions (9)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Spanish battalions (10)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Spanish battalions (11)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Spanish battalions (12)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Spanish battalions (13)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Spanish battalions (14)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The Spanish Horse",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Spanish horse (1)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Spanish horse (2)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Spanish horse (3)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Spanish horse (4)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Spanish horse (5)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Spanish horse (6)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
