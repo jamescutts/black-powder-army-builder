@@ -162,6 +162,15 @@ import villaviciosa from "./villaviciosa.json";
 import denain from "./denain.json";
 import vigoBay from "./vigo-bay.json";
 import malaga1704 from "./malaga-1704.json";
+import chiari from "./chiari.json";
+import luzzara from "./luzzara.json";
+import friedlingen from "./friedlingen.json";
+import hochstadt1703 from "./hochstadt-1703.json";
+import cassano1705 from "./cassano-1705.json";
+import calcinato from "./calcinato.json";
+import wynendael from "./wynendael.json";
+import saragossa1710 from "./saragossa-1710.json";
+import brihuega from "./brihuega.json";
 // The Jacobite Rising, on The Last Argument of Kings' lists (scripts/forces/jacobite.py)
 import prestonpans from "./prestonpans.json";
 import cliftonMoor from "./clifton-moor.json";
@@ -510,7 +519,7 @@ const allCampaigns: HistoricalCampaign[] = [
       "Charles I's quarrels with his subjects in all three of his kingdoms became war: the Scots Covenanters beat him in the Bishops' Wars, Ireland rose in 1641, and in 1642 King and Parliament fought for England. Rupert's cavalry won the first years, but Marston Moor lost the king the north and the New Model Army broke him at Naseby, while Montrose won six battles for him in Scotland. Charles was beheaded in 1649; Cromwell crushed Ireland and the Scots, and his son's last throw ended at Worcester.",
   },
   // From Black Powder's The Last Argument of Kings (and, for the French and Indian War, A Dark and Bloody Ground):
-  // the Jacobite Rising's battles are written (scripts/forces/jacobite.py), its sieges listed in planned.ts, and the War of the Austrian Succession's written (scripts/forces/austrian_succession.py) where there are orders of battle, the rest listed in planned.ts; the Great Northern War's battles written (scripts/forces/great_northern_war.py) with their armies still to come, its sieges listed in planned.ts; the War of the Spanish Succession's major battles written (scripts/forces/spanish_succession.py), with its two fleet actions on Fleet Ledger; the rest are placeholders still to come
+  // the Jacobite Rising's battles are written (scripts/forces/jacobite.py), its sieges listed in planned.ts, and the War of the Austrian Succession's written (scripts/forces/austrian_succession.py) where there are orders of battle, the rest listed in planned.ts; the Great Northern War's battles written (scripts/forces/great_northern_war.py) with their armies still to come, its sieges listed in planned.ts; the War of the Spanish Succession's battles written (scripts/forces/spanish_succession.py), with its two fleet actions on Fleet Ledger; the rest are placeholders still to come
   {
     id: "spanish-succession",
     supplements: ["last-argument-of-kings"],
@@ -1131,15 +1140,24 @@ const allBattles: HistoricalBattle[] = [
   inverkeithing as HistoricalBattle,
   worcester1651 as HistoricalBattle,
   // The War of the Spanish Succession
+  chiari as HistoricalBattle,
+  luzzara as HistoricalBattle,
+  friedlingen as HistoricalBattle,
   vigoBay as HistoricalBattle,
+  hochstadt1703 as HistoricalBattle,
   schellenberg as HistoricalBattle,
   blenheim as HistoricalBattle,
   malaga1704 as HistoricalBattle,
+  cassano1705 as HistoricalBattle,
+  calcinato as HistoricalBattle,
   ramillies as HistoricalBattle,
   turin as HistoricalBattle,
   almansa as HistoricalBattle,
   oudenarde as HistoricalBattle,
+  wynendael as HistoricalBattle,
   malplaquet as HistoricalBattle,
+  saragossa1710 as HistoricalBattle,
+  brihuega as HistoricalBattle,
   villaviciosa as HistoricalBattle,
   denain as HistoricalBattle,
   // The Great Northern War

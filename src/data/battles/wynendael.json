@@ -1,0 +1,345 @@
+{
+  "id": "wynendael",
+  "name": "Wynendael",
+  "date": "28 September 1708",
+  "campaign": "spanish-succession",
+  "art": {
+    "src": "/art/webbs-attack-at-wijnendale-1708-960.jpg",
+    "title": "Webb's attack at the Battle of Wijnendale, 1708",
+    "artist": "unknown engraver",
+    "date": "c. 1873",
+    "page": "https://commons.wikimedia.org/wiki/File:Webb's_attack_at_the_battle_of_Wijnendale,_1708.jpg"
+  },
+  "sides": {
+    "Allied": {
+      "commander": "John Richmond Webb"
+    },
+    "French": {
+      "commander": "Comte de la Mothe"
+    }
+  },
+  "summary": "Besieging Lille, Marlborough needed ammunition, shipped to Ostend and sent on in a convoy of 700 slow wagons under Major-General Webb with 7,500 men. The Comte de la Mothe came out from Bruges with three times as many to stop it. Webb drew up across a clearing near Wijnendale castle, with woods on both flanks hiding his Prussian, Hanoverian and Dutch regiments; the French, packed into the gap, were cut down from three sides and after two attacks gave up the field. The convoy reached Lille the next day, and the city fell three weeks later.",
+  "sources": [
+    {
+      "label": "Battle of Wijnendale (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Wijnendale"
+    },
+    {
+      "label": "Slag bij Wijnendale (Dutch Wikipedia)",
+      "url": "https://nl.wikipedia.org/wiki/Slag_bij_Wijnendale"
+    }
+  ],
+  "forces": [
+    {
+      "id": "wynendael-allied",
+      "nationId": "british-1700",
+      "name": "Webb's Convoy Escort",
+      "side": "Allied",
+      "summary": "The 6,000 infantry and 1,500 cavalry escorting 700 wagons of ammunition from Ostend to the siege of Lille, drawn up by Webb in two lines across a clearing with woods on both flanks, Prussian, Hanoverian and Dutch regiments hidden among the trees. They stood while the convoy rolled on behind them.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to about two battalions or six squadrons. Where the account gives a contingent's numbers but not its regiments, its units are named for it.",
+        "The book has Allied Infantry and Dragoons stand for the Dutch, Hessians and Hanoverians (p. 25); here they stand too for the Danes, Prussians, Swiss and other troops in Anglo-Dutch pay. The Dutch battalions take the Platoon Firing of this war, grenadier battalions the Grenadiers upgrade. Allied Dragoons stand for all their horse, which the list has no other template for.",
+        "Wikipedia gives Webb 6,000 infantry and 1,500 cavalry, with Prussian, Hanoverian and Dutch regiments in the woods; the Dutch article puts the Dutch regiment of Heukelom on the right with grenadiers and Hanoverians, a Prussian regiment with grenadiers on the left, and a third line of two battalions and 600 grenadiers from Oudenburg. The other units are ours.",
+        "Lottum harried the French approach with only 150 horse before the battle."
+      ],
+      "flag": "/flags/britain-1707.svg",
+      "missing": [
+        {
+          "name": "Cadogan's cavalry",
+          "reason": "Sent by Marlborough, it arrived when the battle was as good as won"
+        }
+      ],
+      "command": [
+        {
+          "unit": "lkb-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "John Richmond Webb"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkb-brigade",
+          "name": "The First Line",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkb-infantry",
+              "name": "British battalions (1)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "British battalions (2)"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Dutch battalions",
+              "options": [
+                "platoon-firing-allied-infantry"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "The Second Line",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Cornelis van Nassau-Woudenberg"
+          },
+          "units": [
+            {
+              "unit": "lkb-infantry",
+              "name": "British battalions"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Dutch and German battalions",
+              "options": [
+                "platoon-firing-allied-infantry"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "The Right-Hand Wood",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Heukelom's Regiment",
+              "options": [
+                "platoon-firing-allied-infantry"
+              ]
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Dutch and Hanoverian grenadiers",
+              "options": [
+                "grenadiers-allied-infantry"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "The Left-Hand Wood",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "A Prussian regiment"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Prussian grenadiers",
+              "options": [
+                "grenadiers-allied-infantry"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "The Third Line, from Oudenburg",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Two battalions from Oudenburg"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Six hundred grenadiers",
+              "options": [
+                "grenadiers-allied-infantry"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "The Escort's Horse",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Carl von Lottum"
+          },
+          "units": [
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Allied horse (1)"
+            },
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Allied horse (2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wynendael-french",
+      "nationId": "french-1700",
+      "name": "La Mothe's Army",
+      "side": "French",
+      "summary": "The French and Spanish troops the Comte de la Mothe gathered from the garrison of Bruges to stop the convoy: four lines of infantry and four of dragoons in the clearing, forty heavy guns, and two lines of cavalry behind. Crowded into the gap between the woods, the infantry was shot to pieces from the front and both flanks.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to about two battalions or six squadrons. Where the account gives a contingent's numbers but not its regiments, its units are named for it.",
+        "The Swiss, German, Walloon, Italian and Irish regiments are Foreign Infantry. The Maison du Roi and Gendarmerie are Gendarmerie, the other regiments of horse French Line Cavalry.",
+        "Wikipedia gives La Mothe 22,000 to 24,000 men; the Dutch article has four lines of infantry, four of dragoons, a battery of forty heavy guns and two lines of cavalry. Neither names regiments: the units are ours. La Mothe's plan, the Dutch article says, was uninspired: he is rated 7."
+      ],
+      "command": [
+        {
+          "unit": "lkf-cinc",
+          "variant": "Poor Commander (Staff Rating 7)",
+          "name": "Comte de la Mothe"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkf-brigade",
+          "name": "The First and Second Lines of Foot",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (3)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (4)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (5)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The Third and Fourth Lines of Foot",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "French and Spanish battalions (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French and Spanish battalions (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French and Spanish battalions (3)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French and Spanish battalions (4)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French and Spanish battalions (5)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The Dragoons",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkf-dragoons",
+              "name": "French dragoons (1)"
+            },
+            {
+              "unit": "lkf-dragoons",
+              "name": "French dragoons (2)"
+            },
+            {
+              "unit": "lkf-dragoons",
+              "name": "French dragoons (3)"
+            },
+            {
+              "unit": "lkf-dragoons",
+              "name": "French dragoons (4)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The Great Battery",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkf-artillery",
+              "name": "Heavy guns (1)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "Heavy guns (2)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "Heavy guns (3)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The Horse",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "French horse (1)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "French horse (2)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "French horse (3)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "French horse (4)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

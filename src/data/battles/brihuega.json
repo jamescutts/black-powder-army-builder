@@ -1,0 +1,276 @@
+{
+  "id": "brihuega",
+  "name": "Brihuega",
+  "date": "8–9 December 1710",
+  "campaign": "spanish-succession",
+  "art": {
+    "src": "/art/slag-bij-brihuega-1710-960.jpg",
+    "title": "Slag bij Brihuega in Castilië, 1710",
+    "artist": "unknown",
+    "date": "1710",
+    "page": "https://commons.wikimedia.org/wiki/File:Slag_bij_Brihuega_in_Castili%C3%AB,_1710_den_9_Nov._1710_heeft_sig_de_Stad_Aire_met_accoort_over_gegeven_(titel_op_object),_RP-P-OB-83.328.jpg"
+  },
+  "sides": {
+    "Bourbon": {
+      "commander": "Duc de Vendôme",
+      "portrait": {
+        "src": "/portraits/workshop-or-follower-of-santerre-louis-joseph-de-bourbon-duc-de-vendome-blois-250.jpg",
+        "title": "Louis-Joseph de Bourbon, Duc de Vendôme",
+        "artist": "workshop or follower of Jean-Baptiste Santerre",
+        "page": "https://commons.wikimedia.org/wiki/File:Workshop_or_follower_of_Santerre_-_%22Louis-Joseph_de_Bourbon%2C_duc_de_Vend%C3%B4me%22_-_Blois.jpg",
+        "focus": "50% 18%",
+        "date": "1715–1723"
+      }
+    },
+    "Allied": {
+      "commander": "Earl Stanhope",
+      "portrait": {
+        "src": "/portraits/james-stanhope-1st-earl-stanhope-by-sir-godfrey-kneller-bt-250.jpg",
+        "title": "James Stanhope, 1st Earl Stanhope",
+        "artist": "Godfrey Kneller",
+        "page": "https://commons.wikimedia.org/wiki/File:James_Stanhope%2C_1st_Earl_Stanhope_by_Sir_Godfrey_Kneller%2C_Bt.jpg",
+        "focus": "50% 20%",
+        "date": "c. 1705–1710"
+      }
+    }
+  },
+  "summary": "With Madrid untenable, the allies left it in November and retreated towards Catalonia in two bodies for want of forage, the 4,000 British under James Stanhope a day behind Starhemberg's main army. Vendôme pursued with astonishing speed, swimming the flooded Henares, and caught Stanhope resting in Brihuega. The British held the walls until their powder ran out and fought on in the burning streets, then surrendered on 9 December. Starhemberg, marching back to help, met Vendôme at Villaviciosa two days later.",
+  "sources": [
+    {
+      "label": "Battle of Brihuega (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Brihuega"
+    },
+    {
+      "label": "Batalla de Brihuega (Spanish Wikipedia)",
+      "url": "https://es.wikipedia.org/wiki/Batalla_de_Brihuega"
+    }
+  ],
+  "forces": [
+    {
+      "id": "brihuega-bourbon",
+      "nationId": "french-1700",
+      "name": "Vendôme's Pursuit",
+      "side": "Bourbon",
+      "summary": "The Franco-Spanish army Vendôme had rebuilt from Spanish volunteers and regulars, the Irish brigade and French troops quietly sent into Spanish service, which marched day and night from Talavera, swam the flooded Henares, and caught the British in Brihuega. Its heavy guns breached the walls, a mine blew in a gate, and it stormed the town street by street.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to each battalion, or to each regiment of horse (two small ones of a brigade together).",
+        "The book has no list for Philip V's army: it's built from the French one, the Spanish and Walloon Guards as French Guards, the line regiments as French Infantry and the horse as Line Cavalry (the Guardias de Corps as Gendarmerie) and Dragoons. The French battalions are French Infantry, the Irish Foreign Infantry.",
+        "Wikipedia gives Vendôme 10,000 men at Brihuega, the Spanish article more than 20,000 in his army; neither names regiments: the units are ours."
+      ],
+      "portrait": {
+        "src": "/portraits/workshop-or-follower-of-santerre-louis-joseph-de-bourbon-duc-de-vendome-blois-250.jpg",
+        "title": "Louis-Joseph de Bourbon, Duc de Vendôme",
+        "artist": "workshop or follower of Jean-Baptiste Santerre",
+        "page": "https://commons.wikimedia.org/wiki/File:Workshop_or_follower_of_Santerre_-_%22Louis-Joseph_de_Bourbon%2C_duc_de_Vend%C3%B4me%22_-_Blois.jpg",
+        "focus": "50% 18%",
+        "date": "1715–1723"
+      },
+      "flag": "/flags/spain-burgundy.svg",
+      "command": [
+        {
+          "unit": "lkf-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Duc de Vendôme"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkf-brigade",
+          "name": "The Spanish Foot",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "Spanish battalions (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Spanish battalions (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Spanish battalions (3)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Spanish battalions (4)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Spanish battalions (5)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Spanish battalions (6)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The Irish Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkf-foreign",
+              "name": "Irish battalions in Spanish service (1)"
+            },
+            {
+              "unit": "lkf-foreign",
+              "name": "Irish battalions in Spanish service (2)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The French Foot",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions in Spanish service (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions in Spanish service (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions in Spanish service (3)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions in Spanish service (4)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "Heavy guns (1)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "Heavy guns (2)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "Vendôme's Horse",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Spanish horse (1)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Spanish horse (2)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Spanish horse (3)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Spanish horse (4)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "brihuega-allied",
+      "nationId": "british-1700",
+      "name": "Stanhope's Rearguard",
+      "side": "Allied",
+      "summary": "The 4,000 British of the allied army retreating from Madrid, a day's march behind Starhemberg, resting in Brihuega and sure no enemy foot was within days of them. They fired until their powder was gone, charged with the bayonet, set fire to the houses the enemy took, and surrendered on honourable terms.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to each battalion, or to each regiment of horse (two small ones of a brigade together).",
+        "The British foot is British Infantry and the dragoons British Dragoons.",
+        "Wikipedia gives Stanhope 4,000 British, with Charles Wills among his generals; it names no regiments: the units, and the split into foot and dragoons, are ours.",
+        "Stanhope, caught unawares and forced to surrender, is rated 7."
+      ],
+      "portrait": {
+        "src": "/portraits/james-stanhope-1st-earl-stanhope-by-sir-godfrey-kneller-bt-250.jpg",
+        "title": "James Stanhope, 1st Earl Stanhope",
+        "artist": "Godfrey Kneller",
+        "page": "https://commons.wikimedia.org/wiki/File:James_Stanhope%2C_1st_Earl_Stanhope_by_Sir_Godfrey_Kneller%2C_Bt.jpg",
+        "focus": "50% 20%",
+        "date": "c. 1705–1710"
+      },
+      "flag": "/flags/britain-1707.svg",
+      "command": [
+        {
+          "unit": "lkb-cinc",
+          "variant": "Poor Commander (Staff Rating 7)",
+          "name": "Earl Stanhope"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkb-brigade",
+          "name": "Wills's Foot",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Charles Wills"
+          },
+          "units": [
+            {
+              "unit": "lkb-infantry",
+              "name": "British battalions (1)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "British battalions (2)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "British battalions (3)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "British battalions (4)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "British battalions (5)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "British battalions (6)"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "The British Dragoons",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkb-dragoons",
+              "name": "British dragoons (1)"
+            },
+            {
+              "unit": "lkb-dragoons",
+              "name": "British dragoons (2)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

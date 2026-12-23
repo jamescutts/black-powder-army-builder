@@ -1,0 +1,409 @@
+{
+  "id": "cassano-1705",
+  "name": "Cassano",
+  "date": "16 August 1705",
+  "campaign": "spanish-succession",
+  "art": {
+    "src": "/art/martin-battle-of-cassano-1705-960.jpg",
+    "title": "The Battle of Cassano, 1705",
+    "artist": "Jean-Baptiste Martin",
+    "page": "https://commons.wikimedia.org/wiki/File:Jean_Baptiste_Martin_Schlacht_bei_Cassano_1705.jpg"
+  },
+  "sides": {
+    "French": {
+      "commander": "Duc de Vendôme",
+      "portrait": {
+        "src": "/portraits/workshop-or-follower-of-santerre-louis-joseph-de-bourbon-duc-de-vendome-blois-250.jpg",
+        "title": "Louis-Joseph de Bourbon, Duc de Vendôme",
+        "artist": "workshop or follower of Jean-Baptiste Santerre",
+        "page": "https://commons.wikimedia.org/wiki/File:Workshop_or_follower_of_Santerre_-_%22Louis-Joseph_de_Bourbon%2C_duc_de_Vend%C3%B4me%22_-_Blois.jpg",
+        "focus": "50% 18%",
+        "date": "1715–1723"
+      }
+    },
+    "Imperial": {
+      "commander": "Prince Eugene of Savoy",
+      "portrait": {
+        "src": "/portraits/prince-eugene-of-savoy-kupetzky-250.jpg",
+        "title": "Prince Eugene of Savoy",
+        "artist": "Jan Kupecký",
+        "page": "https://commons.wikimedia.org/wiki/File:Prince_Eugene_of_Savoy_-_Kupetzky.jpg",
+        "focus": "50% 18%",
+        "date": "1717"
+      }
+    }
+  },
+  "summary": "Prince Eugene, marching to relieve Victor Amadeus in Turin, made for the crossing of the Adda at Cassano while the French thought him bound for Mantua. Vendôme raced there with his cavalry, found his brother's troops caught between a canal and the river, and threw their baggage into the water to clear the bridge. For three to five hours the fighting surged back and forth across the canal and the river; Eugene was twice wounded, nearly a quarter of those engaged were lost, and the armies ended where they began. The relief of Turin was put off a year.",
+  "sources": [
+    {
+      "label": "Battle of Cassano (1705) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Cassano_(1705)"
+    },
+    {
+      "label": "Schlacht bei Cassano (German Wikipedia)",
+      "url": "https://de.wikipedia.org/wiki/Schlacht_bei_Cassano_(1705)"
+    }
+  ],
+  "forces": [
+    {
+      "id": "cassano-french",
+      "nationId": "french-1700",
+      "name": "Vendôme's Army",
+      "side": "French",
+      "summary": "The French army Vendôme rushed to Cassano with 2,000 horse at its head, to find his brother's troops caught between the Retorto canal and the Adda with their baggage blocking the bridge. Saint-Hilaire's guns in the town swept the bridge, the Irish Brigade went to the left, and the line held through hours of fighting back and forth across the water.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to about two battalions or six squadrons. Where the account gives a contingent's numbers but not its regiments, its units are named for it.",
+        "The Swiss, German, Walloon, Italian and Irish regiments are Foreign Infantry. The Maison du Roi and Gendarmerie are Gendarmerie, the other regiments of horse French Line Cavalry.",
+        "Wikipedia gives Vendôme 22,000 to 24,000 men and has four regiments of the Irish Brigade sent to the left; it names no other regiments: the units are ours."
+      ],
+      "portrait": {
+        "src": "/portraits/workshop-or-follower-of-santerre-louis-joseph-de-bourbon-duc-de-vendome-blois-250.jpg",
+        "title": "Louis-Joseph de Bourbon, Duc de Vendôme",
+        "artist": "workshop or follower of Jean-Baptiste Santerre",
+        "page": "https://commons.wikimedia.org/wiki/File:Workshop_or_follower_of_Santerre_-_%22Louis-Joseph_de_Bourbon%2C_duc_de_Vend%C3%B4me%22_-_Blois.jpg",
+        "focus": "50% 18%",
+        "date": "1715–1723"
+      },
+      "missing": [
+        {
+          "name": "The Grand Prior's four brigades",
+          "reason": "Left at Rivolta d'Adda, ten kilometres off, and never called in"
+        }
+      ],
+      "command": [
+        {
+          "unit": "lkf-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Duc de Vendôme"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkf-brigade",
+          "name": "The Left on the Retorto",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (3)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (4)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (5)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The Irish Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkf-foreign",
+              "name": "Irish Brigade battalions (1)"
+            },
+            {
+              "unit": "lkf-foreign",
+              "name": "Irish Brigade battalions (2)"
+            },
+            {
+              "unit": "lkf-foreign",
+              "name": "Irish Brigade battalions (3)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The Centre at the Bridge",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (3)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (4)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (5)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "Saint-Hilaire's Guns",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Armand de Saint-Hilaire"
+          },
+          "units": [
+            {
+              "unit": "lkf-artillery",
+              "name": "French guns in Cassano (1)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "French guns in Cassano (2)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "French guns in Cassano (3)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The French Horse",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "French horse (1)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "French horse (2)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "French horse (3)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "French horse (4)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cassano-imperial",
+      "nationId": "austrian-1700",
+      "name": "Eugene's Imperials",
+      "side": "Imperial",
+      "summary": "Prince Eugene's army, which had marched through the night to cross the Adda at Cassano. Its grenadiers took the Retorto bridge and lost it to the French guns, then seized the sluices to drain the canal; Eugene was wounded twice and had to leave the field.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to about two battalions or six squadrons. Where the account gives a contingent's numbers but not its regiments, its units are named for it.",
+        "The Prussians, Danes and the German princes' contingents with Prince Eugene are built from the Austrian list: their foot Austrian Infantry (their grenadier battalions Grenadiers), their horse Cuirassiers or Dragoons as they were.",
+        "Wikipedia gives Eugene 20,000 to 24,000 men, the German article 8,000 of them Prussians; neither names regiments: the units are ours.",
+        "The Austrian list allows no more than three commanders at Staff Rating 8: the others are 7."
+      ],
+      "portrait": {
+        "src": "/portraits/prince-eugene-of-savoy-kupetzky-250.jpg",
+        "title": "Prince Eugene of Savoy",
+        "artist": "Jan Kupecký",
+        "page": "https://commons.wikimedia.org/wiki/File:Prince_Eugene_of_Savoy_-_Kupetzky.jpg",
+        "focus": "50% 18%",
+        "date": "1717"
+      },
+      "flag": "/flags/austria.svg",
+      "command": [
+        {
+          "unit": "lka-cinc",
+          "variant": "Prince Eugene of Savoy (Staff Rating 9, 1690-1738 only)",
+          "name": "Prince Eugene of Savoy"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lka-brigade",
+          "name": "The Grenadiers at the Retorto",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lka-grenadiers",
+              "name": "Imperial grenadiers (1)"
+            },
+            {
+              "unit": "lka-grenadiers",
+              "name": "Imperial grenadiers (2)"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "The Imperial Foot",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial battalions (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial battalions (2)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial battalions (3)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial battalions (4)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial battalions (5)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial battalions (6)"
+            },
+            {
+              "unit": "lka-artillery",
+              "name": "Imperial guns"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "The Imperial Horse",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Imperial cuirassiers (1)"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Imperial cuirassiers (2)"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Imperial cuirassiers (3)"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Imperial cuirassiers (4)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cassano-prussians",
+      "nationId": "austrian-1700",
+      "name": "Anhalt-Dessau's Prussians",
+      "side": "Imperial",
+      "summary": "The Prussians of Leopold of Anhalt-Dessau and Stille, sent into the half-drained canal against the French left. They took the far bank, at heavy cost, and Anhalt-Dessau was wounded; their wet muskets, the French said, would not fire.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to about two battalions or six squadrons. Where the account gives a contingent's numbers but not its regiments, its units are named for it.",
+        "The Prussians, Danes and the German princes' contingents with Prince Eugene are built from the Austrian list: their foot Austrian Infantry (their grenadier battalions Grenadiers), their horse Cuirassiers or Dragoons as they were.",
+        "The German article gives the Prussians 8,000 men under Anhalt-Dessau and Stille, without their regiments: the units are ours."
+      ],
+      "portrait": {
+        "src": "/portraits/furst-leopold-von-anhalt-dessau-pesne-werkstatt-250.jpg",
+        "title": "Leopold I, Prince of Anhalt-Dessau",
+        "artist": "workshop of Antoine Pesne",
+        "page": "https://commons.wikimedia.org/wiki/File:F%C3%BCrst_Leopold_von_Anhalt-Dessau_%28Pesne-Werkstatt%29.jpg",
+        "focus": "50% 18%"
+      },
+      "flag": "/flags/prussia.png",
+      "command": [
+        {
+          "unit": "lka-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Leopold of Anhalt-Dessau"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lka-brigade",
+          "name": "The Prussian Foot",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Prussian battalions (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Prussian battalions (2)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Prussian battalions (3)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Prussian battalions (4)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Prussian battalions (5)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Prussian battalions (6)"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "Stille's Brigade",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Ulrich Christoph von Stille"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Prussian battalions (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Prussian battalions (2)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

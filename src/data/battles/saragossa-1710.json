@@ -1,0 +1,517 @@
+{
+  "id": "saragossa-1710",
+  "name": "Saragossa",
+  "date": "20 August 1710",
+  "campaign": "spanish-succession",
+  "art": {
+    "src": "/art/batalla-de-zaragoza-1710-960.jpg",
+    "title": "The Battle of Saragossa, 1710",
+    "artist": "unknown",
+    "page": "https://commons.wikimedia.org/wiki/File:Batalla_de_Zaragoza-1710.jpg"
+  },
+  "sides": {
+    "Allied": {
+      "commander": "Guido Starhemberg",
+      "portrait": {
+        "src": "/portraits/johann-kupetzky-portrat-eines-adeligen-guido-graf-starhemberg-4268-osterreichische-galerie-belvedere-250.jpg",
+        "title": "Guido, Count Starhemberg",
+        "artist": "Jan Kupecký",
+        "page": "https://commons.wikimedia.org/wiki/File:Johann_Kupetzky_-_Portr%C3%A4t_eines_Adeligen_%28Guido_Graf_Starhemberg%29_-_4268_-_%C3%96sterreichische_Galerie_Belvedere.jpg",
+        "focus": "50% 18%",
+        "date": "1710"
+      }
+    },
+    "Bourbon": {
+      "commander": "Marquis de Bay"
+    }
+  },
+  "summary": "Beaten at Almenar in July, Philip V's army fell back on Saragossa and drew up under the Marquis de Bay between the Ebro and the Torrero heights. Starhemberg's allies crossed the river and, after four hours of cannonade, attacked: the Bourbon horse beat the Portuguese on the right but Stanhope broke through the gap they left, the Dutch and Catalans threw back the attack on the left, and Starhemberg led the centre through the Barranco de la Muerte. In under three hours the Bourbon army was destroyed, and the road to Madrid lay open.",
+  "sources": [
+    {
+      "label": "Battle of Saragossa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Saragossa"
+    },
+    {
+      "label": "Batalla de Monte de Torrero (Catalan Wikipedia)",
+      "url": "https://ca.wikipedia.org/wiki/Batalla_de_Monte_de_Torrero"
+    }
+  ],
+  "forces": [
+    {
+      "id": "saragossa-1710-centre",
+      "nationId": "austrian-1700",
+      "name": "Starhemberg's Centre",
+      "side": "Allied",
+      "summary": "The German, Austrian and Habsburg Spanish infantry of the centre, which Starhemberg led himself down under heavy fire into the ravine of the Barranco de la Muerte and up the other side straight at the Bourbon line.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to about two battalions or six squadrons. Where the account gives a contingent's numbers but not its regiments, its units are named for it.",
+        "The Prussians, Danes and the German princes' contingents with Prince Eugene are built from the Austrian list: their foot Austrian Infantry (their grenadier battalions Grenadiers), their horse Cuirassiers or Dragoons as they were. The Habsburg Spanish foot is Austrian Infantry, the book having no list for it.",
+        "Wikipedia gives Starhemberg 37 battalions and 43 squadrons, the centre mainly German, Austrian and Spanish infantry; it names no regiments: the units, and the share of each wing, are ours."
+      ],
+      "portrait": {
+        "src": "/portraits/johann-kupetzky-portrat-eines-adeligen-guido-graf-starhemberg-4268-osterreichische-galerie-belvedere-250.jpg",
+        "title": "Guido, Count Starhemberg",
+        "artist": "Jan Kupecký",
+        "page": "https://commons.wikimedia.org/wiki/File:Johann_Kupetzky_-_Portr%C3%A4t_eines_Adeligen_%28Guido_Graf_Starhemberg%29_-_4268_-_%C3%96sterreichische_Galerie_Belvedere.jpg",
+        "focus": "50% 18%",
+        "date": "1710"
+      },
+      "flag": "/flags/austria.svg",
+      "command": [
+        {
+          "unit": "lka-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Guido Starhemberg"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lka-brigade",
+          "name": "The Austrian and German Foot",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Austrian and German battalions (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Austrian and German battalions (2)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Austrian and German battalions (3)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Austrian and German battalions (4)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Austrian and German battalions (5)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Austrian and German battalions (6)"
+            },
+            {
+              "unit": "lka-artillery",
+              "name": "Allied guns"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "The Habsburg Spanish Foot",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Habsburg Spanish battalions (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Habsburg Spanish battalions (2)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Habsburg Spanish battalions (3)"
+            },
+            {
+              "unit": "lka-artillery",
+              "name": "Allied guns"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "saragossa-1710-right",
+      "nationId": "british-1700",
+      "name": "Stanhope's Right",
+      "side": "Allied",
+      "summary": "The allied right under James Stanhope, British, Portuguese and Austrian cavalry with the British foot. Eight Portuguese squadrons were beaten and chased from the field, but the Bourbon left broke its order to pursue them, and Stanhope rode into the gap.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to about two battalions or six squadrons. Where the account gives a contingent's numbers but not its regiments, its units are named for it.",
+        "The book has Allied Infantry and Dragoons stand for the Dutch, Hessians and Hanoverians (p. 25); here they stand too for the Danes, Prussians, Swiss and other troops in Anglo-Dutch pay. The Dutch battalions take the Platoon Firing of this war, grenadier battalions the Grenadiers upgrade. Allied Dragoons stand for all their horse, which the list has no other template for. The Portuguese and Austrian horse are Allied Dragoons too.",
+        "Wikipedia has the right of British, Portuguese and Austrian cavalry, and eight Portuguese squadrons routed; it names no regiments: the units are ours."
+      ],
+      "portrait": {
+        "src": "/portraits/james-stanhope-1st-earl-stanhope-by-sir-godfrey-kneller-bt-250.jpg",
+        "title": "James Stanhope, 1st Earl Stanhope",
+        "artist": "Godfrey Kneller",
+        "page": "https://commons.wikimedia.org/wiki/File:James_Stanhope%2C_1st_Earl_Stanhope_by_Sir_Godfrey_Kneller%2C_Bt.jpg",
+        "focus": "50% 20%",
+        "date": "c. 1705–1710"
+      },
+      "flag": "/flags/britain-1707.svg",
+      "command": [
+        {
+          "unit": "lkb-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Earl Stanhope"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkb-brigade",
+          "name": "The British Foot",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkb-infantry",
+              "name": "British battalions (1)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "British battalions (2)"
+            },
+            {
+              "unit": "lkb-infantry",
+              "name": "British battalions (3)"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "The British Dragoons",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkb-dragoons",
+              "name": "British dragoons (1)"
+            },
+            {
+              "unit": "lkb-dragoons",
+              "name": "British dragoons (2)"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "The Portuguese and Austrian Horse",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Portuguese horse (1)"
+            },
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Portuguese horse (2)"
+            },
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Austrian horse"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "saragossa-1710-left",
+      "nationId": "british-1700",
+      "name": "Atalaia's Left",
+      "side": "Allied",
+      "summary": "The allied left under the Portuguese Count of Atalaia, Dutch battalions and the Catalan, Aragonese and Valencian regiments raised for Charles III, which threw back the Bourbon attack and scattered its recruits.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to about two battalions or six squadrons. Where the account gives a contingent's numbers but not its regiments, its units are named for it.",
+        "The book has Allied Infantry and Dragoons stand for the Dutch, Hessians and Hanoverians (p. 25); here they stand too for the Danes, Prussians, Swiss and other troops in Anglo-Dutch pay. The Dutch battalions take the Platoon Firing of this war, grenadier battalions the Grenadiers upgrade. Allied Dragoons stand for all their horse, which the list has no other template for. The Catalan, Aragonese and Valencian regiments are Allied Infantry and Dragoons too.",
+        "Wikipedia has the left of Catalan and Dutch troops, the Catalan article Aragonese, Valencian and Catalan regiments and Dutch; neither names them: the units are ours."
+      ],
+      "flag": "/flags/netherlands.svg",
+      "command": [
+        {
+          "unit": "lkb-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Count of Atalaia"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkb-brigade",
+          "name": "The Dutch Foot",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Dutch battalions (1)",
+              "options": [
+                "platoon-firing-allied-infantry"
+              ]
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Dutch battalions (2)",
+              "options": [
+                "platoon-firing-allied-infantry"
+              ]
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Dutch battalions (3)",
+              "options": [
+                "platoon-firing-allied-infantry"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "The Catalan Foot",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Catalan, Aragonese and Valencian battalions (1)"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Catalan, Aragonese and Valencian battalions (2)"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Catalan, Aragonese and Valencian battalions (3)"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "The Horse of the Left",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Catalan horse (1)"
+            },
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Catalan horse (2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "saragossa-1710-bourbon",
+      "nationId": "french-1700",
+      "name": "De Bay's Army",
+      "side": "Bourbon",
+      "summary": "Philip V's army, beaten at Almenar and drawn up before Saragossa between the Ebro and the Torrero heights: its Spanish and Walloon veterans charged well, but its horse halted to fire pistols and carbines instead of charging home, and in under three hours it lost its guns, up to 87 flags and standards, some 6,000 killed and wounded and as many taken.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to about two battalions or six squadrons. Where the account gives a contingent's numbers but not its regiments, its units are named for it.",
+        "The book has no list for Philip V's army: it's built from the French one, the Spanish and Walloon Guards as French Guards, the line regiments as French Infantry and the horse as Line Cavalry (the Guardias de Corps as Gendarmerie) and Dragoons.",
+        "Wikipedia gives de Bay 38 battalions, 54 squadrons and up to 36 guns, with Spanish and Walloon veterans and raw recruits among them; it names no regiments: the units are ours, the Guards among them our guess. The Duke of Havré was killed.",
+        "De Bay was beaten in three hours: he is rated 7."
+      ],
+      "flag": "/flags/spain-burgundy.svg",
+      "command": [
+        {
+          "unit": "lkf-cinc",
+          "variant": "Poor Commander (Staff Rating 7)",
+          "name": "Marquis de Bay"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkf-brigade",
+          "name": "The Guards",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Duke of Havré"
+          },
+          "units": [
+            {
+              "unit": "lkf-guards",
+              "name": "Spanish Guards (1)"
+            },
+            {
+              "unit": "lkf-guards",
+              "name": "Spanish Guards (2)"
+            },
+            {
+              "unit": "lkf-guards",
+              "name": "Walloon Guards (1)"
+            },
+            {
+              "unit": "lkf-guards",
+              "name": "Walloon Guards (2)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The Bourbon Centre",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "Spanish battalions (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Spanish battalions (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Spanish battalions (3)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Spanish battalions (4)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Spanish battalions (5)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Spanish battalions (6)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Spanish battalions (7)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Spanish battalions (8)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "Bourbon guns (1)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "Bourbon guns (2)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The Bourbon Right",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "Spanish battalions (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Spanish battalions (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Spanish battalions (3)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Spanish battalions (4)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Spanish battalions (5)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Spanish battalions (6)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Spanish battalions (7)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "Bourbon guns"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The Horse of the Left",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Castilian horse (1)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Castilian horse (2)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Castilian horse (3)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Castilian horse (4)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Castilian horse (5)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The Horse of the Right",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Spanish horse (1)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Spanish horse (2)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Spanish horse (3)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Spanish horse (4)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

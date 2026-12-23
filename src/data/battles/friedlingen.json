@@ -1,0 +1,329 @@
+{
+  "id": "friedlingen",
+  "name": "Friedlingen",
+  "date": "14 October 1702",
+  "campaign": "spanish-succession",
+  "art": {
+    "src": "/art/battle-of-friedlingen-saint-simon-960.jpg",
+    "title": "The Battle of Friedlingen",
+    "artist": "unknown engraver, for Saint-Simon's memoirs",
+    "page": "https://commons.wikimedia.org/wiki/File:BattleOfFriedlingen.jpg"
+  },
+  "sides": {
+    "French": {
+      "commander": "Marshal Villars",
+      "portrait": {
+        "src": "/portraits/rigaud-claude-louis-hector-de-villars-chateau-de-vaux-le-vicomte-250.jpg",
+        "title": "Claude Louis Hector, Duc de Villars, Marshal of France",
+        "artist": "Hyacinthe Rigaud",
+        "page": "https://commons.wikimedia.org/wiki/File:Rigaud_-_Claude_Louis_Hector_de_Villars_-_Ch%C3%A2teau_de_Vaux-le-Vicomte.jpg",
+        "focus": "50% 22%",
+        "date": "1704"
+      }
+    },
+    "Imperial": {
+      "commander": "Margrave of Baden",
+      "portrait": {
+        "src": "/portraits/hgm-ludwig-wilhelm-von-baden-baden-250.jpg",
+        "title": "Louis William, Margrave of Baden-Baden",
+        "artist": "unknown",
+        "page": "https://commons.wikimedia.org/wiki/File:HGM_Ludwig_Wilhelm_von_Baden_Baden.jpg",
+        "focus": "50% 12%",
+        "date": "c. 1705"
+      }
+    }
+  },
+  "summary": "To join hands with Bavaria, which had just entered the war on France's side, Villars crossed the Rhine at Huningue. The Margrave of Baden, who had been blocking him, began to withdraw, then turned his army about to fight in the bend of the Rhine below the Tüllinger heights. The French infantry stormed the heights and the woods behind them, then broke and fled when the Imperial foot counter-attacked; on the plain the French cavalry beat the Imperial horse. Both claimed the victory: Villars was made a Marshal of France, but Baden had kept him from the Bavarians for that year.",
+  "sources": [
+    {
+      "label": "Battle of Friedlingen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Friedlingen"
+    },
+    {
+      "label": "Schlacht bei Friedlingen (German Wikipedia)",
+      "url": "https://de.wikipedia.org/wiki/Schlacht_bei_Friedlingen"
+    }
+  ],
+  "forces": [
+    {
+      "id": "friedlingen-french",
+      "nationId": "french-1700",
+      "name": "Villars's Army",
+      "side": "French",
+      "summary": "The 17,000 men and 35 guns Villars brought over the Rhine at Huningue to join the Bavarians. His infantry under Desbordes drove the Imperials off the Tüllinger heights and out of the Käferholz, then, with Desbordes dead, fled down the vineyards in panic; Magnac's cavalry beat the larger Imperial horse on the plain.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to about two battalions or six squadrons. Where the account gives a contingent's numbers but not its regiments, its units are named for it.",
+        "The Swiss, German, Walloon, Italian and Irish regiments are Foreign Infantry. The Maison du Roi and Gendarmerie are Gendarmerie, the other regiments of horse French Line Cavalry.",
+        "Wikipedia gives Villars 17,000 men and 35 guns, the German article 17,000 to 20,000, and names Champagne, Bourbonnais, Poitou and Vermandois among his regiments: the other units are ours.",
+        "Villars was made a Marshal of France two weeks later. His infantry, which broke when Desbordes was killed, is rated 7."
+      ],
+      "portrait": {
+        "src": "/portraits/rigaud-claude-louis-hector-de-villars-chateau-de-vaux-le-vicomte-250.jpg",
+        "title": "Claude Louis Hector, Duc de Villars, Marshal of France",
+        "artist": "Hyacinthe Rigaud",
+        "page": "https://commons.wikimedia.org/wiki/File:Rigaud_-_Claude_Louis_Hector_de_Villars_-_Ch%C3%A2teau_de_Vaux-le-Vicomte.jpg",
+        "focus": "50% 22%",
+        "date": "1704"
+      },
+      "command": [
+        {
+          "unit": "lkf-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Marshal Villars"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkf-brigade",
+          "name": "Desbordes's Infantry",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Lieutenant-General Desbordes"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de Champagne"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de Bourbonnais"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de Poitou"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Régiment de Vermandois"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (2)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "French guns"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The Second Line of Foot",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (3)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (4)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (5)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "French guns (1)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "French guns (2)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "Magnac's Horse",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Comte de Magnac"
+          },
+          "units": [
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "French horse (1)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "French horse (2)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "French horse (3)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "French horse (4)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "French horse (5)"
+            },
+            {
+              "unit": "lkf-dragoons",
+              "name": "French dragoons"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "friedlingen-imperial",
+      "nationId": "austrian-1700",
+      "name": "Baden's Imperials and Circle Troops",
+      "side": "Imperial",
+      "summary": "The Margrave of Baden's army of a few Imperial regiments and the Swabian and Franconian Circle troops of the Reichsarmee, turned about in the act of retreating: its infantry lost the heights and then retook the Käferholz at the point of the bayonet, while its cavalry, thrown in to cover them, was beaten back to the Kander.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to about two battalions or six squadrons. Where the account gives a contingent's numbers but not its regiments, its units are named for it.",
+        "The Imperial regiments and the Swabian and Franconian Circle troops of the Reichsarmee are built from the Austrian list: their foot Austrian Infantry, their horse Cuirassiers or Dragoons.",
+        "Wikipedia gives Baden 14,000 men; he reported only 8,000 engaged, French accounts 22,000 to 25,000. The sources name no regiments: the units are ours. Karl and Prosper von Fürstenberg and Hohenzollern all died of their wounds.",
+        "The Austrian list allows no more than three commanders at Staff Rating 8: the others are 7."
+      ],
+      "portrait": {
+        "src": "/portraits/hgm-ludwig-wilhelm-von-baden-baden-250.jpg",
+        "title": "Louis William, Margrave of Baden-Baden",
+        "artist": "unknown",
+        "page": "https://commons.wikimedia.org/wiki/File:HGM_Ludwig_Wilhelm_von_Baden_Baden.jpg",
+        "focus": "50% 12%",
+        "date": "c. 1705"
+      },
+      "flag": "/flags/austria.svg",
+      "command": [
+        {
+          "unit": "lka-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Margrave of Baden"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lka-brigade",
+          "name": "Fürstenberg-Möskirch's Rearguard",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Karl von Fürstenberg-Möskirch"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial battalions (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial battalions (2)"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "Prosper Fürstenberg's Foot",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Count Prosper Fürstenberg"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Swabian Circle battalions (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Swabian Circle battalions (2)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Swabian Circle battalions (3)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Swabian Circle battalions (4)"
+            },
+            {
+              "unit": "lka-artillery",
+              "name": "Imperial guns"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "The Margraves' Foot",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Margrave of Baden-Durlach"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Franconian Circle and Baden-Durlach battalions (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Franconian Circle and Baden-Durlach battalions (2)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Franconian Circle and Baden-Durlach battalions (3)"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "Hohenzollern's Horse",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Count Hohenzollern"
+          },
+          "units": [
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Imperial and Circle cuirassiers (1)"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Imperial and Circle cuirassiers (2)"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Imperial and Circle cuirassiers (3)"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Imperial and Circle cuirassiers (4)"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Imperial dragoons (1)"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Imperial dragoons (2)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

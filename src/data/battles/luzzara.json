@@ -1,0 +1,531 @@
+{
+  "id": "luzzara",
+  "name": "Luzzara",
+  "date": "15 August 1702",
+  "campaign": "spanish-succession",
+  "art": {
+    "src": "/art/the-battle-of-luzzara-huchtenburgh-960.jpg",
+    "title": "The Battle of Luzzara, 1702",
+    "artist": "after Jan van Huchtenburgh",
+    "date": "c. 1720–1730",
+    "page": "https://commons.wikimedia.org/wiki/File:Copy_after_Jan_van_Huchtenburgh_(Haarlem_1647-Amsterdam_1733)_-_The_Battle_of_Luzzara,_1702._-_RCIN_404901_-_Royal_Collection.jpg"
+  },
+  "sides": {
+    "Imperial": {
+      "commander": "Prince Eugene of Savoy",
+      "portrait": {
+        "src": "/portraits/prince-eugene-of-savoy-kupetzky-250.jpg",
+        "title": "Prince Eugene of Savoy",
+        "artist": "Jan Kupecký",
+        "page": "https://commons.wikimedia.org/wiki/File:Prince_Eugene_of_Savoy_-_Kupetzky.jpg",
+        "focus": "50% 18%",
+        "date": "1717"
+      }
+    },
+    "Bourbon": {
+      "commander": "Duc de Vendôme",
+      "portrait": {
+        "src": "/portraits/workshop-or-follower-of-santerre-louis-joseph-de-bourbon-duc-de-vendome-blois-250.jpg",
+        "title": "Louis-Joseph de Bourbon, Duc de Vendôme",
+        "artist": "workshop or follower of Jean-Baptiste Santerre",
+        "page": "https://commons.wikimedia.org/wiki/File:Workshop_or_follower_of_Santerre_-_%22Louis-Joseph_de_Bourbon%2C_duc_de_Vend%C3%B4me%22_-_Blois.jpg",
+        "focus": "50% 18%",
+        "date": "1715–1723"
+      }
+    }
+  },
+  "summary": "With Villeroi captured at Cremona, Louis XIV sent Vendôme to Italy, joined there by the young Philip V. Their army took Luzzara and its bridge over the Po, cutting Prince Eugene from his base, and Eugene came up and hid his army behind the river's dykes to fall on them as they made camp. Discovered, he attacked anyway at five in the afternoon; the fighting went on until midnight on broken ground where the cavalry could do little, the Prince of Commercy was killed, and neither army could renew it in the morning. Both claimed the victory, but the French had won back almost all they had lost the year before.",
+  "sources": [
+    {
+      "label": "Battle of Luzzara (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Luzzara"
+    },
+    {
+      "label": "Battaglia di Luzzara (Italian Wikipedia)",
+      "url": "https://it.wikipedia.org/wiki/Battaglia_di_Luzzara"
+    }
+  ],
+  "forces": [
+    {
+      "id": "luzzara-right",
+      "nationId": "austrian-1700",
+      "name": "Eugene's Right",
+      "side": "Imperial",
+      "summary": "The Imperial right, hidden behind the Po dykes to fall on the Franco-Spanish army as it made camp: it went in at five in the afternoon against the Irish and Albemarle's Regiment on the French left and was thrown back four times.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to about two battalions or six squadrons. Where the account gives a contingent's numbers but not its regiments, its units are named for it.",
+        "The Prussians, Danes and the German princes' contingents with Prince Eugene are built from the Austrian list: their foot Austrian Infantry (their grenadier battalions Grenadiers), their horse Cuirassiers or Dragoons as they were.",
+        "Wikipedia gives Eugene 26,000 men in two lines, the left under Visconti and the Prince of Commercy; it names no regiments: the units are ours. The broken ground left the horse little part: it is rated 7."
+      ],
+      "portrait": {
+        "src": "/portraits/prince-eugene-of-savoy-kupetzky-250.jpg",
+        "title": "Prince Eugene of Savoy",
+        "artist": "Jan Kupecký",
+        "page": "https://commons.wikimedia.org/wiki/File:Prince_Eugene_of_Savoy_-_Kupetzky.jpg",
+        "focus": "50% 18%",
+        "date": "1717"
+      },
+      "flag": "/flags/austria.svg",
+      "command": [
+        {
+          "unit": "lka-cinc",
+          "variant": "Prince Eugene of Savoy (Staff Rating 9, 1690-1738 only)",
+          "name": "Prince Eugene of Savoy"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lka-brigade",
+          "name": "The Foot of the Right",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial battalions (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial battalions (2)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial battalions (3)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial battalions (4)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial battalions (5)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial battalions (6)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial battalions (7)"
+            },
+            {
+              "unit": "lka-artillery",
+              "name": "Imperial guns"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "The Horse of the Right",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Imperial cuirassiers (1)"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Imperial cuirassiers (2)"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Imperial cuirassiers (3)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luzzara-left",
+      "nationId": "austrian-1700",
+      "name": "Commercy's Left",
+      "side": "Imperial",
+      "summary": "The Imperial left under the Prince of Commercy, whose Danish infantry came close to breaking through again and again until he and several of his senior officers were killed, and Visconti's cavalry.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to about two battalions or six squadrons. Where the account gives a contingent's numbers but not its regiments, its units are named for it.",
+        "The Prussians, Danes and the German princes' contingents with Prince Eugene are built from the Austrian list: their foot Austrian Infantry (their grenadier battalions Grenadiers), their horse Cuirassiers or Dragoons as they were.",
+        "Wikipedia names Commercy's Danes but not their numbers: the units are ours. Commercy was killed.",
+        "The Austrian list allows no more than three commanders at Staff Rating 8: the others are 7."
+      ],
+      "flag": "/flags/austria.svg",
+      "command": [
+        {
+          "unit": "lka-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Prince of Commercy"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lka-brigade",
+          "name": "The Danish Foot",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Danish battalions (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Danish battalions (2)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Danish battalions (3)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Danish battalions (4)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Danish battalions (5)"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "The Imperial Foot of the Left",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial battalions (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial battalions (2)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial battalions (3)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial battalions (4)"
+            },
+            {
+              "unit": "lka-artillery",
+              "name": "Imperial guns"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "Visconti's Horse",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Count Visconti"
+          },
+          "units": [
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Imperial cuirassiers (1)"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Imperial cuirassiers (2)"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Imperial dragoons (1)"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Imperial dragoons (2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luzzara-french",
+      "nationId": "french-1700",
+      "name": "Vendôme's French and Irish",
+      "side": "Bourbon",
+      "summary": "Vendôme's French, caught as they made camp outside Luzzara, which had just surrendered to them: they formed up in time, and the Irish regiments and Albemarle's on the left held against four attacks until midnight.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to about two battalions or six squadrons. Where the account gives a contingent's numbers but not its regiments, its units are named for it.",
+        "The Swiss, German, Walloon, Italian and Irish regiments are Foreign Infantry. The Maison du Roi and Gendarmerie are Gendarmerie, the other regiments of horse French Line Cavalry.",
+        "Wikipedia gives the Franco-Spanish-Savoyard army 30,000 to 35,000 men, among them 10,000 Savoyards and five regiments of the Irish Brigade; it names only Albemarle's Regiment: the other units are ours."
+      ],
+      "portrait": {
+        "src": "/portraits/workshop-or-follower-of-santerre-louis-joseph-de-bourbon-duc-de-vendome-blois-250.jpg",
+        "title": "Louis-Joseph de Bourbon, Duc de Vendôme",
+        "artist": "workshop or follower of Jean-Baptiste Santerre",
+        "page": "https://commons.wikimedia.org/wiki/File:Workshop_or_follower_of_Santerre_-_%22Louis-Joseph_de_Bourbon%2C_duc_de_Vend%C3%B4me%22_-_Blois.jpg",
+        "focus": "50% 18%",
+        "date": "1715–1723"
+      },
+      "command": [
+        {
+          "unit": "lkf-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Duc de Vendôme"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkf-brigade",
+          "name": "The Irish Brigade and Albemarle's",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkf-foreign",
+              "name": "Albemarle's Regiment"
+            },
+            {
+              "unit": "lkf-foreign",
+              "name": "Irish Brigade battalions (1)"
+            },
+            {
+              "unit": "lkf-foreign",
+              "name": "Irish Brigade battalions (2)"
+            },
+            {
+              "unit": "lkf-foreign",
+              "name": "Irish Brigade battalions (3)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The French Foot of the Left",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (3)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (4)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (5)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "French guns"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The French Foot of the Right",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (3)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (4)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (5)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (6)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "French guns"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The French Horse",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "French horse (1)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "French horse (2)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "French horse (3)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "French horse (4)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luzzara-savoy",
+      "nationId": "french-1700",
+      "name": "The Savoyards",
+      "side": "Bourbon",
+      "summary": "The 10,000 troops of Victor Amadeus of Savoy, still Louis XIV's ally, serving in Vendôme's army.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to about two battalions or six squadrons. Where the account gives a contingent's numbers but not its regiments, its units are named for it.",
+        "The book has no list for the Duke of Savoy's army: it's built from the French one, his foot as French Infantry and his horse as Line Cavalry.",
+        "Wikipedia gives the Savoyards 10,000 men, without their regiments: the units are ours."
+      ],
+      "flag": "/flags/savoy.svg",
+      "command": [
+        {
+          "unit": "lkf-cinc",
+          "variant": "Average Commander (Staff Rating 8)"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkf-brigade",
+          "name": "The Savoyard Foot",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "Savoyard battalions (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Savoyard battalions (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Savoyard battalions (3)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Savoyard battalions (4)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Savoyard battalions (5)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Savoyard battalions (6)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Savoyard battalions (7)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The Savoyard Horse",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Savoyard horse (1)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Savoyard horse (2)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Savoyard horse (3)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luzzara-spanish",
+      "nationId": "french-1700",
+      "name": "Philip V's Spanish",
+      "side": "Bourbon",
+      "summary": "The small Spanish force, some 2,000 men, that the nineteen-year-old Philip V brought with him on his tour of his Italian kingdoms, with the king himself at their head.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to about two battalions or six squadrons. Where the account gives a contingent's numbers but not its regiments, its units are named for it.",
+        "The book has no list for Philip V's army: it's built from the French one, the Spanish and Walloon Guards as French Guards, the line regiments as French Infantry and the horse as Line Cavalry (the Guardias de Corps as Gendarmerie) and Dragoons.",
+        "The Italian article gives Philip some 2,000 men: the units are ours. The young king, in his first battle, is rated 7."
+      ],
+      "flag": "/flags/spain-burgundy.svg",
+      "command": [
+        {
+          "unit": "lkf-cinc",
+          "variant": "Poor Commander (Staff Rating 7)",
+          "name": "Philip V of Spain"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkf-brigade",
+          "name": "The King's Spanish",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "Spanish battalions (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Spanish battalions (2)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

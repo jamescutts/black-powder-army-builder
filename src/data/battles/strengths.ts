@@ -335,6 +335,42 @@ export const battleStrengths: Record<string, SideStrength[]> = {
     { label: "French", men: "24,000–26,000", engaged: true, extra: "of 70,000" },
     { label: "Allied", men: "8,500–10,500", engaged: true, extra: "of 100,000" },
   ],
+  chiari: [
+    { label: "Imperial", men: "22,000" },
+    { label: "Bourbon", men: "38,000" },
+  ],
+  luzzara: [
+    { label: "Imperial", men: "26,000" },
+    { label: "Bourbon", men: "30,000–35,000" },
+  ],
+  friedlingen: [
+    { label: "French", men: "17,000", guns: "35" },
+    { label: "Imperial", men: "14,000" },
+  ],
+  "hochstadt-1703": [
+    { label: "Imperial", men: "18,000" },
+    { label: "Franco-Bavarian", men: "23,000" },
+  ],
+  "cassano-1705": [
+    { label: "French", men: "22,000–24,000" },
+    { label: "Imperial", men: "20,000–24,000" },
+  ],
+  calcinato: [
+    { label: "French", men: "23,000" },
+    { label: "Imperial", men: "10,000–12,000" },
+  ],
+  wynendael: [
+    { label: "Allied", men: "7,500" },
+    { label: "French", men: "22,000" },
+  ],
+  "saragossa-1710": [
+    { label: "Allied", men: "22,000–30,000" },
+    { label: "Bourbon", men: "18,000–23,000", guns: "up to 36" },
+  ],
+  brihuega: [
+    { label: "Bourbon", men: "10,000" },
+    { label: "Allied", men: "4,000" },
+  ],
   // The Wars of the Roses
   "st-albans-1455": [
     { label: "Yorkist", men: "3,000–7,000" },

@@ -7,8 +7,9 @@ Also the war's two great fleet actions, which link out to Fleet Ledger.
 
 The book has the Duke of Marlborough and Prince Eugene as named commanders, Holcroft Blood's guns and the Dutch
 platoon firing of this war, but no scenarios or lists for its battles, so the forces come from Wikipedia: Blenheim
-from its order of battle, Villaviciosa from its Bourbon deployment, the rest from the battles' accounts, with British
-Battles' lists of the British regiments at Blenheim, Ramillies, Oudenarde and Malplaquet.
+from its order of battle, Villaviciosa from its Bourbon deployment, the rest from the battles' accounts (in English,
+and for the smaller battles the German, Italian, Dutch, Spanish and Catalan articles too), with British Battles' lists
+of the British regiments at Blenheim, Ramillies, Oudenarde and Malplaquet.
 
     python3 scripts/forces/spanish_succession.py && npm run check:forces
 
@@ -22,7 +23,7 @@ from jacobite import art as _art
 from awi_portraits import PUBLIC, fetch, local_name, portrait  # noqa: E402
 
 CAMPAIGN = "spanish-succession"
-ALLIED, FRANCO_BAVARIAN, FRENCH, BOURBON = "Allied", "Franco-Bavarian", "French", "Bourbon"
+ALLIED, FRANCO_BAVARIAN, FRENCH, BOURBON, IMPERIAL = "Allied", "Franco-Bavarian", "French", "Bourbon", "Imperial"
 
 AVERAGE, POOR, EXCELLENT = "Average Commander (Staff Rating 8)", "Poor Commander (Staff Rating 7)", \
     "Excellent Commander (Staff Rating 9)"
@@ -67,6 +68,15 @@ PORTRAIT_FILES = {
                       "c. 1700", "50% 22%"),
     "Earl of Albemarle": ("Arnold Joost van Keppel, 1st Earl of Albemarle by Sir Godfrey Kneller, Bt.jpg",
                           "Arnold Joost van Keppel, 1st Earl of Albemarle", "Godfrey Kneller", "c. 1700", "50% 28%"),
+    "Victor Amadeus II, Duke of Savoy": ("Maria Giovanna Battista Clementi, La Clementina, Portrait of Victor Amadeus "
+                                         "II of Savoy, during the siege of Turin (1706), Reggia di Venaria (from Castle "
+                                         "of Racconigi).jpg", "Victor Amadeus II of Savoy during the siege of Turin",
+                                         "Maria Giovanna Clementi", "1730–1740", "50% 4%"),
+    "Earl Stanhope": ("James Stanhope, 1st Earl Stanhope by Sir Godfrey Kneller, Bt.jpg",
+                      "James Stanhope, 1st Earl Stanhope", "Godfrey Kneller", "c. 1705–1710", "50% 20%"),
+    "Leopold of Anhalt-Dessau": ("Fürst Leopold von Anhalt-Dessau (Pesne-Werkstatt).jpg",
+                                 "Leopold I, Prince of Anhalt-Dessau", "workshop of Antoine Pesne", None, "50% 18%"),
+    "Count Reventlow": ("CDReventlow.jpg", "Christian Detlev von Reventlow", "Martin Bernigeroth", None, "50% 20%"),
 }
 PORTRAITS = {name: portrait(file, title, artist, date, focus)
              for name, (file, title, artist, date, focus) in PORTRAIT_FILES.items()}
@@ -98,15 +108,19 @@ SPANISH_TROOPS = ("The book has no list for Philip V's army: it's built from the
 IMPERIAL_TROOPS = ("The Prussians, Danes and the German princes' contingents with Prince Eugene are built from the "
                    "Austrian list: their foot Austrian Infantry (their grenadier battalions Grenadiers), their horse "
                    "Cuirassiers or Dragoons as they were.")
+SAVOY_TROOPS = ("The book has no list for the Duke of Savoy's army: it's built from the French one, his foot as "
+                "French Infantry and his horse as Line Cavalry.")
+CONTINGENTS = ("One unit to about two battalions or six squadrons. Where the account gives a contingent's numbers but "
+               "not its regiments, its units are named for it.")
 AUSTRIAN_EIGHTS = "The Austrian list allows no more than three commanders at Staff Rating 8: the others are 7."
 
 GRENADIERS = "grenadiers-allied-infantry"
 PLATOON = "platoon-firing-allied-infantry"
 BLOOD = "colonel-holcroft-blood-artillery"
 
-ENGLAND, BRITAIN, AUSTRIA, DUTCH, BAVARIA, SPAIN, PRUSSIA = (
+ENGLAND, BRITAIN, AUSTRIA, DUTCH, BAVARIA, SPAIN, PRUSSIA, SAVOY = (
     "/flags/england.svg", "/flags/britain-1707.svg", "/flags/austria.svg", "/flags/netherlands.svg",
-    "/flags/bavaria.svg", "/flags/spain-burgundy.svg", "/flags/prussia.png")
+    "/flags/bavaria.svg", "/flags/spain-burgundy.svg", "/flags/prussia.png", "/flags/savoy.svg")
 
 
 class F:
@@ -206,6 +220,29 @@ ART = {
                         "Jean Alaux", "1836", C + "Vendome-and-PhilipV.jpg"),
     "denain": art("/art/alaux-bataille-de-denain-960.jpg", "Bataille de Denain, 24 juillet 1712", "Jean Alaux", "1839",
                   C + "Villars_a_Denain1.jpg"),
+    "chiari": art("/art/the-battle-of-chiari-huchtenburgh-960.jpg", "The Battle of Chiari, 1701", HUCHTENBURGH,
+                  "c. 1720–1730",
+                  C + "Copy_after_Jan_van_Huchtenburgh_(Haarlem_1647-Amsterdam_1733)_-_The_Battle_of_Chiari,_1701_-_"
+                      "RCIN_404897_-_Royal_Collection.jpg"),
+    "luzzara": art("/art/the-battle-of-luzzara-huchtenburgh-960.jpg", "The Battle of Luzzara, 1702", HUCHTENBURGH,
+                   "c. 1720–1730",
+                   C + "Copy_after_Jan_van_Huchtenburgh_(Haarlem_1647-Amsterdam_1733)_-_The_Battle_of_Luzzara,_1702._-_"
+                       "RCIN_404901_-_Royal_Collection.jpg"),
+    "friedlingen": art("/art/battle-of-friedlingen-saint-simon-960.jpg", "The Battle of Friedlingen",
+                       "unknown engraver, for Saint-Simon's memoirs", None, C + "BattleOfFriedlingen.jpg"),
+    "hochstadt-1703": art("/art/haussard-hochstadt-1703-960.jpg", "The Battle of Höchstädt, 1703",
+                          "Jean-Baptiste Haussard", "1703", C + "Haussard_-_Guerre_de_succession_d'Espagne.jpg"),
+    "cassano-1705": art("/art/martin-battle-of-cassano-1705-960.jpg", "The Battle of Cassano, 1705",
+                        "Jean-Baptiste Martin", None, C + "Jean_Baptiste_Martin_Schlacht_bei_Cassano_1705.jpg"),
+    "calcinato": art("/art/martin-battle-of-calcinato-1706-960.jpg", "The Battle of Calcinato, 1706",
+                     "Jean-Baptiste Martin", None, C + "Jean_Baptiste_Martin_Schlacht_bei_Calcinato_1706.jpg"),
+    "wynendael": art("/art/webbs-attack-at-wijnendale-1708-960.jpg", "Webb's attack at the Battle of Wijnendale, 1708",
+                     "unknown engraver", "c. 1873", C + "Webb's_attack_at_the_battle_of_Wijnendale,_1708.jpg"),
+    "saragossa-1710": art("/art/batalla-de-zaragoza-1710-960.jpg", "The Battle of Saragossa, 1710", "unknown", None,
+                          C + "Batalla_de_Zaragoza-1710.jpg"),
+    "brihuega": art("/art/slag-bij-brihuega-1710-960.jpg", "Slag bij Brihuega in Castilië, 1710", "unknown", "1710",
+                    C + "Slag_bij_Brihuega_in_Castili%C3%AB,_1710_den_9_Nov._1710_heeft_sig_de_Stad_Aire_met_accoort_"
+                        "over_gegeven_(titel_op_object),_RP-P-OB-83.328.jpg"),
     "vigo-bay": art("/art/battle-of-vigo-bay-1702-960.jpg", "The Battle of Vigo Bay, 1702", "Ludolf Bakhuizen", None,
                     C + "Battle_of_Vigo_Bay_1702.webp"),
     "malaga-1704": art("/art/battle-of-malaga-1704-960.jpg", "The Battle of Malaga, 13 August 1704", "Isaac Sailmaker",
@@ -987,7 +1024,8 @@ def turin():
         ])],
         "The book has no list for the Duke of Savoy's army: his horse is built from the Austrian list, as Cuirassiers "
         "and Dragoons.", PAIRS,
-        notes=["Wikipedia gives Victor Amadeus 7,000 cavalry, without its regiments: the units are ours."])
+        notes=["Wikipedia gives Victor Amadeus 7,000 cavalry, without its regiments: the units are ours."],
+        flag=SAVOY)
     daun = force(
         "turin-daun", A, "Daun's Garrison", ALLIED,
         "The garrison of Turin under the Austrian general Daun, fourteen Imperial and fourteen Piedmontese battalions "
@@ -1667,6 +1705,738 @@ def denain():
         {FRENCH: "Marshal Villars", ALLIED: "Earl of Albemarle"})
 
 
+# ─── Chiari, 1 September 1701 ─────────────────────────────────────────────────────────────────────────────────
+
+def chiari():
+    eugene = force(
+        "chiari-imperial", A, "Eugene's Entrenched Army", IMPERIAL,
+        "Prince Eugene's Imperials, dug in before the little fortress of Chiari with streams on three sides and no room "
+        "for cavalry, so that the enemy had to come at them on foot. Forbidden to fire until the Bourbon infantry was "
+        "at point-blank range, they met them with canister and volleys and drove them back with heavy loss.",
+        general(A, "Prince Eugene of Savoy", EUGENE),
+        [bde(A, "The Chiari Garrison", None, 7, [
+            u(A.infantry, "The battalions in Chiari"),
+            u(A.artillery, "The guns in Chiari"),
+        ]),
+         bde(A, "The Entrenched Foot of the Left", None, 8, [
+             *many(6, A.infantry, "Imperial battalions"),
+             u(A.artillery, "Imperial guns, loaded with canister"),
+         ]),
+         bde(A, "The Entrenched Foot of the Right", None, 8, [
+             u(A.grenadiers, "Imperial grenadiers"),
+             *many(6, A.infantry, "Imperial battalions"),
+             u(A.artillery, "Imperial guns, loaded with canister"),
+         ]),
+         bde(A, "The Imperial Horse", None, 7, [
+             *many(4, A.cuirassiers, "Imperial cuirassiers"),
+             *many(2, A.dragoons, "Imperial dragoons"),
+         ])],
+        IMPERIAL_TROOPS, CONTINGENTS,
+        notes=["Wikipedia gives Eugene 22,000 men, with two battalions and a few guns in Chiari itself; it names no "
+               "regiments: the units are ours. The cavalry, with no room to fight, is rated 7.", AUSTRIAN_EIGHTS],
+        flag=AUSTRIA)
+    french = force(
+        "chiari-french", F, "Villeroi's French", BOURBON,
+        "The French of the army that Villeroi, sent to replace Catinat with orders to fight, led across the Oglio "
+        "expecting to catch Eugene's rearguard. Three brigades took Chiari easily; the rest marched straight into the "
+        "whole Imperial army in its trenches and were shot down.",
+        general(F, "Duc de Villeroi", 7),
+        [bde(F, "The Three Leading Brigades", None, 8, [
+            *many(6, F.infantry, "French battalions"),
+        ]),
+         bde(F, "The French Foot", None, 7, [
+             *many(8, F.infantry, "French battalions"),
+             *many(2, F.artillery, "French guns"),
+         ]),
+         bde(F, "The French Horse", None, 7, [
+             *many(5, F.horse, "French horse"),
+             u(F.dragoons, "French dragoons"),
+         ])],
+        FRENCH_TROOPS, CONTINGENTS,
+        notes=["Wikipedia gives the Franco-Spanish-Savoyard army 38,000 men and has three French brigades take Chiari; "
+               "it doesn't divide the army among its contingents or name its regiments: the units and their shares are "
+               "ours.",
+               "Villeroi ignored Catinat's warning and attacked an entrenched army: he is rated 7."])
+    savoy = force(
+        "chiari-savoy", F, "The Duke of Savoy's Army", BOURBON,
+        "Victor Amadeus's Piedmontese, then Louis XIV's allies and the Duke himself one of Villeroi's generals, who went "
+        "in with the French against the Imperial trenches; two years later he changed sides.",
+        general(F, "Victor Amadeus II, Duke of Savoy", 8),
+        [bde(F, "The Savoyard Foot", None, 7, [
+            *many(6, F.infantry, "Savoyard battalions"),
+        ]),
+         bde(F, "The Savoyard Horse", None, 7, [
+             *many(3, F.horse, "Savoyard horse"),
+         ])],
+        SAVOY_TROOPS, CONTINGENTS,
+        notes=["The sources give the Savoyards no numbers at Chiari; a year later they were 10,000 of Vendôme's army at "
+               "Luzzara. Their share here is ours."],
+        flag=SAVOY)
+    spanish = force(
+        "chiari-spanish", F, "Vaudémont's Spanish", BOURBON,
+        "The Spanish troops of the Duchy of Milan under its governor, the Prince of Vaudémont.",
+        general(F, "Prince of Vaudémont", 8),
+        [bde(F, "The Spanish Foot", None, 7, [
+            *many(4, F.infantry, "Spanish battalions"),
+        ]),
+         bde(F, "The Spanish Horse", None, 7, [
+             *many(3, F.horse, "Spanish horse"),
+         ])],
+        SPANISH_TROOPS, CONTINGENTS,
+        notes=["The sources give the Spanish no numbers of their own: their share of the army is ours."],
+        flag=SPAIN)
+    return battle(
+        "chiari", "Chiari", "1 September 1701",
+        "The war's first summer in Italy went badly for France: Prince Eugene crossed the Alps, beat Catinat at Carpi "
+        "and pushed the French back to the Oglio. Louis XIV sent Villeroi with orders to fight, and Eugene, expecting "
+        "him, entrenched his smaller army before Chiari and waited. Villeroi attacked, believing the enemy in retreat, "
+        "and lost over 3,000 men and 250 officers in a few hours against barely a few hundred Imperials. Within a week "
+        "Britain, the Dutch and the Emperor had signed the Grand Alliance.",
+        "Battle of Chiari", [eugene, french, savoy, spanish],
+        {IMPERIAL: "Prince Eugene of Savoy", BOURBON: "Duc de Villeroi"})
+
+
+# ─── Luzzara, 15 August 1702 ──────────────────────────────────────────────────────────────────────────────────
+
+def luzzara():
+    right = force(
+        "luzzara-right", A, "Eugene's Right", IMPERIAL,
+        "The Imperial right, hidden behind the Po dykes to fall on the Franco-Spanish army as it made camp: it went in "
+        "at five in the afternoon against the Irish and Albemarle's Regiment on the French left and was thrown back "
+        "four times.",
+        general(A, "Prince Eugene of Savoy", EUGENE),
+        [bde(A, "The Foot of the Right", None, 8, [
+            *many(7, A.infantry, "Imperial battalions"),
+            u(A.artillery, "Imperial guns"),
+        ]),
+         bde(A, "The Horse of the Right", None, 7, [
+             *many(3, A.cuirassiers, "Imperial cuirassiers"),
+         ])],
+        IMPERIAL_TROOPS, CONTINGENTS,
+        notes=["Wikipedia gives Eugene 26,000 men in two lines, the left under Visconti and the Prince of Commercy; it "
+               "names no regiments: the units are ours. The broken ground left the horse little part: it is rated 7."],
+        flag=AUSTRIA)
+    left = force(
+        "luzzara-left", A, "Commercy's Left", IMPERIAL,
+        "The Imperial left under the Prince of Commercy, whose Danish infantry came close to breaking through again and "
+        "again until he and several of his senior officers were killed, and Visconti's cavalry.",
+        general(A, "Prince of Commercy", 8),
+        [bde(A, "The Danish Foot", None, 8, [
+            *many(5, A.infantry, "Danish battalions"),
+        ]),
+         bde(A, "The Imperial Foot of the Left", None, 7, [
+             *many(4, A.infantry, "Imperial battalions"),
+             u(A.artillery, "Imperial guns"),
+         ]),
+         bde(A, "Visconti's Horse", "Count Visconti", 7, [
+             *many(2, A.cuirassiers, "Imperial cuirassiers"),
+             *many(2, A.dragoons, "Imperial dragoons"),
+         ])],
+        IMPERIAL_TROOPS, CONTINGENTS,
+        notes=["Wikipedia names Commercy's Danes but not their numbers: the units are ours. Commercy was killed.",
+               AUSTRIAN_EIGHTS],
+        flag=AUSTRIA)
+    french = force(
+        "luzzara-french", F, "Vendôme's French and Irish", BOURBON,
+        "Vendôme's French, caught as they made camp outside Luzzara, which had just surrendered to them: they formed up "
+        "in time, and the Irish regiments and Albemarle's on the left held against four attacks until midnight.",
+        general(F, "Duc de Vendôme", 8),
+        [bde(F, "The Irish Brigade and Albemarle's", None, 8, [
+            u(F.foreign, "Albemarle's Regiment"),
+            *many(3, F.foreign, "Irish Brigade battalions"),
+        ]),
+         bde(F, "The French Foot of the Left", None, 7, [
+             *many(5, F.infantry, "French battalions"),
+             u(F.artillery, "French guns"),
+         ]),
+         bde(F, "The French Foot of the Right", None, 7, [
+             *many(6, F.infantry, "French battalions"),
+             u(F.artillery, "French guns"),
+         ]),
+         bde(F, "The French Horse", None, 8, [
+             *many(4, F.horse, "French horse"),
+         ])],
+        FRENCH_TROOPS, CONTINGENTS,
+        notes=["Wikipedia gives the Franco-Spanish-Savoyard army 30,000 to 35,000 men, among them 10,000 Savoyards and "
+               "five regiments of the Irish Brigade; it names only Albemarle's Regiment: the other units are ours."])
+    savoy = force(
+        "luzzara-savoy", F, "The Savoyards", BOURBON,
+        "The 10,000 troops of Victor Amadeus of Savoy, still Louis XIV's ally, serving in Vendôme's army.",
+        general(F, None, 8),
+        [bde(F, "The Savoyard Foot", None, 7, [
+            *many(7, F.infantry, "Savoyard battalions"),
+        ]),
+         bde(F, "The Savoyard Horse", None, 7, [
+             *many(3, F.horse, "Savoyard horse"),
+         ])],
+        SAVOY_TROOPS, CONTINGENTS,
+        notes=["Wikipedia gives the Savoyards 10,000 men, without their regiments: the units are ours."],
+        flag=SAVOY)
+    spanish = force(
+        "luzzara-spanish", F, "Philip V's Spanish", BOURBON,
+        "The small Spanish force, some 2,000 men, that the nineteen-year-old Philip V brought with him on his tour of "
+        "his Italian kingdoms, with the king himself at their head.",
+        general(F, "Philip V of Spain", 7),
+        [bde(F, "The King's Spanish", None, 7, [
+            *many(2, F.infantry, "Spanish battalions"),
+        ])],
+        SPANISH_TROOPS, CONTINGENTS,
+        notes=["The Italian article gives Philip some 2,000 men: the units are ours. The young king, in his first "
+               "battle, is rated 7."],
+        flag=SPAIN)
+    return battle(
+        "luzzara", "Luzzara", "15 August 1702",
+        "With Villeroi captured at Cremona, Louis XIV sent Vendôme to Italy, joined there by the young Philip V. Their "
+        "army took Luzzara and its bridge over the Po, cutting Prince Eugene from his base, and Eugene came up and hid "
+        "his army behind the river's dykes to fall on them as they made camp. Discovered, he attacked anyway at five in "
+        "the afternoon; the fighting went on until midnight on broken ground where the cavalry could do little, the "
+        "Prince of Commercy was killed, and neither army could renew it in the morning. Both claimed the victory, but "
+        "the French had won back almost all they had lost the year before.",
+        ["Battle of Luzzara"], [right, left, french, savoy, spanish],
+        {IMPERIAL: "Prince Eugene of Savoy", BOURBON: "Duc de Vendôme"},
+        more=[{"label": "Battaglia di Luzzara (Italian Wikipedia)",
+               "url": "https://it.wikipedia.org/wiki/Battaglia_di_Luzzara"}])
+
+
+# ─── Friedlingen, 14 October 1702 ─────────────────────────────────────────────────────────────────────────────
+
+def friedlingen():
+    villars = force(
+        "friedlingen-french", F, "Villars's Army", FRENCH,
+        "The 17,000 men and 35 guns Villars brought over the Rhine at Huningue to join the Bavarians. His infantry "
+        "under Desbordes drove the Imperials off the Tüllinger heights and out of the Käferholz, then, with Desbordes "
+        "dead, fled down the vineyards in panic; Magnac's cavalry beat the larger Imperial horse on the plain.",
+        general(F, "Marshal Villars", 8),
+        [bde(F, "Desbordes's Infantry", "Lieutenant-General Desbordes", 7, [
+            u(F.infantry, "Régiment de Champagne"),
+            u(F.infantry, "Régiment de Bourbonnais"),
+            u(F.infantry, "Régiment de Poitou"),
+            u(F.infantry, "Régiment de Vermandois"),
+            *many(2, F.infantry, "French battalions"),
+            u(F.artillery, "French guns"),
+        ]),
+         bde(F, "The Second Line of Foot", None, 7, [
+             *many(5, F.infantry, "French battalions"),
+             *many(2, F.artillery, "French guns"),
+         ]),
+         bde(F, "Magnac's Horse", "Comte de Magnac", 8, [
+             *many(5, F.horse, "French horse"),
+             u(F.dragoons, "French dragoons"),
+         ])],
+        FRENCH_TROOPS, CONTINGENTS,
+        notes=["Wikipedia gives Villars 17,000 men and 35 guns, the German article 17,000 to 20,000, and names Champagne, "
+               "Bourbonnais, Poitou and Vermandois among his regiments: the other units are ours.",
+               "Villars was made a Marshal of France two weeks later. His infantry, which broke when Desbordes was killed, is rated 7."])
+    baden = force(
+        "friedlingen-imperial", A, "Baden's Imperials and Circle Troops", IMPERIAL,
+        "The Margrave of Baden's army of a few Imperial regiments and the Swabian and Franconian Circle troops of the "
+        "Reichsarmee, turned about in the act of retreating: its infantry lost the heights and then retook the "
+        "Käferholz at the point of the bayonet, while its cavalry, thrown in to cover them, was beaten back to the "
+        "Kander.",
+        general(A, "Margrave of Baden", 8),
+        [bde(A, "Fürstenberg-Möskirch's Rearguard", "Karl von Fürstenberg-Möskirch", 7, [
+            *many(2, A.infantry, "Imperial battalions"),
+        ]),
+         bde(A, "Prosper Fürstenberg's Foot", "Count Prosper Fürstenberg", 8, [
+             *many(4, A.infantry, "Swabian Circle battalions"),
+             u(A.artillery, "Imperial guns"),
+         ]),
+         bde(A, "The Margraves' Foot", "Margrave of Baden-Durlach", 7, [
+             *many(3, A.infantry, "Franconian Circle and Baden-Durlach battalions"),
+         ]),
+         bde(A, "Hohenzollern's Horse", "Count Hohenzollern", 8, [
+             *many(4, A.cuirassiers, "Imperial and Circle cuirassiers"),
+             *many(2, A.dragoons, "Imperial dragoons"),
+         ])],
+        "The Imperial regiments and the Swabian and Franconian Circle troops of the Reichsarmee are built from the "
+        "Austrian list: their foot Austrian Infantry, their horse Cuirassiers or Dragoons.", CONTINGENTS,
+        notes=["Wikipedia gives Baden 14,000 men; he reported only 8,000 engaged, French accounts 22,000 to 25,000. "
+               "The sources name no regiments: the units are ours. Karl and Prosper von Fürstenberg and Hohenzollern "
+               "all died of their wounds.", AUSTRIAN_EIGHTS],
+        flag=AUSTRIA)
+    return battle(
+        "friedlingen", "Friedlingen", "14 October 1702",
+        "To join hands with Bavaria, which had just entered the war on France's side, Villars crossed the Rhine at "
+        "Huningue. The Margrave of Baden, who had been blocking him, began to withdraw, then turned his army about to "
+        "fight in the bend of the Rhine below the Tüllinger heights. The French infantry stormed the heights and the "
+        "woods behind them, then broke and fled when the Imperial foot counter-attacked; on the plain the French "
+        "cavalry beat the Imperial horse. Both claimed the victory: Villars was made a Marshal of France, but Baden had "
+        "kept him from the Bavarians for that year.",
+        "Battle of Friedlingen", [villars, baden],
+        {FRENCH: "Marshal Villars", IMPERIAL: "Margrave of Baden"},
+        more=[{"label": "Schlacht bei Friedlingen (German Wikipedia)",
+               "url": "https://de.wikipedia.org/wiki/Schlacht_bei_Friedlingen"}])
+
+
+# ─── Höchstädt, 20 September 1703 ─────────────────────────────────────────────────────────────────────────────
+
+def hochstadt():
+    stirum = force(
+        "hochstadt-1703-imperial", A, "Limburg Stirum's Imperials", IMPERIAL,
+        "The Imperial corps left on the Danube to hold Villars and the Elector while Baden marched on Augsburg, caught "
+        "between two Franco-Bavarian armies. It beat off d'Husson's attack from the west, then had to fight its way "
+        "north to Nördlingen, its cavalry spent by five hours in action and its baggage abandoned.",
+        general(A, "Count Limburg Stirum", 7),
+        [bde(A, "Schulenburg's Foot", "Johann Matthias von der Schulenburg", 8, [
+            *many(5, A.infantry, "Imperial battalions"),
+            u(A.artillery, "Imperial guns"),
+        ]),
+         bde(A, "The Imperial Horse", None, 7, [
+             *many(3, A.cuirassiers, "Imperial cuirassiers"),
+             u(A.dragoons, "Imperial dragoons"),
+         ])],
+        IMPERIAL_TROOPS, CONTINGENTS,
+        notes=["The German article gives Limburg Stirum 10,000 Imperials and 6,000 Prussians, Wikipedia 18,000 in all; "
+               "neither names regiments: the units are ours. Limburg Stirum, caught between two armies, is rated 7."],
+        flag=AUSTRIA)
+    prussians = force(
+        "hochstadt-1703-prussians", A, "Anhalt-Dessau's Prussians", IMPERIAL,
+        "The 6,000 Prussians of Leopold of Anhalt-Dessau, whose stubborn rearguard kept the road to Nördlingen open "
+        "and let the rest of the infantry escape. They lost 900 men.",
+        general(A, "Leopold of Anhalt-Dessau", 8),
+        [bde(A, "The Prussian Foot", None, 8, [
+            u(A.grenadiers, "Prussian grenadiers"),
+            *many(4, A.infantry, "Prussian battalions"),
+        ]),
+         bde(A, "The Prussian Horse", None, 7, [
+             *many(2, A.cuirassiers, "Prussian horse"),
+         ])],
+        IMPERIAL_TROOPS, CONTINGENTS,
+        notes=["The German article gives the Prussians 6,000 men, without their regiments: the units are ours."],
+        flag=PRUSSIA)
+    husson = force(
+        "hochstadt-1703-husson", F, "D'Husson's Corps", FRANCO_BAVARIAN,
+        "The French corps left at Dillingen, which took the Imperial signal guns for Villars's and attacked alone at "
+        "eight in the morning. Its men held Höchstädt and its castle against the Prussians, but by eleven the corps "
+        "was falling apart.",
+        general(F, "Marquis d'Husson", 7),
+        [bde(F, "Cheyladet's Advance Guard", "General Cheyladet", 8, [
+            *many(2, F.dragoons, "French dragoons"),
+            u(F.horse, "French horse"),
+        ]),
+         bde(F, "D'Husson's Foot", None, 7, [
+             *many(5, F.infantry, "French battalions"),
+         ])],
+        FRENCH_TROOPS, CONTINGENTS,
+        notes=["Wikipedia gives d'Husson 8,000 men in its summary and 13,000 in its account; it names no regiments: "
+               "the units are ours. He attacked before Villars could come up: he is rated 7."])
+    main = force(
+        "hochstadt-1703-main", F, "Villars and the Elector", FRANCO_BAVARIAN,
+        "The main Franco-Bavarian army, 15,000 strong, marching from Donauwörth: Arco's Bavarian cavalry charged as "
+        "soon as it arrived to hold the Imperials while the slower infantry tried to cut the road north, and four "
+        "French battalions got across it before they were thrown off.",
+        general(F, "Marshal Villars", 8),
+        [bde(F, "Arco's Bavarian Horse", "Count Arco", 8, [
+            *many(4, F.horse, "Bavarian cuirassiers"),
+        ]),
+         bde(F, "The French Foot", None, 7, [
+             *many(6, F.infantry, "French battalions"),
+             u(F.artillery, "French guns"),
+         ]),
+         bde(F, "The Bavarian Foot", None, 7, [
+             *many(4, F.infantry, "Bavarian battalions"),
+         ]),
+         bde(F, "The French Horse", None, 8, [
+             *many(2, F.horse, "French horse"),
+         ])],
+        FRENCH_TROOPS + " " + BAVARIAN_TROOPS, CONTINGENTS,
+        notes=["Wikipedia gives the main army 15,000 men, led by Villars with the Elector; it names no regiments and "
+               "doesn't divide it between French and Bavarians: the units and their shares are ours."])
+    return battle(
+        "hochstadt-1703", "Höchstädt", "20 September 1703",
+        "The first battle at Höchstädt, eleven months before Blenheim was fought over much the same ground. While the "
+        "Margrave of Baden marched on Augsburg, he left Count Limburg Stirum with 18,000 Imperials and Prussians on the "
+        "Danube. Villars and the Elector of Bavaria caught him between two armies; he beat off the first, d'Husson's, "
+        "then had to fight his way north to Nördlingen, leaving his baggage and 4,500 men behind, his Prussians holding "
+        "the road open to the last.",
+        "First Battle of Höchstädt", [stirum, prussians, husson, main],
+        {IMPERIAL: "Count Limburg Stirum", FRANCO_BAVARIAN: "Marshal Villars"},
+        more=[{"label": "Erste Schlacht bei Höchstädt (German Wikipedia)",
+               "url": "https://de.wikipedia.org/wiki/Erste_Schlacht_bei_H%C3%B6chst%C3%A4dt"}])
+
+
+# ─── Cassano, 16 August 1705 ──────────────────────────────────────────────────────────────────────────────────
+
+def cassano():
+    vendome = force(
+        "cassano-french", F, "Vendôme's Army", FRENCH,
+        "The French army Vendôme rushed to Cassano with 2,000 horse at its head, to find his brother's troops caught "
+        "between the Retorto canal and the Adda with their baggage blocking the bridge. Saint-Hilaire's guns in the "
+        "town swept the bridge, the Irish Brigade went to the left, and the line held through hours of fighting back "
+        "and forth across the water.",
+        general(F, "Duc de Vendôme", 8),
+        [bde(F, "The Left on the Retorto", None, 7, [
+            *many(5, F.infantry, "French battalions"),
+        ]),
+         bde(F, "The Irish Brigade", None, 8, [
+             *many(3, F.foreign, "Irish Brigade battalions"),
+         ]),
+         bde(F, "The Centre at the Bridge", None, 7, [
+             *many(5, F.infantry, "French battalions"),
+         ]),
+         bde(F, "Saint-Hilaire's Guns", "Armand de Saint-Hilaire", 8, [
+             *many(3, F.artillery, "French guns in Cassano"),
+         ]),
+         bde(F, "The French Horse", None, 8, [
+             *many(4, F.horse, "French horse"),
+         ])],
+        FRENCH_TROOPS, CONTINGENTS,
+        notes=["Wikipedia gives Vendôme 22,000 to 24,000 men and has four regiments of the Irish Brigade sent to the "
+               "left; it names no other regiments: the units are ours."],
+        missing=[("The Grand Prior's four brigades", "Left at Rivolta d'Adda, ten kilometres off, and never called in")])
+    eugene = force(
+        "cassano-imperial", A, "Eugene's Imperials", IMPERIAL,
+        "Prince Eugene's army, which had marched through the night to cross the Adda at Cassano. Its grenadiers took "
+        "the Retorto bridge and lost it to the French guns, then seized the sluices to drain the canal; Eugene was "
+        "wounded twice and had to leave the field.",
+        general(A, "Prince Eugene of Savoy", EUGENE),
+        [bde(A, "The Grenadiers at the Retorto", None, 8, [
+            *many(2, A.grenadiers, "Imperial grenadiers"),
+        ]),
+         bde(A, "The Imperial Foot", None, 8, [
+             *many(6, A.infantry, "Imperial battalions"),
+             u(A.artillery, "Imperial guns"),
+         ]),
+         bde(A, "The Imperial Horse", None, 7, [
+             *many(4, A.cuirassiers, "Imperial cuirassiers"),
+         ])],
+        IMPERIAL_TROOPS, CONTINGENTS,
+        notes=["Wikipedia gives Eugene 20,000 to 24,000 men, the German article 8,000 of them Prussians; neither names "
+               "regiments: the units are ours.", AUSTRIAN_EIGHTS],
+        flag=AUSTRIA)
+    prussians = force(
+        "cassano-prussians", A, "Anhalt-Dessau's Prussians", IMPERIAL,
+        "The Prussians of Leopold of Anhalt-Dessau and Stille, sent into the half-drained canal against the French "
+        "left. They took the far bank, at heavy cost, and Anhalt-Dessau was wounded; their wet muskets, the French "
+        "said, would not fire.",
+        general(A, "Leopold of Anhalt-Dessau", 8),
+        [bde(A, "The Prussian Foot", None, 8, [
+            *many(6, A.infantry, "Prussian battalions"),
+        ]),
+         bde(A, "Stille's Brigade", "Ulrich Christoph von Stille", 7, [
+             *many(2, A.infantry, "Prussian battalions"),
+         ])],
+        IMPERIAL_TROOPS, CONTINGENTS,
+        notes=["The German article gives the Prussians 8,000 men under Anhalt-Dessau and Stille, without their "
+               "regiments: the units are ours."],
+        flag=PRUSSIA)
+    return battle(
+        "cassano-1705", "Cassano", "16 August 1705",
+        "Prince Eugene, marching to relieve Victor Amadeus in Turin, made for the crossing of the Adda at Cassano while "
+        "the French thought him bound for Mantua. Vendôme raced there with his cavalry, found his brother's troops "
+        "caught between a canal and the river, and threw their baggage into the water to clear the bridge. For three to "
+        "five hours the fighting surged back and forth across the canal and the river; Eugene was twice wounded, nearly "
+        "a quarter of those engaged were lost, and the armies ended where they began. The relief of Turin was put off a "
+        "year.",
+        "Battle of Cassano (1705)", [vendome, eugene, prussians],
+        {FRENCH: "Duc de Vendôme", IMPERIAL: "Prince Eugene of Savoy"},
+        more=[{"label": "Schlacht bei Cassano (German Wikipedia)",
+               "url": "https://de.wikipedia.org/wiki/Schlacht_bei_Cassano_(1705)"}])
+
+
+# ─── Calcinato, 19 April 1706 ─────────────────────────────────────────────────────────────────────────────────
+
+def calcinato():
+    vendome = force(
+        "calcinato-french", F, "Vendôme's Army", FRENCH,
+        "The 18,000 infantry and 5,000 cavalry Vendôme marched overnight on Calcinato, having let it be thought he was "
+        "ill and short of supplies. They crossed the Lonato canal at daybreak, went uphill with the bayonet, and turned "
+        "the Imperial retreat into a rout.",
+        general(F, "Duc de Vendôme", 8),
+        [bde(F, "The French Right", None, 8, [
+            *many(6, F.infantry, "French battalions"),
+        ]),
+         bde(F, "The French Centre", None, 7, [
+             *many(6, F.infantry, "French battalions"),
+             *many(2, F.artillery, "French guns"),
+         ]),
+         bde(F, "The French Left", None, 7, [
+             *many(6, F.infantry, "French and Spanish battalions"),
+         ]),
+         bde(F, "The French Horse", None, 8, [
+             *many(4, F.horse, "French horse"),
+             *many(2, F.dragoons, "French dragoons"),
+         ])],
+        FRENCH_TROOPS, CONTINGENTS,
+        notes=["Wikipedia gives Vendôme 18,000 infantry and 5,000 cavalry, the German article 58 battalions and 65 "
+               "squadrons in the army; neither names regiments: the units are ours."])
+    reventlow = force(
+        "calcinato-imperial", A, "Reventlow's Imperials", IMPERIAL,
+        "The Imperial army left in winter quarters under the Danish general Reventlow while Prince Eugene was away, "
+        "with most of its guns at Gavardo. Surprised, it made a stand on the heights; its left was driven in by the "
+        "bayonet, its right gave way, and the retreat to Salò became a rout.",
+        general(A, "Count Reventlow", 7),
+        [bde(A, "The Imperial Left", None, 7, [
+            *many(4, A.infantry, "Imperial battalions"),
+        ]),
+         bde(A, "The Imperial Right", None, 7, [
+             *many(4, A.infantry, "Imperial battalions"),
+             u(A.artillery, "The guns not at Gavardo"),
+         ]),
+         bde(A, "The Prussian Contingent", None, 8, [
+             *many(2, A.infantry, "Prussian battalions"),
+         ]),
+         bde(A, "Reventlow's Horse", None, 8, [
+             *many(2, A.cuirassiers, "Imperial cuirassiers"),
+         ])],
+        IMPERIAL_TROOPS, CONTINGENTS,
+        notes=["Wikipedia gives Reventlow 10,000 to 12,000 men, the German article 19,000 with 37 battalions, 15 "
+               "squadrons and 16 guns, a Prussian contingent among them; neither names regiments: the units are ours.",
+               "Reventlow, surprised with his guns elsewhere, is rated 7."],
+        flag=AUSTRIA)
+    return battle(
+        "calcinato", "Calcinato", "19 April 1706",
+        "With Prince Eugene still in Vienna, his army in Lombardy wintered under the Danish general Reventlow around "
+        "Calcinato and Montichiari. Vendôme let it be thought he was ill and unready, then marched overnight with "
+        "23,000 men and fell on Reventlow at daybreak. The Imperials stood on the heights until their left was driven "
+        "in with the bayonet and their right gave way; the retreat became a rout, with 6,000 men killed, wounded or "
+        "taken. Eugene arrived that evening to gather what was left.",
+        "Battle of Calcinato", [vendome, reventlow],
+        {FRENCH: "Duc de Vendôme", IMPERIAL: "Count Reventlow"},
+        more=[{"label": "Schlacht bei Calcinato (German Wikipedia)",
+               "url": "https://de.wikipedia.org/wiki/Schlacht_bei_Calcinato"}])
+
+
+# ─── Wynendael, 28 September 1708 ─────────────────────────────────────────────────────────────────────────────
+
+def wynendael():
+    webb = force(
+        "wynendael-allied", B, "Webb's Convoy Escort", ALLIED,
+        "The 6,000 infantry and 1,500 cavalry escorting 700 wagons of ammunition from Ostend to the siege of Lille, "
+        "drawn up by Webb in two lines across a clearing with woods on both flanks, Prussian, Hanoverian and Dutch "
+        "regiments hidden among the trees. They stood while the convoy rolled on behind them.",
+        general(B, "John Richmond Webb", 8),
+        [bde(B, "The First Line", None, 8, [
+            *many(2, B.infantry, "British battalions"),
+            u(B.allied, "Dutch battalions", PLATOON),
+        ]),
+         bde(B, "The Second Line", "Cornelis van Nassau-Woudenberg", 7, [
+             u(B.infantry, "British battalions"),
+             u(B.allied, "Dutch and German battalions", PLATOON),
+         ]),
+         bde(B, "The Right-Hand Wood", None, 8, [
+             u(B.allied, "Heukelom's Regiment", PLATOON),
+             u(B.allied, "Dutch and Hanoverian grenadiers", GRENADIERS),
+         ]),
+         bde(B, "The Left-Hand Wood", None, 8, [
+             u(B.allied, "A Prussian regiment"),
+             u(B.allied, "Prussian grenadiers", GRENADIERS),
+         ]),
+         bde(B, "The Third Line, from Oudenburg", None, 7, [
+             u(B.allied, "Two battalions from Oudenburg"),
+             u(B.allied, "Six hundred grenadiers", GRENADIERS),
+         ]),
+         bde(B, "The Escort's Horse", "Carl von Lottum", 8, [
+             *many(2, B.allied_dragoons, "Allied horse"),
+         ])],
+        ALLIED_TROOPS, CONTINGENTS,
+        notes=["Wikipedia gives Webb 6,000 infantry and 1,500 cavalry, with Prussian, Hanoverian and Dutch regiments in "
+               "the woods; the Dutch article puts the Dutch regiment of Heukelom on the right with grenadiers and "
+               "Hanoverians, a Prussian regiment with grenadiers on the left, and a third line of two battalions and "
+               "600 grenadiers from Oudenburg. The other units are ours.",
+               "Lottum harried the French approach with only 150 horse before the battle."],
+        missing=[("Cadogan's cavalry", "Sent by Marlborough, it arrived when the battle was as good as won")],
+        flag=BRITAIN)
+    la_mothe = force(
+        "wynendael-french", F, "La Mothe's Army", FRENCH,
+        "The French and Spanish troops the Comte de la Mothe gathered from the garrison of Bruges to stop the convoy: "
+        "four lines of infantry and four of dragoons in the clearing, forty heavy guns, and two lines of cavalry behind. "
+        "Crowded into the gap between the woods, the infantry was shot to pieces from the front and both flanks.",
+        general(F, "Comte de la Mothe", 7),
+        [bde(F, "The First and Second Lines of Foot", None, 8, [
+            *many(5, F.infantry, "French battalions"),
+        ]),
+         bde(F, "The Third and Fourth Lines of Foot", None, 7, [
+             *many(5, F.infantry, "French and Spanish battalions"),
+         ]),
+         bde(F, "The Dragoons", None, 8, [
+             *many(4, F.dragoons, "French dragoons"),
+         ]),
+         bde(F, "The Great Battery", None, 8, [
+             *many(3, F.artillery, "Heavy guns"),
+         ]),
+         bde(F, "The Horse", None, 8, [
+             *many(4, F.horse, "French horse"),
+         ])],
+        FRENCH_TROOPS, CONTINGENTS,
+        notes=["Wikipedia gives La Mothe 22,000 to 24,000 men; the Dutch article has four lines of infantry, four of "
+               "dragoons, a battery of forty heavy guns and two lines of cavalry. Neither names regiments: the units are "
+               "ours. La Mothe's plan, the Dutch article says, was uninspired: he is rated 7."])
+    return battle(
+        "wynendael", "Wynendael", "28 September 1708",
+        "Besieging Lille, Marlborough needed ammunition, shipped to Ostend and sent on in a convoy of 700 slow wagons "
+        "under Major-General Webb with 7,500 men. The Comte de la Mothe came out from Bruges with three times as many "
+        "to stop it. Webb drew up across a clearing near Wijnendale castle, with woods on both flanks hiding his "
+        "Prussian, Hanoverian and Dutch regiments; the French, packed into the gap, were cut down from three sides and "
+        "after two attacks gave up the field. The convoy reached Lille the next day, and the city fell three weeks "
+        "later.",
+        "Battle of Wijnendale", [webb, la_mothe],
+        {ALLIED: "John Richmond Webb", FRENCH: "Comte de la Mothe"},
+        more=[{"label": "Slag bij Wijnendale (Dutch Wikipedia)",
+               "url": "https://nl.wikipedia.org/wiki/Slag_bij_Wijnendale"}])
+
+
+# ─── Saragossa, 20 August 1710 ────────────────────────────────────────────────────────────────────────────────
+
+def saragossa():
+    centre = force(
+        "saragossa-1710-centre", A, "Starhemberg's Centre", ALLIED,
+        "The German, Austrian and Habsburg Spanish infantry of the centre, which Starhemberg led himself down under "
+        "heavy fire into the ravine of the Barranco de la Muerte and up the other side straight at the Bourbon line.",
+        general(A, "Guido Starhemberg", 8),
+        [bde(A, "The Austrian and German Foot", None, 8, [
+            *many(6, A.infantry, "Austrian and German battalions"),
+            u(A.artillery, "Allied guns"),
+        ]),
+         bde(A, "The Habsburg Spanish Foot", None, 7, [
+             *many(3, A.infantry, "Habsburg Spanish battalions"),
+             u(A.artillery, "Allied guns"),
+         ])],
+        IMPERIAL_TROOPS + " The Habsburg Spanish foot is Austrian Infantry, the book having no list for it.",
+        CONTINGENTS,
+        notes=["Wikipedia gives Starhemberg 37 battalions and 43 squadrons, the centre mainly German, Austrian and "
+               "Spanish infantry; it names no regiments: the units, and the share of each wing, are ours."],
+        flag=AUSTRIA)
+    right = force(
+        "saragossa-1710-right", B, "Stanhope's Right", ALLIED,
+        "The allied right under James Stanhope, British, Portuguese and Austrian cavalry with the British foot. Eight "
+        "Portuguese squadrons were beaten and chased from the field, but the Bourbon left broke its order to pursue "
+        "them, and Stanhope rode into the gap.",
+        general(B, "Earl Stanhope", 8),
+        [bde(B, "The British Foot", None, 8, [
+            *many(3, B.infantry, "British battalions"),
+        ]),
+         bde(B, "The British Dragoons", None, 8, [
+             *many(2, B.dragoons, "British dragoons"),
+         ]),
+         bde(B, "The Portuguese and Austrian Horse", None, 7, [
+             *many(2, B.allied_dragoons, "Portuguese horse"),
+             u(B.allied_dragoons, "Austrian horse"),
+         ])],
+        ALLIED_TROOPS + " The Portuguese and Austrian horse are Allied Dragoons too.", CONTINGENTS,
+        notes=["Wikipedia has the right of British, Portuguese and Austrian cavalry, and eight Portuguese squadrons "
+               "routed; it names no regiments: the units are ours."],
+        flag=BRITAIN)
+    left = force(
+        "saragossa-1710-left", B, "Atalaia's Left", ALLIED,
+        "The allied left under the Portuguese Count of Atalaia, Dutch battalions and the Catalan, Aragonese and "
+        "Valencian regiments raised for Charles III, which threw back the Bourbon attack and scattered its recruits.",
+        general(B, "Count of Atalaia", 8),
+        [bde(B, "The Dutch Foot", None, 8, [
+            *many(3, B.allied, "Dutch battalions", PLATOON),
+        ]),
+         bde(B, "The Catalan Foot", None, 7, [
+             *many(3, B.allied, "Catalan, Aragonese and Valencian battalions"),
+         ]),
+         bde(B, "The Horse of the Left", None, 7, [
+             *many(2, B.allied_dragoons, "Catalan horse"),
+         ])],
+        ALLIED_TROOPS + " The Catalan, Aragonese and Valencian regiments are Allied Infantry and Dragoons too.",
+        CONTINGENTS,
+        notes=["Wikipedia has the left of Catalan and Dutch troops, the Catalan article Aragonese, Valencian and "
+               "Catalan regiments and Dutch; neither names them: the units are ours."],
+        flag=DUTCH)
+    bourbon = force(
+        "saragossa-1710-bourbon", F, "De Bay's Army", BOURBON,
+        "Philip V's army, beaten at Almenar and drawn up before Saragossa between the Ebro and the Torrero heights: its "
+        "Spanish and Walloon veterans charged well, but its horse halted to fire pistols and carbines instead of "
+        "charging home, and in under three hours it lost its guns, up to 87 flags and standards, some 6,000 killed and "
+        "wounded and as many taken.",
+        general(F, "Marquis de Bay", 7),
+        [bde(F, "The Guards", "Duke of Havré", 8, [
+            *many(2, F.guards, "Spanish Guards"),
+            *many(2, F.guards, "Walloon Guards"),
+        ]),
+         bde(F, "The Bourbon Centre", None, 7, [
+             *many(8, F.infantry, "Spanish battalions"),
+             *many(2, F.artillery, "Bourbon guns"),
+         ]),
+         bde(F, "The Bourbon Right", None, 7, [
+             *many(7, F.infantry, "Spanish battalions"),
+             u(F.artillery, "Bourbon guns"),
+         ]),
+         bde(F, "The Horse of the Left", None, 8, [
+             *many(5, F.horse, "Castilian horse"),
+         ]),
+         bde(F, "The Horse of the Right", None, 7, [
+             *many(4, F.horse, "Spanish horse"),
+         ])],
+        SPANISH_TROOPS, CONTINGENTS,
+        notes=["Wikipedia gives de Bay 38 battalions, 54 squadrons and up to 36 guns, with Spanish and Walloon veterans "
+               "and raw recruits among them; it names no regiments: the units are ours, the Guards among them our guess. "
+               "The Duke of Havré was killed.",
+               "De Bay was beaten in three hours: he is rated 7."],
+        flag=SPAIN)
+    return battle(
+        "saragossa-1710", "Saragossa", "20 August 1710",
+        "Beaten at Almenar in July, Philip V's army fell back on Saragossa and drew up under the Marquis de Bay between "
+        "the Ebro and the Torrero heights. Starhemberg's allies crossed the river and, after four hours of cannonade, "
+        "attacked: the Bourbon horse beat the Portuguese on the right but Stanhope broke through the gap they left, "
+        "the Dutch and Catalans threw back the attack on the left, and Starhemberg led the centre through the "
+        "Barranco de la Muerte. In under three hours the Bourbon army was destroyed, and the road to Madrid lay open.",
+        "Battle of Saragossa", [centre, right, left, bourbon],
+        {ALLIED: "Guido Starhemberg", BOURBON: "Marquis de Bay"},
+        more=[{"label": "Batalla de Monte de Torrero (Catalan Wikipedia)",
+               "url": "https://ca.wikipedia.org/wiki/Batalla_de_Monte_de_Torrero"}])
+
+
+# ─── Brihuega, 8–9 December 1710 ──────────────────────────────────────────────────────────────────────────────
+
+def brihuega():
+    vendome = force(
+        "brihuega-bourbon", F, "Vendôme's Pursuit", BOURBON,
+        "The Franco-Spanish army Vendôme had rebuilt from Spanish volunteers and regulars, the Irish brigade and French "
+        "troops quietly sent into Spanish service, which marched day and night from Talavera, swam the flooded "
+        "Henares, and caught the British in Brihuega. Its heavy guns breached the walls, a mine blew in a gate, and it "
+        "stormed the town street by street.",
+        general(F, "Duc de Vendôme", 8),
+        [bde(F, "The Spanish Foot", None, 7, [
+            *many(6, F.infantry, "Spanish battalions"),
+        ]),
+         bde(F, "The Irish Brigade", None, 8, [
+             *many(2, F.foreign, "Irish battalions in Spanish service"),
+         ]),
+         bde(F, "The French Foot", None, 7, [
+             *many(4, F.infantry, "French battalions in Spanish service"),
+             *many(2, F.artillery, "Heavy guns"),
+         ]),
+         bde(F, "Vendôme's Horse", None, 8, [
+             *many(4, F.horse, "Spanish horse"),
+         ])],
+        SPANISH_TROOPS + " The French battalions are French Infantry, the Irish Foreign Infantry.", BATTALION,
+        notes=["Wikipedia gives Vendôme 10,000 men at Brihuega, the Spanish article more than 20,000 in his army; "
+               "neither names regiments: the units are ours."],
+        flag=SPAIN)
+    stanhope = force(
+        "brihuega-allied", B, "Stanhope's Rearguard", ALLIED,
+        "The 4,000 British of the allied army retreating from Madrid, a day's march behind Starhemberg, resting in "
+        "Brihuega and sure no enemy foot was within days of them. They fired until their powder was gone, charged with "
+        "the bayonet, set fire to the houses the enemy took, and surrendered on honourable terms.",
+        general(B, "Earl Stanhope", 7),
+        [bde(B, "Wills's Foot", "Charles Wills", 8, [
+            *many(6, B.infantry, "British battalions"),
+        ]),
+         bde(B, "The British Dragoons", None, 8, [
+             *many(2, B.dragoons, "British dragoons"),
+         ])],
+        "The British foot is British Infantry and the dragoons British Dragoons.", BATTALION,
+        notes=["Wikipedia gives Stanhope 4,000 British, with Charles Wills among his generals; it names no regiments: "
+               "the units, and the split into foot and dragoons, are ours.",
+               "Stanhope, caught unawares and forced to surrender, is rated 7."],
+        flag=BRITAIN)
+    return battle(
+        "brihuega", "Brihuega", "8–9 December 1710",
+        "With Madrid untenable, the allies left it in November and retreated towards Catalonia in two bodies for want "
+        "of forage, the 4,000 British under James Stanhope a day behind Starhemberg's main army. Vendôme pursued with "
+        "astonishing speed, swimming the flooded Henares, and caught Stanhope resting in Brihuega. The British held the "
+        "walls until their powder ran out and fought on in the burning streets, then surrendered on 9 December. "
+        "Starhemberg, marching back to help, met Vendôme at Villaviciosa two days later.",
+        "Battle of Brihuega", [vendome, stanhope],
+        {BOURBON: "Duc de Vendôme", ALLIED: "Earl Stanhope"},
+        more=[{"label": "Batalla de Brihuega (Spanish Wikipedia)",
+               "url": "https://es.wikipedia.org/wiki/Batalla_de_Brihuega"}])
+
+
 # ─── The fleet actions, on Fleet Ledger ───────────────────────────────────────────────────────────────────────
 
 def fleet_battle(bid, name, date, summary, wiki, slug):
@@ -1705,6 +2475,7 @@ if __name__ == "__main__":
             fetch(file, out)
             print("fetched", out.name)
             time.sleep(6)
-    for b in (schellenberg(), blenheim(), ramillies(), turin(), almansa(), oudenarde(), malplaquet(), villaviciosa(),
-              denain(), vigo_bay(), malaga()):
+    for b in (chiari(), luzzara(), friedlingen(), hochstadt(), schellenberg(), blenheim(), cassano(), calcinato(),
+              ramillies(), turin(), almansa(), oudenarde(), wynendael(), malplaquet(), saragossa(), brihuega(),
+              villaviciosa(), denain(), vigo_bay(), malaga()):
         write(b)

@@ -1,0 +1,416 @@
+{
+  "id": "hochstadt-1703",
+  "name": "Höchstädt",
+  "date": "20 September 1703",
+  "campaign": "spanish-succession",
+  "art": {
+    "src": "/art/haussard-hochstadt-1703-960.jpg",
+    "title": "The Battle of Höchstädt, 1703",
+    "artist": "Jean-Baptiste Haussard",
+    "date": "1703",
+    "page": "https://commons.wikimedia.org/wiki/File:Haussard_-_Guerre_de_succession_d'Espagne.jpg"
+  },
+  "sides": {
+    "Imperial": {
+      "commander": "Count Limburg Stirum"
+    },
+    "Franco-Bavarian": {
+      "commander": "Marshal Villars",
+      "portrait": {
+        "src": "/portraits/rigaud-claude-louis-hector-de-villars-chateau-de-vaux-le-vicomte-250.jpg",
+        "title": "Claude Louis Hector, Duc de Villars, Marshal of France",
+        "artist": "Hyacinthe Rigaud",
+        "page": "https://commons.wikimedia.org/wiki/File:Rigaud_-_Claude_Louis_Hector_de_Villars_-_Ch%C3%A2teau_de_Vaux-le-Vicomte.jpg",
+        "focus": "50% 22%",
+        "date": "1704"
+      }
+    }
+  },
+  "summary": "The first battle at Höchstädt, eleven months before Blenheim was fought over much the same ground. While the Margrave of Baden marched on Augsburg, he left Count Limburg Stirum with 18,000 Imperials and Prussians on the Danube. Villars and the Elector of Bavaria caught him between two armies; he beat off the first, d'Husson's, then had to fight his way north to Nördlingen, leaving his baggage and 4,500 men behind, his Prussians holding the road open to the last.",
+  "sources": [
+    {
+      "label": "First Battle of Höchstädt (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Battle_of_Höchstädt"
+    },
+    {
+      "label": "Erste Schlacht bei Höchstädt (German Wikipedia)",
+      "url": "https://de.wikipedia.org/wiki/Erste_Schlacht_bei_H%C3%B6chst%C3%A4dt"
+    }
+  ],
+  "forces": [
+    {
+      "id": "hochstadt-1703-imperial",
+      "nationId": "austrian-1700",
+      "name": "Limburg Stirum's Imperials",
+      "side": "Imperial",
+      "summary": "The Imperial corps left on the Danube to hold Villars and the Elector while Baden marched on Augsburg, caught between two Franco-Bavarian armies. It beat off d'Husson's attack from the west, then had to fight its way north to Nördlingen, its cavalry spent by five hours in action and its baggage abandoned.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to about two battalions or six squadrons. Where the account gives a contingent's numbers but not its regiments, its units are named for it.",
+        "The Prussians, Danes and the German princes' contingents with Prince Eugene are built from the Austrian list: their foot Austrian Infantry (their grenadier battalions Grenadiers), their horse Cuirassiers or Dragoons as they were.",
+        "The German article gives Limburg Stirum 10,000 Imperials and 6,000 Prussians, Wikipedia 18,000 in all; neither names regiments: the units are ours. Limburg Stirum, caught between two armies, is rated 7."
+      ],
+      "flag": "/flags/austria.svg",
+      "command": [
+        {
+          "unit": "lka-cinc",
+          "variant": "Poor Commander (Staff Rating 7)",
+          "name": "Count Limburg Stirum"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lka-brigade",
+          "name": "Schulenburg's Foot",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Johann Matthias von der Schulenburg"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial battalions (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial battalions (2)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial battalions (3)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial battalions (4)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial battalions (5)"
+            },
+            {
+              "unit": "lka-artillery",
+              "name": "Imperial guns"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "The Imperial Horse",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Imperial cuirassiers (1)"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Imperial cuirassiers (2)"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Imperial cuirassiers (3)"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Imperial dragoons"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hochstadt-1703-prussians",
+      "nationId": "austrian-1700",
+      "name": "Anhalt-Dessau's Prussians",
+      "side": "Imperial",
+      "summary": "The 6,000 Prussians of Leopold of Anhalt-Dessau, whose stubborn rearguard kept the road to Nördlingen open and let the rest of the infantry escape. They lost 900 men.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to about two battalions or six squadrons. Where the account gives a contingent's numbers but not its regiments, its units are named for it.",
+        "The Prussians, Danes and the German princes' contingents with Prince Eugene are built from the Austrian list: their foot Austrian Infantry (their grenadier battalions Grenadiers), their horse Cuirassiers or Dragoons as they were.",
+        "The German article gives the Prussians 6,000 men, without their regiments: the units are ours."
+      ],
+      "portrait": {
+        "src": "/portraits/furst-leopold-von-anhalt-dessau-pesne-werkstatt-250.jpg",
+        "title": "Leopold I, Prince of Anhalt-Dessau",
+        "artist": "workshop of Antoine Pesne",
+        "page": "https://commons.wikimedia.org/wiki/File:F%C3%BCrst_Leopold_von_Anhalt-Dessau_%28Pesne-Werkstatt%29.jpg",
+        "focus": "50% 18%"
+      },
+      "flag": "/flags/prussia.png",
+      "command": [
+        {
+          "unit": "lka-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Leopold of Anhalt-Dessau"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lka-brigade",
+          "name": "The Prussian Foot",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lka-grenadiers",
+              "name": "Prussian grenadiers"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Prussian battalions (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Prussian battalions (2)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Prussian battalions (3)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Prussian battalions (4)"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "The Prussian Horse",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Prussian horse (1)"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Prussian horse (2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hochstadt-1703-husson",
+      "nationId": "french-1700",
+      "name": "D'Husson's Corps",
+      "side": "Franco-Bavarian",
+      "summary": "The French corps left at Dillingen, which took the Imperial signal guns for Villars's and attacked alone at eight in the morning. Its men held Höchstädt and its castle against the Prussians, but by eleven the corps was falling apart.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to about two battalions or six squadrons. Where the account gives a contingent's numbers but not its regiments, its units are named for it.",
+        "The Swiss, German, Walloon, Italian and Irish regiments are Foreign Infantry. The Maison du Roi and Gendarmerie are Gendarmerie, the other regiments of horse French Line Cavalry.",
+        "Wikipedia gives d'Husson 8,000 men in its summary and 13,000 in its account; it names no regiments: the units are ours. He attacked before Villars could come up: he is rated 7."
+      ],
+      "command": [
+        {
+          "unit": "lkf-cinc",
+          "variant": "Poor Commander (Staff Rating 7)",
+          "name": "Marquis d'Husson"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkf-brigade",
+          "name": "Cheyladet's Advance Guard",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "General Cheyladet"
+          },
+          "units": [
+            {
+              "unit": "lkf-dragoons",
+              "name": "French dragoons (1)"
+            },
+            {
+              "unit": "lkf-dragoons",
+              "name": "French dragoons (2)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "French horse"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "D'Husson's Foot",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (3)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (4)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (5)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hochstadt-1703-main",
+      "nationId": "french-1700",
+      "name": "Villars and the Elector",
+      "side": "Franco-Bavarian",
+      "summary": "The main Franco-Bavarian army, 15,000 strong, marching from Donauwörth: Arco's Bavarian cavalry charged as soon as it arrived to hold the Imperials while the slower infantry tried to cut the road north, and four French battalions got across it before they were thrown off.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to about two battalions or six squadrons. Where the account gives a contingent's numbers but not its regiments, its units are named for it.",
+        "The Swiss, German, Walloon, Italian and Irish regiments are Foreign Infantry. The Maison du Roi and Gendarmerie are Gendarmerie, the other regiments of horse French Line Cavalry. The book has no list for the Elector's army: it's built from the French one, the Bavarian foot as French Infantry and the Elector's Leibgarde as Guards, his cuirassiers as Line Cavalry.",
+        "Wikipedia gives the main army 15,000 men, led by Villars with the Elector; it names no regiments and doesn't divide it between French and Bavarians: the units and their shares are ours."
+      ],
+      "portrait": {
+        "src": "/portraits/rigaud-claude-louis-hector-de-villars-chateau-de-vaux-le-vicomte-250.jpg",
+        "title": "Claude Louis Hector, Duc de Villars, Marshal of France",
+        "artist": "Hyacinthe Rigaud",
+        "page": "https://commons.wikimedia.org/wiki/File:Rigaud_-_Claude_Louis_Hector_de_Villars_-_Ch%C3%A2teau_de_Vaux-le-Vicomte.jpg",
+        "focus": "50% 22%",
+        "date": "1704"
+      },
+      "command": [
+        {
+          "unit": "lkf-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Marshal Villars"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkf-brigade",
+          "name": "Arco's Bavarian Horse",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Count Arco"
+          },
+          "units": [
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Bavarian cuirassiers (1)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Bavarian cuirassiers (2)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Bavarian cuirassiers (3)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Bavarian cuirassiers (4)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The French Foot",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (3)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (4)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (5)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (6)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "French guns"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The Bavarian Foot",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "Bavarian battalions (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Bavarian battalions (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Bavarian battalions (3)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Bavarian battalions (4)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The French Horse",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "French horse (1)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "French horse (2)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

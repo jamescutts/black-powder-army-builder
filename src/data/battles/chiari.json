@@ -1,0 +1,514 @@
+{
+  "id": "chiari",
+  "name": "Chiari",
+  "date": "1 September 1701",
+  "campaign": "spanish-succession",
+  "art": {
+    "src": "/art/the-battle-of-chiari-huchtenburgh-960.jpg",
+    "title": "The Battle of Chiari, 1701",
+    "artist": "after Jan van Huchtenburgh",
+    "date": "c. 1720–1730",
+    "page": "https://commons.wikimedia.org/wiki/File:Copy_after_Jan_van_Huchtenburgh_(Haarlem_1647-Amsterdam_1733)_-_The_Battle_of_Chiari,_1701_-_RCIN_404897_-_Royal_Collection.jpg"
+  },
+  "sides": {
+    "Imperial": {
+      "commander": "Prince Eugene of Savoy",
+      "portrait": {
+        "src": "/portraits/prince-eugene-of-savoy-kupetzky-250.jpg",
+        "title": "Prince Eugene of Savoy",
+        "artist": "Jan Kupecký",
+        "page": "https://commons.wikimedia.org/wiki/File:Prince_Eugene_of_Savoy_-_Kupetzky.jpg",
+        "focus": "50% 18%",
+        "date": "1717"
+      }
+    },
+    "Bourbon": {
+      "commander": "Duc de Villeroi",
+      "portrait": {
+        "src": "/portraits/caminade-francois-de-neufville-de-villeroy-1644-1730-mv-1043-250.jpg",
+        "title": "François de Neufville, Duc de Villeroy, Marshal of France",
+        "artist": "Alexandre-François Caminade",
+        "page": "https://commons.wikimedia.org/wiki/File:Caminade_-_Fran%C3%A7ois_de_Neufville_de_Villeroy_%281644-1730%29_-_MV_1043.jpg",
+        "focus": "50% 16%",
+        "date": "1834–1835"
+      }
+    }
+  },
+  "summary": "The war's first summer in Italy went badly for France: Prince Eugene crossed the Alps, beat Catinat at Carpi and pushed the French back to the Oglio. Louis XIV sent Villeroi with orders to fight, and Eugene, expecting him, entrenched his smaller army before Chiari and waited. Villeroi attacked, believing the enemy in retreat, and lost over 3,000 men and 250 officers in a few hours against barely a few hundred Imperials. Within a week Britain, the Dutch and the Emperor had signed the Grand Alliance.",
+  "sources": [
+    {
+      "label": "Battle of Chiari (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Chiari"
+    }
+  ],
+  "forces": [
+    {
+      "id": "chiari-imperial",
+      "nationId": "austrian-1700",
+      "name": "Eugene's Entrenched Army",
+      "side": "Imperial",
+      "summary": "Prince Eugene's Imperials, dug in before the little fortress of Chiari with streams on three sides and no room for cavalry, so that the enemy had to come at them on foot. Forbidden to fire until the Bourbon infantry was at point-blank range, they met them with canister and volleys and drove them back with heavy loss.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to about two battalions or six squadrons. Where the account gives a contingent's numbers but not its regiments, its units are named for it.",
+        "The Prussians, Danes and the German princes' contingents with Prince Eugene are built from the Austrian list: their foot Austrian Infantry (their grenadier battalions Grenadiers), their horse Cuirassiers or Dragoons as they were.",
+        "Wikipedia gives Eugene 22,000 men, with two battalions and a few guns in Chiari itself; it names no regiments: the units are ours. The cavalry, with no room to fight, is rated 7.",
+        "The Austrian list allows no more than three commanders at Staff Rating 8: the others are 7."
+      ],
+      "portrait": {
+        "src": "/portraits/prince-eugene-of-savoy-kupetzky-250.jpg",
+        "title": "Prince Eugene of Savoy",
+        "artist": "Jan Kupecký",
+        "page": "https://commons.wikimedia.org/wiki/File:Prince_Eugene_of_Savoy_-_Kupetzky.jpg",
+        "focus": "50% 18%",
+        "date": "1717"
+      },
+      "flag": "/flags/austria.svg",
+      "command": [
+        {
+          "unit": "lka-cinc",
+          "variant": "Prince Eugene of Savoy (Staff Rating 9, 1690-1738 only)",
+          "name": "Prince Eugene of Savoy"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lka-brigade",
+          "name": "The Chiari Garrison",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "The battalions in Chiari"
+            },
+            {
+              "unit": "lka-artillery",
+              "name": "The guns in Chiari"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "The Entrenched Foot of the Left",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial battalions (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial battalions (2)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial battalions (3)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial battalions (4)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial battalions (5)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial battalions (6)"
+            },
+            {
+              "unit": "lka-artillery",
+              "name": "Imperial guns, loaded with canister"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "The Entrenched Foot of the Right",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lka-grenadiers",
+              "name": "Imperial grenadiers"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial battalions (1)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial battalions (2)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial battalions (3)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial battalions (4)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial battalions (5)"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Imperial battalions (6)"
+            },
+            {
+              "unit": "lka-artillery",
+              "name": "Imperial guns, loaded with canister"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "The Imperial Horse",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Imperial cuirassiers (1)"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Imperial cuirassiers (2)"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Imperial cuirassiers (3)"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Imperial cuirassiers (4)"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Imperial dragoons (1)"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Imperial dragoons (2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chiari-french",
+      "nationId": "french-1700",
+      "name": "Villeroi's French",
+      "side": "Bourbon",
+      "summary": "The French of the army that Villeroi, sent to replace Catinat with orders to fight, led across the Oglio expecting to catch Eugene's rearguard. Three brigades took Chiari easily; the rest marched straight into the whole Imperial army in its trenches and were shot down.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to about two battalions or six squadrons. Where the account gives a contingent's numbers but not its regiments, its units are named for it.",
+        "The Swiss, German, Walloon, Italian and Irish regiments are Foreign Infantry. The Maison du Roi and Gendarmerie are Gendarmerie, the other regiments of horse French Line Cavalry.",
+        "Wikipedia gives the Franco-Spanish-Savoyard army 38,000 men and has three French brigades take Chiari; it doesn't divide the army among its contingents or name its regiments: the units and their shares are ours.",
+        "Villeroi ignored Catinat's warning and attacked an entrenched army: he is rated 7."
+      ],
+      "portrait": {
+        "src": "/portraits/caminade-francois-de-neufville-de-villeroy-1644-1730-mv-1043-250.jpg",
+        "title": "François de Neufville, Duc de Villeroy, Marshal of France",
+        "artist": "Alexandre-François Caminade",
+        "page": "https://commons.wikimedia.org/wiki/File:Caminade_-_Fran%C3%A7ois_de_Neufville_de_Villeroy_%281644-1730%29_-_MV_1043.jpg",
+        "focus": "50% 16%",
+        "date": "1834–1835"
+      },
+      "command": [
+        {
+          "unit": "lkf-cinc",
+          "variant": "Poor Commander (Staff Rating 7)",
+          "name": "Duc de Villeroi"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkf-brigade",
+          "name": "The Three Leading Brigades",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (3)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (4)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (5)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (6)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The French Foot",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (3)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (4)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (5)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (6)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (7)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "French battalions (8)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "French guns (1)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "French guns (2)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The French Horse",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "French horse (1)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "French horse (2)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "French horse (3)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "French horse (4)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "French horse (5)"
+            },
+            {
+              "unit": "lkf-dragoons",
+              "name": "French dragoons"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chiari-savoy",
+      "nationId": "french-1700",
+      "name": "The Duke of Savoy's Army",
+      "side": "Bourbon",
+      "summary": "Victor Amadeus's Piedmontese, then Louis XIV's allies and the Duke himself one of Villeroi's generals, who went in with the French against the Imperial trenches; two years later he changed sides.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to about two battalions or six squadrons. Where the account gives a contingent's numbers but not its regiments, its units are named for it.",
+        "The book has no list for the Duke of Savoy's army: it's built from the French one, his foot as French Infantry and his horse as Line Cavalry.",
+        "The sources give the Savoyards no numbers at Chiari; a year later they were 10,000 of Vendôme's army at Luzzara. Their share here is ours."
+      ],
+      "portrait": {
+        "src": "/portraits/maria-giovanna-battista-clementi-la-clementina-portrait-of-victor-amadeus-ii-of-savoy-during-the-siege-of-turin-1706-reggia-di-venaria-from-castle-of-racconigi-250.jpg",
+        "title": "Victor Amadeus II of Savoy during the siege of Turin",
+        "artist": "Maria Giovanna Clementi",
+        "page": "https://commons.wikimedia.org/wiki/File:Maria_Giovanna_Battista_Clementi%2C_La_Clementina%2C_Portrait_of_Victor_Amadeus_II_of_Savoy%2C_during_the_siege_of_Turin_%281706%29%2C_Reggia_di_Venaria_%28from_Castle_of_Racconigi%29.jpg",
+        "focus": "50% 4%",
+        "date": "1730–1740"
+      },
+      "flag": "/flags/savoy.svg",
+      "command": [
+        {
+          "unit": "lkf-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Victor Amadeus II, Duke of Savoy"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkf-brigade",
+          "name": "The Savoyard Foot",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "Savoyard battalions (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Savoyard battalions (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Savoyard battalions (3)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Savoyard battalions (4)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Savoyard battalions (5)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Savoyard battalions (6)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The Savoyard Horse",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Savoyard horse (1)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Savoyard horse (2)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Savoyard horse (3)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chiari-spanish",
+      "nationId": "french-1700",
+      "name": "Vaudémont's Spanish",
+      "side": "Bourbon",
+      "summary": "The Spanish troops of the Duchy of Milan under its governor, the Prince of Vaudémont.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from Wikipedia's order of battle or account of the battle.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs one at 7), and the book's own for Marlborough and Prince Eugene.",
+        "The armies of this war were coalitions: each force here is one contingent or wing of its army, so it seldom keeps to the list's shares of each troop type, which are meant for a whole army.",
+        "One unit to about two battalions or six squadrons. Where the account gives a contingent's numbers but not its regiments, its units are named for it.",
+        "The book has no list for Philip V's army: it's built from the French one, the Spanish and Walloon Guards as French Guards, the line regiments as French Infantry and the horse as Line Cavalry (the Guardias de Corps as Gendarmerie) and Dragoons.",
+        "The sources give the Spanish no numbers of their own: their share of the army is ours."
+      ],
+      "flag": "/flags/spain-burgundy.svg",
+      "command": [
+        {
+          "unit": "lkf-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Prince of Vaudémont"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkf-brigade",
+          "name": "The Spanish Foot",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "Spanish battalions (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Spanish battalions (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Spanish battalions (3)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Spanish battalions (4)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The Spanish Horse",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Spanish horse (1)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Spanish horse (2)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Spanish horse (3)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
