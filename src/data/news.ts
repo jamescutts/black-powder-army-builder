@@ -28,6 +28,39 @@ export interface NewsItem {
 
 export const NEWS: NewsItem[] = [
   {
+    id: "arthurian-britain",
+    date: "2026-12-23",
+    kind: "Battles",
+    title: "Arthurian Britain",
+    short: "7 battles, from the Alleluia Victory to Camlann",
+    summary:
+      "The Britons against the Saxons, as the chronicles and the legends tell it: 7 battles, from Germanus's Alleluia Victory and Hengist's wars in Kent to Mount Badon, Cerdicesford and Arthur's last battle with Mordred at Camlann, with 15 forces on Once and Future King's lists, led by its heroes where the stories name them.",
+    href: campaignHref("arthurian-britain"),
+    art: "/art/knackfuss-landing-of-hengist-and-horsa-960.jpg",
+  },
+  {
+    id: "gallic-wars",
+    date: "2026-12-22",
+    kind: "Battles",
+    title: "Caesar's Gallic Wars",
+    short: "13 battles, from the Arar to Uxellodunum",
+    summary:
+      "Caesar's conquest of Gaul: 13 battles, from the Helvetii at the Arar and Bibracte, Ariovistus's Germans and the Nervii at the Sabis, to the landings in Britain, Gergovia and Alesia, with 27 forces on Caesar's Gallic Wars' lists and the legions' marches on the campaign map.",
+    href: campaignHref("gallic-wars"),
+    art: "/art/jauslin-battle-of-bibracte-960.jpg",
+  },
+  {
+    id: "pyrrhic-wars",
+    date: "2026-12-22",
+    kind: "Battles",
+    title: "The Pyrrhic Wars",
+    short: "7 battles, from Heraclea to Argos",
+    summary:
+      "Pyrrhus of Epirus against Rome, Carthage, Macedon and Sparta: 7 battles, from his costly victories at Heraclea and Asculum and the siege of Lilybaeum to Beneventum, the Aous, Sparta and his death in the streets of Argos, with 15 forces on The Pyrrhic Wars' lists and his campaigns on the map.",
+    href: campaignHref("pyrrhic-wars"),
+    art: "/art/leutemann-battle-of-asculum-960.jpg",
+  },
+  {
     id: "british-civil-wars",
     date: "2026-12-22",
     kind: "Battles",
