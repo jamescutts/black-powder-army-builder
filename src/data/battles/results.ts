@@ -75,6 +75,14 @@ export const battleResults: Record<string, BattleResult> = {
   lutetia: win("Roman", "Camulogenus killed"),
   alesia: win("Roman", "Vercingetorix surrendered"),
   uxellodunum: win("Roman", "the town surrendered"),
+  // Arthurian Britain
+  alleluia: win("British", "the raiders fled without a blow"),
+  aylesford: draw("Unclear", "Horsa and Catigern killed; Hengist took Kent"),
+  crayford: win("Saxon", "the Britons gave up Kent"),
+  pevensey: win("Saxon", "no Briton left alive"),
+  badon: win("British"),
+  charford: win("Saxon", "Cerdic and Cynric began to reign"),
+  camlann: draw("Legend", "Arthur and Mordred both fell"),
   // The Wars of the Roses
   "st-albans-1455": win("Yorkist"),
   "blore-heath": win("Yorkist"),

@@ -645,26 +645,6 @@ fredriksten.art = { src: "/art/cederstrom-karl-xiis-likfard-960.jpg", title: "Br
 // Hail Caesar's campaigns: their battles, to come, with forces on the supplements' lists. Ancient dates are BC, and
 // some of the Gallic years and most of the Arthurian ones are the chroniclers', not certain
 
-// Arthurian Britain (Once and Future King): the years are the chronicles' (the Anglo-Saxon Chronicle, the Annales
-// Cambriae, Gildas and Bede), and the Arthurian battles may be legend
-const ART = "arthurian-britain";
-
-export const alleluia = planned("alleluia", "The Alleluia Victory", "c. 429", ART,
-  "Bishop Germanus of Auxerre, come to Britain to fight heresy, led a British army against a raid of Picts and Saxons. He hid it in a valley and had his men shout Alleluia three times as the raiders came on; the echo from the hills made them think a great host was upon them, and they fled without a blow, many drowning in a river.");
-export const aylesford = planned("aylesford", "Aylesford", "455", ART,
-  "Hengist and Horsa, brought over by Vortigern to fight the Picts, turned on him and fought the Britons at Aegelesthrep on the Medway, by the chronicle's account. Horsa was killed, and Hengist took the kingdom of Kent with his son Aesc.");
-export const crayford = planned("crayford", "Crayford", "456", ART,
-  "At Crecganford, the chronicle says, Hengist and Aesc killed 4,000 Britons, who abandoned Kent and fled to London in great fear.");
-export const pevensey = planned("pevensey", "Andredes ceaster", "491", ART,
-  "Aelle of the South Saxons and his son Cissa besieged the Britons in the old Saxon Shore fort of Anderitum at Pevensey and killed every one of them, the chronicle says, so that not a single Briton was left.");
-export const badon = planned("badon", "Mount Badon", "c. 500", ART,
-  "The Britons' great victory, fought in the year he was born, Gildas says, and the Saxons held off ever since. He names no general; later writers make it the last of Arthur's twelve battles, in which he carried the cross of Christ on his shoulders, says the Annales Cambriae, and killed 960 men in a single charge, says the Historia Brittonum. No one knows where it was.");
-export const charford = planned("charford", "Cerdicesford", "519", ART,
-  "Cerdic and Cynric, the founders of the West Saxons, beat the Britons at Cerdicesford, said to be Charford on the Avon, and from that day, the chronicle says, ruled the kingdom of the West Saxons.");
-export const camlann = planned("camlann", "Camlann", "537", ART,
-  "The strife of Camlann, in which Arthur and Medraut fell, says the Annales Cambriae, in a single line. The later romances make Mordred his traitor nephew, who seized the kingdom and the queen while Arthur was overseas, and their last battle the end of the Round Table.");
-camlann.art = { src: "/art/battle-between-king-arthur-and-sir-mordred-by-william-hatherell-960.jpg", title: "The Battle Between King Arthur and Sir Mordred", artist: "William Hatherell", page: C + "Battle_Between_King_Arthur_and_Sir_Mordred_by_William_Hatherell.jpg" };
-
 // The Wars of the Roses (The Wars of the Roses)
 const WOR = "wars-of-the-roses";
 

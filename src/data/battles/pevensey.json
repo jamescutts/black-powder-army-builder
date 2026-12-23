@@ -1,0 +1,219 @@
+{
+  "id": "pevensey",
+  "name": "Andredes ceaster",
+  "date": "491",
+  "campaign": "arthurian-britain",
+  "art": {
+    "src": "/art/buck-pevensey-castle-960.jpg",
+    "title": "The South-East View of Pevensey Castle",
+    "artist": "Samuel and Nathaniel Buck",
+    "date": "1737",
+    "page": "https://commons.wikimedia.org/wiki/File:Pevensey_Castle_Buck_1737.jpg"
+  },
+  "sides": {
+    "Saxon": {
+      "commander": "Aelle"
+    },
+    "British": {
+      "commander": "unknown"
+    }
+  },
+  "summary": "Aelle had landed in Sussex with his three sons in 477 and driven the Britons into the Weald. In 491, the chronicle says, he and his son Cissa besieged Andredes ceaster, the Roman fort of Anderitum at Pevensey, and killed everyone in it, so that not one Briton was left. Aelle is the first king Bede names as ruling over all the southern English.",
+  "sources": [
+    {
+      "label": "Anderitum (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Anderitum"
+    }
+  ],
+  "forces": [
+    {
+      "id": "pevensey-saxon",
+      "nationId": "saxons",
+      "name": "Aelle's South Saxons",
+      "side": "Saxon",
+      "period": "arthur",
+      "summary": "Aelle, who had landed with his three sons and three shiploads of men at Cymen's shore fourteen years before, and his son Cissa, besieging the Britons in the old Roman fort of Anderitum.",
+      "notes": [
+        "Built on Once and Future King's Saxons list. No one knows how many fought: the units are ours, in the shares the list asks for.",
+        "Aelle, Cissa and Wlencing aren't among the book's named heroes: they are heroic commanders of Leadership 8. Wlencing, Aelle's son, came with him in 477; whether he fought here is not known.",
+        "A siege: the South Saxons storm the fort's walls, which the Britons defend as a fortified place."
+      ],
+      "brigades": [
+        {
+          "type": "sx-division",
+          "name": "Aelle's division",
+          "commander": {
+            "variant": "Saxon heroic commander (Leadership 8)",
+            "name": "Aelle"
+          },
+          "units": [
+            {
+              "unit": "sx-gesith",
+              "name": "Aelle's Gesith",
+              "options": [
+                "heavy"
+              ]
+            },
+            {
+              "unit": "sx-warband",
+              "name": "Aelle's warbands (1)"
+            },
+            {
+              "unit": "sx-warband",
+              "name": "Aelle's warbands (2)"
+            },
+            {
+              "unit": "sx-warband",
+              "name": "Aelle's warbands (3)"
+            },
+            {
+              "unit": "sx-warband",
+              "name": "Aelle's warbands (4)"
+            },
+            {
+              "unit": "sx-bowmen",
+              "name": "Bowmen"
+            }
+          ]
+        },
+        {
+          "type": "sx-division",
+          "name": "Cissa's division",
+          "commander": {
+            "variant": "Saxon heroic commander (Leadership 8)",
+            "name": "Cissa"
+          },
+          "units": [
+            {
+              "unit": "sx-warband",
+              "name": "Cissa's warbands (1)"
+            },
+            {
+              "unit": "sx-warband",
+              "name": "Cissa's warbands (2)"
+            },
+            {
+              "unit": "sx-warband",
+              "name": "Cissa's warbands (3)"
+            },
+            {
+              "unit": "sx-warband",
+              "name": "Cissa's warbands (4)"
+            },
+            {
+              "unit": "sx-skirmishers",
+              "name": "Skirmishers"
+            }
+          ]
+        },
+        {
+          "type": "sx-division",
+          "name": "Wlencing's division",
+          "commander": {
+            "variant": "Saxon heroic commander (Leadership 8)",
+            "name": "Wlencing"
+          },
+          "units": [
+            {
+              "unit": "sx-warband",
+              "name": "Wlencing's warbands (1)"
+            },
+            {
+              "unit": "sx-warband",
+              "name": "Wlencing's warbands (2)"
+            },
+            {
+              "unit": "sx-warband",
+              "name": "Wlencing's warbands (3)"
+            },
+            {
+              "unit": "sx-warband",
+              "name": "Wlencing's warbands (4)"
+            },
+            {
+              "unit": "sx-slingers",
+              "name": "Slingers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pevensey-british",
+      "nationId": "age-of-tyrants",
+      "name": "The Britons of Anderitum",
+      "side": "British",
+      "summary": "The Britons who held out in Anderitum, the Saxon Shore fort the Romans had built at Pevensey two centuries before, its great walls still standing. When it fell, the chronicle says, not a single Briton was left alive.",
+      "notes": [
+        "Built on Once and Future King's Britons of the Age of Tyrants list. No one knows how many fought: the units are ours, in the shares the list asks for.",
+        "Who held the fort is not known: both divisions have rolled tyrants."
+      ],
+      "brigades": [
+        {
+          "type": "at-division",
+          "name": "The walls",
+          "commander": {
+            "variant": "Rolled tyrant: Leadership 7 on 1-2, 8 on 3-5, 8 and Feared on 6",
+            "name": "The lord of Anderitum"
+          },
+          "units": [
+            {
+              "unit": "at-bodyguard-foot",
+              "name": "His household"
+            },
+            {
+              "unit": "at-medium-infantry",
+              "name": "Defenders of the walls (1)"
+            },
+            {
+              "unit": "at-medium-infantry",
+              "name": "Defenders of the walls (2)"
+            },
+            {
+              "unit": "at-medium-infantry",
+              "name": "Defenders of the walls (3)"
+            },
+            {
+              "unit": "at-archers",
+              "name": "Archers on the towers"
+            },
+            {
+              "unit": "at-skirmishing-archers",
+              "name": "Archers on the walls"
+            }
+          ]
+        },
+        {
+          "type": "at-division",
+          "name": "The gate",
+          "commander": {
+            "variant": "Rolled tyrant: Leadership 7 on 1-2, 8 on 3-5, 8 and Feared on 6",
+            "name": "A British chief"
+          },
+          "units": [
+            {
+              "unit": "at-medium-infantry",
+              "name": "The townsfolk (1)"
+            },
+            {
+              "unit": "at-medium-infantry",
+              "name": "The townsfolk (2)"
+            },
+            {
+              "unit": "at-medium-infantry",
+              "name": "The townsfolk (3)"
+            },
+            {
+              "unit": "at-medium-infantry",
+              "name": "The townsfolk (4)"
+            },
+            {
+              "unit": "at-skirmishers",
+              "name": "Slingers on the walls"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

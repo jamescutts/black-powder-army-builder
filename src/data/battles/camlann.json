@@ -1,0 +1,293 @@
+{
+  "id": "camlann",
+  "name": "Camlann",
+  "date": "537",
+  "campaign": "arthurian-britain",
+  "art": {
+    "src": "/art/battle-between-king-arthur-and-sir-mordred-by-william-hatherell-960.jpg",
+    "title": "The Battle Between King Arthur and Sir Mordred",
+    "artist": "William Hatherell",
+    "page": "https://commons.wikimedia.org/wiki/File:Battle_Between_King_Arthur_and_Sir_Mordred_by_William_Hatherell.jpg"
+  },
+  "sides": {
+    "Arthurian": {
+      "commander": "Arthur"
+    },
+    "Rebel": {
+      "commander": "Mordred"
+    }
+  },
+  "summary": "The Annales Cambriae give it a single line: the strife of Camlann, in which Arthur and Medraut fell. Welsh tradition counted it one of the three futile battles of Britain. Geoffrey of Monmouth makes Mordred Arthur's nephew, left to rule while Arthur fought the Romans, who seized the throne and the queen and allied himself with the Saxons, Picts, Scots and Irish; Arthur came back and met him on the Camel in Cornwall, where nearly all on both sides were killed. In Malory the armies meet on Salisbury Plain after a truce broken by a knight drawing his sword on an adder; Arthur kills Mordred with a spear and takes his death wound from him, and Bedivere throws Excalibur into the lake.",
+  "sources": [
+    {
+      "label": "Battle of Camlann (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Camlann"
+    }
+  ],
+  "forces": [
+    {
+      "id": "camlann-arthurian",
+      "nationId": "arthurian-british",
+      "name": "Arthur's Army",
+      "side": "Arthurian",
+      "summary": "The army Arthur brought back from the war on the continent when word came that Mordred had seized the kingdom and the queen. In Malory, the knights who were left after the quarrel with Lancelot: of all the host, only Sir Lucan and Sir Bedivere were left standing beside the king at the end.",
+      "notes": [
+        "Built on Once and Future King's Arthurian British list. No one knows how many fought: the units are ours, in the shares the list asks for.",
+        "Gawain was killed at the landing, and Lancelot was in France. Lucan isn't among the book's heroes: his division has a rolled one."
+      ],
+      "brigades": [
+        {
+          "type": "ab-division",
+          "name": "Arthur's division",
+          "commander": {
+            "variant": "Arthur (Leadership 10)",
+            "name": "Arthur"
+          },
+          "units": [
+            {
+              "unit": "ab-bodyguard-horse",
+              "name": "Arthur's knights"
+            },
+            {
+              "unit": "ab-medium-infantry",
+              "name": "British spearmen (1)"
+            },
+            {
+              "unit": "ab-medium-infantry",
+              "name": "British spearmen (2)"
+            },
+            {
+              "unit": "ab-medium-infantry",
+              "name": "British spearmen (3)"
+            },
+            {
+              "unit": "ab-medium-infantry",
+              "name": "British spearmen (4)"
+            },
+            {
+              "unit": "ab-heavy-cavalry",
+              "name": "Knights of the Round Table"
+            },
+            {
+              "unit": "ab-skirmishers",
+              "name": "Skirmishers"
+            }
+          ]
+        },
+        {
+          "type": "ab-division",
+          "name": "Bedivere's division",
+          "commander": {
+            "variant": "Bedevere (Leadership 8)",
+            "name": "Bedivere"
+          },
+          "units": [
+            {
+              "unit": "ab-medium-infantry",
+              "name": "British spearmen (1)"
+            },
+            {
+              "unit": "ab-medium-infantry",
+              "name": "British spearmen (2)"
+            },
+            {
+              "unit": "ab-medium-infantry",
+              "name": "British spearmen (3)"
+            },
+            {
+              "unit": "ab-medium-infantry",
+              "name": "Veterans of the Roman war",
+              "options": [
+                "veterans"
+              ]
+            },
+            {
+              "unit": "ab-heavy-cavalry",
+              "name": "Bedivere's knights"
+            },
+            {
+              "unit": "ab-archers",
+              "name": "Archers"
+            }
+          ]
+        },
+        {
+          "type": "ab-division",
+          "name": "Lucan's division",
+          "commander": {
+            "variant": "Hero still to roll (The Gathering of Heroes)",
+            "name": "Sir Lucan the Butler"
+          },
+          "units": [
+            {
+              "unit": "ab-medium-infantry",
+              "name": "British spearmen (1)"
+            },
+            {
+              "unit": "ab-medium-infantry",
+              "name": "British spearmen (2)"
+            },
+            {
+              "unit": "ab-medium-infantry",
+              "name": "British spearmen (3)"
+            },
+            {
+              "unit": "ab-medium-infantry",
+              "name": "British spearmen (4)"
+            },
+            {
+              "unit": "ab-heavy-cavalry",
+              "name": "Lucan's knights"
+            },
+            {
+              "unit": "ab-light-cavalry",
+              "name": "British light horse"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "camlann-rebel",
+      "nationId": "perfidious-alliance",
+      "name": "Mordred's Army",
+      "side": "Rebel",
+      "period": "arthur",
+      "summary": "The army Mordred raised while Arthur was abroad: Britons who took his side, and, Geoffrey of Monmouth says, Saxons under Chelric, Picts, Scots and Irish, whom he bought with promises of land. In the French romances it outnumbered Arthur's two to one.",
+      "notes": [
+        "Built on Once and Future King's Perfidious Alliance list. No one knows how many fought: the units are ours, in the shares the list asks for.",
+        "Geoffrey's Mordred is allied with Chelric's Saxons, the Picts, the Scots and the Irish; the Perfidious Alliance list lets each fight as a division on its own list's terms."
+      ],
+      "brigades": [
+        {
+          "type": "ab-division",
+          "name": "Mordred's Britons",
+          "commander": {
+            "variant": "Mordred (Leadership 9)",
+            "name": "Mordred"
+          },
+          "units": [
+            {
+              "unit": "ab-bodyguard-horse",
+              "name": "Mordred's knights"
+            },
+            {
+              "unit": "ab-medium-infantry",
+              "name": "British spearmen (1)"
+            },
+            {
+              "unit": "ab-medium-infantry",
+              "name": "British spearmen (2)"
+            },
+            {
+              "unit": "ab-medium-infantry",
+              "name": "British spearmen (3)"
+            },
+            {
+              "unit": "ab-medium-infantry",
+              "name": "British spearmen (4)"
+            },
+            {
+              "unit": "ab-heavy-cavalry",
+              "name": "Rebel knights"
+            },
+            {
+              "unit": "ab-skirmishers",
+              "name": "Skirmishers"
+            }
+          ]
+        },
+        {
+          "type": "sx-division",
+          "name": "Chelric's Saxons",
+          "commander": {
+            "variant": "Chelric (Leadership 8)",
+            "name": "Chelric"
+          },
+          "units": [
+            {
+              "unit": "sx-warband",
+              "name": "Saxon warbands (1)"
+            },
+            {
+              "unit": "sx-warband",
+              "name": "Saxon warbands (2)"
+            },
+            {
+              "unit": "sx-warband",
+              "name": "Saxon warbands (3)"
+            },
+            {
+              "unit": "sx-warband",
+              "name": "Saxon warbands (4)"
+            },
+            {
+              "unit": "sx-bowmen",
+              "name": "Bowmen"
+            }
+          ]
+        },
+        {
+          "type": "pi-division",
+          "name": "The Picts",
+          "commander": {
+            "variant": "Pict heroic commander (Leadership 8)",
+            "name": "A Pictish chief"
+          },
+          "units": [
+            {
+              "unit": "pi-warband",
+              "name": "Pict warbands (1)"
+            },
+            {
+              "unit": "pi-warband",
+              "name": "Pict warbands (2)"
+            },
+            {
+              "unit": "pi-warband",
+              "name": "Pict warbands (3)"
+            },
+            {
+              "unit": "pi-warband",
+              "name": "Pict warbands (4)"
+            },
+            {
+              "unit": "pi-slingers",
+              "name": "Slingers"
+            }
+          ]
+        },
+        {
+          "type": "si-division",
+          "name": "The Scots and Irish",
+          "commander": {
+            "variant": "Scots or Irish heroic commander (Leadership 8)",
+            "name": "An Irish chief"
+          },
+          "units": [
+            {
+              "unit": "si-warband",
+              "name": "Scots and Irish warbands (1)"
+            },
+            {
+              "unit": "si-warband",
+              "name": "Scots and Irish warbands (2)"
+            },
+            {
+              "unit": "si-warband",
+              "name": "Scots and Irish warbands (3)"
+            },
+            {
+              "unit": "si-warband",
+              "name": "Scots and Irish warbands (4)"
+            },
+            {
+              "unit": "si-slingers",
+              "name": "Slingers"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

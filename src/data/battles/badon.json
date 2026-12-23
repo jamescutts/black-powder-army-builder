@@ -1,0 +1,268 @@
+{
+  "id": "badon",
+  "name": "Mount Badon",
+  "date": "c. 500",
+  "campaign": "arthurian-britain",
+  "art": {
+    "src": "/art/rhead-arthur-at-mount-badon-960.jpg",
+    "title": "Arthur Leading the Charge at Mount Badon",
+    "artist": "George Wooliscroft and Louis Rhead",
+    "date": "1898",
+    "page": "https://commons.wikimedia.org/wiki/File:Arthur_Leading_the_Charge_at_Mount_Badon.png"
+  },
+  "sides": {
+    "British": {
+      "commander": "Arthur"
+    },
+    "Saxon": {
+      "commander": "Colgrin"
+    }
+  },
+  "summary": "Gildas, writing some forty years later, says the Britons' fortunes ebbed and flowed until the siege of the Badonic hill, almost the last great slaughter of the invaders, in the year he was born; since then the Saxons had kept away. He names no general. Bede gives the Britons Ambrosius Aurelianus; the Historia Brittonum makes it the twelfth of Arthur's battles, in which he alone killed 960 men in one charge, and the Annales Cambriae have him carry the cross of Christ for three days and nights. No one knows where it was: Geoffrey of Monmouth put it at Bath.",
+  "sources": [
+    {
+      "label": "Battle of Badon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Badon"
+    }
+  ],
+  "forces": [
+    {
+      "id": "badon-british",
+      "nationId": "arthurian-british",
+      "name": "Arthur's Army",
+      "side": "British",
+      "summary": "The Britons who broke the Saxons at Badon. The Historia Brittonum makes Arthur their war leader, killing 960 men in one charge; Geoffrey of Monmouth brings him to relieve Bath, besieged by Colgrin, Baldulf and Cheldric, with Cador, Duke of Cornwall, who hunted down the Saxons as they fled.",
+      "notes": [
+        "Built on Once and Future King's Arthurian British list. No one knows how many fought: the units are ours, in the shares the list asks for.",
+        "Gildas, who was born in the year of Badon, names no British leader, and Bede gives the Britons Ambrosius Aurelianus. Arthur leads here, as the Historia Brittonum and Geoffrey have it.",
+        "Gildas calls it a siege, of the Badonic hill: the Saxons may hold a hill, the Britons attacking."
+      ],
+      "brigades": [
+        {
+          "type": "ab-division",
+          "name": "Arthur's division",
+          "commander": {
+            "variant": "Arthur (Leadership 10)",
+            "name": "Arthur"
+          },
+          "units": [
+            {
+              "unit": "ab-bodyguard-horse",
+              "name": "Arthur's companions"
+            },
+            {
+              "unit": "ab-medium-infantry",
+              "name": "British spearmen (1)"
+            },
+            {
+              "unit": "ab-medium-infantry",
+              "name": "British spearmen (2)"
+            },
+            {
+              "unit": "ab-medium-infantry",
+              "name": "British spearmen (3)"
+            },
+            {
+              "unit": "ab-medium-infantry",
+              "name": "British spearmen (4)"
+            },
+            {
+              "unit": "ab-heavy-cavalry",
+              "name": "Arthur's horse"
+            },
+            {
+              "unit": "ab-skirmishers",
+              "name": "Skirmishers"
+            }
+          ]
+        },
+        {
+          "type": "ab-division",
+          "name": "Cador's division",
+          "commander": {
+            "variant": "Cador, Duke of Cornwall (Leadership 9)",
+            "name": "Cador, Duke of Cornwall"
+          },
+          "units": [
+            {
+              "unit": "ab-medium-infantry",
+              "name": "Cornish spearmen (1)"
+            },
+            {
+              "unit": "ab-medium-infantry",
+              "name": "Cornish spearmen (2)"
+            },
+            {
+              "unit": "ab-medium-infantry",
+              "name": "Cornish spearmen (3)"
+            },
+            {
+              "unit": "ab-medium-infantry",
+              "name": "Cador's veterans",
+              "options": [
+                "veterans"
+              ]
+            },
+            {
+              "unit": "ab-heavy-cavalry",
+              "name": "Cornish horse (1)"
+            },
+            {
+              "unit": "ab-heavy-cavalry",
+              "name": "Cornish horse (2)"
+            },
+            {
+              "unit": "ab-light-cavalry",
+              "name": "Cornish light horse"
+            }
+          ]
+        },
+        {
+          "type": "ab-division",
+          "name": "The men of Bath",
+          "commander": {
+            "variant": "Hero still to roll (The Gathering of Heroes)",
+            "name": "A British chief"
+          },
+          "units": [
+            {
+              "unit": "ab-medium-infantry",
+              "name": "British spearmen (1)"
+            },
+            {
+              "unit": "ab-medium-infantry",
+              "name": "British spearmen (2)"
+            },
+            {
+              "unit": "ab-medium-infantry",
+              "name": "British spearmen (3)"
+            },
+            {
+              "unit": "ab-medium-infantry",
+              "name": "British spearmen (4)"
+            },
+            {
+              "unit": "ab-archers",
+              "name": "Archers"
+            },
+            {
+              "unit": "ab-skirmishing-archers",
+              "name": "Skirmishing archers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "badon-saxon",
+      "nationId": "saxons",
+      "name": "The Saxon Host",
+      "side": "Saxon",
+      "period": "arthur",
+      "summary": "The Saxons Geoffrey of Monmouth names: Colgrin, Baldulf his brother, and Cheldric come from Germany with a great fleet. Driven from the siege of Bath onto a hill, they held it through a day and a night until Arthur's charge broke them, Colgrin and Baldulf were killed, and Cheldric fled.",
+      "notes": [
+        "Built on Once and Future King's Saxons list. No one knows how many fought: the units are ours, in the shares the list asks for.",
+        "Gildas and Bede name no Saxon leaders; these are Geoffrey's, and the book's."
+      ],
+      "brigades": [
+        {
+          "type": "sx-division",
+          "name": "Colgrin's division",
+          "commander": {
+            "variant": "Colgrin (Leadership 9)",
+            "name": "Colgrin"
+          },
+          "units": [
+            {
+              "unit": "sx-gesith",
+              "name": "Colgrin's Gesith",
+              "options": [
+                "heavy"
+              ]
+            },
+            {
+              "unit": "sx-warband",
+              "name": "Colgrin's warbands (1)"
+            },
+            {
+              "unit": "sx-warband",
+              "name": "Colgrin's warbands (2)"
+            },
+            {
+              "unit": "sx-warband",
+              "name": "Colgrin's warbands (3)"
+            },
+            {
+              "unit": "sx-warband",
+              "name": "Colgrin's warbands (4)"
+            },
+            {
+              "unit": "sx-bowmen",
+              "name": "Bowmen"
+            }
+          ]
+        },
+        {
+          "type": "sx-division",
+          "name": "Baldulf's division",
+          "commander": {
+            "variant": "Baldulf (Leadership 8)",
+            "name": "Baldulf"
+          },
+          "units": [
+            {
+              "unit": "sx-warband",
+              "name": "Baldulf's warbands (1)"
+            },
+            {
+              "unit": "sx-warband",
+              "name": "Baldulf's warbands (2)"
+            },
+            {
+              "unit": "sx-warband",
+              "name": "Baldulf's warbands (3)"
+            },
+            {
+              "unit": "sx-warband",
+              "name": "Baldulf's warbands (4)"
+            },
+            {
+              "unit": "sx-slingers",
+              "name": "Slingers"
+            }
+          ]
+        },
+        {
+          "type": "sx-division",
+          "name": "Cheldric's division",
+          "commander": {
+            "variant": "Cheldric (Leadership 8)",
+            "name": "Cheldric"
+          },
+          "units": [
+            {
+              "unit": "sx-warband",
+              "name": "Cheldric's warbands (1)"
+            },
+            {
+              "unit": "sx-warband",
+              "name": "Cheldric's warbands (2)"
+            },
+            {
+              "unit": "sx-warband",
+              "name": "Cheldric's warbands (3)"
+            },
+            {
+              "unit": "sx-warband",
+              "name": "Cheldric's warbands (4)"
+            },
+            {
+              "unit": "sx-skirmishers",
+              "name": "Skirmishers"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

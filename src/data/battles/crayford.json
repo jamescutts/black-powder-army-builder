@@ -1,0 +1,253 @@
+{
+  "id": "crayford",
+  "name": "Crayford",
+  "date": "456",
+  "campaign": "arthurian-britain",
+  "art": {
+    "src": "/art/speed-hengist-960.jpg",
+    "title": "Hengist",
+    "artist": "John Speed",
+    "date": "1611",
+    "page": "https://commons.wikimedia.org/wiki/File:Hengist_-_John_Speed.JPG"
+  },
+  "sides": {
+    "Saxon": {
+      "commander": "Hengist"
+    },
+    "British": {
+      "commander": "unknown"
+    }
+  },
+  "summary": "A year after Aylesford, the chronicle says, Hengist and Aesc fought the Britons at Crecganford, a crossing of the Darent, and killed 4,000 of them. The Britons gave up Kent and fled to London in great fear. It is the last time the chronicle has them fight for Kent.",
+  "sources": [
+    {
+      "label": "Timeline of conflict in Anglo-Saxon Britain (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Timeline_of_conflict_in_Anglo-Saxon_Britain"
+    }
+  ],
+  "forces": [
+    {
+      "id": "crayford-saxon",
+      "nationId": "saxons",
+      "name": "Hengist and Aesc's Saxons",
+      "side": "Saxon",
+      "period": "tyrants",
+      "summary": "Hengist and his son Aesc, kings now in Kent, who met the Britons at Crecganford on the Darent and drove them out of Kent.",
+      "notes": [
+        "Built on Once and Future King's Saxons list. No one knows how many fought: the units are ours, in the shares the list asks for.",
+        "Octa, Hengist's son in the Historia Brittonum (his grandson in Bede), leads the third division: the chronicle names only Hengist and Aesc."
+      ],
+      "brigades": [
+        {
+          "type": "sx-division",
+          "name": "Hengist's division",
+          "commander": {
+            "variant": "Hengist (Leadership 9)",
+            "name": "Hengist"
+          },
+          "units": [
+            {
+              "unit": "sx-gesith",
+              "name": "Hengist's Gesith"
+            },
+            {
+              "unit": "sx-warband",
+              "name": "Hengist's warbands (1)"
+            },
+            {
+              "unit": "sx-warband",
+              "name": "Hengist's warbands (2)"
+            },
+            {
+              "unit": "sx-warband",
+              "name": "Hengist's warbands (3)"
+            },
+            {
+              "unit": "sx-warband",
+              "name": "Hengist's warbands (4)"
+            },
+            {
+              "unit": "sx-bowmen",
+              "name": "Bowmen"
+            }
+          ]
+        },
+        {
+          "type": "sx-division",
+          "name": "Aesc's division",
+          "commander": {
+            "variant": "Saxon heroic commander (Leadership 8)",
+            "name": "Aesc"
+          },
+          "units": [
+            {
+              "unit": "sx-warband",
+              "name": "Aesc's warbands (1)"
+            },
+            {
+              "unit": "sx-warband",
+              "name": "Aesc's warbands (2)"
+            },
+            {
+              "unit": "sx-warband",
+              "name": "Aesc's warbands (3)"
+            },
+            {
+              "unit": "sx-warband",
+              "name": "Aesc's warbands (4)"
+            },
+            {
+              "unit": "sx-skirmishers",
+              "name": "Skirmishers"
+            }
+          ]
+        },
+        {
+          "type": "sx-division",
+          "name": "Octa's division",
+          "commander": {
+            "variant": "Octa (Leadership 8)",
+            "name": "Octa"
+          },
+          "units": [
+            {
+              "unit": "sx-warband",
+              "name": "Octa's warbands (1)"
+            },
+            {
+              "unit": "sx-warband",
+              "name": "Octa's warbands (2)"
+            },
+            {
+              "unit": "sx-warband",
+              "name": "Octa's warbands (3)"
+            },
+            {
+              "unit": "sx-warband",
+              "name": "Octa's warbands (4)"
+            },
+            {
+              "unit": "sx-slingers",
+              "name": "Slingers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crayford-british",
+      "nationId": "age-of-tyrants",
+      "name": "The Britons of Kent",
+      "side": "British",
+      "summary": "The Britons of Kent, of whom the chronicle says 4,000 were killed at the ford. The rest left Kent to the Saxons and fled in great fear to London.",
+      "notes": [
+        "Built on Once and Future King's Britons of the Age of Tyrants list. No one knows how many fought: the units are ours, in the shares the list asks for.",
+        "The chronicle names no British leader: every division has a rolled tyrant."
+      ],
+      "brigades": [
+        {
+          "type": "at-division",
+          "name": "The British centre",
+          "commander": {
+            "variant": "Rolled tyrant: Leadership 7 on 1-2, 8 on 3-5, 8 and Feared on 6",
+            "name": "A British king"
+          },
+          "units": [
+            {
+              "unit": "at-bodyguard-foot",
+              "name": "The king's household"
+            },
+            {
+              "unit": "at-medium-infantry",
+              "name": "British levies (1)"
+            },
+            {
+              "unit": "at-medium-infantry",
+              "name": "British levies (2)"
+            },
+            {
+              "unit": "at-medium-infantry",
+              "name": "British levies (3)"
+            },
+            {
+              "unit": "at-medium-infantry",
+              "name": "British levies (4)"
+            },
+            {
+              "unit": "at-archers",
+              "name": "Archers"
+            },
+            {
+              "unit": "at-skirmishers",
+              "name": "Skirmishers"
+            }
+          ]
+        },
+        {
+          "type": "at-division",
+          "name": "The British right",
+          "commander": {
+            "variant": "Rolled tyrant: Leadership 7 on 1-2, 8 on 3-5, 8 and Feared on 6",
+            "name": "A British chief"
+          },
+          "units": [
+            {
+              "unit": "at-medium-infantry",
+              "name": "British levies (1)"
+            },
+            {
+              "unit": "at-medium-infantry",
+              "name": "British levies (2)"
+            },
+            {
+              "unit": "at-medium-infantry",
+              "name": "British levies (3)"
+            },
+            {
+              "unit": "at-medium-infantry",
+              "name": "British levies (4)"
+            },
+            {
+              "unit": "at-heavy-cavalry",
+              "name": "British horse"
+            }
+          ]
+        },
+        {
+          "type": "at-division",
+          "name": "The British left",
+          "commander": {
+            "variant": "Rolled tyrant: Leadership 7 on 1-2, 8 on 3-5, 8 and Feared on 6",
+            "name": "Another British chief"
+          },
+          "units": [
+            {
+              "unit": "at-medium-infantry",
+              "name": "British levies (1)"
+            },
+            {
+              "unit": "at-medium-infantry",
+              "name": "British levies (2)"
+            },
+            {
+              "unit": "at-medium-infantry",
+              "name": "British levies (3)"
+            },
+            {
+              "unit": "at-medium-infantry",
+              "name": "British levies (4)"
+            },
+            {
+              "unit": "at-light-cavalry",
+              "name": "British light horse"
+            },
+            {
+              "unit": "at-skirmishing-archers",
+              "name": "Skirmishing archers"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

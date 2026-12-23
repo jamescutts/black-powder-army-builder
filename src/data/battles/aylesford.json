@@ -1,0 +1,257 @@
+{
+  "id": "aylesford",
+  "name": "Aylesford",
+  "date": "455",
+  "campaign": "arthurian-britain",
+  "art": {
+    "src": "/art/knackfuss-landing-of-hengist-and-horsa-960.jpg",
+    "title": "The Landing of Hengist and Horsa",
+    "artist": "Hermann Knackfuß",
+    "date": "c. 1871",
+    "page": "https://commons.wikimedia.org/wiki/File:Hermann_Knackfuß_-_Landing_of_Saxons_on_the_British_coast,_led_by_Hengist_and_Horsa.jpg"
+  },
+  "sides": {
+    "Saxon": {
+      "commander": "Hengist"
+    },
+    "British": {
+      "commander": "Vortimer"
+    }
+  },
+  "summary": "Vortigern had hired Hengist and Horsa and their Saxons to fight the Picts, and settled them in Thanet; they sent for more of their people, and when he would not feed and pay them all, they turned on him. At Aegelesthrep, a ford on the Medway, they fought the Britons. Horsa was killed, and so, says the Historia Brittonum, was Vortimer's brother Catigern. The chronicle says Hengist and his son Aesc took the kingdom afterwards; the Historia does not say who won.",
+  "sources": [
+    {
+      "label": "Battle of Aylesford (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Aylesford"
+    }
+  ],
+  "forces": [
+    {
+      "id": "aylesford-saxon",
+      "nationId": "saxons",
+      "name": "Hengist and Horsa's Saxons",
+      "side": "Saxon",
+      "period": "tyrants",
+      "summary": "The Jutes and Saxons Vortigern had brought over to fight the Picts, settled in Thanet, who turned on him when he would pay them no more. They met the Britons at a ford on the Medway, where Horsa fell.",
+      "notes": [
+        "Built on Once and Future King's Saxons list. No one knows how many fought: the units are ours, in the shares the list asks for.",
+        "Aesc, Hengist's son, who became king with him after the battle, leads the third division."
+      ],
+      "brigades": [
+        {
+          "type": "sx-division",
+          "name": "Hengist's division",
+          "commander": {
+            "variant": "Hengist (Leadership 9)",
+            "name": "Hengist"
+          },
+          "units": [
+            {
+              "unit": "sx-gesith",
+              "name": "Hengist's Gesith"
+            },
+            {
+              "unit": "sx-warband",
+              "name": "Hengist's warbands (1)"
+            },
+            {
+              "unit": "sx-warband",
+              "name": "Hengist's warbands (2)"
+            },
+            {
+              "unit": "sx-warband",
+              "name": "Hengist's warbands (3)"
+            },
+            {
+              "unit": "sx-warband",
+              "name": "Hengist's warbands (4)"
+            },
+            {
+              "unit": "sx-bowmen",
+              "name": "Bowmen"
+            }
+          ]
+        },
+        {
+          "type": "sx-division",
+          "name": "Horsa's division",
+          "commander": {
+            "variant": "Horsa (Leadership 8)",
+            "name": "Horsa"
+          },
+          "units": [
+            {
+              "unit": "sx-warband",
+              "name": "Horsa's warbands (1)"
+            },
+            {
+              "unit": "sx-warband",
+              "name": "Horsa's warbands (2)"
+            },
+            {
+              "unit": "sx-warband",
+              "name": "Horsa's warbands (3)"
+            },
+            {
+              "unit": "sx-warband",
+              "name": "Horsa's warbands (4)"
+            },
+            {
+              "unit": "sx-slingers",
+              "name": "Slingers"
+            }
+          ]
+        },
+        {
+          "type": "sx-division",
+          "name": "Aesc's division",
+          "commander": {
+            "variant": "Saxon heroic commander (Leadership 8)",
+            "name": "Aesc"
+          },
+          "units": [
+            {
+              "unit": "sx-warband",
+              "name": "Aesc's warbands (1)"
+            },
+            {
+              "unit": "sx-warband",
+              "name": "Aesc's warbands (2)"
+            },
+            {
+              "unit": "sx-warband",
+              "name": "Aesc's warbands (3)"
+            },
+            {
+              "unit": "sx-warband",
+              "name": "Aesc's warbands (4)"
+            },
+            {
+              "unit": "sx-skirmishers",
+              "name": "Skirmishers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aylesford-british",
+      "nationId": "age-of-tyrants",
+      "name": "The Britons of Kent",
+      "side": "British",
+      "summary": "The Britons who rose against the Saxons, led, says the Historia Brittonum, by Vortigern's son Vortimer, and with him his brother Catigern, who fell at the ford. Local tradition buries him under Kit's Coty House.",
+      "notes": [
+        "Built on Once and Future King's Britons of the Age of Tyrants list. No one knows how many fought: the units are ours, in the shares the list asks for.",
+        "The Anglo-Saxon Chronicle says Hengist and Horsa fought Vortigern himself; the Historia Brittonum gives the war to his son Vortimer, who leads here. The list lets only one of them be general."
+      ],
+      "brigades": [
+        {
+          "type": "at-division",
+          "name": "Vortimer's division",
+          "commander": {
+            "variant": "Vortimer (Leadership 8)",
+            "name": "Vortimer"
+          },
+          "units": [
+            {
+              "unit": "at-bodyguard-horse",
+              "name": "Vortimer's companions"
+            },
+            {
+              "unit": "at-medium-infantry",
+              "name": "British levies (1)"
+            },
+            {
+              "unit": "at-medium-infantry",
+              "name": "British levies (2)"
+            },
+            {
+              "unit": "at-medium-infantry",
+              "name": "British levies (3)"
+            },
+            {
+              "unit": "at-medium-infantry",
+              "name": "British levies (4)"
+            },
+            {
+              "unit": "at-archers",
+              "name": "Archers"
+            },
+            {
+              "unit": "at-skirmishers",
+              "name": "Skirmishers"
+            }
+          ]
+        },
+        {
+          "type": "at-division",
+          "name": "Catigern's division",
+          "commander": {
+            "variant": "Rolled tyrant: Leadership 7 on 1-2, 8 on 3-5, 8 and Feared on 6",
+            "name": "Catigern"
+          },
+          "units": [
+            {
+              "unit": "at-medium-infantry",
+              "name": "British levies (1)"
+            },
+            {
+              "unit": "at-medium-infantry",
+              "name": "British levies (2)"
+            },
+            {
+              "unit": "at-medium-infantry",
+              "name": "British levies (3)"
+            },
+            {
+              "unit": "at-medium-infantry",
+              "name": "British levies (4)"
+            },
+            {
+              "unit": "at-heavy-cavalry",
+              "name": "Catigern's horse"
+            },
+            {
+              "unit": "at-skirmishing-archers",
+              "name": "Skirmishing archers"
+            }
+          ]
+        },
+        {
+          "type": "at-division",
+          "name": "The men of the Medway",
+          "commander": {
+            "variant": "Rolled tyrant: Leadership 7 on 1-2, 8 on 3-5, 8 and Feared on 6",
+            "name": "A British chief"
+          },
+          "units": [
+            {
+              "unit": "at-medium-infantry",
+              "name": "British levies (1)"
+            },
+            {
+              "unit": "at-medium-infantry",
+              "name": "British levies (2)"
+            },
+            {
+              "unit": "at-medium-infantry",
+              "name": "British levies (3)"
+            },
+            {
+              "unit": "at-medium-infantry",
+              "name": "British levies (4)"
+            },
+            {
+              "unit": "at-light-cavalry",
+              "name": "British light horse"
+            },
+            {
+              "unit": "at-skirmishers",
+              "name": "Skirmishers"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

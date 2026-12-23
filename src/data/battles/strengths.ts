@@ -269,6 +269,35 @@ export const battleStrengths: Record<string, SideStrength[]> = {
     { label: "Roman", men: "4½ legions", extra: "and cavalry" },
     { label: "Gallic", men: "over 15,000" },
   ],
+  // Arthurian Britain
+  alleluia: [
+    { label: "British", men: "unknown" },
+    { label: "Pictish and Saxon", men: "unknown" },
+  ],
+  aylesford: [
+    { label: "Saxon", men: "unknown" },
+    { label: "British", men: "unknown" },
+  ],
+  crayford: [
+    { label: "Saxon", men: "unknown" },
+    { label: "British", men: "unknown", extra: "4,000 killed, the chronicle says" },
+  ],
+  pevensey: [
+    { label: "Saxon", men: "unknown" },
+    { label: "British", men: "unknown", extra: "none left alive, the chronicle says" },
+  ],
+  badon: [
+    { label: "British", men: "unknown", extra: "960 killed by Arthur in one charge, says the Historia Brittonum" },
+    { label: "Saxon", men: "unknown" },
+  ],
+  charford: [
+    { label: "Saxon", men: "unknown" },
+    { label: "British", men: "unknown" },
+  ],
+  camlann: [
+    { label: "Arthurian", men: "unknown" },
+    { label: "Rebel", men: "unknown", extra: "twice Arthur's, in the French romances" },
+  ],
   // The Wars of the Roses
   "st-albans-1455": [
     { label: "Yorkist", men: "3,000–7,000" },

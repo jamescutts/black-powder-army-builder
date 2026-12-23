@@ -1,0 +1,205 @@
+{
+  "id": "alleluia",
+  "name": "The Alleluia Victory",
+  "date": "c. 429",
+  "campaign": "arthurian-britain",
+  "sides": {
+    "British": {
+      "commander": "Germanus"
+    },
+    "Pictish": {
+      "commander": "unknown"
+    },
+    "Saxon": {
+      "commander": "unknown"
+    }
+  },
+  "summary": "Germanus, Bishop of Auxerre and once a Roman soldier, came to Britain to preach against the Pelagian heresy, and found the Britons threatened by a raid of Picts and Saxons. He took command, baptised many of the army at Easter, and led it into the hills, hiding it in a valley the raiders would come through. As they came on, he and his priests cried Alleluia three times, the whole army took up the cry, and the hills threw it back so loudly that the raiders thought a great host was upon them. They fled without a blow, many drowning in the river behind them. Tradition puts the field near Mold in north Wales.",
+  "sources": [
+    {
+      "label": "Germanus of Auxerre (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Germanus_of_Auxerre"
+    }
+  ],
+  "forces": [
+    {
+      "id": "alleluia-british",
+      "nationId": "age-of-tyrants",
+      "name": "Germanus's Britons",
+      "side": "British",
+      "summary": "The Britons Bishop Germanus of Auxerre, once a soldier, led out against the raiders in Lent: newly baptised, many of them, in a church of branches built for Easter. He hid them on a grassy ledge above a valley, and when the raiders came below, the whole army rose up at his cry of Alleluia, three times over.",
+      "notes": [
+        "Built on Once and Future King's Britons of the Age of Tyrants list. No one knows how many fought: the units are ours, in the shares the list asks for.",
+        "Lupus, Bishop of Troyes, came to Britain with Germanus; whether he led men at the battle is not known, and the list gives him a rolled tyrant's Leadership.",
+        "Hidden on the ledge: the Britons start out of sight, and their charge the turn they rise counts as a surprise, if the players agree."
+      ],
+      "brigades": [
+        {
+          "type": "at-division",
+          "name": "Germanus's division",
+          "commander": {
+            "variant": "Germanus (Leadership 9)",
+            "name": "Germanus"
+          },
+          "units": [
+            {
+              "unit": "at-medium-infantry",
+              "name": "The newly baptised (1)"
+            },
+            {
+              "unit": "at-medium-infantry",
+              "name": "The newly baptised (2)"
+            },
+            {
+              "unit": "at-medium-infantry",
+              "name": "The newly baptised (3)"
+            },
+            {
+              "unit": "at-medium-infantry",
+              "name": "The newly baptised (4)"
+            },
+            {
+              "unit": "at-archers",
+              "name": "Archers"
+            },
+            {
+              "unit": "at-skirmishers",
+              "name": "Skirmishers on the hillside (1)"
+            },
+            {
+              "unit": "at-skirmishers",
+              "name": "Skirmishers on the hillside (2)"
+            }
+          ]
+        },
+        {
+          "type": "at-division",
+          "name": "Lupus's division",
+          "commander": {
+            "variant": "Rolled tyrant: Leadership 7 on 1-2, 8 on 3-5, 8 and Feared on 6",
+            "name": "Lupus of Troyes"
+          },
+          "units": [
+            {
+              "unit": "at-medium-infantry",
+              "name": "British levies (1)"
+            },
+            {
+              "unit": "at-medium-infantry",
+              "name": "British levies (2)"
+            },
+            {
+              "unit": "at-medium-infantry",
+              "name": "British levies (3)"
+            },
+            {
+              "unit": "at-medium-infantry",
+              "name": "British levies (4)"
+            },
+            {
+              "unit": "at-light-cavalry",
+              "name": "British horse"
+            },
+            {
+              "unit": "at-skirmishing-archers",
+              "name": "Skirmishing archers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alleluia-pictish",
+      "nationId": "picts",
+      "name": "The Pictish Raiders",
+      "side": "Pictish",
+      "summary": "Raiders from beyond the Wall, come south with the Saxons for plunder, and marching up the valley with their booty in the belief that the Britons were unready.",
+      "notes": [
+        "Built on Once and Future King's Picts list. No one knows how many fought: the units are ours, in the shares the list asks for.",
+        "Bede and Constantius name neither people's leader."
+      ],
+      "brigades": [
+        {
+          "type": "pi-division",
+          "name": "The Pictish raiders",
+          "commander": {
+            "variant": "Pict heroic commander (Leadership 8)",
+            "name": "A Pictish chief"
+          },
+          "units": [
+            {
+              "unit": "pi-warband",
+              "name": "Pict warbands (1)"
+            },
+            {
+              "unit": "pi-warband",
+              "name": "Pict warbands (2)"
+            },
+            {
+              "unit": "pi-warband",
+              "name": "Pict warbands (3)"
+            },
+            {
+              "unit": "pi-warband",
+              "name": "Pict warbands (4)"
+            },
+            {
+              "unit": "pi-bowmen",
+              "name": "Skirmishers with bows"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alleluia-saxon",
+      "nationId": "saxons",
+      "name": "The Saxon Raiders",
+      "side": "Saxon",
+      "period": "tyrants",
+      "summary": "Saxon pirates raiding with the Picts. They broke and ran at the echoing cry before a blow was struck, leaving their arms and plunder behind, and many drowned in the river they had just crossed.",
+      "notes": [
+        "Built on Once and Future King's Saxons list. No one knows how many fought: the units are ours, in the shares the list asks for.",
+        "The raiders panicked before they fought: when the Britons rise, every raider unit takes a break test, if the players agree."
+      ],
+      "brigades": [
+        {
+          "type": "sx-division",
+          "name": "The Saxon raiders",
+          "commander": {
+            "variant": "Saxon heroic commander (Leadership 8)",
+            "name": "A Saxon chief"
+          },
+          "units": [
+            {
+              "unit": "sx-warband",
+              "name": "Saxon warbands (1)"
+            },
+            {
+              "unit": "sx-warband",
+              "name": "Saxon warbands (2)"
+            },
+            {
+              "unit": "sx-warband",
+              "name": "Saxon warbands (3)"
+            },
+            {
+              "unit": "sx-warband",
+              "name": "Saxon warbands (4)"
+            },
+            {
+              "unit": "sx-skirmishers",
+              "name": "Skirmishers"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alliances": [
+    [
+      "Pictish",
+      "Saxon"
+    ]
+  ]
+}

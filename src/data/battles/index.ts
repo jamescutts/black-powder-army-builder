@@ -124,6 +124,13 @@ import gergovia from "./gergovia.json";
 import lutetia from "./lutetia.json";
 import alesia from "./alesia.json";
 import uxellodunum from "./uxellodunum.json";
+import alleluia from "./alleluia.json";
+import aylesford from "./aylesford.json";
+import crayford from "./crayford.json";
+import pevensey from "./pevensey.json";
+import badon from "./badon.json";
+import charford from "./charford.json";
+import camlann from "./camlann.json";
 import barnet from "./barnet.json";
 import tewkesbury from "./tewkesbury.json";
 import bosworth from "./bosworth.json";
@@ -384,13 +391,6 @@ import {
   tonning1713,
   stralsund1715,
   fredriksten,
-  alleluia,
-  aylesford,
-  crayford,
-  pevensey,
-  badon,
-  charford,
-  camlann,
   wakefield,
   losecoatField,
 } from "./planned";
@@ -1060,7 +1060,13 @@ const allBattles: HistoricalBattle[] = [
   alesia as HistoricalBattle,
   uxellodunum as HistoricalBattle,
   // Arthurian Britain
-  alleluia, aylesford, crayford, pevensey, badon, charford, camlann,
+  alleluia as HistoricalBattle,
+  aylesford as HistoricalBattle,
+  crayford as HistoricalBattle,
+  pevensey as HistoricalBattle,
+  badon as HistoricalBattle,
+  charford as HistoricalBattle,
+  camlann as HistoricalBattle,
   // The Wars of the Roses
   stAlbans1455 as HistoricalBattle,
   bloreHeath as HistoricalBattle,
