@@ -371,6 +371,39 @@ export const battleStrengths: Record<string, SideStrength[]> = {
     { label: "Bourbon", men: "10,000" },
     { label: "Allied", men: "4,000" },
   ],
+  // The Seven Years' War in Europe
+  lobositz: [
+    { label: "Prussian", men: "28,300", guns: "98" },
+    { label: "Austrian", men: "33,354", guns: "94" },
+  ],
+  prague: [
+    { label: "Prussian", men: "64,000" },
+    { label: "Austrian", men: "60,000–61,000" },
+  ],
+  kolin: [
+    { label: "Prussian", men: "33,000–34,000", guns: "90" },
+    { label: "Austrian", men: "53,790–54,000", guns: "154" },
+  ],
+  hastenbeck: [
+    { label: "Allied", men: "35,000", guns: "28" },
+    { label: "French", men: "60,000", guns: "68" },
+  ],
+  "gross-jagersdorf": [
+    { label: "Prussian", men: "24,700–27,700" },
+    { label: "Russian", men: "54,800" },
+  ],
+  rossbach: [
+    { label: "Prussian", men: "22,000", guns: "79" },
+    { label: "Franco-Imperial", men: "41,110", guns: "114" },
+  ],
+  breslau: [
+    { label: "Prussian", men: "28,000" },
+    { label: "Austrian", men: "60,000" },
+  ],
+  leuthen: [
+    { label: "Prussian", men: "36,000", guns: "167" },
+    { label: "Austrian", men: "65,000", guns: "210" },
+  ],
   // The Wars of the Roses
   "st-albans-1455": [
     { label: "Yorkist", men: "3,000–7,000" },

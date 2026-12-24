@@ -102,6 +102,15 @@ export const battleResults: Record<string, BattleResult> = {
   wynendael: win("Allied", "the convoy reached the siege of Lille"),
   "saragossa-1710": win("Allied", "the road to Madrid opened"),
   brihuega: win("Bourbon", "Stanhope and his British surrendered"),
+  // The Seven Years' War in Europe
+  lobositz: draw("Prussians held the field", "Browne drew off in good order, and the Prussians fell back into Saxony for the winter"),
+  prague: win("Prussian"),
+  kolin: win("Austrian"),
+  hastenbeck: win("French"),
+  "gross-jagersdorf": win("Russian"),
+  rossbach: win("Prussian"),
+  breslau: win("Austrian"),
+  leuthen: win("Prussian"),
   // The Wars of the Roses
   "st-albans-1455": win("Yorkist"),
   "blore-heath": win("Yorkist"),

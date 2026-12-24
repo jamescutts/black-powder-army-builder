@@ -1,0 +1,670 @@
+{
+  "id": "hastenbeck",
+  "name": "Hastenbeck",
+  "date": "26 July 1757",
+  "campaign": "seven-years-war",
+  "art": {
+    "src": "/art/hastenbeck-rioult-960.jpg",
+    "title": "The Battle of Hastenbeck",
+    "artist": "Louis-Édouard Rioult",
+    "page": "https://commons.wikimedia.org/wiki/File:Hastenbeck-Rioult.jpg"
+  },
+  "sides": {
+    "Allied": {
+      "commander": "Prince William, Duke of Cumberland",
+      "portrait": {
+        "src": "/portraits/william-augustus-duke-of-cumberland-by-sir-joshua-reynolds-250.jpg",
+        "title": "Prince William, Duke of Cumberland",
+        "artist": "Joshua Reynolds",
+        "page": "https://commons.wikimedia.org/wiki/File:William_Augustus%2C_Duke_of_Cumberland_by_Sir_Joshua_Reynolds.jpg",
+        "focus": "50% 20%",
+        "date": "c. 1759"
+      }
+    },
+    "French": {
+      "commander": "Duc d'Estrées",
+      "portrait": {
+        "src": "/portraits/louis-charles-cesar-le-tellier-250.jpg",
+        "title": "Louis Charles César Le Tellier, Duc d'Estrées",
+        "artist": "Louis-Michel van Loo",
+        "page": "https://commons.wikimedia.org/wiki/File:Louis_Charles_C%C3%A9sar_Le_Tellier.jpg",
+        "focus": "50% 22%",
+        "date": "1759"
+      }
+    }
+  },
+  "summary": "France's army for Germany crossed the Weser to conquer Hanover, and the Duke of Cumberland stood to defend it with an army of Germans in British pay near Hameln. D'Estrées held his front while Chevert marched through the woods to turn his left from the Obensburg. The allied counter-attack recovered the lost batteries and might have won the day, but Cumberland had already ordered the retreat; it ended at Klosterzeven, where he agreed to disband his army and leave Hanover to the French.",
+  "sources": [
+    {
+      "label": "Project Seven Years War: Battle of Hastenbeck (order of battle)",
+      "url": "https://www.kronoskaf.com/syw/index.php?title=1757-07-26_-_Battle_of_Hastenbeck"
+    },
+    {
+      "label": "Battle of Hastenbeck (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Hastenbeck"
+    }
+  ],
+  "forces": [
+    {
+      "id": "hastenbeck-allied",
+      "nationId": "british-1700",
+      "name": "The Army of Observation",
+      "side": "Allied",
+      "summary": "Cumberland's army of Hanoverians, Hessians and Brunswickers, raised to defend George II's electorate, drawn up behind the Hamelner Bach between the Weser and the wooded Obensburg, with its grenadiers holding batteries forward of the line. Its left held, and the Hereditary Prince of Brunswick retook the batteries; but when Chevert's columns came over the wooded heights on its flank, Cumberland ordered the retreat.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from the Project Seven Years War's order of battle, after the German General Staff's history.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs it), and the book's own for Frederick.",
+        "One unit to about two battalions (most German regiments had one), or to four to six squadrons. About one unit of guns to each of the army's batteries.",
+        "The book has Allied Infantry and Dragoons stand for the Hanoverians, Hessians and Brunswickers (p. 25): their grenadier battalions take the Grenadiers upgrade, the Hanoverian Jäger are British Light Infantry, and Allied Dragoons stand for all their horse, which the list has no other template for. There were no British troops: the list's shares of British units can't be met.",
+        "The order of battle gives 48 battalions, 45 squadrons, five companies of Jäger and 42 heavy guns and howitzers in four batteries; about a third of the army was out on detachment, at Afferde, on the Schecken, along the Weser and in Hameln, and isn't here.",
+        "The British list needs one commander at 7: Cumberland, who retreated with the battle half won and signed away his army at Klosterzeven."
+      ],
+      "portrait": {
+        "src": "/portraits/william-augustus-duke-of-cumberland-by-sir-joshua-reynolds-250.jpg",
+        "title": "Prince William, Duke of Cumberland",
+        "artist": "Joshua Reynolds",
+        "page": "https://commons.wikimedia.org/wiki/File:William_Augustus%2C_Duke_of_Cumberland_by_Sir_Joshua_Reynolds.jpg",
+        "focus": "50% 20%",
+        "date": "c. 1759"
+      },
+      "command": [
+        {
+          "unit": "lkb-cinc",
+          "variant": "Poor Commander (Staff Rating 7)",
+          "name": "Prince William, Duke of Cumberland"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkb-brigade",
+          "name": "Zastrow's Right",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant-General von Zastrow"
+          },
+          "units": [
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Druchtleben and Knesebeck"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Scheither and the Bückeburg Battalion"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Sachsen-Gotha and Stolzenberg"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Post"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Jung-Zastrow and Diepenbroick"
+            },
+            {
+              "unit": "lkb-artillery",
+              "name": "Hanoverian batteries on the right"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "The Hanoverian Horse",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major-General von Dachenhausen"
+          },
+          "units": [
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Busche and Breidenbach Dragoons"
+            },
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Leibgarde, Grenadiers zu Pferde and Dachenhausen Dragoons"
+            },
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Hammerstein and Schollen"
+            },
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Reden and Gilten"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "Wutginau's Hessians",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant-General von Wutginau"
+          },
+          "units": [
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Hessian Leib-Regiment and Prinz Karl"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Prinz von Anhalt and Fürstenberg"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Kanitz and Hanau"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Haudring and Prinz Ysenburg"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Mansbach and Erbprinz"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Hessian Grenadier-Regiment",
+              "options": [
+                "grenadiers-allied-infantry"
+              ]
+            },
+            {
+              "unit": "lkb-artillery",
+              "name": "The battery north of Hastenbeck"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "The Hessian Horse",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major-General von Einsiedel"
+          },
+          "units": [
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Hessian Leib-Regiment, Miltitz and Ysenburg"
+            },
+            {
+              "unit": "lkb-allied-dragoons",
+              "name": "Prinz Wilhelm and the Leib-Dragoner"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "Imhoff's Brunswickers",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant-General von Imhoff"
+          },
+          "units": [
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Brunswick Behr"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Brunswick Leib-Regiment"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Brunswick Imhoff"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Brunswick Zastrow"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Hanoverian Brunck and Block"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "Kielmansegg's Hanoverians",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major-General von Kielmansegg"
+          },
+          "units": [
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Kielmansegg and Oberg"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Hanoverian Garde"
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Wangenheim and Hodenberg"
+            }
+          ]
+        },
+        {
+          "type": "lkb-brigade",
+          "name": "The Grenadiers by the Batteries",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major-General von Hardenberg"
+          },
+          "units": [
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Hanoverian Grenadiers",
+              "options": [
+                "grenadiers-allied-infantry"
+              ]
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Hessian and Brunswick Grenadiers",
+              "options": [
+                "grenadiers-allied-infantry"
+              ]
+            },
+            {
+              "unit": "lkb-allied-infantry",
+              "name": "Schulenburg's Brunswick, Hessian and Hanoverian Grenadiers",
+              "options": [
+                "grenadiers-allied-infantry"
+              ]
+            },
+            {
+              "unit": "lkb-artillery",
+              "name": "The battery east of Hastenbeck"
+            },
+            {
+              "unit": "lkb-artillery",
+              "name": "The battery below the Obensburg"
+            },
+            {
+              "unit": "lkb-light-infantry",
+              "name": "Freytag's Jäger on the Obensburg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hastenbeck-french",
+      "nationId": "french-1700",
+      "name": "D'Estrées's Army",
+      "side": "French",
+      "summary": "The French army of 60,000 that had crossed the Weser to invade Hanover: d'Estrées pinned Cumberland's front with his centre and left while Chevert led four brigades and the light troops on a long march through the woods to come down on the allied left from the Obensburg. A counter-attack retook the batteries and threw d'Estrées into doubt, but by then Cumberland was already marching away.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from the Project Seven Years War's order of battle, after the German General Staff's history.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs it), and the book's own for Frederick.",
+        "One unit to two battalions, or to about six squadrons (French regiments of horse had two). About one unit of guns to fifteen heavy pieces.",
+        "The Swiss, German, Palatine and Swedish regiments are Foreign Infantry, as are the Austrian battalions with the army. The volunteer companies are French Light Infantry, the Carabiniers Gendarmerie, the other horse French Line Cavalry.",
+        "The order of battle gives 84 battalions, 83 squadrons and 68 heavy guns and eight howitzers, with 84 battalion guns. Two of the cavalry brigades' regiments aren't known, and its generals are partly guessed.",
+        "Chevert, whose flank march won the battle, is rated 8 with Broglie and Contades; the French list needs two commanders at 7."
+      ],
+      "portrait": {
+        "src": "/portraits/louis-charles-cesar-le-tellier-250.jpg",
+        "title": "Louis Charles César Le Tellier, Duc d'Estrées",
+        "artist": "Louis-Michel van Loo",
+        "page": "https://commons.wikimedia.org/wiki/File:Louis_Charles_C%C3%A9sar_Le_Tellier.jpg",
+        "focus": "50% 22%",
+        "date": "1759"
+      },
+      "command": [
+        {
+          "unit": "lkf-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Duc d'Estrées"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkf-brigade",
+          "name": "Chevert's Flank March",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant-General de Chevert"
+          },
+          "units": [
+            {
+              "unit": "lkf-light-infantry",
+              "name": "Volontaires du Hainaut and de Flandre"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Converged grenadiers"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Picardie brigade (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Picardie brigade (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Navarre brigade (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Navarre brigade (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "La Marine brigade (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "La Marine brigade (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Eu"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Enghien"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "D'Armentières's Right",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Marquis d'Armentières"
+          },
+          "units": [
+            {
+              "unit": "lkf-foreign",
+              "name": "The Austrian battalions: de Ligne and Sachsen-Gotha"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Belzunce brigade (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Belzunce brigade (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "La Couronne"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Conty"
+            },
+            {
+              "unit": "lkf-foreign",
+              "name": "Alsace"
+            },
+            {
+              "unit": "lkf-foreign",
+              "name": "Alsace and Saint-Germain"
+            },
+            {
+              "unit": "lkf-dragoons",
+              "name": "Colonel Général and Mestre de Camp Général Dragoons, dismounted"
+            },
+            {
+              "unit": "lkf-dragoons",
+              "name": "Orléans Dragoons, dismounted"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "Contades's Centre",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Marquis de Contades"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "Mailly brigade (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Mailly brigade (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Lyonnais and La Roche Aymon"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Vaubécourt and Condé"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Orléans and Chartres"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The Reserve",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "M. d'Anlézy"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "Champagne brigade (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Champagne brigade (2)"
+            },
+            {
+              "unit": "lkf-foreign",
+              "name": "Reding (Swiss)"
+            },
+            {
+              "unit": "lkf-foreign",
+              "name": "Salis de Mayenfeld (Swiss)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "Broglie's Left",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Duc de Broglie"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "Du Roi brigade (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Du Roi brigade (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Grenadiers Royaux de Solar"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Grenadiers de France (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Grenadiers de France (2)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "Souvré's Germans",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "M. de Souvré"
+          },
+          "units": [
+            {
+              "unit": "lkf-foreign",
+              "name": "Palatine Osten"
+            },
+            {
+              "unit": "lkf-foreign",
+              "name": "Palatine Prinz Karl von Zweibrücken"
+            },
+            {
+              "unit": "lkf-foreign",
+              "name": "Palatine Preysing"
+            },
+            {
+              "unit": "lkf-foreign",
+              "name": "Palatine Baaden"
+            },
+            {
+              "unit": "lkf-foreign",
+              "name": "Palatine Prinz Birkenfeld"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Poitou"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Provence"
+            },
+            {
+              "unit": "lkf-foreign",
+              "name": "Royal Suédois"
+            },
+            {
+              "unit": "lkf-foreign",
+              "name": "Royal Bavière"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "Orléans's Horse",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Duc d'Orléans"
+          },
+          "units": [
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Colonel Général and Clermont-Tonnerre"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Dauphin, Moustiers and Talleyrand"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Cuirassiers du Roy, with two more regiments",
+              "options": [
+                "cuirassiers-du-roi-line-cavalry"
+              ]
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Commissaire Général, Bellefonds and Aquitaine"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Bourgogne and Bourbon-Busset"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Royal Roussillon, Saluces and Fumel"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "Brissac's Horse",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Duc de Brissac"
+          },
+          "units": [
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Royal Cravate, Noailles and Charost"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Mestre de Camp Général, with two more regiments"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Royal-Pologne, Harcourt and Henrichemont"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Du Roy, Rochefoucauld-Langeac and Condé"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "Poyanne's Reserve",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Marquis de Poyanne"
+          },
+          "units": [
+            {
+              "unit": "lkf-gendarmerie",
+              "name": "Royal-Carabiniers"
+            },
+            {
+              "unit": "lkf-hussars",
+              "name": "Bercheny Hussars"
+            },
+            {
+              "unit": "lkf-hussars",
+              "name": "Polleresky Hussars"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "Vallière's Guns",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "M. de Vallière"
+          },
+          "units": [
+            {
+              "unit": "lkf-artillery",
+              "name": "Heavy guns (1)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "Heavy guns (2)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "Heavy guns (3)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "Heavy guns (4)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "Heavy guns (5)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,599 @@
+{
+  "id": "rossbach",
+  "name": "Rossbach",
+  "date": "5 November 1757",
+  "campaign": "seven-years-war",
+  "art": {
+    "src": "/art/schlacht-bei-rossbach-960.jpg",
+    "title": "The Battle of Rossbach",
+    "artist": "unknown",
+    "date": "c. 1757",
+    "page": "https://commons.wikimedia.org/wiki/File:Schlacht_bei_Ro%C3%9Fbach.jpg"
+  },
+  "sides": {
+    "Prussian": {
+      "commander": "Frederick II",
+      "portrait": {
+        "src": "/portraits/friedrich-der-gro-e-johann-georg-ziesenis-google-cultural-institute-cropped-2-250.jpg",
+        "title": "Frederick II, King in Prussia",
+        "artist": "Johann Georg Ziesenis",
+        "page": "https://commons.wikimedia.org/wiki/File:Friedrich_der_Gro%C3%9Fe_-_Johann_Georg_Ziesenis_-_Google_Cultural_Institute_%28cropped_2%29.jpg",
+        "focus": "50% 18%",
+        "date": "1763"
+      }
+    },
+    "Franco-Imperial": {
+      "commander": "Prince of Hildburghausen",
+      "portrait": {
+        "src": "/portraits/prinz-von-sachsen-hildburghausen-250.jpg",
+        "title": "Prince Joseph Frederick of Saxe-Hildburghausen",
+        "artist": "Johann Valentin Tischbein",
+        "page": "https://commons.wikimedia.org/wiki/File:Prinz-von-Sachsen-Hildburghausen.jpg",
+        "focus": "50% 20%"
+      }
+    }
+  },
+  "summary": "With the Austrians invading Silesia and the Swedes in Pomerania, Frederick turned west against the French and the Empire's army advancing into Saxony. They outnumbered him two to one and set out to march round his left; he hid his army behind the Janus Hill and struck their columns on the march, Seydlitz's cavalry first, then seven battalions of foot. In an hour and a half the allied army was routed for some 550 Prussian casualties, and the French never fought Frederick again.",
+  "sources": [
+    {
+      "label": "Project Seven Years War: Battle of Rossbach (order of battle)",
+      "url": "https://www.kronoskaf.com/syw/index.php?title=1757-11-05_-_Battle_of_Rossbach"
+    },
+    {
+      "label": "Battle of Rossbach (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Rossbach"
+    }
+  ],
+  "forces": [
+    {
+      "id": "rossbach-prussian",
+      "nationId": "prussian-1740",
+      "name": "Frederick's Army",
+      "side": "Prussian",
+      "summary": "The 22,000 men with whom Frederick had marched west to deal with the French and the Empire's army, camped below the Janus Hill at Bedra. When the allies marched round his left to cut him off, he broke camp, hid his army behind the hill, and Seydlitz's cuirassiers came over it into the heads of their columns; seven Prussian battalions, firing a few volleys, finished it in an hour and a half.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from the Project Seven Years War's order of battle, after the German General Staff's history.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs it), and the book's own for Frederick.",
+        "One unit to each regiment of foot (two battalions, three for a few), each grenadier battalion, and each regiment of horse (five or six squadrons; ten-squadron regiments of dragoons and hussars count as one or two, as they fought). Single battalions brigaded together are one unit. About one unit of guns to fifteen heavy pieces: battalion guns aren't counted.",
+        "Grenadier battalions, of the grenadier companies of two regiments, are Prussian Infantry: the list has no grenadiers. The Garde du Corps, Gens d'Armes and Leib-Carabiniers are Prussian Cuirassiers like the line regiments. Platoon Firing and the Crack upgrade are left to the player: the list allows them, not every regiment earned them.",
+        "The order of battle gives 27 battalions, 45 squadrons and 22 heavy guns in Moller's battery, with 56 battalion guns. Mayr's free battalion and seven squadrons of hussars, watching the French between Schortau and Leiha, aren't here.",
+        "The Prussian list allows Cuirassiers up to a tenth of the army; Frederick's armies had far more, and all are here.",
+        "Seydlitz, a major-general of 36 put over the heads of his seniors to command the horse, is the one commander at 9 the list allows besides Frederick."
+      ],
+      "portrait": {
+        "src": "/portraits/friedrich-der-gro-e-johann-georg-ziesenis-google-cultural-institute-cropped-2-250.jpg",
+        "title": "Frederick II, King in Prussia",
+        "artist": "Johann Georg Ziesenis",
+        "page": "https://commons.wikimedia.org/wiki/File:Friedrich_der_Gro%C3%9Fe_-_Johann_Georg_Ziesenis_-_Google_Cultural_Institute_%28cropped_2%29.jpg",
+        "focus": "50% 18%",
+        "date": "1763"
+      },
+      "flag": "/flags/prussia.png",
+      "command": [
+        {
+          "unit": "lkp-cinc",
+          "variant": "Frederick the Great (Staff Rating 9)",
+          "name": "Frederick II"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkp-brigade",
+          "name": "Seydlitz's Horse",
+          "commander": {
+            "variant": "Excellent Commander (Staff Rating 9)",
+            "name": "Major-General von Seydlitz"
+          },
+          "units": [
+            {
+              "unit": "lkp-dragoons",
+              "name": "Dragoon Regiment Meinicke"
+            },
+            {
+              "unit": "lkp-dragoons",
+              "name": "Dragoon Regiment Czettritz"
+            },
+            {
+              "unit": "lkp-cuirassiers",
+              "name": "Leibregiment zu Pferde"
+            },
+            {
+              "unit": "lkp-cuirassiers",
+              "name": "Garde du Corps"
+            },
+            {
+              "unit": "lkp-cuirassiers",
+              "name": "Gens d'Armes"
+            },
+            {
+              "unit": "lkp-cuirassiers",
+              "name": "Cuirassier Regiment Rochow"
+            },
+            {
+              "unit": "lkp-cuirassiers",
+              "name": "Cuirassier Regiment Driesen"
+            },
+            {
+              "unit": "lkp-hussars",
+              "name": "Székely Hussars"
+            }
+          ]
+        },
+        {
+          "type": "lkp-brigade",
+          "name": "Ferdinand of Brunswick's Right",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Prince Ferdinand of Brunswick"
+          },
+          "units": [
+            {
+              "unit": "lkp-infantry",
+              "name": "Grenadier Battalion Wedell"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Grenadier Battalion Kremzow"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Grenadier Battalion Ramin"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Markgraf Karl"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Meyerinck"
+            },
+            {
+              "unit": "lkp-guards",
+              "name": "II. and III./Garde"
+            },
+            {
+              "unit": "lkp-guards",
+              "name": "Grenadier Garde Battalion Retzow"
+            }
+          ]
+        },
+        {
+          "type": "lkp-brigade",
+          "name": "Forcade's Second Line",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant-General von Forcade"
+          },
+          "units": [
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Winterfeldt"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Goltz"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "I./Hülsen and Grenadier Battalion Finck"
+            }
+          ]
+        },
+        {
+          "type": "lkp-brigade",
+          "name": "Prince Henry's Left",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Prince Henry of Prussia"
+          },
+          "units": [
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Itzenplitz"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Forcade"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Kleist"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Alt-Braunschweig"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Grenadier Battalion Jung-Billerbeck"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Grenadier Battalion Lubath"
+            }
+          ]
+        },
+        {
+          "type": "lkp-brigade",
+          "name": "Moller's Battery",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant-Colonel Moller"
+          },
+          "units": [
+            {
+              "unit": "lkp-artillery",
+              "name": "Moller's battery on the Janus Hill (1)"
+            },
+            {
+              "unit": "lkp-artillery",
+              "name": "Moller's battery on the Janus Hill (2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rossbach-french",
+      "nationId": "french-1700",
+      "name": "Soubise's French",
+      "side": "Franco-Imperial",
+      "summary": "The French corps of 30,000 sent to join the Empire's army, marching in three columns round the Prussian left in the belief that Frederick was retreating. Seydlitz's horse fell on its leading cavalry before it could form; its infantry, still in column, took the Prussian volleys and broke, and only Saint-Germain's detachment on the Schortau heights kept its order.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from the Project Seven Years War's order of battle, after the German General Staff's history.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs it), and the book's own for Frederick.",
+        "One unit to two battalions, or to about six squadrons (French regiments of horse had two). About one unit of guns to fifteen heavy pieces.",
+        "The Swiss, German, Palatine and Swedish regiments are Foreign Infantry, as are the Austrian battalions with the army. The volunteer companies are French Light Infantry, the Carabiniers Gendarmerie, the other horse French Line Cavalry.",
+        "The order of battle gives 48 French battalions, 40 squadrons and 33 guns. The hussars scouting ahead of the columns aren't here.",
+        "The Swiss and German regiments are far more than the list's fifth of the army."
+      ],
+      "portrait": {
+        "src": "/portraits/charles-de-rohan-prince-of-soubise-marshal-of-france-versailles-mv-1098-250.jpg",
+        "title": "Charles de Rohan, Prince of Soubise, Marshal of France",
+        "artist": "unknown",
+        "page": "https://commons.wikimedia.org/wiki/File:Charles_de_Rohan%2C_Prince_of_Soubise%2C_Marshal_of_France_-_Versailles_MV_1098.jpg",
+        "focus": "50% 16%"
+      },
+      "flag": "/flags/france-bourbon.svg",
+      "command": [
+        {
+          "unit": "lkf-cinc",
+          "variant": "Poor Commander (Staff Rating 7)",
+          "name": "Prince of Soubise"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkf-brigade",
+          "name": "Poulpry's Horse",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Marquis de Poulpry"
+          },
+          "units": [
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Penthièvre, Saluces and Bussy-Lameth"
+            },
+            {
+              "unit": "lkf-dragoons",
+              "name": "Apchon Dragoons"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "Montboisier's Foot",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Comte de Montboisier"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "Piémont brigade (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Piémont brigade (2)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "La Viefville Saint-Chamond"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Cossé Brissac"
+            },
+            {
+              "unit": "lkf-foreign",
+              "name": "Royal Deux-Ponts"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "I./Royal Roussillon"
+            },
+            {
+              "unit": "lkf-foreign",
+              "name": "Reding (Swiss)"
+            },
+            {
+              "unit": "lkf-foreign",
+              "name": "Planta (Swiss)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "Lorges's Foot",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Comte de Lorges"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "Mailly brigade (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Mailly brigade (2)"
+            },
+            {
+              "unit": "lkf-foreign",
+              "name": "La Marck"
+            },
+            {
+              "unit": "lkf-foreign",
+              "name": "Royal-Pologne and Saint-Germain"
+            },
+            {
+              "unit": "lkf-foreign",
+              "name": "Castellas (Swiss)"
+            },
+            {
+              "unit": "lkf-foreign",
+              "name": "Salis de Mayenfeld (Swiss)"
+            },
+            {
+              "unit": "lkf-foreign",
+              "name": "Wittmer (Swiss)"
+            },
+            {
+              "unit": "lkf-foreign",
+              "name": "Diesbach (Swiss)"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "Broglie's Reserve",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Duc de Broglie"
+          },
+          "units": [
+            {
+              "unit": "lkf-infantry",
+              "name": "Poitou"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Provence"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Rohan-Montbazon"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Beauvoisis"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "Mailly's Horse",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Comte de Mailly"
+          },
+          "units": [
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "La Reine, Bourbon-Busset and Fitz-James"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Beauvilliers, the Volontaires Liégeois and Bourbon"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Lusignan and Descars"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "Saint-Germain's Corps",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Comte de Saint-Germain"
+          },
+          "units": [
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Condé, Bezons and Lastic de Saint-Jal"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Condé"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "Touraine"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "La Marine brigade (1)"
+            },
+            {
+              "unit": "lkf-infantry",
+              "name": "La Marine brigade (2)"
+            },
+            {
+              "unit": "lkf-line-cavalry",
+              "name": "Grammont, Montcalm and Poly Saint-Thiébault"
+            }
+          ]
+        },
+        {
+          "type": "lkf-brigade",
+          "name": "The Guns",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkf-artillery",
+              "name": "Aumale's battalion of the Corps Royal (1)"
+            },
+            {
+              "unit": "lkf-artillery",
+              "name": "Aumale's battalion of the Corps Royal (2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rossbach-imperial",
+      "nationId": "austrian-1700",
+      "name": "Hildburghausen's Reichsarmee",
+      "side": "Franco-Imperial",
+      "summary": "The army of the Holy Roman Empire, raised from the contingents of its circles, with two Austrian cuirassier regiments and Loudon's grenzer: its horse rode with the French at the head of the march and were swept away with them, and its infantry, many of them Protestants with little stomach for fighting Frederick, mostly ran without firing.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from the Project Seven Years War's order of battle, after the German General Staff's history.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs it), and the book's own for Frederick.",
+        "One unit to each regiment of foot (two battalions, three for a few), each grenadier battalion, and each regiment of horse (five or six squadrons; ten-squadron regiments of dragoons and hussars count as one or two, as they fought). Single battalions brigaded together are one unit. About one unit of guns to fifteen heavy pieces: battalion guns aren't counted.",
+        "The Empire's regiments are Austrian Regular Infantry with the list's Reichsarmee upgrade, Untested; its horse Cuirassiers and Dragoons as they were. Loudon's grenzer are Austrian Light Infantry.",
+        "The order of battle gives 14 Imperial battalions and 42 squadrons, with 12 guns. Many more of the Empire's regiments and its grenadier companies were out on detachment, at Freyburg, Kösen and elsewhere, and aren't here.",
+        "Bretlach and Loudon, a colonel who would soon be one of Austria's best generals, are the Austrian commanders rated 8."
+      ],
+      "portrait": {
+        "src": "/portraits/prinz-von-sachsen-hildburghausen-250.jpg",
+        "title": "Prince Joseph Frederick of Saxe-Hildburghausen",
+        "artist": "Johann Valentin Tischbein",
+        "page": "https://commons.wikimedia.org/wiki/File:Prinz-von-Sachsen-Hildburghausen.jpg",
+        "focus": "50% 20%"
+      },
+      "flag": "/flags/reichsadler.svg",
+      "command": [
+        {
+          "unit": "lka-cinc",
+          "variant": "Poor Commander (Staff Rating 7)",
+          "name": "Prince of Hildburghausen"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lka-brigade",
+          "name": "The Austrian and Imperial Horse",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant-General Baron Bretlach"
+          },
+          "units": [
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Bretlach Cuirassiers"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Trautmansdorf Cuirassiers"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Hatzfeld Carabiniers and Hohenzollern Cuirassiers"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Brandenburg-Bayreuth Cuirassiers"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Württemberg and Brandenburg-Ansbach Dragoons"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "The Imperial Infantry",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Prince of Hessen-Darmstadt"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Blau Würzburg and Hessen-Darmstadt",
+              "options": [
+                "reichsarmee-untested-infantry"
+              ]
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Varell",
+              "options": [
+                "reichsarmee-untested-infantry"
+              ]
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Kurtrier",
+              "options": [
+                "reichsarmee-untested-infantry"
+              ]
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Cronegk",
+              "options": [
+                "reichsarmee-untested-infantry"
+              ]
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Ferntheil",
+              "options": [
+                "reichsarmee-untested-infantry"
+              ]
+            },
+            {
+              "unit": "lka-artillery",
+              "name": "Imperial guns"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "Loudon's Corps",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Colonel Loudon"
+          },
+          "units": [
+            {
+              "unit": "lka-light-infantry",
+              "name": "Grenzer"
+            },
+            {
+              "unit": "lka-hussars",
+              "name": "Hussars, probably Splényi's"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

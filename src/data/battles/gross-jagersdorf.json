@@ -1,0 +1,548 @@
+{
+  "id": "gross-jagersdorf",
+  "name": "Gross-Jägersdorf",
+  "date": "30 August 1757",
+  "campaign": "seven-years-war",
+  "art": {
+    "src": "/art/battle-gross-egersdorf-960.jpg",
+    "title": "The Battle of Gross-Jägersdorf",
+    "artist": "Alexander von Kotzebue",
+    "page": "https://commons.wikimedia.org/wiki/File:Battle_Gross-Egersdorf.jpg"
+  },
+  "sides": {
+    "Prussian": {
+      "commander": "Hans von Lehwaldt",
+      "portrait": {
+        "src": "/portraits/johann-von-lewaldt-rsao-250.jpg",
+        "title": "Field Marshal Hans von Lehwaldt",
+        "artist": "Leonhard Schorer",
+        "page": "https://commons.wikimedia.org/wiki/File:Johann_von_Lewaldt_RSAO.png",
+        "focus": "50% 20%"
+      }
+    },
+    "Russian": {
+      "commander": "Count Apraksin",
+      "portrait": {
+        "src": "/portraits/stepaapraxin-250.jpg",
+        "title": "Field Marshal Stepan Fyodorovich Apraksin",
+        "artist": "unknown",
+        "page": "https://commons.wikimedia.org/wiki/File:Stepaapraxin.jpg",
+        "focus": "50% 16%"
+      }
+    }
+  },
+  "summary": "Russia's first blow of the war fell on East Prussia, which Lehwaldt was left to defend with 25,000 men against Apraksin's 55,000. He attacked in the fog as the Russians came out of the Norkitten wood, and his right drove deep into their vanguard; but the Russian infantry stood and fought, and Rumyantsev's reserve came through the wood onto his flank. Lehwaldt withdrew in good order, and Apraksin, rather than follow up his victory, marched back to Russia.",
+  "sources": [
+    {
+      "label": "Project Seven Years War: Battle of Gross-Jägersdorf (order of battle)",
+      "url": "https://www.kronoskaf.com/syw/index.php?title=1757-08-30_-_Battle_of_Gross-Jägersdorf"
+    },
+    {
+      "label": "Battle of Gross-Jägersdorf (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Gross-Jägersdorf"
+    }
+  ],
+  "forces": [
+    {
+      "id": "gross-jagersdorf-prussian",
+      "nationId": "prussian-1740",
+      "name": "Lehwaldt's Army",
+      "side": "Prussian",
+      "summary": "The 24,700 men left to defend East Prussia, a third of them in garrison regiments, who attacked a Russian army twice their size in the early-morning fog as it was coming out of the Norkitten wood. The Prussian right drove deep into the Russian vanguard, until Rumyantsev's regiments came through the wood on its flank; Lehwaldt drew off with his army intact.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from the Project Seven Years War's order of battle, after the German General Staff's history.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs it), and the book's own for Frederick.",
+        "One unit to each regiment of foot (two battalions, three for a few), each grenadier battalion, and each regiment of horse (five or six squadrons; ten-squadron regiments of dragoons and hussars count as one or two, as they fought). Single battalions brigaded together are one unit. About one unit of guns to fifteen heavy pieces: battalion guns aren't counted.",
+        "The grenadier battalions are Prussian Infantry: the list has no grenadiers. The garrison regiments, of four battalions each, are Prussian Garrison Infantry, two units to a regiment.",
+        "The order of battle gives 22 battalions, 50 squadrons and 20 heavy guns, with 35 battalion guns."
+      ],
+      "portrait": {
+        "src": "/portraits/johann-von-lewaldt-rsao-250.jpg",
+        "title": "Field Marshal Hans von Lehwaldt",
+        "artist": "Leonhard Schorer",
+        "page": "https://commons.wikimedia.org/wiki/File:Johann_von_Lewaldt_RSAO.png",
+        "focus": "50% 20%"
+      },
+      "flag": "/flags/prussia.png",
+      "command": [
+        {
+          "unit": "lkp-cinc",
+          "variant": "Average Commander (Staff Rating 8)",
+          "name": "Hans von Lehwaldt"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkp-brigade",
+          "name": "Holstein's Horse",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Duke of Holstein-Gottorp"
+          },
+          "units": [
+            {
+              "unit": "lkp-dragoons",
+              "name": "Dragoon Regiment Holstein-Gottorp"
+            },
+            {
+              "unit": "lkp-dragoons",
+              "name": "II./Schorlemmer Dragoons"
+            },
+            {
+              "unit": "lkp-hussars",
+              "name": "Ruesch \"Black\" Hussars"
+            }
+          ]
+        },
+        {
+          "type": "lkp-brigade",
+          "name": "Kanitz's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant-General von Kanitz"
+          },
+          "units": [
+            {
+              "unit": "lkp-infantry",
+              "name": "Grenadier Battalion Gohr"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Lehwaldt"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Kalnein"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Kanitz"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Grenadier Battalion Lossau"
+            }
+          ]
+        },
+        {
+          "type": "lkp-brigade",
+          "name": "Dohna's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant-General Count Dohna"
+          },
+          "units": [
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Below"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Dohna"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Grenadier Battalion Polentz"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Grenadier Battalion Manstein"
+            }
+          ]
+        },
+        {
+          "type": "lkp-brigade",
+          "name": "Kalnein's Garrison Regiments",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant-General von Kalnein"
+          },
+          "units": [
+            {
+              "unit": "lkp-garrison",
+              "name": "Garrison Regiment Sydow (1)"
+            },
+            {
+              "unit": "lkp-garrison",
+              "name": "Garrison Regiment Sydow (2)"
+            },
+            {
+              "unit": "lkp-garrison",
+              "name": "Garrison Regiment Manteuffel (1)"
+            },
+            {
+              "unit": "lkp-garrison",
+              "name": "Garrison Regiment Manteuffel (2)"
+            }
+          ]
+        },
+        {
+          "type": "lkp-brigade",
+          "name": "Schorlemmer's Horse",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant-General von Schorlemmer"
+          },
+          "units": [
+            {
+              "unit": "lkp-dragoons",
+              "name": "Dragoon Regiment Alt-Platen"
+            },
+            {
+              "unit": "lkp-dragoons",
+              "name": "Dragoon Regiment Plettenberg"
+            },
+            {
+              "unit": "lkp-dragoons",
+              "name": "I./Schorlemmer Dragoons"
+            },
+            {
+              "unit": "lkp-dragoons",
+              "name": "Dragoon Regiment Finckenstein"
+            },
+            {
+              "unit": "lkp-hussars",
+              "name": "Malachowski \"Yellow\" Hussars"
+            }
+          ]
+        },
+        {
+          "type": "lkp-brigade",
+          "name": "The Guns",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkp-artillery",
+              "name": "Heavy guns (1)"
+            },
+            {
+              "unit": "lkp-artillery",
+              "name": "Heavy guns (2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gross-jagersdorf-russian",
+      "nationId": "russian-1700",
+      "name": "Apraksin's Army",
+      "side": "Russian",
+      "summary": "The Russian army of 55,000 that had invaded East Prussia, caught in the fog filing out of the Norkitten wood and across the Pregel with its baggage. Its vanguard, still forming, was badly mauled and Lopukhin mortally wounded at the head of his division; but the infantry stood, the guns tore the Prussian lines, and Rumyantsev's reserve brigade came through the wood to turn the battle.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from the Project Seven Years War's order of battle, after the German General Staff's history.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs it), and the book's own for Frederick.",
+        "One unit to each regiment of foot (two battalions, three for a few), each grenadier battalion, and each regiment of horse (five or six squadrons; ten-squadron regiments of dragoons and hussars count as one or two, as they fought). Single battalions brigaded together are one unit. About one unit of guns to fifteen heavy pieces: battalion guns aren't counted.",
+        "Each Russian regiment of three battalions, with its two grenadier companies, is one unit. Horse grenadiers are Dragoons, the hussars, Cossacks and Kalmyks Cossacks/Hussars. Shuvalov's secret howitzers and the unicorns are with the guns.",
+        "The order of battle gives 89 battalions and 40 grenadier companies, 41 squadrons, some 7,000 Cossacks and Kalmyks, and 109 field guns, howitzers and unicorns, with 154 battalion guns. The 2nd Grenadiers, guarding headquarters, aren't here.",
+        "The Cossacks are far more than the list's tenth of the army.",
+        "The Russian list needs one commander at 7 and one at 6, and allows no more than two at 8: Rumyantsev, whose regiments came through the wood to decide the battle, and Lieven of the vanguard.",
+        "The ratings are ours: Sibilsky of the vanguard's horse is the list's commander at 6, and Apraksin, who won and then marched back to Russia, is 7 with the division commanders."
+      ],
+      "portrait": {
+        "src": "/portraits/stepaapraxin-250.jpg",
+        "title": "Field Marshal Stepan Fyodorovich Apraksin",
+        "artist": "unknown",
+        "page": "https://commons.wikimedia.org/wiki/File:Stepaapraxin.jpg",
+        "focus": "50% 16%"
+      },
+      "flag": "/flags/russia.svg",
+      "command": [
+        {
+          "unit": "lkr-cinc",
+          "variant": "Poor Commander (Staff Rating 7)",
+          "name": "Count Apraksin"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkr-brigade",
+          "name": "Lieven's Vanguard",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant-General Wilhelm von Lieven"
+          },
+          "units": [
+            {
+              "unit": "lkr-infantry",
+              "name": "Pskovskiy"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Arkhangelogorodskiy"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Belozerskiy"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Butyrskiy"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Apsheronskiy"
+            },
+            {
+              "unit": "lkr-artillery",
+              "name": "The vanguard's guns and Shuvalov howitzers (1)"
+            },
+            {
+              "unit": "lkr-artillery",
+              "name": "The vanguard's guns and Shuvalov howitzers (2)"
+            }
+          ]
+        },
+        {
+          "type": "lkr-brigade",
+          "name": "Sibilsky's Horse",
+          "commander": {
+            "variant": "Idiot Commander (Staff Rating 6)",
+            "name": "General Sibilsky"
+          },
+          "units": [
+            {
+              "unit": "lkr-dragoons",
+              "name": "Tobolskiy and Tverskiy Dragoons"
+            },
+            {
+              "unit": "lkr-cuirassiers",
+              "name": "Kazanskiy, Kievskiy and Novotroitskiy Cuirassiers"
+            },
+            {
+              "unit": "lkr-dragoons",
+              "name": "Kargopolskiy and Narvskiy Horse Grenadiers"
+            },
+            {
+              "unit": "lkr-dragoons",
+              "name": "Ryazanskiy Horse Grenadiers"
+            },
+            {
+              "unit": "lkr-cossacks",
+              "name": "Gruzinskiy, Moldavskiy and Novoserbskiy Hussars"
+            }
+          ]
+        },
+        {
+          "type": "lkr-brigade",
+          "name": "The Cossacks",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Brigadier Krasnoshchekov"
+          },
+          "units": [
+            {
+              "unit": "lkr-cossacks",
+              "name": "Don Cossacks of the Old Command"
+            },
+            {
+              "unit": "lkr-cossacks",
+              "name": "Don Cossacks of the New Command"
+            },
+            {
+              "unit": "lkr-cossacks",
+              "name": "Slobodian and Ukrainian Cossacks"
+            },
+            {
+              "unit": "lkr-cossacks",
+              "name": "Kalmyks of the Volga"
+            }
+          ]
+        },
+        {
+          "type": "lkr-brigade",
+          "name": "Lopukhin's Division",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "General-in-Chief Lopukhin"
+          },
+          "units": [
+            {
+              "unit": "lkr-infantry",
+              "name": "Rostovskiy"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "2nd Moskovskiy"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Vyborgskiy"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Shlisselburgskiy"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Kazanskiy"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Sankt-Peterburgskiy"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Combined Grenadier Regiment"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Narvskiy"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Kievskiy"
+            }
+          ]
+        },
+        {
+          "type": "lkr-brigade",
+          "name": "Browne's Division",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "General-in-Chief Browne"
+          },
+          "units": [
+            {
+              "unit": "lkr-infantry",
+              "name": "Vologodskiy"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Suzdalskiy"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Uglitskiy"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Azovskiy"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Sibirskiy"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Nevskiy"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Ladozhskiy"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "3rd Grenadier Regiment"
+            }
+          ]
+        },
+        {
+          "type": "lkr-brigade",
+          "name": "Fermor's Division",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "General-in-Chief Fermor"
+          },
+          "units": [
+            {
+              "unit": "lkr-infantry",
+              "name": "Combined Grenadier Regiment"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Chernigovskiy"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Muromskiy"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Viatskiy"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "1st Grenadier Regiment"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Nizhegorodskiy"
+            }
+          ]
+        },
+        {
+          "type": "lkr-brigade",
+          "name": "Rumyantsev's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major-General Rumyantsev"
+          },
+          "units": [
+            {
+              "unit": "lkr-infantry",
+              "name": "Troitskiy"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Voronezhskiy"
+            },
+            {
+              "unit": "lkr-infantry",
+              "name": "Novgorodskiy"
+            }
+          ]
+        },
+        {
+          "type": "lkr-brigade",
+          "name": "The Rearguard Horse",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lkr-cossacks",
+              "name": "Chuguevskiy Cossacks"
+            },
+            {
+              "unit": "lkr-cossacks",
+              "name": "Serbskiy and Vengerskiy Hussars"
+            },
+            {
+              "unit": "lkr-dragoons",
+              "name": "Nizhegorodskiy Dragoons, Rizhskiy Horse Grenadiers and a squadron of Cuirassiers"
+            }
+          ]
+        },
+        {
+          "type": "lkr-brigade",
+          "name": "Tolstoy's Guns",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Lieutenant-General Tolstoy"
+          },
+          "units": [
+            {
+              "unit": "lkr-artillery",
+              "name": "Field guns from Riga (1)"
+            },
+            {
+              "unit": "lkr-artillery",
+              "name": "Field guns from Riga (2)"
+            },
+            {
+              "unit": "lkr-artillery",
+              "name": "Field guns from Riga (3)"
+            },
+            {
+              "unit": "lkr-artillery",
+              "name": "Field guns from Riga (4)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -149,6 +149,17 @@ import fontenoy from "./fontenoy.json";
 import soor from "./soor.json";
 import rocoux from "./rocoux.json";
 import lauffeld from "./lauffeld.json";
+// The Seven Years' War in Europe, on The Last Argument of Kings' lists (scripts/forces/seven_years_war.py), with its
+// fleet actions on Fleet Ledger
+import minorca1756 from "./minorca-1756.json";
+import lobositz from "./lobositz.json";
+import prague from "./prague.json";
+import kolin from "./kolin.json";
+import hastenbeck from "./hastenbeck.json";
+import grossJagersdorf from "./gross-jagersdorf.json";
+import rossbach from "./rossbach.json";
+import breslau from "./breslau.json";
+import leuthen from "./leuthen.json";
 // The War of the Spanish Succession, on The Last Argument of Kings' lists (scripts/forces/spanish_succession.py),
 // with its two fleet actions on Fleet Ledger
 import schellenberg from "./schellenberg.json";
@@ -519,7 +530,7 @@ const allCampaigns: HistoricalCampaign[] = [
       "Charles I's quarrels with his subjects in all three of his kingdoms became war: the Scots Covenanters beat him in the Bishops' Wars, Ireland rose in 1641, and in 1642 King and Parliament fought for England. Rupert's cavalry won the first years, but Marston Moor lost the king the north and the New Model Army broke him at Naseby, while Montrose won six battles for him in Scotland. Charles was beheaded in 1649; Cromwell crushed Ireland and the Scots, and his son's last throw ended at Worcester.",
   },
   // From Black Powder's The Last Argument of Kings (and, for the French and Indian War, A Dark and Bloody Ground):
-  // the Jacobite Rising's battles are written (scripts/forces/jacobite.py), its sieges listed in planned.ts, and the War of the Austrian Succession's written (scripts/forces/austrian_succession.py) where there are orders of battle, the rest listed in planned.ts; the Great Northern War's battles written (scripts/forces/great_northern_war.py) with their armies still to come, its sieges listed in planned.ts; the War of the Spanish Succession's battles written (scripts/forces/spanish_succession.py), with its two fleet actions on Fleet Ledger; the rest are placeholders still to come
+  // the Jacobite Rising's battles are written (scripts/forces/jacobite.py), its sieges listed in planned.ts, and the War of the Austrian Succession's written (scripts/forces/austrian_succession.py) where there are orders of battle, the rest listed in planned.ts; the Great Northern War's battles written (scripts/forces/great_northern_war.py) with their armies still to come, its sieges listed in planned.ts; the War of the Spanish Succession's battles written (scripts/forces/spanish_succession.py), with its two fleet actions on Fleet Ledger; the Seven Years' War's battles of 1756–1757 written (scripts/forces/seven_years_war.py), with Minorca on Fleet Ledger; the rest are placeholders still to come
   {
     id: "spanish-succession",
     supplements: ["last-argument-of-kings"],
@@ -1204,6 +1215,16 @@ const allBattles: HistoricalBattle[] = [
   kesselsdorf,
   rocoux as HistoricalBattle,
   lauffeld as HistoricalBattle,
+  // The Seven Years' War in Europe
+  minorca1756 as HistoricalBattle,
+  lobositz as HistoricalBattle,
+  prague as HistoricalBattle,
+  kolin as HistoricalBattle,
+  hastenbeck as HistoricalBattle,
+  grossJagersdorf as HistoricalBattle,
+  rossbach as HistoricalBattle,
+  breslau as HistoricalBattle,
+  leuthen as HistoricalBattle,
   // The Jacobite Rising
   ruthven1745,
   prestonpans as HistoricalBattle,

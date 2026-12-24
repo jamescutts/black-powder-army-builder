@@ -1,0 +1,851 @@
+{
+  "id": "prague",
+  "name": "Prague",
+  "date": "6 May 1757",
+  "campaign": "seven-years-war",
+  "art": {
+    "src": "/art/johann-christoph-frisch-death-of-field-marshal-schwerin-960.jpg",
+    "title": "The Death of Field Marshal von Schwerin at the Battle of Prague",
+    "artist": "Johann Christoph Frisch",
+    "page": "https://commons.wikimedia.org/wiki/File:Johann_Christoph_Frisch_-_Death_of_Field_Marshal_Schwerin.jpg"
+  },
+  "sides": {
+    "Prussian": {
+      "commander": "Frederick II",
+      "portrait": {
+        "src": "/portraits/friedrich-der-gro-e-johann-georg-ziesenis-google-cultural-institute-cropped-2-250.jpg",
+        "title": "Frederick II, King in Prussia",
+        "artist": "Johann Georg Ziesenis",
+        "page": "https://commons.wikimedia.org/wiki/File:Friedrich_der_Gro%C3%9Fe_-_Johann_Georg_Ziesenis_-_Google_Cultural_Institute_%28cropped_2%29.jpg",
+        "focus": "50% 18%",
+        "date": "1763"
+      }
+    },
+    "Austrian": {
+      "commander": "Prince Charles of Lorraine",
+      "portrait": {
+        "src": "/portraits/martin-van-meytens-007-250.jpg",
+        "title": "Prince Charles Alexander of Lorraine",
+        "artist": "Martin van Meytens",
+        "page": "https://commons.wikimedia.org/wiki/File:Martin_van_Meytens_007.jpg",
+        "focus": "50% 18%",
+        "date": "1743"
+      }
+    }
+  },
+  "summary": "Frederick invaded Bohemia by several roads in the spring of 1757 and drove the Austrians back on Prague, where Prince Charles of Lorraine stood on the heights east of the city to wait for Daun. Frederick and Schwerin marched round his right flank at dawn and attacked across marshy meadows; Schwerin fell leading his beaten grenadiers, and Browne fell leading the Austrian counter-attack. A gap opening in the Austrian line decided it: the Austrians were driven into Prague, and Frederick laid siege to the city, the bloodiest battle of the war so far behind him.",
+  "sources": [
+    {
+      "label": "Project Seven Years War: Battle of Prague (order of battle)",
+      "url": "https://www.kronoskaf.com/syw/index.php?title=1757-05-06_-_Battle_of_Prague"
+    },
+    {
+      "label": "Battle of Prague (1757) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Prague_(1757)"
+    }
+  ],
+  "forces": [
+    {
+      "id": "prague-prussian",
+      "nationId": "prussian-1740",
+      "name": "Frederick's and Schwerin's Armies",
+      "side": "Prussian",
+      "summary": "The two Prussian armies that had invaded Bohemia by separate roads, joined on the morning of the battle east of Prague: 64,000 men who marched round the Austrian right to attack it from the flank. Schwerin's grenadiers went in across fields that turned out to be drained fishponds and were shot to pieces; Schwerin was killed carrying a regiment's colour. The battle was won when Zieten's horse routed the Austrian right wing cavalry and Prussian battalions forced the gap opening in the Austrian line.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from the Project Seven Years War's order of battle, after the German General Staff's history.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs it), and the book's own for Frederick.",
+        "One unit to each regiment of foot (two battalions, three for a few), each grenadier battalion, and each regiment of horse (five or six squadrons; ten-squadron regiments of dragoons and hussars count as one or two, as they fought). Single battalions brigaded together are one unit. About one unit of guns to fifteen heavy pieces: battalion guns aren't counted.",
+        "Grenadier battalions, of the grenadier companies of two regiments, are Prussian Infantry: the list has no grenadiers. The Garde du Corps, Gens d'Armes and Leib-Carabiniers are Prussian Cuirassiers like the line regiments. Platoon Firing and the Crack upgrade are left to the player: the list allows them, not every regiment earned them.",
+        "The order of battle gives 66 battalions, 113 squadrons and 82 heavy guns, with 128 battalion guns. Its brigades of the first line are paired where they fought together, and the two flank guards of grenadiers are with Schwerin's and Prince Henry's.",
+        "Keith's corps of some 30,000 on the far bank of the Moldau, by the Weissenberg, took no part and isn't here.",
+        "The Prussian list allows Cuirassiers up to a tenth of the army; Frederick's armies had far more, and all are here.",
+        "Schwerin is the one commander at 9 the list allows besides Frederick. Winterfeldt led his grenadiers and was wounded; Amstell was killed, Fouqué and Hautcharmoy wounded."
+      ],
+      "portrait": {
+        "src": "/portraits/friedrich-der-gro-e-johann-georg-ziesenis-google-cultural-institute-cropped-2-250.jpg",
+        "title": "Frederick II, King in Prussia",
+        "artist": "Johann Georg Ziesenis",
+        "page": "https://commons.wikimedia.org/wiki/File:Friedrich_der_Gro%C3%9Fe_-_Johann_Georg_Ziesenis_-_Google_Cultural_Institute_%28cropped_2%29.jpg",
+        "focus": "50% 18%",
+        "date": "1763"
+      },
+      "flag": "/flags/prussia.png",
+      "command": [
+        {
+          "unit": "lkp-cinc",
+          "variant": "Frederick the Great (Staff Rating 9)",
+          "name": "Frederick II"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lkp-brigade",
+          "name": "Schwerin's Grenadiers",
+          "commander": {
+            "variant": "Excellent Commander (Staff Rating 9)",
+            "name": "Field-Marshal Count Schwerin"
+          },
+          "units": [
+            {
+              "unit": "lkp-infantry",
+              "name": "Grenadier Battalion Ostenreich"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Grenadier Battalion Waldow"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Grenadier Battalion Möllendorff"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Grenadier Battalion Kahlden"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Grenadier Battalion Plötz"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Grenadier Battalion Burgsdorff"
+            }
+          ]
+        },
+        {
+          "type": "lkp-brigade",
+          "name": "Fouqué's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant-General Fouqué"
+          },
+          "units": [
+            {
+              "unit": "lkp-infantry",
+              "name": "Fusilier Regiment Kurssell"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Fusilier Regiment Fouqué"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Schwerin"
+            }
+          ]
+        },
+        {
+          "type": "lkp-brigade",
+          "name": "Lestwitz's and Hautcharmoy's Brigades",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant-General von Hautcharmoy"
+          },
+          "units": [
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Kleist"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Meyerinck"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Tresckow"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Schultze"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Hautcharmoy"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Lestwitz"
+            }
+          ]
+        },
+        {
+          "type": "lkp-brigade",
+          "name": "Bevern's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Duke of Brunswick-Bevern"
+          },
+          "units": [
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Erbprinz von Hessen-Darmstadt"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Forcade"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Amstell"
+            }
+          ]
+        },
+        {
+          "type": "lkp-brigade",
+          "name": "Ferdinand of Brunswick's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Prince Ferdinand of Brunswick"
+          },
+          "units": [
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Winterfeldt"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Markgraf Carl"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Kannacher"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Prinz von Preußen"
+            }
+          ]
+        },
+        {
+          "type": "lkp-brigade",
+          "name": "Prince Henry's Brigade",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Prince Henry of Prussia"
+          },
+          "units": [
+            {
+              "unit": "lkp-infantry",
+              "name": "Grenadier Battalion Wrede"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Anhalt-Dessau"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Grenadier Battalion Wedell"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Grenadier Battalion Finck"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Grenadier Battalion Kanitz"
+            }
+          ]
+        },
+        {
+          "type": "lkp-brigade",
+          "name": "The Second Line",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major-General von Kannacher"
+          },
+          "units": [
+            {
+              "unit": "lkp-infantry",
+              "name": "Grenadier Battalion Wangenheim"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Itzenplitz"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Infantry Regiment Manteuffel"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Fusilier Regiment Wied"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Fusilier Regiment Brandes"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Fusilier Regiment Jung-Braunschweig"
+            }
+          ]
+        },
+        {
+          "type": "lkp-brigade",
+          "name": "The Second Line's Left",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major-General von Kalckreuth"
+          },
+          "units": [
+            {
+              "unit": "lkp-infantry",
+              "name": "I./Alt-Württemberg and II./Prinz Heinrich Fusiliers"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Fusilier Regiment Kalckreuth"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Fusilier Regiment Markgraf von Brandenburg"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Fusilier Regiment Kreytzen"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Grenadier Battalion Alt-Billerbeck"
+            },
+            {
+              "unit": "lkp-infantry",
+              "name": "Grenadier Battalion Ingersleben"
+            }
+          ]
+        },
+        {
+          "type": "lkp-brigade",
+          "name": "Penavaire's Horse",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant-General von Penavaire"
+          },
+          "units": [
+            {
+              "unit": "lkp-cuirassiers",
+              "name": "Garde du Corps"
+            },
+            {
+              "unit": "lkp-cuirassiers",
+              "name": "Leibregiment zu Pferde"
+            },
+            {
+              "unit": "lkp-cuirassiers",
+              "name": "Cuirassier Regiment Markgraf Friedrich"
+            },
+            {
+              "unit": "lkp-cuirassiers",
+              "name": "Cuirassier Regiment Schönaich"
+            },
+            {
+              "unit": "lkp-cuirassiers",
+              "name": "Cuirassier Regiment Driesen"
+            },
+            {
+              "unit": "lkp-dragoons",
+              "name": "Dragoon Regiment Meinicke"
+            }
+          ]
+        },
+        {
+          "type": "lkp-brigade",
+          "name": "Schönaich's Horse",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant-General Prince Schönaich"
+          },
+          "units": [
+            {
+              "unit": "lkp-cuirassiers",
+              "name": "Cuirassier Regiment Geßler"
+            },
+            {
+              "unit": "lkp-cuirassiers",
+              "name": "Cuirassier Regiment Schönaich-Carolath"
+            },
+            {
+              "unit": "lkp-cuirassiers",
+              "name": "Cuirassier Regiment Krockow"
+            },
+            {
+              "unit": "lkp-cuirassiers",
+              "name": "Cuirassier Regiment Kyau"
+            },
+            {
+              "unit": "lkp-dragoons",
+              "name": "Dragoon Regiment Blanckensee"
+            },
+            {
+              "unit": "lkp-dragoons",
+              "name": "Dragoon Regiment Württemberg"
+            },
+            {
+              "unit": "lkp-dragoons",
+              "name": "Dragoon Regiment Normann"
+            },
+            {
+              "unit": "lkp-dragoons",
+              "name": "Dragoon Regiment Oertzen"
+            }
+          ]
+        },
+        {
+          "type": "lkp-brigade",
+          "name": "Zieten's Reserve",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Lieutenant-General von Zieten"
+          },
+          "units": [
+            {
+              "unit": "lkp-hussars",
+              "name": "Zieten Hussars"
+            },
+            {
+              "unit": "lkp-hussars",
+              "name": "Werner Hussars"
+            },
+            {
+              "unit": "lkp-hussars",
+              "name": "Wartenberg Hussars"
+            },
+            {
+              "unit": "lkp-hussars",
+              "name": "Puttkamer Hussars"
+            },
+            {
+              "unit": "lkp-dragoons",
+              "name": "Dragoon Regiment Stechow"
+            }
+          ]
+        },
+        {
+          "type": "lkp-brigade",
+          "name": "The Guns",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)"
+          },
+          "units": [
+            {
+              "unit": "lkp-artillery",
+              "name": "Heavy guns (1)"
+            },
+            {
+              "unit": "lkp-artillery",
+              "name": "Heavy guns (2)"
+            },
+            {
+              "unit": "lkp-artillery",
+              "name": "Heavy guns (3)"
+            },
+            {
+              "unit": "lkp-artillery",
+              "name": "Heavy guns (4)"
+            },
+            {
+              "unit": "lkp-artillery",
+              "name": "Heavy guns (5)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prague-austrian",
+      "nationId": "austrian-1700",
+      "name": "Prince Charles's Army",
+      "side": "Austrian",
+      "summary": "The Austrian army of 61,000 drawn up on the Zischkaberg east of Prague to wait for Daun, which had to swing its right wing round to face the Prussians coming in on its flank. Browne's counter-attack threw Schwerin's grenadiers back, until Browne fell; then Hadik's and Lucchesi's horse were beaten by Zieten, a gap opened between the turned wing and the centre, and the army was rolled up and driven into Prague.",
+      "notes": [
+        "The Last Argument of Kings has no scenario lists for this war: the force is built from the Project Seven Years War's order of battle, after the German General Staff's history.",
+        "Staff Ratings are ours: 8, or 7 for a commander who was beaten or let his men down (or where the list needs it), and the book's own for Frederick.",
+        "One unit to each regiment of foot (two battalions, three for a few), each grenadier battalion, and each regiment of horse (five or six squadrons; ten-squadron regiments of dragoons and hussars count as one or two, as they fought). Single battalions brigaded together are one unit. About one unit of guns to fifteen heavy pieces: battalion guns aren't counted.",
+        "The grenzer battalions of the Military Border are Austrian Light Infantry; the grenadier companies, massed into battalions, Austrian Grenadiers; the elite carabinier and horse grenadier companies, massed, Cuirassiers.",
+        "The order of battle gives 56 regular and 5 grenzer battalions, 62 grenadier companies (four units), 132 squadrons and 61 heavy guns, with 116 battalion guns. Single battalions brigaded together are one unit; Roth-Würzburg, which only some sources put in the second line, is left out.",
+        "The six battalions of Prague's garrison took no part and aren't here, nor is Daun's army, a day's march away.",
+        "Browne was mortally wounded leading the counter-attack on the right.",
+        "The Austrian list allows no more than three commanders at Staff Rating 8: the others are 7."
+      ],
+      "portrait": {
+        "src": "/portraits/martin-van-meytens-007-250.jpg",
+        "title": "Prince Charles Alexander of Lorraine",
+        "artist": "Martin van Meytens",
+        "page": "https://commons.wikimedia.org/wiki/File:Martin_van_Meytens_007.jpg",
+        "focus": "50% 18%",
+        "date": "1743"
+      },
+      "flag": "/flags/austria.svg",
+      "command": [
+        {
+          "unit": "lka-cinc",
+          "variant": "Poor Commander (Staff Rating 7)",
+          "name": "Prince Charles of Lorraine"
+        }
+      ],
+      "brigades": [
+        {
+          "type": "lka-brigade",
+          "name": "Browne's Right",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Count Browne"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Infantry Regiment Kaiser"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Infantry Regiment Waldeck"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Infantry Regiment Browne"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Infantry Regiment Kheul"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Infantry Regiment Baden-Durlach"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "Königsegg's Second Line",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "General Count Königsegg"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Infantry Regiment Harrach"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Infantry Regiment Los Rios"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Infantry Regiment Mercy-Argenteau"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Infantry Regiment Harsch"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Infantry Regiment d'Arberg"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "The Grenadiers",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)"
+          },
+          "units": [
+            {
+              "unit": "lka-grenadiers",
+              "name": "Converged Grenadiers (1)"
+            },
+            {
+              "unit": "lka-grenadiers",
+              "name": "Converged Grenadiers (2)"
+            },
+            {
+              "unit": "lka-grenadiers",
+              "name": "Converged Grenadiers (3)"
+            },
+            {
+              "unit": "lka-grenadiers",
+              "name": "Converged Grenadiers (4)"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "Kheul's Left",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Lieutenant-General Baron Kheul"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Infantry Regiment Sincère"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Infantry Regiment Joseph Esterházy"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "I./Forgách and I./Nikolaus Esterházy"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Infantry Regiment Jung-Colloredo"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "I./Alt-Wolfenbüttel and I./Gyulay"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Infantry Regiment Marschall"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Infantry Regiment Pallavicini"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Infantry Regiment Jung-Wolfenbüttel"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Infantry Regiment Carl Lothringen"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "Wied's Division",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Lieutenant-General Count Wied"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Infantry Regiment Bethlen"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Infantry Regiment Mainz-Lamberg"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Infantry Regiment Wied"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "I./Sprecher"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Infantry Regiment Alt-Colloredo"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Infantry Regiment Kolowrat"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Infantry Regiment Wallis"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Infantry Regiment Hildburghausen"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "Macquire's Reserve",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Lieutenant-General Count Macquire"
+          },
+          "units": [
+            {
+              "unit": "lka-infantry",
+              "name": "Infantry Regiment Königsegg"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Infantry Regiment Starhemberg"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Infantry Regiment Leopold Pálffy"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Infantry Regiment Bayreuth"
+            },
+            {
+              "unit": "lka-infantry",
+              "name": "Infantry Regiment Macquire"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "The Grenzer",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Major-General Count Drašković"
+          },
+          "units": [
+            {
+              "unit": "lka-light-infantry",
+              "name": "Karlstädter-Lykaner Grenzer"
+            },
+            {
+              "unit": "lka-light-infantry",
+              "name": "Karlstädter-Szluiner Grenzer"
+            },
+            {
+              "unit": "lka-light-infantry",
+              "name": "Warasdiner-Creutzer and Sankt Georger Grenzer"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "Lucchesi's Horse",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "General Count Lucchesi"
+          },
+          "units": [
+            {
+              "unit": "lka-dragoons",
+              "name": "Erzherzog Joseph Dragoons"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Erzherzog Leopold Cuirassiers"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Lucchesi Cuirassiers"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Trautmansdorf Cuirassiers"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Batthyányi Dragoons"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Stampach Cuirassiers"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Anhalt-Zerbst Cuirassiers"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "Esterházy's Horse",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "General Prince Esterházy"
+          },
+          "units": [
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Anspach Cuirassiers"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Erzherzog Ferdinand Cuirassiers"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Liechtenstein Dragoons"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Löwenstein Cuirassiers"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Bretlach Cuirassiers"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Porporati Dragoons"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "Hadik's Reserve",
+          "commander": {
+            "variant": "Average Commander (Staff Rating 8)",
+            "name": "Major-General Count Hadik"
+          },
+          "units": [
+            {
+              "unit": "lka-hussars",
+              "name": "Hadik Hussars"
+            },
+            {
+              "unit": "lka-hussars",
+              "name": "Baranyay Hussars"
+            },
+            {
+              "unit": "lka-hussars",
+              "name": "Paul Anton Esterházy Hussars"
+            },
+            {
+              "unit": "lka-dragoons",
+              "name": "Jung-Modena Dragoons"
+            },
+            {
+              "unit": "lka-cuirassiers",
+              "name": "Pálffy Cuirassiers"
+            },
+            {
+              "unit": "lka-hussars",
+              "name": "Dessewffy Hussars"
+            },
+            {
+              "unit": "lka-hussars",
+              "name": "Splényi Hussars and Karlstädter Grenz-Hussars"
+            }
+          ]
+        },
+        {
+          "type": "lka-brigade",
+          "name": "Feuerstein's Guns",
+          "commander": {
+            "variant": "Poor Commander (Staff Rating 7)",
+            "name": "Lieutenant-General Baron Feuerstein"
+          },
+          "units": [
+            {
+              "unit": "lka-artillery",
+              "name": "Heavy guns (1)"
+            },
+            {
+              "unit": "lka-artillery",
+              "name": "Heavy guns (2)"
+            },
+            {
+              "unit": "lka-artillery",
+              "name": "Heavy guns (3)"
+            },
+            {
+              "unit": "lka-artillery",
+              "name": "Heavy guns (4)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
